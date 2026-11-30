@@ -30,3 +30,9 @@ Result (`changes97.json`): LOD added to 230 QTL (103 from paper reading, 127 fro
   position printed in the table (RefSeq v1.0 or v2.1), otherwise markers placed by the atlas marker tables, earlier in-silico PCR,
   new in-silico PCR of published SSR primers (`epcr98.py`) and the consensus maps; placements on the wrong arm rejected.
 - `changes98.json`: every record added or updated, with paper and Sheet2 locus name.
+
+### Revision (30 Nov 2026, owner's instruction): each table follows the reference given under it
+`attr4.py` ties each table to the reference row that follows it in Sheet2 (Reference line, full citation, or PDF file name),
+matched to the atlas sources by DOI or by first author, year and title; a reference not yet in the atlas becomes a new source
+(5: Zhou et al. 2010, Vasistha et al. 2026, Bhadana et al. 2024, Sheikh et al. 2025, Kaur et al. 2023). No table is moved to another
+paper on the basis of PDF text. `loci4.py` + `build99.py` rebuild the loci from this attribution; V0095 marker corrected to Snn4.
