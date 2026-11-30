@@ -16,3 +16,17 @@ one table after another, papers in alphabetical order; "Reference:" lines and ci
 
 Result (`changes97.json`): LOD added to 230 QTL (103 from paper reading, 127 from Sheet2); positions for 105 records
 (27 physical positions printed in the papers, 3 from Sheet2 tables, 75 in silico from markers).
+
+## All resistance loci of Sheet2 (30 Nov 2026, seed_ad98.json)
+- `attr3.py`: every table is tied to the paper named in the reference line that follows it ("Reference: ...", a plain citation,
+  or the PDF file name), matched to the papers of Sheet1 by first author, year (±1) and title words. `val3.py` checks each table
+  against the text of that paper's PDF; 75 tables whose QTL/marker names are absent from the referenced paper but present in a
+  neighbouring paper were moved to that paper (for example QYr.spa tables placed under a Bian et al. 2026 reference).
+- `loci3.py`: rows read with their own header (new header rows inside a table are recognised); agronomic rows (DA, PH, HD, GY...)
+  dropped; one locus per paper, name and chromosome, with all markers, the highest LOD and PVE, and any physical position.
+- `build98.py`: a locus already in the atlas from the same paper (same name and chromosome, the name in its notes, or a shared marker),
+  or in the Tong et al. 2024 compilation, updates that record (only empty LOD, PVE, markers or position are filled); others become new
+  records SH-xxxx. Rows of one paper on the same chromosome within 1 Mb are merged as one locus (redundant). Positions: the physical
+  position printed in the table (RefSeq v1.0 or v2.1), otherwise markers placed by the atlas marker tables, earlier in-silico PCR,
+  new in-silico PCR of published SSR primers (`epcr98.py`) and the consensus maps; placements on the wrong arm rejected.
+- `changes98.json`: every record added or updated, with paper and Sheet2 locus name.
