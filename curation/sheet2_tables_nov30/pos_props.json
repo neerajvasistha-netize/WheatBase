@@ -1,0 +1,5254 @@
+[
+ {
+  "id": "V0077",
+  "name": "QSng.eth-1BS",
+  "chr": "1B",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (peak 14 cM, support 8-22 cM); SNG LOD 5.12, R2 7.4%)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0082",
+  "name": "QSnl.eth-2A",
+  "chr": "2A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5, QSnl.eth-2A2 (peak 90 cM, support 84-92 cM); SNL LOD 3.96, R2 1.8%)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0078",
+  "name": "QSng.eth-2B",
+  "chr": "2B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (peak 82 cM, support 78-86 cM); SNG LOD 5.13, R2 3.8%)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PF6-004",
+  "name": "QSnl.eth-2B1",
+  "chr": "2B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (peak 86 cM, support 82-94 cM); SNL LOD 3.87, R2 8.1%)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PF6-005",
+  "name": "QSnl.eth-2B2",
+  "chr": "2B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (peak 164 cM, support 158-168 cM); SNL LOD 6.59, R2 4.7%)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PF6-006",
+  "name": "QSng.eth-3A2",
+  "chr": "3A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (peak 94 cM, support 82-96 cM); SNG LOD 3.79, R2 6.4%)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0076",
+  "name": "QSnl.eth-4B",
+  "chr": "4B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (peak 4 cM, support 0-12 cM); SNL LOD 14.3, R2 17%)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0151",
+  "name": "SNL QTL 4B (Oberkulmer x Forno)",
+  "chr": "4B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5, QSnl.eth-4B (peak 4 cM, support 0-12 cM); SNL LOD 14.3, R2 17%)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PF6-007",
+  "name": "QSng.eth-4DL2",
+  "chr": "4D",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (peak 98 cM, support 90-100 cM); SNG LOD 4.11, R2 1.3%)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PF6-008",
+  "name": "QSng.eth-5B1",
+  "chr": "5B",
+  "arm": null,
+  "P": [
+   [
+    "Xpsr128",
+    304.4469,
+    304.4469,
+    "interpolated on the KOMUGIcomposite 51.0 cM, 2 anchor(s) within 1 cM",
+    "paper left"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (peak 22 cM, support 16-32 cM); SNG LOD 9.72, R2 6.3%)",
+   "Sheet2"
+  ],
+  "lo": 304.4469,
+  "hi": 304.4469,
+  "status": "placed"
+ },
+ {
+  "id": "V0079",
+  "name": "QSng.eth-7AL",
+  "chr": "7A",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (peak 16 cM, support 12-20 cM); SNG LOD 9.34, R2 5.2%)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0581",
+  "name": "Ku_c15750_761",
+  "chr": "7A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 3 (IP; 7A, 126 cM, p 6.97E-07, R2 0.086); text p.8)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PD6-153",
+  "name": "QYr 2AL (Akfirat)",
+  "chr": "2A",
+  "arm": "L",
+  "P": [
+   [
+    "Xwmc658",
+    771.1667,
+    771.1667,
+    "Zhao et al. 2019 J Genet",
+    "paper peak"
+   ],
+   [
+    "Xgwm382",
+    772.9673,
+    772.9673,
+    "Zhao et al. 2019 J Genet",
+    "paper linked"
+   ],
+   [
+    "Xgwm311",
+    772.9674,
+    772.9674,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Abstract (Poster 5.0.60), New Biotechnology 29S)"
+  ],
+  "lo": 771.1667,
+  "hi": 772.9674,
+  "status": "placed"
+ },
+ {
+  "id": "V0525",
+  "name": "QSnb.sdsu-2A",
+  "chr": "2A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 779207329,
+     "end": 779207329,
+     "unit": "bp",
+     "assembly": "IWGSC RefSeq v 1.1"
+    },
+    "Table 2 (SNB, 2AL, -log10P 6.408); text ~780 Mb"
+   ],
+   [
+    "sheet2",
+    "Position (bp): 779207329",
+    "Trait | QTL designation | SNP | Allele | Chromosome | Positi"
+   ]
+  ],
+  "src": [
+   "paper read (Table 2 (SNB, 2AL, -log10P 6.408); text ~780 Mb)",
+   "Sheet2"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V0528",
+  "name": "QSnb.sdsu.2A",
+  "chr": "2A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 779207329,
+     "end": 779207329,
+     "unit": "bp",
+     "assembly": "IWGSC RefSeq v 1.1"
+    },
+    "Table 2 (SNB, 2AL); Discussion ~780 Mb"
+   ],
+   [
+    "sheet2",
+    "Position (bp): 779207329",
+    "Trait | QTL designation | SNP | Allele | Chromosome | Positi"
+   ]
+  ],
+  "src": [
+   "paper read (Table 2 (SNB, 2AL); Discussion ~780 Mb)",
+   "Sheet2"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V0526",
+  "name": "QSnb.sdsu-4A",
+  "chr": "4A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 742034488,
+     "end": 742034488,
+     "unit": "bp",
+     "assembly": "IWGSC RefSeq v 1.1"
+    },
+    "Table 2 (SNB, 4AL, -log10P 6.181)"
+   ],
+   [
+    "sheet2",
+    "Position (bp): 742034488",
+    "Trait | QTL designation | SNP | Allele | Chromosome | Positi"
+   ]
+  ],
+  "src": [
+   "paper read (Table 2 (SNB, 4AL, -log10P 6.181))",
+   "Sheet2"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V0527",
+  "name": "QSnb.sdsu-6B",
+  "chr": "6B",
+  "arm": null,
+  "P": [
+   [
+    "RAC875_c55270_272",
+    30.1472,
+    30.1473,
+    "interpolated on the Wen2017 76.9 cM, 2 anchor(s) within 1 cM",
+    "paper peak"
+   ]
+  ],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 30036111,
+     "end": 30036111,
+     "unit": "bp",
+     "assembly": "IWGSC RefSeq v 1.1"
+    },
+    "Table 2 (SNB, 6BS, -log10P 6.336)"
+   ],
+   [
+    "sheet2",
+    "Position (bp): 30036111",
+    "Trait | QTL designation | SNP | Allele | Chromosome | Positi"
+   ]
+  ],
+  "src": [
+   "paper read (Table 2 (SNB, 6BS, -log10P 6.336))",
+   "Sheet2"
+  ],
+  "lo": 30.1472,
+  "hi": 30.1473,
+  "status": "placed"
+ },
+ {
+  "id": "V1600",
+  "name": "Pch4",
+  "chr": "1D",
+  "arm": "S",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 6.23,
+     "end": 6.93,
+     "unit": "Mb",
+     "assembly": "Ae. tauschii TA1675 reference assembly (not Chinese Spring)"
+    },
+    "Results p.4: k-mer GWAS peak 0.7 Mb, 6.23-6.93 Mb on 1DS of TA1675; homoeolog-specific KASP markers only in Supplementary Table 10 (not in text)"
+   ]
+  ],
+  "src": [
+   "paper read (Results p.4: k-mer GWAS peak 0.7 Mb, 6.23-6.93 Mb on 1DS of TA1675; homoeolog-sp)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "K0207",
+  "name": "QStb.psr-7D.1",
+  "chr": "7D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-185",
+  "name": "Qpm.caas-3BS",
+  "chr": "3B",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-186",
+  "name": "Qpm.caas-5BL.1",
+  "chr": "5B",
+  "arm": "L",
+  "P": [
+   [
+    "Xgwm335",
+    418.8083,
+    418.8083,
+    "Zhao et al. 2019 J Genet",
+    "Sheet2"
+   ],
+   [
+    "Xbarc331",
+    454.7094,
+    454.7094,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 418.8083,
+  "hi": 418.8083,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-187",
+  "name": "Qpm.caas-7DS",
+  "chr": "7D",
+  "arm": "S",
+  "P": [
+   [
+    "XcsLV34",
+    56.8843,
+    58.4855,
+    "interpolated on the IntegratedMQTLmap 76.0 cM, flanking anchors at 74.2 and 77.4 cM",
+    "Sheet2"
+   ],
+   [
+    "Xgwm295",
+    53.6409,
+    53.6409,
+    "in-silico PCR",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 53.6409,
+  "hi": 58.4855,
+  "status": "placed"
+ },
+ {
+  "id": "K0241",
+  "name": "Bdv2",
+  "chr": "7D",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm37",
+    624.3006,
+    624.3006,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ],
+   [
+    "BE605194",
+    586.8888,
+    586.8888,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (wEST primers, 7DL bins); Methods p.67; Fig. 3 linkage map (graphical on)"
+  ],
+  "lo": 624.3006,
+  "hi": 624.3006,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-188",
+  "name": "Sr (Ug99 seedling, 2BL)",
+  "chr": "2B",
+  "arm": "L",
+  "P": [
+   [
+    "IWB1208",
+    751.2576,
+    751.2576,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper peak"
+   ],
+   [
+    "wmc332",
+    739.3961,
+    739.3961,
+    "Zhao et al. 2019 J Genet",
+    "paper linked"
+   ],
+   [
+    "IWB10455",
+    763.0914,
+    763.0914,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.8-9, Table 1 (2BL marker groups at 43.00, 43.67, 46.53 cM in RIL map; )"
+  ],
+  "lo": 739.3961,
+  "hi": 763.0914,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-189",
+  "name": "Sr (Ug99 seedling, 6DS)",
+  "chr": "6D",
+  "arm": "S",
+  "P": [
+   [
+    "IWA2338",
+    1.7709,
+    1.7709,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper peak"
+   ],
+   [
+    "IWB49086",
+    5.1499,
+    5.1499,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ],
+   [
+    "IWB7135",
+    6.2753,
+    6.2753,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ],
+   [
+    "IWB262",
+    7.0985,
+    7.0985,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ],
+   [
+    "IWA6673",
+    2.168,
+    2.168,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ],
+   [
+    "IWB4285",
+    5.0648,
+    5.0648,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.9 and Table 1 (6DS markers IWA2338 3.66 cM ... IWB262 10.88 cM))"
+  ],
+  "lo": 1.7709,
+  "hi": 7.0985,
+  "status": "placed"
+ },
+ {
+  "id": "V1466",
+  "name": "QTL_2D",
+  "chr": "2D",
+  "arm": "L",
+  "P": [
+   [
+    "gwm539",
+    513.0986,
+    513.0986,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (Wuhan 1, 2DL, nearest SSR gwm539, R2 9.0%))"
+  ],
+  "lo": 513.0986,
+  "hi": 513.0986,
+  "status": "placed"
+ },
+ {
+  "id": "V1467",
+  "name": "QTL_3A",
+  "chr": "3A",
+  "arm": "S",
+  "P": [
+   [
+    "gwm674",
+    214.1427,
+    214.1427,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper left"
+   ],
+   [
+    "barc67",
+    464.3229,
+    464.3229,
+    "Zhao et al. 2019 J Genet",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (Fundulea 201R, 3AS, gwm674, barc67, 2.8 cM, R2 13.0%))"
+  ],
+  "lo": 214.1427,
+  "hi": 214.1427,
+  "status": "placed"
+ },
+ {
+  "id": "V1468",
+  "name": "QTL_4A",
+  "chr": "4A",
+  "arm": "L",
+  "P": [
+   [
+    "gwm160",
+    719.2605,
+    719.2605,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (Arina, 4AL, nearest SSR gwm160, R2 10.1%))"
+  ],
+  "lo": 719.2605,
+  "hi": 719.2605,
+  "status": "placed"
+ },
+ {
+  "id": "K0351",
+  "name": "Lr13 (map)",
+  "chr": "2B",
+  "arm": null,
+  "P": [
+   [
+    "Xksm58",
+    162.928,
+    166.4724,
+    "interpolated on the IntegratedMQTLmap 79.8 cM, 13 anchor(s) within 1 cM",
+    "paper left"
+   ],
+   [
+    "Xbarc55",
+    133.5216,
+    133.5216,
+    "atlas marker dictionary",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Abstract; Results p.309 and Fig. 2a (CSP44/WL711 RIL map: Xbarc55 - 5.1 cM - ...)"
+  ],
+  "lo": 162.928,
+  "hi": 166.4724,
+  "status": "placed"
+ },
+ {
+  "id": "OA0647",
+  "name": "QLr.spa-2A.2",
+  "chr": "2A",
+  "arm": null,
+  "P": [
+   [
+    "BS00022393_51",
+    5.9299,
+    5.9299,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ],
+   [
+    "wmc407",
+    7.8087,
+    7.8087,
+    "Zhao et al. 2019 J Genet",
+    "Sheet2"
+   ],
+   [
+    "wmc667",
+    7.9615,
+    7.9615,
+    "Zhao et al. 2019 J Genet",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 5.9299,
+  "hi": 7.9615,
+  "status": "placed"
+ },
+ {
+  "id": "OA0652",
+  "name": "QLr.spa-2D.2",
+  "chr": "2D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0639",
+  "name": "QLr.spa-4B.1",
+  "chr": "4B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0651",
+  "name": "QLr.spa-6B",
+  "chr": "6B",
+  "arm": null,
+  "P": [
+   [
+    "BS00010993_51",
+    662.2578,
+    662.2578,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 662.2578,
+  "hi": 662.2578,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-191",
+  "name": "QSr 2BS (BW961)",
+  "chr": "2B",
+  "arm": "S",
+  "P": [
+   [
+    "Tdurum_contig29563_197",
+    28.3398,
+    28.3398,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (peak marker at 30.22 cM); Fig. 2; Table 3 KASP)"
+  ],
+  "lo": 28.3398,
+  "hi": 28.3398,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-192",
+  "name": "QSr 7AL (AAC Prevail)",
+  "chr": "7A",
+  "arm": "L",
+  "P": [
+   [
+    "wsnp_Ra_c7112_12318340",
+    717.041,
+    717.041,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ],
+   [
+    "cfa2019",
+    688.9404,
+    688.9404,
+    "interpolated on the Maccaferri2014 186.6 cM, 2 anchor(s) within 1 cM",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (Tdurum_contig59633_56 at 165.94 cM); Fig. 2; Discussion)"
+  ],
+  "lo": 688.9404,
+  "hi": 717.041,
+  "status": "placed"
+ },
+ {
+  "id": "OA0881",
+  "name": "QLr.spa-2B.1",
+  "chr": "2B",
+  "arm": null,
+  "P": [
+   [
+    "BS00028028_51",
+    6.2536,
+    6.2536,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ],
+   [
+    "wmc661",
+    3.4717,
+    3.4717,
+    "Zhao et al. 2019 J Genet",
+    "paper linked"
+   ],
+   [
+    "wmc764",
+    7.9034,
+    7.9034,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ],
+   [
+    "gwm210",
+    1.2713,
+    1.2713,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ],
+   [
+    "Excalibur_c39493_251",
+    6.2103,
+    6.2103,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ],
+   [
+    "wmc382b",
+    24.092,
+    24.5102,
+    "interpolated on the IntegratedMQTLmap 25.7 cM, 4 anchor(s) within 1 cM",
+    "Sheet2"
+   ],
+   [
+    "barc35",
+    1.3196,
+    1.3196,
+    "Zhao et al. 2019 J Genet",
+    "Sheet2"
+   ],
+   [
+    "IWB60877",
+    18.1765,
+    18.1765,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "IWGSCv2 Start (bp): 20240360",
+    "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensu"
+   ],
+   [
+    "sheet2",
+    "IWGSCv2 Start (bp): 20240360",
+    "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensu"
+   ]
+  ],
+  "src": [
+   "paper read (Table 5 (peak markers by environment, cM on linkage map); Discussion p.12)",
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 1.2713,
+  "hi": 24.5102,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-183",
+  "name": "QLr-Spa-1B.1",
+  "chr": "1B",
+  "arm": null,
+  "P": [
+   [
+    "IWB48711",
+    646.6787,
+    646.6787,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "IWGSCv2 Start (bp): 654024450",
+    "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensu"
+   ],
+   [
+    "sheet2",
+    "IWGSCv2 Start (bp): 654024450",
+    "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensu"
+   ],
+   [
+    "sheet2",
+    "IWGSCv2 Start (bp): 687028425",
+    "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensu"
+   ]
+  ],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 646.6787,
+  "hi": 646.6787,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-184",
+  "name": "QLr-Spa-3A",
+  "chr": "3A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "sheet2",
+    "IWGSCv2 Start (bp): 688991717",
+    "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensu"
+   ],
+   [
+    "sheet2",
+    "IWGSCv2 Start (bp): 688991717",
+    "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensu"
+   ],
+   [
+    "sheet2",
+    "IWGSCv2 Start (bp): 691130229",
+    "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensu"
+   ]
+  ],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "PE6-044",
+  "name": "Lr37 region (Ae. ventricosa, 2AS)",
+  "chr": "2A",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results p.1045-1046 and Discussion: L22 translocation carries only Xpsr150-2Mv a)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0189",
+  "name": "QPm.inra-2B",
+  "chr": "2B",
+  "arm": null,
+  "P": [
+   [
+    "gwm877a",
+    683.1672,
+    686.0462,
+    "interpolated on the Maccaferri2014 149.0 cM, 4 anchor(s) within 1 cM",
+    "Sheet2"
+   ],
+   [
+    "gwm47",
+    685.7593,
+    685.7593,
+    "Zhao et al. 2019 J Genet",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 683.1672,
+  "hi": 686.0462,
+  "status": "placed"
+ },
+ {
+  "id": "OA0549",
+  "name": "QKb.cim-3BS1",
+  "chr": "3B",
+  "arm": "S",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 3.8,
+     "end": null,
+     "unit": "Mb",
+     "assembly": "IWGSC RefSeq ver. 1"
+    },
+    "Table 7 (1079551 at 3.80 Mb; 100010977 no hit); Table 5 interval 100010977-1079551"
+   ]
+  ],
+  "src": [
+   "paper read (Table 7 (1079551 at 3.80 Mb; 100010977 no hit); Table 5 interval 100010977-10795)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "OA0550",
+  "name": "QKb.cim-3BS2",
+  "chr": "3B",
+  "arm": "S",
+  "P": [
+   [
+    "1315407",
+    10.6568,
+    10.6568,
+    "DArT tag BLAST (this atlas)",
+    "paper left"
+   ]
+  ],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 10.66,
+     "end": 16.7,
+     "unit": "Mb",
+     "assembly": "IWGSC RefSeq ver. 1"
+    },
+    "Table 7 (1315407 10.66 Mb; 4989073 16.70 Mb)"
+   ]
+  ],
+  "src": [
+   "paper read (Table 7 (1315407 10.66 Mb; 4989073 16.70 Mb))"
+  ],
+  "lo": 10.6568,
+  "hi": 10.6568,
+  "status": "placed"
+ },
+ {
+  "id": "OA0544",
+  "name": "QKb.cim-3DL",
+  "chr": "3D",
+  "arm": "L",
+  "P": [
+   [
+    "2252592",
+    66.2474,
+    66.2474,
+    "DArT tag BLAST (this atlas)",
+    "paper right"
+   ],
+   [
+    "2294192",
+    352.9469,
+    352.9469,
+    "DArT consensus map 4.0 sequence alignment (this atlas)",
+    "paper linked"
+   ]
+  ],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 66.25,
+     "end": 282.96,
+     "unit": "Mb",
+     "assembly": "IWGSC RefSeq ver. 1"
+    },
+    "Table 7 (7487658 282.96 Mb; 2252592 66.25 Mb)"
+   ]
+  ],
+  "src": [
+   "paper read (Table 7 (7487658 282.96 Mb; 2252592 66.25 Mb))"
+  ],
+  "lo": 66.2474,
+  "hi": 66.2474,
+  "status": "rejected (arm)"
+ },
+ {
+  "id": "OA0554",
+  "name": "QKb.cim-4AS2",
+  "chr": "4A",
+  "arm": "S",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 4.24,
+     "end": 4.59,
+     "unit": "Mb",
+     "assembly": "IWGSC RefSeq ver. 1"
+    },
+    "Table 7 (3023036 4.24 Mb; 1213856 4.59 Mb)"
+   ]
+  ],
+  "src": [
+   "paper read (Table 7 (3023036 4.24 Mb; 1213856 4.59 Mb))"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "OA0547",
+  "name": "QKb.cim-5BS1",
+  "chr": "5B",
+  "arm": "S",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 26.02,
+     "end": 38.01,
+     "unit": "Mb",
+     "assembly": "IWGSC RefSeq ver. 1"
+    },
+    "Table 7 (100023836 26.02 Mb; 1238941 30.87 Mb; 100044626 38.01 Mb)"
+   ]
+  ],
+  "src": [
+   "paper read (Table 7 (100023836 26.02 Mb; 1238941 30.87 Mb; 100044626 38.01 Mb))"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V1248",
+  "name": "Qfhb.ndwp-6Aa",
+  "chr": "6A",
+  "arm": "L",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 602.5,
+     "end": 611.8,
+     "unit": "Mb",
+     "assembly": "Chinese Spring RefSeq ver. 1"
+    },
+    "Table 5 (physical interval of Qfhb.ndwp-6A/-6Ab, 602.5-611.8 Mb); Table 7 labels it Qfhb.ndwp-6Aa with 6AL genes"
+   ]
+  ],
+  "src": [
+   "paper read (Table 5 (physical interval of Qfhb.ndwp-6A/-6Ab, 602.5-611.8 Mb); Table 7 labels)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V1247",
+  "name": "Qfhb.ndwp-6Ab",
+  "chr": "6A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 602.5,
+     "end": 611.8,
+     "unit": "Mb",
+     "assembly": "Chinese Spring RefSeq ver. 1"
+    },
+    "Table 5, row Qfhb.ndwp-6Ab (BB), physical interval 602.5-611.8 Mb (printed '611. 8')"
+   ]
+  ],
+  "src": [
+   "paper read (Table 5, row Qfhb.ndwp-6Ab (BB), physical interval 602.5-611.8 Mb (printed '611.)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V1571",
+  "name": "QTL_3B",
+  "chr": "3B",
+  "arm": null,
+  "P": [
+   [
+    "IWA4755",
+    141.126,
+    141.126,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.8 (QHi.151-3B within 11 cM of SNP IWA4755))"
+  ],
+  "lo": 141.126,
+  "hi": 141.126,
+  "status": "placed"
+ },
+ {
+  "id": "V1569",
+  "name": "QTL_4A",
+  "chr": "4A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (NUE QTL intervals S104673741-Fhb_4A_Neuse at 49-63 cM) and Fig 2)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V1570",
+  "name": "QTL_6A",
+  "chr": "6A",
+  "arm": null,
+  "P": [
+   [
+    "IWA4036",
+    550.074,
+    550.074,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.8-9 (QTL cluster centred on IWA4036; QAgbm.151-6A, QNue.151-6A, QMd.15)"
+  ],
+  "lo": 550.074,
+  "hi": 550.074,
+  "status": "placed"
+ },
+ {
+  "id": "V1586",
+  "name": "QTL_3B",
+  "chr": "3B",
+  "arm": null,
+  "P": [
+   [
+    "Xbarc133",
+    7.6079,
+    7.6079,
+    "in-silico PCR / tag match on IWGSC RefSeq v1.0 (this atlas)",
+    "paper linked"
+   ],
+   [
+    "Xgwm493",
+    13.9361,
+    13.9361,
+    "Zhao et al. 2019 J Genet",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Materials and methods p. S123-S124 (markers used for the 3BS QTL, Fhb1/Qfhs.ndsu)"
+  ],
+  "lo": 7.6079,
+  "hi": 13.9361,
+  "status": "placed"
+ },
+ {
+  "id": "V1587",
+  "name": "QTL_5A",
+  "chr": "5A",
+  "arm": null,
+  "P": [
+   [
+    "Xbarc180",
+    350.2672,
+    350.2672,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Materials and methods p. S124 (Xbarc180 used for the 5AS QTL, Qfhs.ifa-5A from S)"
+  ],
+  "lo": 350.2672,
+  "hi": 350.2672,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-045",
+  "name": "YrHua",
+  "chr": "6A",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm169",
+    595.3784,
+    595.3784,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results 3.4-3.5, Fig. 3)"
+  ],
+  "lo": 595.3784,
+  "hi": 595.3784,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-194",
+  "name": "YrM8664-3",
+  "chr": "4A",
+  "arm": "L",
+  "P": [
+   [
+    "AX111655681",
+    456.2923,
+    456.2923,
+    "Sun et al. 2020 PBJ (660K)",
+    "paper left"
+   ],
+   [
+    "AX109496237",
+    567.6467,
+    567.6467,
+    "Sun et al. 2020 PBJ (660K)",
+    "paper right"
+   ],
+   [
+    "Xgpw2331",
+    629.9177,
+    631.9258,
+    "interpolated on the IntegratedMQTLmap 138.7 cM, 7 anchor(s) within 1 cM",
+    "paper linked"
+   ],
+   [
+    "Xgpw3224",
+    629.4762,
+    629.4768,
+    "interpolated on the IntegratedMQTLmap 135.9 cM, 3 anchor(s) within 1 cM",
+    "paper linked"
+   ],
+   [
+    "Xbarc170",
+    601.6573,
+    601.6573,
+    "interpolated on the IntegratedMQTLmap 74.6 cM, 2 anchor(s) within 1 cM",
+    "paper linked"
+   ],
+   [
+    "AX109001562",
+    567.6502,
+    567.6502,
+    "Sun et al. 2020 PBJ (660K)",
+    "paper linked"
+   ],
+   [
+    "AX86179210",
+    584.8188,
+    584.8188,
+    "Sun et al. 2020 PBJ (660K)",
+    "paper linked"
+   ]
+  ],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 416000000,
+     "end": 639000000,
+     "unit": "bp",
+     "assembly": "IWGSC RefSeq (\"IWGCS-RefSeq database\", version not stated)"
+    },
+    "Abstract; Results 'Construction of a complex genetic map' and 'physical reference map' (p.14-15)"
+   ]
+  ],
+  "src": [
+   "paper read (Abstract; Results 'Construction of a complex genetic map' and 'physical referenc)"
+  ],
+  "lo": 456.2923,
+  "hi": 456.2923,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-195",
+  "name": "PmTx45",
+  "chr": "4B",
+  "arm": "L",
+  "P": [
+   [
+    "AX-110673642",
+    541.2553,
+    541.2553,
+    "Sun et al. 2020 PBJ (660K)",
+    "paper left"
+   ],
+   [
+    "AX-95189919",
+    537.4795,
+    537.4795,
+    "Sun et al. 2020 PBJ (35K)",
+    "paper linked"
+   ],
+   [
+    "AX-110100287",
+    540.7196,
+    540.7196,
+    "Sun et al. 2020 PBJ (660K)",
+    "paper linked"
+   ],
+   [
+    "AX-110591267",
+    538.388,
+    538.388,
+    "Sun et al. 2020 PBJ (660K)",
+    "paper linked"
+   ]
+  ],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 537.48,
+     "end": 549.13,
+     "unit": "Mb",
+     "assembly": "IWGCS v1.0 (IWGSC RefSeq v1.0)"
+    },
+    "Results p.17-18 (BLAST of linked markers: 537.48-549.13 Mb on 4BL; bin 4BL5-0.86-1.00); flanks in Fig. 5C/Table 4"
+   ]
+  ],
+  "src": [
+   "paper read (Results p.17-18 (BLAST of linked markers: 537.48-549.13 Mb on 4BL; bin 4BL5-0.86)"
+  ],
+  "lo": 537.4795,
+  "hi": 541.2553,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-047",
+  "name": "Pm21 (small 6VS segments)",
+  "chr": "6A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results p.479 (Pm21 physically mapped to FL0.45-FL0.58 of 6VS by GISH/deletion l)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0647",
+  "name": "Sr21",
+  "chr": "2A",
+  "arm": null,
+  "P": [
+   [
+    "gwm312",
+    709.0487,
+    709.0487,
+    "Zhao et al. 2019 J Genet",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Abstract; Results p.651; Fig. 3c (high-density map PI 272557 x G3116); Table 3 p)"
+  ],
+  "lo": 709.0487,
+  "hi": 709.0487,
+  "status": "placed"
+ },
+ {
+  "id": "K0735",
+  "name": "QDB.ui-1A",
+  "chr": "1A",
+  "arm": null,
+  "P": [
+   [
+    "Xcfa2129",
+    513.7497,
+    513.7497,
+    "Zhao et al. 2019 J Genet",
+    "paper peak"
+   ],
+   [
+    "IWA6553",
+    503.3124,
+    503.3124,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 3 (peak marker, 74-76 cM); Fig. 2 linkage map 1A-1)"
+  ],
+  "lo": 503.3124,
+  "hi": 513.7497,
+  "status": "placed"
+ },
+ {
+  "id": "K0736",
+  "name": "QDB.ui-2B",
+  "chr": "2B",
+  "arm": null,
+  "P": [
+   [
+    "Xwmc317",
+    784.3432,
+    784.3432,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 3 (peak 13-15.2 cM); Fig. 2 linkage map 2B-3)"
+  ],
+  "lo": 784.3432,
+  "hi": 784.3432,
+  "status": "placed"
+ },
+ {
+  "id": "K0734",
+  "name": "QDB.ui-7DS",
+  "chr": "7D",
+  "arm": "S",
+  "P": [
+   [
+    "wPt-2565",
+    5.5234,
+    5.5234,
+    "DArT tag BLAST (this atlas)",
+    "paper peak"
+   ]
+  ],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 3370320,
+     "end": 3371070,
+     "unit": "bp",
+     "assembly": "IWGSC CSS 7DS contig_172158, 'Ensemble assembly' (pre-RefSeq survey sequence)"
+    },
+    "Table 3 (peak 1 cM); text 'STS marker development for wPt-2565'; Table 4 primers"
+   ]
+  ],
+  "src": [
+   "paper read (Table 3 (peak 1 cM); text 'STS marker development for wPt-2565'; Table 4 primers)"
+  ],
+  "lo": 5.5234,
+  "hi": 5.5234,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-196",
+  "name": "Sr60 (cloned)",
+  "chr": "5A",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results p. 951-952, Fig. 2; primers in Table S2 (supplement, not in text))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V3318",
+  "name": "Ym1",
+  "chr": "2D",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 600.1,
+     "end": 605.7,
+     "unit": "Mb",
+     "assembly": "CS (Chinese Spring) 2DL; gene IDs TraesCS2D01G (RefSeq v1.0 annotation)"
+    },
+    "Results, 'Fine mapping of the WYMV resistance locus Ym1'"
+   ]
+  ],
+  "src": [
+   "paper read (Results, 'Fine mapping of the WYMV resistance locus Ym1')"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "K0690",
+  "name": "PmTb7A.2",
+  "chr": "7A",
+  "arm": null,
+  "P": [
+   [
+    "MAG1759",
+    724.1347,
+    724.1347,
+    "Zhao et al. 2019 J Genet",
+    "paper left"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 4 and Results/Discussion; terminal bin 7AL in the Pm1 region)"
+  ],
+  "lo": 724.1347,
+  "hi": 724.1347,
+  "status": "placed"
+ },
+ {
+  "id": "V0237",
+  "name": "QFhs.ndsu-2A",
+  "chr": "2A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (QTL 29-33 cM, LOD 3, R2 15.4) and Table 2 (marker, scaffold IWGSC_CSS_2)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0238",
+  "name": "QFhs.crc-3B.1",
+  "chr": "3B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (AQFO003, 0-37.5 cM, LOD 2.5, R2 13) and Table 2; text says AQFO003 has )"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0240",
+  "name": "QFhs.crc-4B",
+  "chr": "4B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (AQFO005, 0-31 cM, LOD 2.5, R2 12) and Table 2)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PD6-155",
+  "name": "QYrus.vt-1AS",
+  "chr": "1A",
+  "arm": "S",
+  "P": [
+   [
+    "Xwpt671596",
+    8.6725,
+    8.6725,
+    "DArT tag BLAST (this atlas)",
+    "paper peak"
+   ],
+   [
+    "Xwpt3870",
+    8.6717,
+    8.6717,
+    "DArT tag BLAST (this atlas)",
+    "paper linked"
+   ],
+   [
+    "Xgwm33",
+    9.6531,
+    9.6531,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ],
+   [
+    "Xcfa2153",
+    7.2268,
+    7.2268,
+    "atlas marker dictionary",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results, Chromosome 1AS paragraph; Table 2; Fig. 2d)",
+   "Sheet2"
+  ],
+  "lo": 7.2268,
+  "hi": 9.6531,
+  "status": "placed"
+ },
+ {
+  "id": "PD6-156",
+  "name": "QYrus.vt-7D",
+  "chr": "7D",
+  "arm": null,
+  "P": [
+   [
+    "Xwpt743269",
+    10.1168,
+    10.1168,
+    "DArT tag BLAST (this atlas)",
+    "paper peak"
+   ],
+   [
+    "Xwpt744388",
+    10.1165,
+    10.1165,
+    "DArT tag BLAST (this atlas)",
+    "paper left"
+   ],
+   [
+    "Xwpt663992",
+    10.1165,
+    10.1165,
+    "DArT tag BLAST (this atlas)",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results, Chromosome 7D paragraph; Table 2; Fig. 2c)",
+   "Sheet2"
+  ],
+  "lo": 10.1165,
+  "hi": 10.1168,
+  "status": "placed"
+ },
+ {
+  "id": "S52-005",
+  "name": "QTs.fcu-5BL.1",
+  "chr": "5B",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "Y6-009",
+  "name": "QYr.orst-1AS",
+  "chr": "1A",
+  "arm": "S",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 10130961,
+     "end": 16855697,
+     "unit": "bp",
+     "assembly": "not stated in Table 3; Methods say marker names encode RefSeq v. 1.0 positions"
+    },
+    "Table 3 (physical map 10,130,961-16,855,697; 138 cM; donor Madsen)"
+   ],
+   [
+    "sheet2",
+    "Chr. & Physical Pos. / Map: 1AS (10,130,961\u201316,855,697 bp; 138 cM)",
+    "QTL / Locus | Chr. & Physical Pos. / Map | Donor & Stage | L"
+   ]
+  ],
+  "src": [
+   "paper read (Table 3 (physical map 10,130,961-16,855,697; 138 cM; donor Madsen))",
+   "Sheet2"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "Y6-010",
+  "name": "QYr.orst-2AS",
+  "chr": "2A",
+  "arm": "S",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 14417945,
+     "end": 15899118,
+     "unit": "bp",
+     "assembly": "not stated in Table 3; Methods say marker names encode RefSeq v. 1.0 positions"
+    },
+    "Table 3 (physical map 14,417,945-15,899,118; 175 cM; donor Madsen)"
+   ]
+  ],
+  "src": [
+   "paper read (Table 3 (physical map 14,417,945-15,899,118; 175 cM; donor Madsen))"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "Y6-012",
+  "name": "QYr.orst-4DL",
+  "chr": "4D",
+  "arm": "L",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 1699017,
+     "end": 1879144,
+     "unit": "bp",
+     "assembly": "not stated in Table 3; Methods say marker names encode RefSeq v. 1.0 positions"
+    },
+    "Table 3 (QYr.orst-4DS, 1,699,017-1,879,144; 41 cM; donor Foote)"
+   ]
+  ],
+  "src": [
+   "paper read (Table 3 (QYr.orst-4DS, 1,699,017-1,879,144; 41 cM; donor Foote))"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "PE6-198",
+  "name": "QYr.ucw-1BL",
+  "chr": "1B",
+  "arm": "L",
+  "P": [
+   [
+    "IWB34935",
+    668.1234,
+    668.1234,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ],
+   [
+    "IWB72918",
+    673.7844,
+    673.7844,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ]
+  ],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 670028042,
+     "end": 670142853,
+     "unit": "bp",
+     "assembly": "IWGSC RefSeq v1.0"
+    },
+    "Table 2 (FM2 map), Table 3 (SNP positions of ucw.k34 670,028,042 and ucw.k18 670,142,853 in RefSeq v1.0), Results text"
+   ]
+  ],
+  "src": [
+   "paper read (Table 2 (FM2 map), Table 3 (SNP positions of ucw.k34 670,028,042 and ucw.k18 670)"
+  ],
+  "lo": 668.1234,
+  "hi": 673.7844,
+  "status": "placed"
+ },
+ {
+  "id": "PD6-072",
+  "name": "Sr31",
+  "chr": "1B",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Materials and methods p.545-546 (SCAR primer sequences); Results)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0031",
+  "name": "Cre1",
+  "chr": "2B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results p.1131 and Fig. 5 (2BL map, Frame x Silverstar DH); primers in Methods p)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0032",
+  "name": "Cre3",
+  "chr": "2D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results p.1131 and Fig. 5 (2DL map, Ae. tauschii AUS18913 x CPI110856))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-116",
+  "name": "QYr.YBZR-6AL",
+  "chr": "6A",
+  "arm": "L",
+  "P": [],
+  "phys": [
+   [
+    "sheet2",
+    "Flanking Markers & RefSeq v1.0 Interval: AX-109842268\u2013AX-109829293 (502.7\u2013520.9 Mb) and AX-109829293\u2013AX-110959446 (520.9\u2013521.9 Mb)",
+    "QTL | Environments & LOD | Flanking Markers & RefSeq v1.0 In"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "S52-021",
+  "name": "Qts.313-3D.a",
+  "chr": "3D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (closest DArTseq marker, cM))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S52-022",
+  "name": "Qts.313-3D.b",
+  "chr": "3D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (closest DArTseq marker, cM))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S52-023",
+  "name": "Qts.313-4B",
+  "chr": "4B",
+  "arm": null,
+  "P": [
+   [
+    "1252679",
+    645.322,
+    645.322,
+    "DArT tag BLAST (this atlas)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (closest DArTseq marker, cM))"
+  ],
+  "lo": 645.322,
+  "hi": 645.322,
+  "status": "placed"
+ },
+ {
+  "id": "S52-024",
+  "name": "Qts.313-5A",
+  "chr": "5A",
+  "arm": null,
+  "P": [
+   [
+    "1089517",
+    595.1107,
+    595.1107,
+    "DArT tag BLAST (this atlas)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (closest DArTseq marker, cM))"
+  ],
+  "lo": 595.1107,
+  "hi": 595.1107,
+  "status": "placed"
+ },
+ {
+  "id": "V0106",
+  "name": "QSnl.daw-2A",
+  "chr": "2A",
+  "arm": null,
+  "P": [
+   [
+    "wPt7056",
+    720.3413,
+    721.5992,
+    "interpolated on the IntegratedMQTLmap 173.1 cM, 7 anchor(s) within 1 cM",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 4.1 (p.76), Location column gives chromosome only)"
+  ],
+  "lo": 720.3413,
+  "hi": 721.5992,
+  "status": "placed"
+ },
+ {
+  "id": "V0102",
+  "name": "QLb.niab-3B",
+  "chr": "3B",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 5.954,
+     "end": 5.954,
+     "unit": "Mb",
+     "assembly": "not stated (thesis uses IWGSC RefSeq v1.0)"
+    },
+    "Table 4.4, QLb.niab-3B (SLB 2016): peak 3B, 13.0 cM, 5.954 Mbp; interval 11.48-14.79 cM"
+   ]
+  ],
+  "src": [
+   "paper read (Table 4.4, QLb.niab-3B (SLB 2016): peak 3B, 13.0 cM, 5.954 Mbp; interval 11.48-1)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V0118",
+  "name": "QGb.niab-5A.3",
+  "chr": "5A",
+  "arm": null,
+  "P": [
+   [
+    "TA003720-0955",
+    657.062,
+    657.062,
+    "interpolated on the Wen2017 61.1 cM, 3 anchor(s) within 1 cM",
+    "paper peak"
+   ]
+  ],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 657.192,
+     "end": 657.192,
+     "unit": "Mb",
+     "assembly": "not stated (thesis uses IWGSC RefSeq v1.0)"
+    },
+    "Table 4.4, QGb.niab-5A.3 (GB 2016): peak 5A, 239.4 cM, 657.192 Mbp; interval 236.6-245.0 cM"
+   ]
+  ],
+  "src": [
+   "paper read (Table 4.4, QGb.niab-5A.3 (GB 2016): peak 5A, 239.4 cM, 657.192 Mbp; interval 236)"
+  ],
+  "lo": 657.062,
+  "hi": 657.062,
+  "status": "placed"
+ },
+ {
+  "id": "V0119",
+  "name": "QGb.niab-5A.4",
+  "chr": "5A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 665.779,
+     "end": 665.779,
+     "unit": "Mb",
+     "assembly": "not stated (thesis uses IWGSC RefSeq v1.0)"
+    },
+    "Table 4.4, QGb.niab-5A.4 (GB 2016): peak 5A, 248.8 cM, 665.779 Mbp; interval 247.8-249.8 cM"
+   ]
+  ],
+  "src": [
+   "paper read (Table 4.4, QGb.niab-5A.4 (GB 2016): peak 5A, 248.8 cM, 665.779 Mbp; interval 247)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V0120",
+  "name": "QLb.niab-5A.2b",
+  "chr": "5A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 596.465,
+     "end": 596.465,
+     "unit": "Mb",
+     "assembly": "not stated (thesis uses IWGSC RefSeq v1.0)"
+    },
+    "Table 4.4, QLb.niab-5A.2b (SLB 2016): peak 5A, 211.4 cM, 596.465 Mbp; interval 185.91-223.18 cM"
+   ]
+  ],
+  "src": [
+   "paper read (Table 4.4, QLb.niab-5A.2b (SLB 2016): peak 5A, 211.4 cM, 596.465 Mbp; interval 1)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V0121",
+  "name": "QSnb.niab-5A.2",
+  "chr": "5A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 596.5,
+     "end": 608.6,
+     "unit": "Mb",
+     "assembly": "not stated (RefSeq BLAST hits; thesis uses IWGSC RefSeq v1.0 elsewhere)"
+    },
+    "Table 4.4 (peak 5A, 211.4 cM, 596.465 Mbp) and Results p.85 (narrowest interval 596.5-608.6 Mb)"
+   ]
+  ],
+  "src": [
+   "paper read (Table 4.4 (peak 5A, 211.4 cM, 596.465 Mbp) and Results p.85 (narrowest interval )"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V0111",
+  "name": "QSng.daw-5A",
+  "chr": "5A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 670.61,
+     "end": 670.61,
+     "unit": "Mb",
+     "assembly": "not stated (RefSeq BLAST hits of marker sequences)"
+    },
+    "Table 4.1 (p.77), Location (Chr, Mbp) 5A, 670.61"
+   ]
+  ],
+  "src": [
+   "paper read (Table 4.1 (p.77), Location (Chr, Mbp) 5A, 670.61)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V0114",
+  "name": "QSnl.daw-5A",
+  "chr": "5A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 670.61,
+     "end": 670.61,
+     "unit": "Mb",
+     "assembly": "not stated (RefSeq BLAST hits of marker sequences)"
+    },
+    "Table 4.1 (p.78), Location (Chr, Mbp) 5A, 670.61"
+   ]
+  ],
+  "src": [
+   "paper read (Table 4.1 (p.78), Location (Chr, Mbp) 5A, 670.61)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V0105",
+  "name": "QGb.niab-7B",
+  "chr": "7B",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 712.073,
+     "end": 712.073,
+     "unit": "Mb",
+     "assembly": "not stated (thesis uses IWGSC RefSeq v1.0)"
+    },
+    "Table 4.4, QGb.niab-7B (GB 2016): peak 7B, 107.9 cM, 712.073 Mbp; interval 105.32-109.06 cM"
+   ]
+  ],
+  "src": [
+   "paper read (Table 4.4, QGb.niab-7B (GB 2016): peak 7B, 107.9 cM, 712.073 Mbp; interval 105.3)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "PE6-199",
+  "name": "Rps (P. striiformis f. sp. pseudo-hordei) 3DL/5BL",
+  "chr": "3D",
+  "arm": "L",
+  "P": [
+   [
+    "1160719",
+    457.04,
+    457.04,
+    "DArT tag BLAST (this atlas)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 3 (peak marker); Discussion (3DL, same region as Yr73))"
+  ],
+  "lo": 457.04,
+  "hi": 457.04,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-175",
+  "name": "QYrJD.wsu-1B",
+  "chr": "1B",
+  "arm": null,
+  "P": [
+   [
+    "PSP_3000",
+    5.1376,
+    5.1376,
+    "Zhao et al. 2019 J Genet",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 5.1376,
+  "hi": 5.1376,
+  "status": "placed"
+ },
+ {
+  "id": "V1484",
+  "name": "QTL_2A",
+  "chr": "2A",
+  "arm": null,
+  "P": [
+   [
+    "Xwmc522",
+    59.5472,
+    59.5472,
+    "Zhao et al. 2019 J Genet",
+    "paper peak"
+   ],
+   [
+    "Xwmc296",
+    80.8721,
+    80.8721,
+    "Zhao et al. 2019 J Genet",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.71 and Fig. 1a, Table 4 (9 cM region Xwmc522-Xwmc296))"
+  ],
+  "lo": 59.5472,
+  "hi": 80.8721,
+  "status": "placed"
+ },
+ {
+  "id": "V1485",
+  "name": "QTL_2B",
+  "chr": "2B",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm120",
+    615.7924,
+    615.7924,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper peak"
+   ],
+   [
+    "Xwmc317",
+    784.3432,
+    784.3432,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper right"
+   ],
+   [
+    "Xwmc332",
+    739.3961,
+    739.3961,
+    "Zhao et al. 2019 J Genet",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.71, Fig. 1b, Table 4 (Xbarc101.1-Xgwm120-Xwmc317))"
+  ],
+  "lo": 615.7924,
+  "hi": 615.7924,
+  "status": "placed"
+ },
+ {
+  "id": "V1486",
+  "name": "QTL_3B",
+  "chr": "3B",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm493",
+    13.9361,
+    13.9361,
+    "Zhao et al. 2019 J Genet",
+    "paper right"
+   ],
+   [
+    "Xbarc133",
+    7.6079,
+    7.6079,
+    "in-silico PCR / tag match on IWGSC RefSeq v1.0 (this atlas)",
+    "paper linked"
+   ],
+   [
+    "Xbarc147",
+    7.1371,
+    7.1371,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.71, Fig. 1c (14 cM region Xgwm533-Xgwm493))"
+  ],
+  "lo": 7.1371,
+  "hi": 13.9361,
+  "status": "placed"
+ },
+ {
+  "id": "V1487",
+  "name": "QTL_7B",
+  "chr": "7B",
+  "arm": null,
+  "P": [
+   [
+    "Xwmc758",
+    164.591,
+    164.591,
+    "in-silico PCR / tag match on IWGSC RefSeq v1.0 (this atlas)",
+    "paper left"
+   ],
+   [
+    "Xbarc176",
+    557.0484,
+    557.0484,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "paper right"
+   ],
+   [
+    "gwm333",
+    475.646,
+    475.646,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.73, Fig. 1d, Table 4 (13 cM region Xwmc758-gwm333-Xbarc176))"
+  ],
+  "lo": 164.591,
+  "hi": 164.591,
+  "status": "placed"
+ },
+ {
+  "id": "V3561",
+  "name": "Qfhb.sdsu-3A",
+  "chr": "3A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V3565",
+  "name": "Qfhb.sdsu-4B",
+  "chr": "4B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V3570",
+  "name": "Qfhb.sdsu-6D",
+  "chr": "6D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V1382",
+  "name": "QTL_3A",
+  "chr": "3A",
+  "arm": "S",
+  "P": [
+   [
+    "Xwmc505",
+    90.1177,
+    90.1177,
+    "in-silico PCR / tag match on IWGSC RefSeq v1.0 (this atlas)",
+    "paper right"
+   ],
+   [
+    "Xgwm369",
+    25.3657,
+    25.3657,
+    "in-silico PCR / tag match on IWGSC RefSeq v1.0 (this atlas)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.521-522 text and Table 6; Table 5 (Kruskal-Wallis peak Xwmc505 / Xwmc3)"
+  ],
+  "lo": 90.1177,
+  "hi": 90.1177,
+  "status": "placed"
+ },
+ {
+  "id": "V1381",
+  "name": "QTL_6B",
+  "chr": "6B",
+  "arm": null,
+  "P": [
+   [
+    "Xwmc397",
+    437.4552,
+    437.4552,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper left"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.521-522 text and Table 6)"
+  ],
+  "lo": 437.4552,
+  "hi": 437.4552,
+  "status": "placed"
+ },
+ {
+  "id": "S52-027",
+  "name": "QTs.fcu-1BS",
+  "chr": "1B",
+  "arm": "S",
+  "P": [
+   [
+    "Xbarc81",
+    2.8503,
+    2.8503,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 2.8503,
+  "hi": 2.8503,
+  "status": "placed"
+ },
+ {
+  "id": "S52-029",
+  "name": "QTs.fcu-3BS",
+  "chr": "3B",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S123-004",
+  "name": "QTs.ndsu-3B at Xpsr903 (ITMI, Pti2)",
+  "chr": "3B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (single-marker regression, R2 0.086, P 0.0086); Fig. 2 linkage map)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S124-005",
+  "name": "Per2 (Lr23?) (leaf rust, 2BS) (ITMI)",
+  "chr": "2B",
+  "arm": "S",
+  "P": [
+   [
+    "Xtam72",
+    113.3462,
+    117.2499,
+    "interpolated on the KOMUGIcomposite 63.3 cM, 2 anchor(s) within 1 cM",
+    "paper linked"
+   ],
+   [
+    "Xmwg950",
+    105.913,
+    113.3462,
+    "interpolated on the IntegratedMQTLmap 73.7 cM, 8 anchor(s) within 1 cM",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 1; Results text p.221-224; Fig. 1 maps)"
+  ],
+  "lo": 105.913,
+  "hi": 117.2499,
+  "status": "placed"
+ },
+ {
+  "id": "S124-006",
+  "name": "Pal near Lr27 (leaf rust, 3BS) (ITMI)",
+  "chr": "3B",
+  "arm": "S",
+  "P": [
+   [
+    "XksuG53",
+    5.6738,
+    13.9871,
+    "interpolated on the IntegratedMQTLmap 10.9 cM, 47 anchor(s) within 1 cM",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 1; Results text p.221-224; Fig. 1 maps)"
+  ],
+  "lo": 5.6738,
+  "hi": 13.9871,
+  "status": "placed"
+ },
+ {
+  "id": "S124-002",
+  "name": "Oxo2/1433a (leaf rust, 4AL) (ITMI)",
+  "chr": "4A",
+  "arm": "L",
+  "P": [
+   [
+    "Xfba211",
+    597.1265,
+    601.2797,
+    "interpolated on the IntegratedMQTLmap 69.1 cM, 17 anchor(s) within 1 cM",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 1; Results text p.221-224; Fig. 1 maps)"
+  ],
+  "lo": 597.1265,
+  "hi": 601.2797,
+  "status": "placed"
+ },
+ {
+  "id": "S124-001",
+  "name": "Oxo2/1433a (tan spot, 4AL) (ITMI)",
+  "chr": "4A",
+  "arm": "L",
+  "P": [
+   [
+    "Xfba211",
+    597.1265,
+    601.2797,
+    "interpolated on the IntegratedMQTLmap 69.1 cM, 17 anchor(s) within 1 cM",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 1; Results text p.221-224; Fig. 1 maps)"
+  ],
+  "lo": 597.1265,
+  "hi": 601.2797,
+  "status": "placed"
+ },
+ {
+  "id": "S124-004",
+  "name": "Cht1b/Tha1/Cat cluster (leaf rust, 7BL) (ITMI)",
+  "chr": "7B",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1; Results text p.221-224; Fig. 1 maps)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S124-007",
+  "name": "Tha1 (leaf rust, 7DL) (ITMI)",
+  "chr": "7D",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1; Results text p.221-224; Fig. 1 maps)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S44-026",
+  "name": "Qstb5B (Ferjaoui 2022)",
+  "chr": "5B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results 'Identification of epistatic QTL'; Table 7 (position 45-65 cM depending )"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0065",
+  "name": "Lr10",
+  "chr": "1A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Abstract/Intro (1AS); primers in Methods p.15253-15254)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PD6-045",
+  "name": "Lr10 (cloned)",
+  "chr": "1A",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Materials and Methods (primers); Results (T10rga1 = Lr10, GenBank AY270157))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-122",
+  "name": "QLr.arc-3D",
+  "chr": "3D",
+  "arm": "L",
+  "P": [
+   [
+    "1114702",
+    66.7414,
+    66.7414,
+    "DArT tag BLAST (this atlas)",
+    "paper linked"
+   ],
+   [
+    "3934704",
+    426.1595,
+    426.1595,
+    "DArT tag BLAST (this atlas)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 149.75,
+     "end": 149.75,
+     "unit": "Mb",
+     "assembly": "IWGSC Ref Seq v1.0"
+    },
+    "Results p.3 ('peak ... silicoDArT marker 3534345 (68.6 cM, 149.75 Mb)'); Table 3 BLUE_AR +-1 LOD interval 5332507-4538282 (67.9-69.7 cM)"
+   ]
+  ],
+  "src": [
+   "paper read (Results p.3 ('peak ... silicoDArT marker 3534345 (68.6 cM, 149.75 Mb)'); Table 3)",
+   "Sheet2"
+  ],
+  "lo": 66.7414,
+  "hi": 66.7414,
+  "status": "rejected (arm)"
+ },
+ {
+  "id": "K0473",
+  "name": "Wsm1",
+  "chr": "4D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Abstract; Results (GISH section and WSMV evaluation, p.1223-1224))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0071",
+  "name": "Ptr ToxB QTL 2AS",
+  "chr": "2A",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results; Table 1; Fig. 4)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S122-004",
+  "name": "QTs.fcu-2A (race 5, ITMI)",
+  "chr": "2A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results; Table 1; Fig. 4)",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0072",
+  "name": "Ptr ToxB QTL 4AL",
+  "chr": "4A",
+  "arm": "L",
+  "P": [
+   [
+    "Xksu916",
+    586.6824,
+    586.6824,
+    "owner-supplied sequences 26 Nov 2026: alignment of the clone sequence supplied by the owner (identity 91.4%, coverage 66%)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results; Table 1; Fig. 4)"
+  ],
+  "lo": 586.6824,
+  "hi": 586.6824,
+  "status": "placed"
+ },
+ {
+  "id": "K0116",
+  "name": "Race 5 QTL 4AL (ITMI)",
+  "chr": "4A",
+  "arm": "L",
+  "P": [
+   [
+    "Xksu916",
+    586.6824,
+    586.6824,
+    "owner-supplied sequences 26 Nov 2026: alignment of the clone sequence supplied by the owner (identity 91.4%, coverage 66%)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results; Table 1; Fig. 4)"
+  ],
+  "lo": 586.6824,
+  "hi": 586.6824,
+  "status": "placed"
+ },
+ {
+  "id": "V0132",
+  "name": "QSnb.fcu-5BL",
+  "chr": "5B",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 3 (peak 101-107 cM on the BR34 x Grandin map))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0333",
+  "name": "Yr36 (WKS1)",
+  "chr": "6B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Text p.1357 and Fig. 1D-E)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0555",
+  "name": "Pmx",
+  "chr": "2A",
+  "arm": null,
+  "P": [
+   [
+    "Xpsp3039",
+    771.1664,
+    771.1664,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ],
+   [
+    "Xgwm311",
+    772.9674,
+    772.9674,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ],
+   [
+    "Xgwm382",
+    772.9673,
+    772.9673,
+    "Zhao et al. 2019 J Genet",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results 'Linkage map' text and Fig. 3a; deletion bin 2AL1-0.85-1.00 (Fig. 3b); M)"
+  ],
+  "lo": 771.1664,
+  "hi": 772.9674,
+  "status": "placed"
+ },
+ {
+  "id": "OA0726",
+  "name": "QLr.ipbb-5A.1",
+  "chr": "5A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0744",
+  "name": "QSr.ipbb-5A.1",
+  "chr": "5A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0729",
+  "name": "QLr.ipbb-6A.1",
+  "chr": "6A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0755",
+  "name": "QYr.ipbb-6A.1",
+  "chr": "6A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0749",
+  "name": "QSr.ipbb-7A.1",
+  "chr": "7A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0948",
+  "name": "QLr.tw.ipbb_2A.1",
+  "chr": "2A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 7, row QLr.tw.ipbb_2A.1 (SNP IWB53298, position 107.7\u2013109.9 cM))",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0968",
+  "name": "QSr.tw.ipbb_2A.1",
+  "chr": "2A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 8, row QSr.tw.ipbb_2A.1 (SNP IWB54981, position 36.6 cM))",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0950",
+  "name": "QLr.tw.ipbb_2B.1",
+  "chr": "2B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 7, row QLr.tw.ipbb_2B.1 (SNP IWB63235, position 137.9\u2013138.1 cM))",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0954",
+  "name": "QLr.tw.ipbb_3B.1",
+  "chr": "3B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 7, row QLr.tw.ipbb_3B.1 (SNP IWB74764, position 12.3 cM))",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0980",
+  "name": "QSr.tw.ipbb_6A.2",
+  "chr": "6A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 8, row QSr.tw.ipbb_6A.2 (SNP IWA6406, position 86.3 cM))",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0960",
+  "name": "QLr.tw.ipbb_6B.2",
+  "chr": "6B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 7, row QLr.tw.ipbb_6B.2 (SNP IWB52925, position 154.6\u2013155.1 cM))",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0962",
+  "name": "QLr.tw.ipbb_7A.2",
+  "chr": "7A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 7, row QLr.tw.ipbb_7A.2 (SNP IWB55071, position 201 cM))",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0985",
+  "name": "QSr.tw.ipbb_7A.4",
+  "chr": "7A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 8, row QSr.tw.ipbb_7A.4 (SNP IWB9275, position 192.9\u2013193 cM))",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0964",
+  "name": "QLr.tw.ipbb_7B.2",
+  "chr": "7B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 7, row QLr.tw.ipbb_7B.2 (SNP IWB9330, position 193.3\u2013194.8 cM))",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0353",
+  "name": "Lr19 (AG15)",
+  "chr": "7A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (primers), Results 'Development of STS markers' and Fig. 1b)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0007",
+  "name": "QFhs.inra-3A",
+  "chr": "3A",
+  "arm": null,
+  "P": [
+   [
+    "Xbcd0372",
+    700.5913,
+    707.153,
+    "interpolated on the IntegratedMQTLmap 105.5 cM, 7 anchor(s) within 1 cM",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Tables 2 and 3 (closest marker))",
+   "Sheet2"
+  ],
+  "lo": 700.5913,
+  "hi": 707.153,
+  "status": "placed"
+ },
+ {
+  "id": "K0009",
+  "name": "QFhs.inra-5A.1",
+  "chr": "5A",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm443",
+    11.3138,
+    11.3138,
+    "Zhao et al. 2019 J Genet",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results text p.965; Tables 2 and 3)",
+   "Sheet2"
+  ],
+  "lo": 11.3138,
+  "hi": 11.3138,
+  "status": "placed"
+ },
+ {
+  "id": "K0011",
+  "name": "QFhs.inra-5A.3",
+  "chr": "5A",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm595",
+    680.0669,
+    680.0669,
+    "Zhao et al. 2019 J Genet",
+    "paper left"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results text p.965; Tables 2 and 3 (closest marker B1))",
+   "Sheet2"
+  ],
+  "lo": 680.0669,
+  "hi": 680.0669,
+  "status": "placed"
+ },
+ {
+  "id": "V0246",
+  "name": "QFhi.mgb-3AL",
+  "chr": "3A",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (closest marker IWB37509, LG 3A-3, 49.8 cM))",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0247",
+  "name": "QFhi.mgb-3BS",
+  "chr": "3B",
+  "arm": "S",
+  "P": [
+   [
+    "IWB64332",
+    50.5329,
+    50.5329,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (closest marker IWB64332, LG 3B-2, 68.4 cM))",
+   "Sheet2"
+  ],
+  "lo": 50.5329,
+  "hi": 50.5329,
+  "status": "placed"
+ },
+ {
+  "id": "V0250",
+  "name": "QFhi.mgb-7AL",
+  "chr": "7A",
+  "arm": "L",
+  "P": [
+   [
+    "IWB43304",
+    539.3256,
+    539.3256,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (closest marker IWB43304, LG 7A-3, 109.9 cM))",
+   "Sheet2"
+  ],
+  "lo": 539.3256,
+  "hi": 539.3256,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-028",
+  "name": "Yr/Pm (Th. scirpeum 4E, K16-730-3)",
+  "chr": "4D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results (Molecular markers; Breeding application), Figs 5-10; primer sequences o)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "Y6-033",
+  "name": "YrBK",
+  "chr": "1B",
+  "arm": "L",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 240.49,
+     "end": 296.65,
+     "unit": "Mb",
+     "assembly": "IWGSC RefSeq v2.1"
+    },
+    "Results 3.4 (Fig. 3, Table S6); assembly from Methods/Results (RefSeq v2.1 annotation)"
+   ]
+  ],
+  "src": [
+   "paper read (Results 3.4 (Fig. 3, Table S6); assembly from Methods/Results (RefSeq v2.1 annot)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V1549",
+  "name": "QTL_3B",
+  "chr": "3B",
+  "arm": "S",
+  "P": [
+   [
+    "wmc808",
+    33.7206,
+    33.7206,
+    "interpolated on the Maccaferri2014 45.7 cM, 2 anchor(s) within 1 cM",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Discussion/Materials (NIL development): 'markers gwm533 and wmc808 which flank F)"
+  ],
+  "lo": 33.7206,
+  "hi": 33.7206,
+  "status": "placed"
+ },
+ {
+  "id": "V1465",
+  "name": "QTL_1A",
+  "chr": "1A",
+  "arm": "L",
+  "P": [
+   [
+    "BARC017",
+    593.5379,
+    593.5379,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results (linkage with BARC017, Fig. 3); Fig. 4 legend (STS primers))"
+  ],
+  "lo": 593.5379,
+  "hi": 593.5379,
+  "status": "placed"
+ },
+ {
+  "id": "V1464",
+  "name": "QTL_3B",
+  "chr": "3B",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 3 and Results (STS marker SRSY.3B1 for the major 3BS QTL))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S132-001",
+  "name": "Fhb7 (high-density map; shortened translocations)",
+  "chr": "7D",
+  "arm": null,
+  "P": [
+   [
+    "Xcfa2240",
+    631.8829,
+    631.8829,
+    "owner-supplied sequences 26 Nov 2026: relaxed in-silico PCR of the primers supplied by the owner (248 bp, 1 mismatches)",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.2309-2310 and Fig. 4 (Fhb7 in a 1.7 cM interval XsdauK66-Xcfa2240); Xc)"
+  ],
+  "lo": 631.8829,
+  "hi": 631.8829,
+  "status": "placed"
+ },
+ {
+  "id": "V1351",
+  "name": "QFH.cau-4BL",
+  "chr": "4B",
+  "arm": "L",
+  "P": [
+   [
+    "barc199",
+    178.3739,
+    178.3739,
+    "Zhao et al. 2019 J Genet",
+    "paper left"
+   ],
+   [
+    "wmc710",
+    22.2598,
+    22.2598,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper right"
+   ],
+   [
+    "gwm368",
+    59.6054,
+    59.6054,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper linked"
+   ],
+   [
+    "gpw3017",
+    22.855,
+    27.3105,
+    "interpolated on the IntegratedMQTLmap 80.7 cM, 7 anchor(s) within 1 cM",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (marker region barc199-wmc710, 65-80 cM); Results text)"
+  ],
+  "lo": 178.3739,
+  "hi": 178.3739,
+  "status": "rejected (arm)"
+ },
+ {
+  "id": "V0462",
+  "name": "QTs.fcu-3BS",
+  "chr": "3B",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Introduction, lines citing Faris and Friesen [27] (55 cM interval))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S128-002",
+  "name": "Fhb7 (SRW wheat, Fhb1+Fhb7 pyramids)",
+  "chr": "7D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (primers); Methods (GST ORF from BAC B3227-3))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0782",
+  "name": "QYr.uaf-3A.1",
+  "chr": "3A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0784",
+  "name": "QYr.uaf-3A.3",
+  "chr": "3A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0788",
+  "name": "QYr.uaf-3D.1",
+  "chr": "3D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0792",
+  "name": "QYr.uaf-5A.2",
+  "chr": "5A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0795",
+  "name": "QYr.uaf-6B.2",
+  "chr": "6B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S96-002",
+  "name": "QFhb 2DL (Soru#1 x Naxos)",
+  "chr": "2D",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 4 (162.6-163.4 cM, BS00021881_51-GENEU3588_374); Table 5 (162.6-164.4 cM, )",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PD6-078",
+  "name": "Lr3 (Storlom)",
+  "chr": "6B",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Materials (SSR and STS markers) and Results (Identification of the resistance ge)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PD6-079",
+  "name": "LrCamayo",
+  "chr": "6B",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results, Fig. 1-2 (Atil C2000 x Camayo, 96 F3))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V1372",
+  "name": "Qwb.cim-7D",
+  "chr": "7D",
+  "arm": "L",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 619.9,
+     "end": 625.61,
+     "unit": "Mb",
+     "assembly": "not stated"
+    },
+    "Text p.15 and Table 4 (citing He et al. [92])"
+   ]
+  ],
+  "src": [
+   "paper read (Text p.15 and Table 4 (citing He et al. [92]))"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "K0304",
+  "name": "PmYm66",
+  "chr": "2A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Abstract; Results 2.2; Table 1 (primers); cM distances only in Fig. 3 (not in te)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PD6-100",
+  "name": "PmTm4",
+  "chr": "7D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Abstract only (ScienceDirect preview page; full text not in file))"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V1526",
+  "name": "QTL_2D",
+  "chr": "2D",
+  "arm": "L",
+  "P": [
+   [
+    "gwm539",
+    513.0986,
+    513.0986,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper peak"
+   ],
+   [
+    "cfd233",
+    561.1578,
+    561.1578,
+    "Zhao et al. 2019 J Genet",
+    "paper linked"
+   ],
+   [
+    "Ku_c19185_1569",
+    461.3013,
+    461.3013,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.8 and Table 2 (2-LOD support 55.9-67.4 cM, gpw8003-gwm539; peak 59.9 c)"
+  ],
+  "lo": 513.0986,
+  "hi": 513.0986,
+  "status": "placed"
+ },
+ {
+  "id": "V0607",
+  "name": "GENE-0293_154",
+  "chr": "1B",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 549.47,
+     "end": 549.47,
+     "unit": "Mb",
+     "assembly": "IWGSC (wheatgenome.org; Fig. 6 legend says 'IWGSC 2018', i.e. RefSeq v1.0)"
+    },
+    "Table 1, locus QFhb-1B.2"
+   ]
+  ],
+  "src": [
+   "paper read (Table 1, locus QFhb-1B.2)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V0609",
+  "name": "Excalibur_c22724_85",
+  "chr": "4A",
+  "arm": null,
+  "P": [
+   [
+    "BS00011469_51",
+    624.7167,
+    625.0767,
+    "interpolated on the Wen2017 250.0 cM, flanking anchors at 249.0 and 251.7 cM",
+    "paper linked"
+   ],
+   [
+    "Kukri_c1073_91",
+    622.2369,
+    622.2369,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ],
+   [
+    "Excalibur_c687_961",
+    622.2371,
+    622.2371,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ],
+   [
+    "Excalibur_c687_907",
+    622.2371,
+    622.2371,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ],
+   [
+    "Excalibur_c687_886",
+    622.2372,
+    622.2372,
+    "Sun et al. 2020 PBJ (90K)",
+    "paper linked"
+   ]
+  ],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 622.2,
+     "end": 622.2,
+     "unit": "Mb",
+     "assembly": "IWGSC (wheatgenome.org; Fig. 6 legend says 'IWGSC 2018', i.e. RefSeq v1.0)"
+    },
+    "Table 1, locus QFhb-4A; Fig. 6 legend (QFhb-4AL block 621.793-622.509 Mb)"
+   ]
+  ],
+  "src": [
+   "paper read (Table 1, locus QFhb-4A; Fig. 6 legend (QFhb-4AL block 621.793-622.509 Mb))"
+  ],
+  "lo": 622.2369,
+  "hi": 625.0767,
+  "status": "placed"
+ },
+ {
+  "id": "K0075",
+  "name": "Pm3h",
+  "chr": "1A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results p.1133 (text) and Fig. 1)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0076",
+  "name": "Pm3i",
+  "chr": "1A",
+  "arm": null,
+  "P": [
+   [
+    "Xbarc263",
+    11.8115,
+    11.8115,
+    "Zhao et al. 2019 J Genet",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results p.1133 (text) and Fig. 1)"
+  ],
+  "lo": 11.8115,
+  "hi": 11.8115,
+  "status": "placed"
+ },
+ {
+  "id": "K0077",
+  "name": "Pm3j",
+  "chr": "1A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results p.1133 (text) and Fig. 1)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-125",
+  "name": "QYr.HM-7AL",
+  "chr": "7A",
+  "arm": "L",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 527.116548,
+     "end": 533.566242,
+     "unit": "Mb",
+     "assembly": "IWGSC Ref Seq v1.0"
+    },
+    "Results 2.2 (QTL between KP7A-527.12 and KP7A-533.57, 527.12-533.57 Mb on 7AL); Table 1 marker positions"
+   ]
+  ],
+  "src": [
+   "paper read (Results 2.2 (QTL between KP7A-527.12 and KP7A-533.57, 527.12-533.57 Mb on 7AL); )",
+   "Sheet2"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "PE6-126",
+  "name": "QYr.HM-7DS",
+  "chr": "7D",
+  "arm": "S",
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 36.68147,
+     "end": 47.418828,
+     "unit": "Mb",
+     "assembly": "IWGSC Ref Seq v1.0"
+    },
+    "Results 2.2 (QTL between KP7D-36.68 and KP7D-E11, 36.68-47.42 Mb on 7DS); Table 1"
+   ]
+  ],
+  "src": [
+   "paper read (Results 2.2 (QTL between KP7D-36.68 and KP7D-E11, 36.68-47.42 Mb on 7DS); Table )"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "V1491",
+  "name": "QTL_1D",
+  "chr": "1D",
+  "arm": "L",
+  "P": [
+   [
+    "XBarc229",
+    58.2976,
+    58.2976,
+    "Zhao et al. 2019 J Genet",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results text p.580 (QTL on 1DLc linked with XBarc229))"
+  ],
+  "lo": 58.2976,
+  "hi": 58.2976,
+  "status": "rejected (arm)"
+ },
+ {
+  "id": "V1490",
+  "name": "QTL_2A",
+  "chr": "2A",
+  "arm": "S",
+  "P": [
+   [
+    "wPt8826",
+    489.9611,
+    489.9611,
+    "DArT consensus map 4.0 sequence alignment (this atlas)",
+    "paper peak"
+   ],
+   [
+    "Xgwm095",
+    158.8071,
+    158.8071,
+    "Zhao et al. 2019 J Genet",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Tables 4 and 5 (peak 32.4-33.3 cM))"
+  ],
+  "lo": 489.9611,
+  "hi": 489.9611,
+  "status": "rejected (arm)"
+ },
+ {
+  "id": "V1494",
+  "name": "QTL_2B",
+  "chr": "2B",
+  "arm": null,
+  "P": [
+   [
+    "Xwmc592",
+    363.7657,
+    363.7657,
+    "Zhao et al. 2019 J Genet",
+    "paper peak"
+   ],
+   [
+    "wPt8548",
+    159.4876,
+    159.4876,
+    "DArT tag BLAST (this atlas)",
+    "paper left"
+   ],
+   [
+    "wPt8916",
+    785.2508,
+    785.2508,
+    "DArT tag BLAST (this atlas)",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 4 (103.7 cM); text p.578 (flanking DArTs wPt8548-wPt8916, 18.9 cM))"
+  ],
+  "lo": 363.7657,
+  "hi": 363.7657,
+  "status": "placed"
+ },
+ {
+  "id": "V1492",
+  "name": "QTL_2D",
+  "chr": "2D",
+  "arm": "S",
+  "P": [
+   [
+    "wPt666223",
+    27.9815,
+    27.9815,
+    "DArT tag BLAST (this atlas)",
+    "paper peak"
+   ],
+   [
+    "Ppd-D1",
+    34.2316,
+    37.5375,
+    "interpolated on the Wen2017 86.2 cM, 7 anchor(s) within 1 cM",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Tables 4 and 5 (peak 32.4-34.4 cM))"
+  ],
+  "lo": 27.9815,
+  "hi": 37.5375,
+  "status": "placed"
+ },
+ {
+  "id": "V1493",
+  "name": "QTL_3B",
+  "chr": "3B",
+  "arm": "S",
+  "P": [
+   [
+    "Xgwm285",
+    273.0543,
+    273.0543,
+    "atlas marker dictionary",
+    "paper peak"
+   ],
+   [
+    "Xwmc625",
+    245.3587,
+    245.3587,
+    "Zhao et al. 2019 J Genet",
+    "paper right"
+   ],
+   [
+    "Xwmc615",
+    248.0148,
+    248.0148,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Tables 4 and 5 (53.9-60.9 cM); text p.578 (flanked by Xgwm285-Xwmc625, 11.4 cM))"
+  ],
+  "lo": 245.3587,
+  "hi": 273.0543,
+  "status": "placed"
+ },
+ {
+  "id": "V1495",
+  "name": "QTL_6A",
+  "chr": "6A",
+  "arm": "L",
+  "P": [
+   [
+    "XBarc146",
+    166.9905,
+    166.9905,
+    "Zhao et al. 2019 J Genet",
+    "paper peak"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 5 (86.5 cM))"
+  ],
+  "lo": 166.9905,
+  "hi": 166.9905,
+  "status": "rejected (arm)"
+ },
+ {
+  "id": "YP6-042",
+  "name": "MTA Yr AX-92621629",
+  "chr": "3B",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 1498.52,
+     "end": 1498.52,
+     "unit": "Mb",
+     "assembly": "IWGSC reference genome (version not stated; Ensembl Plants)"
+    },
+    "Table 1, row AX-92,621,629 (3B, BLINK/FarmCPU, E4, E7, 1498.52 Mb, G/A, FDR P 0.0015)"
+   ]
+  ],
+  "src": [
+   "paper read (Table 1, row AX-92,621,629 (3B, BLINK/FarmCPU, E4, E7, 1498.52 Mb, G/A, FDR P 0.)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "PE6-059",
+  "name": "Pm12",
+  "chr": "6B",
+  "arm": null,
+  "P": [
+   [
+    "Xpsr141",
+    544.4048,
+    550.72,
+    "interpolated on the IntegratedMQTLmap 80.1 cM, 3 anchor(s) within 1 cM",
+    "paper linked"
+   ],
+   [
+    "Xpsr8",
+    556.4874,
+    556.4954,
+    "interpolated on the IntegratedMQTLmap 82.8 cM, flanking anchors at 82.0 and 84.1 cM",
+    "paper linked"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Results 'Mapping of Pm12', Discussion and Fig. 2B)"
+  ],
+  "lo": 544.4048,
+  "hi": 556.4954,
+  "status": "placed"
+ },
+ {
+  "id": "K0136",
+  "name": "FHB QTL 3BS (Wangshuibai x Alondra)",
+  "chr": "3B",
+  "arm": "S",
+  "P": [
+   [
+    "Xgwm493",
+    13.9361,
+    13.9361,
+    "Zhao et al. 2019 J Genet",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 2; Results p.186-187; MAS section)"
+  ],
+  "lo": 13.9361,
+  "hi": 13.9361,
+  "status": "placed"
+ },
+ {
+  "id": "S99-008",
+  "name": "QFhb 5B.2 (Wangshuibai x Alondra's)",
+  "chr": "5B",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm443",
+    437.7263,
+    437.7263,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "paper left"
+   ],
+   [
+    "Xbarc32",
+    47.3282,
+    55.1808,
+    "interpolated on the IntegratedMQTLmap 85.3 cM, 8 anchor(s) within 1 cM",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (QTL peak 8-10 cM from Xgwm443))"
+  ],
+  "lo": 437.7263,
+  "hi": 437.7263,
+  "status": "placed"
+ },
+ {
+  "id": "V0255",
+  "name": "QFhs.nau-5AS",
+  "chr": "5A",
+  "arm": "S",
+  "P": [
+   [
+    "Xbarc186",
+    46.562,
+    46.562,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "paper right"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (interval Xgwm425-Xbarc186, 7.0 cM); Table 3 lists QFhs.nau-5AS (Xgwm425)"
+  ],
+  "lo": 46.562,
+  "hi": 46.562,
+  "status": "placed"
+ },
+ {
+  "id": "V0605",
+  "name": "QFhb.jaas-6D",
+  "chr": "6D",
+  "arm": null,
+  "P": [
+   [
+    "TA002853-0110-w",
+    2.4091,
+    2.4091,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Physical Interval (Mb): 1.8\u20137.3",
+    "Locus Name | Chr. | KASP Marker | SNP / Variant | Resistant "
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 2.4091,
+  "hi": 2.4091,
+  "status": "placed"
+ },
+ {
+  "id": "Y6-056",
+  "name": "QPm.yaas-1A",
+  "chr": "1A",
+  "arm": null,
+  "P": [
+   [
+    "AX111023814",
+    4.7257,
+    4.7257,
+    "Sun et al. 2020 PBJ (660K)",
+    "Sheet2"
+   ],
+   [
+    "AX109977373",
+    7.6506,
+    7.6506,
+    "Sun et al. 2020 PBJ (660K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Physical Interval (Mb, RefSeq v2.1): 5.77\u20138.99",
+    "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, "
+   ],
+   [
+    "sheet2",
+    "Physical Interval (Mb, RefSeq v2.1): 5.77\u20138.99",
+    "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, "
+   ],
+   [
+    "sheet2",
+    "Physical Interval (Mb, RefSeq v2.1): 5.77\u20138.99",
+    "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, "
+   ]
+  ],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 4.7257,
+  "hi": 7.6506,
+  "status": "placed"
+ },
+ {
+  "id": "Y6-057",
+  "name": "QPm.yaas-1B",
+  "chr": "1B",
+  "arm": null,
+  "P": [
+   [
+    "AX109376365",
+    666.8074,
+    666.8074,
+    "Sun et al. 2020 PBJ (660K)",
+    "Sheet2"
+   ],
+   [
+    "AX110085110",
+    668.6497,
+    668.6497,
+    "Sun et al. 2020 PBJ (55K)",
+    "Sheet2"
+   ],
+   [
+    "AX108839316",
+    670.3731,
+    670.3731,
+    "Sun et al. 2020 PBJ (660K)",
+    "Sheet2"
+   ],
+   [
+    "AX112289703",
+    673.1765,
+    673.1765,
+    "Sun et al. 2020 PBJ (55K)",
+    "Sheet2"
+   ],
+   [
+    "AX108745708",
+    668.083,
+    668.083,
+    "Sun et al. 2020 PBJ (660K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Physical Interval (Mb, RefSeq v2.1): 675.42\u2013677.23",
+    "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, "
+   ],
+   [
+    "sheet2",
+    "Physical Interval (Mb, RefSeq v2.1): 678.94\u2013681.74",
+    "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, "
+   ],
+   [
+    "sheet2",
+    "Physical Interval (Mb, RefSeq v2.1): 676.67\u2013678.94",
+    "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, "
+   ]
+  ],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 666.8074,
+  "hi": 673.1765,
+  "status": "placed"
+ },
+ {
+  "id": "Y6-058",
+  "name": "QPm.yaas-5D",
+  "chr": "5D",
+  "arm": null,
+  "P": [
+   [
+    "AX111300947",
+    311.3033,
+    311.3033,
+    "Sun et al. 2020 PBJ (660K)",
+    "Sheet2"
+   ],
+   [
+    "AX109725899",
+    357.5527,
+    357.5527,
+    "Sun et al. 2020 PBJ (660K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Physical Interval (Mb, RefSeq v2.1): 314.33\u2013360.52",
+    "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, "
+   ],
+   [
+    "sheet2",
+    "Physical Interval (Mb, RefSeq v2.1): 314.33\u2013360.52",
+    "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, "
+   ],
+   [
+    "sheet2",
+    "Physical Interval (Mb, RefSeq v2.1): 314.33\u2013360.52",
+    "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, "
+   ]
+  ],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 311.3033,
+  "hi": 311.3033,
+  "status": "placed"
+ },
+ {
+  "id": "V0469",
+  "name": "AX-94435238",
+  "chr": "5B",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "agent",
+    {
+     "start": 581000000,
+     "end": 581000000,
+     "unit": "bp",
+     "assembly": "IWGSC Chinese Spring RefSeq v1.0"
+    },
+    "Table 3 row 13 (position printed as 5.81E+08, rounded); Discussion"
+   ]
+  ],
+  "src": [
+   "paper read (Table 3 row 13 (position printed as 5.81E+08, rounded); Discussion)"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "S52-049",
+  "name": "QTs.zhl-7A",
+  "chr": "7A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (interval 124.0-130.0 cM) and Results)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S52-050",
+  "name": "QTs.zhl-7B",
+  "chr": "7B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (interval 18.0-26.0 cM) and Results)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "S52-051",
+  "name": "QTs.zhl-7D",
+  "chr": "7D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (interval 176.0-180.0 cM) and Results)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0263",
+  "name": "QFhs.whs-1B",
+  "chr": "1B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0259",
+  "name": "QFhs.whs-1D",
+  "chr": "1D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0260",
+  "name": "QFhs.whs-5B",
+  "chr": "5B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0261",
+  "name": "QFhs.whs-7A",
+  "chr": "7A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0262",
+  "name": "QFhs.whs-7B",
+  "chr": "7B",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm46",
+    158.082,
+    158.082,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 158.082,
+  "hi": 158.082,
+  "status": "placed"
+ },
+ {
+  "id": "V0266",
+  "name": "QFhs.whs-3B",
+  "chr": "3B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0267",
+  "name": "QFhs.whs-3D",
+  "chr": "3D",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm645",
+    502.0857,
+    506.4372,
+    "interpolated on the IntegratedMQTLmap 114.3 cM, 5 anchor(s) within 1 cM",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 502.0857,
+  "hi": 506.4372,
+  "status": "placed"
+ },
+ {
+  "id": "V0268",
+  "name": "QFhs.whs-5B",
+  "chr": "5B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0269",
+  "name": "QFhs.whs-7A",
+  "chr": "7A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0371",
+  "name": "QSb.bhu-6DL",
+  "chr": "6D",
+  "arm": "L",
+  "P": [
+   [
+    "Xbarc175",
+    411.8839,
+    411.8839,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "paper left"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "paper read (Table 4 and Results (interval Xbarc175-Xgwm732, 30.1 cM); Discussion: assigned t)",
+   "Sheet2"
+  ],
+  "lo": 411.8839,
+  "hi": 411.8839,
+  "status": "placed"
+ },
+ {
+  "id": "S19-048",
+  "name": "QSb.bhu-3B (Chirya 3)",
+  "chr": "3B",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm493",
+    13.9361,
+    13.9361,
+    "Zhao et al. 2019 J Genet",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 13.9361,
+  "hi": 13.9361,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-023",
+  "name": "Lr57",
+  "chr": "5D",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1 (EST markers diagnostic for the Ae. geniculata segment in T5DL.5DS-5MgS()"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-024",
+  "name": "Yr40",
+  "chr": "5D",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 1; Fig. 1)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0274",
+  "name": "QFdk.nau-5A.3",
+  "chr": "5A",
+  "arm": null,
+  "P": [
+   [
+    "Xcfa2163",
+    613.7668,
+    613.7668,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 613.7668,
+  "hi": 613.7668,
+  "status": "placed"
+ },
+ {
+  "id": "S52-057",
+  "name": "QTs-6A (Batavia/Ernie)",
+  "chr": "6A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-003",
+  "name": "Pm (Mexico Rye 1RS, T1DL.1RS)",
+  "chr": "1D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results 3.4, Table 2 (SCAR/SSR primers), Fig. 4-5; 40K SNP array Table 3)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-002",
+  "name": "Yr/Pm (Mexico Rye 1RS, T1DL.1RS)",
+  "chr": "1D",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Results 3.4, Table 2 (SCAR/SSR primers), Fig. 4-5; 40K SNP array Table 3)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "K0085",
+  "name": "FHB QTL 3BS (Wangshuibai x Nanda2419)",
+  "chr": "3B",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0689",
+  "name": "QSnb.nmbu-3BL.1",
+  "chr": "3B",
+  "arm": "L",
+  "P": [
+   [
+    "wsnp_JD_c5643_6802088",
+    617.6831,
+    617.6831,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 617.6831,
+  "hi": 617.6831,
+  "status": "placed"
+ },
+ {
+  "id": "K0436",
+  "name": "Sr51",
+  "chr": "3A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "paper read (Table 2 (primers, 3SSS-specific markers), Results, Discussion p.1544 (Sr51 desig)"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V1303",
+  "name": "Qdon.umc-4DS",
+  "chr": "4D",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V1298",
+  "name": "Qfhs.vt-6BL",
+  "chr": "6B",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0465",
+  "name": "QYrEDWL-1AL",
+  "chr": "1A",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0519",
+  "name": "QYrTtd-1BS",
+  "chr": "1B",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0521",
+  "name": "QYrTtd-2AS",
+  "chr": "2A",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0525",
+  "name": "QYrTtd-3BS.1",
+  "chr": "3B",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0529",
+  "name": "QYrTtd-7AL.1",
+  "chr": "7A",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0111",
+  "name": "QPm.caas-4B",
+  "chr": "4B",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "sheet2",
+    "Position (Mb): 498.9",
+    "QTL | Candidate Gene ID | Position (Mb) | Functional Annotat"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "OA0112",
+  "name": "QPm.caas-6B",
+  "chr": "6B",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "sheet2",
+    "Position (Mb): 88.3",
+    "QTL | Candidate Gene ID | Position (Mb) | Functional Annotat"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "OA0604",
+  "name": "QDS.sicau-6A.3",
+  "chr": "6A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "OA0615",
+  "name": "QYr.sicau-7D",
+  "chr": "7D",
+  "arm": null,
+  "P": [
+   [
+    "3937237",
+    10.4764,
+    10.4764,
+    "DArT tag BLAST (this atlas)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 10.4764,
+  "hi": 10.4764,
+  "status": "placed"
+ },
+ {
+  "id": "OA1000",
+  "name": "QSr_CxS.3A.2",
+  "chr": "3A",
+  "arm": null,
+  "P": [
+   [
+    "IWB66101",
+    117.8074,
+    117.8074,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "Sheet2"
+   ],
+   [
+    "IWB61873",
+    71.1494,
+    71.1494,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Svevo Left Pos. (bp): 66269458",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ],
+   [
+    "sheet2",
+    "Svevo Right Pos. (bp): 151028408",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 117.8074,
+  "hi": 117.8074,
+  "status": "placed"
+ },
+ {
+  "id": "OA1002",
+  "name": "QSr_CxN.6A.1",
+  "chr": "6A",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm459",
+    6.806,
+    6.806,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "Sheet2"
+   ],
+   [
+    "Xgwm1040",
+    30.8981,
+    31.1629,
+    "interpolated on the Maccaferri2014 35.4 cM, 3 anchor(s) within 1 cM",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Svevo Left Pos. (bp): 6193023",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ],
+   [
+    "sheet2",
+    "Svevo Right Pos. (bp): 27620384",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 6.806,
+  "hi": 31.1629,
+  "status": "placed"
+ },
+ {
+  "id": "OA1005",
+  "name": "QSr_CxN.6A.2",
+  "chr": "6A",
+  "arm": null,
+  "P": [
+   [
+    "Xgwm169",
+    595.3784,
+    595.3784,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Svevo Left Pos. (bp): 592,907,113*",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ],
+   [
+    "sheet2",
+    "Svevo Right Pos. (bp): 614545144",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 595.3784,
+  "hi": 595.3784,
+  "status": "placed"
+ },
+ {
+  "id": "OA1001",
+  "name": "QSr_NCCR.6A.1",
+  "chr": "6A",
+  "arm": null,
+  "P": [
+   [
+    "IWB48751",
+    9.3263,
+    9.3263,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Svevo Left Pos. (bp): 1202560",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ],
+   [
+    "sheet2",
+    "Svevo Right Pos. (bp): 7425521",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 9.3263,
+  "hi": 9.3263,
+  "status": "placed"
+ },
+ {
+  "id": "OA1003",
+  "name": "QSr_NCCR.6A.2",
+  "chr": "6A",
+  "arm": null,
+  "P": [
+   [
+    "IWB29924",
+    608.1176,
+    608.1176,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ],
+   [
+    "IWB71246",
+    596.5898,
+    596.5898,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Svevo Left Pos. (bp): 591646505",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ],
+   [
+    "sheet2",
+    "Svevo Right Pos. (bp): 602662186",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 596.5898,
+  "hi": 608.1176,
+  "status": "placed"
+ },
+ {
+  "id": "OA1004",
+  "name": "QSr_NCCR.6A.3",
+  "chr": "6A",
+  "arm": null,
+  "P": [
+   [
+    "IWB60184",
+    615.8217,
+    615.8217,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ],
+   [
+    "IWB44475",
+    615.8233,
+    615.8233,
+    "Sun et al. 2020 PBJ (90K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Svevo Left Pos. (bp): 613056324",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ],
+   [
+    "sheet2",
+    "Svevo Right Pos. (bp): 613257397",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 615.8217,
+  "hi": 615.8233,
+  "status": "placed"
+ },
+ {
+  "id": "OA1006",
+  "name": "QSr_LxM.6B.1",
+  "chr": "6B",
+  "arm": null,
+  "P": [
+   [
+    "IWB60699",
+    717.8633,
+    717.8633,
+    "consensus marker table of the Crop J 2021 FHB meta-QTL study (Table S3)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "Svevo Left Pos. (bp): 690927250",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ],
+   [
+    "sheet2",
+    "Svevo Right Pos. (bp): 695093664",
+    "QTL Name | Trait (Race) | Population | Peak Marker | LG | Po"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "lo": 717.8633,
+  "hi": 717.8633,
+  "status": "placed"
+ },
+ {
+  "id": "PD6-074",
+  "name": "QPm.vt-1BL",
+  "chr": "1B",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0631",
+  "name": "QStb.NS-1B",
+  "chr": "1B",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0633",
+  "name": "QStb.NS-7A",
+  "chr": "7A",
+  "arm": null,
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-105",
+  "name": "QPm.ipk-1A",
+  "chr": "1A",
+  "arm": "S",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-106",
+  "name": "QPm.ipk-7A",
+  "chr": "7A",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-279",
+  "name": "QYr.nwafu-4BL",
+  "chr": "4B",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "V0356",
+  "name": "QFhb.nwafu-7A",
+  "chr": "7A",
+  "arm": null,
+  "P": [],
+  "phys": [
+   [
+    "sheet2",
+    "Physical Span & Comparison to Prior Loci: Broad ~300 Mb (~40% of 7A) region overlapping prior 7A FHB QTLs (Goddard et al. 2021; Zhang et al. 2021b)",
+    "QTL | Chr | Peak LOD | Flanking / Linked AS-PCR Markers & Ma"
+   ]
+  ],
+  "src": [
+   "Sheet2"
+  ],
+  "status": "physical only"
+ },
+ {
+  "id": "S138-002",
+  "name": "QLr.hbau-1BL.2",
+  "chr": "1B",
+  "arm": "L",
+  "P": [
+   [
+    "Xgwm140",
+    684.8618,
+    684.8618,
+    "Zhao et al. 2019 J Genet (Table S1)",
+    "Sheet2"
+   ],
+   [
+    "Xgpw1077",
+    675.8675,
+    678.4656,
+    "interpolated on the IntegratedMQTLmap 175.5 cM, 12 anchor(s) within 1 cM",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 675.8675,
+  "hi": 684.8618,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-304",
+  "name": "QYrcx.nafu-3BS",
+  "chr": "3B",
+  "arm": "S",
+  "P": [
+   [
+    "Xgwm493",
+    13.9361,
+    13.9361,
+    "Zhao et al. 2019 J Genet",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 13.9361,
+  "hi": 13.9361,
+  "status": "placed"
+ },
+ {
+  "id": "PE6-305",
+  "name": "QYrcx.nafu-6AL",
+  "chr": "6A",
+  "arm": "L",
+  "P": [],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "status": "markers not placeable"
+ },
+ {
+  "id": "PE6-307",
+  "name": "QYrSM155.1",
+  "chr": "2B",
+  "arm": "L",
+  "P": [
+   [
+    "AX-109583610",
+    651.9605,
+    651.9605,
+    "Sun et al. 2020 PBJ (660K)",
+    "Sheet2"
+   ],
+   [
+    "AX-110907562",
+    654.5281,
+    654.5281,
+    "Sun et al. 2020 PBJ (55K)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [
+   [
+    "sheet2",
+    "GWAS / Map Physical (Mb): 653.75\u2013655.52 (651.96\u2013657.26 map; 652.0\u2013654.5 Table 2)",
+    "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physica"
+   ],
+   [
+    "sheet2",
+    "GWAS / Map Physical (Mb): 653.75\u2013655.52",
+    "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physica"
+   ],
+   [
+    "sheet2",
+    "GWAS / Map Physical (Mb): 653.75\u2013655.52",
+    "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physica"
+   ]
+  ],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 651.9605,
+  "hi": 654.5281,
+  "status": "placed"
+ },
+ {
+  "id": "K0695",
+  "name": "QFhs.cim-2D",
+  "chr": "2D",
+  "arm": null,
+  "P": [
+   [
+    "1103038",
+    516.9266,
+    516.9266,
+    "DArT consensus map 4.0 sequence alignment (this atlas)",
+    "Sheet2"
+   ],
+   [
+    "Xwmc41",
+    577.4407,
+    577.4407,
+    "Zhao et al. 2019 J Genet",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 516.9266,
+  "hi": 516.9266,
+  "status": "placed"
+ },
+ {
+  "id": "K0696",
+  "name": "QFhs.cim-7A",
+  "chr": "7A",
+  "arm": null,
+  "P": [
+   [
+    "1049178",
+    664.7804,
+    664.7804,
+    "DArT tag BLAST (this atlas)",
+    "Sheet2"
+   ],
+   [
+    "1091331",
+    681.261,
+    681.261,
+    "DArT tag BLAST (this atlas)",
+    "Sheet2"
+   ],
+   [
+    "1001275",
+    686.1178,
+    686.1178,
+    "DArT tag BLAST (this atlas)",
+    "Sheet2"
+   ],
+   [
+    "1090541",
+    677.8254,
+    677.8254,
+    "DArT tag BLAST (this atlas)",
+    "Sheet2"
+   ]
+  ],
+  "phys": [],
+  "src": [
+   "Sheet2",
+   "Sheet2",
+   "Sheet2"
+  ],
+  "lo": 664.7804,
+  "hi": 686.1178,
+  "status": "placed"
+ }
+]

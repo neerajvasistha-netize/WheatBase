@@ -1,0 +1,3663 @@
+{
+"V0077": [
+{
+"blk": 3,
+"how": "name",
+"markers": [
+"14 (8\u201322)",
+"Xglk301, Xglk317"
+],
+"phys": [],
+"row": "1BS | QSng.eth-1BS | 14 (8\u201322) | Xglk301, Xglk317 | 5.12 | 7.4 | 0.026 | \u2014 | \u2014 | \u2014 | \u2014 | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"V0082": [
+{
+"blk": 3,
+"how": "marker+chr",
+"markers": [
+"90 (84\u201392)",
+"Xpsr131, Xglk687"
+],
+"phys": [],
+"row": "2A | QSnl.eth-2A2 | 90 (84\u201392) | Xpsr131, Xglk687 | \u2014 | \u2014 | \u2014 | 3.8 | 1.8 | -0.016 | EC, EL | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"V0078": [
+{
+"blk": 3,
+"how": "name",
+"markers": [
+"82 (78\u201386)",
+"Xpsr961, Xglk687"
+],
+"phys": [],
+"row": "2B | QSng.eth-2B | 82 (78\u201386) | Xpsr961, Xglk687 | 5.13 | 3.8 | -0.031 | \u2014 | \u2014 | \u2014 | HD, FD, EL, SNL | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"PF6-004": [
+{
+"blk": 3,
+"how": "name",
+"markers": [
+"86 (82\u201394)",
+"Xglk407, Xpsr924"
+],
+"phys": [],
+"row": "2BS | QSnl.eth-2B1 | 86 (82\u201394) | Xglk407, Xpsr924 | \u2014 | \u2014 | \u2014 | 3.87 | 8.1 | -0.015 | HD, FD, EL, SNB | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"PF6-005": [
+{
+"blk": 3,
+"how": "name",
+"markers": [
+"164 (158\u2013168)",
+"Xpsr644b, Xpsr956a"
+],
+"phys": [],
+"row": "2BS | QSnl.eth-2B2 | 164 (158\u2013168) | Xpsr644b, Xpsr956a | \u2014 | \u2014 | \u2014 | 6.59 | 4.7 | -0.019 | \u2014 | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"PF6-006": [
+{
+"blk": 3,
+"how": "name",
+"markers": [
+"94 (82\u201396)",
+"Xglk118, Xglk577"
+],
+"phys": [],
+"row": "3A | QSng.eth-3A2 | 94 (82\u201396) | Xglk118, Xglk577 | 3.79 | 6.4 | 0.026 | \u2014 | \u2014 | \u2014 | HD, FD, CL, EL | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"V0076": [
+{
+"blk": 3,
+"how": "name",
+"markers": [
+"4 (0\u201312)",
+"Xglk348, Xpsr921"
+],
+"phys": [],
+"row": "4B | QSnl.eth-4B | 4 (0\u201312) | Xglk348, Xpsr921 | \u2014 | \u2014 | \u2014 | 14.3 | 17 | -0.032 | \u2014 | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"K0151": [
+{
+"blk": 3,
+"how": "marker+chr",
+"markers": [
+"4 (0\u201312)",
+"Xglk348, Xpsr921"
+],
+"phys": [],
+"row": "4B | QSnl.eth-4B | 4 (0\u201312) | Xglk348, Xpsr921 | \u2014 | \u2014 | \u2014 | 14.3 | 17 | -0.032 | \u2014 | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"PF6-007": [
+{
+"blk": 3,
+"how": "name",
+"markers": [
+"98 (90\u2013100)",
+"Xglk302, Xpsr1101a"
+],
+"phys": [],
+"row": "4DL | QSng.eth-4DL2 | 98 (90\u2013100) | Xglk302, Xpsr1101a | 4.11 | 1.3 | 0.024 | \u2014 | \u2014 | \u2014 | HD, FD | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"PF6-008": [
+{
+"blk": 3,
+"how": "name",
+"markers": [
+"22 (16\u201332)",
+"Xpsr128, Xglk614"
+],
+"phys": [],
+"row": "5B | QSng.eth-5B1 | 22 (16\u201332) | Xpsr128, Xglk614 | 9.72 | 6.3 | 0.044 | \u2014 | \u2014 | \u2014 | HD, FD, CL | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"V0079": [
+{
+"blk": 3,
+"how": "name",
+"markers": [
+"16 (12\u201320)",
+"Xglk165, pwir232a"
+],
+"phys": [],
+"row": "7A | QSng.eth-7AL | 16 (12\u201320) | Xglk165, pwir232a | 9.34 | 5.2 | -0.052 | \u2014 | \u2014 | \u2014 | HD, EC | Aguilar et al. (2005)",
+"hdr": "Chromosome | QTL detected | Support interval (cM) | Flanking markers | SNG LOD | SNG R2R^2R2 (%) | SNG Additive effects | SNL LOD | SNL R2R^2R2 (%) | SNL Additive effects | Overlapping QTLs found for other traits | Citation"
+}
+],
+"V0525": [
+{
+"blk": 5,
+"how": "name",
+"markers": [
+"BS00024643_51"
+],
+"phys": [
+"Position (bp): 779207329"
+],
+"row": "SNB | QSnb.sdsu-2A | BS00024643_51 | C/T | 2AL | 779207329 | -0.1953 | 3.91\u00d710\u221273.91 \\times 10^{-7}3.91\u00d710\u22127 | 0.0016 | 6.408 | AlTameemi et al. (2021)",
+"hdr": "Trait | QTL designation | SNP | Allele | Chromosome | Position (bp) | Effect | PPP-value | FDR Adj (PPP-value) | \u2212log\u206110(P)-\\log_{10}(P)\u2212log10\u200b(P) | Citation"
+}
+],
+"V0528": [
+{
+"blk": 5,
+"how": "name",
+"markers": [
+"BS00024643_51"
+],
+"phys": [
+"Position (bp): 779207329"
+],
+"row": "SNB | QSnb.sdsu-2A | BS00024643_51 | C/T | 2AL | 779207329 | -0.1953 | 3.91\u00d710\u221273.91 \\times 10^{-7}3.91\u00d710\u22127 | 0.0016 | 6.408 | AlTameemi et al. (2021)",
+"hdr": "Trait | QTL designation | SNP | Allele | Chromosome | Position (bp) | Effect | PPP-value | FDR Adj (PPP-value) | \u2212log\u206110(P)-\\log_{10}(P)\u2212log10\u200b(P) | Citation"
+}
+],
+"V0526": [
+{
+"blk": 5,
+"how": "name",
+"markers": [
+"Kukri_rep_c107387_161"
+],
+"phys": [
+"Position (bp): 742034488"
+],
+"row": "SNB | QSnb.sdsu-4A | Kukri_rep_c107387_161 | A/G | 4AL | 742034488 | -0.2928 | 6.59\u00d710\u221276.59 \\times 10^{-7}6.59\u00d710\u22127 | 0.0017 | 6.1811 | AlTameemi et al. (2021)",
+"hdr": "Trait | QTL designation | SNP | Allele | Chromosome | Position (bp) | Effect | PPP-value | FDR Adj (PPP-value) | \u2212log\u206110(P)-\\log_{10}(P)\u2212log10\u200b(P) | Citation"
+}
+],
+"V0527": [
+{
+"blk": 5,
+"how": "name",
+"markers": [
+"RAC875_c55270_272"
+],
+"phys": [
+"Position (bp): 30036111"
+],
+"row": "SNB | QSnb.sdsu-6B | RAC875_c55270_272 | A/G | 6BS | 30036111 | 0.1908 | 4.61\u00d710\u221274.61 \\times 10^{-7}4.61\u00d710\u22127 | 0.0016 | 6.3362 | AlTameemi et al. (2021)",
+"hdr": "Trait | QTL designation | SNP | Allele | Chromosome | Position (bp) | Effect | PPP-value | FDR Adj (PPP-value) | \u2212log\u206110(P)-\\log_{10}(P)\u2212log10\u200b(P) | Citation"
+}
+],
+"K0207": [
+{
+"blk": 13,
+"how": "name",
+"markers": [
+"Between Xcdo475b (77.4 cM) and Xswm5 (83.5 cM); 80.4 cM from 7DS telomere"
+],
+"phys": [],
+"row": "QStb.psr-7D-1 | 7D (7DS) | Between Xcdo475b (77.4 cM) and Xswm5 (83.5 cM); 80.4 cM from 7DS telomere | Isolate IPO92006 (Portuguese isolate; partial resistance in cv. Arina) | LOD 5.6; explains 11% of phenotypic variance in mean logit-scores",
+"hdr": "Gene / QTL | Chromosome (Arm) | Flanking / Closest Markers & Map Position | Isolate / Trait Details | LOD / Variance Explained (R2R^2R2) & Summary"
+}
+],
+"PE6-185": [
+{
+"blk": 17,
+"how": "name",
+"markers": [
+"Xwmc366.1\u2013Xwmc366.2"
+],
+"phys": [],
+"row": "Qpm.caas-3BS | 3B (3BS) | Xwmc366.1\u2013Xwmc366.2 | Huixianhong | Anyang 2010 (LOD 4.0), Beijing 2010 (LOD 3.4), Beijing 2011 (LOD 3.5), Mean MDS (LOD 3.3), Beijing mean AUDPC (LOD 3.3) | $R^2$: 0.1\u20131.6%; AE: 0.01 to 0.97 (MDS), 0.24 (AUDPC) | Consistent across all environments; likely new powdery milde",
+"hdr": "QTL Name | Chromosome (Arm) | Flanking Markers | Donor / Resistance Source | Environments Detected & LOD Range | Phenotypic Variance (R2R^2R2) & Additive Effect (AE) Range | Notes / Co-located Loci"
+}
+],
+"PE6-186": [
+{
+"blk": 17,
+"how": "name",
+"markers": [
+"Xgwm335\u2013Xbarc331"
+],
+"phys": [],
+"row": "Qpm.caas-5BL.1 | 5B (5BL) | Xgwm335\u2013Xbarc331 | Strampelli | Anyang 2010 (LOD 3.8), Beijing 2010 (LOD 4.2), Beijing 2011 (LOD 4.6), Mean MDS (LOD 4.9) | $R^2$: 5.5\u20136.9%; AE: 1.30 to 3.39 | Consistent across MDS environments; Qpm.caas-5BL.2 (<20 cM away) grouped under same symbol in table footnote; li",
+"hdr": "QTL Name | Chromosome (Arm) | Flanking Markers | Donor / Resistance Source | Environments Detected & LOD Range | Phenotypic Variance (R2R^2R2) & Additive Effect (AE) Range | Notes / Co-located Loci"
+}
+],
+"PE6-187": [
+{
+"blk": 16,
+"how": "name",
+"markers": [
+"XcsLV34\u2013Xgwm295"
+],
+"phys": [],
+"row": "QPm.caas-7DS | 7D (7DS) | XcsLV34\u2013Xgwm295 | Libellula | Anyang 2010 (LOD 6.4), Beijing 2010 (LOD 8.1), Beijing 2011 (LOD 4.5), Mean MDS (LOD 7.2), Beijing mean AUDPC (LOD 10.6) | $R^2$: 7.6\u201318.5%; AE: -2.35 to -4.28 (MDS), -22.22 (AUDPC) | Coincides with durable multi-pathogen slow-rusting / slow-mi",
+"hdr": "QTL Name | Chromosome (Arm) | Flanking / Linked Markers | Donor / Resistance Source | Environments Detected & LOD Range | Phenotypic Variance (R2R^2R2) & Additive Effect (AE) Range | Notes / Co-located Loci"
+},
+{
+"blk": 17,
+"how": "name",
+"markers": [
+"csLV34\u2013Xgwm295"
+],
+"phys": [],
+"row": "Qpm.caas-7DS | 7D (7DS) | csLV34\u2013Xgwm295 | Strampelli | Anyang 2010 (LOD 14.5), Beijing 2010 (LOD 14.9), Beijing 2011 (LOD 22.0), Mean MDS (LOD 16.6), Beijing mean AUDPC (LOD 6.8) | $R^2$: 12.6\u201334.5%; AE: 3.34 to 10.00 (MDS), 19.3 (AUDPC) | Major stable QTL across all environments; corresponds to du",
+"hdr": "QTL Name | Chromosome (Arm) | Flanking Markers | Donor / Resistance Source | Environments Detected & LOD Range | Phenotypic Variance (R2R^2R2) & Additive Effect (AE) Range | Notes / Co-located Loci"
+}
+],
+"OA0647": [
+{
+"blk": 65,
+"how": "name",
+"markers": [
+"BS00022393_51 (50.1 cM in V/S), Kukri_c46040_620 (0.0 cM in C/V); near wmc407, wmc667, gwm296a, wmc636b"
+],
+"phys": [],
+"row": "QLr.spa-2A.2 | 2A | Leaf rust (Sev, IR) | Vesper/Stettler (94 DH), Carberry/Vesper (188 DH) | 2/4 envs in V/S; 2/6 envs in C/V (CA) | Vesper | BS00022393_51 (50.1 cM in V/S), Kukri_c46040_620 (0.0 cM in C/V); near wmc407, wmc667, gwm296a, wmc636b | 2AS QTL: V/S Sev LOD 3.5, PVE 15.7%, Add 11.2 (IR P",
+"hdr": "Locus / QTL | Chr. | Trait(s) | Populations / Crosses Evaluated | Environments / Locations | Donor / Resistant Parent(s) | Key Markers & Fragment Sizes / Map Positions | Summary of Effects, Segregation & Validation"
+}
+],
+"OA0652": [
+{
+"blk": 65,
+"how": "name",
+"markers": [
+"Kukri_rep_c105822_804 (59.1 cM)"
+],
+"phys": [],
+"row": "QLr.spa-2D.2 | 2D | Leaf rust (Sev, IR) | Stettler/Red Fife (218 DH) | SC (2014\u20132015), MD (2015), LN (2014); all 4 envs | Stettler | Kukri_rep_c105822_804 (59.1 cM) | Major consistent 2DS QTL: Sev LOD 3.3\u201322.5, PVE 10.5\u201336.1%, Add 1.1\u201321.1; IR LOD 14.3\u201326.2, PVE up to 37.9%, Add 0.5\u20131.7; closer to L",
+"hdr": "Locus / QTL | Chr. | Trait(s) | Populations / Crosses Evaluated | Environments / Locations | Donor / Resistant Parent(s) | Key Markers & Fragment Sizes / Map Positions | Summary of Effects, Segregation & Validation"
+}
+],
+"OA0639": [
+{
+"blk": 65,
+"how": "name",
+"markers": [
+"Tdurum_contig12204_1131 (0.0 cM; ~75 cM from QLr.spa-4B.2, near gwm368)"
+],
+"phys": [],
+"row": "QLr.spa-4B.1 | 4B | Leaf rust (Sev, IR) | Carberry/AC Cadillac (775 DH) | 3/4 CA envs | Carberry | Tdurum_contig12204_1131 (0.0 cM; ~75 cM from QLr.spa-4B.2, near gwm368) | 4BS QTL: Sev LOD 1.0\u20133.3, PVE 1.0\u20131.9%, Add 1.4\u20132.5; IR LOD 1.8\u20135.3, PVE 1.7\u20133.0%, Add 0.2\u20130.3; Forno locus region",
+"hdr": "Locus / QTL | Chr. | Trait(s) | Populations / Crosses Evaluated | Environments / Locations | Donor / Resistant Parent(s) | Key Markers & Fragment Sizes / Map Positions | Summary of Effects, Segregation & Validation"
+}
+],
+"OA0651": [
+{
+"blk": 65,
+"how": "name",
+"markers": [
+"BobWhite_c36415_378 (118.6 cM in V/L), BS00010993_51 (111.1 cM in S/RF; Ex_c7101_596 ~10 cM away; near wmc398, barc24, wmc182a)"
+],
+"phys": [],
+"row": "QLr.spa-6B | 6B | Leaf rust (Sev) | Vesper/Lillian (283 DH), Stettler/Red Fife (218 DH) | 3/5 envs (SC2014, SC2015, LN2014) in V/L; 1/4 CA env (MD2015) in S/RF | Vesper, Stettler | BobWhite_c36415_378 (118.6 cM in V/L), BS00010993_51 (111.1 cM in S/RF; Ex_c7101_596 ~10 cM away; near wmc398, barc24, ",
+"hdr": "Locus / QTL | Chr. | Trait(s) | Populations / Crosses Evaluated | Environments / Locations | Donor / Resistant Parent(s) | Key Markers & Fragment Sizes / Map Positions | Summary of Effects, Segregation & Validation"
+}
+],
+"OA0648": [
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR S | Lethbridge 2013 | SNP12 | 7.5 | 11.7 | 26.9 | 56.4 | -14.7 | 23.9",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR S | Lethbridge 2014 | SNP12 | 7.5 | 10.4 | 16.2 | 41.5 | -12.6 | 15.7",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR S | Lethbridge 2015 | SNP12 | 7.5 | 10.3 | 28.8 | 54.7 | -13 | 15.7",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR S | Lincoln 2013 | SNP12 | 7.5 | 10.4 | 2.6 | 4.3 | -0.8 | 21.5",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR IR | Lincoln 2013 | SNP12 | 7.5 | 8.9 | 3.5 | 4.8 | -0.7 | 19.9",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR S | Lincoln 2014 | SNP12 | 7.5 | 22.8 | 1.7 | 3.9 | -1.1 | 31.3",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR IR | Lincoln 2014 | SNP12 | 7.5 | 17 | 2.3 | 4.2 | -0.9 | 24.5",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR S | Swift Current 2014 | SNP12 | 7.5 | 10.7 | 3.6 | 11.5 | -4 | 16.8",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR IR | Swift Current 2014 | SNP12 | 7.5 | 6.2 | 2 | 3.7 | -0.8 | 10.2",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR S | Swift Current 2015 | SNP12 | 7.5 | 3.6 | 4.2 | 10 | -2.9 | 6.8",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | YR S | Toluca 2015 | SNP12 | 7.5 | 20.7 | 57.7 | 78.1 | -10.2 | 28.9",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QYr.spa-7D | AUDPC | Toluca 2015 | SNP12 | 7.5 | 20.2 | 752.3 | 1044.1 | -145.9 | 28.2",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QPm.spa-7D | PM S | Lincoln 2013 | SNP12 | 7.5 | 6.5 | 5.2 | 6.1 | -0.5 | 14.1",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Vesper/Lillian"
+],
+"phys": [],
+"row": "Vesper/Lillian | Lillian | 7D | QPm.spa-7D | PM S | Lincoln 2014 | SNP12 | 7.5 | 2.9 | 4.1 | 4.9 | -0.4 | 4.7",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Carberry/Vesper"
+],
+"phys": [],
+"row": "Carberry/Vesper | Carberry | 7D | QYr.spa-7D | YR S | Lethbridge 2014 | SNP12 | 2 | 7.4 | 24.4 | 49.2 | -12.4 | 16.5",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Carberry/Vesper"
+],
+"phys": [],
+"row": "Carberry/Vesper | Carberry | 7D | QYr.spa-7D | YR S | Lethbridge 2015 | SNP12 | 2 | 12.4 | 26 | 58.3 | -16.1 | 27.1",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Carberry/Vesper"
+],
+"phys": [],
+"row": "Carberry/Vesper | Carberry | 7D | QYr.spa-7D | YR S | Lincoln 2014 | SNP12 | 2 | 10.5 | 2.2 | 3.5 | -0.7 | 22.7",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Carberry/Vesper"
+],
+"phys": [],
+"row": "Carberry/Vesper | Carberry | 7D | QYr.spa-7D | YR IR | Lincoln 2014 | SNP12 | 2 | 8.5 | 3.6 | 5 | -0.7 | 18.8",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Carberry/Vesper"
+],
+"phys": [],
+"row": "Carberry/Vesper | Carberry | 7D | QYr.spa-7D | YR S | Swift Current2014 | SNP12 | 2 | 5.1 | 5 | 10.4 | -2.7 | 11.7",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Carberry/Vesper"
+],
+"phys": [],
+"row": "Carberry/Vesper | Carberry | 7D | QYr.spa-7D | YR S | Swift Current2015 | SNP12 | 2 | 7.2 | 6.8 | 16.3 | -4.8 | 16.8",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Carberry/Vesper"
+],
+"phys": [],
+"row": "Carberry/Vesper | Carberry | 7D | QYr.spa-7D | YR IR | Swift Current2015 | SNP12 | 2 | 7.1 | 2.1 | 4.2 | -1 | 16.6",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Carberry/Vesper"
+],
+"phys": [],
+"row": "Carberry/Vesper | Carberry | 7D | QYr.spa-7D | YR S | Toluca 2015 | SNP12 | 2 | 9.3 | 70.6 | 84.9 | -7.2 | 21.4",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 58,
+"how": "marker+chr",
+"markers": [
+"Carberry/Vesper"
+],
+"phys": [],
+"row": "Carberry/Vesper | Carberry | 7D | QYr.spa-7D | AUDPC | Toluca 2015 | SNP12 | 2 | 12.4 | 901.4 | 1175.3 | -136.9 | 27.4",
+"hdr": "Supplementary Table S2 Closest marker and associated LOD values, means associated with parental molecular variant, additive effect and level of phenotypic variance explained generated by multiple QTL mapping using MapQTL with SNP markers in the five doubled haploid populations evaluated for stripe r"
+},
+{
+"blk": 60,
+"how": "marker+chr",
+"markers": [
+"SNP12 (7.5 cM in V/L; 2.0 cM in C/V)"
+],
+"phys": [],
+"row": "QYr.spa-7D | 7D | YR (SEV, IR, AUDPC), PM (SEV), LTN | V/L, C/V (YR, PM, LTN); C/Cd (LTN) | 14 / 14 YR envs; CA, NZ, MX (LN14) | L, C (YR, PM, LTN); Cd (LTN) | SNP12 (7.5 cM in V/L; 2.0 cM in C/V) | YR LOD 3.4\u201322.8; Add -145.9 to -0.7; PVE 6.8\u201331.3% (6.8\u201331.3% SEV PVE in V/L; 11.7\u201327.1% in C/V); co-",
+"hdr": "Locus / QTL | Chr. | Trait(s) | Populations / Crosses Evaluated | Environments / Locations | Donor / Resistant Parent(s) | Key Markers & Fragment Sizes / Map Positions | Summary of Effects, Segregation & Validation"
+},
+{
+"blk": 62,
+"how": "marker+chr",
+"markers": [
+"SNP12 (7.5 cM in V/L; 2.0 cM in C/V)"
+],
+"phys": [],
+"row": "QYr.spa-7D | 7D | YR (SEV, IR, AUDPC), PM (SEV), LTN | V/L, C/V (YR, PM, LTN); C/Cd (LTN) | 14 / 14 YR envs; CA, NZ, MX (LN14) | L, C (YR, PM, LTN); Cd (LTN) | SNP12 (7.5 cM in V/L; 2.0 cM in C/V) | YR LOD 3.4\u201322.8; Add -145.9 to -0.7; PVE 6.8\u201331.3% (6.8\u201331.3% SEV PVE in V/L; 11.7\u201327.1% in C/V); co-",
+"hdr": "Locus / QTL | Chr. | Trait(s) | Populations / Crosses Evaluated | Environments / Locations | Donor / Resistant Parent(s) | Key Markers & Fragment Sizes / Map Positions | Summary of Effects, Segregation & Validation"
+},
+{
+"blk": 65,
+"how": "name",
+"markers": [
+"SNP12 (2.0 cM in C/V; 7.5 cM in V/L)"
+],
+"phys": [],
+"row": "QLr.spa-7D | 7D | Leaf rust (Sev, IR) | Carberry/Vesper (188 DH), Vesper/Lillian (283 DH) | 4/6 CA envs in C/V; 4/5 CA envs (excl. LN2014) in V/L; fixed in C/Cd | Carberry, Lillian | SNP12 (2.0 cM in C/V; 7.5 cM in V/L) | Major consistent 7DS QTL: C/V Sev LOD 3.3\u20139.9, PVE 7.9\u201322.4%, Add -4.0 to -0.3",
+"hdr": "Locus / QTL | Chr. | Trait(s) | Populations / Crosses Evaluated | Environments / Locations | Donor / Resistant Parent(s) | Key Markers & Fragment Sizes / Map Positions | Summary of Effects, Segregation & Validation"
+},
+{
+"blk": 65,
+"how": "marker+chr",
+"markers": [
+"SNP12 (7.5 cM in V/L; 2.0 cM in C/V)"
+],
+"phys": [],
+"row": "QYr.spa-7D | 7D | YR (SEV, IR, AUDPC), PM (SEV), LTN | V/L, C/V (YR, PM, LTN); C/Cd (LTN) | 14 / 14 YR envs; CA, NZ, MX (LN14) | L, C (YR, PM, LTN); Cd (LTN) | SNP12 (7.5 cM in V/L; 2.0 cM in C/V) | YR LOD 3.4\u201322.8; Add -145.9 to -0.7; PVE 6.8\u201331.3% (6.8\u201331.3% SEV PVE in V/L; 11.7\u201327.1% in C/V); co-",
+"hdr": "Locus / QTL | Chr. | Trait(s) | Populations / Crosses Evaluated | Environments / Locations | Donor / Resistant Parent(s) | Key Markers & Fragment Sizes / Map Positions | Summary of Effects, Segregation & Validation"
+},
+{
+"blk": 78,
+"how": "name",
+"markers": [
+"BobWhite_c40479_283"
+],
+"phys": [
+"Start Position (bp, v2.1): 59988343"
+],
+"row": "QLr.spa-7D | 7DS | Severity | MD19 | BobWhite_c40479_283 | 0 | 59988343 | 5.7 | 11 | BW961",
+"hdr": "QTL | Chr. | Trait | Environment / Isolate | Peak Marker | Position (cM) | Start Position (bp, v2.1) | LOD | PVE (%) | Donor Parent"
+},
+{
+"blk": 78,
+"how": "name",
+"markers": [
+"BobWhite_c40479_283"
+],
+"phys": [
+"Start Position (bp, v2.1): \u2014"
+],
+"row": "QLr.spa-7D | 7DS | Infection response | MD19 | BobWhite_c40479_283 | 0 | \u2014 | 5.4 | 10.3 | BW961",
+"hdr": "QTL | Chr. | Trait | Environment / Isolate | Peak Marker | Position (cM) | Start Position (bp, v2.1) | LOD | PVE (%) | Donor Parent"
+},
+{
+"blk": 78,
+"how": "name",
+"markers": [
+"BobWhite_c40479_283"
+],
+"phys": [
+"Start Position (bp, v2.1): \u2014"
+],
+"row": "QLr.spa-7D | 7DS | Severity | MD20 | BobWhite_c40479_283 | 0 | \u2014 | 6.9 | 13.1 | BW961",
+"hdr": "QTL | Chr. | Trait | Environment / Isolate | Peak Marker | Position (cM) | Start Position (bp, v2.1) | LOD | PVE (%) | Donor Parent"
+},
+{
+"blk": 78,
+"how": "name",
+"markers": [
+"BobWhite_c40479_283"
+],
+"phys": [
+"Start Position (bp, v2.1): \u2014"
+],
+"row": "QLr.spa-7D | 7DS | Severity | MD21 | BobWhite_c40479_283 | 0 | \u2014 | 8.9 | 16.5 | BW961",
+"hdr": "QTL | Chr. | Trait | Environment / Isolate | Peak Marker | Position (cM) | Start Position (bp, v2.1) | LOD | PVE (%) | Donor Parent"
+},
+{
+"blk": 78,
+"how": "name",
+"markers": [
+"BobWhite_c40479_283"
+],
+"phys": [
+"Start Position (bp, v2.1): \u2014"
+],
+"row": "QLr.spa-7D | 7DS | Infection response | MD21 | BobWhite_c40479_283 | 0 | \u2014 | 6.7 | 12.6 | BW961",
+"hdr": "QTL | Chr. | Trait | Environment / Isolate | Peak Marker | Position (cM) | Start Position (bp, v2.1) | LOD | PVE (%) | Donor Parent"
+}
+],
+"OA0881": [
+{
+"blk": 65,
+"how": "name",
+"markers": [
+"Excalibur_c39493_251 (7.4 cM in C/Cd), BobWhite_c12144_216 (0.0 cM in C/V); near wmc661, wmc764, wmc382b, wmc489a, barc35"
+],
+"phys": [],
+"row": "QLr.spa-2B.1 | 2B | Leaf rust (Sev, IR) | Carberry/AC Cadillac (775 DH), Carberry/Vesper (188 DH) | 2/4 envs in C/Cd; 4/6 CA envs in C/V | Carberry | Excalibur_c39493_251 (7.4 cM in C/Cd), BobWhite_c12144_216 (0.0 cM in C/V); near wmc661, wmc764, wmc382b, wmc489a, barc35 | 2BS QTL: C/Cd Sev LOD 3.4\u2013",
+"hdr": "Locus / QTL | Chr. | Trait(s) | Populations / Crosses Evaluated | Environments / Locations | Donor / Resistant Parent(s) | Key Markers & Fragment Sizes / Map Positions | Summary of Effects, Segregation & Validation"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB60877"
+],
+"phys": [
+"IWGSCv2 Start (bp): 20240360"
+],
+"row": "QLr-Spa-2B.1 | 2B | LRS | El Batan 2017 | IWB60877 | 39 (8.1) | 20240360 | 3.1 | 14.9 | Blackbird | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB60877"
+],
+"phys": [
+"IWGSCv2 Start (bp): 20240360"
+],
+"row": "QLr-Spa-2B.1 | 2B | AUDPC | El Batan 2017 | IWB60877 | 39 (8.1) | 20240360 | 3.1 | 15.1 | Blackbird | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB6584"
+],
+"phys": [
+"IWGSCv2 Start (bp): 19440934"
+],
+"row": "QLr-Spa-2B.1 | 2B | LRS | El Batan 2018 | IWB6584 | 38 (5.7) | 19440934 | 2.3 | 11.6 | Blackbird | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB60877"
+],
+"phys": [
+"IWGSCv2 Start (bp): 20240360"
+],
+"row": "QLr-Spa-2B.1 | 2B | LRS | El Batan 2019 | IWB60877 | 39 (8.1) | 20240360 | 5.5 | 25.2 | Blackbird | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB60877"
+],
+"phys": [
+"IWGSCv2 Start (bp): 20240360"
+],
+"row": "QLr-Spa-2B.1 | 2B | AUDPC | El Batan 2019 | IWB60877 | 39 (8.1) | 20240360 | 5.5 | 25.3 | Blackbird | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB60877"
+],
+"phys": [
+"IWGSCv2 Start (bp): 20240360"
+],
+"row": "QLr-Spa-2B.1 | 2B | LRS | El Batan 2017\u20132019 | IWB60877 | 39 (8.1) | 20240360 | 4.8 | 22.4 | Blackbird | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+}
+],
+"PE6-183": [
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB48711"
+],
+"phys": [
+"IWGSCv2 Start (bp): 654024450"
+],
+"row": "QLr-Spa-1B.1 | 1B | AUDPC | Obregon 2022 | IWB48711 | 210 (205.7) | 654024450 | 4.1 | 15.7 | Strongfield | Strongfield \u00d7 RL6089",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB48711"
+],
+"phys": [
+"IWGSCv2 Start (bp): 654024450"
+],
+"row": "QLr-Spa-1B.1 | 1B | LRS | Obregon 2022 | IWB48711 | 210 (205.7) | 654024450 | 4.6 | 17.2 | Strongfield | Strongfield \u00d7 RL6089",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB36253"
+],
+"phys": [
+"IWGSCv2 Start (bp): 687028425"
+],
+"row": "QLr-Spa-1B.1 | 1B | IT | Morden 2016 | IWB36253 | 240 (169) | 687028425 | 4.8 | 29.3 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB36253"
+],
+"phys": [
+"IWGSCv2 Start (bp): 687028425"
+],
+"row": "QLr-Spa-1B.1 | 1B | LRS | El Batan 2019 | IWB36253 | 240 (169) | 687028425 | 2.9 | 14.1 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB36253"
+],
+"phys": [
+"IWGSCv2 Start (bp): 687028425"
+],
+"row": "QLr-Spa-1B.1 | 1B | AUDPC | El Batan 2019 | IWB36253 | 240 (169) | 687028425 | 2.5 | 12.5 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB36253"
+],
+"phys": [
+"IWGSCv2 Start (bp): 687028425"
+],
+"row": "QLr-Spa-1B.1 | 1B | LRS | El Batan 2017\u20132019 | IWB36253 | 240 (169) | 687028425 | 2.9 | 14.1 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB36253"
+],
+"phys": [
+"IWGSCv2 Start (bp): 687028425"
+],
+"row": "QLr-Spa-1B.1 | 1B | LRS | Morden 2016 | IWB36253 | 240 (169) | 687028425 | 4 | 25.1 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB36253"
+],
+"phys": [
+"IWGSCv2 Start (bp): 687028425"
+],
+"row": "QLr-Spa-1B.1 | 1B | LRS | Morden 2017 | IWB36253 | 240 (169) | 687028425 | 2.7 | 13.5 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+}
+],
+"PE6-184": [
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB2844"
+],
+"phys": [
+"IWGSCv2 Start (bp): 688991717"
+],
+"row": "QLr-Spa-3A | 3A | LRS | Morden 2021 | IWB2844 | 167 (296.1) | 688991717 | 5.3 | 19.9 | Strongfield | Strongfield \u00d7 RL6089",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB2844"
+],
+"phys": [
+"IWGSCv2 Start (bp): 688991717"
+],
+"row": "QLr-Spa-3A | 3A | LRS | Morden 2022 | IWB2844 | 167 (296.1) | 688991717 | 5.5 | 23.7 | Strongfield | Strongfield \u00d7 RL6089",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB12566"
+],
+"phys": [
+"IWGSCv2 Start (bp): 691130229"
+],
+"row": "QLr-Spa-3A | 3A | IT | Carman 2017 | IWB12566 | 167 (168.2) | 691130229 | 6.3 | 28.5 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB41338"
+],
+"phys": [
+"IWGSCv2 Start (bp): 689855169"
+],
+"row": "QLr-Spa-3A | 3A | IT | Morden 2016 | IWB41338 | 167 (165.9) | 689855169 | 3.1 | 19.9 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB12566"
+],
+"phys": [
+"IWGSCv2 Start (bp): 691130229"
+],
+"row": "QLr-Spa-3A | 3A | IT | Morden 2017 | IWB12566 | 167 (168.2) | 691130229 | 5.3 | 24.9 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB12566"
+],
+"phys": [
+"IWGSCv2 Start (bp): 691130229"
+],
+"row": "QLr-Spa-3A | 3A | LRS | Carman 2017 | IWB12566 | 167 (168.2) | 691130229 | 7.1 | 31.6 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB41338"
+],
+"phys": [
+"IWGSCv2 Start (bp): 689855169"
+],
+"row": "QLr-Spa-3A | 3A | LRS | Morden 2016 | IWB41338 | 167 (165.9) | 689855169 | 4.2 | 26.2 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+},
+{
+"blk": 81,
+"how": "name",
+"markers": [
+"IWB12566"
+],
+"phys": [
+"IWGSCv2 Start (bp): 691130229"
+],
+"row": "QLr-Spa-3A | 3A | LRS | Morden 2017 | IWB12566 | 167 (168.2) | 691130229 | 5.5 | 25.3 | Strongfield | Strongfield \u00d7 Blackbird",
+"hdr": "QTL ID | Chr. | Trait | Environment | Peak Marker | Consensus (Pop.) Pos. (cM) | IWGSCv2 Start (bp) | LOD | PVE (%) | Donor Parent | Population"
+}
+],
+"K0189": [
+{
+"blk": 88,
+"how": "name",
+"markers": [
+"gwm877a",
+"112.5"
+],
+"phys": [],
+"row": "QPm.inra-2B | 2B | gwm877a | Em00 | 112.5 | 16.8 | 36.6 | -0.187 | RE9001",
+"hdr": "QTL Name | Chr. | Closest Marker | Environment | QTL Peak (cM) | LOD | R2R^2R2 (%) | Additive Effect* | Resistance Source"
+},
+{
+"blk": 88,
+"how": "name",
+"markers": [
+"gwm47",
+"123.1"
+],
+"phys": [],
+"row": "QPm.inra-2B | 2B | gwm47 | Re00 | 123.1 | 4.43 | 10.3 | -0.104 | RE9001",
+"hdr": "QTL Name | Chr. | Closest Marker | Environment | QTL Peak (cM) | LOD | R2R^2R2 (%) | Additive Effect* | Resistance Source"
+},
+{
+"blk": 88,
+"how": "name",
+"markers": [
+"rtp114R",
+"105.7"
+],
+"phys": [],
+"row": "QPm.inra-2B | 2B | rtp114R | Re01 | 105.7 | 5.05 | 13.3 | -0.097 | RE9001",
+"hdr": "QTL Name | Chr. | Closest Marker | Environment | QTL Peak (cM) | LOD | R2R^2R2 (%) | Additive Effect* | Resistance Source"
+},
+{
+"blk": 88,
+"how": "name",
+"markers": [
+"cfd267b",
+"111.2"
+],
+"phys": [],
+"row": "QPm.inra-2B | 2B | cfd267b | Em01 | 111.2 | 8.74 | 17.8 | -0.551 | RE9001",
+"hdr": "QTL Name | Chr. | Closest Marker | Environment | QTL Peak (cM) | LOD | R2R^2R2 (%) | Additive Effect* | Resistance Source"
+}
+],
+"PD6-155": [
+{
+"blk": 438,
+"how": "name",
+"markers": [
+"Xwpt671596 (8.3 cM), Xwpt3870 (8.4 cM), Xwpt734107 (7.6 cM)"
+],
+"phys": [],
+"row": "QYrus.vt-1AS | 1AS | 'USG 3555' | Xwpt671596 (8.3 cM), Xwpt3870 (8.4 cM), Xwpt734107 (7.6 cM) | IT: 12.6% (2010, LOD 2.9), 12.9% (2011, LOD 3.0); Sev: 17.0% (2010, LOD 4.0) | IT in 2010 and 2011; severity in 2010",
+"hdr": "QTL | Chr | Donor | Peak Marker & Map Pos. | Phenotypic Variance Explained & LOD | Trait & Year Consistency"
+}
+],
+"PD6-156": [
+{
+"blk": 438,
+"how": "name",
+"markers": [
+"Xwpt743269 (0.9 cM)"
+],
+"phys": [],
+"row": "QYrus.vt-7D | 7D | 'USG 3555' | Xwpt743269 (0.9 cM) | IT: 17.4% (2010, LOD 3.6) | IT in 2010 only",
+"hdr": "QTL | Chr | Donor | Peak Marker & Map Pos. | Phenotypic Variance Explained & LOD | Trait & Year Consistency"
+}
+],
+"S52-005": [
+{
+"blk": 448,
+"how": "name",
+"markers": [
+"Xbarc138\u2013Xgwm260 / Xfcp505 (57.6\u201359.7 cM); peak marker Xbarc128.2"
+],
+"phys": [],
+"row": "QTs.fcu-5BL.1 | 5BL (proximal) | Xbarc138\u2013Xgwm260 / Xfcp505 (57.6\u201359.7 cM); peak marker Xbarc128.2 | Races 1\u20133 & 5: 0.22 (Pti2, LOD 7.43), 0.22 (86-124, LOD 8.44), 0.26 (OH99, LOD 9.02), 0.14 (DW5, LOD 4.88) | Novel; no prior association with tan spot resistance or HST insensitivity",
+"hdr": "QTL | Chr. Arm | Peak / Marker Interval & Position | Race Specificity & CIM R2R^2R2 (LOD) | Novelty & Toxin Relationship"
+}
+],
+"Y6-009": [
+{
+"blk": 476,
+"how": "name",
+"markers": [],
+"phys": [
+"Chr. & Physical Pos. / Map: 1AS (10,130,961\u201316,855,697 bp; 138 cM)"
+],
+"row": "QYr.orst-1AS | 1AS (10,130,961\u201316,855,697 bp; 138 cM) | Madsen (Field / APR) | CIM LOD*: 11.2 (BF 2014), 28.4 (BF 2015), 11.4 (BF 2017), 14.9 (BF 2018), 17.5 & 15.0 (BF 2020), 14.6 (HY 2020); BLUP CIM LOD* = 16.91, MIM LOD* = 23.26 | Major QTL (19.45% CIM and 26.19% MIM in BLUPs; additive \u221210.16 CIM",
+"hdr": "QTL / Locus | Chr. & Physical Pos. / Map | Donor & Stage | LOD (LOD* / BLUP) | Explained Variance, Effects & Key Findings"
+}
+],
+"PE6-116": [
+{
+"blk": 538,
+"how": "name",
+"markers": [],
+"phys": [
+"Flanking Markers & RefSeq v1.0 Interval: AX-109842268\u2013AX-109829293 (502.7\u2013520.9 Mb) and AX-109829293\u2013AX-110959446 (520.9\u2013521.9 Mb)"
+],
+"row": "QYr.YBZR-6AL | All 6 environments + Average (LOD 2.9\u20134.0; avg 4.0) | AX-109842268\u2013AX-109829293 (502.7\u2013520.9 Mb) and AX-109829293\u2013AX-110959446 (520.9\u2013521.9 Mb) | 10.6\u201314.7% PVE (avg 14.7%); Add \u22128.3 to \u221214.6 | 14.1% vs. 37.1%; likely novel APR locus (distinct from 6AL alien Yr genes, centromeric yrLM",
+"hdr": "QTL | Environments & LOD | Flanking Markers & RefSeq v1.0 Interval | PVE (%) & Additive Effect | Mean FDS (+QTL vs. \u2212QTL) & Interpretation"
+}
+],
+"PE6-175": [
+{
+"blk": 629,
+"how": "name",
+"markers": [
+"A36630_B31859_1B",
+"4.5",
+"0\u20139"
+],
+"phys": [],
+"row": "QYrJD.wsu-1B | 1B | PSTv-52 (greenhouse IT) | A36630_B31859_1B | 4.5 | 0\u20139 | 15.9 | 0.254 | \u22121.3",
+"hdr": "QTL | Chr | Trait / Environment | Closest Peak Marker | Peak Pos. (cM) | Interval (cM) | LOD | PVE (R2) | Effect"
+},
+{
+"blk": 629,
+"how": "name",
+"markers": [
+"A19938_B17097_1B",
+"3",
+"0\u20135.6"
+],
+"phys": [],
+"row": "QYrJD.wsu-1B | 1B | PST-127 (greenhouse IT) | A19938_B17097_1B | 3 | 0\u20135.6 | 17.5 | 0.529 | \u22122.3",
+"hdr": "QTL | Chr | Trait / Environment | Closest Peak Marker | Peak Pos. (cM) | Interval (cM) | LOD | PVE (R2) | Effect"
+},
+{
+"blk": 629,
+"how": "name",
+"markers": [
+"PSP_3000",
+"0",
+"0\u20134.9"
+],
+"phys": [],
+"row": "QYrJD.wsu-1B | 1B | MV14-IT | PSP_3000 | 0 | 0\u20134.9 | 14.2 | 0.262 | \u22121.2",
+"hdr": "QTL | Chr | Trait / Environment | Closest Peak Marker | Peak Pos. (cM) | Interval (cM) | LOD | PVE (R2) | Effect"
+},
+{
+"blk": 629,
+"how": "name",
+"markers": [
+"WMC 798",
+"2",
+"0\u20133.0"
+],
+"phys": [],
+"row": "QYrJD.wsu-1B | 1B | Pu14-IT | WMC 798 | 2 | 0\u20133.0 | 51.6 | 0.582 | \u22121.6",
+"hdr": "QTL | Chr | Trait / Environment | Closest Peak Marker | Peak Pos. (cM) | Interval (cM) | LOD | PVE (R2) | Effect"
+},
+{
+"blk": 629,
+"how": "name",
+"markers": [
+"WMC 798",
+"2",
+"0\u20134.9"
+],
+"phys": [],
+"row": "QYrJD.wsu-1B | 1B | Pu15-IT | WMC 798 | 2 | 0\u20134.9 | 9.4 | 0.372 | \u22121.1",
+"hdr": "QTL | Chr | Trait / Environment | Closest Peak Marker | Peak Pos. (cM) | Interval (cM) | LOD | PVE (R2) | Effect"
+},
+{
+"blk": 629,
+"how": "name",
+"markers": [
+"WMC 798",
+"2",
+"0\u20135.6"
+],
+"phys": [],
+"row": "QYrJD.wsu-1B | 1B | Pu16-IT | WMC 798 | 2 | 0\u20135.6 | 22.1 | 0.428 | \u22121.1",
+"hdr": "QTL | Chr | Trait / Environment | Closest Peak Marker | Peak Pos. (cM) | Interval (cM) | LOD | PVE (R2) | Effect"
+},
+{
+"blk": 629,
+"how": "name",
+"markers": [
+"WMC 798",
+"2",
+"0\u20133"
+],
+"phys": [],
+"row": "QYrJD.wsu-1B | 1B | Pu14-SE | WMC 798 | 2 | 0\u20133 | 57.4 | 0.691 | \u221223.3",
+"hdr": "QTL | Chr | Trait / Environment | Closest Peak Marker | Peak Pos. (cM) | Interval (cM) | LOD | PVE (R2) | Effect"
+},
+{
+"blk": 629,
+"how": "name",
+"markers": [
+"WMC 798",
+"2",
+"0\u20134.9"
+],
+"phys": [],
+"row": "QYrJD.wsu-1B | 1B | Pu15-SE | WMC 798 | 2 | 0\u20134.9 | 48.4 | 0.637 | \u221223.0",
+"hdr": "QTL | Chr | Trait / Environment | Closest Peak Marker | Peak Pos. (cM) | Interval (cM) | LOD | PVE (R2) | Effect"
+},
+{
+"blk": 629,
+"how": "name",
+"markers": [
+"A36630_B31859_1B",
+"4.5",
+"1.4\u20136.6"
+],
+"phys": [],
+"row": "QYrJD.wsu-1B | 1B | Pu16-SE | A36630_B31859_1B | 4.5 | 1.4\u20136.6 | 18.4 | 0.338 | \u221214.2",
+"hdr": "QTL | Chr | Trait / Environment | Closest Peak Marker | Peak Pos. (cM) | Interval (cM) | LOD | PVE (R2) | Effect"
+}
+],
+"V3561": [
+{
+"blk": 633,
+"how": "name",
+"markers": [
+"Xiwa2153\u2013Xiwa3198 (8.1 cM)",
+"Xiwa2617"
+],
+"phys": [],
+"row": "Qfhb.sdsu-3A | 7 DAI | Xiwa2153\u2013Xiwa3198 (8.1 cM) | Xiwa2617 | 3.8 | 0.065 | \u2014",
+"hdr": "Trait Locus | Evaluation | Support Interval | Peak Marker | \u2212log10\u200b(P) | PVE (R2) | Putative Resistance Donor(s)"
+}
+],
+"V3565": [
+{
+"blk": 633,
+"how": "name",
+"markers": [
+"Xiwa7394\u2013Xiwa1900 (17.6 cM)",
+"Xiwa3161"
+],
+"phys": [],
+"row": "Qfhb.sdsu-4B | Selfed-progeny | Xiwa7394\u2013Xiwa1900 (17.6 cM) | Xiwa3161 | 3.4 | 0.066 | Wesley-Fhb1-BC56***",
+"hdr": "Trait Locus | Evaluation | Support Interval | Peak Marker | \u2212log10\u200b(P) | PVE (R2) | Putative Resistance Donor(s)"
+}
+],
+"V3570": [
+{
+"blk": 633,
+"how": "name",
+"markers": [
+"Xiwa2338\u2013Xiwa984 (4.9 cM)",
+"Xiwa6625"
+],
+"phys": [],
+"row": "Qfhb.sdsu-6D | Selfed-progeny | Xiwa2338\u2013Xiwa984 (4.9 cM) | Xiwa6625 | 4.2 | 0.121 | Wesley-Fhb1-BC56***; Overland*",
+"hdr": "Trait Locus | Evaluation | Support Interval | Peak Marker | \u2212log10\u200b(P) | PVE (R2) | Putative Resistance Donor(s)"
+}
+],
+"S52-027": [
+{
+"blk": 653,
+"how": "name",
+"markers": [
+"Xgdm33\u2013Xgdm125",
+"10",
+"Xgdm33, Xgdm125, Xgdm19, Xbarc81, Xfcp279, Xfcp8"
+],
+"phys": [],
+"row": "QTs.fcu-1BS | Xgdm33\u2013Xgdm125 | 10 | 4.0\u201319.0 | 0.27 / 0.14 / 0.29 / 0.13 | 8.05 / 5.47 / 8.61 / 5.94 | BR34 | Xgdm33, Xgdm125, Xgdm19, Xbarc81, Xfcp279, Xfcp8",
+"hdr": "QTL | Marker Interval | Peak Pos. (cM) | 95% CI (cM) | R2 (R1 / R2 / R3 / R5) | LOD (R1 / R2 / R3 / R5) | Resistance Donor | Markers on Chr. in Fig. 2"
+}
+],
+"S52-029": [
+{
+"blk": 653,
+"how": "name",
+"markers": [
+"Xfcp311\u2013Xfcp114",
+"55",
+"Same chromosome 3B map as above (Xfcp311\u2013Xfcp114 bracket the QTL)"
+],
+"phys": [],
+"row": "QTs.fcu-3BS | Xfcp311\u2013Xfcp114 | 55 | 48.0\u201372.0 | NS / NS / 0.12 / NS | NS / NS / 4.60 / NS | BR34 | Same chromosome 3B map as above (Xfcp311\u2013Xfcp114 bracket the QTL)",
+"hdr": "QTL | Marker Interval | Peak Pos. (cM) | 95% CI (cM) | R2 (R1 / R2 / R3 / R5) | LOD (R1 / R2 / R3 / R5) | Resistance Donor | Markers on Chr. in Fig. 2"
+}
+],
+"PE6-122": [
+{
+"blk": 672,
+"how": "name",
+"markers": [
+"3534345, 1235264, 3935748",
+"1114702\u20133534345, 5332507\u20134538282, 3532920\u20133534345, 3950372\u20133934704, 1155336\u20131124782"
+],
+"phys": [],
+"row": "QLr.arc-3D | 3DL | MsJz_17, MsJz_18, BLUE_AR (AR), Tygerhoek_17, Tygerhoek_14, BLUE_SA (SA), BLUE_ALL (SA+AR) | 3534345, 1235264, 3935748 | 64.5\u201381.5 | 1114702\u20133534345, 5332507\u20134538282, 3532920\u20133534345, 3950372\u20133934704, 1155336\u20131124782 | 2.68\u20135.69 | 5\u20137 | \u22129.73 to \u221215.69 | Popo",
+"hdr": "QTL / Locus | Chr / Arm | Environment(s) / BLUE(s) | Peak Marker | Pos. (cM) | Marker Interval (\u00b11 LOD) | LOD | R2 (%) | Add. Effect | Donor"
+}
+],
+"S122-004": [
+{
+"blk": 719,
+"how": "marker+chr",
+"markers": [
+"Xcdo447"
+],
+"phys": [],
+"row": "Xcdo447 | 2AS | Opata 85 | 0.117 (11.7%) | 0.0004 | Dropped (non-significant) | Putative minor QTL on 2AS; peak LOD 3.29 on 2A map; dropped from final model",
+"hdr": "Infiltrations of size-filtered culture filtrates from race 5 isolates DW5 and DW7 segregated in a nuclear 1:1 ratio (63 insensitive : 41 sensitive) and co-segregated identically, mapping Tsc2 to the distal tip of 2BS at 1.9 cM from marker Xfbb274."
+}
+],
+"OA0726": [
+{
+"blk": 760,
+"how": "name",
+"markers": [
+"D_contig23076_255"
+],
+"phys": [],
+"row": "5A | QLr.ipbb-5A.1 | D_contig23076_255 | 53.5 | 3.09E-04, -2.01, 0.09 | \u2014",
+"hdr": "Chr. | QTL | Peak SNP Marker | Pos. (cM) | 2018 (PPP, Eff., R2R^2R2) | 2019 (PPP, Eff., R2R^2R2)"
+},
+{
+"blk": 761,
+"how": "marker+chr",
+"markers": [
+"D_contig23076_255"
+],
+"phys": [],
+"row": "SR | 5A | QSr.ipbb-5A.1 | D_contig23076_255 | 53.5 | \u2014 | 1.73E-04, -2.77, 0.08",
+"hdr": "Trait | Chr. | QTL | Peak SNP Marker | Pos. (cM) | 2018 (PPP, Eff., R2R^2R2) | 2019 (PPP, Eff., R2R^2R2)"
+}
+],
+"OA0744": [
+{
+"blk": 760,
+"how": "marker+chr",
+"markers": [
+"D_contig23076_255"
+],
+"phys": [],
+"row": "5A | QLr.ipbb-5A.1 | D_contig23076_255 | 53.5 | 3.09E-04, -2.01, 0.09 | \u2014",
+"hdr": "Chr. | QTL | Peak SNP Marker | Pos. (cM) | 2018 (PPP, Eff., R2R^2R2) | 2019 (PPP, Eff., R2R^2R2)"
+},
+{
+"blk": 761,
+"how": "name",
+"markers": [
+"D_contig23076_255"
+],
+"phys": [],
+"row": "SR | 5A | QSr.ipbb-5A.1 | D_contig23076_255 | 53.5 | \u2014 | 1.73E-04, -2.77, 0.08",
+"hdr": "Trait | Chr. | QTL | Peak SNP Marker | Pos. (cM) | 2018 (PPP, Eff., R2R^2R2) | 2019 (PPP, Eff., R2R^2R2)"
+}
+],
+"OA0729": [
+{
+"blk": 760,
+"how": "name",
+"markers": [
+"wsnp_Ex_rep_c68175_66950387"
+],
+"phys": [],
+"row": "6A | QLr.ipbb-6A.1 | wsnp_Ex_rep_c68175_66950387 | 31.9 | 3.64E-07, 2.75, 0.13 | 9.32E-07, 2.79, 0.13",
+"hdr": "Chr. | QTL | Peak SNP Marker | Pos. (cM) | 2018 (PPP, Eff., R2R^2R2) | 2019 (PPP, Eff., R2R^2R2)"
+},
+{
+"blk": 761,
+"how": "marker+chr",
+"markers": [
+"wsnp_Ex_rep_c68175_66950387"
+],
+"phys": [],
+"row": "YR | 6A | QYr.ipbb-6A.1 | wsnp_Ex_rep_c68175_66950387 | 31.9 | 3.78E-04, -1.40, 0.06 | \u2014",
+"hdr": "Trait | Chr. | QTL | Peak SNP Marker | Pos. (cM) | 2018 (PPP, Eff., R2R^2R2) | 2019 (PPP, Eff., R2R^2R2)"
+}
+],
+"OA0755": [
+{
+"blk": 760,
+"how": "marker+chr",
+"markers": [
+"wsnp_Ex_rep_c68175_66950387"
+],
+"phys": [],
+"row": "6A | QLr.ipbb-6A.1 | wsnp_Ex_rep_c68175_66950387 | 31.9 | 3.64E-07, 2.75, 0.13 | 9.32E-07, 2.79, 0.13",
+"hdr": "Chr. | QTL | Peak SNP Marker | Pos. (cM) | 2018 (PPP, Eff., R2R^2R2) | 2019 (PPP, Eff., R2R^2R2)"
+},
+{
+"blk": 761,
+"how": "name",
+"markers": [
+"wsnp_Ex_rep_c68175_66950387"
+],
+"phys": [],
+"row": "YR | 6A | QYr.ipbb-6A.1 | wsnp_Ex_rep_c68175_66950387 | 31.9 | 3.78E-04, -1.40, 0.06 | \u2014",
+"hdr": "Trait | Chr. | QTL | Peak SNP Marker | Pos. (cM) | 2018 (PPP, Eff., R2R^2R2) | 2019 (PPP, Eff., R2R^2R2)"
+}
+],
+"OA0749": [
+{
+"blk": 761,
+"how": "name",
+"markers": [
+"BobWhite_c4684_245"
+],
+"phys": [],
+"row": "SR | 7A | QSr.ipbb-7A.1 | BobWhite_c4684_245 | 130.3 | 1.83E-04, 4.71, 0.07 | \u2014",
+"hdr": "Trait | Chr. | QTL | Peak SNP Marker | Pos. (cM) | 2018 (PPP, Eff., R2R^2R2) | 2019 (PPP, Eff., R2R^2R2)"
+}
+],
+"OA0948": [
+{
+"blk": 765,
+"how": "name",
+"markers": [
+"IWB53298"
+],
+"phys": [],
+"row": "QLr.tw.ipbb_2A.1 | 2A | IWB53298 | 107.7\u2013109.9 | $1.7\\times10^{-4}$ | 7.6 | G | 1.2 | GH (TGTGT)",
+"hdr": "QTL | Chr. | Peak SNP | Pos. (cM) | ppp-Value | R2R^2R2 (%) | Allele | Effect | Environment"
+}
+],
+"OA0968": [
+{
+"blk": 766,
+"how": "name",
+"markers": [
+"IWB54981"
+],
+"phys": [],
+"row": "QSr.tw.ipbb_2A.1 | 2A | IWB54981 | 36.6 | $9.9\\times10^{-4}$ | 6.2 | T | 0.7 | APR_KAES_mean",
+"hdr": "QTL | Chr. | Peak SNP | Pos. (cM) | ppp-Value | R2R^2R2 (%) | Allele | Effect | Environment"
+}
+],
+"OA0950": [
+{
+"blk": 765,
+"how": "name",
+"markers": [
+"IWB63235"
+],
+"phys": [],
+"row": "QLr.tw.ipbb_2B.1 | 2B | IWB63235 | 137.9\u2013138.1 | $6.1\\times10^{-4}$ | 6.2 | A | 1 | GH (TQTGT)",
+"hdr": "QTL | Chr. | Peak SNP | Pos. (cM) | ppp-Value | R2R^2R2 (%) | Allele | Effect | Environment"
+}
+],
+"OA0954": [
+{
+"blk": 765,
+"how": "name",
+"markers": [
+"IWB74764"
+],
+"phys": [],
+"row": "QLr.tw.ipbb_3B.1 | 3B | IWB74764 | 12.3 | $7.6\\times10^{-4}$ | 6.4 | A | 0.5 | APR_KAES17",
+"hdr": "QTL | Chr. | Peak SNP | Pos. (cM) | ppp-Value | R2R^2R2 (%) | Allele | Effect | Environment"
+}
+],
+"OA0980": [
+{
+"blk": 766,
+"how": "name",
+"markers": [
+"IWA6406"
+],
+"phys": [],
+"row": "QSr.tw.ipbb_6A.2 | 6A | IWA6406 | 86.3 | $1.4\\times10^{-4}$ | 7.8 | G | 1.6 | GH (THMTF)",
+"hdr": "QTL | Chr. | Peak SNP | Pos. (cM) | ppp-Value | R2R^2R2 (%) | Allele | Effect | Environment"
+}
+],
+"OA0960": [
+{
+"blk": 765,
+"how": "name",
+"markers": [
+"IWB52925"
+],
+"phys": [],
+"row": "QLr.tw.ipbb_6B.2 | 6B | IWB52925 | 154.6\u2013155.1 | $4.0\\times10^{-4}$ | 7.1 | A | 0.5 | APR_KAES17, APR_KAES_mean",
+"hdr": "QTL | Chr. | Peak SNP | Pos. (cM) | ppp-Value | R2R^2R2 (%) | Allele | Effect | Environment"
+}
+],
+"OA0962": [
+{
+"blk": 765,
+"how": "name",
+"markers": [
+"IWB55071"
+],
+"phys": [],
+"row": "QLr.tw.ipbb_7A.2 | 7A | IWB55071 | 201 | $4.9\\times10^{-4}$ | 6.4 | A | 1 | GH (TQTGT)",
+"hdr": "QTL | Chr. | Peak SNP | Pos. (cM) | ppp-Value | R2R^2R2 (%) | Allele | Effect | Environment"
+}
+],
+"OA0985": [
+{
+"blk": 766,
+"how": "name",
+"markers": [
+"IWB9275"
+],
+"phys": [],
+"row": "QSr.tw.ipbb_7A.4 | 7A | IWB9275 | 192.9\u2013193 | $3.9\\times10^{-4}$ | 6.5 | A | 1 | GH (QHHSF)",
+"hdr": "QTL | Chr. | Peak SNP | Pos. (cM) | ppp-Value | R2R^2R2 (%) | Allele | Effect | Environment"
+}
+],
+"OA0964": [
+{
+"blk": 765,
+"how": "name",
+"markers": [
+"IWB9330"
+],
+"phys": [],
+"row": "QLr.tw.ipbb_7B.2 | 7B | IWB9330 | 193.3\u2013194.8 | $1.1\\times10^{-4}$ | 8.1 | C | 1 | GH (TGTGT), APR_KAES17",
+"hdr": "QTL | Chr. | Peak SNP | Pos. (cM) | ppp-Value | R2R^2R2 (%) | Allele | Effect | Environment"
+}
+],
+"K0007": [
+{
+"blk": 773,
+"how": "name",
+"markers": [
+"Xbcd0372"
+],
+"phys": [],
+"row": "QFhs.inra-3a | 3A | Xbcd0372 | 350: 2.6, 6.3%, +0.230 | 350: 2.4, 5.4%, +0.183; 450: 4.4, 8.1%, +0.379 | \u2014 | 350: 2.3, 4%, +0.125; 450: 6.2, 3.7%, +0.264",
+"hdr": "QTL | Chr. | Closest Marker(s) | 1998 (LOD, R2R^2R2, Add.) | 1999 (LOD, R2R^2R2, Add.) | 2000 (LOD, R2R^2R2, Add.) | 3-Yr Mean (LOD, R2R^2R2, Add.)"
+}
+],
+"K0009": [
+{
+"blk": 773,
+"how": "name",
+"markers": [
+"Xgwm443 (350\u00b0C.d), Xpsr0170a (450\u00b0C.d)"
+],
+"phys": [],
+"row": "QFhs.inra-5a1 | 5A | Xgwm443 (350\u00b0C.d), Xpsr0170a (450\u00b0C.d) | 350: 2.5, 3.6%, -0.176; 450: 3.1, 5.4%, -0.359 | 450: 2.3, 4.2%, -0.207 | 450: 3.8, 5%, -0.244 | 350: 4.3, 6.2%, -0.158",
+"hdr": "QTL | Chr. | Closest Marker(s) | 1998 (LOD, R2R^2R2, Add.) | 1999 (LOD, R2R^2R2, Add.) | 2000 (LOD, R2R^2R2, Add.) | 3-Yr Mean (LOD, R2R^2R2, Add.)"
+}
+],
+"K0011": [
+{
+"blk": 773,
+"how": "name",
+"markers": [
+"B1 (Xgwm595\u2013B1)"
+],
+"phys": [],
+"row": "QFhs.inra-5a3 | 5A | B1 (Xgwm595\u2013B1) | 350: 2.7, 3.6%, -0.179; 450: 2.5, 4%, -0.317 | 350: 5.1, 8.5%, -0.230; 450: 8.7, 5.8%, -0.396 | 350: 7.6, 12.3%, -0.209; 450: 3.5, 5%, -0.237 | 350: 7.12, 5.8%, -0.171; 450: 8.5, 6.3%, -0.314",
+"hdr": "QTL | Chr. | Closest Marker(s) | 1998 (LOD, R2R^2R2, Add.) | 1999 (LOD, R2R^2R2, Add.) | 2000 (LOD, R2R^2R2, Add.) | 3-Yr Mean (LOD, R2R^2R2, Add.)"
+}
+],
+"V0246": [
+{
+"blk": 790,
+"how": "name",
+"markers": [
+"IWB37509"
+],
+"phys": [],
+"row": "QFhi.mgb-3AL | Incidence | 3A-3 | IWB37509 | 49.8 | \u2014 | 9.7, 3.5, 11% | 9.4, 3.3, 9%",
+"hdr": "QTL | Trait | Linkage Group | Closest Marker | Pos. (cM) | BO12 (Add, LOD, R2R^2R2) | BO13 (Add, LOD, R2R^2R2) | BA13 (Add, LOD, R2R^2R2)"
+}
+],
+"V0247": [
+{
+"blk": 790,
+"how": "name",
+"markers": [
+"IWB64332"
+],
+"phys": [],
+"row": "QFhi.mgb-3BS | Incidence | 3B-2 | IWB64332 | 68.4 | \u2014 | 14.0, 3.1, 9% | \u2014",
+"hdr": "QTL | Trait | Linkage Group | Closest Marker | Pos. (cM) | BO12 (Add, LOD, R2R^2R2) | BO13 (Add, LOD, R2R^2R2) | BA13 (Add, LOD, R2R^2R2)"
+}
+],
+"V0250": [
+{
+"blk": 790,
+"how": "name",
+"markers": [
+"IWB43304"
+],
+"phys": [],
+"row": "QFhi.mgb-7AL | Incidence | 7A-3 | IWB43304 | 109.9 | -7.5, 3.2, 9% | -8.6, 3.8, 8% | \u2014",
+"hdr": "QTL | Trait | Linkage Group | Closest Marker | Pos. (cM) | BO12 (Add, LOD, R2R^2R2) | BO13 (Add, LOD, R2R^2R2) | BA13 (Add, LOD, R2R^2R2)"
+}
+],
+"OA0782": [
+{
+"blk": 869,
+"how": "name",
+"markers": [
+"IWA288"
+],
+"phys": [],
+"row": "QYr.uaf-3A.1 | IWA288 | 3A | 49.1 | 0.32 | 3.59, 3.32",
+"hdr": "QTL | SNP Id. | Chr. | Pos. (cM) | MAF | Reported \u2212log10\u200b(p) Values in Table 3"
+}
+],
+"OA0784": [
+{
+"blk": 869,
+"how": "name",
+"markers": [
+"IWB68593"
+],
+"phys": [],
+"row": "QYr.uaf-3A.3 | IWB68593 | 3A | 195.1 | 0.36 | 3.41",
+"hdr": "QTL | SNP Id. | Chr. | Pos. (cM) | MAF | Reported \u2212log10\u200b(p) Values in Table 3"
+}
+],
+"OA0788": [
+{
+"blk": 869,
+"how": "name",
+"markers": [
+"IWA4725"
+],
+"phys": [],
+"row": "QYr.uaf-3D.1 | IWA4725 | 3D | 4.56 | 0.29 | 3.48",
+"hdr": "QTL | SNP Id. | Chr. | Pos. (cM) | MAF | Reported \u2212log10\u200b(p) Values in Table 3"
+}
+],
+"OA0792": [
+{
+"blk": 869,
+"how": "name",
+"markers": [
+"IWA589"
+],
+"phys": [],
+"row": "QYr.uaf-5A.2 | IWA589 | 5A | 123.21 | 0.25 | 3.12, 4.87, 8.34, 7.07",
+"hdr": "QTL | SNP Id. | Chr. | Pos. (cM) | MAF | Reported \u2212log10\u200b(p) Values in Table 3"
+}
+],
+"OA0795": [
+{
+"blk": 869,
+"how": "name",
+"markers": [
+"IWB26626"
+],
+"phys": [],
+"row": "QYr.uaf-6B.2 | IWB26626 | 6B | 113.67 | 0.39 | 3.05",
+"hdr": "QTL | SNP Id. | Chr. | Pos. (cM) | MAF | Reported \u2212log10\u200b(p) Values in Table 3"
+}
+],
+"S96-002": [
+{
+"blk": 884,
+"how": "marker+chr",
+"markers": [
+"BS00021881_51",
+"GENE-03588_374"
+],
+"phys": [],
+"row": "2DL | 162.6\u2013163.4 | BS00021881_51 | GENE-03588_374 | 8.6 | 7.1 | 4.4 | \u2014 | 9.4 | 7.5 | 6.1 | 5.4 | 5.3 | 3.2 | N | \u2014",
+"hdr": "QTL | Position | Left Marker | Right Marker | Spray: FHB Index 2011 | Spray: FHB Index 2012 | Spray: FHB Index Mean | Spray: FDK 2012 | Spray: DON 2011 | Spray: DON 2012 | Spray: DON Mean | Spawn: FHB Severity 2011 | Spawn: FHB Severity 2012 | Spawn: FHB Severity Mean | R Source | Associated Traits"
+}
+],
+"PE6-125": [
+{
+"blk": 993,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QYr.HM-7AL | + | - | 4.67 | 38.34 | 4.99 | 40.6",
+"hdr": "Gene / QTL Combination | QYr.HM-7AL | Yr18 (QYr.HM-7DS) | F2\u200b IT (2021) | F2\u200b DS (2021) | F2:3\u200b IT (2022) | F2:3\u200b DS (2022)"
+}
+],
+"V0605": [
+{
+"blk": 1072,
+"how": "name",
+"markers": [
+"TA002853-0110-w",
+"T/C"
+],
+"phys": [
+"Physical Interval (Mb): 1.8\u20137.3"
+],
+"row": "QFhb.jaas-6D | 6D | TA002853-0110-w | T/C | T / C | 1.8\u20137.3 | Linkage + Association (L+A) | Validated (second-highest LOD)",
+"hdr": "Locus Name | Chr. | KASP Marker | SNP / Variant | Resistant / Susceptible Allele | Physical Interval (Mb) | Mapping Method | Validation Status (611 Lines, LOD > 1.3)"
+}
+],
+"Y6-056": [
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"0",
+"AX111023814\u2013AX109977373"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 5.77\u20138.99"
+],
+"row": "QPm.yaas-1A | 2020GH | 0 | 5.77\u20138.99 | AX111023814\u2013AX109977373 | 13.9 | 20.15 | 0.9",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+},
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"0",
+"AX111023814\u2013AX109977373"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 5.77\u20138.99"
+],
+"row": "QPm.yaas-1A | 2020FD | 0 | 5.77\u20138.99 | AX111023814\u2013AX109977373 | 12.74 | 21.52 | 0.95",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+},
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"0",
+"AX111023814\u2013AX109977373"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 5.77\u20138.99"
+],
+"row": "QPm.yaas-1A | 2021GH | 0 | 5.77\u20138.99 | AX111023814\u2013AX109977373 | 30.39 | 46.68 | 1.75",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+},
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"0",
+"AX111023814\u2013AX109977373"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 5.77\u20138.99"
+],
+"row": "QPm.yaas-1A | 2021FD | 0 | 5.77\u20138.99 | AX111023814\u2013AX109977373 | 16.63 | 19.73 | 0.89",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+},
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"0",
+"AX111023814\u2013AX109977373"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 5.77\u20138.99"
+],
+"row": "QPm.yaas-1A | 2022FD | 0 | 5.77\u20138.99 | AX111023814\u2013AX109977373 | 7.86 | 13.47 | 0.93",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+},
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"0",
+"AX111023814\u2013AX109977373"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 5.77\u20138.99"
+],
+"row": "QPm.yaas-1A | Mean | 0 | 5.77\u20138.99 | AX111023814\u2013AX109977373 | 20.65 | 28.16 | 1.31",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+}
+],
+"Y6-057": [
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"137.4",
+"AX109376365\u2013AX110085110"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 675.42\u2013677.23"
+],
+"row": "QPm.yaas-1B | 2020GH | 137.4 | 675.42\u2013677.23 | AX109376365\u2013AX110085110 | 2.73 | 3.75 | -0.39",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+},
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"144.9",
+"AX108839316\u2013AX112289703"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 678.94\u2013681.74"
+],
+"row": "QPm.yaas-1B | 2021GH | 144.9 | 678.94\u2013681.74 | AX108839316\u2013AX112289703 | 3.48 | 2.88 | -0.44",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+},
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"142.6",
+"AX108745708\u2013AX108839316"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 676.67\u2013678.94"
+],
+"row": "QPm.yaas-1B | Mean | 142.6 | 676.67\u2013678.94 | AX108745708\u2013AX108839316 | 3.52 | 4.91 | -0.51",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+}
+],
+"Y6-058": [
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"158.1",
+"AX111300947\u2013AX109725899"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 314.33\u2013360.52"
+],
+"row": "QPm.yaas-5D | 2020GH | 158.1 | 314.33\u2013360.52 | AX111300947\u2013AX109725899 | 4.21 | 6.69 | -0.54",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+},
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"157.5",
+"AX111300947\u2013AX109725899"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 314.33\u2013360.52"
+],
+"row": "QPm.yaas-5D | 2020FD | 157.5 | 314.33\u2013360.52 | AX111300947\u2013AX109725899 | 3.95 | 7.37 | -0.58",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+},
+{
+"blk": 1081,
+"how": "name",
+"markers": [
+"157.89",
+"AX111300947\u2013AX109725899"
+],
+"phys": [
+"Physical Interval (Mb, RefSeq v2.1): 314.33\u2013360.52"
+],
+"row": "QPm.yaas-5D | Mean | 157.89 | 314.33\u2013360.52 | AX111300947\u2013AX109725899 | 3.88 | 2.99 | -0.26",
+"hdr": "QTL | Environment | Peak Pos. (cM) | Physical Interval (Mb, RefSeq v2.1) | Flanking Markers | LOD | PVE (%) | Additive Effect"
+}
+],
+"V0263": [
+{
+"blk": 1165,
+"how": "name",
+"markers": [
+"XE38M52-378 / Xgwm131",
+"0\u20134"
+],
+"phys": [],
+"row": "QFhs.whs-1B | 1BS | XE38M52-378 / Xgwm131 | 0\u20134 | 6.6 | 16.5 | Cansas (T1BL\u00b71RS) | Increases S-1 to S-2, then steady; mainly Type II",
+"hdr": "QTL Designation | Chr. | Flanking Markers (Left / Right) | Support Interval (cM) | LOD | Ra2\u200b (%) | Resistance Donor | Epidemic / Trait Pattern"
+}
+],
+"V0259": [
+{
+"blk": 1165,
+"how": "name",
+"markers": [
+"XS16M22-162 / Xwhs2001-1D",
+"5\u201324"
+],
+"phys": [],
+"row": "QFhs.whs-1D | 1DS | XS16M22-162 / Xwhs2001-1D | 5\u201324 | 4.6 | 8.2 | \u2014 | Peak at S-1, drops after S-2; mainly Type I (near RGH2a/b homolog)",
+"hdr": "QTL Designation | Chr. | Flanking Markers (Left / Right) | Support Interval (cM) | LOD | Ra2\u200b (%) | Resistance Donor | Epidemic / Trait Pattern"
+}
+],
+"V0260": [
+{
+"blk": 1165,
+"how": "name",
+"markers": [
+"XE35M52-331 / XS25M20-245",
+"71\u201376"
+],
+"phys": [],
+"row": "QFhs.whs-5B | 5BL | XE35M52-331 / XS25M20-245 | 71\u201376 | 7.1 | 20 | Cansas | Effective across all stages, peaks at S-2; true resistance after HD/PH adjustment",
+"hdr": "QTL Designation | Chr. | Flanking Markers (Left / Right) | Support Interval (cM) | LOD | Ra2\u200b (%) | Resistance Donor | Epidemic / Trait Pattern"
+}
+],
+"V0261": [
+{
+"blk": 1165,
+"how": "name",
+"markers": [
+"XS23M21-271 / XS18M22-369",
+"103\u2013108"
+],
+"phys": [],
+"row": "QFhs.whs-7A | 7AL | XS23M21-271 / XS18M22-369 | 103\u2013108 | 5.9 | 9.9 | Ritmo | Peaks at S-3; confounded by QHt.whs-7A.2 and QEet.whs-7A",
+"hdr": "QTL Designation | Chr. | Flanking Markers (Left / Right) | Support Interval (cM) | LOD | Ra2\u200b (%) | Resistance Donor | Epidemic / Trait Pattern"
+}
+],
+"V0262": [
+{
+"blk": 1165,
+"how": "name",
+"markers": [
+"Xgwm46 / XE42M58-394",
+"3\u201313"
+],
+"phys": [],
+"row": "QFhs.whs-7B | 7BS | Xgwm46 / XE42M58-394 | 3\u201313 | 4.5 | 11 | Cansas | Peaks at S-2; mainly Type II",
+"hdr": "QTL Designation | Chr. | Flanking Markers (Left / Right) | Support Interval (cM) | LOD | Ra2\u200b (%) | Resistance Donor | Epidemic / Trait Pattern"
+}
+],
+"V0266": [
+{
+"blk": 1165,
+"how": "name",
+"markers": [
+"XE35M59-107 / XE38M52-441",
+"0\u201310"
+],
+"phys": [],
+"row": "QFhs.whs-3B | 3B | XE35M59-107 / XE38M52-441 | 0\u201310 | 3.9 | 11.1 | \u2014 | Peaks at S-2; mainly Type II (distinct from Sumai 3 3BS)",
+"hdr": "QTL Designation | Chr. | Flanking Markers (Left / Right) | Support Interval (cM) | LOD | Ra2\u200b (%) | Resistance Donor | Epidemic / Trait Pattern"
+}
+],
+"V0267": [
+{
+"blk": 1165,
+"how": "name",
+"markers": [
+"XE33M57-457 / Xgwm645",
+"27\u201343"
+],
+"phys": [],
+"row": "QFhs.whs-3D | 3DL | XE33M57-457 / Xgwm645 | 27\u201343 | 5.7 | 11.2 | \u2014 | Effective across all stages, peaks at S-2; mainly Type II",
+"hdr": "QTL Designation | Chr. | Flanking Markers (Left / Right) | Support Interval (cM) | LOD | Ra2\u200b (%) | Resistance Donor | Epidemic / Trait Pattern"
+}
+],
+"V0268": [
+{
+"blk": 1165,
+"how": "name",
+"markers": [
+"XE35M52-331 / XS25M20-245",
+"71\u201376"
+],
+"phys": [],
+"row": "QFhs.whs-5B | 5BL | XE35M52-331 / XS25M20-245 | 71\u201376 | 7.1 | 20 | Cansas | Effective across all stages, peaks at S-2; true resistance after HD/PH adjustment",
+"hdr": "QTL Designation | Chr. | Flanking Markers (Left / Right) | Support Interval (cM) | LOD | Ra2\u200b (%) | Resistance Donor | Epidemic / Trait Pattern"
+}
+],
+"V0269": [
+{
+"blk": 1165,
+"how": "name",
+"markers": [
+"XS23M21-271 / XS18M22-369",
+"103\u2013108"
+],
+"phys": [],
+"row": "QFhs.whs-7A | 7AL | XS23M21-271 / XS18M22-369 | 103\u2013108 | 5.9 | 9.9 | Ritmo | Peaks at S-3; confounded by QHt.whs-7A.2 and QEet.whs-7A",
+"hdr": "QTL Designation | Chr. | Flanking Markers (Left / Right) | Support Interval (cM) | LOD | Ra2\u200b (%) | Resistance Donor | Epidemic / Trait Pattern"
+}
+],
+"K0371": [
+{
+"blk": 1204,
+"how": "marker+chr",
+"markers": [
+"Xbarc175\u2013Xgwm732",
+"30.1"
+],
+"phys": [],
+"row": "QSb.bhu-6D | 6DL | Xbarc175\u2013Xgwm732 | 30.1 | Xbarc175: 6DL1-0.47-0.68 | LOD 2.5 ($R^2$ 14.61%) | \u2014 | LOD 2.5 ($R^2$ 19.05%) | LOD 3.3 ($R^2$ 22.50%*)",
+"hdr": "QTL | Chr. Arm | Flanking Marker Interval | Interval (cM) | Deletion Bin | 2003\u20132004 (F6F_6F6\u200b) | 2004\u20132005 (F7F_7F7\u200b) | 2005\u20132006 (F8F_8F8\u200b) | Mean Over Years (R2R^2R2 / RQ\u00d7E2R^2_{Q\\times E}RQ\u00d7E2\u200b)"
+}
+],
+"S19-048": [
+{
+"blk": 1020,
+"how": "marker+chr",
+"markers": [
+"Xgwm533\u2013Xgwm493",
+"8"
+],
+"phys": [],
+"row": "2001 | 3B | Xgwm533\u2013Xgwm493 | 8 | 2.8 | 14.4 | -1.35 | 8",
+"hdr": "Environment / Year | Chr. | Marker Interval | Distance to Peak (cM)\u1d43 | LOD\u1d47 | R2 (%) | Additive Effect (A) | Additive Contribution (%)"
+},
+{
+"blk": 1020,
+"how": "marker+chr",
+"markers": [
+"Xgwm533\u2013Xgwm493",
+"10"
+],
+"phys": [],
+"row": "2002 | 3B | Xgwm533\u2013Xgwm493 | 10 | 2.33 | 12.7 | -0.85 | 7.8",
+"hdr": "Environment / Year | Chr. | Marker Interval | Distance to Peak (cM)\u1d43 | LOD\u1d47 | R2 (%) | Additive Effect (A) | Additive Contribution (%)"
+},
+{
+"blk": 1020,
+"how": "marker+chr",
+"markers": [
+"Xgwm533\u2013Xgwm493",
+"6"
+],
+"phys": [],
+"row": "2003 | 3B | Xgwm533\u2013Xgwm493 | 6 | 2.55 | 13 | -1.04 | 10.2",
+"hdr": "Environment / Year | Chr. | Marker Interval | Distance to Peak (cM)\u1d43 | LOD\u1d47 | R2 (%) | Additive Effect (A) | Additive Contribution (%)"
+},
+{
+"blk": 1020,
+"how": "marker+chr",
+"markers": [
+"Xgwm533\u2013Xgwm493",
+"5"
+],
+"phys": [],
+"row": "2001\u20132003 | 3B | Xgwm533\u2013Xgwm493 | 5 | 2.54 | 11 | -1.06 | 9",
+"hdr": "Environment / Year | Chr. | Marker Interval | Distance to Peak (cM)\u1d43 | LOD\u1d47 | R2 (%) | Additive Effect (A) | Additive Contribution (%)"
+},
+{
+"blk": 1045,
+"how": "marker+chr",
+"markers": [
+"Xgwm533b\u2013Xgwm493"
+],
+"phys": [],
+"row": "2002 | QFhs.ndsu-3BS | 3BS | Xgwm533b\u2013Xgwm493 | 15.5 | 8.1 | 12.7 | 18.2",
+"hdr": "Experiment | QTL | Chromosome | Marker Interval | Region Length (cM) | LOD | Additive Effect | R2 (%)"
+},
+{
+"blk": 1045,
+"how": "marker+chr",
+"markers": [
+"Xgwm533b\u2013Xgwm493"
+],
+"phys": [],
+"row": "2002a | QFhs.ndsu-3BS | 3BS | Xgwm533b\u2013Xgwm493 | 15.5 | 9.1 | 16.7 | 25.3",
+"hdr": "Experiment | QTL | Chromosome | Marker Interval | Region Length (cM) | LOD | Additive Effect | R2 (%)"
+},
+{
+"blk": 1045,
+"how": "marker+chr",
+"markers": [
+"Xgwm533b\u2013Xgwm493"
+],
+"phys": [],
+"row": "2004 | QFhs.ndsu-3BS | 3BS | Xgwm533b\u2013Xgwm493 | 15.5 | 11.7 | 16 | 27.8",
+"hdr": "Experiment | QTL | Chromosome | Marker Interval | Region Length (cM) | LOD | Additive Effect | R2 (%)"
+},
+{
+"blk": 1045,
+"how": "marker+chr",
+"markers": [
+"Xgwm533b\u2013Xgwm493"
+],
+"phys": [],
+"row": "3-Yr Average | QFhs.ndsu-3BS | 3BS | Xgwm533b\u2013Xgwm493 | 15.5 | 11.2 | 15.7 | 30.7",
+"hdr": "Experiment | QTL | Chromosome | Marker Interval | Region Length (cM) | LOD | Additive Effect | R2 (%)"
+},
+{
+"blk": 1048,
+"how": "marker+chr",
+"markers": [
+"QFhs.ndsu-3BS (Xgwm533a)"
+],
+"phys": [],
+"row": "QFhs.ndsu-3BS (Xgwm533a) | 63.8\u00b13.1 | 40.5\u00b13.0 | -23.2**** | 3BS + 2DL | 70.4\u00b14.1 | 31.0\u00b14.3 | 26.6",
+"hdr": "Single Locus / Marker | Mean PSS: Veery (V) | Mean PSS: CJ 9306 (CJ) | Diff. (CJ \u2212 V) | Multi-Locus Combo | V+V(+V) Mean PSS | CJ+CJ(+CJ) Mean PSS | Combo R2 (%)"
+},
+{
+"blk": 1262,
+"how": "marker+chr",
+"markers": [
+"wPt-8446 / tPt-9267 / gwm533.2 \u2013 wPt-5209 / barc133"
+],
+"phys": [],
+"row": "Stripe rust | QYr.cim-3BS.2 | 3BS | wPt-8446 / tPt-9267 / gwm533.2 \u2013 wPt-5209 / barc133 | 3.1\u20134.5 | 4.4\u20139.0 | Francolin#1",
+"hdr": "Trait / Disease | QTL | Chr. | Flanking Markers | LOD Range | PVE (%) Range | Donor Parent"
+}
+],
+"V0274": [
+{
+"blk": 1296,
+"how": "name",
+"markers": [
+"Xcfa2163\u2013Xsts-psr1201",
+"Xcfd2185.2 + 6 cM"
+],
+"phys": [],
+"row": "2005JP | SIM | QFdk.nau-5A.3 | 5A | Xcfa2163\u2013Xsts-psr1201 | Xcfd2185.2 + 6 cM | 2.09 | 7.4 | Nanda 2419",
+"hdr": "Trial | Method | QTL | Chr. | 1-LOD Support Interval | Peak Position | LOD | R2R^2R2 (%) | Donor"
+}
+],
+"S52-057": [
+{
+"blk": 1300,
+"how": "marker+chr",
+"markers": [
+"rpt-9065"
+],
+"phys": [],
+"row": "TS-2 | 6A | rpt-9065 | 2.74 | 13.2 | Batavia | Detected in 2 trials (TS-2, TS-3)",
+"hdr": "Trial | Chr. / Arm | Closest Marker | LOD | R2R^2R2 (%) | Allele Origin | Consistency / Notes"
+},
+{
+"blk": 1300,
+"how": "marker+chr",
+"markers": [
+"rpt-9065"
+],
+"phys": [],
+"row": "TS-3 | 6A | rpt-9065 | 3.42 | 16.3 | Batavia | Detected in 2 trials (TS-2, TS-3)",
+"hdr": "Trial | Chr. / Arm | Closest Marker | LOD | R2R^2R2 (%) | Allele Origin | Consistency / Notes"
+}
+],
+"K0405": [
+{
+"blk": 1477,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "rAUDPC | QYrex.wgp-1BL | 1BL | 24.8 | 3.1 / 4.5% / -4.6 / 6.8% | \u2014 / \u2014 / \u2014 / 5.2% | 7.8 / 4.4% / -6.1 / 5.9% | \u2014 / \u2014 / -6.8 / 9.4%",
+"hdr": "Trait | QTL | Chr. | Pos. (cM) | OB Hill 2005 (CIM LOD / R2R^2R2 / AE / MIM R2R^2R2) | Tukey Farm 2005 (CIM LOD / R2R^2R2 / AE / MIM R2R^2R2) | Whitlow 2006 (CIM LOD / R2R^2R2 / AE / MIM R2R^2R2) | Combined (CIM LOD / R2R^2R2 / AE / MIM R2R^2R2)"
+}
+],
+"K0085": [
+{
+"blk": 1434,
+"how": "marker+chr",
+"markers": [
+"Xgwm533-3\u2013Xgwm533-1",
+"Xgwm533-3+3"
+],
+"phys": [],
+"row": "Qfhs.nau-3B2 | NDS 2002 | SIM | Xgwm533-3\u2013Xgwm533-1 | W | 3B | Xgwm533-3+3 | 2.6 | 13.6",
+"hdr": "QTL | Trait / Year | Mapping Method | Marker Interval | Donor | Chr. | Peak Position (cM) | LOD | R2 (%)"
+},
+{
+"blk": 1434,
+"how": "marker+chr",
+"markers": [
+"Xgwm533-1\u2013Xbarc147-1",
+"Xgwm533-1+8"
+],
+"phys": [],
+"row": "Qfhs.nau-3B2 | NDS 2003 | SIM | Xgwm533-1\u2013Xbarc147-1 | W | 3B | Xgwm533-1+8 | 2.4 | 13.3",
+"hdr": "QTL | Trait / Year | Mapping Method | Marker Interval | Donor | Chr. | Peak Position (cM) | LOD | R2 (%)"
+},
+{
+"blk": 1434,
+"how": "marker+chr",
+"markers": [
+"Xgwm533-3\u2013Xgwm533-1",
+"Xgwm533-3+3"
+],
+"phys": [],
+"row": "Qfhs.nau-3B2 | NDS 2003 | CIM | Xgwm533-3\u2013Xgwm533-1 | W | 3B | Xgwm533-3+3 | 1.5 | 5.6",
+"hdr": "QTL | Trait / Year | Mapping Method | Marker Interval | Donor | Chr. | Peak Position (cM) | LOD | R2 (%)"
+},
+{
+"blk": 1434,
+"how": "marker+chr",
+"markers": [
+"Xgwm493\u2013Xgwm533-3",
+"Xgwm493+7"
+],
+"phys": [],
+"row": "Qfhs.nau-3B2 | LDR 2002 | SIM | Xgwm493\u2013Xgwm533-3 | W | 3B | Xgwm493+7 | 3.9 | 17.4",
+"hdr": "QTL | Trait / Year | Mapping Method | Marker Interval | Donor | Chr. | Peak Position (cM) | LOD | R2 (%)"
+},
+{
+"blk": 1434,
+"how": "marker+chr",
+"markers": [
+"Xgwm533-3\u2013Xgwm533-1",
+"Xgwm533-3+2"
+],
+"phys": [],
+"row": "Qfhs.nau-3B2 | LDR 2003 | SIM | Xgwm533-3\u2013Xgwm533-1 | W | 3B | Xgwm533-3+2 | 2.4 | 10.8",
+"hdr": "QTL | Trait / Year | Mapping Method | Marker Interval | Donor | Chr. | Peak Position (cM) | LOD | R2 (%)"
+},
+{
+"blk": 1434,
+"how": "marker+chr",
+"markers": [
+"Xgwm493\u2013Xgwm533-3",
+"Xgwm493+7"
+],
+"phys": [],
+"row": "Qfhs.nau-3B2 | LDR 2003 | CIM | Xgwm493\u2013Xgwm533-3 | W | 3B | Xgwm493+7 | 2.5 | 9",
+"hdr": "QTL | Trait / Year | Mapping Method | Marker Interval | Donor | Chr. | Peak Position (cM) | LOD | R2 (%)"
+},
+{
+"blk": 1449,
+"how": "marker+chr",
+"markers": [
+"Xgwm533-2\u2013Xwmc054-1",
+"9.2",
+"Xgwm533-2+7.0"
+],
+"phys": [],
+"row": "2004JAAS CIM | Qfhi.nau-3B | 3B | Xgwm533-2\u2013Xwmc054-1 | 9.2 | Xgwm533-2+7.0 | N | 2.1 | 6.9",
+"hdr": "Trial / Method | QTL | Chr. | Marker Interval | Interval Len. (cM) | Peak Pos. (cM) | Donor | LOD | R2R^2R2 (%)"
+}
+],
+"PD6-105": [
+{
+"blk": 1477,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "rAUDPC | QYrex.wgp-1BL | 1BL | 24.8 | 3.1 / 4.5% / -4.6 / 6.8% | \u2014 / \u2014 / \u2014 / 5.2% | 7.8 / 4.4% / -6.1 / 5.9% | \u2014 / \u2014 / -6.8 / 9.4%",
+"hdr": "Trait | QTL | Chr. | Pos. (cM) | OB Hill 2005 (CIM LOD / R2R^2R2 / AE / MIM R2R^2R2) | Tukey Farm 2005 (CIM LOD / R2R^2R2 / AE / MIM R2R^2R2) | Whitlow 2006 (CIM LOD / R2R^2R2 / AE / MIM R2R^2R2) | Combined (CIM LOD / R2R^2R2 / AE / MIM R2R^2R2)"
+}
+],
+"V0689": [
+{
+"blk": 1522,
+"how": "name",
+"markers": [
+"wsnp_JD_c5643_6802088"
+],
+"phys": [],
+"row": "QSnb.nmbu-3BL.1 | 2017S, meanS | 1 | wsnp_JD_c5643_6802088 | 618 | 5.15\u20136.75 | Novel in this study",
+"hdr": "QTL | Trials | MTAs | Flanking Markers | Position (Mbp) | \u2212log\u206110(p)-\\log_{10}(p)\u2212log10\u200b(p) | Putative Co-location / Notes"
+}
+],
+"V1303": [
+{
+"blk": 1564,
+"how": "name",
+"markers": [
+"Rht-D1",
+"0"
+],
+"phys": [],
+"row": "E/MO | DON (3) | Qdon.umc-4DS | Rht-D1 | 0 | -0.4 | 0.4 (VASN 2008), -0.6 (VASN 2009)",
+"hdr": "Pop. | Trait | QTL | Marker Interval | Peak (cM) | Additive (AAA) | A\u00d7EA \\times EA\u00d7E Highlights"
+}
+],
+"V1298": [
+{
+"blk": 1564,
+"how": "name",
+"markers": [
+"wPt5176\u2013wPt8268",
+"5.1"
+],
+"phys": [],
+"row": "B/M | IND (5) | Qfhs.vt-6BL | wPt5176\u2013wPt8268 | 5.1 | ns | 2.5 (VASN 2008)",
+"hdr": "Pop. | Trait | QTL | Marker Interval | Peak (cM) | Additive (AAA) | A\u00d7EA \\times EA\u00d7E Highlights"
+}
+],
+"OA0461": [
+{
+"blk": 1566,
+"how": "name",
+"markers": [
+"~105\u2013108 cM"
+],
+"phys": [],
+"row": "QYr.caas-7AL | ~105\u2013108 cM | \u2014 | 7.2 | \u2014 | 4.1 | 2.9 | 3.1",
+"hdr": "QTL | Fig. 1 Peak Region (cM) | Pixian 2012 LOD | Pixian 2013 LOD | Pixian 2014 LOD | Qingshui 2013 LOD | Qingshui 2014 LOD | Average LOD"
+}
+],
+"PE6-217": [
+{
+"blk": 1597,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "Yrdurum-1BS.1 | 1B | 34.1\u201340.1 | IWB38291 (A/G) | 0.12 | 0.08\u20130.25 | PSTv-14, PSTv-37, PSTv-51, PSTv-125 | 1",
+"hdr": "Key Findings: Seedling Loci, Field APR QTLs & Resistant Donors"
+}
+],
+"OA0465": [
+{
+"blk": 1616,
+"how": "name",
+"markers": [
+"IWB31208 (A/G)"
+],
+"phys": [],
+"row": "QYrEDWL-1AL | 1 | 1AL | 109.85\u2013114.35 | IWB31208 (A/G) | 0.18 | 3.2% / 4.0% | SPM14-SEV, WHT14-SEV, BLUPs-IT, BLUPs-SEV",
+"hdr": "QTL | Step | Chrom | CI (cM) | Tag-SNP (Allele) | RAF | BLUP R2R^2R2 (IT / SEV) | Significant Environments & BLUPs"
+}
+],
+"OA0519": [
+{
+"blk": 1633,
+"how": "name",
+"markers": [
+"IWB50501 (A/G)",
+"\u2014"
+],
+"phys": [],
+"row": "QYrTtd-1BS | 1BS | 4.0\u20138.2 | IWB50501 (A/G) | \u2014 | 7.4 | WHT14_SEV",
+"hdr": "QTL | Chrom | CI (cM) | Tag-SNP (Res. Allele) | Associated SNP(s) | R2R^2R2 (%) | Field Environments"
+}
+],
+"OA0521": [
+{
+"blk": 1633,
+"how": "name",
+"markers": [
+"IWB1046 (A/C)",
+"\u2014"
+],
+"phys": [],
+"row": "QYrTtd-2AS | 2AS | 61.3\u201365.5 | IWB1046 (A/C) | \u2014 | 9 | SPM15_IT",
+"hdr": "QTL | Chrom | CI (cM) | Tag-SNP (Res. Allele) | Associated SNP(s) | R2R^2R2 (%) | Field Environments"
+}
+],
+"OA0525": [
+{
+"blk": 1633,
+"how": "name",
+"markers": [
+"IWB63252 (C/T)",
+"\u2014"
+],
+"phys": [],
+"row": "QYrTtd-3BS.1 | 3BS | 46.8\u201351.0 | IWB63252 (C/T) | \u2014 | 9.0\u20139.1 | MTV15_IT, SPM15_IT",
+"hdr": "QTL | Chrom | CI (cM) | Tag-SNP (Res. Allele) | Associated SNP(s) | R2R^2R2 (%) | Field Environments"
+}
+],
+"OA0529": [
+{
+"blk": 1633,
+"how": "name",
+"markers": [
+"IWB25121 (A/G)",
+"\u2014"
+],
+"phys": [],
+"row": "QYrTtd-7AL.1 | 7AL | 190.9\u2013195.1 | IWB25121 (A/G) | \u2014 | 10.5 | WHT14_IT",
+"hdr": "QTL | Chrom | CI (cM) | Tag-SNP (Res. Allele) | Associated SNP(s) | R2R^2R2 (%) | Field Environments"
+}
+],
+"OA0111": [
+{
+"blk": 1707,
+"how": "marker+chr",
+"markers": [
+"Kasp_PMR_4BL"
+],
+"phys": [
+"Position (Mb): 498.9"
+],
+"row": "QPm.caas-4BL | TraesCS4B01G240500 | 498.9 | Calcium/calmodulin-dependent serine/threonine-kinase | Kasp_PMR_4BL | AA (14.3%, n = 39) | GG (20.6% Table 3 / 20.1% text, n = 43)",
+"hdr": "QTL | Candidate Gene ID | Position (Mb) | Functional Annotation | KASP Marker | Favorable Allele (Mean MDS, nnn) | Unfavorable Allele (Mean MDS, nnn)"
+}
+],
+"OA0112": [
+{
+"blk": 1707,
+"how": "marker+chr",
+"markers": [
+"Kasp_PMR_6BS"
+],
+"phys": [
+"Position (Mb): 88.3"
+],
+"row": "QPm.caas-6BS | TraesCS6B01G107700 | 88.3 | NBS-LRR-like resistance protein | Kasp_PMR_6BS | AA (15.8%, n = 78) | CC (27.4%, n = 20)",
+"hdr": "QTL | Candidate Gene ID | Position (Mb) | Functional Annotation | KASP Marker | Favorable Allele (Mean MDS, nnn) | Unfavorable Allele (Mean MDS, nnn)"
+}
+],
+"OA0604": [
+{
+"blk": 1770,
+"how": "name",
+"markers": [
+"3955268 (87.60 cM)"
+],
+"phys": [],
+"row": "QDS.sicau-6A.3 | 6A | DS | 3955268 (87.60 cM) | 8.00\u20139.29 | Detected across $\\ge 4$ environments and BLUPs",
+"hdr": "QTL | Chr. | Trait(s) | Key Marker(s) & Map Position | PVE Range (%) | Consistency / Notes"
+}
+],
+"OA0615": [
+{
+"blk": 1770,
+"how": "name",
+"markers": [
+"4440148 (12.25 cM), 3937237 (12.41 cM)"
+],
+"phys": [],
+"row": "QYr.sicau-7D | 7D | IT, DS | 4440148 (12.25 cM), 3937237 (12.41 cM) | 4.27\u201312.82 (9.94\u201312.82 at $P<0.001$) | Significant at $P<0.001$ in 15CZ, 15MY, 16MY, and BLUP-IT; potentially novel",
+"hdr": "QTL | Chr. | Trait(s) | Key Marker(s) & Map Position | PVE Range (%) | Consistency / Notes"
+}
+],
+"OA1000": [
+{
+"blk": 1953,
+"how": "name",
+"markers": [
+"IWB66101",
+"IWB61873 / IWB71206"
+],
+"phys": [
+"Svevo Left Pos. (bp): 66269458",
+"Svevo Right Pos. (bp): 151028408"
+],
+"row": "QSr_CxS.3A.2 | TPMKC | CicSve | IWB66101 | 3A_2 | 6 | 2.2 | 0.13 | 1.28 | 0.8\u201311.2 | IWB61873 / IWB71206 | 66269458 | 151028408 | Svevo",
+"hdr": "QTL Name | Trait (Race) | Population | Peak Marker | LG | Pos. (cM) | LOD | R2 | Add. Effect | CI (cM) | Flanking Markers (Left / Right) | Svevo Left Pos. (bp) | Svevo Right Pos. (bp) | Resistant Parent"
+}
+],
+"OA1002": [
+{
+"blk": 1953,
+"how": "name",
+"markers": [
+"Xgwm459",
+"Xgwm459 / Xgwm1040"
+],
+"phys": [
+"Svevo Left Pos. (bp): 6193023",
+"Svevo Right Pos. (bp): 27620384"
+],
+"row": "QSr_CxN.6A.1 | TTTTF | CirNeo | Xgwm459 | 6A-1 | 95.8 | 13.3 | 0.42 | 2.286 | 94.2\u201395.8 | Xgwm459 / Xgwm1040 | 6193023 | 27620384 | Neodur",
+"hdr": "QTL Name | Trait (Race) | Population | Peak Marker | LG | Pos. (cM) | LOD | R2 | Add. Effect | CI (cM) | Flanking Markers (Left / Right) | Svevo Left Pos. (bp) | Svevo Right Pos. (bp) | Resistant Parent"
+}
+],
+"OA1005": [
+{
+"blk": 1953,
+"how": "name",
+"markers": [
+"Ug99-6A",
+"Xgwm169 / Ug99-6A"
+],
+"phys": [
+"Svevo Left Pos. (bp): 592,907,113*",
+"Svevo Right Pos. (bp): 614545144"
+],
+"row": "QSr_CxN.6A.2 | TTTTF | CirNeo | Ug99-6A | 6A-2 | 0 | 9.9 | 0.34 | 1.763 | 0\u20134 | Xgwm169 / Ug99-6A | 592,907,113* | 614545144 | Cirillo",
+"hdr": "QTL Name | Trait (Race) | Population | Peak Marker | LG | Pos. (cM) | LOD | R2 | Add. Effect | CI (cM) | Flanking Markers (Left / Right) | Svevo Left Pos. (bp) | Svevo Right Pos. (bp) | Resistant Parent"
+}
+],
+"OA1001": [
+{
+"blk": 1953,
+"how": "name",
+"markers": [
+"IWB48751",
+"IWB40670 / IWB48751"
+],
+"phys": [
+"Svevo Left Pos. (bp): 1202560",
+"Svevo Right Pos. (bp): 7425521"
+],
+"row": "QSr_NCCR.6A.1 | TTTTF | NCCR | IWB48751 | 6A | 7 | 39.1 | 0.27 | 4.39 | 0\u20137 | IWB40670 / IWB48751 | 1202560 | 7425521 | Neodur",
+"hdr": "QTL Name | Trait (Race) | Population | Peak Marker | LG | Pos. (cM) | LOD | R2 | Add. Effect | CI (cM) | Flanking Markers (Left / Right) | Svevo Left Pos. (bp) | Svevo Right Pos. (bp) | Resistant Parent"
+}
+],
+"OA1003": [
+{
+"blk": 1953,
+"how": "name",
+"markers": [
+"IWB29924",
+"IWB71246 / IWB29924"
+],
+"phys": [
+"Svevo Left Pos. (bp): 591646505",
+"Svevo Right Pos. (bp): 602662186"
+],
+"row": "QSr_NCCR.6A.2 | TTTTF | NCCR | IWB29924 | 6A | 116.7 | 54.9 | 0.36 | 4.4 | 10.7\u2013116.7 | IWB71246 / IWB29924 | 591646505 | 602662186 | Claudio-Rascon/2*Tarro",
+"hdr": "QTL Name | Trait (Race) | Population | Peak Marker | LG | Pos. (cM) | LOD | R2 | Add. Effect | CI (cM) | Flanking Markers (Left / Right) | Svevo Left Pos. (bp) | Svevo Right Pos. (bp) | Resistant Parent"
+}
+],
+"OA1004": [
+{
+"blk": 1953,
+"how": "name",
+"markers": [
+"IWB60184",
+"IWB24237 / IWB44475"
+],
+"phys": [
+"Svevo Left Pos. (bp): 613056324",
+"Svevo Right Pos. (bp): 613257397"
+],
+"row": "QSr_NCCR.6A.3 | TTTTF | NCCR | IWB60184 | 6A | 125.7 | 70.9 | 0.46 | 4.81 | 125.7\u2013125.7 | IWB24237 / IWB44475 | 613056324 | 613257397 | Claudio-Rascon/2*Tarro",
+"hdr": "QTL Name | Trait (Race) | Population | Peak Marker | LG | Pos. (cM) | LOD | R2 | Add. Effect | CI (cM) | Flanking Markers (Left / Right) | Svevo Left Pos. (bp) | Svevo Right Pos. (bp) | Resistant Parent"
+}
+],
+"OA1006": [
+{
+"blk": 1953,
+"how": "name",
+"markers": [
+"IWB60699",
+"IWB8910 / IWB60699"
+],
+"phys": [
+"Svevo Left Pos. (bp): 690927250",
+"Svevo Right Pos. (bp): 695093664"
+],
+"row": "QSr_LxM.6B.1 | TPMKC | LatMG | IWB60699 | 6B | 148.7 | 23.3 | 0.68 | 2.91 | 147.6\u2013148.7 | IWB8910 / IWB60699 | 690927250 | 695093664 | MG5323",
+"hdr": "QTL Name | Trait (Race) | Population | Peak Marker | LG | Pos. (cM) | LOD | R2 | Add. Effect | CI (cM) | Flanking Markers (Left / Right) | Svevo Left Pos. (bp) | Svevo Right Pos. (bp) | Resistant Parent"
+}
+],
+"V0284": [
+{
+"blk": 1997,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhb.crc-4A.1 | 4A | VRI_Pooled, VRI_Wpg13, SEV_Wpg13 | 51.1\u201351.2 | 3.92 | 17.33 | 4.28 | 48.1\u201353.6 | 4.42 | 13.99 | 4.17",
+"hdr": "Phenotypic variation, checks & trait correlations"
+}
+],
+"V0282": [
+{
+"blk": 1997,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhb.crc-4A.2 | 4A | VRI_Wpg12, VRI_PEI13, INC_PEI13 | 116.0\u2013116.1 | 3.39 | 15.27 | 1.93 | 115.4\u2013137.1 | 6.36 | 21.86 | 2.31",
+"hdr": "Phenotypic variation, checks & trait correlations"
+}
+],
+"V0283": [
+{
+"blk": 1997,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhb.crc-4D | 4D | VRI_Pooled, VRI_Wpg12, SEV_Ott13 | 11.6\u201323.0 | 3.11 | 13.99 | 3.44 | 11.6\u201323.0 | 3.12 | 9.49 | 4.31",
+"hdr": "Phenotypic variation, checks & trait correlations"
+}
+],
+"V0281": [
+{
+"blk": 1997,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhb.crc-5B | 5B | SEV_Wpg12, SEV_Ott13, VRI_Ott13 | 82.1\u2013110.0 | 3.06 | 14.46 | -5.33 | 82.7\u2013113.2 | 5.34 | 17.23 | -5.81",
+"hdr": "Phenotypic variation, checks & trait correlations"
+}
+],
+"V0280": [
+{
+"blk": 1997,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhb.crc-7D | 7D | VRI_Pooled, VRI_Wpg12, SEV_Wpg12 | 71.9\u201376.9 | 4.39 | 19.17 | -3.73 | 71.9\u201376.9 | 7.95 | 20.1 | -5.24",
+"hdr": "Phenotypic variation, checks & trait correlations"
+}
+],
+"PD6-118": [
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2000 | 2026-04-13 00:00:00 | cfd0026 | 73 | 65.3\u201379.0 | 6.2 | 17.7 | -0.258",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2000 | 2026-05-12 00:00:00 | cfd0026 | 73 | 63.3\u201379.0 | 5.8 | 17.9 | -0.313",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2000 | 05-June (Res 4) | cfd0026 | 71 | 59.3\u201379.0 | 6.3 | 14 | -0.41",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2000 | 13-June (Res 4) | cfd0026 | 71 | 67.3\u201379.0 | 7 | 14.7 | -0.483",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2000 | AUDPC | cfd0026 | 73 | 70.5\u201377.0 | 9.1 | 24.3 | -22.133",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2001 | 2026-02-13 00:00:00 | cfd0026 | 71 | 67.3\u201379.0 | 7.1 | 13.4 | -0.176",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2001 | 2026-03-07 00:00:00 | gpw5207-5D | 70.5 | 65.3\u201379.0 | 4.7 | 8.5 | -0.162",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2001 | 2026-03-28 00:00:00 | cfd0026 | 73 | 70.5\u201375.0 | 29.4 | 48.8 | -0.683",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2001 | 2026-04-19 00:00:00 | cfd0026 | 73 | 70.5\u201375.0 | 34.2 | 56.3 | -1.037",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2001 | 2026-05-11 00:00:00 | cfd0026 | 71 | 70.5\u201373.0 | 21.2 | 39.4 | -0.822",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2001 | AUDPC | cfd0026 | 73 | 70.5\u201375.0 | 27.9 | 48.7 | -68.592",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2002 | 2026-04-04 00:00:00 | cfd0026 | 73 | 70.5\u201379.0 | 7.6 | 19.5 | -0.408",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2002 | 2026-04-26 00:00:00 | cfd0026 | 73 | 65.3\u201381.0 | 5.3 | 13.6 | -0.341",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2002 | 2026-05-24 00:00:00 | cfd0026 | 71 | 70.5\u201377.0 | 8.9 | 19 | -0.647",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2002 | 2026-06-05 00:00:00 | cfd0026 | 73 | 65.3\u201379.0 | 6.8 | 16 | -0.649",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "5D | QPm.inra-5D | 2002 | AUDPC | cfd0026 | 73 | 70.5\u201377.0 | 10.7 | 27.2 | -45.984",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+}
+],
+"PD6-119": [
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "6A2 | QPm.inra-6A2 | 2000 | 2026-06-05 00:00:00 | gpw7388 | 293.6 | 284.2\u2013300.4 | 5.7 | 12.2 | -0.419",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "6A2 | QPm.inra-6A2 | 2000 | 2026-06-13 00:00:00 | gpw7388 | 291.6 | 286.2\u2013300.4 | 7.7 | 15.5 | -0.546",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "6A2 | QPm.inra-6A2 | 2001 | 2026-02-13 00:00:00 | gpw7388 | 293.6 | 291.6\u2013300.4 | 10 | 20.5 | -0.218",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "6A2 | QPm.inra-6A2 | 2001 | 2026-03-07 00:00:00 | gpw7388 | 293.6 | 291.6\u2013298.4 | 9.2 | 17.7 | -0.24",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "6A2 | QPm.inra-6A2 | 2001 | 2026-03-28 00:00:00 | gpw7388 | 291.6 | 284.2\u2013294.4 | 9.6 | 11.5 | -0.334",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "6A2 | QPm.inra-6A2 | 2001 | 2026-04-19 00:00:00 | gpw7388 | 293.6 | 282.2\u2013296.4 | 5.5 | 6.1 | -0.343",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "6A2 | QPm.inra-6A2 | 2001 | AUDPC | gpw7388 | 293.6 | 286.2\u2013298.4 | 7 | 9 | -29.596",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+},
+{
+"blk": 2097,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "6A2 | QPm.inra-6A2 | 2002 | 2026-05-24 00:00:00 | gpw7388 | 291.6 | 282.2\u2013294.4 | 5.9 | 13 | -0.543",
+"hdr": "Seasonal disease progression, heritability & QTL \u00d7 year interaction"
+}
+],
+"S44-102": [
+{
+"blk": 2153,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "NEC / PYC (1BS) | 1BS (1,202,951\u2013420,357,704) | NEC: 0\u20139.4 cM (AX-94509078 to AX94436250); PYC: 0\u20131.3 cM (AX-94509078 to AX-95162604) | NEC: 12.2 / 5.0 / 7.2; PYC: 4.7 / 13.2 / 11.4 | Stigg; 238 DEGs (42 at 10 dpi, 40 at 12 dpi, 156 shared; e.g., PGR5-like 1A, phloem protein 2-like, bHLH at 10 dpi; ",
+"hdr": "Symptom correlations, QTL architecture & additive pyramiding"
+}
+],
+"V0315": [
+{
+"blk": 2165,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhs.fal-3BL | 3BL | Xcfa2134b\u2013Xgwm131b | 84 | 3.1 / 6.3 | Arina; 2002-I, Mean",
+"hdr": "Core Findings: Polygenic Winter Wheat Architecture, Trait Co-Localization & Validation"
+}
+],
+"S44-104": [
+{
+"blk": 2173,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QStb.ihar-2B.3 | 2B | T_IPO86036_NEC, T_IPO86036_PYC | 1221257; 1067532; 3947887 | 3.95\u20135.75 (3.5) | 11.3\u201318.2 | +0.36 to +0.51 (Begra)",
+"hdr": "Core Findings: Heritability, Isolate-Specific QTLs & Escape Trait Independence"
+}
+],
+"S44-106": [
+{
+"blk": 2173,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QStb.ihar-2B.5 | 2B | F_IPO88004_NEC, F_IPO88004_PYC, T_IPO88004_NEC | 3958573; 4009747 | 4.61\u20134.98 (3.5\u20133.6) | 13.9\u201316.6 | -0.85 to -0.56",
+"hdr": "Core Findings: Heritability, Isolate-Specific QTLs & Escape Trait Independence"
+}
+],
+"S44-107": [
+{
+"blk": 2173,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QStb.ihar-5B | 5B | T_IPO86036_NEC | 4411210; 1117248 | 4.15 (3.5) | 11.9 | -0.38",
+"hdr": "Core Findings: Heritability, Isolate-Specific QTLs & Escape Trait Independence"
+}
+],
+"V1283": [
+{
+"blk": 2187,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "SEV (Type II) | Qfhb.ndwp-3A | 3A | FAR18C | S3A_64027637\u2013S3A_516888164 | 4.5* | 0.1 | -3.09 | Wheaton",
+"hdr": "Heritability, transgressive segregation & trait correlations"
+}
+],
+"V1312": [
+{
+"blk": 2190,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "FDK | Qfhb.ndwp-6BS | 6BS | LPA-4 | S6B_577313027\u2013S6B_453291443 | S6B_169052291 | Detected in 2023-GH (LOD = 3.1, 7.4% PVE); overlaps 6B FHB severity region",
+"hdr": "Core Findings: Phenotypic Trends, QTL Stability & Epistasis"
+}
+],
+"V1311": [
+{
+"blk": 2190,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "FHB | Qfhb.ndwp-7BL | 7BL | Joppa | \u2014 | S7B_594649651 | Detected in 2022-LNG (LOD = 3.00, 7.2% PVE)",
+"hdr": "Core Findings: Phenotypic Trends, QTL Stability & Epistasis"
+}
+],
+"PE6-168": [
+{
+"blk": 2194,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "Adult (APR) | QSr.nbpgr-4AL_APR | AX-94492677# / AX-94467468 | 4AL | 599,321,602 / 599,326,485 | 2, 3 / 3 | 5.35E-05 / 9.08E-05 | 0.050087 / 0.051788 | 0.1 | Near Sr7 (~602 Mb)",
+"hdr": "Reference: Poursafar, A., Leng, Y., Safar, S., Riasat, A., Amusan, O., Bernardo, A., Xu, Y., St. Amand, P., Bai, G., Chu, C., Xu, S., Liu, Z., & Zhong, S. (2026). Identification and mapping of QTL for resistance to Fusarium head blight in a durum wheat mapping population [Preprint]. Research Square."
+}
+],
+"V0320": [
+{
+"blk": 2250,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhb.cau-1AS | Spray, Field 2016, Shandong | 154 | 1AS | IWB63682 | 3.8 | 6.5 | AQ",
+"hdr": "Core Findings: Phenotypes, Mapped QTLs & Multi-Background Validation"
+},
+{
+"blk": 2250,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhb.cau-1AS | Single-floret, Greenhouse 2017 | 154 | 1AS | IWB63682 | 5.9 | 7 | AQ",
+"hdr": "Core Findings: Phenotypes, Mapped QTLs & Multi-Background Validation"
+}
+],
+"V0318": [
+{
+"blk": 2259,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhb.nwafu-2BL | 16K-5504\u201316K-5510 / 16K-5927\u201316K-6016 | 553.87\u2013558.17 | 2.0\u20132.6 (1.8) | 3.6\u20134.4% (2.3%) | -4.8 to -4.1 (-2.7) | Centrum",
+"hdr": "Phenotypic variation, heritability & trait correlations"
+}
+],
+"V0319": [
+{
+"blk": 2259,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhb.nwafu-5AS | 16K-12216\u201316K-12314 / 16K-12206\u201316K-12216 | 71.45\u201378.45 | 4.0 (2.6) | 6.2% (3.8%) | 5.7 (3.0) | Xinong 979",
+"hdr": "Phenotypic variation, heritability & trait correlations"
+}
+],
+"OA0863": [
+{
+"blk": 2267,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QYr.jki-3D | 3D | Field | 13.94 / 5\u201362 | na | 19.8\u201322.0 (3DS) | AO 1% (Firl3565 -1.1%) | Novel (3DS; distinct from Yr49, Yr66, and known 3D QTLs)",
+"hdr": "Reference: Rollar, S., Serfling, A., Geyer, M., Hartl, L., Mohler, V., & Ordon, F. (2021). QTL mapping of adult plant and seedling resistance to leaf rust (Puccinia triticina Eriks.) in a multiparent advanced generation intercross (MAGIC) wheat population. Theoretical and Applied Genetics, 134(1), 3"
+}
+],
+"PD6-109": [
+{
+"blk": 2271,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "Leaf rust | 2BS | Xgwm682\u2013XP32/M62 | ns | 4.4 (0.0, 0.0, 0.0) | Attila; near Lr13 / QLrlp.ous-2B (distinct from Yr27 interval)",
+"hdr": "Heritability, G\u00d7E, and BSA / genetic subtraction"
+}
+],
+"S26-160": [
+{
+"blk": 2286,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "3BS.2 | wBE445348B_Ta_2_1 | 6.9 | \u2014 | \u2014 | \u2014 | \u2014 | SHA3/CBRD",
+"hdr": "Isolate profiles, correlations, and seedling QTLs"
+}
+],
+"S26-165": [
+{
+"blk": 2286,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "7B | BobWhite_rep_c50229_413 | \u2014 | \u2014 | 8.4 | \u2014 | 2.7 | Naxos",
+"hdr": "Isolate profiles, correlations, and seedling QTLs"
+}
+],
+"K0070": [
+{
+"blk": 2314,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "1BS | gwm604\u2013OA93 | 28.0 / 17.0 | 31.5 / 19.7 | \u2014 | Forno | Near Xgwm604 & QHt.sfr-1BS; no LTN; 5 environments",
+"hdr": "Reference: Schnurbusch, T., Paillard, S., Fossati, D., Messmer, M., Schachermayr, G., Winzeler, M., & Keller, B. (2003). Detection of QTLs for Stagonospora glume blotch resistance in Swiss winter wheat. Theoretical and Applied Genetics, 107(7), 1226\u20131234. https://doi.org/10.1007/s00122-003-1372-3"
+}
+],
+"S26-042": [
+{
+"blk": 2310,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QSng.sfr-2AL | 2AL | Xcfd276a\u2013Xcfa2086 (peak 188 cM) | Arina | \u2014 | 9.1 (ZH106) | Overlaps QHt.sfr-2AL",
+"hdr": "Core Findings: Major SNB QTLs, Candidate Loci & Cross-Validation"
+}
+],
+"S26-047": [
+{
+"blk": 2310,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QSng.sfr-3BL | 3BL | Xcfa2134b\u2013Xgwm131b (peak 86 cM) | Arina | \u2014 | 9.4 (Haag00) | Overlaps QHt.sfr-3BL",
+"hdr": "Core Findings: Major SNB QTLs, Candidate Loci & Cross-Validation"
+}
+],
+"PD6-049": [
+{
+"blk": 2314,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "1BS | gwm604\u2013OA93 | 28.0 / 17.0 | 31.5 / 19.7 | \u2014 | Forno | Near Xgwm604 & QHt.sfr-1BS; no LTN; 5 environments",
+"hdr": "Reference: Schnurbusch, T., Paillard, S., Fossati, D., Messmer, M., Schachermayr, G., Winzeler, M., & Keller, B. (2003). Detection of QTLs for Stagonospora glume blotch resistance in Swiss winter wheat. Theoretical and Applied Genetics, 107(7), 1226\u20131234. https://doi.org/10.1007/s00122-003-1372-3"
+}
+],
+"S26-064": [
+{
+"blk": 2336,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "Glume (2003) | QSng.daw-5A | gwm617a\u2013wPt0373 | 45 | 2.4 | 10.43 (wPt-0373) | -6.3 | 0.08",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+},
+{
+"blk": 2336,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "Flag leaf (2003) | QSnl.daw-5A | gwm617a\u2013wPt-0373 | 45 | 2.4 | 10.39 (wPt-0373) | -5.35 | 0.21",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+},
+{
+"blk": 2336,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "RGW (2003) | QSnr.daw-5A | gwm617a\u2013wPt-0373 | 45 | 2.5 | 17.39 (wPt-0373) | 8.65 | 0.21",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+},
+{
+"blk": 2336,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "RGW (2004) | QSnr.daw-5A | gwm617a\u2013wPt-0373 | 45 | 2.7 | 5.06 (wPt-0373) | 5.11 | 0.09",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+}
+],
+"S26-072": [
+{
+"blk": 2336,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "Glume (2003) | QSng.daw-5A | gwm617a\u2013wPt0373 | 45 | 2.4 | 10.43 (wPt-0373) | -6.3 | 0.08",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+},
+{
+"blk": 2336,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "Flag leaf (2003) | QSnl.daw-5A | gwm617a\u2013wPt-0373 | 45 | 2.4 | 10.39 (wPt-0373) | -5.35 | 0.21",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+},
+{
+"blk": 2336,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "RGW (2003) | QSnr.daw-5A | gwm617a\u2013wPt-0373 | 45 | 2.5 | 17.39 (wPt-0373) | 8.65 | 0.21",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+},
+{
+"blk": 2336,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "RGW (2004) | QSnr.daw-5A | gwm617a\u2013wPt-0373 | 45 | 2.7 | 5.06 (wPt-0373) | 5.11 | 0.09",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+}
+],
+"S26-081": [
+{
+"blk": 2336,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "Glume (2003) | QSng.daw-5A | gwm617a\u2013wPt0373 | 45 | 2.4 | 10.43 (wPt-0373) | -6.3 | 0.08",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+},
+{
+"blk": 2336,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "Flag leaf (2003) | QSnl.daw-5A | gwm617a\u2013wPt-0373 | 45 | 2.4 | 10.39 (wPt-0373) | -5.35 | 0.21",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+},
+{
+"blk": 2336,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "RGW (2003) | QSnr.daw-5A | gwm617a\u2013wPt-0373 | 45 | 2.5 | 17.39 (wPt-0373) | 8.65 | 0.21",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+},
+{
+"blk": 2336,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "RGW (2004) | QSnr.daw-5A | gwm617a\u2013wPt-0373 | 45 | 2.7 | 5.06 (wPt-0373) | 5.11 | 0.09",
+"hdr": "Core Findings: Phenotypic Inheritance, QTL Independence & RGW"
+}
+],
+"S98-002": [
+{
+"blk": 2494,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "FHB severity / spread | 2A | Xs13m26_4 (\u2013Xs12m15_7) | Remus | Severity 1999 (LOD 7.9, VE 8.4%) & 2001 (LOD 3.0, VE 8.2%); spread 2-yr (LOD 2.5, VE 6.5%) & 2002 (LOD 2.4, VE 6.1%)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+},
+{
+"blk": 2498,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "FHB severity / spread | 2A | Xs13m26_4 (\u2013Xs12m15_7) | Remus | Severity 1999 (LOD 7.9, VE 8.4%) & 2001 (LOD 3.0, VE 8.2%); spread 2-yr (LOD 2.5, VE 6.5%) & 2002 (LOD 2.4, VE 6.1%)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+}
+],
+"S98-003": [
+{
+"blk": 2494,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "FHB severity, incidence & spread | 2B | Xs13m25_8\u2013Xs24m15_6 (severity/inc.); Xs25m15_2\u2013Xs24m19_11 (spread) | Frontana | Severity 1999 (LOD 6.1, VE 8.7%) & 2002 (LOD 2.3, VE 5.9%); spread 2-yr (LOD 3.0, VE 8.1%)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+},
+{
+"blk": 2498,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "FHB severity, incidence & spread | 2B | Xs13m25_8\u2013Xs24m15_6 (severity/inc.); Xs25m15_2\u2013Xs24m19_11 (spread) | Frontana | Severity 1999 (LOD 6.1, VE 8.7%) & 2002 (LOD 2.3, VE 5.9%); spread 2-yr (LOD 3.0, VE 8.1%)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+}
+],
+"S98-004": [
+{
+"blk": 2494,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "FHB severity, incidence & spread | 2B | Xs13m25_8\u2013Xs24m15_6 (severity/inc.); Xs25m15_2\u2013Xs24m19_11 (spread) | Frontana | Severity 1999 (LOD 6.1, VE 8.7%) & 2002 (LOD 2.3, VE 5.9%); spread 2-yr (LOD 3.0, VE 8.1%)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+},
+{
+"blk": 2498,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "FHB severity, incidence & spread | 2B | Xs13m25_8\u2013Xs24m15_6 (severity/inc.); Xs25m15_2\u2013Xs24m19_11 (spread) | Frontana | Severity 1999 (LOD 6.1, VE 8.7%) & 2002 (LOD 2.3, VE 5.9%); spread 2-yr (LOD 3.0, VE 8.1%)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+}
+],
+"S98-007": [
+{
+"blk": 2494,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "Plant height (3 yrs) | 2B, 4B, 5A, 7D | Xgwm972, Xs13m25_9, Xbarc197, Xgwm44 | Frontana (taller) | Simultaneous fit VE 48.0%; 7D (VE 18.3%), 4B (VE 15.2%), 5A (VE 12.3%), 2B (VE 7.4%)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+},
+{
+"blk": 2498,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "Plant height (3 yrs) | 2B, 4B, 5A, 7D | Xgwm972, Xs13m25_9, Xbarc197, Xgwm44 | Frontana (taller) | Simultaneous fit VE 48.0%; 7D (VE 18.3%), 4B (VE 15.2%), 5A (VE 12.3%), 2B (VE 7.4%)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+}
+],
+"S98-010": [
+{
+"blk": 2494,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "FHB spread (Type II) | 6A, 5A, ND | Xgwm169 (6A); Xs12m25_9 (5A); Xs18m15_6\u2013Xs12m15_5 (ND) | Remus | 6A (2001 LOD 7.6, VE 2.9%; 2002 LOD 2.9, VE 7.5%); ND 2-yr (LOD 9.4, VE 23.1% in table)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+},
+{
+"blk": 2498,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "FHB spread (Type II) | 6A, 5A, ND | Xgwm169 (6A); Xs12m25_9 (5A); Xs18m15_6\u2013Xs12m15_5 (ND) | Remus | 6A (2001 LOD 7.6, VE 2.9%; 2002 LOD 2.9, VE 7.5%); ND 2-yr (LOD 9.4, VE 23.1% in table)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+}
+],
+"S98-012": [
+{
+"blk": 2494,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "FHB severity / incidence | 6B | Xs23m14_4 | Frontana | Severity 1999 (LOD 6.7, VE 6.6%) & 2002 (LOD 5.8, VE 5.5%); incidence 2002 (LOD 2.0, VE 2.7%)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+},
+{
+"blk": 2498,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "FHB severity / incidence | 6B | Xs23m14_4 | Frontana | Severity 1999 (LOD 6.7, VE 6.6%) & 2002 (LOD 5.8, VE 5.5%); incidence 2002 (LOD 2.0, VE 2.7%)",
+"hdr": "Heritability, correlations, and passive trait relationships"
+}
+],
+"PE6-267": [
+{
+"blk": 2590,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFs.sun-1BL | 1B | wPt-1403 | 2008 (Rep I) | 3.9 | 10 | 'Diamondbird' | 15.27% vs. 24.05% (8.78% reduction)",
+"hdr": "Core Findings: Phenotypic Skewness, Major QTLs & Pyramiding"
+}
+],
+"PE6-265": [
+{
+"blk": 2590,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFs.sun-3AL | 3A | tPt-6376 | 2008, 2009 | 7.1, 8.8 | 20, 23 | 'Diamondbird' | 11.15% vs. 28.58% (17.43% in 2008); 7.34% vs. 30.27% (22.93% in 2009)",
+"hdr": "Core Findings: Phenotypic Skewness, Major QTLs & Pyramiding"
+}
+],
+"PE6-268": [
+{
+"blk": 2590,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFs.sun-5BS | 5B | wPt-5737 | 2009 (Rep II) | 2.8 | 5 | 'Diamondbird' | 13.47% vs. 20.06% (6.58% reduction)",
+"hdr": "Core Findings: Phenotypic Skewness, Major QTLs & Pyramiding"
+}
+],
+"PE6-266": [
+{
+"blk": 2590,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFs.sun-6AS | 6A | wPt-6904 | 2008, 2009 | 6.1, 11.6 | 17, 25 | 'Diamondbird' | 10.96% vs. 28.30% (17.30% in 2008); 9.70% vs. 25.02% (15.32% in 2009)",
+"hdr": "Core Findings: Phenotypic Skewness, Major QTLs & Pyramiding"
+}
+],
+"PD6-074": [
+{
+"blk": 2598,
+"how": "name",
+"markers": [
+"QPm.vt-1BL"
+],
+"phys": [],
+"row": "QPm.vt-1BL | 1BL | 5.3 / 0.17 | 2.5 / 0.15 | 6.1 / 0.13 | 6.2 / 0.13 | Xgwm259-1B, Xbarc80-1B, Xbarc174-1B",
+"hdr": "Marker saturation and linkage map alignment"
+}
+],
+"V0631": [
+{
+"blk": 2602,
+"how": "name",
+"markers": [
+"QStb.NS-1B"
+],
+"phys": [],
+"row": "QStb.NS-1B | TA001769-0538 | 1B (345.15 cM) | 1BL:116633-116802 (TRIAE_CS42_1BL_TGACv1_030884_AA0102990) | 0.000147 | 9 | A (0.28)",
+"hdr": "Core Findings: Environment Effects, SNP QTLs & Haplotype Pyramiding"
+}
+],
+"V0633": [
+{
+"blk": 2602,
+"how": "name",
+"markers": [
+"QStb.NS-7A"
+],
+"phys": [],
+"row": "QStb.NS-7A | Excalibur_rep_c102327_102 | 7A (588.74 cM) | 7AL:31508-31587 (TRIAE_CS42_7AL_TGACv1_556069_AA1754410) | 0.000237 | 8 | G (0.30)",
+"hdr": "Core Findings: Environment Effects, SNP QTLs & Haplotype Pyramiding"
+}
+],
+"Y6-003": [
+{
+"blk": 2607,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "qLr.iiwbr.2B.1 | ASR (seedling) | 2B | 5 | 4.08\u20137.79 | TaDArTAG006007 \u2013 TaDArTAG006082 (TaDArTAG006002 in Table 4) | 8.08 | 13.26 | 77-1",
+"hdr": "Core Findings: Pathotype Responses, Field APR & Candidate Gene"
+}
+],
+"Y6-005": [
+{
+"blk": 2607,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "qLr.iiwbr.6B.1 | APR (adult plant) | 6B | 107 | 105.84\u2013108.19 | TaDArTAG006962 \u2013 TaDArTAG009481 | 3.8493 (3.8 in text) | 14.219 | Mixture of P. triticina (2021\u201322, 2022\u201323)",
+"hdr": "Core Findings: Pathotype Responses, Field APR & Candidate Gene"
+}
+],
+"S179-003": [
+{
+"blk": 2615,
+"how": "marker+chr",
+"markers": [],
+"phys": [],
+"row": "Putative QTL (LOD < 3.0) | 4BL | 'Stoa' | <3.0 | Xwg909 | 7.2 | 0.007 | Mean 42.4 vs. 33.0 / Median 42.6 vs. 33.9",
+"hdr": "Core Findings: Quantitative Inheritance, Complementary Parents & Combining QTLs"
+}
+],
+"PE6-275": [
+{
+"blk": 2627,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QDB.ui-6DL | DB14 | IWB12939\u2013IWB13935 (79.33\u201389.01) | IWB13935 (89.01) | 5.06 | 7.9 | 0.17",
+"hdr": "Major-gene inheritance and QTL synergy"
+},
+{
+"blk": 2627,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QDB.ui-6DL | DB16 | IWB77677\u2013IWB65209 (61.37\u2013110.38) | IWB13935 (89.01) | 5.56 | 8.22 | 0.19",
+"hdr": "Major-gene inheritance and QTL synergy"
+},
+{
+"blk": 2627,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QDB.ui-6DL | DB17 | IWB12939\u2013IWB59261 (77.33\u201396.56) | IWB74646 (87.45) | 20.38 | 29.5 | 0.53",
+"hdr": "Major-gene inheritance and QTL synergy"
+},
+{
+"blk": 2627,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QDB.ui-6DL | DB18 | IWB12939\u2013IWB59261 (77.33\u201396.56) | IWB13935 (89.01) | 20.46 | 33.36 | 0.53",
+"hdr": "Major-gene inheritance and QTL synergy"
+},
+{
+"blk": 2627,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QDB.ui-6DL | BLUP | IWB12939\u2013IWB59261 (77.33\u201396.56) | IWB13935 (89.01) | 17.36 | 19.61 | 0.47",
+"hdr": "Major-gene inheritance and QTL synergy"
+}
+],
+"PE6-276": [
+{
+"blk": 2627,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QDB.ui-7AL | DB14 | IWB71625\u2013IWB10573 (98.68\u2013125.99) | IWB54425 (118.54) | 6.01 | 6.56 | 0.2",
+"hdr": "Major-gene inheritance and QTL synergy"
+},
+{
+"blk": 2627,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QDB.ui-7AL | DB16 | IWB71625\u2013IWB5968 (94.68\u2013110.33) | IWB71625 (94.68) | 3.5 | 6.99 | 0.13",
+"hdr": "Major-gene inheritance and QTL synergy"
+},
+{
+"blk": 2627,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QDB.ui-7AL | DB17 | IWB71625\u2013IWB60245 (94.68\u2013114.56) | IWB5968 (109.56) | 9.32 | 25.98 | 0.29",
+"hdr": "Major-gene inheritance and QTL synergy"
+},
+{
+"blk": 2627,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QDB.ui-7AL | DB18 | IWB71625\u2013IWB10573 (104.9\u2013125.99) | IWB5968 (110.33) | 11.6 | 21.93 | 0.35",
+"hdr": "Major-gene inheritance and QTL synergy"
+},
+{
+"blk": 2627,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QDB.ui-7AL | BLUP | IWB71625\u2013IWB10573 (104.9\u2013125.99) | IWB5968 (110.33) | 12.97 | 14.88 | 0.38",
+"hdr": "Major-gene inheritance and QTL synergy"
+}
+],
+"PE6-105": [
+{
+"blk": 2663,
+"how": "name",
+"markers": [
+"QPm.ipk-1A"
+],
+"phys": [],
+"row": "QPm.ipk-1A | 1AS (distal) | Xgwm1223b, Xgwm0033a | 6.835 | 5.205 | Effective at both seedling and adult stages; near Pm3 on 1AS",
+"hdr": "Weidner et al. (2012) (Plant Genetic Resources: Characterization and Utilization, 10(2): 137\u2013140) mapped powdery mildew (Blumeria graminis f. sp. tritici) resistance derived from Aegilops markgrafii (syn. Ae. caudata, 2n = 2x = 14, accession 'S 740-69') in two bread wheat ('Alcedo' background) intro"
+}
+],
+"PE6-106": [
+{
+"blk": 2663,
+"how": "name",
+"markers": [
+"QPm.ipk-7A"
+],
+"phys": [],
+"row": "QPm.ipk-7A | 7AL (distal) | Xgwm0698, Xgwm1060 | 13.448 | 0.141 | Seedling-effective only; distal 7AL position aligns closer to Pm1 than Pm37",
+"hdr": "Weidner et al. (2012) (Plant Genetic Resources: Characterization and Utilization, 10(2): 137\u2013140) mapped powdery mildew (Blumeria graminis f. sp. tritici) resistance derived from Aegilops markgrafii (syn. Ae. caudata, 2n = 2x = 14, accession 'S 740-69') in two bread wheat ('Alcedo' background) intro"
+}
+],
+"PE6-279": [
+{
+"blk": 2679,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QYr.nwafu-4BL | M/P (4 env) & Z/P (4 env); major stable | AX-110963704\u2013AX-110564812 (M/P); AX-110963704\u2013AX-110519862 (Z/P & consensus) | 17.0\u201320.9 (33.2\u201338.8% M/P); 30.5\u201339.7 (45.6\u201355.0% Z/P) | 14.6\u201320.9 (30.5\u201342.0% M/P); 26.6\u201332.8 (42.4\u201349.5% Z/P) | 4.5 Mb consensus interval in bin 4BL5-0.86-1.00; ",
+"hdr": "Core Findings: Genome-Wide Mapping vs. BSA, QYr.nwafu-4BL & QTL Stacking"
+},
+{
+"blk": 2683,
+"how": "name",
+"markers": [
+"QYr.nwafu-4BL"
+],
+"phys": [],
+"row": "QYr.nwafu-4BL | 4BL | AX-89362089 (SNP18) | 91.75 | 640.1 | A/C (0.17) | 3.98\u20137.60 | 1.4\u20133.4 | CYR23, CYR29, CYR31, CYR32, CYR33, CYR34, V26/CH42, V26/Lab, V26/SX, V26/SC | Novel + YrRC",
+"hdr": "Reference: Wu, J., Huang, S., Zeng, Q., Liu, S., Wang, Q., Mu, J., Yu, S., Han, D., & Kang, Z. (2018). Comparative genome-wide mapping versus extreme pool-genotyping and development of diagnostic SNP markers linked to QTL for adult plant resistance to stripe rust in common wheat. Theoretical and App"
+}
+],
+"PE6-161": [
+{
+"blk": 2704,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QYr.sicau-3DL | IT, DS | chr3D_316005403 | 3D | 316005403 | G | 4.01\u20135.95 | 9.18\u201314.66",
+"hdr": "Core Findings: Germplasm Screening, GWAS Loci, and Candidate Genes"
+}
+],
+"V0457": [
+{
+"blk": 2712,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QFhb.hbaas-3AS | AX-110551014\u2013AX-111652951 | 54.8\u201367.6 | 2019JZ, Mean | 2.6\u20138.5 | 2.9\u20136.6 | 2.4\u20133.1 | Single environment + Mean",
+"hdr": "Quantitative resistance (H\u00b2 = 0.78) and six FHB QTLs"
+}
+],
+"PE6-123": [
+{
+"blk": 2751,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QYr.gaas-5AL | 5AL | Ax-109948955 (0.5 cM) \u2013 Ax-108798241 (1.1 cM) | All 5 environments (Zhongliang 2015, Chengdu 2015/2016, Gangu 2015/2016); 6.5%\u20139.3% | Resistance allele lowers MDS (P < 0.05)",
+"hdr": "Core Findings: Phenotypic Variation, BSA/KASP Mapping, and QTL Effects"
+}
+],
+"PE6-124": [
+{
+"blk": 2751,
+"how": "name",
+"markers": [],
+"phys": [],
+"row": "QYr.gaas-7AL | 7AL | Ax-110361069 (0.5 cM) \u2013 Ax-108759561 (0.7 cM) | 2 environments (Gangu 2015: 6.2%; Gangu 2016: 7.3%) | Resistance allele lowers MDS (P < 0.05)",
+"hdr": "Core Findings: Phenotypic Variation, BSA/KASP Mapping, and QTL Effects"
+}
+],
+"V0356": [
+{
+"blk": 2774,
+"how": "name",
+"markers": [
+"12.8275",
+"Between SNP7A-4 (27.53 cM) and SNP7A-25 (79.52 cM); SNP7A-8 (0 cM), SNP7A-5 (13.27 cM), SNP7A-30 (94.79 cM), SNP7A-14 (113.17 cM)"
+],
+"phys": [
+"Physical Span & Comparison to Prior Loci: Broad ~300 Mb (~40% of 7A) region overlapping prior 7A FHB QTLs (Goddard et al. 2021; Zhang et al. 2021b)"
+],
+"row": "QFhb.nwafu-7A | 7A | 12.8275 | Between SNP7A-4 (27.53 cM) and SNP7A-25 (79.52 cM); SNP7A-8 (0 cM), SNP7A-5 (13.27 cM), SNP7A-30 (94.79 cM), SNP7A-14 (113.17 cM) | Broad ~300 Mb (~40% of 7A) region overlapping prior 7A FHB QTLs (Goddard et al. 2021; Zhang et al. 2021b)",
+"hdr": "QTL | Chr | Peak LOD | Flanking / Linked AS-PCR Markers & Map Positions (cM) | Physical Span & Comparison to Prior Loci"
+}
+],
+"S138-002": [
+{
+"blk": 2887,
+"how": "marker+chr",
+"markers": [
+"Xgwm140\u2013Xgpw1077"
+],
+"phys": [],
+"row": "2018BD | 1B | QLr.hbau-1BL.1 | Xgwm140\u2013Xgpw1077 | 4.2 | 10.66 | -2.06 | 46.57 | OD",
+"hdr": "Environment | Chr | QTL | Marker Intervals | LOD | PVE (%) | Additive Effect | Dominance Effect | DR"
+},
+{
+"blk": 2887,
+"how": "name",
+"markers": [
+"Xgpw1077\u2013Xcfa2147.1"
+],
+"phys": [],
+"row": "2018BD | 1B | QLr.hbau-1BL.2 | Xgpw1077\u2013Xcfa2147.1 | 2.82 | 3.37 | -3.63 | -5.92 | OD",
+"hdr": "Environment | Chr | QTL | Marker Intervals | LOD | PVE (%) | Additive Effect | Dominance Effect | DR"
+},
+{
+"blk": 2887,
+"how": "name",
+"markers": [
+"Xgpw1077\u2013Xcfa2147.1"
+],
+"phys": [],
+"row": "2020BD | 1B | QLr.hbau-1BL.2 | Xgpw1077\u2013Xcfa2147.1 | 3.79 | 5.44 | -7.68 | -4.41 | PD",
+"hdr": "Environment | Chr | QTL | Marker Intervals | LOD | PVE (%) | Additive Effect | Dominance Effect | DR"
+}
+],
+"PE6-304": [
+{
+"blk": 2951,
+"how": "name",
+"markers": [
+"Xgwm533.2\u2013Xgwm493 (10.7 cM)"
+],
+"phys": [],
+"row": "QYrcx.nafu-3BS | 3BS | Xgwm533.2\u2013Xgwm493 (10.7 cM) | Yangling 2013 | 7.4 | 17.3 | -10.5 | 17.3 | 38.1 | -1.4",
+"hdr": "QTL | Chr Arm | Marker Interval (Span) | Env & Year | DS LOD | DS PVE (%) | DS Add | IT LOD | IT PVE (%) | IT Add"
+},
+{
+"blk": 2951,
+"how": "name",
+"markers": [
+"Xgwm533.2\u2013Xgwm493 (10.7 cM)"
+],
+"phys": [],
+"row": "QYrcx.nafu-3BS | 3BS | Xgwm533.2\u2013Xgwm493 (10.7 cM) | Tianshui 2013 | 6.5 | 18.2 | -12 | 9.8 | 29.9 | -1.5",
+"hdr": "QTL | Chr Arm | Marker Interval (Span) | Env & Year | DS LOD | DS PVE (%) | DS Add | IT LOD | IT PVE (%) | IT Add"
+},
+{
+"blk": 2951,
+"how": "name",
+"markers": [
+"Xgwm533.2\u2013Xgwm493 (10.7 cM)"
+],
+"phys": [],
+"row": "QYrcx.nafu-3BS | 3BS | Xgwm533.2\u2013Xgwm493 (10.7 cM) | Yangling 2014 | 7.6 | 17.5 | -10.7 | 12.3 | 27.4 | -1.3",
+"hdr": "QTL | Chr Arm | Marker Interval (Span) | Env & Year | DS LOD | DS PVE (%) | DS Add | IT LOD | IT PVE (%) | IT Add"
+},
+{
+"blk": 2951,
+"how": "name",
+"markers": [
+"Xgwm533.2\u2013Xgwm493 (10.7 cM)"
+],
+"phys": [],
+"row": "QYrcx.nafu-3BS | 3BS | Xgwm533.2\u2013Xgwm493 (10.7 cM) | Tianshui 2014 | 8.6 | 20.1 | -10.8 | 9.7 | 29.1 | -1.5",
+"hdr": "QTL | Chr Arm | Marker Interval (Span) | Env & Year | DS LOD | DS PVE (%) | DS Add | IT LOD | IT PVE (%) | IT Add"
+}
+],
+"PE6-305": [
+{
+"blk": 2951,
+"how": "name",
+"markers": [
+"Xwgp5471\u2013Xwgp5576 (4.6 cM)"
+],
+"phys": [],
+"row": "QYrcx.nafu-6AL | 6AL | Xwgp5471\u2013Xwgp5576 (4.6 cM) | Yangling 2013 | 5.5 | 12.9 | -4.2 | 3.4 | 9.7 | -0.4",
+"hdr": "QTL | Chr Arm | Marker Interval (Span) | Env & Year | DS LOD | DS PVE (%) | DS Add | IT LOD | IT PVE (%) | IT Add"
+},
+{
+"blk": 2951,
+"how": "name",
+"markers": [
+"Xwgp5471\u2013Xwgp5576 (4.6 cM)"
+],
+"phys": [],
+"row": "QYrcx.nafu-6AL | 6AL | Xwgp5471\u2013Xwgp5576 (4.6 cM) | Tianshui 2013 | 6 | 19.8 | -1.6 | 3.9 | 11.5 | -0.3",
+"hdr": "QTL | Chr Arm | Marker Interval (Span) | Env & Year | DS LOD | DS PVE (%) | DS Add | IT LOD | IT PVE (%) | IT Add"
+},
+{
+"blk": 2951,
+"how": "name",
+"markers": [
+"Xwgp5471\u2013Xwgp5576 (4.6 cM)"
+],
+"phys": [],
+"row": "QYrcx.nafu-6AL | 6AL | Xwgp5471\u2013Xwgp5576 (4.6 cM) | Yangling 2014 | 5.3 | 13 | -5.6 | 5.2 | 11 | -0.3",
+"hdr": "QTL | Chr Arm | Marker Interval (Span) | Env & Year | DS LOD | DS PVE (%) | DS Add | IT LOD | IT PVE (%) | IT Add"
+},
+{
+"blk": 2951,
+"how": "name",
+"markers": [
+"Xwgp5471\u2013Xwgp5576 (4.6 cM)"
+],
+"phys": [],
+"row": "QYrcx.nafu-6AL | 6AL | Xwgp5471\u2013Xwgp5576 (4.6 cM) | Tianshui 2014 | 5.3 | 13 | -8.6 | 3.6 | 10.8 | -0.3",
+"hdr": "QTL | Chr Arm | Marker Interval (Span) | Env & Year | DS LOD | DS PVE (%) | DS Add | IT LOD | IT PVE (%) | IT Add"
+}
+],
+"PE6-307": [
+{
+"blk": 2967,
+"how": "name",
+"markers": [
+"AX-109583610\u2013AX-110907562 (3.0 cM)"
+],
+"phys": [
+"GWAS / Map Physical (Mb): 653.75\u2013655.52 (651.96\u2013657.26 map; 652.0\u2013654.5 Table 2)"
+],
+"row": "QYrSM155.1 | 2BL | AX-109583610\u2013AX-110907562 (3.0 cM) | 653.75\u2013655.52 (651.96\u2013657.26 map; 652.0\u2013654.5 Table 2) | IT-YL 2018 | 21 | 39.6 | -1",
+"hdr": "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physical (Mb) | Environment / Trait | LOD | PVE (%) | Add"
+},
+{
+"blk": 2967,
+"how": "name",
+"markers": [
+"AX-109583610\u2013AX-110907562 (3.0 cM)"
+],
+"phys": [
+"GWAS / Map Physical (Mb): 653.75\u2013655.52"
+],
+"row": "QYrSM155.1 | 2BL | AX-109583610\u2013AX-110907562 (3.0 cM) | 653.75\u2013655.52 | DS-YL 2018 | 31.1 | 47.9 | -13.3",
+"hdr": "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physical (Mb) | Environment / Trait | LOD | PVE (%) | Add"
+},
+{
+"blk": 2967,
+"how": "name",
+"markers": [
+"AX-109583610\u2013AX-110907562 (3.0 cM)"
+],
+"phys": [
+"GWAS / Map Physical (Mb): 653.75\u2013655.52"
+],
+"row": "QYrSM155.1 | 2BL | AX-109583610\u2013AX-110907562 (3.0 cM) | 653.75\u2013655.52 | IT-JY 2018 | 20.1 | 38.7 | -0.9",
+"hdr": "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physical (Mb) | Environment / Trait | LOD | PVE (%) | Add"
+},
+{
+"blk": 2967,
+"how": "name",
+"markers": [
+"AX-109583610\u2013AX-110907562 (3.0 cM)"
+],
+"phys": [
+"GWAS / Map Physical (Mb): 653.75\u2013655.52"
+],
+"row": "QYrSM155.1 | 2BL | AX-109583610\u2013AX-110907562 (3.0 cM) | 653.75\u2013655.52 | DS-JY 2018 | 39.6 | 49.9 | -14",
+"hdr": "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physical (Mb) | Environment / Trait | LOD | PVE (%) | Add"
+},
+{
+"blk": 2967,
+"how": "name",
+"markers": [
+"AX-109583610\u2013AX-110907562 (3.0 cM)"
+],
+"phys": [
+"GWAS / Map Physical (Mb): 653.75\u2013655.52"
+],
+"row": "QYrSM155.1 | 2BL | AX-109583610\u2013AX-110907562 (3.0 cM) | 653.75\u2013655.52 | IT-YL 2019 | 25.6 | 44 | -1.4",
+"hdr": "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physical (Mb) | Environment / Trait | LOD | PVE (%) | Add"
+},
+{
+"blk": 2967,
+"how": "name",
+"markers": [
+"AX-109583610\u2013AX-110907562 (3.0 cM)"
+],
+"phys": [
+"GWAS / Map Physical (Mb): 653.75\u2013655.52"
+],
+"row": "QYrSM155.1 | 2BL | AX-109583610\u2013AX-110907562 (3.0 cM) | 653.75\u2013655.52 | DS-YL 2019 | 27.4 | 45.9 | -15.7",
+"hdr": "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physical (Mb) | Environment / Trait | LOD | PVE (%) | Add"
+},
+{
+"blk": 2967,
+"how": "name",
+"markers": [
+"AX-109583610\u2013AX-110907562 (3.0 cM)"
+],
+"phys": [
+"GWAS / Map Physical (Mb): 653.75\u2013655.52"
+],
+"row": "QYrSM155.1 | 2BL | AX-109583610\u2013AX-110907562 (3.0 cM) | 653.75\u2013655.52 | IT-BLUP | 22.2 | 40.8 | -1.1",
+"hdr": "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physical (Mb) | Environment / Trait | LOD | PVE (%) | Add"
+},
+{
+"blk": 2967,
+"how": "name",
+"markers": [
+"AX-109583610\u2013AX-110907562 (3.0 cM)"
+],
+"phys": [
+"GWAS / Map Physical (Mb): 653.75\u2013655.52"
+],
+"row": "QYrSM155.1 | 2BL | AX-109583610\u2013AX-110907562 (3.0 cM) | 653.75\u2013655.52 | DS-BLUP | 32.7 | 47.9 | -14.3",
+"hdr": "QTL | Chr Arm | Genetic Interval (Span) | GWAS / Map Physical (Mb) | Environment / Trait | LOD | PVE (%) | Add"
+}
+],
+"K0695": [
+{
+"blk": 2985,
+"how": "name",
+"markers": [
+"1103038|F|0",
+"Xwmc41"
+],
+"phys": [],
+"row": "FHB index-2010 | QFhs.cim_2D | 2D | 1103038|F|0 | Xwmc41 | 2.9 | 13 | -2.3",
+"hdr": "Trait / Year | QTL | Chr | Left Marker | Right Marker | LOD | PVE (%) | Add"
+},
+{
+"blk": 2985,
+"how": "name",
+"markers": [
+"1103038|F|0",
+"Xwmc41"
+],
+"phys": [],
+"row": "FHB index-2011 | QFhs.cim_2D | 2D | 1103038|F|0 | Xwmc41 | 7.9 | 22.2 | -5.5",
+"hdr": "Trait / Year | QTL | Chr | Left Marker | Right Marker | LOD | PVE (%) | Add"
+},
+{
+"blk": 2985,
+"how": "name",
+"markers": [
+"1103038|F|0",
+"Xwmc41"
+],
+"phys": [],
+"row": "FHB index-AVE | QFhs.cim_2D | 2D | 1103038|F|0 | Xwmc41 | 9.2 | 25 | -4.8",
+"hdr": "Trait / Year | QTL | Chr | Left Marker | Right Marker | LOD | PVE (%) | Add"
+}
+],
+"K0696": [
+{
+"blk": 2985,
+"how": "name",
+"markers": [
+"10102201|F|0",
+"1049178|F|0"
+],
+"phys": [],
+"row": "FHB index-2010 | QFhs.cim_7A | 7A | 10102201|F|0 | 1049178|F|0 | 2.1 | 8.5 | -1.8",
+"hdr": "Trait / Year | QTL | Chr | Left Marker | Right Marker | LOD | PVE (%) | Add"
+},
+{
+"blk": 2985,
+"how": "name",
+"markers": [
+"1091331|F|0",
+"1001275|F|0"
+],
+"phys": [],
+"row": "FHB index-2011 | QFhs.cim_7A | 7A | 1091331|F|0 | 1001275|F|0 | 2.3 | 5 | -2.6",
+"hdr": "Trait / Year | QTL | Chr | Left Marker | Right Marker | LOD | PVE (%) | Add"
+},
+{
+"blk": 2985,
+"how": "name",
+"markers": [
+"1049178|F|0",
+"1090541|F|0"
+],
+"phys": [],
+"row": "FHB index-AVE | QFhs.cim_7A | 7A | 1049178|F|0 | 1090541|F|0 | 2 | 4.2 | -2",
+"hdr": "Trait / Year | QTL | Chr | Left Marker | Right Marker | LOD | PVE (%) | Add"
+}
+]
+}
