@@ -1,6 +1,11 @@
 import json,re,collections,unicodedata
 S='/tmp/claude-0/-home-claude/00583e43-a309-532b-9f1b-7957bcf4ea95/scratchpad/'
 d=json.load(open('attr4.json'));B=d['B'];AS=d['assign']
+PA={int(k):v for k,v in json.load(open('pieces_assign.json')).items()}
+for _n,_b in enumerate(B):
+    if AS[_n] is None:
+        _v=[PA[i] for i in _b['rows'] if i in PA and PA[i]]
+        if _v: AS[_n]=collections.Counter(_v).most_common(1)[0][0]
 def an(s): return unicodedata.normalize('NFKD',str(s)).encode('ascii','ignore').decode()
 def nz(s): return re.sub(r'[^a-z0-9]','',an(s).lower())
 CHR=re.compile(r'(?<![0-9A-Za-z])([1-7][ABD])(S|L)?(?![A-Za-z0-9])')

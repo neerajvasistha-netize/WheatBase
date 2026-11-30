@@ -59,6 +59,8 @@ byurl=collections.defaultdict(list);byshort=collections.defaultdict(list)
 for k,s in SRC.items(): byurl[str(s.get('url','')).lower().rstrip('/')].append(k);byshort[s.get('short','')].append(k)
 recs_by_src=collections.defaultdict(list)
 TONG=[r for r in AL['reports'] if r.get('source')=='Tong2024TAG']
+NAMEIDX=collections.defaultdict(list)
+for _r in AL['reports']: NAMEIDX[(re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',str(_r.get('name',''))).encode('ascii','ignore').decode().lower()),_r.get('chr'))].append(_r)
 for r in AL['reports']: recs_by_src[r.get('source')].append(r)
 out_upd={};out_new=[];log=collections.Counter();unplaced=[];report=[]
 nid=0
@@ -76,7 +78,14 @@ for pk,loci in LO.items():
         for dd,rx in TRD:
             if re.search(rx,ct): pdis=dd;break
     src=pk
+    _ex=[]
     for L in loci:
+        if ' & ' in L['name']:
+            for part in L['name'].split(' & '):
+                m=re.search(r'([1-7][ABD])',part)
+                if re.match(r'Q',part.strip()) and m: _ex.append(dict(L,name=part.strip(),chr=m.group(1)))
+        else: _ex.append(L)
+    for L in _ex:
         ch=L['chr']
         if re.match(r'(TraesCS|ENSRNA|Other|Various|Several|Total|Unknown|Candidate|Novel)',L['name'],re.I) or ' ' in L['name'].strip() and not re.match(r'Q',L['name']):
             mk=[m for m in L['markers'] if not re.match(r'TraesCS|\d+$',m)]
@@ -92,6 +101,9 @@ for pk,loci in LO.items():
             if nz(r.get('name',''))==k or (k and len(k)>=6 and (nz(r.get('name','')).startswith(k) or k.startswith(nz(r.get('name',''))) and len(nz(r.get('name','')))>=6)): hit=r;break
         if not hit and len(L['name'])>=6:
             hit=next((r for r in ex if r.get('chr')==ch and re.search(r'(?<![\w.])'+re.escape(L['name'])+r'(?![\w.])',(r.get('note') or '')+' '+(r.get('evidence') or ''))),None)
+        if not hit and k and len(k)>=6:
+            _sur=nz(ref.split()[0])
+            hit=next((r for r in NAMEIDX.get((k,ch),[]) if nz(SRC.get(r.get('source'),{}).get('short','').split(' ')[0] if SRC.get(r.get('source'),{}).get('short') else '')==_sur),None)
         if not hit and k and len(k)>=6:
             hit=next((r for r in TONG if r.get('chr')==ch and nz(r.get('name',''))==k),None)
         if not hit and mks:
