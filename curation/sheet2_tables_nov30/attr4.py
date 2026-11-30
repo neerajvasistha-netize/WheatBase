@@ -46,9 +46,9 @@ for b in B:
     while j<len(pos) and len(texts)<4:
         t=ref_at[pos[j]];texts.append(t)
         # stop after first citation-like reference (Reference:/citation); filenames may follow
-        if is_citation_line(t) and not t.startswith('Reference for'): break
+        if is_citation_line(t) and not t.startswith('Reference for') and len(re.sub(r'^References?:?\s*','',t).strip())>=25: break
         j+=1
-    cit=next((t for t in texts if is_citation_line(t) and not t.startswith('Reference for')),None)
+    cit=next((t for t in texts if is_citation_line(t) and not t.startswith('Reference for') and len(re.sub(r'^References?:?\s*','',t).strip())>=25),None)
     if cit and (not year(cit) or len(re.sub(r'^References?:?\s*','',cit).strip())<25): cit=None
     if not cit:
         k=None
