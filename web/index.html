@@ -521,7 +521,7 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
   <div class="tbl-wrap" id="recWrap" hidden><table id="tbl"><thead><tr>
     <th data-sort="name">Locus / gene</th><th data-sort="cls">Class</th><th data-sort="disease">Disease</th><th data-sort="chr">Chr</th>
     <th data-sort="start" class="r">Start</th><th data-sort="end" class="r">End</th><th data-sort="peak" class="r">Peak</th>
-    <th data-sort="marker">Marker</th><th data-sort="lod" class="r" title="LOD reported by the paper; for QTL without one, the default LOD 2.5 used for meta-QTL analysis is shown in italics">LOD</th><th data-sort="grade">Grade</th><th data-sort="source">Reference</th></tr></thead><tbody></tbody></table></div>
+    <th data-sort="marker">Marker</th><th data-sort="lod" class="r" title="LOD reported by the original source; blank when not given">LOD</th><th data-sort="grade">Grade</th><th data-sort="source">Reference</th></tr></thead><tbody></tbody></table></div>
 </section>
 
 <section class="view" id="v-region">
@@ -954,7 +954,7 @@ function renderIdeo(list){const A=st.asm,CL=ALEN[A]||CHR;const W=1000,LM=52,top=
 /* Average LOD for meta-QTL projection when a QTL has no LOD: mean of the other QTL of the same paper, else of the same disease, else of all QTL (LOD below 1 ignored). */
 let LODAVG=null,LODAVGN=-1;
 function lodOf(r){const m=String(r.stat||"").match(/\bLOD\b[^0-9]{0,6}(\d+(?:\.\d+)?)/i);return m?+m[1]:null;}
-function lodAvg(r){if(!r||r.cls!=="QTL"||lodOf(r)!=null)return null;return {v:2.5,basis:"LOD not given by the paper; default LOD 2.5 used for meta-QTL analysis",n:0};}
+function lodAvg(r){return null;}
 function lodCell(r){const v=lodOf(r);if(v!=null)return esc(String(v));const a=lodAvg(r);return a?`<i class="muted" title="${esc(a.basis)}">${a.v} default</i>`:"";}
 /* search: highlight matching records, and set trait, chromosome, class and From/To to the loci found */
 function qStr(){return ($("#q").value||"").trim().toLowerCase();}
