@@ -394,6 +394,8 @@ td.num{font-size:13px}
 .extabs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.extab{border:1px solid var(--chrom-edge);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer}.extab.on{background:var(--brand);border-color:var(--brand);color:#fff}
 .gvtog{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:4px 0 8px;padding:8px 10px;background:var(--field,#f4f7f5);border-radius:8px}.gvtog label{display:inline-flex;align-items:center;gap:4px;cursor:pointer}.gvtog .sw{width:10px;height:10px;border-radius:2px;display:inline-block}
 .trsel{position:relative;display:inline-block;margin-left:10px;vertical-align:middle}
+.trw .trsel{display:block;margin:0}
+.mselb.partial{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
 .trbtn{display:inline-flex!important;align-items:center;gap:8px;min-height:34px!important;padding:4px 8px 4px 12px!important;font:600 13.5px var(--body)!important;background:var(--brand)!important;border-color:var(--brand)!important;color:#fff!important;border-radius:999px!important;box-shadow:0 2px 8px rgba(31,90,58,.25)!important;transition:transform .12s,box-shadow .12s}
 .trbtn:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(31,90,58,.32)!important}
 .trbtn .trbadge{background:#ffd23f;color:#3a2e00;border-radius:999px;padding:2px 9px;font:700 12px var(--body)}
@@ -503,9 +505,9 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
   
   </div>
   <div class="filters" id="homeFilt">
-    <span class="trsel"><button type="button" class="btn trbtn" id="trBtn" aria-haspopup="true" aria-expanded="false" aria-controls="trMenu"><svg class="tricon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2 3h12l-4.6 5.4V13l-2.8 1.2V8.4z" fill="currentColor"/></svg><span>Explore by trait</span><span class="trbadge" id="trLab">All 32 diseases</span><span class="trchev" aria-hidden="true">▾</span></button><div class="trmenu" id="trMenu" role="dialog" aria-label="Choose traits to show" hidden></div></span>
     <label for="q">Search name, marker, gene or source<input type="search" id="q" placeholder="e.g. Tsn1, 5B, Fhb1, AX-94"></label>
     <label for="fChr">Chromosome<select id="fChr"><option value="">All</option></select></label>
+    <div class="mselw trw"><span class="msl" id="trTitle">Trait</span><span class="trsel"><button type="button" class="mselb" id="trBtn" aria-haspopup="true" aria-expanded="false" aria-controls="trMenu" aria-labelledby="trTitle trLab"><span id="trLab">All traits</span><span aria-hidden="true">▾</span></button><div class="trmenu" id="trMenu" role="dialog" aria-label="Choose traits to show" hidden></div></span></div>
     <div class="mselw"><span class="msl" id="fClsLab">Class</span><div class="msel" id="fCls" role="group" aria-labelledby="fClsLab"><button type="button" class="mselb" id="fClsBtn" aria-haspopup="true" aria-expanded="false" aria-controls="fClsP"><span id="fClsTxt">All classes</span><span aria-hidden="true">▾</span></button><div class="mselp" id="fClsP" hidden></div></div></div>
     <label for="fFrom">From (Mb)<input class="mb" type="number" id="fFrom" step="0.1" min="0"></label>
     <label for="fTo">To (Mb)<input class="mb" type="number" id="fTo" step="0.1" min="0"></label>
@@ -955,7 +957,7 @@ function mapDefault(){const n=mapNames();st.dOn=new Set(n.length?[n[0]]:[]);}
 function renderLegend(){renderMapLegend(filtered());renderTraitMenu();}
 function renderMapLegend(list){if(!st.dOnInit){st.dOnInit=true;mapDefault();}const c=mapCounts(list);
   const on=mapNames().filter(n=>st.dOn.has(n));const N=mapNames().length;
-  $("#legend").innerHTML=!on.length?`<span class="muted small">No trait selected: choose one or more in "Explore by trait" above the map</span>`:
+  $("#legend").innerHTML=!on.length?`<span class="muted small">No trait selected: choose one or more under "Trait" in the filters below the map</span>`:
     on.length===N?`<span class="dchip">All traits (colour = trait; hover a mark for its name)</span>`:
     on.length<=8?`<div class="maptrait">${on.map(n=>`<span class="dchip"><span class="sw" style="background:${DCOL[n]||"#888"}"></span>${esc(n)}</span>`).join("")}</div>`:
     `<span class="dchip">${on.length} traits (colour = trait; hover a mark for its name)</span>`;}
