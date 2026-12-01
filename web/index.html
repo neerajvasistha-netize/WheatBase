@@ -395,6 +395,8 @@ td.num{font-size:13px}
 .gvtog{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:4px 0 8px;padding:8px 10px;background:var(--field,#f4f7f5);border-radius:8px}.gvtog label{display:inline-flex;align-items:center;gap:4px;cursor:pointer}.gvtog .sw{width:10px;height:10px;border-radius:2px;display:inline-block}
 .trsel{position:relative;display:inline-block;margin-left:10px;vertical-align:middle}
 .trw .trsel{display:block;margin:0}
+.tbl .c-don{min-width:120px;padding-right:22px}
+.tbl .c-cty{min-width:80px;padding-left:14px;padding-right:18px}
 .mselb.partial{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
 .trbtn{display:inline-flex!important;align-items:center;gap:8px;min-height:34px!important;padding:4px 8px 4px 12px!important;font:600 13.5px var(--body)!important;background:var(--brand)!important;border-color:var(--brand)!important;color:#fff!important;border-radius:999px!important;box-shadow:0 2px 8px rgba(31,90,58,.25)!important;transition:transform .12s,box-shadow .12s}
 .trbtn:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(31,90,58,.32)!important}
@@ -523,7 +525,7 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
   <div class="tbl-wrap" id="recWrap" hidden><table id="tbl"><thead><tr>
     <th data-sort="name">Locus / gene</th><th data-sort="cls">Class</th><th data-sort="disease">Disease</th><th data-sort="chr">Chr</th>
     <th data-sort="start" class="r">Start</th><th data-sort="end" class="r">End</th><th data-sort="peak" class="r">Peak</th>
-    <th data-sort="marker">Marker</th><th data-sort="lod" class="r" title="LOD reported by the original source; blank when not given">LOD</th><th data-sort="grade">Grade</th><th data-sort="donor" title="Genotype that carries the resistance allele or gene; not applicable to association (GWAS) panels">Resistance source</th><th data-sort="country" title="Country where the study (phenotyping) was conducted">Country</th><th data-sort="source">Reference</th></tr></thead><tbody></tbody></table></div>
+    <th data-sort="marker">Marker</th><th data-sort="lod" class="r" title="LOD reported by the original source; blank when not given">LOD</th><th data-sort="grade">Grade</th><th data-sort="donor" class="c-don" title="Genotype that carries the resistance allele or gene; not applicable to association (GWAS) panels">Resistance source</th><th data-sort="country" class="c-cty" title="Country where the study (phenotyping) was conducted">Country</th><th data-sort="source">Reference</th></tr></thead><tbody></tbody></table></div>
 </section>
 
 <section class="view" id="v-region">
@@ -1001,7 +1003,7 @@ function renderTable(){LODAVG=null;const list=filtered();renderIdeo(list);const 
     const hq=qHit(r);return `<tr data-id="${r.id}"${hq?' class="qhit"':''}><td class="loc"><b>${hq?markQ(r.name):esc(r.name)}</b></td><td>${esc(r.cls)}</td>
     <td><span class="dchip"><span class="sw" style="background:${DCOL[r.disease]||"#888"}"></span>${esc(r.disease)}</span></td>
     <td>${esc(c.chr||r.chr)}</td>${na?`<td class="num muted" colspan="3" title="No physical position in the paper; shown in the table only">${r.arm?esc(r.arm)+" arm only":"chromosome only"}</td>`:`<td class="num">${fmt(c.start)}</td><td class="num">${fmt(c.end)}</td><td class="num">${fmt(c.peak!=null&&c.peak!==""?c.peak:(c.start!=null&&c.end!=null&&c.start!==""?(+c.start + +c.end)/2:""))}${fl?` <span class="muted" title="${esc(FLAGTXT[fl]||fl)}">⚑</span>`:""}</td>`}
-    <td class="small mono mk" title="${esc(r.marker)}">${esc(r.marker)}</td><td class="num">${lodCell(r)}</td><td><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></td><td class="small">${donorOf(r)==="GWAS panel"?'<span class="muted" title="Association study: the resistance comes from many panel members, not one genotype">GWAS panel</span>':esc(donorOf(r))}</td><td class="small">${esc(countryOf(r))}</td><td class="small ref">${srcLink(r.source)}</td></tr>`;}).join("")
+    <td class="small mono mk" title="${esc(r.marker)}">${esc(r.marker)}</td><td class="num">${lodCell(r)}</td><td><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></td><td class="small c-don">${donorOf(r)==="GWAS panel"?'<span class="muted" title="Association study: the resistance comes from many panel members, not one genotype">GWAS panel</span>':esc(donorOf(r))}</td><td class="small c-cty">${esc(countryOf(r))}</td><td class="small ref">${srcLink(r.source)}</td></tr>`;}).join("")
     :`<tr><td colspan="13" class="empty">No reports match these filters.</td></tr>`;
   document.querySelectorAll("#tbl th").forEach(th=>{th.classList.toggle("asc",th.dataset.sort===st.sort.k&&st.sort.dir===1);th.classList.toggle("desc",th.dataset.sort===st.sort.k&&st.sort.dir===-1);});}
 function renderDrawer(id){const r=st.reports[id];const d=$("#drawer");if(!r){d.classList.remove("on");return;}st.sel=id;
