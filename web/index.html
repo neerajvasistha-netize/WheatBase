@@ -3545,18 +3545,20 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
 </script>
 <script>
 /* miRNA column: predicted miRNA regulators (miRBase tae miRNAs; psRNATarget-style scoring) added next to the gene ID in every gene table */
-(function(){let MIR=null,loading=null,REV=null;
-  function load(){if(MIR||loading)return loading;loading=fetch("mirna_targets.json").then(r=>r.ok?r.json():{}).then(j=>{MIR=j;loading=null;scan();}).catch(()=>{MIR={};});return loading;}
+(function(){let MIR=null,loading=null,REV=null,FAM={};
+  function load(){if(MIR||loading)return loading;fetch("mirna_families.json").then(r=>r.ok?r.json():{}).then(j=>{FAM=j;}).catch(()=>{});loading=fetch("mirna_targets.json").then(r=>r.ok?r.json():{}).then(j=>{MIR=j;loading=null;scan();}).catch(()=>{MIR={};});return loading;}
+  const famOf=n=>{const m=String(n).match(/miR(\d+)/);if(!m)return null;const k="miR"+m[1];return FAM[k]?[k,FAM[k]]:null;};
+  const nice=n=>String(n).replace(/tae-/g,"").replace(/-cons$/,"*");
   function rev(){if(REV)return REV;REV=new Map();try{const G=genesAll();for(const c of CHRS)for(const g of (G.g[c]||[])){const v=gid21(c,g);if(v)REV.set(v,c+":"+String(g[1]).padStart(6,"0"));}}catch(e){}return REV;}
   function keysIn(t){const out=[];const re=/TraesCS(\d[ABD])0([23])G(\d+)/g;let m;while((m=re.exec(t))){if(m[2]==="2")out.push(m[1]+":"+m[3].padStart(6,"0"));else{const k=rev().get(m[0]);if(k)out.push(k);}}return [...new Set(out)];}
   function cell(t){if(!MIR)return '<span class="muted">…</span>';const ks=keysIn(t);if(!ks.length)return "";const L=[];ks.forEach(k=>String(MIR[k]||"").split(";").filter(Boolean).forEach(x=>L.push(x)));
-    if(!L.length)return '<span class="muted">–</span>';const P=L.map(x=>x.split("|"));const show=P.slice(0,3).map(p=>`${esc(p[0].replace(/tae-/g,""))} <span class="muted">(${p[1]}${p[2]==="T"?", transl.":""})</span>`).join("<br>");
-    const tip=P.map(p=>`${p[0]} · expectation ${p[1]} · ${p[2]==="C"?"cleavage":"translational inhibition"}`).join("\n");
+    if(!L.length)return '<span class="muted">–</span>';const P=L.map(x=>x.split("|"));const show=P.slice(0,3).map(p=>{const f=famOf(p[0]);return `${f?"<b>":""}${esc(nice(p[0]))}${f?"</b>":""} <span class="muted">(${p[1]}${p[2]==="T"?", transl.":""})</span>`;}).join("<br>");
+    const tip=P.map(p=>{const f=famOf(p[0]);return `${nice(p[0])} · expectation ${p[1]} · ${p[2]==="C"?"cleavage":"translational inhibition"}${/-cons$/.test(p[0])?" · canonical conserved-family sequence (family not in miRBase wheat)":""}${f?`\n   conserved family ${f[0]}: known targets ${f[1].t}; evidence ${f[1].v}`:""}`;}).join("\n");
     return `<span title="${esc(tip)}">${show}${P.length>3?`<br><span class="muted">+${P.length-3} more</span>`:""}</span>`;}
   const isGeneTh=th=>{const t=(th.textContent||"").trim();return /^Gene( \(|$)/.test(t)||/^Candidate gene/.test(t)||/^gene_v1\.1|^candidate_gene_v1\.1/.test(t);};
   function scan(){document.querySelectorAll("table").forEach(tb=>{if(tb.closest(".pvLens"))return;const hr=tb.tHead&&tb.tHead.rows[0];if(!hr)return;
     let idx=-1;[...hr.cells].forEach((th,i)=>{if(idx<0&&isGeneTh(th))idx=i;});if(idx<0)return;
-    if(!hr.querySelector("th[data-mir]")){const th=document.createElement("th");th.dataset.mir="1";th.textContent="miRNA (predicted)";th.title="miRNAs predicted to target this gene (miRBase wheat miRNAs; psRNATarget-style score: expectation ≤ 3, lower = stronger; cleavage unless marked transl.)";hr.cells[idx].after(th);}
+    if(!hr.querySelector("th[data-mir]")){const th=document.createElement("th");th.dataset.mir="1";th.textContent="miRNA (predicted)";th.title="miRNAs predicted to target this gene (miRBase wheat miRNAs plus canonical sequences of conserved families missing from miRBase, marked *; psRNATarget-style score: expectation ≤ 3, lower = stronger; cleavage unless marked transl.; bold = conserved family, hover for its known targets and validation)";hr.cells[idx].after(th);}
     if(!MIR)load();
     [...(tb.tBodies[0]?tb.tBodies[0].rows:[])].forEach(tr=>{if(tr.cells.length<=idx||tr.cells[0].colSpan>1)return;const done=tr.dataset.mir;if(done==="1")return;if(done==="0"&&!MIR)return;
       let td=tr.querySelector("td[data-mir]");if(!td){td=document.createElement("td");td.dataset.mir="1";td.className="small";tr.cells[idx].after(td);}
