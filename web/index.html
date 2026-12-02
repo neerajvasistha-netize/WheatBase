@@ -704,6 +704,8 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
       <div class="row tform"><label style="flex:1">Gene ID<br><input id="shQ" type="text" placeholder="TraesCS1B02G004100" style="width:100%"></label><button class="btn primary" id="shGo" type="button">Find copies</button><button class="btn" id="shEx" type="button">Load an example</button></div><div id="shOut"></div></div>
     <div class="tpane" id="tp-wild" style="display:none"><h3 style="font-size:15px;margin:14px 0 4px">Wild / alien-origin loci</h3><p class="small muted">Resistance loci that come from wild relatives or species other than bread wheat (Aegilops species, wild emmer, T. timopheevii, Thinopyrum, Elymus, Leymus, rye and triticale, synthetic hexaploid donors, and loci on alien chromosomes), with the donor species of each.</p>
       <div class="row tform"><button class="btn primary" id="wildGo" type="button">List wild / alien-origin loci</button></div><div id="wildOut"></div></div>
+    <div class="tpane" id="tp-rgenes" style="display:none"><h3 style="font-size:15px;margin:14px 0 4px">Major resistance (R) genes catalogue</h3><p class="small muted">Catalogued major resistance genes of wheat with chromosome arm, physical position on IWGSC RefSeq v2.1 (given only where confirmed by a cloned gene model or curated marker mapping; genetic-map-only genes and whole-arm alien translocations are marked as such), molecular class, diagnostic and linked markers, donor and key references. Compiled by the atlas owner (catalogue v2.2).</p>
+      <div class="row tform"><label>Disease<br><select id="rgDis"><option value="">All diseases</option></select></label><label style="flex:1">Search gene, marker, donor or reference<br><input id="rgQ" type="search" placeholder="e.g. Lr34, Sr2, KASP, Ae. tauschii"></label><label>Class<br><select id="rgCls"><option value="">All</option><option value="clon">Cloned</option><option value="map">Mapped / fine-mapped</option></select></label><button class="btn" id="rgCsv" type="button">Save (CSV)</button></div><div id="rgOut"></div></div>
     <div class="tpane" id="tp-markers" style="display:none"><p class="small muted">Physical position of SSR, DArT, 90K (names or IWB numbers) and 35K/55K Axiom markers, with primers or SNP sequence and the atlas records that use them. Paste up to 300 names.</p>
       <div class="row tform"><label style="flex:1">Marker names<br><textarea id="tmQ" rows="3" style="width:100%" placeholder="Xgwm149 IWB55365 AX-94850241 BS00067878_51"></textarea></label><button class="btn primary" id="tmGo" type="button">Look up</button><button class="btn" id="tmEx" type="button">Load an example</button></div><div id="tmOut"></div></div>
     <div class="tpane" id="tp-pcr" style="display:none"><p class="small muted">Design PCR primer pairs in a sequence. Load up to 20 kb of Chinese Spring sequence for a region, or paste your own.</p>
@@ -1252,7 +1254,7 @@ function markers(){if(MK)return MK;MK=new Map();try{const D=JSON.parse(document.
 /* --- UI --- */
 function tSel(id){const s=$("#"+id);if(s&&!s.options.length)CHRS.forEach(c=>s.insertAdjacentHTML("beforeend",`<option${c==="5B"?" selected":""}>${c}</option>`));}
 /* one button can show several panes; nothing is removed, related tools sit together */
-const TGROUP={genes:["genes","gsearch","homolog"],enrich:["enrich","gokegg"],sgene:["sgene","wild"]};
+const TGROUP={genes:["genes","gsearch","homolog"],enrich:["enrich","gokegg"],sgene:["sgene","wild","rgenes"]};
 /* ---- Tool groups: Genetic tools and Genomic tools ---- */
 const TG={grp:"genetic",pane:null,
   G:{genetic:{title:"Genetic tools",items:[["Meta-QTL","pane","pmq"],["Meta-GWAS","pane","pmg"],["High-confidence loci","pane","pmi"],["Region search","view","region"],["Candidate gene mapping","view","finemap"],["Locus list","pane","sgene"],["Marker lookup","pane","markers"],["Annotate your GWAS/QTL hits","pane","anno"]]},
@@ -3561,6 +3563,29 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
       td.innerHTML=cell(tr.cells[idx].textContent);tr.dataset.mir=MIR?"1":"0";});});}
   let q=false;const sched=()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;try{scan();}catch(e){console.error(e);}});};
   const start=()=>{sched();new MutationObserver(sched).observe(document.body,{childList:true,subtree:true});};
+  document.readyState==="loading"?document.addEventListener("DOMContentLoaded",start):start();
+})();
+</script>
+<script>
+/* Major R genes catalogue (owner's catalogue v2.2), shown in the Locus list */
+(function(){let RG=null;
+  async function load(){if(RG)return RG;try{const r=await fetch("rgenes_catalog.json");RG=await r.json();}catch(e){RG={rows:[]};}return RG;}
+  const norm=t=>String(t||"").toLowerCase();
+  function atlasHits(sym){const base=String(sym).split(/[\s\/(,]/)[0];if(!base||base.length<2)return [];const re=new RegExp("^"+base.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![0-9a-z])","i");
+    return Object.values(st.reports).filter(r=>re.test(r.name));}
+  async function render(){const out=$("#rgOut");if(!out)return;const D=await load();const sel=$("#rgDis");
+    if(sel&&sel.options.length<=1){[...new Set(D.rows.map(r=>r[0]))].sort().forEach(d=>{const o=document.createElement("option");o.value=d;o.textContent=d;sel.appendChild(o);});}
+    const dis=sel?sel.value:"",q=norm($("#rgQ")&&$("#rgQ").value),cl=$("#rgCls")?$("#rgCls").value:"";
+    const R=D.rows.filter(r=>(!dis||r[0]===dis)&&(!q||norm(r.join(" ")).includes(q))&&(!cl||(cl==="clon"?/clon/i.test(r[5]):!/clon/i.test(r[5]))));
+    const nCl=D.rows.filter(r=>/clon/i.test(r[5])).length,nPos=D.rows.filter(r=>/\d/.test(r[4])&&!/^\(?genetic/i.test(r[4])).length;
+    out.innerHTML=`<p class="small"><b>${R.length}</b> of ${D.rows.length} genes shown · ${nCl} cloned · ${nPos} with a RefSeq v2.1 position.</p>
+     <div class="tscroll"><table class="tbl"><thead><tr><th>Disease</th><th>Pathogen</th><th>Gene / locus</th><th>Chr / arm</th><th>Position (RefSeq v2.1, Mb)</th><th>Molecular class</th><th>Markers (diagnostic / linked)</th><th>Resistance source</th><th>Key references</th><th>Atlas records</th></tr></thead><tbody>${R.map((r,i)=>{const h=atlasHits(r[2]);
+       return `<tr><td class="small"><span class="dchip"><span class="sw" style="background:${DCOL[r[0]]||DCOL[r[0].split(" /")[0]]||"#888"}"></span>${esc(r[0])}</span></td><td class="small"><i>${esc(r[1])}</i></td><td><b>${esc(r[2])}</b></td><td>${esc(r[3])}</td><td class="small">${esc(r[4])}</td><td class="small">${esc(r[5])}</td><td class="small mono" style="max-width:240px">${esc(r[6])}</td><td class="small">${esc(r[7])}</td><td class="small" style="max-width:260px">${esc(r[8])}</td><td class="num">${h.length?`<a href="#" class="rgHit" data-q="${esc(String(r[2]).split(/[\s\/(,]/)[0])}">${h.length}</a>`:"–"}</td></tr>`;}).join("")}</tbody></table></div>
+     <p class="small muted">Atlas records: atlas loci whose name starts with the gene symbol; click to list them in the record table.</p>`;
+    out.querySelectorAll(".rgHit").forEach(a=>a.onclick=e=>{e.preventDefault();const qq=$("#q");if(qq){location.hash="#home";qq.value=a.dataset.q;qq.dispatchEvent(new Event("input",{bubbles:true}));const sb=$("#showRec");if(sb)setTimeout(()=>sb.click(),50);}});}
+  function hook(){const s=$("#rgDis"),q=$("#rgQ"),c=$("#rgCls"),b=$("#rgCsv");if(!s)return;s.onchange=render;c.onchange=render;let t=null;q.oninput=()=>{clearTimeout(t);t=setTimeout(render,200);};
+    b.onclick=async()=>{const D=await load();saveText("WheatTraitMap_major_R_genes.csv",toCSV([["disease","pathogen","gene","chromosome_arm","position_RefSeq_v2.1_Mb","molecular_class","markers","resistance_source","key_references","atlas_records"]].concat(D.rows.map(r=>r.concat([atlasHits(r[2]).length])))));};}
+  const start=()=>{hook();const p=document.getElementById("tp-rgenes");if(!p)return;new MutationObserver(()=>{if(p.style.display!=="none"&&!p.dataset.done){p.dataset.done="1";render();}}).observe(p,{attributes:true,attributeFilter:["style"]});if(p.style.display!=="none"){p.dataset.done="1";render();}};
   document.readyState==="loading"?document.addEventListener("DOMContentLoaded",start):start();
 })();
 </script>
