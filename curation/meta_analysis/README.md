@@ -20,6 +20,10 @@ per chromosome by EM, the number of meta-QTL chosen by BIC (or AIC), after Veyri
 meta-QTL: peak, 95% CI, loci, studies, diseases with the number of studies each, mean PVE, maximum
 reported LOD, catalogued genes in the CI, pangenome projection, genes and defence genes in the CI.
 
+Validation through GWAS (column in the meta-QTL table): MTAs, QTNs and GWAS-derived QTL (records whose resistance
+source is "GWAS panel") from studies other than those of the member loci, whose RefSeq v2.1 position lies inside the
+meta-QTL 95% CI; reported as number of loci and number of studies, with the list in the CSV.
+
 ## Meta-GWAS (MTAs and QTNs from association mapping)
 Each association is its SNP ± the LD decay distance of its subgenome (settings, default placeholders
 A 3, B 3, D 5 Mb; replace with the values cited). Regions are found by clumping on study support: the
