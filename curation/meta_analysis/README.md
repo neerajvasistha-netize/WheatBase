@@ -21,7 +21,7 @@ meta-QTL: peak, 95% CI, loci, studies, diseases with the number of studies each,
 reported LOD, catalogued genes in the CI, pangenome projection, genes and defence genes in the CI.
 
 Validation through GWAS (column in the meta-QTL table): MTAs, QTNs and GWAS-derived QTL (records whose resistance
-source is "GWAS panel") from studies other than those of the member loci, whose RefSeq v2.1 position lies inside the
+source is "Association panel") from studies other than those of the member loci, whose RefSeq v2.1 position lies inside the
 meta-QTL 95% CI; reported as number of loci and number of studies, with the list in the CSV.
 
 ## Meta-GWAS (MTAs and QTNs from association mapping)

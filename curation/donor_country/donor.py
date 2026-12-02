@@ -27,7 +27,7 @@ def isgwas(r):
     return False
 res={};c=collections.Counter();ex=[]
 for r in R:
-    if isgwas(r): res[r['id']]={'donor':'GWAS panel','basis':'association study'};c['gwas']+=1;continue
+    if isgwas(r): res[r['id']]={'donor':'Association panel','basis':'association study'};c['gwas']+=1;continue
     d,ev=donor(r)
     if d: res[r['id']]={'donor':d,'basis':'record note'};c['note']+=1;ex.append((r['cls'],d,ev))
     else: c['none_'+r['cls']]+=1
