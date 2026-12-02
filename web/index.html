@@ -966,7 +966,7 @@ const MAPSKIP=/^(multiple|mixed|several)\b|\bcomplex$/i;
 function mapCounts(list){const A=st.asm,c={};(list||filtered()).forEach(r=>{if(anchored(r,A)&&!MAPSKIP.test(r.disease||""))c[r.disease]=(c[r.disease]||0)+1;});return c;}
 const MAPMIN=2;
 let MAPN=null;function mapNames(){if(!MAPN){const A=st.asm,c={};Object.values(st.reports).forEach(r=>{if(anchored(r,A)&&!MAPSKIP.test(r.disease||""))c[r.disease]=(c[r.disease]||0)+1;});MAPN=DIS.map(d=>d[0]).filter(n=>(c[n]||0)>=MAPMIN).sort((a,b)=>c[b]-c[a]||a.localeCompare(b));}return MAPN;}
-function mapDefault(){st.dOn=new Set(mapNames());}
+function mapDefault(){const n=mapNames();st.dOn=new Set(n.length?[n[0]]:[]);}
 function renderLegend(){renderMapLegend(filtered());renderTraitMenu();}
 function renderMapLegend(list){if(!st.dOnInit){st.dOnInit=true;mapDefault();}const c=mapCounts(list);
   const on=mapNames().filter(n=>st.dOn.has(n));const N=mapNames().length;
@@ -1007,7 +1007,8 @@ function qAuto(){const q=qStr();const SEL=window.WTM_clsSel;
   $("#fFrom").value=f;$("#fTo").value=t;QAUTO={chr:ch,f,t};
   renderLegend();renderTable();
   const rw=$("#recWrap"),sb=$("#showRec");if(rw&&rw.hidden){rw.hidden=false;if(sb){sb.textContent="Hide records";sb.setAttribute("aria-expanded","true");}}}
-function renderTable(){LODAVG=null;const list=filtered();renderIdeo(list);const rows=sorted(list);
+function trOk(r){const N=mapNames();return st.dOn.size>=N.length||st.dOn.has(r.disease);}
+function renderTable(){LODAVG=null;const list=filtered();renderIdeo(list);const rows=sorted(list.filter(trOk));
   const nd=rows.filter(r=>!anchored(r,st.asm)).length;
   $("#countLine").textContent=`${rows.length} of ${Object.keys(st.reports).length} reports shown${nd?` (${nd} without a position on ${st.asm})`:""}. Positions in Mb on IWGSC ${st.asm}; ⚑ marks a conversion to check (see record details).`;
   $("#tbl tbody").innerHTML=rows.length?rows.map(r=>{const c=co(r,st.asm)||{};const fl=c.flag&&!OKFLAGS.has(c.flag)?c.flag:"";const na=!anchored(r,st.asm);
@@ -1151,7 +1152,7 @@ async function logChange(action,summary,target){if(!st.db)return;try{await st.db
 function csv(){const cols=["id","name","cls","disease","chr","start","end","peak","ref","marker","pve","stat","effect","grade","note","source"];
   const q=v=>{v=v==null?"":String(v);return /[",\n]/.test(v)?`"${v.replace(/"/g,'""')}"`:v;};
   const A=asms();const ac=A.flatMap(a=>[a+" chr",a+" start",a+" end",a+" peak",a+" quality"]);
-  return [cols.concat(["resistance_source","country_of_study","citation","url"],ac).map(q).join(",")].concat(sorted(filtered()).map(r=>cols.map(c=>q(r[c])).concat([q(donorOf(r)),q(countryOf(r)),q(st.sources[r.source]?.citation),q(st.sources[r.source]?.url)],
+  return [cols.concat(["resistance_source","country_of_study","citation","url"],ac).map(q).join(",")].concat(sorted(filtered().filter(trOk)).map(r=>cols.map(c=>q(r[c])).concat([q(donorOf(r)),q(countryOf(r)),q(st.sources[r.source]?.citation),q(st.sources[r.source]?.url)],
     A.flatMap(a=>{const c=co(r,a)||{};return [q(c.chr),q(c.start),q(c.end),q(c.peak),q(a===BASE?(/^RefSeq v2/.test(r.ref||"")?"converted":"as reported"):(c.flag||""))];})).join(","))).join("\n");}
 /* ---------- events ---------- */
 function route(){const v0=(location.hash||"#browse").slice(1);let v=v0;if(v0==="genetic"||v0==="genomic"){TG.grp=v0;v="tools";}const ok=["browse","region","finemap","sequence","tools","papers","downloads","about"].includes(v)?v:"browse";
