@@ -3541,5 +3541,28 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
  const gb=document.getElementById("gbFind");if(gb&&!document.getElementById("gbEx")){gb.insertAdjacentHTML("afterend",'<button class="btn" id="gbEx" type="button">Load an example</button>');document.getElementById("gbEx").onclick=()=>{const q=document.getElementById("gbQ");q.value="6A:26.5-26.8";gb.click();};}
 })();
 </script>
+<script>
+/* miRNA column: predicted miRNA regulators (miRBase tae miRNAs; psRNATarget-style scoring) added next to the gene ID in every gene table */
+(function(){let MIR=null,loading=null,REV=null;
+  function load(){if(MIR||loading)return loading;loading=fetch("mirna_targets.json").then(r=>r.ok?r.json():{}).then(j=>{MIR=j;loading=null;scan();}).catch(()=>{MIR={};});return loading;}
+  function rev(){if(REV)return REV;REV=new Map();try{const G=genesAll();for(const c of CHRS)for(const g of (G.g[c]||[])){const v=gid21(c,g);if(v)REV.set(v,c+":"+String(g[1]).padStart(6,"0"));}}catch(e){}return REV;}
+  function keysIn(t){const out=[];const re=/TraesCS(\d[ABD])0([23])G(\d+)/g;let m;while((m=re.exec(t))){if(m[2]==="2")out.push(m[1]+":"+m[3].padStart(6,"0"));else{const k=rev().get(m[0]);if(k)out.push(k);}}return [...new Set(out)];}
+  function cell(t){if(!MIR)return '<span class="muted">…</span>';const ks=keysIn(t);if(!ks.length)return "";const L=[];ks.forEach(k=>String(MIR[k]||"").split(";").filter(Boolean).forEach(x=>L.push(x)));
+    if(!L.length)return '<span class="muted">–</span>';const P=L.map(x=>x.split("|"));const show=P.slice(0,3).map(p=>`${esc(p[0].replace(/tae-/g,""))} <span class="muted">(${p[1]}${p[2]==="T"?", transl.":""})</span>`).join("<br>");
+    const tip=P.map(p=>`${p[0]} · expectation ${p[1]} · ${p[2]==="C"?"cleavage":"translational inhibition"}`).join("\n");
+    return `<span title="${esc(tip)}">${show}${P.length>3?`<br><span class="muted">+${P.length-3} more</span>`:""}</span>`;}
+  const isGeneTh=th=>{const t=(th.textContent||"").trim();return /^Gene( \(|$)/.test(t)||/^Candidate gene/.test(t)||/^gene_v1\.1|^candidate_gene_v1\.1/.test(t);};
+  function scan(){document.querySelectorAll("table").forEach(tb=>{if(tb.closest(".pvLens"))return;const hr=tb.tHead&&tb.tHead.rows[0];if(!hr)return;
+    let idx=-1;[...hr.cells].forEach((th,i)=>{if(idx<0&&isGeneTh(th))idx=i;});if(idx<0)return;
+    if(!hr.querySelector("th[data-mir]")){const th=document.createElement("th");th.dataset.mir="1";th.textContent="miRNA (predicted)";th.title="miRNAs predicted to target this gene (miRBase wheat miRNAs; psRNATarget-style score: expectation ≤ 3, lower = stronger; cleavage unless marked transl.)";hr.cells[idx].after(th);}
+    if(!MIR)load();
+    [...(tb.tBodies[0]?tb.tBodies[0].rows:[])].forEach(tr=>{if(tr.cells.length<=idx||tr.cells[0].colSpan>1)return;const done=tr.dataset.mir;if(done==="1")return;if(done==="0"&&!MIR)return;
+      let td=tr.querySelector("td[data-mir]");if(!td){td=document.createElement("td");td.dataset.mir="1";td.className="small";tr.cells[idx].after(td);}
+      td.innerHTML=cell(tr.cells[idx].textContent);tr.dataset.mir=MIR?"1":"0";});});}
+  let q=false;const sched=()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;try{scan();}catch(e){console.error(e);}});};
+  const start=()=>{sched();new MutationObserver(sched).observe(document.body,{childList:true,subtree:true});};
+  document.readyState==="loading"?document.addEventListener("DOMContentLoaded",start):start();
+})();
+</script>
 </body>
 </html>
