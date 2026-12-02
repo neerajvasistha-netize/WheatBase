@@ -458,7 +458,7 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
     <a href="#downloads" data-view="downloads">Downloads</a>
     <a href="#about" data-view="about">About &amp; changes</a>
   </nav>
-  <div class="status"><span class="dot" id="dot"></span><span id="statusText">Showing release v1.0 snapshot</span></div>
+  <div class="status"><span class="dot" id="dot"></span><span id="statusText">Showing release v1.0 snapshot</span><button class="cnlink" id="cnOpen" type="button">Curation notice</button></div>
   </div>
 </header>
 <main>
@@ -473,7 +473,7 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
     <p><b>Reporting an error.</b> Please email the record ID (the <code>id</code> column, e.g.
     V3213), what is wrong, and the table or figure in the source paper that shows the correct value,
     to <a href="mailto:neeraj.vasistha@rgu.ac.in">neeraj.vasistha@rgu.ac.in</a>. Corrections of the
-    kind already found — a locus on the wrong chromosome, a marker identifier stored as a base-pair
+    kind already found (a locus on the wrong chromosome, a marker identifier stored as a base-pair
     coordinate, records attributed to a paper that does not report them — are especially welcome.</p>
     <p class="small muted">Until the atlas is published, please cite the original study for any
     locus; the source citation and DOI are given with every record.</p>
@@ -2935,6 +2935,7 @@ const EXTJSON=[['gokegg','gokegg_lite.json'],['markerslite','markers_lite.json']
   document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!pop.hidden)close();});
   var o=document.getElementById("cnOpen");if(o)o.onclick=open;
   var seen=false;try{seen=sessionStorage.getItem("wrlaCurationSeen")==="1";}catch(e){}
+  if(!seen&&!/[?&]gene=/.test(location.search))open();
 })();
 </script>
 <script>
