@@ -1,0 +1,501 @@
+[
+ {
+  "source": "PM_s20231160657",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 198,
+  "panel_unit": "genotypes",
+  "panel_desc": "spring wheat genotypes from 22 countries",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods 2.1 / 2.2",
+  "records": [],
+  "comment": "198 genotypes genotyped with 25K SNP array; 103 of them also GBS-genotyped (records named S1B_... come from GBS, AX-... from the array)"
+ },
+ {
+  "source": "Y_98",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Joppa x LPA-4 RIL (F2:8), 186 lines",
+  "where": "Abstract / Methods; Table 3",
+  "records": [
+   {
+    "id": "Y0014",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-1BL contributor LPA-4, interval S1B_18549019-S1B_497215081, peak S1B_281688689",
+    "comment": ""
+   },
+   {
+    "id": "Y0015",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-1BL contributor LPA-4, interval S1B_18549019-S1B_497215081, peak S1B_281688689",
+    "comment": ""
+   },
+   {
+    "id": "Y0016",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-1BL contributor LPA-4, interval S1B_18549019-S1B_497215081, peak S1B_281688689",
+    "comment": ""
+   },
+   {
+    "id": "Y0017",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-3AS contributor LPA-4, interval S3A_19789522-S3A_587030530, peak S3A_180254505",
+    "comment": ""
+   },
+   {
+    "id": "Y0018",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-3AS contributor LPA-4, interval S3A_19789522-S3A_587030530, peak S3A_180254505",
+    "comment": ""
+   },
+   {
+    "id": "Y0019",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-3AS contributor LPA-4, interval S3A_19789522-S3A_587030530, peak S3A_180254505",
+    "comment": ""
+   },
+   {
+    "id": "Y0020",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-3AL contributor LPA-4, interval S3A_733364211-S3A_715467866, peak S3A_726760921",
+    "comment": ""
+   },
+   {
+    "id": "Y0021",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-3AL contributor LPA-4, interval S3A_733364211-S3A_715467866, peak S3A_726760921",
+    "comment": ""
+   },
+   {
+    "id": "Y0022",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-3AL contributor LPA-4, interval S3A_733364211-S3A_715467866, peak S3A_726760921",
+    "comment": ""
+   },
+   {
+    "id": "Y0023",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-5BS contributor LPA-4, interval S5B_43013098-S5B_456513899, peak S5B_77950808",
+    "comment": ""
+   },
+   {
+    "id": "Y0024",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-5BS contributor LPA-4, interval S5B_43013098-S5B_456513899, peak S5B_77950808",
+    "comment": ""
+   },
+   {
+    "id": "Y0025",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-5BS contributor LPA-4, interval S5B_43013098-S5B_456513899, peak S5B_77950808",
+    "comment": ""
+   },
+   {
+    "id": "Y0026",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-5BL contributor LPA-4, interval S5B_674872055-S5B_680171147",
+    "comment": ""
+   },
+   {
+    "id": "Y0027",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-5BL contributor LPA-4, interval S5B_674872055-S5B_680171147",
+    "comment": ""
+   },
+   {
+    "id": "Y0028",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-6BL contributor LPA-4, interval S6B_453373096-S6B_636109619, peak S6B_632614688",
+    "comment": ""
+   },
+   {
+    "id": "Y0029",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-6BL contributor LPA-4, interval S6B_453373096-S6B_636109619, peak S6B_632614688",
+    "comment": ""
+   },
+   {
+    "id": "Y0030",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Table 3: Qfhb.ndwp-6BL contributor LPA-4, interval S6B_453373096-S6B_636109619, peak S6B_632614688",
+    "comment": ""
+   },
+   {
+    "id": "Y0031",
+    "type": "biparental",
+    "donor": "Joppa",
+    "donor_where": "Table 3 / Results: Qfhb.ndwp-7BL Joppa-derived, peak S7B_594649651",
+    "comment": ""
+   },
+   {
+    "id": "Y0032",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Abstract and Table 3: LPA-4-derived FDK QTL on 6AL (S6A_106485028-S6A_526968289)",
+    "comment": "FDK (Fusarium damaged kernel) QTL; table name garbled in text"
+   },
+   {
+    "id": "Y0033",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Abstract and Table 3: LPA-4-derived FDK QTL on 6AL (S6A_106485028-S6A_526968289)",
+    "comment": "FDK (Fusarium damaged kernel) QTL; table name garbled in text"
+   },
+   {
+    "id": "Y0034",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Abstract and Table 3: LPA-4-derived FDK QTL on 6BS (S6B_577313027, peak S6B_169052291)",
+    "comment": "FDK QTL; text also mentions S6B_169052291 as an extra 6B FHB peak"
+   },
+   {
+    "id": "Y0035",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Abstract and Table 3: LPA-4-derived FDK QTL on 6BS (S6B_577313027, peak S6B_169052291)",
+    "comment": "FDK QTL; text also mentions S6B_169052291 as an extra 6B FHB peak"
+   },
+   {
+    "id": "Y0036",
+    "type": "biparental",
+    "donor": "Joppa",
+    "donor_where": "Table 3: Qdtf.ndwp-2AL contributor Joppa (days to flowering QTL, not FHB resistance)",
+    "comment": "DTF QTL, resistance donor not applicable"
+   },
+   {
+    "id": "Y0037",
+    "type": "biparental",
+    "donor": "Joppa",
+    "donor_where": "Table 3: Qdtf.ndwp-2AL contributor Joppa (days to flowering QTL, not FHB resistance)",
+    "comment": "DTF QTL, resistance donor not applicable"
+   },
+   {
+    "id": "Y0038",
+    "type": "biparental",
+    "donor": "Joppa",
+    "donor_where": "Table 3: Qdtf.ndwp-2AL contributor Joppa (days to flowering QTL, not FHB resistance)",
+    "comment": "DTF QTL, resistance donor not applicable"
+   },
+   {
+    "id": "Y0039",
+    "type": "biparental",
+    "donor": "Joppa",
+    "donor_where": "Table 3: Qdtf.ndwp-4AL contributor Joppa (days to flowering QTL, not FHB resistance)",
+    "comment": "DTF QTL, resistance donor not applicable"
+   },
+   {
+    "id": "Y0040",
+    "type": "biparental",
+    "donor": "Joppa",
+    "donor_where": "Table 3: Qdtf.ndwp-4AL contributor Joppa (days to flowering QTL, not FHB resistance)",
+    "comment": "DTF QTL, resistance donor not applicable"
+   },
+   {
+    "id": "Y0041",
+    "type": "biparental",
+    "donor": "Joppa",
+    "donor_where": "Table 3: Qdtf.ndwp-4AL contributor Joppa (days to flowering QTL, not FHB resistance)",
+    "comment": "DTF QTL, resistance donor not applicable"
+   },
+   {
+    "id": "Y0051",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "Results: 3AL interval end (written S3A_714567866 in Discussion, S3A_715467866 in Table 3)",
+    "comment": ""
+   },
+   {
+    "id": "Y0046",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "extra 6B peak (S6B_416372129), outside the Table 3 6BL interval; donor not stated"
+   },
+   {
+    "id": "Y0047",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "extra significant peak S6B_519134460 lies inside the 6BL interval (LPA-4 QTL); inferred from interval, not stated for the peak",
+    "comment": ""
+   },
+   {
+    "id": "Y0052",
+    "type": "biparental",
+    "donor": "LPA-4",
+    "donor_where": "extra significant peak S3A_482261119 lies inside the 3AS interval (LPA-4 QTL); inferred from interval, not stated for the peak",
+    "comment": ""
+   }
+  ],
+  "comment": "Research Square preprint. LPA-4 is a durum introgression line from Lebsock/PI 254188 (cultivated emmer)/Alkabo. Records mix FHB, FDK and DTF QTL peaks"
+ },
+ {
+  "source": "OA_Zhang2026unveil",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 300,
+  "panel_unit": "cultivars (lines)",
+  "panel_desc": "wheat cultivars (lines) from Xinjiang tests, incl. 65 foreign",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant materials",
+  "records": [],
+  "comment": "17,187 SNPs retained after filtering"
+ },
+ {
+  "source": "A_crown_rot_010",
+  "paper_matches": false,
+  "comment": "txt is Wang et al., Elymus repens 1StL carries Fhb.Er-1StL (Sichuan Agricultural University preprint), not Xu et al. 2024 TAG crown rot 2A EMS mutant"
+ },
+ {
+  "source": "A_Tan_spot_026",
+  "paper_matches": false,
+  "comment": "txt is Adhikari et al. 2012 Crop Science (association mapping in spring wheat landraces, bacterial leaf streak and spot blotch, 566 accessions), not Gurung et al. 2011 tan spot races 1 and 5"
+ },
+ {
+  "source": "V_Franco2022",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Baguette 10 x Klein Chaja RIL, 80 lines genotyped (of 126)",
+  "where": "Methods / Results QTL",
+  "records": [
+   {
+    "id": "SH-0269",
+    "type": "biparental",
+    "donor": "Baguette 10",
+    "donor_where": "Results: for all three FHB QTL (2A, 4A, 6D) the resistance allele came from Baguette 10",
+    "comment": "4A FHB QTL, peak near AX-94767736"
+   },
+   {
+    "id": "SH-0276",
+    "type": "biparental",
+    "donor": "Baguette 10",
+    "donor_where": "Discussion: Baguette 10 allele near AX-94532403 on 6D increases Type II resistance",
+    "comment": "6D marker"
+   },
+   {
+    "id": "SH-0278",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "marker listed in the spike architecture QTL table; FHB donor not stated for this marker"
+   },
+   {
+    "id": "SH-0280",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "marker listed in the spike architecture QTL table; FHB donor not stated for this marker"
+   },
+   {
+    "id": "SH-0273",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "marker listed in the spike architecture QTL table; FHB donor not stated for this marker"
+   },
+   {
+    "id": "SH-0279",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "marker listed in the spike architecture QTL table; FHB donor not stated for this marker"
+   },
+   {
+    "id": "SH-0271",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "marker listed in the spike architecture QTL table; FHB donor not stated for this marker"
+   },
+   {
+    "id": "SH-0272",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "marker listed in the spike architecture QTL table; FHB donor not stated for this marker"
+   },
+   {
+    "id": "SH-0274",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "marker listed in the spike architecture QTL table; FHB donor not stated for this marker"
+   },
+   {
+    "id": "SH-0275",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "marker listed in the spike architecture QTL table; FHB donor not stated for this marker"
+   },
+   {
+    "id": "SH-0277",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "marker listed in the spike architecture QTL table; FHB donor not stated for this marker"
+   },
+   {
+    "id": "SH-0270",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "marker listed in the spike architecture QTL table; FHB donor not stated for this marker"
+   }
+  ],
+  "comment": "Three FHB Type II QTL (2A, 4A, 6D), all resistance alleles from Baguette 10; the other records are markers of spike architecture QTL"
+ },
+ {
+  "source": "S4_P022",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 438,
+  "panel_unit": "lines",
+  "panel_desc": "synthetic hexaploid wheat (SHW) lines, CIMMYT",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "441 SHW lines phenotyped, 438 genotyped and used for GWAS"
+ },
+ {
+  "source": "E7_ms20133124",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 339,
+  "panel_unit": "genotypes",
+  "panel_desc": "wheat germplasm collection from Afghanistan",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Materials",
+  "records": [],
+  "comment": "Resistant genotypes listed in Table 2 by panel ID and pedigree only"
+ },
+ {
+  "source": "E7_8020627117",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 179,
+  "panel_unit": "lines",
+  "panel_desc": "wheat pre-breeding lines (PBLs), exotic x elite crosses",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Results",
+  "records": [],
+  "comment": ""
+ },
+ {
+  "source": "Hubei2020FHB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 240,
+  "panel_unit": "cultivars and elite lines",
+  "panel_desc": "Chinese elite wheat lines, WAPS",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods p3 (Plant materials)",
+  "records": [],
+  "comment": "Panel of 240 geographically diverse Chinese bread wheat cultivars and elite lines"
+ },
+ {
+  "source": "Lin2021SciRep",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 134,
+  "panel_unit": "lines",
+  "panel_desc": "wheat panel (99 CAIGE + 35 Vavilov) insensitive to SnToxA, SnTox1",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods, Plant and fungal materials",
+  "records": [],
+  "comment": "Records Snn3-B1 and Snn3-D1 are known sensitivity genes with MTAs found in this GWAS"
+ },
+ {
+  "source": "CJ_fcr201603011",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Rialto x LSP2 DH, 110 lines",
+  "where": "Results 3.4-3.5",
+  "records": [
+   {
+    "id": "SH-1502",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "Kruskal-Wallis marker for emergence rate of M. majus-infected seed (1B); allele source not stated; record labelled FHB"
+   },
+   {
+    "id": "SH-1503",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "Kruskal-Wallis marker for emergence rate of M. nivale-infected seed (2D); allele source not stated; record labelled FHB"
+   }
+  ],
+  "comment": "Trait is Fusarium seedling blight / Microdochium, not head blight. The FSB QTL for resistance themselves came from Rialto (1A, 2B) and FHB QTL from LSP2, but these two markers are emergence-rate associations"
+ },
+ {
+  "source": "V_Copeland2026",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 151,
+  "panel_unit": "varieties",
+  "panel_desc": "EU InnoVar winter wheat varieties",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant material",
+  "records": [],
+  "comment": "151 varieties selected; final number used for GWAS after sample filtering not read"
+ },
+ {
+  "source": "Ghaffary2011TAG",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Apache x Balance DH, 91 lines",
+  "where": "Methods / Results, Table 5",
+  "records": [
+   {
+    "id": "SH-1608",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "2DS QTL (Xgpw332b), adult-plant STB QTL linked to earliness, tallness and FHB resistance; contributing parent not found in text; record disease label FHB, trait is STB"
+   }
+  ],
+  "comment": "Record disease label is FHB but the paper is about septoria tritici blotch"
+ }
+]

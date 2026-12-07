@@ -1,0 +1,341 @@
+[
+ {
+  "source": "SUP_10_3389_fpls_2025_1604296",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 332,
+  "panel_unit": "genotypes",
+  "panel_desc": "Nordic-Baltic spring wheat panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Introduction last para",
+  "records": [],
+  "comment": "332 spring wheat genotypes: Baltic and Nordic (65), Central and Western Europe (76), exotic (10) among 181 counted; 25K SNP"
+ },
+ {
+  "source": "A_STB_039",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 337,
+  "panel_unit": "lines",
+  "panel_desc": "US soft winter wheat lines, Purdue small grains breeding program",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, population of 337 lines",
+  "records": [],
+  "comment": "bioRxiv preprint version of the cited paper"
+ },
+ {
+  "source": "A_FHB_034",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 236,
+  "panel_unit": "lines",
+  "panel_desc": "elite soft red winter wheat (SRWW) lines, SWAMP",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "27,466 SNPs"
+ },
+ {
+  "source": "S4_P011",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 287,
+  "panel_unit": "genotypes",
+  "panel_desc": "WAMI panel (wheat association mapping initiative), spring wheat",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "21,132 SNPs in 287 genotypes"
+ },
+ {
+  "source": "Agron2023FHB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 406,
+  "panel_unit": "varieties",
+  "panel_desc": "2 panels: Panel I 243 + Panel II 163 Chinese wheat",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods 2.1 / 2.3",
+  "records": [],
+  "comment": "Panel I: 243 cultivars or advanced lines released after 2014 (Huang-Huai); Panel II: 163 varieties released before 2014; 660K SNP array, GWAS run separately per panel"
+ },
+ {
+  "source": "V_Hu2020",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 171,
+  "panel_unit": "cultivars",
+  "panel_desc": "Chinese common wheat cultivars (90K SNP)",
+  "best_lines": "",
+  "population": "",
+  "where": "Introduction last para / Results",
+  "records": [],
+  "comment": "Same paper as E7_7001921770 in batch a23"
+ },
+ {
+  "source": "SUP_10_1270_jsbbs_62_11",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Kukeiharu 14 x Sumai 3 F1-derived DH, 233 lines",
+  "where": "Abstract / Results, Table 3",
+  "records": [
+   {
+    "id": "S0006",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "6BS region: Sumai 3 allele delayed heading; no FHB reduction reported at this QTL (Xgwm508-Xwmc397)"
+   },
+   {
+    "id": "S0007",
+    "type": "biparental",
+    "donor": "Sumai 3",
+    "donor_where": "Abstract/Results: Sumai 3 alleles reduced FHB at the 2DL QTL (Xgwm608-Xwmc175), severity down 0.8 to 7.5 points",
+    "comment": "chromosome in record (6B) does not match the 2DL interval Xgwm608-Xwmc175 used by the paper"
+   },
+   {
+    "id": "S0008",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "6BS region (Xgwm508-Xwmc397): no FHB reduction reported"
+   },
+   {
+    "id": "S0009",
+    "type": "biparental",
+    "donor": "Sumai 3",
+    "donor_where": "Results: Sumai 3 allele at the 2DL QTL decreased FHB severity (interval Xgwm608-Xwmc175)",
+    "comment": "chromosome in record (2B) vs paper 2DL"
+   },
+   {
+    "id": "S0010",
+    "type": "biparental",
+    "donor": "Sumai 3",
+    "donor_where": "Abstract: Sumai 3 alleles at 3BS reduced FHB damage; 3BS interval Xgwm389-Xgwm533.1",
+    "comment": "3BS QTL: FDG and DON"
+   },
+   {
+    "id": "S0011",
+    "type": "biparental",
+    "donor": "Sumai 3",
+    "donor_where": "Abstract/Results: Sumai 3 allele at 4BS reduced FHB severity (interval Xwmc710-Xgwm513)",
+    "comment": ""
+   },
+   {
+    "id": "S0012",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "Xwmc238 not located to a QTL interval in the text read"
+   },
+   {
+    "id": "S0013",
+    "type": "biparental",
+    "donor": "Sumai 3",
+    "donor_where": "Abstract: Sumai 3 alleles at 5AS reduced FHB damage; 5AS interval Xwmc705-Xgwm304",
+    "comment": "chromosome in record (6A) does not match 5AS"
+   },
+   {
+    "id": "S0014",
+    "type": "biparental",
+    "donor": "Sumai 3",
+    "donor_where": "Abstract: Sumai 3 alleles at 5AS reduced FHB damage; 5AS interval Xwmc705-Xgwm304",
+    "comment": ""
+   }
+  ],
+  "comment": "DH lines genotyped only at five known FHB QTL regions (3BS, 5AS, 6BS, 2DL, 4BS), not a genome-wide linkage map"
+ },
+ {
+  "source": "P94_s0012200314444",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Arina x Forno F5:7 SSD RIL, 240 lines",
+  "where": "Results, QTL table (Table 3, parental allele row)",
+  "records": [
+   {
+    "id": "SH-1520",
+    "type": "biparental",
+    "donor": "Forno",
+    "donor_where": "Table 3 'Parental allele' row, QTL 8 (7DS, cfd66-gwm1002)",
+    "comment": "Lr34 region"
+   },
+   {
+    "id": "SH-1521",
+    "type": "biparental",
+    "donor": "Forno",
+    "donor_where": "Table 3 'Parental allele' row, QTL 1 (1BS, gwm604-OA93)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1522",
+    "type": "biparental",
+    "donor": "Forno",
+    "donor_where": "Table 3 'Parental allele' row, QTL 3 (2DS, gdm35-cfd53)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1523",
+    "type": "biparental",
+    "donor": "Arina",
+    "donor_where": "Table 3 'Parental allele' row, QTL 4 (2DL, glk302-gwm539)",
+    "comment": "one of two resistance alleles from the susceptible parent Arina"
+   },
+   {
+    "id": "SH-1524",
+    "type": "biparental",
+    "donor": "Forno",
+    "donor_where": "Table 3 'Parental allele' row, QTL 2 (2AL, cfa2263c-sfr.BE590525)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1526",
+    "type": "biparental",
+    "donor": "Arina",
+    "donor_where": "Table 3 'Parental allele' row, QTL 6 (7BS, sfr.BE427461-gwm573b)",
+    "comment": "one of two resistance alleles from the susceptible parent Arina"
+   },
+   {
+    "id": "SH-1525",
+    "type": "biparental",
+    "donor": "Forno",
+    "donor_where": "Table 3 'Parental allele' row, QTL 5 (4BS, gwm368-gwm540a)",
+    "comment": ""
+   }
+  ],
+  "comment": "Table 3 gives a Parental allele row in QTL order 1-8 (Forno, Forno, Forno, Arina, Forno, Arina, Forno, Forno); text says six alleles from Forno and two from Arina"
+ },
+ {
+  "source": "Z_1233",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Huangfangzhu (HFZ) x Wheaton RIL (F8), 106 lines",
+  "where": "Abstract",
+  "records": [
+   {
+    "id": "V3574",
+    "type": "biparental",
+    "donor": "Huangfangzhu (HFZ)",
+    "donor_where": "Abstract: HFZ contributed all favorable alleles",
+    "comment": "1AS minor QTL (single marker regression)"
+   },
+   {
+    "id": "V3575",
+    "type": "biparental",
+    "donor": "Huangfangzhu (HFZ)",
+    "donor_where": "Abstract: HFZ contributed all favorable alleles",
+    "comment": "1AS minor QTL"
+   },
+   {
+    "id": "V3576",
+    "type": "biparental",
+    "donor": "Huangfangzhu (HFZ)",
+    "donor_where": "Abstract: HFZ contributed all favorable alleles",
+    "comment": "1B minor QTL"
+   },
+   {
+    "id": "V3577",
+    "type": "biparental",
+    "donor": "Huangfangzhu (HFZ)",
+    "donor_where": "Abstract: HFZ contributed all favorable alleles",
+    "comment": "5AS minor QTL"
+   },
+   {
+    "id": "V3578",
+    "type": "biparental",
+    "donor": "Huangfangzhu (HFZ)",
+    "donor_where": "Abstract: HFZ contributed all favorable alleles",
+    "comment": "5AS minor QTL"
+   }
+  ],
+  "comment": "Two major QTL on 3BS and 7AL, three minor QTL on 1AS, 1B, 5AS"
+ },
+ {
+  "source": "V_Ando2018",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 408,
+  "panel_unit": "lines",
+  "panel_desc": "Northwestern US elite spring wheat panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Introduction",
+  "records": [],
+  "comment": "9K SNP chip; records are STB MTAs"
+ },
+ {
+  "source": "Genes2021TS",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 372,
+  "panel_unit": "varieties",
+  "panel_desc": "GABI panel of European wheat varieties (358 winter, 14 spring)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods",
+  "records": [],
+  "comment": "Records are QTL QTs.ipk-7A, QTs.ipk-7B"
+ },
+ {
+  "source": "A_FHB_005",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Wuhan-1 x Maringa F1-derived DH, 91 lines",
+  "where": "Results, QTL effects; Abstract",
+  "records": [
+   {
+    "id": "SH-1586",
+    "type": "biparental",
+    "donor": "Maringa",
+    "donor_where": "Results: Maringa alleles at 3BS (gwm533) reduced SFI FHB infection by 34% relative to Wuhan-1 alleles",
+    "comment": "SFI = single-floret injection spread"
+   },
+   {
+    "id": "SH-1587",
+    "type": "biparental",
+    "donor": "Maringa",
+    "donor_where": "Results: Maringa alleles at 3BS (gwm533) reduced DON by 35% relative to Wuhan-1 alleles",
+    "comment": "DON accumulation"
+   }
+  ],
+  "comment": "Wuhan-1 alleles reduce FHB at 2DL and 4B; Maringa alleles at 3BS and 5AS"
+ },
+ {
+  "source": "PX_c0d85e35dd",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 652,
+  "panel_unit": "genotypes",
+  "panel_desc": "diverse Indian wheat genotypes (varieties, lines, landraces, genetic stocks)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, plant material",
+  "records": [],
+  "comment": "389 varieties, 53 advanced lines, 80 genetic stocks, 103 landraces, 1 exotic, 24 mutants"
+ },
+ {
+  "source": "A_Tan_spot_014",
+  "paper_matches": false,
+  "comment": "txt is Lozano-Ramirez et al. 2022 Genes 13, GWAS for spot blotch resistance in synthetic hexaploid wheat (441 SHW lines), not the Plants 2022 tan spot paper cited"
+ }
+]

@@ -1,0 +1,416 @@
+[
+ {
+  "source": "A_FHB_032",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 392,
+  "panel_unit": "lines",
+  "panel_desc": "soft red winter wheat (SRWW) breeding lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Genotyping and population structure",
+  "records": [],
+  "comment": "GBS, 13,760 SNPs, FarmCPU"
+ },
+ {
+  "source": "Z_1371",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "ITMI/MP: Opata x W7984 (Synthetic) RIL, 114 lines",
+  "where": "Methods (114 RILs); Table 2 additive QTL",
+  "records": [
+   {
+    "id": "SH-1530",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 FI_Type I_2008 3D, Add +0.10; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1538",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 5D AX-95190974 rows, Add +0.06 / +0.05; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1555",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not given",
+    "comment": "Not in Table 2 (additive QTL); appears only among epistatic pairs (Table 3) or elsewhere, no single donor given"
+   },
+   {
+    "id": "SH-1556",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not given",
+    "comment": "Not in Table 2 (additive QTL); appears only among epistatic pairs (Table 3) or elsewhere, no single donor given"
+   },
+   {
+    "id": "SH-1552",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not given",
+    "comment": "Not in Table 2 (additive QTL); appears only among epistatic pairs (Table 3) or elsewhere, no single donor given"
+   },
+   {
+    "id": "SH-1537",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "Table 2 5D: two rows with this marker, Add +0.09 (Synthetic) and -0.04 (Opata)",
+    "comment": "donor ambiguous, two QTL rows share this marker"
+   },
+   {
+    "id": "SH-1557",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not given",
+    "comment": "Not in Table 2 (additive QTL); appears only among epistatic pairs (Table 3) or elsewhere, no single donor given"
+   },
+   {
+    "id": "SH-1553",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 KWS_Type II_2010 2A, Add +0.18; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": "kernel weight per spike QTL"
+   },
+   {
+    "id": "SH-1554",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not given",
+    "comment": "Not in Table 2 (additive QTL); appears only among epistatic pairs (Table 3) or elsewhere, no single donor given"
+   },
+   {
+    "id": "SH-1560",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not given",
+    "comment": "Not in Table 2 (additive QTL); appears only among epistatic pairs (Table 3) or elsewhere, no single donor given"
+   },
+   {
+    "id": "SH-1559",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not given",
+    "comment": "Not in Table 2 (additive QTL); appears only among epistatic pairs (Table 3) or elsewhere, no single donor given"
+   },
+   {
+    "id": "SH-1529",
+    "type": "biparental",
+    "donor": "Opata",
+    "donor_where": "Table 2 FI_Type I_2008 3D, Add -0.06; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1558",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not given",
+    "comment": "Not in Table 2 (additive QTL); appears only among epistatic pairs (Table 3) or elsewhere, no single donor given"
+   },
+   {
+    "id": "SH-1551",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not given",
+    "comment": "Not in Table 2 (additive QTL); appears only among epistatic pairs (Table 3) or elsewhere, no single donor given"
+   },
+   {
+    "id": "SH-1532",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 4B, Add +0.07; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1534",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 5A, Add +0.06; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1546",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 5A, Add +0.14; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1531",
+    "type": "biparental",
+    "donor": "Opata",
+    "donor_where": "Table 2 Sev_Type_I_2009 4B, Add -0.04; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1528",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 Sev_Type_I_2009 2D, Add +0.07 (also KWS 2D +0.37); Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1545",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 4B rows with Kukri_c28022_54 / AX-94899864, Add +0.04 and +0.14; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": "record merges the right marker of one row and left marker of the next"
+   },
+   {
+    "id": "SH-1535",
+    "type": "biparental",
+    "donor": "Opata",
+    "donor_where": "Table 2 FI_Type I_2008 5B, Add -0.04; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1527",
+    "type": "biparental",
+    "donor": "Opata",
+    "donor_where": "Table 2 FDK_Type_I_2009 2B, Add -4.13; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1536",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 FI_Type_I_2009 5B, Add +0.05; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1543",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 4B, Add +0.03; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1542",
+    "type": "biparental",
+    "donor": "Opata",
+    "donor_where": "Table 2 FI_Type_II_2009 3D, Add -0.03; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1550",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 6D, Add +0.05; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1533",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 FI_Type_I_2009 4D, Add +0.06; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1547",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 5D, Add +0.13; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1539",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 FI_Type_II_2009 2A, Add +0.032; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1548",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 5D, Add +0.04; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1549",
+    "type": "biparental",
+    "donor": "Opata",
+    "donor_where": "Table 2 6B, Add -0.03; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   },
+   {
+    "id": "SH-1541",
+    "type": "biparental",
+    "donor": "Synthetic",
+    "donor_where": "Table 2 FI_Type_II_2009 3B, Add +0.03; Table 2 footnote: positive Add = effect from Synthetic (W7984), negative = Opata",
+    "comment": ""
+   }
+  ],
+  "comment": "Resistant parent is Synthetic (W7984). Donor read from sign of the Add column using the Table 2 footnote (positive = Synthetic, negative = Opata); 'Add' for severity/FI/FDK traits follows the paper's footnote and was not re-interpreted"
+ },
+ {
+  "source": "Kumar2024TPG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 173,
+  "panel_unit": "lines",
+  "panel_desc": "South Asian spring bread wheat lines (CIMMYT, India, Bangladesh, Nepal)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Genome-wide association mapping",
+  "records": [],
+  "comment": "Records are QTN names"
+ },
+ {
+  "source": "Z_1401",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 189,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT advanced spring bread wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "4056 SNP markers; 189 lines excluding checks"
+ },
+ {
+  "source": "Phan2018TAG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 253,
+  "panel_unit": "accessions",
+  "panel_desc": "Vavilov bread wheat accessions (landraces, breeding lines)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant materials",
+  "records": [],
+  "comment": "295-accession panel; 253 evaluated for SNB (SN15 records), 259 for effector sensitivity"
+ },
+ {
+  "source": "A_SNB_001",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 264,
+  "panel_unit": "lines",
+  "panel_desc": "global winter wheat lines from NSGC",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods, Association mapping panel",
+  "records": [],
+  "comment": "Subset of the National Small Grains Collection; records include known sensitivity loci Tsn1, Snn1, Snn3-B1, Snn5"
+ },
+ {
+  "source": "Y26_s00122026053235",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 376,
+  "panel_unit": "landraces",
+  "panel_desc": "Gansu wheat landraces",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant materials",
+  "records": [],
+  "comment": "16K SNP chip, 15,652 SNPs after QC"
+ },
+ {
+  "source": "E7_7001921770",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 171,
+  "panel_unit": "cultivars",
+  "panel_desc": "Chinese common wheat cultivars (90K SNP)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Results",
+  "records": [],
+  "comment": "Same paper as V_Hu2020 in batch a25"
+ },
+ {
+  "source": "Zakieh2023",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 316,
+  "panel_unit": "lines",
+  "panel_desc": "Swedish winter wheat advanced breeding lines (Lantmannen)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "10,120 SNPs after filtering; number of lines kept after genotype QC not read"
+ },
+ {
+  "source": "A_STB_017",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 225,
+  "panel_unit": "cultivars and breeding lines",
+  "panel_desc": "UK wheat cultivars used 1860-2000",
+  "best_lines": "Wembley, Anduril, Haydock, Solitaire",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "225 lines genotyped (226 field trialled); SSR and DArT markers; association genetics; best_lines are four resistant spring cultivars named in Discussion (low BLUP), they carry the 4A Xdupw4-299 QTL, not the 6A/2D/2B records listed"
+ },
+ {
+  "source": "Juliana2022",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 6736,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT advanced bread wheat breeding lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Introduction",
+  "records": [],
+  "comment": "GBS markers, 2AS and 5BS records"
+ },
+ {
+  "source": "P94_s0012200807360",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Avocet-S x Attila RIL (F5), 148 lines",
+  "where": "Results / Discussion",
+  "records": [
+   {
+    "id": "SH-1510",
+    "type": "biparental",
+    "donor": "Avocet-S",
+    "donor_where": "Results: locus on 2BL derived from Avocet-S, stripe rust 2000 and 2003; Discussion: 2BL derived from the susceptible parent",
+    "comment": "Xgwm1027-Xgwm619 interval; Avocet-S is the susceptible parent here, so the favourable allele may be read as resistance-reducing, check"
+   },
+   {
+    "id": "SH-1511",
+    "type": "biparental",
+    "donor": "Attila",
+    "donor_where": "Results: chromosome 7BL allele derived from Attila gave additive effect +3.1; QTL flanked by XP32/M59 and Xgwm344",
+    "comment": "multi-environment analysis, stripe rust"
+   }
+  ],
+  "comment": "Records are marker positions of slow-rusting QTL; the 2BL stripe rust locus is the unusual one with the allele from the susceptible parent"
+ },
+ {
+  "source": "V_Kokhmetova2025",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 191,
+  "panel_unit": "genotypes",
+  "panel_desc": "Kazakhstan spring and winter wheat genotypes plus CIMMYT lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, GWAS population",
+  "records": [],
+  "comment": "89 spring and 102 winter genotypes"
+ },
+ {
+  "source": "Juliana2020WB",
+  "paper_matches": false,
+  "comment": "txt is He et al. 2021 Frontiers in Genetics, Screening and Mapping for Head Blast Resistance in a Panel of CIMMYT and South Asian Bread Wheat Germplasm (184 genotypes), not Juliana et al. 2020 wheat blast GWAS in CIMMYT international screening nurseries"
+ }
+]

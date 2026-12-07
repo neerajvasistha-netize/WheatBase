@@ -1,0 +1,474 @@
+[
+ {
+  "source": "Galagedara2020",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 371,
+  "panel_unit": "accessions",
+  "panel_desc": "worldwide collection of durum accessions (GBS)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant genotyping",
+  "records": [],
+  "comment": "497 accessions in collection, 474 phenotyped for tan spot, 371 genotyped by GBS (65,000+ SNPs); 18 accessions highly resistant to all races (names not checked). Listed S5B records are PtrToxA sensitivity (5BL) region markers (4 of 40 found by name)."
+ },
+ {
+  "source": "V_Mekonnen2021",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 180,
+  "panel_unit": "genotypes",
+  "panel_desc": "Ethiopian bread wheat association panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant materials",
+  "records": [],
+  "comment": "Records V1611-V1617 'QTL_xx' are not found by name in the text."
+ },
+ {
+  "source": "P95_jplantsci2020110688",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 140,
+  "panel_unit": "landraces",
+  "panel_desc": "Chinese wheat landraces",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "DArT markers; 9 landraces stably resistant in field (names not checked)."
+ },
+ {
+  "source": "Z_1305",
+  "paper_matches": true,
+  "type": "mixed",
+  "panel_n": 480,
+  "panel_unit": "varieties",
+  "panel_desc": "northwest European wheat varieties (AM panel)",
+  "best_lines": "",
+  "population": "Avalon x Cadenza (198 lines used); MAGIC population (643 lines)",
+  "where": "Abstract; Chapter 2 (l.1466, l.1482, l.1748, l.1984)",
+  "records": [
+   {
+    "id": "Z0423",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "Z0424",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0829",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Peak marker (Snn3-B1) of QTL in Avalon x Cadenza population (LOD 50.82); SnTox3 sensitivity"
+   },
+   {
+    "id": "V0830",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "IACX7801 listed with QTox3.niab-6A.1 in the MAGIC population (SMA/IM)"
+   },
+   {
+    "id": "V0831",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "BS00070979_51 listed with QTox3.niab-2A.1 in the MAGIC population"
+   },
+   {
+    "id": "V0832",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0833",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0834",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "BS00022127_51 is the most significant SNP of QTox3.niab-7B.1 in the MAGIC population"
+   },
+   {
+    "id": "V0835",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0836",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0837",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0838",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0839",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0840",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0841",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Peak SNP Excalibur_c47452_183 of Snn3-B1 from GWAS in AM panel"
+   },
+   {
+    "id": "V0842",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Peak SNP GENE-3324_338 (with Excalibur_c47452_183) of Snn3-B1 from GWAS in AM panel"
+   },
+   {
+    "id": "V0843",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0844",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0845",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0846",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Excalibur_c20478_641 listed with QTox3.niab-2A.1 in the MAGIC population"
+   },
+   {
+    "id": "V0847",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0848",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   },
+   {
+    "id": "V0849",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "not located in thesis chapter text by quick search; type not assigned"
+   }
+  ],
+  "comment": "PhD thesis (Downie 2020, Cambridge). Loci are SnTox3 / SnToxA sensitivity (susceptibility) loci mapped in an AM panel of 480 varieties (GWAS), a biparental population and a MAGIC population; not resistance donors, so no donor given. Type of unassigned records not determined."
+ },
+ {
+  "source": "V_Miedaner2019",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 158,
+  "panel_unit": "cultivars",
+  "panel_desc": "European winter wheat cultivars (diversity panel)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods l.153-154",
+  "records": [],
+  "comment": "270 cultivars phenotyped, 158 genotyped by GBS (21,543 markers); association mapping for four diseases and MDR. V1441 QTL_2A not found by name."
+ },
+ {
+  "source": "V_Holzapfel2008",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Three winter wheat populations: Apache x Biscay, History x Rubens, Romanus x Pirat (sizes not extracted)",
+  "where": "Results Table 2 ('Resistance donor' column); Table 3",
+  "records": [
+   {
+    "id": "SH-0494",
+    "type": "biparental",
+    "donor": "Apache",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0500",
+    "type": "biparental",
+    "donor": "Pirat",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0501",
+    "type": "biparental",
+    "donor": "Romanus",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0491",
+    "type": "biparental",
+    "donor": "Biscay",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0502",
+    "type": "biparental",
+    "donor": "Romanus",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0498",
+    "type": "biparental",
+    "donor": "Pirat",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0492",
+    "type": "biparental",
+    "donor": "Biscay",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0496",
+    "type": "biparental",
+    "donor": "Rubens",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0495",
+    "type": "biparental",
+    "donor": "Rubens",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0499",
+    "type": "biparental",
+    "donor": "Romanus",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0490",
+    "type": "biparental",
+    "donor": "Apache",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0493",
+    "type": "biparental",
+    "donor": "Apache",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   },
+   {
+    "id": "SH-0497",
+    "type": "biparental",
+    "donor": "Pirat",
+    "donor_where": "Table 2, column 'Resistance donor', row of the closest marker locus",
+    "comment": ""
+   }
+  ],
+  "comment": "Donor is the parent contributing the FHB resistance allele per Table 2; semi-dwarf susceptible parents (Biscay, Rubens, Pirat) contribute some major resistance alleles."
+ },
+ {
+  "source": "Y26_s1287002610229x",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 120,
+  "panel_unit": "accessions",
+  "panel_desc": "wheat accessions (adult-plant stripe rust, 50K SNP)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "KASP validation in an independent panel of 221 accessions."
+ },
+ {
+  "source": "OA_Du2021identi",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 637,
+  "panel_unit": "accessions",
+  "panel_desc": "371 landraces and 266 released cultivars from Henan Province",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "660K array, multilocus GWAS; 155 F2 individuals used only for KASP validation. Total n = 371 + 266."
+ },
+ {
+  "source": "P94_ppj2005813",
+  "paper_matches": false,
+  "comment": "txt is Luo et al. 2020 J Integr Agric 19(3):624-631 (QTL for APR to stripe rust in line C33, 183 RILs C33 x X440), not Imtiaz et al. 2005"
+ },
+ {
+  "source": "PX_8697c0ccf9",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 400,
+  "panel_unit": "genotypes",
+  "panel_desc": "bread wheat genotypes (leaf rust ML-GWAS)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods l.336, l.2463",
+  "records": [],
+  "comment": "Seedling and adult plant leaf rust; structure groups 57, 16, 130, 197."
+ },
+ {
+  "source": "P95_pdis12192663re",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 410,
+  "panel_unit": "accessions",
+  "panel_desc": "wheat accessions, China Agriculture Research System (landraces, cultivars)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Association mapping panel",
+  "records": [],
+  "comment": "660K SNP array; seedling tests with multiple Pst races incl. V26 group."
+ },
+ {
+  "source": "PX_7cf63e6b62",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 212,
+  "panel_unit": "accessions",
+  "panel_desc": "local bread wheat accessions, Kazakhstan",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "20K iSelect SNP array; seedling resistance to Pt and Pgt races."
+ },
+ {
+  "source": "A_blast_002",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Alondra/Milan (296 RILs) and Caninde#2/Milan-S (254 RILs)",
+  "where": "Abstract; Discussion l.1652",
+  "records": [
+   {
+    "id": "N0024",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "2A_14418760 is cited in Discussion from Juliana et al. 2020 (GWAS panels), not mapped in this paper"
+   },
+   {
+    "id": "N0025",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "2A_18468495 same: cited from Juliana et al. 2020 GWAS, not mapped here"
+   }
+  ],
+  "comment": "The two listed markers appear only as literature comparison (four GWAS panels, Juliana et al. 2020); this paper maps head blast QTL in RIL populations (Milan contributed resistance allele of the 2A QTL per l.1299, not tied to these markers)."
+ },
+ {
+  "source": "OA_Aoun2019mappin",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Rusty x PI 192051-1 RIL, 180 lines",
+  "where": "Abstract",
+  "records": [
+   {
+    "id": "SH-0008",
+    "type": "biparental",
+    "donor": "PI 192051-1",
+    "donor_where": "Abstract: PI 192051-1 (resistant parent) carries the Lr/Sr QTL incl. Lr.ace-4A; Rusty is susceptible",
+    "comment": "Lr.ace-4A on 4A"
+   }
+  ],
+  "comment": ""
+ },
+ {
+  "source": "OA_Draz2021quanti",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "DH Population 2 (TRI-10703 x TRI-5310), 148 DH lines",
+  "where": "Abstract; Methods l.217",
+  "records": [
+   {
+    "id": "OA0344",
+    "type": "biparental",
+    "donor": "TRI-5310",
+    "donor_where": "Abstract: favorable allele of the major 6B QTL contributed by TRI-5310 (Eureka, France)",
+    "comment": "6B QTL in DH Population 2; record name 'No gen'"
+   }
+  ],
+  "comment": ""
+ }
+]

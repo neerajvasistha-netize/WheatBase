@@ -1,0 +1,291 @@
+[
+ {
+  "source": "Y26_jpmpp2026103454",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 289,
+  "panel_unit": "genotypes",
+  "panel_desc": "WAMI panel (elite spring wheat)",
+  "best_lines": "WAMI 163, WAMI 180, WAMI 99, WAMI 228",
+  "population": "",
+  "where": "Abstract / Results 3.1",
+  "records": [],
+  "comment": "Best lines are resistant under isolate Pusa-2; other low-AUDPC lines: WAMI 30, 111, 131, 197. 90K SNP, FarmCPU"
+ },
+ {
+  "source": "K8_4g3114014563",
+  "paper_matches": false,
+  "comment": "File is Aoun et al. 2021 Front Plant Sci (all-stage rust resistance loci in elite durum), not Maccaferri et al. 2015 stripe rust GWAS in durum"
+ },
+ {
+  "source": "Mahboubi2022JAG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 185,
+  "panel_unit": "genotypes",
+  "panel_desc": "globally diverse bread wheat cultivars, breeding lines, landraces",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "Preprint (Research Square) of a J Appl Genet paper; DArTseq markers; 103 landraces, 18 differential lines"
+ },
+ {
+  "source": "S4_P013",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 159,
+  "panel_unit": "genotypes",
+  "panel_desc": "diversity panel of spring wheat genotypes (incl. synthetic derivatives)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "GBS 87,096 markers; synthetic-derivative genotypes noted in Discussion"
+ },
+ {
+  "source": "Y26_jcpb2025100568",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 175,
+  "panel_unit": "genotypes",
+  "panel_desc": "diverse winter wheat genotypes (selected from 890)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "GWAS of S. indica priming-induced Bgt resistance; QTLs are for priming-induced response (control vs primed), not constitutive resistance"
+ },
+ {
+  "source": "OA_Liu2017novels",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 182,
+  "panel_unit": "accessions",
+  "panel_desc": "Ethiopian durum wheat landraces and cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods p3",
+  "records": [],
+  "comment": "197 accessions phenotyped, 182 used in GWAS (160 landraces, 22 cultivars); 90K SNP, 7,867 markers"
+ },
+ {
+  "source": "A_spot_blotch_027",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "Article type: Review",
+  "comment": "Review (Roy et al. 2023, same file as Review2023SB); GBS-style marker names (S1A_...) match a GWAS study such as Jamil et al. 2018, cite the primary paper",
+  "records": [
+   {
+    "id": "R0582",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R0583",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R0585",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R0587",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R0588",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R0589",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R0591",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R0593",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R0594",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R0595",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   }
+  ]
+ },
+ {
+  "source": "P2_job201738120",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 2111,
+  "panel_unit": "accessions",
+  "panel_desc": "worldwide spring wheat core collection (USDA NSGC)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "2111 accessions (882 landraces, 493 breeding lines, 419 cultivars, 317 uncertain); 9K SNP; NSGC name not confirmed, text says single-plant-selected spring wheat core collection"
+ },
+ {
+  "source": "V_Liu2021",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 240,
+  "panel_unit": "accessions",
+  "panel_desc": "Chinese elite wheat cultivars and lines (Zhu et al. 2020 panel)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods / Table 1",
+  "records": [],
+  "comment": "Same 240-accession panel as A_FHB_030; 229 Chinese plus 10 CIMMYT and 1 Australian. Trait is Fusarium seedling blight (FSB) but atlas records say Fusarium head blight"
+ },
+ {
+  "source": "V_Yi2018",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 198,
+  "panel_unit": "RILs",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "C615 x Yangmai 13 F7 RIL, 198 lines",
+  "where": "Abstract / Methods p3",
+  "comment": "Traditional and conditional QTL mapping in biparental RIL; C615 is the resistant parent",
+  "records": [
+   {
+    "id": "SH-1774",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "records named SC (conditional QTL for FHB given spike compactness, Table 4); allele source per conditional QTL not stated in text, only in garbled table sign column. Paper says resistance alleles came from C615 for the traditional QTL except 1AL (Yangmai 13)"
+   },
+   {
+    "id": "SH-1775",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "records named SC (conditional QTL for FHB given spike compactness, Table 4); allele source per conditional QTL not stated in text, only in garbled table sign column. Paper says resistance alleles came from C615 for the traditional QTL except 1AL (Yangmai 13)"
+   },
+   {
+    "id": "SH-1776",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "records named SC (conditional QTL for FHB given spike compactness, Table 4); allele source per conditional QTL not stated in text, only in garbled table sign column. Paper says resistance alleles came from C615 for the traditional QTL except 1AL (Yangmai 13)"
+   },
+   {
+    "id": "SH-1777",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "records named SC (conditional QTL for FHB given spike compactness, Table 4); allele source per conditional QTL not stated in text, only in garbled table sign column. Paper says resistance alleles came from C615 for the traditional QTL except 1AL (Yangmai 13)"
+   }
+  ]
+ },
+ {
+  "source": "CHAUD2024G3",
+  "paper_matches": false,
+  "comment": "File is Chaudhary et al. 2025 BMC Plant Biol 25:576 (C. rosea biocontrol of septoria tritici blotch), not the 2024 G3 fusarium foot rot paper"
+ },
+ {
+  "source": "P95_pdis03220702re",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 180,
+  "panel_unit": "accessions",
+  "panel_desc": "Asian and European common wheat accessions (16 countries)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "24,767 SNPs; first author printed as Xiu Yang in file"
+ },
+ {
+  "source": "V_Miedaner2011",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "BC populations (Anthus, Opus and spring wheat recurrent parents) with Fhb1 and Qfhs.ifa-5A from CM82036",
+  "where": "Abstract (mini-review)",
+  "comment": "Mini-review of marker-assisted backcross introgression of Fhb1 and Qfhs.ifa-5A, not a mapping study",
+  "records": [
+   {
+    "id": "SH-1372",
+    "type": "",
+    "donor": "CM82036 (Sumai 3 descendant)",
+    "donor_where": "Abstract: Fhb1 (3BS) and Qfhs.ifa-5A (5A) introgressed from CM82036",
+    "comment": "record names AABB and aaBB look like QTL genotype classes, not marker-trait associations; atlas chromosomes 5A and 3B match Qfhs.ifa-5A and Fhb1"
+   },
+   {
+    "id": "SH-1373",
+    "type": "",
+    "donor": "CM82036 (Sumai 3 descendant)",
+    "donor_where": "Abstract: Fhb1 (3BS) and Qfhs.ifa-5A (5A) introgressed from CM82036",
+    "comment": "record names AABB and aaBB look like QTL genotype classes, not marker-trait associations; atlas chromosomes 5A and 3B match Qfhs.ifa-5A and Fhb1"
+   }
+  ]
+ },
+ {
+  "source": "PZ_1dd097f2d3",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "DH lines",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Kariega x Avocet S DH (extended from initial 150 lines; final size not found by grep)",
+  "where": "Abstract / Table 3 (leaf rust)",
+  "comment": "Linkage mapping of stripe, leaf and stem rust in Kariega x Avocet S DH",
+  "records": [
+   {
+    "id": "SH-1473",
+    "type": "biparental",
+    "donor": "Avocet S",
+    "donor_where": "Table 3 Origin column reads A for the 6A leaf rust interval wPt2633-psp3152; Discussion mentions Avocet S 6A QTL",
+    "comment": "table layout garbled, Origin A read as Avocet S"
+   }
+  ]
+ }
+]

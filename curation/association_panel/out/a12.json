@@ -1,0 +1,312 @@
+[
+ {
+  "source": "A_STB_015",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 372,
+  "panel_unit": "cultivars",
+  "panel_desc": "European winter wheat cultivars (358 winter, 14 spring)",
+  "best_lines": "Julius, Solit\u00e4r",
+  "population": "",
+  "where": "Abstract / Results",
+  "records": [],
+  "comment": "732 SSR markers, 115 MTA / 68 markers; Julius and Solit\u00e4r most resistant (13 and 14 favourable alleles)"
+ },
+ {
+  "source": "Kidane2017FPS",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 300,
+  "panel_unit": "accessions",
+  "panel_desc": "Ethiopian durum wheat landraces and modern varieties",
+  "best_lines": "",
+  "population": "",
+  "where": "Results: Identification of marker-trait associations",
+  "records": [],
+  "comment": "293 landraces + 25 modern varieties phenotyped; 300 accessions retained for GWA after quality filtering"
+ },
+ {
+  "source": "Liu2017BMC",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 166,
+  "panel_unit": "cultivars",
+  "panel_desc": "elite wheat cultivars (black point GWAS)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "Trait is black point, but records are labelled Spot blotch in the atlas: disease label looks wrong"
+ },
+ {
+  "source": "ICARDA2021STB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 369,
+  "panel_unit": "lines",
+  "panel_desc": "ICARDA spring bread wheat advanced breeding lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Introduction / Results",
+  "records": [],
+  "comment": "377 advanced breeding lines phenotyped; 369 genotypes analysed with SNPs (10,173 markers)"
+ },
+ {
+  "source": "P2_me2016010008",
+  "paper_matches": false,
+  "comment": "File is Aoun et al. 2021 Plant Genome (novel stripe rust all-stage resistance loci in durum), not Aoun et al. 2016 leaf rust paper"
+ },
+ {
+  "source": "Jin2020TAG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 358,
+  "panel_unit": "accessions",
+  "panel_desc": "Chinese wheat germplasm",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods p2064 / Abstract",
+  "records": [],
+  "comment": "All listed records are from the GWAS; 5DL region additionally validated in a biparental population (not these records)"
+ },
+ {
+  "source": "OA_Yuan2018qtlmap",
+  "paper_matches": false,
+  "comment": "File is a Phytopathology 2026 web page (Yao et al., QTL in landrace Xuxumai), not Yuan et al. 2018 Front Plant Sci Humai 15"
+ },
+ {
+  "source": "Martin2015TAG",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 0,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "DH populations: 2-49/Janz, Sunco/2-49, IRN497/Janz, CPI133814/Janz",
+  "where": "Results p380-382; Table 5",
+  "comment": "DH linkage mapping in four partially resistant sources; atlas labels MTA/Association panel are wrong",
+  "records": [
+   {
+    "id": "SH-1307",
+    "type": "biparental",
+    "donor": "2-49",
+    "donor_where": "Results/Discussion: 1DL QTL contributed by 2-49 (2-49/Janz)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1311",
+    "type": "biparental",
+    "donor": "2-49",
+    "donor_where": "Abstract: 4BS contributed by 2-49",
+    "comment": ""
+   },
+   {
+    "id": "SH-1316",
+    "type": "biparental",
+    "donor": "IRN497",
+    "donor_where": "Results: 2AL adult plant QTL in IRN497/Janz",
+    "comment": "donor letter in Table 5 column garbled; read from text"
+   },
+   {
+    "id": "SH-1315",
+    "type": "biparental",
+    "donor": "2-49",
+    "donor_where": "Abstract: 1BS contributed by 2-49 (Table 5 flanking cfd65/gwm11)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1310",
+    "type": "biparental",
+    "donor": "Sunco",
+    "donor_where": "Abstract: 2BS contributed by Sunco (Sunco/2-49)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1308",
+    "type": "biparental",
+    "donor": "Janz",
+    "donor_where": "Results p381: QTL in same region as Sunco 2BS, in 2-49/Janz contributed by Janz",
+    "comment": ""
+   },
+   {
+    "id": "SH-1314",
+    "type": "biparental",
+    "donor": "IRN497",
+    "donor_where": "Abstract: 3BL QTL in IRN497",
+    "comment": "a 3BL QTL in CPI133814 was only significant in one seedling trial"
+   },
+   {
+    "id": "SH-1312",
+    "type": "biparental",
+    "donor": "IRN497",
+    "donor_where": "Results: 6DL QTL in IRN497/Janz (suggestive); also from CPI133814 (one field trial)",
+    "comment": "6DL also contributed by CPI133814"
+   }
+  ]
+ },
+ {
+  "source": "A_FHB_030",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 240,
+  "panel_unit": "accessions",
+  "panel_desc": "Chinese wheat cultivars and elite breeding lines (WAPS)",
+  "best_lines": "",
+  "population": "",
+  "where": "Table 2 caption / Introduction",
+  "records": [],
+  "comment": "90K array, MLM Tassel"
+ },
+ {
+  "source": "P94_13102818200810817575",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 329,
+  "panel_unit": "F2:3 families",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "MV17 x Bolani F2:3, 329 families",
+  "where": "Abstract / Results Table 2",
+  "comment": "Composite interval mapping of F2:3 families; records labelled MTA but are QTL intervals",
+  "records": [
+   {
+    "id": "SH-0016",
+    "type": "biparental",
+    "donor": "Bolani",
+    "donor_where": "Table 2: QTL at Xbarc77-Xgwm299 has positive additive effect (+6.82); text says the 3B QTL allele comes from susceptible parent Bolani",
+    "comment": "order of Table 2 rows matched to marker intervals by position"
+   },
+   {
+    "id": "SH-0018",
+    "type": "biparental",
+    "donor": "MV17",
+    "donor_where": "Results: negative additive effect in CIM Table 2 = resistance allele from resistant parent MV17",
+    "comment": ""
+   },
+   {
+    "id": "SH-0017",
+    "type": "biparental",
+    "donor": "MV17",
+    "donor_where": "Results: negative additive effect in CIM Table 2 = resistance allele from resistant parent MV17",
+    "comment": ""
+   },
+   {
+    "id": "SH-0019",
+    "type": "biparental",
+    "donor": "MV17",
+    "donor_where": "Results: negative additive effect in CIM Table 2 = resistance allele from resistant parent MV17",
+    "comment": ""
+   }
+  ]
+ },
+ {
+  "source": "P94_g97036",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 77,
+  "panel_unit": "RILs",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Parula x Siete Cerros RIL, 77 lines",
+  "where": "Abstract / Results p257-258",
+  "comment": "Linkage (RFLP/RAPD-derived probes) in RIL; Parula is resistant parent",
+  "records": [
+   {
+    "id": "SH-1655",
+    "type": "biparental",
+    "donor": "Parula",
+    "donor_where": "Results: Xcmtr03-500 allele from Parula; Xcmtg05-500 and Xcmti16-1500 bands are in susceptible parent (Siete Cerros) and linked to susceptibility, so resistance allele is the absence allele from Parula",
+    "comment": ""
+   },
+   {
+    "id": "SH-1656",
+    "type": "biparental",
+    "donor": "Parula",
+    "donor_where": "Results: Xcmtr03-500 allele from Parula; Xcmtg05-500 and Xcmti16-1500 bands are in susceptible parent (Siete Cerros) and linked to susceptibility, so resistance allele is the absence allele from Parula",
+    "comment": ""
+   },
+   {
+    "id": "SH-1657",
+    "type": "biparental",
+    "donor": "Parula",
+    "donor_where": "Results: Xcmtr03-500 allele from Parula; Xcmtg05-500 and Xcmti16-1500 bands are in susceptible parent (Siete Cerros) and linked to susceptibility, so resistance allele is the absence allele from Parula",
+    "comment": ""
+   }
+  ]
+ },
+ {
+  "source": "PM_353019005187",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 97,
+  "panel_unit": "DH lines",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "BC2DH 6037/Atlantis//Atlantis, 97 individuals",
+  "where": "Methods / Results p294",
+  "comment": "GWAS and QTL analysis done within the single BC2DH biparental population (not an unrelated-line panel), so classed biparental",
+  "records": [
+   {
+    "id": "PM-0063",
+    "type": "biparental",
+    "donor": "Atlantis",
+    "donor_where": "Results GWAS: parent Atlantis inherited the resistance allele (1BL, IWA5322)",
+    "comment": ""
+   },
+   {
+    "id": "PM-0087",
+    "type": "biparental",
+    "donor": "6037",
+    "donor_where": "Results GWAS: allele of Atlantis/Cortez derivative 6037 decreased infestation (2BL, IWA8266)",
+    "comment": ""
+   }
+  ]
+ },
+ {
+  "source": "Slominska2020TAG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 356,
+  "panel_unit": "lines",
+  "panel_desc": "GABI wheat population (European winter wheat)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "Candidate-gene association; Dicer1 and Ara6 markers then verified in a biparental population (verification not the listed mapping). Check GABI panel type"
+ },
+ {
+  "source": "Y26_jjia202502028",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 590,
+  "panel_unit": "accessions",
+  "panel_desc": "AB-NAMIC population (advanced backcross-NAM plus inter-crossed)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "NAM-derived population analysed by GWAS (660K SNP); record is CAPS marker for candidate gene TaRLK-1B"
+ },
+ {
+  "source": "PX_f1cc20f4bf",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 179,
+  "panel_unit": "F2:3 families",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Weimai 8 x Zhengzhou 5389 F2:3, 179 families",
+  "where": "Abstract",
+  "comment": "Linkage mapping, single major QTL on 2AS (Weimai 8, flanking Xcfd36 and Xbarc1138)",
+  "records": [
+   {
+    "id": "SH-1626",
+    "type": "biparental",
+    "donor": "Weimai 8",
+    "donor_where": "Abstract: QLr.hbau-2AS from resistant parent Weimai 8",
+    "comment": "text has Xgwm400 / wms400 (line 282, 570), no Xwmc400; marker identity vs the 2AS QTL not confirmed"
+   }
+  ]
+ }
+]

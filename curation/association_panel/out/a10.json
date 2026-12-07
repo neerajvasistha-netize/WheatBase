@@ -1,0 +1,242 @@
+[
+ {
+  "source": "P2_lpone0148671",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 338,
+  "panel_unit": "lines",
+  "panel_desc": "elite spring wheat breeding lines, public and private sectors (Americas)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "381 lines phenotyped; 42 not genotyped; GWAS in 338 lines. Listed marker names not found in text (probably supplementary)."
+ },
+ {
+  "source": "A_blast_015",
+  "paper_matches": false,
+  "comment": "txt is He et al. 2021 Front Genet 'Screening and Mapping for Head Blast Resistance in a Panel of CIMMYT and South Asian Bread Wheat Germplasm', not Juliana et al. 2020 GWAS in CIMMYT international screening nurseries (the 2A markers listed are cited from Juliana et al. in the other paper)"
+ },
+ {
+  "source": "A_SNB_012",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 296,
+  "panel_unit": "genotypes",
+  "panel_desc": "Indian wheat germplasm (SNB and tan spot)",
+  "best_lines": "",
+  "population": "",
+  "where": "Results, population structure (Fig. caption l.910)",
+  "records": [],
+  "comment": "Panel of 296 genotypes per population structure figure."
+ },
+ {
+  "source": "PX_41317dd90c",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 181,
+  "panel_unit": "genotypes",
+  "panel_desc": "European winter wheat: 143 modern cultivars + 38 lines with known Lr genes",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "18 P. triticina isolates, seedling stage."
+ },
+ {
+  "source": "V_Lewien2018",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 868,
+  "panel_unit": "lines",
+  "panel_desc": "US Pacific Northwest winter wheat, Panel A (469) and Panel B (399)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods l.133",
+  "records": [],
+  "comment": "Two separate panels (Panel A 90K, Panel B 9K); n given as the two panel sizes, overlap between panels not checked."
+ },
+ {
+  "source": "NMBU2022FHB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 300,
+  "panel_unit": "cultivars",
+  "panel_desc": "NMBU spring wheat panel (Nordic and exotic cultivars and breeding lines)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Qfhb.nmbu.7A.2 validated on an independent set of breeding lines."
+ },
+ {
+  "source": "SUP_10_1007_s00122_018_3253_9",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 228,
+  "panel_unit": "cultivars",
+  "panel_desc": "international durum wheat cultivar collection",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "FHB, 3 years; association mapping plus genomic selection."
+ },
+ {
+  "source": "Rahman2021FCR",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 207,
+  "panel_unit": "genotypes",
+  "panel_desc": "196 progeny of a three-way cross AUS29529/Syn110/Sunco/2*Pastor, with parents and checks",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Introduction l.160; Methods 2.1",
+  "records": [],
+  "comment": "GWAS performed on progeny of a three-way cross (segregating population, not unrelated lines); abstract n = 207 genotypes incl. parents and checks. Two of the eight records (S157-002, S157-003) not matched by name in text; SH-148x entries are the same QTL numbers (QTL_7, 8, 23, 31, 37 in Table)."
+ },
+ {
+  "source": "A_SNB_005",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 480,
+  "panel_unit": "varieties",
+  "panel_desc": "northwest European wheat varieties and breeding lines (AM panel)",
+  "best_lines": "",
+  "population": "",
+  "where": "Results l.350",
+  "records": [],
+  "comment": "460 of 480 successfully screened; SnTox sensitivity loci (e.g. Snn3-B1 region 5B), so loci are effector-sensitivity (susceptibility) loci."
+ },
+ {
+  "source": "OA_Khan2024genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 280,
+  "panel_unit": "genotypes",
+  "panel_desc": "GWAS population of wheat genotypes (35K Axiom array)",
+  "best_lines": "PBW827",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Rust resistance; names PBW827 as carrying best MTA combinations for both YR and SR."
+ },
+ {
+  "source": "Z_1174",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "L661 x PI672538 RIL, 451 lines",
+  "where": "Abstract; Methods; l.186-187",
+  "records": [
+   {
+    "id": "SH-0509",
+    "type": "biparental",
+    "donor": "PI672538",
+    "donor_where": "l.186-187: PI672538 resistant, L661 susceptible; l.112 PI672538 carries FhbL693a/b",
+    "comment": "FhbL693a (2B) detected only in 2019CZb"
+   },
+   {
+    "id": "SH-0510",
+    "type": "biparental",
+    "donor": "PI672538",
+    "donor_where": "same",
+    "comment": "FhbL693b (3B), detected in all four environments"
+   },
+   {
+    "id": "SH-0511",
+    "type": "biparental",
+    "donor": "PI672538",
+    "donor_where": "same: resistant parent PI672538 as source of the FHB QTL; FhbL693c is a new QTL",
+    "comment": "FhbL693c (4A)"
+   }
+  ],
+  "comment": "Donor not given per QTL in a separate column; PI672538 is the resistant parent and the paper maps its FHB resistance QTL (BSA-seq plus RIL)."
+ },
+ {
+  "source": "V_Alahmad2020",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 168,
+  "panel_unit": "genotypes",
+  "panel_desc": "subset of a durum wheat nested association mapping (NAM) population",
+  "best_lines": "",
+  "population": "",
+  "where": "Results (l.427)",
+  "records": [],
+  "comment": "GWAS in 168 lines of a NAM subset; qCR-6B (crown rot tolerance) and stay-green QTL on 6B."
+ },
+ {
+  "source": "V_SzaboHever2018",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": 149,
+  "panel_unit": "lines",
+  "panel_desc": "synthetic hexaploid wheat (SHW) lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Discussion l.1764-1770; l.1809",
+  "records": [
+   {
+    "id": "V1608",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "QTL_3A is a literature comparison; not mapped in this paper"
+   },
+   {
+    "id": "V1609",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "QTL_1A is a literature comparison; not mapped in this paper"
+   }
+  ],
+  "comment": "This paper tested 149 SHW lines for FHB and attempted association mapping but found no significant associations (SHW or tetraploid sets). The 1A/3A QTL appear only in the discussion of earlier studies (l.1809), so the records are not loci from this paper."
+ },
+ {
+  "source": "P95_cropsci2014110755",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "SynOpDH: DH population W7984 x Opata M85",
+  "where": "Title and Table S1 only",
+  "records": [
+   {
+    "id": "SH-0219",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "txt is only Supplementary Table S1 (infection types of SynOpDH lines); allele source of the 6A QTL cannot be read from it"
+   }
+  ],
+  "comment": "Only supplementary table text is available; title confirms biparental mapping of race-specific stem rust resistance in W7984 x Opata M85."
+ },
+ {
+  "source": "Corsi2020TAG",
+  "paper_matches": true,
+  "type": "mixed",
+  "panel_n": 480,
+  "panel_unit": "varieties",
+  "panel_desc": "association mapping panel (n = 480) and MAGIC population (643 progeny, 8 founders)",
+  "best_lines": "",
+  "population": "MAGIC: 8 founders, 643 progeny",
+  "where": "Abstract",
+  "records": [
+   {
+    "id": "S52-014",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Tsc2 on 2B is a ToxB sensitivity locus found in the AM panel and MAGIC population; sensitivity (susceptibility), so no resistance donor"
+   }
+  ],
+  "comment": "Genetic analysis of ToxB sensitivity; MAGIC analysed by QTL/association mapping together with the AM panel."
+ }
+]

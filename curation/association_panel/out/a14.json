@@ -1,0 +1,318 @@
+[
+ {
+  "source": "A_SNB_016",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 619,
+  "panel_unit": "lines",
+  "panel_desc": "US hard winter wheat breeding lines and cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "GBS markers; GWAS for seedling reaction to P. nodorum isolates and necrotrophic effectors (susceptibility loci)"
+ },
+ {
+  "source": "SUP_10_3389_fpls_2020_00771",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 232,
+  "panel_unit": "genotypes",
+  "panel_desc": "global wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract p2 / Methods",
+  "records": [],
+  "comment": "90K SNP, 20,563 markers after filtering"
+ },
+ {
+  "source": "Lv2020PD",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 406,
+  "panel_unit": "cultivars",
+  "panel_desc": "Chinese common wheat cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Listed records are GWAS SNPs (mixed paper also has linkage QTL QBP.hau-3A, 6D, 7D in a biparental population, not listed). Trait is black point but atlas labels Spot blotch"
+ },
+ {
+  "source": "Hou2023TAG",
+  "paper_matches": false,
+  "comment": "File is Lin et al. 2023 Plant Disease 107:1151 (FCR GWAS, Tibetan semiwild etc.), not Hou et al. 2023 TAG 136:101 landraces paper"
+ },
+ {
+  "source": "Ballini2020",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 180,
+  "panel_unit": "lines",
+  "panel_desc": "EPO durum wheat composite cross-population lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Tetraploid (durum) panel of inbred lines derived from the Evolutionary Pre-breeding pOpulation (EPO); 420K SNP array"
+ },
+ {
+  "source": "V_Adhikari2012",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 566,
+  "panel_unit": "landraces",
+  "panel_desc": "NSGC spring wheat landraces",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "Same paper as S4_P004 (duplicate source); 832 DArT markers"
+ },
+ {
+  "source": "Review2023SB",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "Article type: Review",
+  "comment": "Review of spot blotch management; records are compiled from original studies, cite the primary papers instead",
+  "records": [
+   {
+    "id": "R098",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R099",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "R100",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "SH-1512",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "SH-1513",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "SH-1514",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "SH-1515",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "SH-1516",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "SH-1517",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   },
+   {
+    "id": "SH-1518",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "review compiling published MTAs; mapping type belongs to the original studies"
+   }
+  ]
+ },
+ {
+  "source": "OA_Atsbeha2025genome",
+  "paper_matches": false,
+  "comment": "File is Jighly et al. 2015 TAG 128:1277 (DArT and SNP scan for stripe rust QTL in ICARDA germplasm), not Atsbeha et al. 2025"
+ },
+ {
+  "source": "Z_1443",
+  "paper_matches": true,
+  "type": "mixed",
+  "panel_n": 44,
+  "panel_unit": "varieties",
+  "panel_desc": "modern European winter wheat varieties (Swiss gene bank)",
+  "best_lines": "",
+  "population": "Arina x Forno F5:7 RIL, 240 lines (linkage); 44 varieties (association)",
+  "where": "Abstract / Methods",
+  "comment": "Linkage (240 RILs) plus association in 44 varieties of the QSng.sfr-3BS region",
+  "records": [
+   {
+    "id": "Z0418",
+    "type": "biparental",
+    "donor": "Arina",
+    "donor_where": "Discussion: Arina sun2-3B allele resistant; B allele from susceptible parent Forno",
+    "comment": "QSng.sfr-3BS mapped in Arina x Forno RIL"
+   },
+   {
+    "id": "SH-1614",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "marker tested for association in the 44-variety panel; only sun2-3B stated as significant (p<0.001)"
+   },
+   {
+    "id": "SH-1616",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "marker tested for association in the 44-variety panel; only sun2-3B stated as significant (p<0.001)"
+   },
+   {
+    "id": "SH-1617",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "marker tested for association in the 44-variety panel; only sun2-3B stated as significant (p<0.001)"
+   },
+   {
+    "id": "SH-1618",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "gwm174 found only in marker diversity/LD table, not as a significant association"
+   },
+   {
+    "id": "SH-1619",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "gwm169 found only in marker diversity/LD table, not as a significant association"
+   }
+  ]
+ },
+ {
+  "source": "V_Kosellek2013",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 134,
+  "panel_unit": "DH lines",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Solit\u00e4r x Mazurka DH, 134 lines",
+  "where": "Abstract / Methods p163",
+  "comment": "Solit\u00e4r is the field-resistant parent",
+  "records": [
+   {
+    "id": "SH-0613",
+    "type": "biparental",
+    "donor": "Solit\u00e4r",
+    "donor_where": "Table of STB QTL: 6DS Xbarc54, resistance allele donor Solit\u00e4r",
+    "comment": "used the abstract statement; per-QTL donor shown in tables only for main-effect QTL (e.g. 6DS Xbarc54 = Solit\u00e4r)"
+   },
+   {
+    "id": "SH-0614",
+    "type": "biparental",
+    "donor": "Solit\u00e4r",
+    "donor_where": "Abstract: field resistance conferred exclusively by alleles from Solit\u00e4r",
+    "comment": "used the abstract statement; per-QTL donor shown in tables only for main-effect QTL (e.g. 6DS Xbarc54 = Solit\u00e4r)"
+   },
+   {
+    "id": "SH-0615",
+    "type": "biparental",
+    "donor": "Solit\u00e4r",
+    "donor_where": "Abstract: field resistance conferred exclusively by alleles from Solit\u00e4r",
+    "comment": "used the abstract statement; per-QTL donor shown in tables only for main-effect QTL (e.g. 6DS Xbarc54 = Solit\u00e4r)"
+   },
+   {
+    "id": "SH-0616",
+    "type": "biparental",
+    "donor": "Solit\u00e4r",
+    "donor_where": "Abstract: field resistance conferred exclusively by alleles from Solit\u00e4r",
+    "comment": "Xgwm793 (1DL) appears as an earliness QTL marker (earliness allele from Mazurka); STB role as epistasis partner not confirmed; donor taken from abstract statement"
+   }
+  ]
+ },
+ {
+  "source": "V_Li2023",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 72,
+  "panel_unit": "lines",
+  "panel_desc": "Fhb1-carrying wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods p5",
+  "records": [],
+  "comment": "Listed IWB markers are GWAS MTAs for loci that inhibit Fhb1 (In1 5B, In2 6A), i.e. compromise resistance. In1/In2 later mapped in biparental RIL/DH populations (not these records)"
+ },
+ {
+  "source": "P95_pdis01250215re",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 180,
+  "panel_unit": "accessions",
+  "panel_desc": "cultivated emmer wheat (T. turgidum ssp. dicoccum)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Accepted manuscript version (Plant Disease); 9K SNP array; accessions from 32 countries"
+ },
+ {
+  "source": "PZ_569184ab18",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 264,
+  "panel_unit": "RILs",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Thatcher x Hong Qimai (HQM) RIL, 126 lines; Luke x AQ24788-83 (AQ) RIL, 138 lines",
+  "where": "Abstract",
+  "comment": "Linkage mapping in two RIL populations; QYr.cau-2AL; panel_n is 126+138",
+  "records": [
+   {
+    "id": "SH-1627",
+    "type": "biparental",
+    "donor": "HQM (Thatcher x HQM) / AQ (Luke x AQ)",
+    "donor_where": "Abstract: resistance allele at QYr.cau-2AL came from HQM and AQ",
+    "comment": "two records at same marker IWB44575; which record is which population is not stated in the atlas, likely one per population"
+   },
+   {
+    "id": "SH-1628",
+    "type": "biparental",
+    "donor": "HQM (Thatcher x HQM) / AQ (Luke x AQ)",
+    "donor_where": "Abstract: resistance allele at QYr.cau-2AL came from HQM and AQ",
+    "comment": "two records at same marker IWB44575; which record is which population is not stated in the atlas, likely one per population"
+   }
+  ]
+ },
+ {
+  "source": "V_Hu2019b",
+  "paper_matches": false,
+  "comment": "File is the 53-line BMC Genetics 20:76 correction notice (copyright note) for Hu et al. 2019, not the research article"
+ }
+]

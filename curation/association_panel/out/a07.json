@@ -1,0 +1,536 @@
+[
+ {
+  "source": "V_Guo2017",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Luke x AQ24788-83 F9 RIL, 266 lines",
+  "where": "Abstract; Methods",
+  "records": [
+   {
+    "id": "SH-0355",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0396",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0411",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0376",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0345",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0346",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0401",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0375",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0377",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0329",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0378",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0349",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0394",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0410",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0405",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0408",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0381",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0366",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0338",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0341",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0391",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0343",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0354",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0404",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0324",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0380",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0325",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0406",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0340",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0386",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0399",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0328",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0347",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0336",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0342",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0331",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0368",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0398",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0352",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   },
+   {
+    "id": "SH-0359",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source per marker not stated; marker not in text"
+   }
+  ],
+  "comment": "QTL mapping of plant architecture traits in 266 RILs; relates them to seven earlier published sheath blight QTLs (QSe.cau). Listed wPt/gpw/gwm markers are not in the text (probably supplementary map). Luke described as highly resistant to sheath blight, AQ24788-83 susceptible (Methods l.122), but no per-marker donor given."
+ },
+ {
+  "source": "Y26_s00122026052001",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 201,
+  "panel_unit": "lines",
+  "panel_desc": "US winter wheat breeding lines and cultivars",
+  "best_lines": "T153, T154, OK05128",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "90K SNP array; 9 QTLs, 38 SNPs. Names resistant lines carrying all favourable alleles."
+ },
+ {
+  "source": "V_Pc",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 194,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT synthetic hexaploid derived wheat (SHDW) lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "90K SNP; 52 MTAs; 11 accessions <10 ppm DON (names not checked in text)."
+ },
+ {
+  "source": "Li2020JCS",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 101,
+  "panel_unit": "genotypes",
+  "panel_desc": "26 parents and 75 F1 hybrids (incomplete diallel)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods 2.1",
+  "records": [],
+  "comment": "GWAS in an incomplete diallel population (26 parents plus 75 F1 hybrids derived from them); 10 resistant, 10 susceptible and 6 other parents. Black point caused by B. sorokiniana."
+ },
+ {
+  "source": "V_Karmacharya2026",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 290,
+  "panel_unit": "lines",
+  "panel_desc": "modified NAM panel: 4 SHW, 10 HRSW, 276 BC1 progenies",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Panel analysed by GWAS (NAM panel); n is the sum of 4 + 10 + 276 as stated in abstract. 19 MTAs; resistance alleles from SHW, HRSW or both."
+ },
+ {
+  "source": "E7_8101618201",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 96,
+  "panel_unit": "accessions",
+  "panel_desc": "world-wide collection of wheat accessions",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "STB GWAS; wPt markers."
+ },
+ {
+  "source": "Tang2022PD",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 272,
+  "panel_unit": "landraces",
+  "panel_desc": "Chinese wheat landraces",
+  "best_lines": "WH094, AS661463, AS661231",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Black point GWAS in five field environments."
+ },
+ {
+  "source": "Thirunarayanan2024PMPP",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 289,
+  "panel_unit": "genotypes",
+  "panel_desc": "WAMI panel, elite spring wheat (CIMMYT)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "GWAS of lignin content (trait related to spot blotch response); 86 MTAs for lignin, 90K SNP; four environments."
+ },
+ {
+  "source": "V_Prat2016",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Three F7 RIL populations (~100 lines each): Karur x DBC-480 (KD), Durobonus x DBC-480 (DD), SZD1029K x DBC-480 (SD)",
+  "where": "Results, QTL analysis (l.1042, l.1080)",
+  "records": [
+   {
+    "id": "SH-1463",
+    "type": "biparental",
+    "donor": "DBC-480",
+    "donor_where": "Text: resistant parent DBC-480 contributed resistance-improving alleles at all six severity QTL (Table 3)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1464",
+    "type": "biparental",
+    "donor": "DBC-480",
+    "donor_where": "same statement, 3BS (Fhb1) QTL",
+    "comment": ""
+   },
+   {
+    "id": "SH-1465",
+    "type": "biparental",
+    "donor": "DBC-480",
+    "donor_where": "same statement, 3BS Xbarc147 (Fhb1)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1466",
+    "type": "biparental",
+    "donor": "DBC-480",
+    "donor_where": "same statement, 4AL severity QTL (Table 3)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1467",
+    "type": "biparental",
+    "donor": "DBC-480",
+    "donor_where": "same statement, 5AL",
+    "comment": ""
+   },
+   {
+    "id": "SH-1468",
+    "type": "biparental",
+    "donor": "DBC-480",
+    "donor_where": "same statement, 6AS",
+    "comment": ""
+   },
+   {
+    "id": "SH-1469",
+    "type": "biparental",
+    "donor": "Karur",
+    "donor_where": "Text l.1080-1083: on 2A and 4AL the allele of durum cultivar Karur conferred resistance (FHB spread, Table 4, single greenhouse experiments)",
+    "comment": ""
+   }
+  ],
+  "comment": "Fhb1 introgressed from Sumai-3 into DBC-480 (durum). SH-1469 marker pair 1698827/1235993 is from Table 4 (spread); the sentence naming Karur covers the 2A and 4AL QTL there."
+ },
+ {
+  "source": "Yuan2025MPP",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 1302,
+  "panel_unit": "germplasms",
+  "panel_desc": "global common wheat cultivars, breeding lines and landraces",
+  "best_lines": "",
+  "population": "",
+  "where": "Results 2.1",
+  "records": [],
+  "comment": "660K SNP GWAS; Qsb.hebau-1BL plus 1DL, 3AL, 6BS, 6BL (Results l.157-162)."
+ },
+ {
+  "source": "P95_pdis09222242re",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 400,
+  "panel_unit": "accessions",
+  "panel_desc": "bread wheat germplasm: landraces 186, breeding lines 189, others",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "35K Axiom array; stem rust; CMLM, MLMM, FarmCPU."
+ },
+ {
+  "source": "PX_8e1e29a230",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 97,
+  "panel_unit": "varieties",
+  "panel_desc": "Russian spring wheat varieties",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "SNP GWAS for powdery mildew over three seasons."
+ },
+ {
+  "source": "A_FHB_023",
+  "paper_matches": false,
+  "comment": "txt is Jiang et al. 2015 Heredity 'Potential and limits to unravel the genetic architecture ... FHB in European winter wheat' (372 varieties), not Kollers et al. 2013 'Whole genome association mapping of FHB resistance in European winter wheat'"
+ },
+ {
+  "source": "P95_jcj202109006",
+  "paper_matches": true,
+  "type": "mixed",
+  "panel_n": 411,
+  "panel_unit": "lines",
+  "panel_desc": "spring wheat lines (GWAS); haplotype panel 1101 accessions",
+  "best_lines": "",
+  "population": "Avocet S x Shaanmai 155, 140 F2:7 RILs",
+  "where": "Abstract; Methods l.195-200",
+  "records": [
+   {
+    "id": "PE6-307",
+    "type": "biparental",
+    "donor": "Shaanmai 155",
+    "donor_where": "Abstract: QYrSM155.1 identified in Chinese breeding line Shaanmai 155 (Avocet S is the susceptible parent)",
+    "comment": "QTL mapped in the RIL population first, then supported by GWAS in 411 lines"
+   }
+  ],
+  "comment": "Combined linkage and association mapping."
+ },
+ {
+  "source": "V_Ollier2020",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Triticale: G8.06 x Tulus (T), G8.06 x Elpaso (E), G8.06 x (Agostino x Grenado) (AG); F4:5 RIL populations",
+  "where": "Methods l.255-262; Results l.1503-1509",
+  "records": [
+   {
+    "id": "V0913",
+    "type": "biparental",
+    "donor": "G8.06",
+    "donor_where": "Text l.1507-1509: alleles from resistance donor parent G8.06 increased resistance at all QTL except 6B; 3B QTL (Fhb1, gwm493/gwm533) detected in T and AG populations",
+    "comment": ""
+   }
+  ],
+  "comment": "Fhb1 introgressed into triticale line G8.06."
+ }
+]

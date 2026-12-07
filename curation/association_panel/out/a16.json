@@ -1,0 +1,207 @@
+[
+ {
+  "source": "V_Gerard2017",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 96,
+  "panel_unit": "accessions",
+  "panel_desc": "World-wide winter wheat core collection",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Introduction goals",
+  "records": [],
+  "comment": "GWAS of STB resistance (necrosis, pycnidial coverage) in 96 winter wheat accessions of diverse origin."
+ },
+ {
+  "source": "V_Malik2019",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 190,
+  "panel_unit": "lines",
+  "panel_desc": "Winter wheat breeding lines (Danish nursery)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Genotyping (194 genotyped, 190 phenotyped)",
+  "records": [],
+  "comment": "GWAS (CMLM, SUPER, FarmCPU) on biomass traits; STB is one trait. Breeding-nursery lines, 190 phenotyped."
+ },
+ {
+  "source": "P95_pdis12212659re",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 120,
+  "panel_unit": "accessions",
+  "panel_desc": "Wheat regional trial germplasm, mainly China",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant materials",
+  "records": [],
+  "comment": "120 germplasms (110 Chinese cultivars/breeding lines from Yellow and Huai River Valley, 10 from six other countries)."
+ },
+ {
+  "source": "Lin2022TAG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 398,
+  "panel_unit": "lines",
+  "panel_desc": "2 panels: NMBU spring 296, winter 102",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods Plant material",
+  "records": [],
+  "comment": "Two Nordic panels analysed separately: 296 spring and 102 winter wheat lines; n is the total."
+ },
+ {
+  "source": "P95_s0012201628419",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [],
+  "comment": "File is Yuan et al. 2020 Plant Disease (APR to leaf rust and stripe rust in CIMMYT line Arableu#1, RIL population), not Liu et al. 2016 GWAS."
+ },
+ {
+  "source": "OA_Leonova2020genome",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [],
+  "comment": "File is Leonova (2019) Russ J Genet, GWAS of powdery mildew in Russian spring wheat; citation says GWAS of leaf rust (Leonova, Skolotneva, Salina 2020)."
+ },
+ {
+  "source": "A_sharp_eyespot_012",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 349,
+  "panel_unit": "varieties",
+  "panel_desc": "Huang-huai wheat varieties (or lines)",
+  "best_lines": "Zhenmai 5, Zhengmai 518",
+  "population": "",
+  "where": "Abstract; Table 1; resistance-level table (representative resistant varieties)",
+  "records": [],
+  "comment": "GWAS on 349 Huang-huai wheat varieties/lines, 660K SNP chip, seedling resistance. best_lines are the representative varieties of the Resistant class."
+ },
+ {
+  "source": "Y26_tpg270259",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 194,
+  "panel_unit": "genetic resources",
+  "panel_desc": "Winter wheat plant genetic resources (PGR)",
+  "best_lines": "",
+  "population": "",
+  "where": "Introduction last paragraph; Abstract",
+  "records": [],
+  "comment": "GWAS on 194 PGR; 50 elite lines (49 genotyped) phenotyped but used for comparison. Four donor genotypes carrying all favorable alleles not named in text."
+ },
+ {
+  "source": "V_Singh2015",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 170,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT historical bread wheat set (ESWYT)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "Association analysis with kinship (mixed model), 1644 markers."
+ },
+ {
+  "source": "Ghimire2022SRWW",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 236,
+  "panel_unit": "lines",
+  "panel_desc": "Elite soft red winter wheat (SRWW) lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Introduction",
+  "records": [],
+  "comment": "GWAS of FHB and plant height, 27,466 SNPs."
+ },
+ {
+  "source": "V_Buerstmayr2011",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "T. macha x Furore advanced backcross BC2F3 RIL population, 321 lines (300 genotyped)",
+  "where": "Abstract; Results (QTL for AUDPC)",
+  "records": [
+   {
+    "id": "SH-0158",
+    "type": "biparental",
+    "donor": "T. macha",
+    "donor_where": "Abstract: five FHB QTL (2A, 2B, 5A, 5B) all descending from T. macha",
+    "comment": "5B QTL (Xgwm497e region)"
+   },
+   {
+    "id": "SH-0159",
+    "type": "biparental",
+    "donor": "Furore",
+    "donor_where": "Results p297: putative 2D QTL, favourable allele derived from Furore",
+    "comment": "2D QTL (Xgwm261), LOD>3 only in F. graminearum experiments, not significant for means"
+   }
+  ],
+  "comment": "Advanced backcross QTL (linkage) mapping, not association."
+ },
+ {
+  "source": "Wang2025MB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 150,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT elite diversity panel (bread wheat)",
+  "best_lines": "RL84, ATTILA/BAV92//PASTOR",
+  "population": "",
+  "where": "Methods 2.1; Results (Table 1 text)",
+  "records": [],
+  "comment": "Seedling GWAS for SNB and tan spot; 25K SNP. best_lines are entries 9640 (RL84) and 9589 named as highly resistant to both."
+ },
+ {
+  "source": "Arraiano2007TAG",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [
+   {
+    "id": "SH-0010",
+    "type": "",
+    "donor": "Bezostaya 1",
+    "donor_where": "Results: replacing 7A (and 7BS) of Hobbit sib/CD by Bezostaya 1 decreased STB",
+    "comment": "Cytogenetic substitution-line analysis (chromosome 7A, Xgwm369 used for authenticity of lines); not a mapping study. Donor read from substitution effect, record is weakly specified."
+   }
+  ],
+  "comment": "Cytogenetic analysis with chromosome substitution and nullitetrasomic lines; no association or linkage mapping."
+ },
+ {
+  "source": "OA_AbouZeid2021genomi",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 69,
+  "panel_unit": "genotypes",
+  "panel_desc": "Spring wheat genotypes from 14 countries (DArT subset)",
+  "best_lines": "PI_556465, PI_574347, PI_243679, PI_625253",
+  "population": "",
+  "where": "Results: SMA using DArT markers; Methods (69 of 103 genotypes had DArT data)",
+  "records": [],
+  "comment": "The three records are DArT markers (WPT-) from single marker analysis on the 69 of 103 genotypes with DArT data (GWAS with GBS SNPs used 102). Eight genotypes resistant in both years (best_lines are the first four listed: PI_556465, PI_574347, PI_243679, PI_625253; others PI_237655, PI_237658, Misr_1, Beni Sweif_4)."
+ }
+]

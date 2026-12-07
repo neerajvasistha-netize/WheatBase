@@ -1,0 +1,218 @@
+[
+ {
+  "source": "A_spot_blotch_017",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 6736,
+  "panel_unit": "lines",
+  "panel_desc": "7 yearly CIMMYT stage 2 yield trial panels (904-1,011 lines each)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods: GWAS panels p5",
+  "records": [],
+  "comment": "panel_n is the sum 904+949+990+1011+962+943+977 over 2014-2020 panels; lines overlap not checked, GWAS run per panel"
+ },
+ {
+  "source": "Iqbal2022Plants",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 196,
+  "panel_unit": "genotypes",
+  "panel_desc": "Canadian spring wheat diversity panel (176 cultivars, 20 lines)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "Best 22 parents selected via RLPSI, not named in text found (table)"
+ },
+ {
+  "source": "OA_Liu2017genomeb",
+  "paper_matches": false,
+  "comment": "File is Alemu et al. 2021 Front Genet (GWAS and GP for STB and powdery mildew in Nordic winter wheat), not Liu et al. 2017 Sci Rep US winter wheat PM"
+ },
+ {
+  "source": "Z_1394",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 289,
+  "panel_unit": "lines",
+  "panel_desc": "WAMI panel (wheat association mapping initiative)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "SNPs in Table 3 associated with five traits (Lm, Ltn, GI, LP, AUDPC); only AUDPC SNPs are spot blotch resistance per se"
+ },
+ {
+  "source": "SUP_10_1007_s00122_022_04219_4",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 401,
+  "panel_unit": "cultivars",
+  "panel_desc": "European winter wheat cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods: Plant materials",
+  "records": [],
+  "comment": "ST-GWAS and MT-GWAS; QTL for FHB, PH and AR (some listed loci may be PH/AR rather than FHB)"
+ },
+ {
+  "source": "V_Mandal2025",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 174,
+  "panel_unit": "genotypes",
+  "panel_desc": "CIMMYT and South Asian bread wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Introduction p3",
+  "records": [],
+  "comment": "Most resistant genotypes listed in Table 3 (not extracted)"
+ },
+ {
+  "source": "Dinglasan2019",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 295,
+  "panel_unit": "accessions",
+  "panel_desc": "Vavilov bread wheat collection",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "landraces, cultivars and breeding lines; DArTseq 25,286 markers"
+ },
+ {
+  "source": "V_Ning2025",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 240,
+  "panel_unit": "accessions",
+  "panel_desc": "Chinese wheat association panel (Zhu et al. 2020 WAPS)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods p3 / Abstract",
+  "records": [],
+  "comment": "Same 240-accession panel as A_FHB_030 (Zhu 2020), reanalysed with 3 seasons of data; YM16/ZM895 DH population used only for validation (not GWAS). Panel described as originally Zhu et al. 2020"
+ },
+ {
+  "source": "Z_1255",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 439,
+  "panel_unit": "lines",
+  "panel_desc": "NDSU hard red spring wheat breeding lines (427 lines + 12 checks)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "439 genotyped (427 breeding lines plus 12 of 15 check cultivars, line 267); GBS 102,147 SNPs; one QTL on 1AL"
+ },
+ {
+  "source": "P95_ppa12580",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Teal x Avocet R (AvR) DH population (size not found in text)",
+  "where": "Results p290",
+  "comment": "DH linkage mapping with DArT-Seq; 638 wheat accessions were only screened phenotypically",
+  "records": [
+   {
+    "id": "SH-0203",
+    "type": "biparental",
+    "donor": "Avocet R (AvR)",
+    "donor_where": "Results: all stable QTL were contributed by the resistant AvR parent (Table 3)",
+    "comment": "resistance to P. striiformis f. sp. pseudo-hordei (Psph), a non-host pathogen; atlas labels it Stripe rust"
+   },
+   {
+    "id": "SH-0204",
+    "type": "biparental",
+    "donor": "Avocet R (AvR)",
+    "donor_where": "Results: all stable QTL were contributed by the resistant AvR parent (Table 3)",
+    "comment": "resistance to P. striiformis f. sp. pseudo-hordei (Psph), a non-host pathogen; atlas labels it Stripe rust"
+   },
+   {
+    "id": "SH-0205",
+    "type": "biparental",
+    "donor": "Avocet R (AvR)",
+    "donor_where": "Results: all stable QTL were contributed by the resistant AvR parent (Table 3)",
+    "comment": "resistance to P. striiformis f. sp. pseudo-hordei (Psph), a non-host pathogen; atlas labels it Stripe rust"
+   },
+   {
+    "id": "SH-0206",
+    "type": "biparental",
+    "donor": "Avocet R (AvR)",
+    "donor_where": "Results: all stable QTL were contributed by the resistant AvR parent (Table 3)",
+    "comment": "resistance to P. striiformis f. sp. pseudo-hordei (Psph), a non-host pathogen; atlas labels it Stripe rust"
+   }
+  ]
+ },
+ {
+  "source": "Z_1347",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 58,
+  "panel_unit": "lines",
+  "panel_desc": "Polish winter wheat MABC-derived lines (Fhb1)",
+  "best_lines": "",
+  "population": "",
+  "where": "Table 1 and 2 captions (58 genotypes/lines)",
+  "records": [],
+  "comment": "Haplotype-based GWAS on related lines from five backcross combinations (family panel), not unrelated lines"
+ },
+ {
+  "source": "P94_s001220111664y",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 276,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT spring wheat breeding lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "DArT and SSR markers"
+ },
+ {
+  "source": "Berisha2024PB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 1500,
+  "panel_unit": "lines",
+  "panel_desc": "Central European winter wheat breeding lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "1500 winter wheat breeding lines from a practical breeding programme, 19 locations, 5 years"
+ },
+ {
+  "source": "PZ_ec979ff282",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 261,
+  "panel_unit": "DH lines",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Carberry x AC Cadillac DH, 261 lines",
+  "where": "Methods p2466 / Table 1",
+  "comment": "Linkage mapping in DH; listed record labelled Stripe rust is actually a leaf tip necrosis QTL",
+  "records": [
+   {
+    "id": "SH-1583",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "Results: Carberry variant associated with higher leaf tip necrosis at QLTN.spa-1A",
+    "comment": "wPt-4658 is the peak marker of QLTN.spa-1A (leaf tip necrosis, New Zealand 2012), not a stripe rust QTL; no resistance donor stated"
+   }
+  ]
+ },
+ {
+  "source": "P95_s00122021037693",
+  "paper_matches": false,
+  "comment": "File is Kertho et al. 2015 PLOS ONE (GWAS leaf/stripe rust in winter-habit landraces), not Zhang et al. 2021 TAG 90K paper"
+ }
+]

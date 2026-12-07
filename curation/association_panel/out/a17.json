@@ -1,0 +1,890 @@
+[
+ {
+  "source": "V_Zhang2020",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "FL62R1 x Stettler DH and FL62R1 x Muchmore DH (202 lines) populations",
+  "where": "Abstract; Materials",
+  "records": [
+   {
+    "id": "SH-1843",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1844",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1845",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1846",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1847",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1848",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1849",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1853",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1854",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1857",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1862",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1863",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1864",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1865",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1866",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1867",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1868",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1871",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1872",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1873",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1874",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1875",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1876",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1877",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1878",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1879",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1880",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1881",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1882",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1883",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1887",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1893",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1894",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1898",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1899",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1900",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1902",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1903",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1907",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   },
+   {
+    "id": "SH-1910",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated per marker in the main text (QTL list is in Table 2/Supplementary tables)."
+   }
+  ],
+  "comment": "Two biparental DH populations with common parent FL62R1. Text: majority of FHB resistance QTL contributed by FL62R1; 4AS QTL resistance from Stettler (detected only in Stettler population). Record marker names are not in the main text (supplement), so no per-record donor given."
+ },
+ {
+  "source": "Z_1306",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "HUW234 (T. aestivum) x H+26 (T. spelta) RIL, 185 lines",
+  "where": "Abstract; Methods 4.4.3",
+  "records": [
+   {
+    "id": "Z0257",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0258",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0259",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0260",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0261",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0262",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0263",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0264",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0265",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0266",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0267",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0268",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0269",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0270",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0271",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0272",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0273",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0274",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0275",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0276",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0277",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0278",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0279",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0280",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0281",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0282",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0283",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0284",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0285",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0286",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0287",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0288",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0289",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0290",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   },
+   {
+    "id": "Z0291",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Allele effect or source not given in main text."
+   }
+  ],
+  "comment": "RIL population of an interspecific cross analysed with MLM marker-trait association (TASSEL, 6734 SNPs), not a linkage map; classified biparental because the population is a RIL set. No allele donor stated; Table S6 not available."
+ },
+ {
+  "source": "A_STB_034",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 217,
+  "panel_unit": "genotypes",
+  "panel_desc": "Diverse wheat genotypes (cultivars), DArTseq",
+  "best_lines": "",
+  "population": "",
+  "where": "Introduction last paragraph; Abstract",
+  "records": [],
+  "comment": "Haplotype-based GWAS (haploblocks from 12690 DArT-SNP markers) against five Z. tritici isolates."
+ },
+ {
+  "source": "OA_Long2019genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 152,
+  "panel_unit": "landraces",
+  "panel_desc": "Chinese wheat landraces, Yellow and Huai River Valleys",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "19 accessions had stable high APR but are listed only in Supplementary Table S3, so best_lines left empty."
+ },
+ {
+  "source": "V_Brar2019",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Near-isogenic lines (Fhb1/Fhb2/Fhb5 from Sumai 3 derivative 04GC0139) in CDC Alsask (n=32) and CDC Go (n=38) backgrounds",
+  "where": "Abstract; Results (Tables 5, 6)",
+  "records": [
+   {
+    "id": "SH-0127",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0128",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0129",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0130",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0131",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0132",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0133",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0134",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0135",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0136",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0137",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0138",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0139",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0140",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0141",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   },
+   {
+    "id": "SH-0142",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker (wPt/cfd) not found in main text; donor not given for this record."
+   }
+  ],
+  "comment": "NIL populations genotyped with 90K SNP; SNP-phenotype association in each NIL set (not an association panel). Text: of the resistance-improving alleles other than Fhb1/2/5, 1 of 4 in CDC Alsask and 3 of 5 in CDC Go came from the susceptible recurrent parent. The wPt/cfd record markers do not appear in the paper text, so they may not belong to this paper."
+ },
+ {
+  "source": "Tessmann2018Agron",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 238,
+  "panel_unit": "lines",
+  "panel_desc": "TCAP elite soft red winter wheat panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "GWAS (GAPIT) in control and warmed treatments; 238 soft red winter wheat cultivars and breeding lines. Three record ids (S176-007, -008, -010) not found by marker name in text."
+ },
+ {
+  "source": "Odilbekov2019FG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 175,
+  "panel_unit": "genotypes",
+  "panel_desc": "Nordic winter wheat cultivars and landraces",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant Material",
+  "records": [],
+  "comment": "GWAS (GLM, FarmCPU) plus genomic prediction on seedling STB resistance; 175 cultivars and landraces released 1900-2012, mainly Scandinavian."
+ },
+ {
+  "source": "Kumar2022BMC",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 294,
+  "panel_unit": "accessions",
+  "panel_desc": "Diverse bread wheat association mapping panel",
+  "best_lines": "EC664204, IC534306, IC535188",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "GWAS (CMLM, MLM), 16,787 SNPs; best_lines are the three accessions named as nearly immune. Four MTAs validated on a 120-line testing panel with KASP."
+ },
+ {
+  "source": "Z_1239",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "EGA Blanco (resistant) x Millewa (susceptible) DH population, 241 lines",
+  "where": "Table 2 caption and footnote; Methods",
+  "records": [
+   {
+    "id": "S26-122",
+    "type": "biparental",
+    "donor": "EGA Blanco",
+    "donor_where": "Table 2: parents described as resistant (EGA Blanco) and susceptible (Millewa); additive effect negative",
+    "comment": "Negative additive effect (SNB score), footnote f: negative = allele from EGA Blanco."
+   },
+   {
+    "id": "S26-123",
+    "type": "biparental",
+    "donor": "EGA Blanco",
+    "donor_where": "Table 2: parents described as resistant (EGA Blanco) and susceptible (Millewa); additive effect negative",
+    "comment": "Negative additive effect (SNB score), footnote f: negative = allele from EGA Blanco."
+   },
+   {
+    "id": "S26-124",
+    "type": "biparental",
+    "donor": "EGA Blanco",
+    "donor_where": "Table 2: parents described as resistant (EGA Blanco) and susceptible (Millewa); additive effect negative",
+    "comment": "Negative additive effect (SNB score), footnote f: negative = allele from EGA Blanco."
+   },
+   {
+    "id": "S26-125",
+    "type": "biparental",
+    "donor": "EGA Blanco",
+    "donor_where": "Table 2: parents described as resistant (EGA Blanco) and susceptible (Millewa); additive effect negative",
+    "comment": "Negative additive effect (SNB score), footnote f: negative = allele from EGA Blanco."
+   },
+   {
+    "id": "S26-126",
+    "type": "biparental",
+    "donor": "EGA Blanco",
+    "donor_where": "Table 2: parents described as resistant (EGA Blanco) and susceptible (Millewa); additive effect negative",
+    "comment": "Negative additive effect (SNB score), footnote f: negative = allele from EGA Blanco."
+   },
+   {
+    "id": "S26-127",
+    "type": "biparental",
+    "donor": "EGA Blanco",
+    "donor_where": "Table 2: parents described as resistant (EGA Blanco) and susceptible (Millewa); additive effect negative",
+    "comment": "Negative additive effect (SNB score), footnote f: negative = allele from EGA Blanco."
+   }
+  ],
+  "comment": "Alignment of previously mapped DH QTL intervals (1BS, 5BL) to the reference sequence to place R-gene markers; linkage-based, not association. Additive effects for these records: IWB64368 -6.7, 1BR_NRC_5A -5.9, 1BR_RGA_4B -3.9, Snn1 marker X3476283 -3.9, Tsn1 marker Xfcp623 -4.2, 5B_RGA_SNP_3A1 -2.4 (read from garbled Table 2)."
+ },
+ {
+  "source": "A_FHB_039",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [],
+  "comment": "File is Li T et al. 2016 Euphytica 207:551-561 (FHB resistance loci in stratified population of Chinese and Japanese landraces and varieties, 195 accessions), not Wang et al. 2023 GWAS of type I resistance."
+ },
+ {
+  "source": "OA_Ehn2022genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 238,
+  "panel_unit": "accessions",
+  "panel_desc": "USDA National Small Grains Collection bread wheat accessions",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "GWAS of common bunt in 238 accessions (292 initially, after removing duplicates and others)."
+ },
+ {
+  "source": "P95_cropsci19980011183x00380",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Synthetic hexaploid (Altar 84 / Ae. squarrosa WPI219) x Opata 85 RIL, 114 F7 lines subsets",
+  "where": "Abstract; Materials and Methods",
+  "records": [
+   {
+    "id": "SH-1422",
+    "type": "biparental",
+    "donor": "Altar 84",
+    "donor_where": "Abstract: regions on 3BS and 5AL carrying marker alleles from the Altar durum parent associated with reduced disease",
+    "comment": "Marker alleles from the Altar durum parent associated with reduced kernel disease."
+   },
+   {
+    "id": "SH-1423",
+    "type": "biparental",
+    "donor": "Altar 84",
+    "donor_where": "Abstract: regions on 3BS and 5AL carrying marker alleles from the Altar durum parent associated with reduced disease",
+    "comment": "Marker alleles from the Altar durum parent associated with reduced kernel disease."
+   }
+  ],
+  "comment": "RFLP linkage-based mapping in RIL population (resistant synthetic x susceptible Opata 85)."
+ },
+ {
+  "source": "A_STB_033",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 181,
+  "panel_unit": "accessions",
+  "panel_desc": "Septoria Association Mapping Panel (SAMP), South Asian wheat",
+  "best_lines": "BGD52, BGD54, IND92, IND8",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "GWAS of adult-plant STB resistance; five highly resistant accessions named (BGD52, BGD54, IND92, IND8, IND75); first four listed."
+ },
+ {
+  "source": "Z_1004",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [
+   {
+    "id": "SH-0165",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "GWM304 is an SSR marker for Qfhs.ifa-5A; used only for marker-based selection, donor not given."
+   }
+  ],
+  "comment": "Optical-sorter selection study with marker genotyping of breeding lines at Fhb1 (TaHRC), Qfhs.nau-2DL (CFD233) and Qfhs.ifa-5A (GWM304); no mapping."
+ }
+]

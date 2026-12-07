@@ -1,0 +1,504 @@
+[
+ {
+  "source": "Singh2023FPS",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 303,
+  "panel_unit": "genotypes",
+  "panel_desc": "diverse spring wheat genotypes, spot blotch association panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Five GWAS models; four environments (BHU, PUSA)."
+ },
+ {
+  "source": "Kassie2025PO",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 186,
+  "panel_unit": "genotypes",
+  "panel_desc": "elite bread wheat genotypes (Ethiopia), STB adult plant resistance",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "Records qtSTB.xx are the paper's QTL names."
+ },
+ {
+  "source": "V_Wang2017",
+  "paper_matches": false,
+  "comment": "txt is Xue et al. 2010 Mol Breeding 25:397-405 (marker-assisted NILs for scab resistance QTLs), not Wang et al. 2017 GWAS of FHB in spring wheat lines"
+ },
+ {
+  "source": "V_Karmacharya2026b",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 276,
+  "panel_unit": "lines",
+  "panel_desc": "BC1F8 lines of modified NAM population (4 SHW x HRSW)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Tan spot races and Ptr ToxA/ToxB; 37 SNPs."
+ },
+ {
+  "source": "Z_1340",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Surpresa x Wheaton RIL, 187 lines",
+  "where": "Abstract; Results l.926-937; Table 4",
+  "records": [
+   {
+    "id": "Z0323",
+    "type": "biparental",
+    "donor": "Wheaton",
+    "donor_where": "Results l.930-933 and Table 4 'Parent' column",
+    "comment": "Qdon.ndwp-1B (DON, type III) derived from Wheaton, Table 4 parent column WHTN"
+   },
+   {
+    "id": "Z0325",
+    "type": "biparental",
+    "donor": "Surpresa",
+    "donor_where": "Results l.930-933 and Table 4 'Parent' column",
+    "comment": "Qfhb.ndwp-6A, Table 4 parent SPRS"
+   },
+   {
+    "id": "Z0326",
+    "type": "biparental",
+    "donor": "Surpresa",
+    "donor_where": "Results l.930-933 and Table 4 'Parent' column",
+    "comment": "Qfhb.ndwp-6A, Table 4 parent SPRS"
+   },
+   {
+    "id": "Z0327",
+    "type": "biparental",
+    "donor": "Wheaton",
+    "donor_where": "Results l.930-933 and Table 4 'Parent' column",
+    "comment": "Qfhb.ndwp-3A, Table 4 parent WHTN"
+   },
+   {
+    "id": "Z0328",
+    "type": "biparental",
+    "donor": "Wheaton",
+    "donor_where": "Results l.930-933 and Table 4 'Parent' column",
+    "comment": "Qfhb.ndwp-3A, Table 4 parent WHTN"
+   },
+   {
+    "id": "Z0329",
+    "type": "biparental",
+    "donor": "Wheaton",
+    "donor_where": "Results l.930-933 and Table 4 'Parent' column",
+    "comment": "Qfhb.ndwp-7A, Table 4 parent WHTN"
+   },
+   {
+    "id": "Z0330",
+    "type": "biparental",
+    "donor": "Surpresa",
+    "donor_where": "Results l.930-933 and Table 4 'Parent' column",
+    "comment": "Qfhb.ndwp-5A, Table 4 parent SPRS"
+   },
+   {
+    "id": "Z0331",
+    "type": "biparental",
+    "donor": "Surpresa",
+    "donor_where": "Results l.930-933 and Table 4 'Parent' column",
+    "comment": "Qfhb.ndwp-5A, Table 4 parent SPRS"
+   },
+   {
+    "id": "Z0332",
+    "type": "biparental",
+    "donor": "Wheaton",
+    "donor_where": "Results l.930-933 and Table 4 'Parent' column",
+    "comment": "Qfhb.ndwp-7A, Table 4 parent WHTN"
+   },
+   {
+    "id": "Z0334",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker belongs to an agronomic QTL (Qda days to anthesis / Qph plant height), not a resistance QTL; no resistance donor"
+   },
+   {
+    "id": "Z0335",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker belongs to an agronomic QTL (Qda days to anthesis / Qph plant height), not a resistance QTL; no resistance donor"
+   },
+   {
+    "id": "Z0336",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker belongs to an agronomic QTL (Qda days to anthesis / Qph plant height), not a resistance QTL; no resistance donor"
+   },
+   {
+    "id": "Z0337",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker belongs to an agronomic QTL (Qda days to anthesis / Qph plant height), not a resistance QTL; no resistance donor"
+   },
+   {
+    "id": "Z0338",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker belongs to an agronomic QTL (Qda days to anthesis / Qph plant height), not a resistance QTL; no resistance donor"
+   },
+   {
+    "id": "Z0339",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker belongs to an agronomic QTL (Qda days to anthesis / Qph plant height), not a resistance QTL; no resistance donor"
+   },
+   {
+    "id": "Z0340",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker belongs to an agronomic QTL (Qda days to anthesis / Qph plant height), not a resistance QTL; no resistance donor"
+   },
+   {
+    "id": "Z0341",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Marker belongs to an agronomic QTL (Qda days to anthesis / Qph plant height), not a resistance QTL; no resistance donor"
+   }
+  ],
+  "comment": "Paper states QTL 'derived from' a parent where that parent carries the resistance-increasing allele (3A and 7A from susceptible Wheaton, 5A and 6A from resistant Surpresa). Interpretation of 'derived from' as the resistance allele source is from the Table 4 additive effect column heading (contribution of resistant or susceptible allele)."
+ },
+ {
+  "source": "PX_86e093f5f3",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 198,
+  "panel_unit": "varieties",
+  "panel_desc": "modern wheat varieties",
+  "best_lines": "Zhengpinmai8, Zhengmai1860, Zhoumai36, Lantian36",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "55K SNP array; 14 QTL (Yr.baafs)."
+ },
+ {
+  "source": "Buerstmayr1997CRC",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Back-cross reciprocal monosomic analysis: resistant Hungarian lines U-136.1 and U-226.1 vs susceptible Hobbit-sib",
+  "where": "Methods; Results (short conference paper)",
+  "records": [
+   {
+    "id": "SH-0149",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   },
+   {
+    "id": "SH-0156",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   },
+   {
+    "id": "SH-0146",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   },
+   {
+    "id": "SH-0154",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   },
+   {
+    "id": "SH-0153",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   },
+   {
+    "id": "SH-0152",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   },
+   {
+    "id": "SH-0148",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   },
+   {
+    "id": "SH-0151",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   },
+   {
+    "id": "SH-0155",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   },
+   {
+    "id": "SH-0147",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   },
+   {
+    "id": "SH-0150",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "chromosome-level monosomic analysis only; listed marker not in text"
+   }
+  ],
+  "comment": "Paper locates FHB resistance to chromosomes (U-136.1: 5A, 1B, 3B, 4B, 6B, 6D; U-226.1: 3A, 3B, 6B, 4D) by monosomic analysis; no markers, no association or QTL mapping. None of the 11 listed markers appears in the text."
+ },
+ {
+  "source": "OA_Tomar2021evalua",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 141,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT advanced spring bread wheat breeding lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "GBS-SNP; GWAS and genomic prediction; Q.Yr.bisa loci."
+ },
+ {
+  "source": "BMC2019FCR",
+  "paper_matches": true,
+  "type": "mixed",
+  "panel_n": 234,
+  "panel_unit": "cultivars",
+  "panel_desc": "Chinese common wheat cultivars",
+  "best_lines": "",
+  "population": "UC1110 x PI610750 biparental population (size not extracted)",
+  "where": "Abstract; Results l.543-548",
+  "records": [
+   {
+    "id": "R155",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "5A locus named '358 Chinese wheat' not found in this paper (234 cultivars; GWAS peaks on 6A/6B/6D); likely from another study"
+   },
+   {
+    "id": "R156",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "7B locus '358 Chinese wheat' not found in this paper"
+   },
+   {
+    "id": "R157",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "5DL region 13.78 Mb not found in this paper"
+   },
+   {
+    "id": "SH-1717",
+    "type": "biparental",
+    "donor": "UC1110",
+    "donor_where": "Results l.543-546: QTL on 6A (and 2D) derived from UC1110, 2A from PI610750",
+    "comment": "QFCR.heau-6A"
+   },
+   {
+    "id": "SH-1720",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "6A SNP from GWAS"
+   },
+   {
+    "id": "SH-1721",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "6A SNPs from GWAS"
+   }
+  ],
+  "comment": "GWAS in 234 Chinese cultivars (660K array) plus QTL mapping in UC1110/PI610750. R155-R157 apparently belong to another paper."
+ },
+ {
+  "source": "Y_112",
+  "paper_matches": true,
+  "type": "mixed",
+  "panel_n": 406,
+  "panel_unit": "accessions",
+  "panel_desc": "Chinese wheat: Panel I 243 cultivars/lines + Panel II 163 landraces",
+  "best_lines": "",
+  "population": "bi-parental population (FHB.hau-4D, size not extracted)",
+  "where": "Abstract; Methods l.70-72",
+  "records": [
+   {
+    "id": "V1592",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "gFHB loci (5A, 3A, 2B, 7A) from GWAS"
+   },
+   {
+    "id": "V1593",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "gFHB loci (5A, 3A, 2B, 7A) from GWAS"
+   },
+   {
+    "id": "V1594",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "gFHB loci (5A, 3A, 2B, 7A) from GWAS"
+   },
+   {
+    "id": "V1595",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "gFHB loci (5A, 3A, 2B, 7A) from GWAS"
+   }
+  ],
+  "comment": "All four listed records are GWAS loci; the biparental QTL is FHB.hau-4D (not listed)."
+ },
+ {
+  "source": "V_Buerstmayr2012",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Three BC1F4-derived RIL populations (~130 lines each): Td161 x DS-131621 (DTd), Td161 x Floradur (FTd), Td161 x Helidur (HTd)",
+  "where": "Results l.1235-1244; Discussion l.2500-2509",
+  "records": [
+   {
+    "id": "SH-0161",
+    "type": "biparental",
+    "donor": "T. dicoccum-161 (Td161)",
+    "donor_where": "Text: five FHB QTL on 3B, 4B, 6A, 6B, 7B; except 3B the resistance allele came from Td161",
+    "comment": "Xgwm356 6A (read from the statement that all QTL but 3B are from Td161)"
+   },
+   {
+    "id": "SH-0162",
+    "type": "biparental",
+    "donor": "T. dicoccum-161 (Td161)",
+    "donor_where": "same statement",
+    "comment": "Xgwm816 6B region (FTd and DTd)"
+   },
+   {
+    "id": "SH-0160",
+    "type": "biparental",
+    "donor": "Floradur",
+    "donor_where": "Text l.1241-1244: 3B QTL near Xbarc133, susceptible T. durum parent Floradur contributed resistant allele",
+    "comment": ""
+   }
+  ],
+  "comment": ""
+ },
+ {
+  "source": "Gilsinger2005TAG",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Patterson x Goldfield, 100 F2-derived RILs (F7:9, F7:10)",
+  "where": "Results; Table 1",
+  "records": [
+   {
+    "id": "S131-002",
+    "type": "biparental",
+    "donor": "Goldfield",
+    "donor_where": "Table 1: mean FHB incidence of Goldfield allele 18.5 vs Patterson allele 24.9 (Xwmc149)",
+    "comment": "one-way ANOVA marker-trait association in the RIL population, not a QTL scan"
+   },
+   {
+    "id": "S131-003",
+    "type": "biparental",
+    "donor": "Goldfield",
+    "donor_where": "Table 1: mean FHB incidence of Goldfield allele 19.9 vs Patterson allele 22.2 (Xgwm344)",
+    "comment": "one-way ANOVA marker-trait association in the RIL population"
+   }
+  ],
+  "comment": "Donor read from the allele means in Table 1 (lower incidence for the Goldfield allele); text also says low-FHB lines have Goldfield in parentage."
+ },
+ {
+  "source": "V_ErginbasOrakci2018",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 107,
+  "panel_unit": "lines",
+  "panel_desc": "advanced CIMMYT spring bread wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "126 lines phenotyped; 107 genotyped with DArT and used in GWAS."
+ },
+ {
+  "source": "A_FHB_004",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "CM-82036 x Remus, 364 F1-derived DH lines evaluated; 239 genotyped",
+  "where": "Abstract; Results l.550-556",
+  "records": [
+   {
+    "id": "SH-0157",
+    "type": "biparental",
+    "donor": "CM-82036",
+    "donor_where": "Text: for all three detected QTL (3B, 5A, 1B) the FHB resistance allele originated from CM-82036",
+    "comment": "Xgwm293-Xgwm304 interval on 5A"
+   }
+  ],
+  "comment": ""
+ },
+ {
+  "source": "OA_Gordon2020geneti",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 292,
+  "panel_unit": "accessions",
+  "panel_desc": "bread wheat accessions from the National Small Grains Collection",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Dwarf bunt; 6D locus."
+ }
+]

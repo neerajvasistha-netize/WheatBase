@@ -1,0 +1,351 @@
+[
+ {
+  "source": "OA_Lakkakula2025identi",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 732,
+  "panel_unit": "genotypes",
+  "panel_desc": "US hard winter wheat breeding lines and varieties",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods (GWAS section)",
+  "records": [],
+  "comment": "GWAS run on subsets: 459 genotypes (seedling and Oklahoma adult), 300/327/377 (Texas, Kansas nurseries) and 681 (BLUE across environments), from the 732-genotype panel (MRA-Seq). Records OA0121 Lr77, OA0128 Lr21, OA0148 Lr24 (class DG) are known genes detected by diagnostic markers, not GWAS peaks."
+ },
+ {
+  "source": "PX_e2f9cd3f41",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 185,
+  "panel_unit": "genotypes",
+  "panel_desc": "Wheat genotypes tested against ten Pt races",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Results",
+  "records": [],
+  "comment": "GWAS on seedling leaf rust resistance to Pt races."
+ },
+ {
+  "source": "Yates2019PP",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 335,
+  "panel_unit": "cultivars",
+  "panel_desc": "Elite European winter wheat cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "GWAS of STB resistance (PLACL, pycnidia) from field phenotyping in Switzerland; record markers not in the main text."
+ },
+ {
+  "source": "Tidakbi2026G3",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 269,
+  "panel_unit": "lines",
+  "panel_desc": "Winter wheat breeding lines and cultivars diversity panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods; Fig. 1 legend",
+  "records": [],
+  "comment": "GWAS of FHB (INC, AUDPC, FDK, DON) 2022-2024; record markers not in main text."
+ },
+ {
+  "source": "A_FHB_035",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [],
+  "comment": "File is Li T, Luo M, Zhang D, Wu D, Li L, Bai G (2016) Breeding Science 66:350-357 (192 accessions, 364 markers), not Zhang et al. 2022 multi-locus GWAS of FHB."
+ },
+ {
+  "source": "K8_103201707078",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 159,
+  "panel_unit": "landraces and old cultivars",
+  "panel_desc": "Geographically diverse spring wheat landraces and old cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Table 1 title",
+  "records": [],
+  "comment": "GWAS (DArT) for leaf, stem and stripe rust; 148 landraces plus 11 cultivars. Record markers mostly not found in text."
+ },
+ {
+  "source": "V_Zhang2018",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "FL62R1 x Stettler DH population, 185 lines (158 after clean-up)",
+  "where": "Table 2 (QTL summary); Abstract",
+  "records": [
+   {
+    "id": "SH-1839",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "BS00039147_51 appears in the text only for anthesis QTL on 4A, not an FHB QTL; donor not stated."
+   },
+   {
+    "id": "SH-1841",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "TA002938-0337 appears in the text only for a spike density QTL on 7A, not an FHB QTL; donor not stated."
+   },
+   {
+    "id": "SH-1838",
+    "type": "biparental",
+    "donor": "FL62R1",
+    "donor_where": "Table 2: cycle 1 QTL on 1AL (RAC875_c68350_61) additive -5.67; positive additive = FL62R1 allele increases trait, so negative = FL62R1 allele reduces FHB",
+    "comment": "1AL FHB QTL"
+   },
+   {
+    "id": "SH-1840",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "IAAV7394 appears in the text only for an anthesis QTL on 4B, not an FHB QTL; donor not stated."
+   },
+   {
+    "id": "SH-1832",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated for this record in the main text."
+   },
+   {
+    "id": "SH-1833",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated for this record in the main text."
+   },
+   {
+    "id": "SH-1834",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated for this record in the main text."
+   },
+   {
+    "id": "SH-1835",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated for this record in the main text."
+   },
+   {
+    "id": "SH-1836",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated for this record in the main text."
+   },
+   {
+    "id": "SH-1837",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Donor not stated for this record in the main text."
+   }
+  ],
+  "comment": "Linkage mapping in DH population. Abstract: 2BL QTL from Stettler gives Sumai 3 level type II resistance, minor QTL from FL62R1. No 2B record is listed. WAT-named markers (SH-1832 to SH-1837) not in text."
+ },
+ {
+  "source": "Tessmann2019CS",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 250,
+  "panel_unit": "lines",
+  "panel_desc": "Soft red winter wheat mapping panel (TCAP)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Genotypic Data",
+  "records": [],
+  "comment": "GWAS of FHB traits; 250 of 256 entries genotyped (90K SNP). Record markers not in main text."
+ },
+ {
+  "source": "P95_j14390523200401002x",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Tiritea x Otane DH, 140 lines",
+  "where": "Abstract; Results (Table 2)",
+  "records": [
+   {
+    "id": "SH-0514",
+    "type": "biparental",
+    "donor": "Tiritea",
+    "donor_where": "Results: favourable allele at 7B (gwm611) contributed by Tiritea",
+    "comment": "7BL QTL"
+   },
+   {
+    "id": "SH-0515",
+    "type": "biparental",
+    "donor": "Otane",
+    "donor_where": "Results: Otane contributed resistance alleles at 7D",
+    "comment": "7DS (Yr18 region), gwm44"
+   },
+   {
+    "id": "SH-0516",
+    "type": "biparental",
+    "donor": "Otane",
+    "donor_where": "Results: Otane contributed resistance alleles at 7D",
+    "comment": "7D, gwm332c"
+   },
+   {
+    "id": "SH-0517",
+    "type": "biparental",
+    "donor": "Otane",
+    "donor_where": "Results: Otane contributed resistance alleles at 7D",
+    "comment": "7D, gwm340d"
+   },
+   {
+    "id": "SH-0518",
+    "type": "biparental",
+    "donor": "Otane",
+    "donor_where": "Results: Otane contributed resistance at chromosomes 7D and 5D",
+    "comment": "5DL, gwm583a"
+   },
+   {
+    "id": "SH-0519",
+    "type": "biparental",
+    "donor": "Tiritea",
+    "donor_where": "Results: the locus Xgwm340a of Tiritea also explained 6% of the variation",
+    "comment": "3BL, gwm340a, minor"
+   }
+  ],
+  "comment": "Bulked segregant and QTL mapping with SSR markers (Yr18 on 7DS from Otane)."
+ },
+ {
+  "source": "Herter2019TAG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 1023,
+  "panel_unit": "lines",
+  "panel_desc": "2 populations: 438 and 585 lines from bi-parental winter wheat families",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods (Genome-wide association)",
+  "records": [],
+  "comment": "GWAS (GenABEL) run separately in DS1 (438 lines, six bi-parental families) and DS2 (585 lines, eight families), mainly a genomic prediction paper. Lines are related family members, not a diverse panel; n is the total. Records are Rht-D1, Fhb5 (Qfhs.ifa-5A) and a 4B FHB peak."
+ },
+ {
+  "source": "A_crown_rot_012",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "2-49 x Janz DH, 145 lines",
+  "where": "Abstract",
+  "records": [
+   {
+    "id": "SH-0175",
+    "type": "biparental",
+    "donor": "2-49",
+    "donor_where": "Abstract: all resistance alleles were inherited from 2-49 with the exception of a QTL on 2B, which was inherited from Janz",
+    "comment": "All resistance alleles from 2-49 except the 2B QTL (Janz); this record is not on 2B."
+   },
+   {
+    "id": "SH-0176",
+    "type": "biparental",
+    "donor": "2-49",
+    "donor_where": "Abstract: all resistance alleles were inherited from 2-49 with the exception of a QTL on 2B, which was inherited from Janz",
+    "comment": "All resistance alleles from 2-49 except the 2B QTL (Janz); this record is not on 2B."
+   },
+   {
+    "id": "SH-0174",
+    "type": "biparental",
+    "donor": "2-49",
+    "donor_where": "Abstract: all resistance alleles were inherited from 2-49 with the exception of a QTL on 2B, which was inherited from Janz",
+    "comment": "All resistance alleles from 2-49 except the 2B QTL (Janz); this record is not on 2B."
+   }
+  ],
+  "comment": "QTL mapping of seedling crown rot resistance (2-49 partially resistant)."
+ },
+ {
+  "source": "Z_1078",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Haiyanzhong (HYZ) x Wheaton RIL, 172 lines",
+  "where": "Results; Discussion",
+  "records": [
+   {
+    "id": "SH-0163",
+    "type": "biparental",
+    "donor": "Wheaton",
+    "donor_where": "Results: the susceptible parent Wheaton contributed positive alleles for the 2B QTL",
+    "comment": "Minor 2BS QTL; resistance allele from the susceptible parent Wheaton."
+   },
+   {
+    "id": "SH-0164",
+    "type": "biparental",
+    "donor": "Wheaton",
+    "donor_where": "Results: the susceptible parent Wheaton contributed positive alleles for the 2B QTL",
+    "comment": "Minor 2BS QTL; resistance allele from the susceptible parent Wheaton."
+   }
+  ],
+  "comment": "Main resistance from HYZ via six minor QTL; the two 2B QTL come from the susceptible parent Wheaton. The same paper also validated markers in a 96-line US elite association panel."
+ },
+ {
+  "source": "Z_1511",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [
+   {
+    "id": "Z0111",
+    "type": "",
+    "donor": "Thinopyrum elongatum",
+    "donor_where": "Abstract: tall wheatgrass (Th. elongatum)-derived Fhb7The2 allele",
+    "comment": "IWB31227 marks the 7EL-7BL recombination breakpoint (Fhb7The2 introgression), not a mapped QTL"
+   }
+  ],
+  "comment": "Cytogenetic and genomic characterisation of a Th. elongatum Fhb7 introgression line; no mapping population or panel."
+ },
+ {
+  "source": "Faris1997TAG",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "W-7984 (synthetic hexaploid) x Opata 85 RIL, 135 lines",
+  "where": "Table 4",
+  "records": [
+   {
+    "id": "SH-0239",
+    "type": "biparental",
+    "donor": "W-7984",
+    "donor_where": "Table 4: source of resistance listed as W-7984 for the 4A QTL (Xfba211 on 4AL, Xfbb1 on 4A); table text garbled",
+    "comment": "Minor 4A QTL for resistance to extensive chlorosis (isolate Pti2); donor read from a garbled table."
+   }
+  ],
+  "comment": "RFLP linkage mapping; major QTL on 1AS (XGli1) plus minor 4A QTL."
+ }
+]

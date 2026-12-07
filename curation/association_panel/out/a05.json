@@ -1,0 +1,233 @@
+[
+ {
+  "source": "P2_ls2020583738",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 385,
+  "panel_unit": "accessions",
+  "panel_desc": "Triticum and Aegilops species (27) incl. synthetic hexaploids",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods line ~172",
+  "records": [],
+  "comment": "Diverse wild and cultivated wheat germplasm, 90K array; 121 atlas records."
+ },
+ {
+  "source": "OA_Genievskaya2020genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 215,
+  "panel_unit": "cultivars",
+  "panel_desc": "common wheat cultivars and breeding lines (Kazakhstan, Russia, Europe, USA, Canada)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "45 MTAs matches 45 records; field trials in South Kazakhstan."
+ },
+ {
+  "source": "Z_1426",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 244,
+  "panel_unit": "varieties",
+  "panel_desc": "2 panels: Population 1 (124 resistant-type) and Population 2 (120 susceptible-type) Chinese wheat varieties",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods lines ~124-125",
+  "records": [],
+  "comment": "Two natural populations GWAS; 58 MTAs in total; 30 atlas records; atlas records not assigned to a panel."
+ },
+ {
+  "source": "PX_2e85c2b7b7",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 93,
+  "panel_unit": "landraces",
+  "panel_desc": "Northern Chinese wheat landraces",
+  "best_lines": "Hongyucao, Huangwumanglaomai, Xiaoqingmang, Baimangmai",
+  "population": "",
+  "where": "Abstract; Results line ~178-186",
+  "records": [],
+  "comment": "DArT and SSR GWAS; 17 stably resistant accessions, best_lines are the first four named."
+ },
+ {
+  "source": "Z_1368",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 198,
+  "panel_unit": "varieties and lines",
+  "panel_desc": "historical and modern Canadian spring wheat varieties and lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods line ~398-401",
+  "records": [],
+  "comment": "249 phenotyped, 198 genotyped (90K SNP) and used in GWAS; 16 QTLs, 18 atlas records."
+ },
+ {
+  "source": "A_spot_blotch_025",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 1273,
+  "panel_unit": "lines",
+  "panel_desc": "elite wheat lines (GBS genotyped)",
+  "best_lines": "",
+  "population": "",
+  "where": "Key message; Methods line ~235",
+  "records": [],
+  "comment": "1,500 lines phenotyped, 1,273 with GBS used for GWAS (MLM, FarmCPU, BLINK). Chirya 3 (resistant) and Sonalika (susceptible) were used only for expression analysis, so not given as best_lines."
+ },
+ {
+  "source": "OA_Jia2020genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 240,
+  "panel_unit": "cultivars",
+  "panel_desc": "modern Chinese wheat cultivars and elite lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Genome-wide association, 11 QTL; PARMS markers developed."
+ },
+ {
+  "source": "Tomar2021FG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 139,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT advanced spring wheat breeding lines (South Asia)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods 'Plant Material and Field Layout' line ~183",
+  "records": [],
+  "comment": "Same paper as A_spot_blotch_013 (duplicate source); GBS-based GWAS in 139 advanced breeding lines."
+ },
+ {
+  "source": "Aggarwal2026TPG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 187,
+  "panel_unit": "lines",
+  "panel_desc": "spring bread wheat lines from Asia",
+  "best_lines": "BGD54, IND56, BGD55",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "DArTSeq GWAS, seven stable MTAs; matches 7 atlas records."
+ },
+ {
+  "source": "P94_s1068100999597",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Beaver x Soissons doubled haploid population, 65 lines",
+  "where": "Abstract; Methods 'Population development' line ~129; Table 3 and Table 4",
+  "records": [
+   {
+    "id": "SH-1571",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source not stated per QTL for this marker; Beaver is the resistant parent (Soissons susceptible) but only the 5AS QTL is explicitly 'contributed by Beaver' and 1B linked to Lr46 allele of Beaver"
+   },
+   {
+    "id": "SH-1572",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source not stated per QTL for this marker; Beaver is the resistant parent (Soissons susceptible) but only the 5AS QTL is explicitly 'contributed by Beaver' and 1B linked to Lr46 allele of Beaver"
+   },
+   {
+    "id": "SH-1573",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source not stated per QTL for this marker; Beaver is the resistant parent (Soissons susceptible) but only the 5AS QTL is explicitly 'contributed by Beaver' and 1B linked to Lr46 allele of Beaver"
+   },
+   {
+    "id": "SH-1574",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source not stated per QTL for this marker; Beaver is the resistant parent (Soissons susceptible) but only the 5AS QTL is explicitly 'contributed by Beaver' and 1B linked to Lr46 allele of Beaver"
+   },
+   {
+    "id": "SH-1575",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "allele source not stated per QTL for this marker; Beaver is the resistant parent (Soissons susceptible) but only the 5AS QTL is explicitly 'contributed by Beaver' and 1B linked to Lr46 allele of Beaver"
+   }
+  ],
+  "comment": "Marker regression QTL mapping in a DH population, not association. Records are markers nearest to year-specific QTLs (Table 3): wPt-5334 4B, Psp3027 1A, wPt-5946 3B, gdm72 3D, wPt-6447 4A."
+ },
+ {
+  "source": "OA_Franco2022genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 245,
+  "panel_unit": "lines",
+  "panel_desc": "Argentinian bread wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "90K SNP GWAS for APR and all-stage resistance against two Argentine races; origin wording 'collection of 245 bread wheat lines' (Argentina implied by title)."
+ },
+ {
+  "source": "V_Miedaner2024",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 143,
+  "panel_unit": "accessions",
+  "panel_desc": "cultivated winter emmer accessions",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods line ~240",
+  "records": [],
+  "comment": "143 emmer genotypes (plus 7 reference genotypes of other species in the trial); seven STB MTAs."
+ },
+ {
+  "source": "A_FHB_028",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "txt first page",
+  "records": [],
+  "comment": "txt is Miedaner et al. 2011 Mol Breed 28:647 'Association mapping for FHB resistance in European soft winter wheat', not Wu et al. 2019 Phytopathology."
+ },
+ {
+  "source": "Y26_phyto02250071r",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 508,
+  "panel_unit": "lines",
+  "panel_desc": "worldwide cultivated emmer wheat collection",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract (txt is the abstract page only)",
+  "records": [],
+  "comment": "Seedling-stage GWAS; 14 resistant lines not named in the abstract; one QTL on 1A."
+ },
+ {
+  "source": "SUP_10_1007_s00122_023_04352_8",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 419,
+  "panel_unit": "genotypes",
+  "panel_desc": "winter wheat genotypes, two populations",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Introduction line ~169",
+  "records": [],
+  "comment": "Mainly a genomic prediction paper; GWAS only used to pre-select trait-linked SNPs in 419 winter wheat genotypes (two separate populations). Marker Tdurum_contig25513_123 not found in the main text (may be in supplement)."
+ }
+]

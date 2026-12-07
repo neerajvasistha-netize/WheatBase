@@ -1,0 +1,340 @@
+[
+ {
+  "source": "P2_ls2020598509",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 280,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT durum wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "283 lines assembled; 280 lines plus three checks retained after filtering; GBS 26,439 SNPs; 160 MTAs, 42 QTL (126 atlas records)."
+ },
+ {
+  "source": "V_Farhad2026",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 432,
+  "panel_unit": "genotypes",
+  "panel_desc": "diverse Bangladeshi wheat genotypes",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "ddRAD-seq GWAS, six models, 14 trials; 1,121 SNPs grouped into 45 QTL (matches 45 records)."
+ },
+ {
+  "source": "A_spot_blotch_013",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 139,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT advanced spring wheat breeding lines (South Asia)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods 'Plant Material and Field Layout' line ~183",
+  "records": [],
+  "comment": "GBS-based GWAS in 139 advanced breeding lines."
+ },
+ {
+  "source": "Liu2015PD",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 120,
+  "panel_unit": "cultivars",
+  "panel_desc": "hard red winter wheat cultivars and elite lines",
+  "best_lines": "Colt, Wesley, Freeman, SY Wolf",
+  "population": "",
+  "where": "Abstract; Results line ~298",
+  "records": [],
+  "comment": "Six lines highly resistant to all five isolates: Colt, Wesley, Freeman, SY Wolf, Betty, Ron L (first four listed). Records are tan spot/SNB MTAs (IWB markers)."
+ },
+ {
+  "source": "Z_1302",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 191,
+  "panel_unit": "genotypes",
+  "panel_desc": "elite ICARDA spring bread wheat genotypes",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "15K SNP array, TASSEL and GAPIT; 35 MTAs, 2 major QTLs; 19 atlas records."
+ },
+ {
+  "source": "V_He2016b",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Two DH populations: TRAP#1/BOW//Taigu derivative x Ocoroni F86 (TO) and Ivan/Soru#2 x Ocoroni F86 (IO); sizes not checked",
+  "where": "Abstract; Methods; Table 3 (QTL for FHB, 'R source' column T = TRAP#1/BOW//Taigu derivative, I = Ivan/Soru#2, O = Ocoroni F86)",
+  "records": [
+   {
+    "id": "SH-0466",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0467",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0468",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0469",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0470",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0471",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0472",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0473",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0474",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0475",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0476",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0477",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0478",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   },
+   {
+    "id": "SH-0479",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 3 'R source' column (T/I/O) is flattened by pdftotext, row-to-record alignment not reliable; Rht-B1b/Rht-D1b alleles of the resistant parents are linked to FHB susceptibility"
+   }
+  ],
+  "comment": "Interval mapping in two DH populations, not association. The listed DArT markers are QTL flanking markers; donor of favourable allele per record not recoverable from the text, check Table 3 in PDF."
+ },
+ {
+  "source": "OA_Li2020genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 213,
+  "panel_unit": "accessions",
+  "panel_desc": "Chinese endemic wheat accessions",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "55K SNP array GWAS, adult plant stage; 89 stably resistant accessions not named in abstract."
+ },
+ {
+  "source": "Ayana2018",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 294,
+  "panel_unit": "genotypes",
+  "panel_desc": "hard winter wheat association mapping panel (HWWAMP)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "15,590 SNPs, six QTLs; ten highly resistant genotypes not named in abstract."
+ },
+ {
+  "source": "OA_Liu2018charac",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "txt first page",
+  "records": [],
+  "comment": "txt is Mu et al. 'Genome-wide linkage mapping reveals stripe rust resistance in common wheat cv. Xinong1376' (Xiaoyan81 x Xinong1376 RILs), not Liu et al. 2018 Plant Genome (PNW winter wheat GWAS)."
+ },
+ {
+  "source": "Ma2012Euph",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "NIL development from Aus13832/CSCR6 F4 (120), Janz*2/CSCR6 BC1F4 (108), Lang/CSCR6 F7 (125)",
+  "where": "Abstract; Methods lines ~151-157",
+  "records": [
+   {
+    "id": "SH-1285",
+    "type": "",
+    "donor": "CSCR6",
+    "donor_where": "Methods: 'The FCR donor CSCR6' (T. spelta); abstract: allele from the resistant parent reduced FCR severity",
+    "comment": "atlas name 'J*2' looks like the Janz*2/CSCR6 population label, and chromosomes 1A-5A do not match the paper's single 3BL QTL; record probably spurious"
+   },
+   {
+    "id": "SH-1286",
+    "type": "",
+    "donor": "CSCR6",
+    "donor_where": "Methods: 'The FCR donor CSCR6' (T. spelta); abstract: allele from the resistant parent reduced FCR severity",
+    "comment": "atlas name 'J*2' looks like the Janz*2/CSCR6 population label, and chromosomes 1A-5A do not match the paper's single 3BL QTL; record probably spurious"
+   },
+   {
+    "id": "SH-1287",
+    "type": "",
+    "donor": "CSCR6",
+    "donor_where": "Methods: 'The FCR donor CSCR6' (T. spelta); abstract: allele from the resistant parent reduced FCR severity",
+    "comment": "atlas name 'J*2' looks like the Janz*2/CSCR6 population label, and chromosomes 1A-5A do not match the paper's single 3BL QTL; record probably spurious"
+   },
+   {
+    "id": "SH-1288",
+    "type": "",
+    "donor": "CSCR6",
+    "donor_where": "Methods: 'The FCR donor CSCR6' (T. spelta); abstract: allele from the resistant parent reduced FCR severity",
+    "comment": "atlas name 'J*2' looks like the Janz*2/CSCR6 population label, and chromosomes 1A-5A do not match the paper's single 3BL QTL; record probably spurious"
+   },
+   {
+    "id": "SH-1289",
+    "type": "",
+    "donor": "CSCR6",
+    "donor_where": "Methods: 'The FCR donor CSCR6' (T. spelta); abstract: allele from the resistant parent reduced FCR severity",
+    "comment": "atlas name 'J*2' looks like the Janz*2/CSCR6 population label, and chromosomes 1A-5A do not match the paper's single 3BL QTL; record probably spurious"
+   }
+  ],
+  "comment": "Paper develops near-isogenic lines for the 3BL FCR QTL from existing segregating populations; not an association study. The five atlas records (J*2 on 1A-5A) do not correspond to loci in the paper."
+ },
+ {
+  "source": "OA_Liu2024identi",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "txt header",
+  "records": [],
+  "comment": "txt is Wang Y et al. 'Molecular cytogenetic identification of wheat-Aegilops geniculata derivative line with PM resistance on 6Ug' (abstract page), not Liu et al. 2024 Front Plant Sci."
+ },
+ {
+  "source": "V_Jighly2016",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 173,
+  "panel_unit": "lines",
+  "panel_desc": "synthetic hexaploid wheat (SHW)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods line ~249 (SHW of 320 lines, 173 in GWAS)",
+  "records": [],
+  "comment": "173 SHW used in GWAS per abstract (the SHW collection is 320 lines); DArT/DArTSeq, 74 markers, 35 QTL."
+ },
+ {
+  "source": "ML2023FHB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "spring wheat association panel",
+  "best_lines": "",
+  "population": "",
+  "where": "title only (txt is a supplementary-figure title page)",
+  "records": [],
+  "comment": "txt holds only the title and author page of Supplementary Figure 7; title says multi-locus GWAS in a spring wheat association panel; panel size not available."
+ },
+ {
+  "source": "Rahman2020MB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 475,
+  "panel_unit": "genotypes",
+  "panel_desc": "2 MARS multi-parent populations: 250 and 225 lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "Same paper as V_Rahman2020 (duplicate source). GWAS in two multi-parent recurrent selection populations (not unrelated lines); 23 MTAs."
+ },
+ {
+  "source": "SUP_10_1007_s00122_019_03362_9",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "NASMA x IAS20*5/H567.71 RIL (F2:7), 197 lines",
+  "where": "Methods line ~112; Table 4 'R source' column (I = IAS20*5/H567.71, N = NASMA)",
+  "records": [
+   {
+    "id": "S0032",
+    "type": "biparental",
+    "donor": "IAS20*5/H567.71",
+    "donor_where": "Table 4 R source for the 1BL QTL (wmc419 left marker), read as the first row of the flattened R source column (I,I,N,I,I,N,I,I,N,N); order checked against 3BL and 3DL which the text assigns to IAS20*5/H567.71",
+    "comment": "minor QTL; alignment inferred from flattened table"
+   }
+  ],
+  "comment": "Linkage QTL mapping in a RIL population, not association."
+ }
+]

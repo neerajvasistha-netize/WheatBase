@@ -1,0 +1,221 @@
+[
+ {
+  "source": "Z_1228",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 180,
+  "panel_unit": "accessions",
+  "panel_desc": "Cultivated emmer wheat accessions",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "Association mapping with GBS and 9K SNPs for tan spot (four Ptr isolates) and SNB (Sn4, Sn2000). Five accessions resistant to all Ptr isolates are not named in the abstract."
+ },
+ {
+  "source": "Z_1123",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 480,
+  "panel_unit": "cultivars",
+  "panel_desc": "WAGTAIL panel, NW European winter wheat",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "GWAS in 480 cultivars and breeding lines (90K SNP, 11,858 markers); two loci further validated in eight biparental populations."
+ },
+ {
+  "source": "SUP_10_1007_s11032_014_0039_x",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 372,
+  "panel_unit": "varieties",
+  "panel_desc": "European winter wheat varieties (358 winter, 14 spring)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "GWAS of tan spot resistance; 358 winter plus 14 spring wheat varieties. Record markers not found in the main text (supplementary)."
+ },
+ {
+  "source": "PX_aca78d7abc",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 335,
+  "panel_unit": "accessions",
+  "panel_desc": "Yunnan wheat accessions, southwestern China",
+  "best_lines": "Y0337",
+  "population": "",
+  "where": "Methods; Results (GWAS, selection for RNA-seq)",
+  "records": [],
+  "comment": "GWAS (GBS, 3,161,158 SNPs) plus WGCNA; Y0337 (average IT 2) named highly resistant."
+ },
+ {
+  "source": "Wang2024Plants",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 435,
+  "panel_unit": "cultivars",
+  "panel_desc": "Chinese wheat cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "GWAS with 660K SNP for Fusarium crown rot seedling resistance; only 47 genotypes (10.8%) showed moderate or high resistance, not named in the main text."
+ },
+ {
+  "source": "Alemu2021FG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 175,
+  "panel_unit": "genotypes",
+  "panel_desc": "Nordic winter wheat landraces and historical cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "GWAS and genomic prediction of STB and powdery mildew adult-plant resistance (NordGen genotypes)."
+ },
+ {
+  "source": "PD2023FCR",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 209,
+  "panel_unit": "accessions",
+  "panel_desc": "Landraces of four subspecies, western China",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Materials",
+  "records": [],
+  "comment": "GWAS with 55K SNP; Qfcr loci further validated in Yutiandaomai x Chinese Spring F6 RIL population. Six accessions with moderate to high resistance not named in abstract."
+ },
+ {
+  "source": "SUP_10_3835_plantgenome2018_12_0105",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 121,
+  "panel_unit": "lines",
+  "panel_desc": "Norwegian and international spring wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Introduction last paragraph",
+  "records": [],
+  "comment": "GWAS for SNB resistance in field (seven seasons) and NE sensitivity; record markers mostly not found in main text (supplementary)."
+ },
+ {
+  "source": "Y26_pdis05251021re",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 355,
+  "panel_unit": "accessions",
+  "panel_desc": "Geographically diverse hexaploid wheat panel (landraces and cultivars)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Materials",
+  "records": [],
+  "comment": "GWAS for bacterial leaf streak resistance."
+ },
+ {
+  "source": "V_Vagndorf2017",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 164,
+  "panel_unit": "varieties",
+  "panel_desc": "North European winter wheat varieties and breeding lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "GWAS of STB with 15K SNP array."
+ },
+ {
+  "source": "P95_jcj201901005",
+  "paper_matches": true,
+  "type": "mixed",
+  "panel_n": 1292,
+  "panel_unit": "landraces and cultivars",
+  "panel_desc": "Wheat landraces and historical cultivars panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Title; Abstract",
+  "records": [
+   {
+    "id": "PE6-213",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Locus defined by GWAS (MLM)."
+   },
+   {
+    "id": "PE6-214",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Locus defined by GWAS (MLM)."
+   },
+   {
+    "id": "SH-1207",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Locus defined by GWAS (MLM)."
+   }
+  ],
+  "comment": "GWAS in the 1292-accession panel defined QPm.stars-2BL1, -2BL2, -2BL3; QPm.stars-2BL2 was then validated by linkage mapping in F2 and F2:3 populations of PI 420646 crosses (gene delimited in PI 420646). All three records are GWAS loci."
+ },
+ {
+  "source": "V_Islam2015",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Truman x MO 94-317 RIL, 167 lines",
+  "where": "Abstract: All alleles were from Truman",
+  "records": [
+   {
+    "id": "SH-0528",
+    "type": "biparental",
+    "donor": "Truman",
+    "donor_where": "Abstract: all resistance QTL alleles from Truman (resistant parent)",
+    "comment": ""
+   },
+   {
+    "id": "SH-0527",
+    "type": "biparental",
+    "donor": "Truman",
+    "donor_where": "Abstract: all resistance QTL alleles from Truman (resistant parent)",
+    "comment": ""
+   }
+  ],
+  "comment": "Linkage (QTL) mapping with SSR and DArT markers in RIL population from resistant Truman and susceptible MO 94-317."
+ },
+ {
+  "source": "A_FHB_038",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 406,
+  "panel_unit": "varieties",
+  "panel_desc": "2 panels: 243 and 163 Chinese wheat varieties",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods 2.1",
+  "records": [],
+  "comment": "GWAS in two panels (Panel I 243 post-2014 cultivars/advanced lines from Huang-Huai; Panel II 163 varieties from across China released before 2014); n is the total. Record is a candidate gene (TraesCS5A02G386500) at gFHB-5A."
+ },
+ {
+  "source": "Downie2018",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 480,
+  "panel_unit": "varieties",
+  "panel_desc": "European wheat varieties and breeding lines (WAGTAIL)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "GWAS of SnTox3 sensitivity (Snn3-B1 on 2B) in 480 European varieties; fine-mapped also in an eight-founder MAGIC population. Record is the 2B GWAS markers."
+ }
+]

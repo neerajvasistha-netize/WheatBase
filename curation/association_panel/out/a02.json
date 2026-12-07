@@ -1,0 +1,579 @@
+[
+ {
+  "source": "CHENG2024NAT",
+  "paper_matches": true,
+  "type": "mixed",
+  "panel_n": 827,
+  "panel_unit": "accessions",
+  "panel_desc": "Watkins landrace collection (GWAS panel)",
+  "best_lines": "",
+  "population": "73 Paragon x Watkins RIL populations (6,762 RILs total); also NAM-GWAS",
+  "where": "Main text p3-4 (GWAS on 827 Watkins accessions; 73 RIL populations; 8,253 genetic effects)",
+  "records": [
+   {
+    "id": "WY6-001",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-002",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-004",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-014",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-016",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-018",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-022",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-023",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-027",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-028",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-029",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-030",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-033",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-034",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-035",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-036",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-042",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-043",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-047",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-048",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-049",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-050",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-052",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-053",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-054",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-056",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-062",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-064",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-065",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-066",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-070",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-071",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-076",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-077",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-078",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-079",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-080",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-083",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-085",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   },
+   {
+    "id": "WY6-091",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "method (GWAS, NAM-GWAS or RIL QTL) not determinable from main text; atlas name gives only trial and Mb interval (see Supp Tables 17-19)"
+   }
+  ],
+  "comment": "Paper reports 3,280 RIL QTL, 1,428 GWAS and 3,545 NAM-GWAS MTAs. Atlas records (yellow rust, trial-based names) cannot be assigned to a method without the supplementary tables. Donor for RIL QTL (Watkins vs Paragon allele) not given per record in text."
+ },
+ {
+  "source": "OA_Habib2020genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 465,
+  "panel_unit": "genotypes",
+  "panel_desc": "Pakistani spring wheat genotypes",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract p1",
+  "records": [],
+  "comment": "GWAS with SNP markers on 465 genotypes, nine Pst races."
+ },
+ {
+  "source": "V_Ahirwar2018",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 287,
+  "panel_unit": "genotypes",
+  "panel_desc": "WAMI panel of spring wheat",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "MLM GWAM with 90K SNP array, three years."
+ },
+ {
+  "source": "Jamil2018Phyto",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 159,
+  "panel_unit": "accessions",
+  "panel_desc": "CIMMYT spring bread wheat diversity panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods 'Plant materials and SB phenotyping'",
+  "records": [],
+  "comment": "GBS markers (87,096), 24 MTAs matches 24 records."
+ },
+ {
+  "source": "PX_d43dcab509",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 1504,
+  "panel_unit": "accessions",
+  "panel_desc": "wheat germplasm accessions (TG26k genotyped)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods (GWAS against gene postulates)",
+  "records": [],
+  "comment": "2731 accessions phenotyped, 1504 genotyped with 26k SNP chip. Bt genes were mapped by GWAS per postulated-gene group, then fine-mapped by recombination analysis; some positions also from NIL mapping or literature, so per-record method may vary (not stated per record)."
+ },
+ {
+  "source": "Y26_plants15152351",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 289,
+  "panel_unit": "genotypes",
+  "panel_desc": "WAMI spring wheat panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods p~line 937",
+  "records": [],
+  "comment": "25 MTAs (13 AUDPC, 12 IP); 14 atlas records."
+ },
+ {
+  "source": "V_Zakieh2021",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 432,
+  "panel_unit": "lines",
+  "panel_desc": "Nordic genebank set and Swedish breeding set winter wheat",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods (519 phenotyped, 432 after quality check, line 587)",
+  "records": [],
+  "comment": "Combined set N=432 after QC (181 genebank landraces/old cultivars + 338 breeding lines phenotyped = 519). Record V1618 (QTL_3B) has no marker; likely one of the 3B QTL here."
+ },
+ {
+  "source": "Miedaner2011MB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 455,
+  "panel_unit": "lines",
+  "panel_desc": "European soft winter wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "SSR-based association mapping, 455 lines."
+ },
+ {
+  "source": "CJ_101139g02034",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Ning7840 x Clark F9:11 RIL, 133 lines",
+  "where": "Abstract; Methods p3",
+  "records": [
+   {
+    "id": "SH-1963",
+    "type": "biparental",
+    "donor": "Ning7840",
+    "donor_where": "Abstract: 'The resistance alleles on 3BS, 2BL, and 2AS were all derived from Ning7840'",
+    "comment": "single-marker ANOVA/QTL regions on 3BS, 2BL, 2AS"
+   },
+   {
+    "id": "SH-1964",
+    "type": "biparental",
+    "donor": "Ning7840",
+    "donor_where": "Abstract: 'The resistance alleles on 3BS, 2BL, and 2AS were all derived from Ning7840'",
+    "comment": "single-marker ANOVA/QTL regions on 3BS, 2BL, 2AS"
+   },
+   {
+    "id": "SH-1966",
+    "type": "biparental",
+    "donor": "Ning7840",
+    "donor_where": "Abstract: 'The resistance alleles on 3BS, 2BL, and 2AS were all derived from Ning7840'",
+    "comment": "single-marker ANOVA/QTL regions on 3BS, 2BL, 2AS"
+   },
+   {
+    "id": "SH-1967",
+    "type": "biparental",
+    "donor": "Ning7840",
+    "donor_where": "Abstract: 'The resistance alleles on 3BS, 2BL, and 2AS were all derived from Ning7840'",
+    "comment": "single-marker ANOVA/QTL regions on 3BS, 2BL, 2AS"
+   },
+   {
+    "id": "SH-1968",
+    "type": "biparental",
+    "donor": "Ning7840",
+    "donor_where": "Abstract: 'The resistance alleles on 3BS, 2BL, and 2AS were all derived from Ning7840'",
+    "comment": "single-marker ANOVA/QTL regions on 3BS, 2BL, 2AS"
+   },
+   {
+    "id": "SH-1969",
+    "type": "biparental",
+    "donor": "Ning7840",
+    "donor_where": "Abstract: 'The resistance alleles on 3BS, 2BL, and 2AS were all derived from Ning7840'",
+    "comment": "single-marker ANOVA/QTL regions on 3BS, 2BL, 2AS"
+   },
+   {
+    "id": "SH-1970",
+    "type": "biparental",
+    "donor": "Ning7840",
+    "donor_where": "Abstract: 'The resistance alleles on 3BS, 2BL, and 2AS were all derived from Ning7840'",
+    "comment": "single-marker ANOVA/QTL regions on 3BS, 2BL, 2AS"
+   }
+  ],
+  "comment": "Linkage/single-factor analysis in a RIL population; all resistance alleles from Ning7840 per abstract."
+ },
+ {
+  "source": "V_Draeger2007",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Arina x Riband doubled haploid population, 116 lines",
+  "where": "Methods p2; Table 3 'Origin' column",
+  "records": [
+   {
+    "id": "SH-0215",
+    "type": "biparental",
+    "donor": "Arina",
+    "donor_where": "Table 3: Xwmc457 4DS origin Arina (FDK trait row)",
+    "comment": ""
+   },
+   {
+    "id": "SH-0216",
+    "type": "biparental",
+    "donor": "Arina",
+    "donor_where": "Table 3: Xgwm219 6BL origin Arina (FDNA JIC2001 / AUDPC)",
+    "comment": ""
+   },
+   {
+    "id": "SH-0218",
+    "type": "biparental",
+    "donor": "Riband",
+    "donor_where": "Table 3: Qfhs.jic.7d Xpsp3123 7DL origin Riband; text 'loci on 7BL and 7DL from Riband'",
+    "comment": ""
+   },
+   {
+    "id": "SH-0214",
+    "type": "biparental",
+    "donor": "Riband",
+    "donor_where": "Table 3: Xwmc418b 3DL origin Riband (FDNA trait JIC2000)",
+    "comment": ""
+   },
+   {
+    "id": "SH-0217",
+    "type": "biparental",
+    "donor": "Arina",
+    "donor_where": "Table 3: Xgwm018 1BL origin Arina (RSW JIC2000)",
+    "comment": ""
+   }
+  ],
+  "comment": "Interval QTL mapping in DH population. Donor is the parent named in the Origin column; for FDNA and RSW traits the origin is of that trait QTL. Table is flattened by pdftotext."
+ },
+ {
+  "source": "V_Rahman2020",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 475,
+  "panel_unit": "genotypes",
+  "panel_desc": "2 MARS multi-parent populations: 250 and 225 lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods p3 (lines ~18-24, 154)",
+  "records": [],
+  "comment": "GWAS in two multi-parent recurrent selection populations (not unrelated lines); 23 MTAs in total, 3 records listed."
+ },
+ {
+  "source": "Z_1301",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 2295,
+  "panel_unit": "lines",
+  "panel_desc": "2 panels: German breeding lines DEU (2065) and WheatSustain WTS (230)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods 2.1 (lines ~207-216); Results (lines ~634-670)",
+  "records": [],
+  "comment": "Breeding-program populations, not diverse panels. Z0110 (4D, RAC875_rep_c105718_304) significant in DEU and WTS; V0912 (3B, AX-94943274) significant in WTS only (230 cultivars/breeding lines). DEU 2065 is my sum of the per-program 2020+2021 line counts (446+543+148+143+516+269); SZD (2279) did not carry these records."
+ },
+ {
+  "source": "Liu2004Phyto",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "W-7984 x Opata 85 ITMI RI population, 106 lines (partial)",
+  "where": "Methods 'Plant material'; Results lines ~286-295",
+  "records": [
+   {
+    "id": "SH-1620",
+    "type": "biparental",
+    "donor": "Opata 85",
+    "donor_where": "Results: 'insensitivity conferred by the snn1 allele from Opata 85 underlies a major QTL'",
+    "comment": "resistance = toxin insensitivity (snn1) allele"
+   },
+   {
+    "id": "SH-1621",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Xmwg546 not significant itself; only an epistatic interaction with snn1 (explains ~4.7%); donor not stated"
+   }
+  ],
+  "comment": "QTL analysis in RI lines."
+ },
+ {
+  "source": "Gholizadeh2025MB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 100,
+  "panel_unit": "genotypes",
+  "panel_desc": "bread wheat genotypes",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Marker-trait association by stepwise regression (SSR, IRAP, wheat-rye translocation markers), not genome-wide GWAS. Xbarc197 allele 7 appears in the disease severity (DS) regression equation (line ~1580)."
+ },
+ {
+  "source": "Z_1091",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "txt header",
+  "records": [],
+  "comment": "txt is Zhang et al. 2025 J Integr Agric 24(11):4127 'Fhb9, a major QTL for FHB resistance improvement in wheat', not Chu et al. 2011 TAG 123:1107."
+ }
+]

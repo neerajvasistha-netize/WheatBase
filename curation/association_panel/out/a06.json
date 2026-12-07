@@ -1,0 +1,238 @@
+[
+ {
+  "source": "OA_Sharma2025genome",
+  "paper_matches": false,
+  "comment": "txt is Lakkakula et al. 2025 (Plant Genome), 'Identification of leaf rust resistance loci in hard winter wheat using GWAS', not Sharma et al. stripe rust (TAG)"
+ },
+ {
+  "source": "A_multi_002",
+  "paper_matches": false,
+  "comment": "txt is Adhikari et al. 2012 (Crop Sci), BLS and spot blotch in 566 landraces, not Gurung et al. 2014 multiple leaf spot"
+ },
+ {
+  "source": "V_Pu2022",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 522,
+  "panel_unit": "varieties/lines",
+  "panel_desc": "wheat varieties/lines representing genetic diversity",
+  "best_lines": "Zimai 12, Xinong 509, Mazhamai, Sifangmai",
+  "population": "",
+  "where": "Abstract; Results",
+  "records": [],
+  "comment": "GWAS with 660K SNP array; 33 SNPs seedling resistance."
+ },
+ {
+  "source": "Manan2025TAG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 508,
+  "panel_unit": "lines",
+  "panel_desc": "cultivated emmer wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "Title says GWAS and biparental, but the text only reports GWAS (508 cultivated emmer lines evaluated; 921 tetraploid lines genotyped); biparental populations are only mentioned as being developed. None of the 24 listed record names/markers (e.g. RAC875_c13610_2646, QBls.zhl-6A.1, S83 markers) occur in this paper; its QTL is S1A_305713424 on 1A, so the records appear to come from other papers."
+ },
+ {
+  "source": "P95_pdis12222842re",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 188,
+  "panel_unit": "accessions",
+  "panel_desc": "wheat accessions from China (Chinese winter wheat)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "DArT markers; 18 QTL (QYr.nwsuaf-*)."
+ },
+ {
+  "source": "Wai7A",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 273,
+  "panel_unit": "accessions",
+  "panel_desc": "AusSTB Australian bread wheat diversity panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant materials",
+  "records": [],
+  "comment": "163 Australian cultivars/breeding lines plus global Z. tritici resistance sources."
+ },
+ {
+  "source": "A_FHB_024",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 273,
+  "panel_unit": "breeding lines",
+  "panel_desc": "winter wheat breeding lines, midwestern and eastern US",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "GBS, 19,992 SNPs; cMLM. Two records (Fhb1 region S103-001, MTA 3B 73.7 cM S103-003) not matched by name in text (Fhb1 association reported on 3B)."
+ },
+ {
+  "source": "Jaas2025PD",
+  "paper_matches": true,
+  "type": "mixed",
+  "panel_n": 103,
+  "panel_unit": "varieties",
+  "panel_desc": "locally cultivated varieties, lower Yangtze River",
+  "best_lines": "",
+  "population": "Previous RIL population Ningmai 9 x Yangmai 158 (size not checked); loci used here",
+  "where": "Abstract; Results (loci table 3, text l.327)",
+  "records": [
+   {
+    "id": "R144",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "QFhb.jaas-2A.2 from association mapping"
+   },
+   {
+    "id": "R146",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "QFhb.jaas-5A.1 from association mapping"
+   },
+   {
+    "id": "V0604",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "QFhb.jaas-3A from association mapping"
+   },
+   {
+    "id": "V0605",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "QFhb.jaas-6D identified by both association and QTL mapping; classed association"
+   },
+   {
+    "id": "SH-0532",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "MTA marker, hit in text"
+   },
+   {
+    "id": "SH-0533",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "MTA marker, hit in text"
+   },
+   {
+    "id": "SH-0534",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "MTA marker, hit in text"
+   },
+   {
+    "id": "SH-0535",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "MTA marker, hit in text"
+   }
+  ],
+  "comment": "Association mapping in 103 local varieties integrated with earlier RIL QTL mapping; 211 and 611 breeding lines used only for validation. Text: QFhb.jaas-2A.2, 3A, 5A.1 from association; 2A.1, 3B.1, 3B.2, 5A.2 from QTL mapping; 2D and 6D by both."
+ },
+ {
+  "source": "Y26_s10142025017994",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 329,
+  "panel_unit": "genotypes",
+  "panel_desc": "diverse wheat genotypes, India (35K SNP array)",
+  "best_lines": "SKUA_415",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "Six environments; SKUA_415 is the resistant contrasting genotype chosen for metabolomics, SKUA_246 susceptible."
+ },
+ {
+  "source": "SHW_STB2025",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 171,
+  "panel_unit": "NAM lines",
+  "panel_desc": "three-family SHW x Robigus NAM population",
+  "best_lines": "",
+  "population": "NAM: SHW.035, SHW.054, SHW.075 x Robigus (families of 61, 48, 62 lines)",
+  "where": "Abstract; Methods (Table 1, l.166-175)",
+  "records": [],
+  "comment": "NAM population analysed by GWAS; genetic analyses on 171 NAM lines plus four parents (187 genotypes after imputation QC). qSTB-3D.1 resistance allele from SHW.035. Stb16q (R037) is a known gene region on 3D, not mapped here as a new locus."
+ },
+ {
+  "source": "P95_jph70356",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 184,
+  "panel_unit": "genotypes",
+  "panel_desc": "Ethiopian bread wheat breeding lines (180 test + 4 checks)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods 2.1, 2.4",
+  "records": [],
+  "comment": "DArTseq 39,375 SNPs; MLM."
+ },
+ {
+  "source": "OA_Babu2026dissec",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 238,
+  "panel_unit": "accessions",
+  "panel_desc": "Indian advanced breeding lines, stripe rust panel (PstP)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant material",
+  "records": [],
+  "comment": "Records are stripe rust MTAs, so the 238-line PstP applies (leaf rust panel PtP had 435)."
+ },
+ {
+  "source": "A_FHB_041",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": "",
+  "panel_unit": "",
+  "panel_desc": "Spring wheat association panel (Canada)",
+  "best_lines": "",
+  "population": "",
+  "where": "Title only",
+  "records": [],
+  "comment": "txt is Supplementary Figure 7 only (37 lines): paper matches by title/authors but panel size not given; title states multi-locus GWAS in spring wheat association panel."
+ },
+ {
+  "source": "P95_plantgenome2019050033",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 297,
+  "panel_unit": "genotypes",
+  "panel_desc": "worldwide diverse wheat genotypes (GWAS panel)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "331 genotypes phenotyped; 297 used in GWAS panel (l.265-267)."
+ },
+ {
+  "source": "V_DomínguezRondón2025",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 200,
+  "panel_unit": "lines",
+  "panel_desc": "100 landraces, 90 advanced breeding lines, 10 cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods",
+  "records": [],
+  "comment": "Kukri_c43701_385 on 1D is a GWAS MTA."
+ }
+]

@@ -1,0 +1,370 @@
+[
+ {
+  "source": "Y26_s00122026053128",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 5840,
+  "panel_unit": "genotypes",
+  "panel_desc": "3 hybrid panels: 5,243 hybrids from 597 elite winter wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods lines ~129-130",
+  "records": [],
+  "comment": "GWAS (QTL x E approach) on single-cross hybrids of 597 elite lines, three experimental series; 5,840 = 5,243 hybrids + 597 lines as the abstract states. Per-record panel not given in atlas names (Q chr_start_end)."
+ },
+ {
+  "source": "SUP_10_3389_fgene_2022_988264",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "txt header",
+  "records": [],
+  "comment": "txt is Wang H et al. Science 'Horizontal gene transfer of Fhb7 from fungus underlies FHB resistance in wheat', not Wu et al. 2022 Front Genet 13:988264."
+ },
+ {
+  "source": "OA_Juliana2020genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 23346,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT wheat breeding lines, eight yearly panels",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "GWAS on 43,706 observations of 23,346 CIMMYT lines (India, Kenya, Mexico 2013-2019); allelic fingerprints on 52,067 lines are a separate analysis."
+ },
+ {
+  "source": "OA_Ye2019genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 244,
+  "panel_unit": "accessions",
+  "panel_desc": "Sichuan wheat accessions (79 landraces, 165 cultivars)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "MLM GWAS with 44,059 SNPs in six environments; 24 stably resistant accessions not named in abstract."
+ },
+ {
+  "source": "Gao2026SE",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 427,
+  "panel_unit": "accessions",
+  "panel_desc": "Chinese winter wheat accessions",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods line ~138",
+  "records": [],
+  "comment": "Key = Gao2026SE but first author of cited paper and txt is Liu C et al. 2026 TAG 139:38 (title matches). Four QTLs via GWAS; 19 atlas records."
+ },
+ {
+  "source": "V_Badea2008",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": 87,
+  "panel_unit": "accessions",
+  "panel_desc": "spring and winter wheat germplasm collection",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; line ~2010 ('among the 87 wheat accessions' similarity analysis)",
+  "records": [
+   {
+    "id": "SH-0020",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0021",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0023",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0024",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0025",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0026",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0027",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0028",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0029",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0030",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0031",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0032",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0033",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   },
+   {
+    "id": "SH-0034",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "SSR marker linked to a known FHB QTL; allele sizes compared with reference resistance sources, no association test seen"
+   }
+  ],
+  "comment": "Germplasm phenotyping plus SSR allele-size comparison against known FHB QTL sources (CM-82036, Frontana, Ning 894037, Sumai 3, Wangshuibai, Wuhan 1, Arina etc.); no GWAS or linkage mapping. 87 accessions taken from the diversity analysis text; confirm total tested for FHB."
+ },
+ {
+  "source": "Chaturvedi2023SR",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 180,
+  "panel_unit": "accessions",
+  "panel_desc": "spring (100) and winter (80) wheat accessions",
+  "best_lines": "TRI10703, NovaBanatka, NS74-95, Sonalika",
+  "population": "",
+  "where": "Abstract; Methods 'Association panel'; Results line ~197",
+  "records": [],
+  "comment": "best_lines are the first four of seven accessions with lowest cyst counts (3-4): TRI10703, NovaBanatka, NS74-95, Sonalika, ZG1011, TRI10704, AlKanTzao."
+ },
+ {
+  "source": "Navathe2023",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 296,
+  "panel_unit": "genotypes",
+  "panel_desc": "Indian bread wheat varieties and advanced breeding lines",
+  "best_lines": "PBW 771, DBW 277, HD 3319",
+  "population": "",
+  "where": "Abstract; Methods 2.1",
+  "records": [],
+  "comment": "DArTseq GWAS over 3 years. Tsn1/Snn3 records (DG class) are susceptibility loci located by GWAS peaks (and Tsn1 by KASP); 'resistance' there means insensitive alleles tsn1/snn3."
+ },
+ {
+  "source": "Aus2023TS",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 192,
+  "panel_unit": "lines",
+  "panel_desc": "international wheat diversity (IWD) panel (CIMMYT, ICARDA, Australia)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract p1; Methods line ~206",
+  "records": [],
+  "comment": "One-step GWAS. TQTL-* records are this paper's QTL. Marker Excalibur_c6567_743 (S0005, 5A) does not appear in the text, so that record may come from elsewhere."
+ },
+ {
+  "source": "He2014Euph",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": 102,
+  "panel_unit": "entries",
+  "panel_desc": "elite Chinese bread wheat lines haplotyped",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; haplotyping table footnote (line ~3762)",
+  "records": [
+   {
+    "id": "SH-0461",
+    "type": "",
+    "donor": "Wuhan 1",
+    "donor_where": "Haplotyping table footnote: WU Wuhan 1, CJ CJ 9306, FR Frontana, SU Sumai 3, DI T. dicoccoides (source of the reference QTL allele)",
+    "comment": "known-QTL marker haplotype, not mapped in this paper"
+   },
+   {
+    "id": "SH-0462",
+    "type": "",
+    "donor": "CJ 9306",
+    "donor_where": "Haplotyping table footnote: WU Wuhan 1, CJ CJ 9306, FR Frontana, SU Sumai 3, DI T. dicoccoides (source of the reference QTL allele)",
+    "comment": "known-QTL marker haplotype, not mapped in this paper"
+   },
+   {
+    "id": "SH-0463",
+    "type": "",
+    "donor": "Sumai 3",
+    "donor_where": "Haplotyping table footnote: WU Wuhan 1, CJ CJ 9306, FR Frontana, SU Sumai 3, DI T. dicoccoides (source of the reference QTL allele)",
+    "comment": "known-QTL marker haplotype, not mapped in this paper"
+   },
+   {
+    "id": "SH-0464",
+    "type": "",
+    "donor": "Frontana",
+    "donor_where": "Haplotyping table footnote: WU Wuhan 1, CJ CJ 9306, FR Frontana, SU Sumai 3, DI T. dicoccoides (source of the reference QTL allele)",
+    "comment": "known-QTL marker haplotype, not mapped in this paper"
+   },
+   {
+    "id": "SH-0465",
+    "type": "",
+    "donor": "T. dicoccoides",
+    "donor_where": "Haplotyping table footnote: WU Wuhan 1, CJ CJ 9306, FR Frontana, SU Sumai 3, DI T. dicoccoides (source of the reference QTL allele)",
+    "comment": "known-QTL marker haplotype, not mapped in this paper"
+   }
+  ],
+  "comment": "Phenotypic screening (491 Chinese lines; 140 elite lines for FHB/DON) plus marker haplotyping of 102 elite entries with 17 SSRs linked to 10 known QTL; no association or linkage mapping done. Donor = reference parent of the published QTL."
+ },
+ {
+  "source": "V_Concepcion2024",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 314,
+  "panel_unit": "genotypes",
+  "panel_desc": "soft red and soft white winter wheat genotypes (Eastern US)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods line ~335; Results line ~111",
+  "records": [],
+  "comment": "200 soft red + 114 soft white winter wheat (advanced breeding lines etc.). GWAS for DON content and hyperspectral PCs."
+ },
+ {
+  "source": "Z_1005",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "AGS 2060 x AGS 2035 doubled haploid population (size not checked)",
+  "where": "Abstract; Results (QTL text lines ~1396-1420)",
+  "records": [
+   {
+    "id": "Z0391",
+    "type": "biparental",
+    "donor": "AGS 2060",
+    "donor_where": "Results: 'The favorable alleles for these two QTLs [QFd&f.LSU-2A, QFd&f.LSU-1B] came from the resistant parent AGS2060'; record marker BS00064162_51 is closest to QFd&f.LSU-1B",
+    "comment": ""
+   },
+   {
+    "id": "Z0392",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "marker wsnp_CAP11_c1137_665073 is closest to QFdon.LSU-6A; text gives no donor for this QTL (Table 6 additive sign is flattened/unreadable)"
+   }
+  ],
+  "comment": "Interval QTL mapping in a DH population, 13 QTLs."
+ },
+ {
+  "source": "Y26_pdis03250615re",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Laohongmai x Taichung 29 RIL, 224 lines",
+  "where": "Abstract (txt has abstract page only)",
+  "records": [
+   {
+    "id": "SH-2136",
+    "type": "biparental",
+    "donor": "Laohongmai",
+    "donor_where": "Abstract: QYr.LHM-1AL, new major APR locus from landrace Laohongmai (the resistant parent)",
+    "comment": "markers Xbarc213 not in the available text; assignment to QYr.LHM-1AL by 1A position is inferred"
+   },
+   {
+    "id": "SH-2137",
+    "type": "biparental",
+    "donor": "Laohongmai",
+    "donor_where": "Abstract: QYr.LHM-1AL",
+    "comment": "Xgwm99 not in the available text; assignment inferred by chr 1A"
+   }
+  ],
+  "comment": "txt is the abstract page only (148 lines). Atlas markers Xbarc213 and Xgwm99 are not mentioned there; they may belong to a different (older) 1A locus, so check against full paper."
+ },
+ {
+  "source": "Mikaberidze2025MPMI",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 335,
+  "panel_unit": "cultivars",
+  "panel_desc": "elite European winter wheat cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods line ~1280; Introduction line ~143",
+  "records": [],
+  "comment": "GWAS of leaf tolerance (kappa) and resistance; 4 tolerance intervals plus 1 resistance interval. Record S70-103 is the resistance marker Ra_c7322_2294 (5A) (mentioned at line 273)."
+ },
+ {
+  "source": "Z_1333",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [
+   {
+    "id": "Z0352",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Xbarc200 not mentioned in text; paper only maps FRGC clusters onto published FHB QTL"
+   }
+  ],
+  "comment": "Bioinformatic study of Fusarium-responsive gene clusters (RNA-seq); no association or linkage mapping in a panel/population, so an 'Association panel' label for this paper looks unsupported."
+ }
+]

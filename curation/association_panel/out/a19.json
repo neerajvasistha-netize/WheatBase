@@ -1,0 +1,272 @@
+[
+ {
+  "source": "K8_002tpg220136",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 364,
+  "panel_unit": "accessions",
+  "panel_desc": "Worldwide durum wheat collection",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "432 accessions phenotyped for all-stage resistance to seven Pst races; GWAS used the 364 genotyped by GBS (97,000 SNPs). 32 resistant to all races are in Table 2 (not copied)."
+ },
+ {
+  "source": "OA_Atsbeha2023geneti",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 178,
+  "panel_unit": "genotypes",
+  "panel_desc": "Bread wheat association panel (CIMMYT and Ethiopian cultivars)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "GWAS (GAPIT) with 6,788 GBS SNPs for adult-plant yellow rust resistance in Ethiopia."
+ },
+ {
+  "source": "PX_d785087214",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 221,
+  "panel_unit": "accessions",
+  "panel_desc": "Wild and cultivated tetraploid wheats (T. turgidum)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods; Abstract",
+  "records": [],
+  "comment": "GWAS of seedling and adult-plant powdery mildew resistance with 90K SNP."
+ },
+ {
+  "source": "OA_Liu2017genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 176,
+  "panel_unit": "accessions",
+  "panel_desc": "Worldwide cultivated spring emmer wheat",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "GWAS of stripe rust; 196 initially assembled, 176 retained. Five accessions resistant across experiments are not named in text checked."
+ },
+ {
+  "source": "A_STB_036",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 373,
+  "panel_unit": "accessions",
+  "panel_desc": "Tunisian durum wheat collection (old and modern)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods (GWAS across 373 durum accessions)",
+  "records": [],
+  "comment": "373 durum wheat accessions (367 old accessions and 6 modern cultivars per Discussion) with 14 traits; 10,264 SNPs."
+ },
+ {
+  "source": "Mandal2024Genes",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 174,
+  "panel_unit": "accessions",
+  "panel_desc": "South Asian and CIMMYT bread wheat accessions",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Seedling SNB GWAS with 15K SNP chip (11,184 markers)."
+ },
+ {
+  "source": "S4_P007",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 566,
+  "panel_unit": "landraces",
+  "panel_desc": "Spring wheat landraces (DArT, BLS and spot blotch)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Association mapping with 832 DArT markers for bacterial leaf streak and spot blotch. Record marker names not in main text."
+ },
+ {
+  "source": "OA_Alemu2021genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 300,
+  "panel_unit": "accessions",
+  "panel_desc": "Ethiopian durum wheat germplasm (261 landraces, 39 cultivars)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods",
+  "records": [],
+  "comment": "GWAS of field yellow rust resistance."
+ },
+ {
+  "source": "V_Handa2008",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Sumai 3 x Gamenya DH, 118 lines",
+  "where": "Results (QTL for FHB, DON); Discussion",
+  "records": [
+   {
+    "id": "SH-0456",
+    "type": "biparental",
+    "donor": "Gamenya",
+    "donor_where": "Discussion: for the 2DS QTL Gamenya (highly susceptible) contributed the FHB resistance allele",
+    "comment": "2DS FHB/DON QTL region marker; favourable allele inherited from the susceptible parent Gamenya."
+   },
+   {
+    "id": "SH-0455",
+    "type": "biparental",
+    "donor": "Gamenya",
+    "donor_where": "Discussion: for the 2DS QTL Gamenya (highly susceptible) contributed the FHB resistance allele",
+    "comment": "2DS FHB/DON QTL region marker; favourable allele inherited from the susceptible parent Gamenya."
+   },
+   {
+    "id": "SH-0459",
+    "type": "biparental",
+    "donor": "Gamenya",
+    "donor_where": "Discussion: for the 2DS QTL Gamenya (highly susceptible) contributed the FHB resistance allele",
+    "comment": "2DS FHB/DON QTL region marker; favourable allele inherited from the susceptible parent Gamenya."
+   },
+   {
+    "id": "SH-0457",
+    "type": "biparental",
+    "donor": "Gamenya",
+    "donor_where": "Discussion: for the 2DS QTL Gamenya (highly susceptible) contributed the FHB resistance allele",
+    "comment": "2DS FHB/DON QTL region marker; favourable allele inherited from the susceptible parent Gamenya."
+   },
+   {
+    "id": "SH-0460",
+    "type": "biparental",
+    "donor": "Gamenya",
+    "donor_where": "Discussion: for the 2DS QTL Gamenya (highly susceptible) contributed the FHB resistance allele",
+    "comment": "2DS FHB/DON QTL region marker; favourable allele inherited from the susceptible parent Gamenya."
+   },
+   {
+    "id": "SH-0458",
+    "type": "biparental",
+    "donor": "Gamenya",
+    "donor_where": "Discussion: for the 2DS QTL Gamenya (highly susceptible) contributed the FHB resistance allele",
+    "comment": "2DS FHB/DON QTL region marker; favourable allele inherited from the susceptible parent Gamenya."
+   }
+  ],
+  "comment": "Linkage mapping in DH population plus comparative genomics of the 2DS QTL (MRP candidate). Donor applies to the 2DS QTL; all six records are 2DS markers/candidate gene."
+ },
+ {
+  "source": "OA_Amo2021unrave",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [],
+  "comment": "File contains only a reference list (starts with Abeysekara et al. 2010); the cited meta-QTL paper (Amo and Soriano 2021/2022) is not present."
+ },
+ {
+  "source": "P95_csc221445",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Bill Brown x Gage RIL, 171 lines",
+  "where": "Abstract; Methods",
+  "records": [
+   {
+    "id": "SH-1180",
+    "type": "biparental",
+    "donor": "Gage",
+    "donor_where": "Abstract: stem rust resistance in Gage (QTL for SrTmp seedling and Sr2 adult-plant)",
+    "comment": "Bill Brown is the susceptible parent; resistance from Gage."
+   },
+   {
+    "id": "SH-1176",
+    "type": "biparental",
+    "donor": "Gage",
+    "donor_where": "Abstract: stem rust resistance in Gage (QTL for SrTmp seedling and Sr2 adult-plant)",
+    "comment": "Bill Brown is the susceptible parent; resistance from Gage."
+   },
+   {
+    "id": "SH-1177",
+    "type": "biparental",
+    "donor": "Gage",
+    "donor_where": "Abstract: stem rust resistance in Gage (QTL for SrTmp seedling and Sr2 adult-plant)",
+    "comment": "Bill Brown is the susceptible parent; resistance from Gage."
+   }
+  ],
+  "comment": "Linkage QTL mapping of stem rust resistance (two seedling QTL and one adult QTL) in RIL population."
+ },
+ {
+  "source": "V_Basnet2011",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Sumai 3 x Y1193-6 F2:6 RIL, 160 lines",
+  "where": "Abstract; Results (Table 3)",
+  "records": [
+   {
+    "id": "SH-0041",
+    "type": "biparental",
+    "donor": "Y1193-6",
+    "donor_where": "Abstract: 2DS QTL contributed by the susceptible parent Y1193-6; Sumai 3 allele increases susceptibility",
+    "comment": "2DS QTL (Xgwm261-wpt7243)"
+   },
+   {
+    "id": "SH-0042",
+    "type": "biparental",
+    "donor": "Sumai 3",
+    "donor_where": "Table 3 (garbled): negative additive effect, same sign convention as the Sumai 3 3BS QTL; text says effect not consistent across experiments",
+    "comment": "5BS QTL (Wpt8106-wpt5346), minor, reduced FDK in fall 2006 only. Donor read from additive-effect sign, moderate confidence."
+   }
+  ],
+  "comment": "Linkage mapping in RIL population; main finding is that the 2DS resistance allele came from the susceptible parent."
+ },
+ {
+  "source": "Z_1285",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 470,
+  "panel_unit": "accessions",
+  "panel_desc": "Brazilian wheat association mapping panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Panel characterisation paper with demonstration GWAS for Fusarium kernel damage; the record gwm644 is the flanking marker of previously fine-mapped Fhb2 on 6B, cited in the Discussion (peak markers in the panel span that region). 558 genotyped, 470 retained."
+ },
+ {
+  "source": "Effertz2002Phyto",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "W7984 (synthetic hexaploid, Altar 84 x T. tauschii) x Opata 85 RIL, 114 F7 lines",
+  "where": "Table 2; Abstract",
+  "records": [
+   {
+    "id": "SH-0227",
+    "type": "biparental",
+    "donor": "W-7984",
+    "donor_where": "Table 2: resistance source for XGli1 (1AS) is W-7984",
+    "comment": "Ptr ToxC insensitivity locus (also resistance to conidial inoculation), XGli1 on 1AS"
+   }
+  ],
+  "comment": "RFLP linkage mapping of toxin insensitivity (Ptr ToxC) in RIL population; XGli1 explains 49.4% of variation."
+ }
+]

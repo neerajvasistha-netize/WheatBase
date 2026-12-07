@@ -1,0 +1,346 @@
+[
+ {
+  "source": "PX_3505aa1e06",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 483,
+  "panel_unit": "genotypes",
+  "panel_desc": "rust association mapping panel (RAMP), spring wheat",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods 'Plant Materials and Genotyping'",
+  "records": [],
+  "comment": "GWAS of 483 spring wheat genotypes (35K Axiom array, 14,650 SNPs); 464 atlas records but only 40 listed in batch."
+ },
+ {
+  "source": "Zanke2017TAG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 171,
+  "panel_unit": "varieties",
+  "panel_desc": "European winter wheat varieties",
+  "best_lines": "",
+  "population": "",
+  "where": "Online Resource 2 Tables A and B (supplement only; main text not in txt); title confirms GWAS",
+  "records": [],
+  "comment": "txt is only Online Resource 2 (171 varieties, 3 environments); title says GWAS in European winter wheat and Pch1 fine-mapping; fine-mapping method of the Pch1 record not verifiable from this file."
+ },
+ {
+  "source": "Francki2021FG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 232,
+  "panel_unit": "lines",
+  "panel_desc": "global hexaploid wheat GWAS panel (Australia, CIMMYT, ICARDA)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods 'Plant Material' p3",
+  "records": [],
+  "comment": "71 Australian, 72 CIMMYT, 78 ICARDA lines and 11 landraces."
+ },
+ {
+  "source": "Bainsla2020PP",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 301,
+  "panel_unit": "genotypes",
+  "panel_desc": "Afghan wheat germplasm",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods p3",
+  "records": [],
+  "comment": "301 genotypes (landraces, elite lines); 25 MTAs matches 25 records; 50 genotypes scored below resistant control but not named."
+ },
+ {
+  "source": "Y26_tpg270188",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 346,
+  "panel_unit": "accessions",
+  "panel_desc": "diverse bread wheat accessions",
+  "best_lines": "IC427824, HGP1-359",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Multi-trait GWAS (11 SNPs); best_lines are two named among 17 elite accessions."
+ },
+ {
+  "source": "OA_Zhou2022genome",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Mingxian 169 x Pindong 34 F6:10 RIL, 119 lines",
+  "where": "Methods p3; Results QTL mapping (ICIM)",
+  "records": [
+   {
+    "id": "OA0934",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0935",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0936",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0937",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0938",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0939",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0940",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0941",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0942",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0943",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0944",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0945",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0946",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   },
+   {
+    "id": "OA0947",
+    "type": "biparental",
+    "donor": "Pindong 34",
+    "donor_where": "Results: 'All alleles for Pst resistance of the QTL ... were derived from Pindong 34' (12 APR QTLs)",
+    "comment": "record-to-QTL link not checked; paper reports 12 APR QTLs, atlas has 14 records"
+   }
+  ],
+  "comment": "Linkage QTL mapping in RIL, not association. Paper states 12 APR QTLs; 14 atlas records, so 2 records may be seedling or non-QTL entries."
+ },
+ {
+  "source": "Faris1999TAG",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Opata 85 x W-7984 (synthetic hexaploid) RI population (ITMI), 114 lines",
+  "where": "Methods p2 (mapping population); Table 1",
+  "records": [
+   {
+    "id": "SH-0240",
+    "type": "biparental",
+    "donor": "W-7984",
+    "donor_where": "Table 1 Source of resistance column (flattened text; tan spot rows)",
+    "comment": ""
+   },
+   {
+    "id": "SH-0241",
+    "type": "biparental",
+    "donor": "Opata 85",
+    "donor_where": "Table 1, leaf rust rows (flattened; tan spot rows for Oxo2 are W-7984), alignment inferred",
+    "comment": ""
+   },
+   {
+    "id": "SH-0242",
+    "type": "biparental",
+    "donor": "W-7984",
+    "donor_where": "Table 1, both Per2 rows list W-7984 (flattened text), alignment inferred",
+    "comment": ""
+   },
+   {
+    "id": "SH-0243",
+    "type": "biparental",
+    "donor": "Opata 85",
+    "donor_where": "Table 1 Pal row (flattened text), alignment inferred",
+    "comment": ""
+   },
+   {
+    "id": "SH-0244",
+    "type": "biparental",
+    "donor": "Opata 85",
+    "donor_where": "Table 1 Tha1 row (flattened text), alignment inferred",
+    "comment": ""
+   },
+   {
+    "id": "SH-0245",
+    "type": "biparental",
+    "donor": "Opata 85",
+    "donor_where": "Table 1 Cht1b rows (flattened text), alignment inferred",
+    "comment": ""
+   },
+   {
+    "id": "SH-0246",
+    "type": "biparental",
+    "donor": "Opata 85",
+    "donor_where": "Table 1 Pr1b row (flattened text), alignment inferred",
+    "comment": ""
+   }
+  ],
+  "comment": "Candidate-gene (defense-response gene) regression/interval mapping in RILs, not association. Table 1 is flattened by pdftotext so row-to-donor alignment is inferred; verify against PDF."
+ },
+ {
+  "source": "V_P",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 195,
+  "panel_unit": "accessions",
+  "panel_desc": "Chinese and Japanese landraces and varieties",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Association panel of 195 accessions, 364 SSR/STS markers. Record V1489 (QTL_7A, Xgwm276): marker Xgwm276 not found in the text; paper's 7A hits are Xcfa2019-7AL / Xcfa2040.2-7AL, so V1489 may come from another source."
+ },
+ {
+  "source": "V_Phuke2020",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 184,
+  "panel_unit": "genotypes",
+  "panel_desc": "CIMMYT and South Asian spring wheat genotypes",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods p3",
+  "records": [],
+  "comment": "CIMMYT 97, India, Bangladesh, Nepal; FarmCPU gave the MTAs."
+ },
+ {
+  "source": "S4_P023",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 294,
+  "panel_unit": "accessions",
+  "panel_desc": "diverse bread wheat accessions (Indian germplasm)",
+  "best_lines": "EC664204, IC534306, IC535188",
+  "population": "",
+  "where": "Abstract (Results, Methods)",
+  "records": [],
+  "comment": "GWAS on 294 accessions then KASP validation on a 120-line testing panel; best_lines are the three nearly immune accessions."
+ },
+ {
+  "source": "V_He2021",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 184,
+  "panel_unit": "genotypes",
+  "panel_desc": "CIMMYT and South Asian bread wheat germplasm",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods p3",
+  "records": [],
+  "comment": "CIMMYT 97, India 40, Bangladesh 19, Nepal 28; stable resistant accessions were all 2NS carriers but not named in abstract."
+ },
+ {
+  "source": "A_sharp_eyespot_010",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 262,
+  "panel_unit": "cultivars",
+  "panel_desc": "wheat cultivars, mainly Chinese",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods p3 (association panel)",
+  "records": [],
+  "comment": "262 cultivars, 90K SNP array; two stable QTLs qSE-6A, qSE-7B."
+ },
+ {
+  "source": "V_Ágnes2014",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "txt header",
+  "records": [],
+  "comment": "File is the 1-page Erratum (Euphytica 200:27, author name order) to the cited paper, not the paper itself; no data. Title says 'Frontana-derived wheat population' (suggests biparental) but unverified."
+ },
+ {
+  "source": "Dutta2021",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "txt header",
+  "records": [],
+  "comment": "File is a Correction notice (Euphytica 217:175) to the cited paper (217:108), not the paper itself; no panel data. Title states GWAS in Swiss landrace collection."
+ },
+ {
+  "source": "Z_1364",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 223,
+  "panel_unit": "lines",
+  "panel_desc": "DT696 derivative durum breeding lines",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract; Methods (GWAS on 223 lines)",
+  "records": [],
+  "comment": "GWAS on 223 DT696 derivatives from 72 crosses (breeding panel, related lines, not diverse). Record Z0186 (Tdurum_contig27834_260 in Rht-B1, 4B) is associated with plant height at Morden 2016 only (line 462), not clearly with FHB; curator may check disease label."
+ }
+]

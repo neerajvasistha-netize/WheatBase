@@ -1,0 +1,343 @@
+[
+ {
+  "source": "Y26_jxberag073",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 589,
+  "panel_unit": "lines",
+  "panel_desc": "OzWheat panel (Australian germplasm)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant materials and study design",
+  "records": [],
+  "comment": "Haplotype-based association mapping on OzWheat (589 advanced breeding lines, landraces, modern cultivars); Vavilov landrace panel (295 accessions, core n=50) only used to validate haplotype effects; 866 lines used to build the haplotype map"
+ },
+ {
+  "source": "Y26_pdis1225",
+  "paper_matches": false,
+  "comment": "txt is Yu et al. 2012 TAG (Ug99 stem rust GWAS, 232 winter wheat lines), not Mamun et al. 2026 Plant Disease"
+ },
+ {
+  "source": "S4_P033",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 166,
+  "panel_unit": "cultivars",
+  "panel_desc": "elite wheat cultivars (Chinese institute)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Background",
+  "records": [],
+  "comment": "Trait is black point, but the 26 records are labelled disease Spot blotch in the atlas; check the disease label. Origin of the 166 cultivars not stated in the lines read"
+ },
+ {
+  "source": "PM_033019052254",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 329,
+  "panel_unit": "varieties",
+  "panel_desc": "wheat varieties from different origins",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "335 genotypes screened, 329 varieties kept for association analysis"
+ },
+ {
+  "source": "Z_1357",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 187,
+  "panel_unit": "genotypes",
+  "panel_desc": "Indian and Bangladeshi wheat genotypes (94 + 93)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods 4.1",
+  "records": [],
+  "comment": "Wheat blast GWAS, 5713 DArTseq markers"
+ },
+ {
+  "source": "P95_jjia202512048",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 185,
+  "panel_unit": "lines",
+  "panel_desc": "US winter wheat AM panel (55 SWW, 130 HWW)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, first para",
+  "records": [],
+  "comment": "Elite breeding lines and cultivars"
+ },
+ {
+  "source": "PX_2d575beef9",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Lantian 134 x Jinmai 47 RIL (F4:5), 140 lines",
+  "where": "Abstract / Methods p3",
+  "records": [
+   {
+    "id": "SH-0480",
+    "type": "biparental",
+    "donor": "Lantian 134",
+    "donor_where": "Abstract and Methods: Lantian 134 resistant, Jinmai 47 susceptible; origin per SNP not stated",
+    "comment": "BSE-seq SNP peak"
+   },
+   {
+    "id": "SH-0481",
+    "type": "biparental",
+    "donor": "Lantian 134",
+    "donor_where": "Abstract and Methods: Lantian 134 resistant, Jinmai 47 susceptible; origin per SNP not stated",
+    "comment": "BSE-seq SNP peak"
+   },
+   {
+    "id": "SH-0482",
+    "type": "biparental",
+    "donor": "Lantian 134",
+    "donor_where": "Abstract and Methods: Lantian 134 resistant, Jinmai 47 susceptible; origin per SNP not stated",
+    "comment": "BSE-seq SNP peak"
+   },
+   {
+    "id": "SH-0483",
+    "type": "biparental",
+    "donor": "Lantian 134",
+    "donor_where": "Abstract and Methods: Lantian 134 resistant, Jinmai 47 susceptible; origin per SNP not stated",
+    "comment": "BSE-seq SNP peak"
+   },
+   {
+    "id": "SH-0484",
+    "type": "biparental",
+    "donor": "Lantian 134",
+    "donor_where": "Abstract and Methods: Lantian 134 resistant, Jinmai 47 susceptible; origin per SNP not stated",
+    "comment": "BSE-seq SNP peak"
+   },
+   {
+    "id": "SH-0485",
+    "type": "biparental",
+    "donor": "Lantian 134",
+    "donor_where": "Abstract and Methods: Lantian 134 resistant, Jinmai 47 susceptible; origin per SNP not stated",
+    "comment": "BSE-seq SNP peak"
+   },
+   {
+    "id": "SH-0486",
+    "type": "biparental",
+    "donor": "Lantian 134",
+    "donor_where": "Abstract and Methods: Lantian 134 resistant, Jinmai 47 susceptible; origin per SNP not stated",
+    "comment": "BSE-seq SNP peak"
+   },
+   {
+    "id": "SH-0487",
+    "type": "biparental",
+    "donor": "Lantian 134",
+    "donor_where": "Abstract and Methods: Lantian 134 resistant, Jinmai 47 susceptible; origin per SNP not stated",
+    "comment": "BSE-seq SNP peak"
+   },
+   {
+    "id": "SH-0488",
+    "type": "biparental",
+    "donor": "Lantian 134",
+    "donor_where": "Abstract and Methods: Lantian 134 resistant, Jinmai 47 susceptible; origin per SNP not stated",
+    "comment": "BSE-seq SNP peak"
+   },
+   {
+    "id": "SH-0489",
+    "type": "biparental",
+    "donor": "Lantian 134",
+    "donor_where": "Abstract and Methods: Lantian 134 resistant, Jinmai 47 susceptible; origin per SNP not stated",
+    "comment": "BSE-seq SNP peak"
+   }
+  ],
+  "comment": "Bulked segregant exome sequencing on RIL bulks, then QTL mapping (QYr.gaas-2D.2, QYr.gaas-3B). A separate 86-cultivar panel was only used to validate SSR markers, not to map. Donor is Lantian 134 for the paper's QTL; the listed SNP ids are BSE-seq SNPs"
+ },
+ {
+  "source": "Chaudhary2025BMC",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 188,
+  "panel_unit": "genotypes",
+  "panel_desc": "winter wheat genotypes, mainly Scandinavian",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods GWA paragraph / Discussion",
+  "records": [],
+  "comment": "GWAS on 188 genotypes (Zt treatment), 173 (ZtCr); 183 overlapping for the contrast. Panel previously used in other work. Markers are 20K SNP array"
+ },
+ {
+  "source": "P95_s1103201297984",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Sachem x Strongfield DH durum, 71 lines",
+  "where": "Methods p3; Results QTL mapping; Table 1",
+  "records": [
+   {
+    "id": "SH-1576",
+    "type": "biparental",
+    "donor": "Sachem",
+    "donor_where": "Table 1: Sachem molecular variant has lower disease means; wPt-0872 text: stem rust (Ug99) and stripe rust significant",
+    "comment": "record labelled leaf rust, text/Table 1 report stem and stripe rust for this marker"
+   },
+   {
+    "id": "SH-1577",
+    "type": "biparental",
+    "donor": "Sachem",
+    "donor_where": "Results: wPt-4596, Sachem molecular variant showing lower infection",
+    "comment": "text: stem and stripe rust"
+   },
+   {
+    "id": "SH-1578",
+    "type": "biparental",
+    "donor": "Sachem",
+    "donor_where": "Results: wPt-3632 stripe rust (Toluca 2011), resistance derived from Sachem",
+    "comment": ""
+   },
+   {
+    "id": "SH-1579",
+    "type": "biparental",
+    "donor": "Sachem",
+    "donor_where": "Results: Sachem possessed leaf and stripe rust QTL at wPt-3579 (1B)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1580",
+    "type": "biparental",
+    "donor": "Sachem",
+    "donor_where": "Results: stripe and leaf rust QTL near wPt-3451 identified in Sachem",
+    "comment": ""
+   },
+   {
+    "id": "SH-1581",
+    "type": "biparental",
+    "donor": "Sachem",
+    "donor_where": "Table 1 means (Sachem lower); text: wPt-0196 significant for stem rust",
+    "comment": "record labelled leaf rust; text says stem rust. Donor read from Table 1 mean columns, not stated in words"
+   }
+  ],
+  "comment": "wPt-3632 is Strongfield-derived for leaf rust but Sachem-derived for stripe rust (record SH-1578 is the stripe rust one). Kruskal-Wallis marker tests, so these are marker-trait hits in a DH population"
+ },
+ {
+  "source": "Asian2024STB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 181,
+  "panel_unit": "accessions",
+  "panel_desc": "Septoria Association Mapping Panel (SAMP), India and Bangladesh",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Association mapping panel",
+  "records": [],
+  "comment": "181 accessions: 88 Indian and 93 Bangladeshi genotypes; records include QTN names (Q.STB.5A.5, Q.STB_DH.5A.3)"
+ },
+ {
+  "source": "A_spot_blotch_034",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Sunco x Tasman DH (180 lines); Cascades x AUS1408 DH (104 lines)",
+  "where": "Abstract; Results QTL",
+  "records": [
+   {
+    "id": "SH-1186",
+    "type": "biparental",
+    "donor": "Sunco",
+    "donor_where": "Results: QTLs on 2B, 3D, 4A contributed by Sunco (Sunco x Tasman population)",
+    "comment": ""
+   },
+   {
+    "id": "SH-1187",
+    "type": "biparental",
+    "donor": "Sunco",
+    "donor_where": "Results: QTLs on 2B, 3D, 4A contributed by Sunco",
+    "comment": "wmc357 3D (also wmc375)"
+   },
+   {
+    "id": "SH-1188",
+    "type": "biparental",
+    "donor": "Cascades",
+    "donor_where": "Abstract: Cascades x AUS1408 QTLs from Cascades on 2A, 2D, 7A; main QTL near gwm484 2D",
+    "comment": ""
+   }
+  ],
+  "comment": "Trait is black point, but records are labelled Spot blotch in the atlas; check the disease label"
+ },
+ {
+  "source": "Pundir2023BMC",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "HUW 468 x C 306 RIL, 149 lines (QTL mapping); meta-QTL from 25 projected QTLs",
+  "where": "Abstract / Results MQTL",
+  "records": [
+   {
+    "id": "SH-1480",
+    "type": "other",
+    "donor": "",
+    "donor_where": "not stated per MQTL",
+    "comment": "Meta-QTL (five QTLs from several studies), not a direct mapping result"
+   },
+   {
+    "id": "SH-1481",
+    "type": "other",
+    "donor": "",
+    "donor_where": "not stated per MQTL",
+    "comment": "Meta-QTL (two QTLs), marker gwm071d"
+   }
+  ],
+  "comment": "Records are meta-QTL; the paper's own RIL QTLs all had resistance from C 306, but MQTLs combine QTLs from several studies, so no donor given"
+ },
+ {
+  "source": "V_Li2025",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "WUYA x CIANO T79 RIL (WC), 232 F2:7 lines",
+  "where": "Methods; Table 3 'R source' column",
+  "records": [
+   {
+    "id": "V0521",
+    "type": "biparental",
+    "donor": "WUYA",
+    "donor_where": "Table 3: R source W = WUYA",
+    "comment": "QSnb.cim-2Aw detected in WC; same QTL in KATH x CIANO T79 (KC), 232 lines, source KATH"
+   }
+  ],
+  "comment": "QSnb.cim-2Aw is the WC version; KC version is QSnb.cim-2Ak"
+ },
+ {
+  "source": "Agron2019STB",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Stigg x Nimbus DH, 84 lines",
+  "where": "Methods 4 / Results 2.3",
+  "records": [
+   {
+    "id": "SH-1441",
+    "type": "biparental",
+    "donor": "Stigg",
+    "donor_where": "Results 2.3: all QTL except 3AS have resistance alleles from the resistant parent Stigg",
+    "comment": "1BS QTL (necrosis/pycnidia)"
+   }
+  ],
+  "comment": "Paper table lists the QTL as 'Nimbus x Stigg' population"
+ }
+]

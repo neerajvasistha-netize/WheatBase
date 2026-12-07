@@ -1,0 +1,410 @@
+[
+ {
+  "source": "P2_002tpg220050",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 248,
+  "panel_unit": "accessions",
+  "panel_desc": "TCAP spring wheat association mapping panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant material and genotyping",
+  "records": [],
+  "comment": "250 accessions in panel, 248 genotyped by GBS (9,042 SNPs)"
+ },
+ {
+  "source": "Z_1397",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 1273,
+  "panel_unit": "genotypes",
+  "panel_desc": "bread wheat lines (1,500 evaluated, 1,273 with SNP data)",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Genotyping, population structure",
+  "records": [],
+  "comment": "GWAS for harvest index under spot blotch; 11,960 SNPs"
+ },
+ {
+  "source": "Z_992",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 125,
+  "panel_unit": "SHWs",
+  "panel_desc": "synthetic hexaploid wheats (SHW)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Results",
+  "records": [],
+  "comment": "Some stresses scored on fewer lines (e.g. 109 lines for seedling rust); GWAS for Hessian fly, crown rot etc. on 125 SHWs"
+ },
+ {
+  "source": "Z_1336",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "DH105 x 56 doubled haploid population (105:ZIF14 x 56:ZWB11), 241 DH lines",
+  "where": "Methods, Biological materials / Genotyping; Table 2",
+  "records": [
+   {
+    "id": "Z0457",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0458",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0459",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0460",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0461",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0462",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0463",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0464",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0465",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0466",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0467",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0468",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0469",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0470",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0471",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0472",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0473",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0474",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   },
+   {
+    "id": "Z0475",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not assigned",
+    "comment": ""
+   }
+  ],
+  "comment": "Records are QTL in the DH population (not association). Table 2 has a resistance source column (56:ZWB11 or 105:ZIF14) but the text layout of the table is scrambled and rows cannot be matched to markers reliably, so donors are left blank. Text only says the 1B tan spot QTL QTs.cur-1B came from 105:ZIF14 (not among these SNB records). Records are labelled SNB"
+ },
+ {
+  "source": "AlTameemi2021",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 274,
+  "panel_unit": "accessions",
+  "panel_desc": "hard winter wheat association mapping panel (HWWAMP)",
+  "best_lines": "",
+  "population": "",
+  "where": "Thesis ch. 3 Figures 1-2 (274 accessions)",
+  "records": [],
+  "comment": "txt is the SDSU dissertation containing the GWAS chapter (same title and first author), not the journal PDF; records include sensitivity genes (Tsn1, Snn2) and QSnb.sdsu QTL"
+ },
+ {
+  "source": "Z_1244",
+  "paper_matches": false,
+  "comment": "txt is Lin et al. 2023 Plant Disease, Identification and GWAS for Fusarium crown rot resistance in wheat (209 landraces of western China), not Li et al. 2024 TAG, Dissecting the genetic basis of Fusarium crown rot resistance in wheat by GWAS"
+ },
+ {
+  "source": "V_SukhwinderSingh2012",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "HD29 x WH542 (WH542/HD29) RIL, 109 lines",
+  "where": "Methods; Table 3 additive effects",
+  "records": [
+   {
+    "id": "SH-1602",
+    "type": "biparental",
+    "donor": "WH542",
+    "donor_where": "Table 3 additive effect Yr at 5BL.1 (Xgwm271) = +13.20; paper: positive sign = WH542 resistance allele",
+    "comment": "sign convention taken from text for 1BS (KB/Lr negative = HD29, TS/Yr positive = WH542); the minus signs are shown as '2' in the extracted table"
+   },
+   {
+    "id": "SH-1605",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not clear",
+    "comment": "TS marker Xcfd79 with Xgwm149; chromosome in record (3B) conflicts with Xgwm149 on 4BL; TS effect at 3BS +3.78 (WH542) but 3BL -2.93 (HD29); cannot tell which QTL"
+   },
+   {
+    "id": "SH-1604",
+    "type": "biparental",
+    "donor": "WH542",
+    "donor_where": "Table 3 Lr at 6DS (Xcfd42) = +11.66 (positive = WH542)",
+    "comment": "Lr; same sign convention"
+   },
+   {
+    "id": "SH-1600",
+    "type": "biparental",
+    "donor": "HD29",
+    "donor_where": "Table 3 Yr at 3BS (Xgwm285) = -4.75 (negative = HD29)",
+    "comment": "record trait Yr"
+   },
+   {
+    "id": "SH-1599",
+    "type": "biparental",
+    "donor": "WH542",
+    "donor_where": "Table 3 TS at 3AS (Xbarc45) = +5.75; text: positive TS = WH542",
+    "comment": ""
+   },
+   {
+    "id": "SH-1601",
+    "type": "biparental",
+    "donor": "HD29",
+    "donor_where": "Table 3 Yr at 4BL (Xgwm149) = -10.03 (negative = HD29)",
+    "comment": "record trait Yr"
+   },
+   {
+    "id": "SH-1603",
+    "type": "biparental",
+    "donor": "WH542",
+    "donor_where": "Table 3 TS at 5DL.2 (Xgwm90) = +2.35; text: positive TS = WH542",
+    "comment": ""
+   },
+   {
+    "id": "SH-1598",
+    "type": "biparental",
+    "donor": "HD29",
+    "donor_where": "Table 3 TS at 2DS.1 (Xgwm311) = -1.81; text: TS QTL on 2DS.1, 2DS.2 and 3BL did not come from WH542",
+    "comment": ""
+   },
+   {
+    "id": "SH-1596",
+    "type": "biparental",
+    "donor": "WH542",
+    "donor_where": "Table 3 TS at 1BS (Xgwm273) = +4.17; text: TS positive = WH542",
+    "comment": ""
+   },
+   {
+    "id": "SH-1597",
+    "type": "biparental",
+    "donor": "HD29",
+    "donor_where": "Table 3 Yr at 2AS (Xgwm122) = -11.04 (negative = HD29)",
+    "comment": "record trait Yr"
+   }
+  ],
+  "comment": "Donor read from the sign of the additive effect for the record's disease, using the paper's statement that positive = WH542 allele and negative = HD29 allele reduce the disease for TS/KB/Lr/Yr; the paper's own wording on Yr is not fully consistent with the stated parent reactions (WH542 resistant to rusts), so check Yr donors"
+ },
+ {
+  "source": "P2_01220121867x",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 232,
+  "panel_unit": "lines",
+  "panel_desc": "winter wheat breeding lines from IWWIP (WWSRRN + Third winter wheat nursery)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "Same paper as the txt wrongly attached to Y26_pdis1225 in batch a21"
+ },
+ {
+  "source": "V_Halder2019",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 118,
+  "panel_unit": "landraces",
+  "panel_desc": "Watkins core collection landraces (LCs)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "121 LCs phenotyped, 118 LCs with SNP data used in GWAS"
+ },
+ {
+  "source": "SUP_10_1186_s12870_020_02592_0",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Anahuac 75 x BR 18-Terena and BR 18-Terena x BRS 179 RILs (F6)",
+  "where": "Abstract / Results, heading stage QTL",
+  "records": [
+   {
+    "id": "S0129",
+    "type": "biparental",
+    "donor": "BR 18-Terena",
+    "donor_where": "Results: BR 18 conferred the resistant allele for the 2B heading QTL (19.6% var) in BR 18 x BRS 179",
+    "comment": "record marker list is a cluster (+205 MTAs) as given by the atlas"
+   },
+   {
+    "id": "S0130",
+    "type": "biparental",
+    "donor": "BR 18-Terena",
+    "donor_where": "Results: BR 18 conferred the resistant allele for the 4A QTL (17.8% var) in Anahuac 75 x BR 18",
+    "comment": ""
+   },
+   {
+    "id": "S0131",
+    "type": "biparental",
+    "donor": "BR 18-Terena",
+    "donor_where": "Results: BR 18 conferred the resistant allele for the 5A QTL (18.8% var) in Anahuac 75 x BR 18",
+    "comment": ""
+   }
+  ],
+  "comment": "Linkage mapping in two RIL populations; record names look like atlas aggregate clusters of markers"
+ },
+ {
+  "source": "FPS2022SE",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 262,
+  "panel_unit": "varieties",
+  "panel_desc": "wheat varieties from China (sharp eyespot)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Introduction",
+  "records": [],
+  "comment": "262 varieties, 90K SNP"
+ },
+ {
+  "source": "V_Shen2003",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Ning 894037 x Alondra RIL, 218 lines",
+  "where": "Abstract / Results",
+  "records": [
+   {
+    "id": "SH-1561",
+    "type": "biparental",
+    "donor": "Ning 894037",
+    "donor_where": "Abstract: Ning 894037 has FHB resistance; 3BS QTL (Xbarc133-Xgwm493) accounts for 42.5%; Results say Alondra contributed the 2DS QTL, implying 3BS from Ning 894037",
+    "comment": "3BS donor inferred from the 2DS statement and Ning 894037 being the resistant parent"
+   },
+   {
+    "id": "SH-1562",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "not stated",
+    "comment": "6BS QTL (Xgwm88-Xgwm644), small effect; parent not stated in text read"
+   }
+  ],
+  "comment": "BSA followed by QTL mapping; 3 QTL (3BS, 2DS, 6BS); Alondra (moderately susceptible) contributed the 2DS resistance QTL"
+ },
+ {
+  "source": "CGS_10736",
+  "paper_matches": false,
+  "comment": "txt is Letta et al. 2013 TAG, Searching for novel sources of field resistance to Ug99 and Ethiopian stem rust races in durum wheat via association mapping (183 elite durum genotypes), not Maccaferri et al. 2009 Mol Breeding leaf rust association mapping in durum"
+ },
+ {
+  "source": "A_spot_blotch_018",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 438,
+  "panel_unit": "lines",
+  "panel_desc": "synthetic hexaploid wheat (SHW) lines, CIMMYT",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "441 SHW phenotyped, 438 genotyped; same paper as S4_P022 in batch a22"
+ }
+]

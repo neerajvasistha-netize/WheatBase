@@ -1,0 +1,331 @@
+[
+ {
+  "source": "OA_Delfan2023explor",
+  "paper_matches": false,
+  "comment": "File is the BMC Genomics 24:263 correction notice (author name fix), not the research article"
+ },
+ {
+  "source": "OA_Genievskaya2022genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 193,
+  "panel_unit": "accessions",
+  "panel_desc": "tetraploid wheat accessions from Kazakhstan",
+  "best_lines": "Pedroso, PI 157985, Zenit, Neodur",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "Best lines are MR to both LR and SR at adult stage; GWAS with 16,425 SNPs"
+ },
+ {
+  "source": "Z_1119",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 392,
+  "panel_unit": "lines",
+  "panel_desc": "Purdue soft red winter wheat breeding population",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods (392 of 436 genotyped entries field tested)",
+  "records": [],
+  "comment": "GWAS (FarmCPU) Table 3 reports agronomic traits (DH, yield etc.); no FHB phenotype found in the paper, FHB only discussed via Fhb1 selective sweep. Listed FHB records look mislabelled. Allele counts in Table 3 (e.g. 276:101) sum to 377, so GWAS N may be 377"
+ },
+ {
+  "source": "K8_068101923945",
+  "paper_matches": false,
+  "comment": "File is Liu et al. 2017 TAG 130:2249 (stripe rust GWAS in emmer wheat), not Miedaner et al. 2019 Euphytica durum panel"
+ },
+ {
+  "source": "PX_7ce696a231",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 852,
+  "panel_unit": "RILs",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "NAM: 10 resistant founders x LMPG-6, F6 RIL families, 852 lines, joint linkage mapping",
+  "where": "Abstract / Methods",
+  "comment": "Joint (nested association) linkage mapping of 10 RIL families sharing susceptible parent LMPG-6; linkage-type mapping, not GWAS of unrelated lines. Founders: ten resistant varieties (Gem, Kudu, Paka named among four with highest effects)",
+  "records": [
+   {
+    "id": "PX0164",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0298",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0299",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0300",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0301",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0302",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0303",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0304",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0305",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0306",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0307",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0308",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0309",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0310",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0311",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0312",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   },
+   {
+    "id": "PX0313",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "per-founder allelic effects only shown in heat map (Fig 5), not stated in text"
+   }
+  ]
+ },
+ {
+  "source": "A_spot_blotch_021",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 174,
+  "panel_unit": "genotypes",
+  "panel_desc": "South Asian spring wheat genotypes (CIMMYT, India, Bangladesh, Nepal)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods p3",
+  "records": [],
+  "comment": "Resistant genotypes mostly CIMMYT but not named in text (table)"
+ },
+ {
+  "source": "OA_Lin2024genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 300,
+  "panel_unit": "accessions",
+  "panel_desc": "NOBALwheat Nordic and Baltic spring wheat panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Methods, Plant material p3",
+  "records": [],
+  "comment": "300 accessions (170 breeding lines, 130 cultivars)"
+ },
+ {
+  "source": "P2_012201320508",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 183,
+  "panel_unit": "accessions",
+  "panel_desc": "diverse durum wheat accessions",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract",
+  "records": [],
+  "comment": "Nine highly resistant accessions not named in text"
+ },
+ {
+  "source": "A_SNB_018",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 150,
+  "panel_unit": "lines",
+  "panel_desc": "CIMMYT elite bread wheat diversity panel",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "Preprint (Research Square) version; published as Mol Breeding 45"
+ },
+ {
+  "source": "Miedaner2013BMC",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 1055,
+  "panel_unit": "hybrids",
+  "panel_desc": "elite European winter wheat hybrids (87 parental lines)",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "Association mapping on 1,055 hybrids (72 female x 15 male parents) fingerprinted with 9k SNP; the 4 listed markers are MTAs from cross-validation scans (marker names only, I found no named loci)"
+ },
+ {
+  "source": "P94_s0012200211120",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 130,
+  "panel_unit": "RILs",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "WL711 x HD29 RIL, 130 lines",
+  "where": "Abstract / Results p289-290",
+  "comment": "Linkage mapping in RIL; HD29 is resistant parent",
+  "records": [
+   {
+    "id": "SH-1593",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "minor 7B effect (R2<0.06); resistance allele parent not stated"
+   },
+   {
+    "id": "SH-1594",
+    "type": "biparental",
+    "donor": "HD29",
+    "donor_where": "Results: RILs with HD29 allele at Xgwm538 (4BL main QTL) had lower KB",
+    "comment": "Xgwm6 is on 4B; allele effect at Xgwm6 itself not stated, inferred via the 4BL QTL region"
+   },
+   {
+    "id": "SH-1595",
+    "type": "biparental",
+    "donor": "",
+    "donor_where": "",
+    "comment": "minor 2A effect; resistance allele parent not stated"
+   }
+  ]
+ },
+ {
+  "source": "S4_P004",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 566,
+  "panel_unit": "landraces",
+  "panel_desc": "NSGC spring wheat landraces",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "Association mapping with 832 DArT markers"
+ },
+ {
+  "source": "Jiang2015Hered",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 372,
+  "panel_unit": "varieties",
+  "panel_desc": "European winter wheat varieties",
+  "best_lines": "",
+  "population": "",
+  "where": "Abstract / Methods",
+  "records": [],
+  "comment": "358 recent European winter wheat varieties plus 14 (added lines); Rht-D1 and Ppd-D1 are functional-marker associations with FHB"
+ },
+ {
+  "source": "PX_0c1e1850b5",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": 148,
+  "panel_unit": "RILs",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Avocet x Sujata F5 RIL, 148 lines",
+  "where": "Abstract",
+  "comment": "Resistance loci from Sujata (Avocet susceptible parent)",
+  "records": [
+   {
+    "id": "SH-1185",
+    "type": "biparental",
+    "donor": "Sujata",
+    "donor_where": "Abstract: Sujata is the resistant cultivar; YrSuj is the stripe rust seedling gene from Sujata, co-located with QLr.cim-7BL",
+    "comment": "Record labelled leaf rust; YrSuj is the stripe rust gene co-located with QLr.cim-7BL"
+   }
+  ]
+ },
+ {
+  "source": "Y26_jjia202602024",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 299,
+  "panel_unit": "cultivars/lines",
+  "panel_desc": "wheat cultivars and lines (FCR GWAS panel)",
+  "best_lines": "Fumai 2008, Hua 1223, Yumai 49-198, Xiaoyan 22",
+  "population": "",
+  "where": "Abstract / Results",
+  "records": [],
+  "comment": "Qfcr.caas.7A-2 detected by GWAS then confirmed by BSE-Seq on an RIL population; fifth resistant line Xinkemai 169 omitted from best_lines (limit 4)"
+ }
+]
