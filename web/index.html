@@ -603,10 +603,10 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
     <div class="ttabs" style="display:none">
       <button class="ttab on" type="button" data-t="pmq">Meta-QTL</button>
       <button class="ttab" type="button" data-t="pmg">Meta-GWAS</button>
-      <button class="ttab" type="button" data-t="pmi">High-confidence loci</button>
+      <button class="ttab" type="button" data-t="pmi">Mega locus viewer</button>
       <button class="ttab" type="button" data-t="genes">Genes</button>
             <button class="ttab" type="button" data-t="enrich">Enrichment</button>
-            <button class="ttab" type="button" data-t="sgene">Locus list</button>
+            <button class="ttab" type="button" data-t="sgene">Major genes explorer</button>
             <button class="ttab" type="button" data-t="markers">Marker lookup</button>
       <button class="ttab" type="button" data-t="pcr">PCR primer design</button>
       <button class="ttab" type="button" data-t="kasp">KASP primer design</button>
@@ -698,12 +698,16 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
       <details><summary class="small"><b>Custom background (optional)</b>: by default all annotated high-confidence genes are the background; give your own (e.g. all genes expressed in your experiment) for a fairer test.</summary>
       <textarea id="tkgBg" rows="4" class="mono" style="width:100%;margin-top:6px" placeholder="Background gene IDs, any of the types above"></textarea>
       <label class="btn" style="cursor:pointer">Upload background<input type="file" id="tkgBgFile" accept=".txt,.csv,.tsv,.tab,.list,text/plain" style="display:none"></label></details></div><div id="tkgOut"></div></div>
+    <div class="tpane" id="tp-mgeviz" style="display:none"><h3 style="font-size:15px;margin:14px 0 4px">Major genes explorer</h3><p class="small muted">Named resistance and susceptibility genes in the atlas (designated, cloned and susceptibility genes): how they are spread over the 21 chromosomes, and the species they come from. Below: susceptibility genes, wild / alien-origin loci, bread wheat-origin genes and the major R genes catalogue.</p>
+      <div class="row tform"><label>Disease<br><select id="mgDis"><option value="">All diseases</option></select></label></div><div id="mgViz"></div></div>
     <div class="tpane" id="tp-sgene" style="display:none"><h3 style="font-size:15px;margin:14px 0 4px">Susceptibility and effector-sensitivity genes</h3><p class="small muted">Susceptibility and effector-sensitivity genes (Tsn1, the Snn and Tsc series, Sb genes): the loci whose loss gives resistance, with their sub-genome copies and the published evidence behind each one.</p>
       <div class="row tform"><button class="btn primary" id="sgGo" type="button">List susceptibility genes</button></div><div id="sgOut"></div></div>
     <div class="tpane" id="tp-homolog" style="display:none"><h3 style="font-size:15px;margin:14px 0 4px">Homoeolog lookup</h3><p class="small muted">Any gene ID: find its copies in the other two sub-genomes.</p>
       <div class="row tform"><label style="flex:1">Gene ID<br><input id="shQ" type="text" placeholder="TraesCS1B02G004100" style="width:100%"></label><button class="btn primary" id="shGo" type="button">Find copies</button><button class="btn" id="shEx" type="button">Load an example</button></div><div id="shOut"></div></div>
     <div class="tpane" id="tp-wild" style="display:none"><h3 style="font-size:15px;margin:14px 0 4px">Wild / alien-origin loci</h3><p class="small muted">Resistance loci that come from wild relatives or species other than bread wheat (Aegilops species, wild emmer, T. timopheevii, Thinopyrum, Elymus, Leymus, rye and triticale, synthetic hexaploid donors, and loci on alien chromosomes), with the donor species of each.</p>
       <div class="row tform"><button class="btn primary" id="wildGo" type="button">List wild / alien-origin loci</button></div><div id="wildOut"></div></div>
+    <div class="tpane" id="tp-bwgenes" style="display:none"><h3 style="font-size:15px;margin:14px 0 4px">Bread wheat-origin genes</h3><p class="small muted">Named resistance and susceptibility genes (designated, cloned and susceptibility genes) that come from bread wheat (<i>Triticum aestivum</i>) itself, not from a wild relative or alien species.</p>
+      <div class="row tform"><button class="btn primary" id="bwGo" type="button">List bread wheat-origin genes</button></div><div id="bwOut"></div></div>
     <div class="tpane" id="tp-rgenes" style="display:none"><h3 style="font-size:15px;margin:14px 0 4px">Major resistance (R) genes catalogue</h3><p class="small muted">Catalogued major resistance genes of wheat with chromosome arm, physical position on IWGSC RefSeq v2.1 (given only where confirmed by a cloned gene model or curated marker mapping; genetic-map-only genes and whole-arm alien translocations are marked as such), molecular class, diagnostic and linked markers, donor and key references. Compiled by the atlas owner (catalogue v2.2).</p>
       <div class="row tform"><label>Disease<br><select id="rgDis"><option value="">All diseases</option></select></label><label style="flex:1">Search gene, marker, donor or reference<br><input id="rgQ" type="search" placeholder="e.g. Lr34, Sr2, KASP, Ae. tauschii"></label><label>Class<br><select id="rgCls"><option value="">All</option><option value="clon">Cloned</option><option value="map">Mapped / fine-mapped</option></select></label><button class="btn" id="rgCsv" type="button">Save (CSV)</button></div><div id="rgOut"></div></div>
     <div class="tpane" id="tp-mirfind" style="display:none"><h3 style="font-size:15px;margin:14px 0 4px">miRNA finder</h3><p class="small muted">Which miRNAs are predicted to regulate your genes. Give gene IDs (IWGSC v1.1 TraesCS…02G… or v2.1 TraesCS…03G…) or a region. Predictions: miRBase wheat miRNAs plus canonical sequences of conserved families missing from miRBase (marked *), scored after psRNATarget (expectation ≤ 3; lower = stronger).</p>
@@ -1264,10 +1268,10 @@ function markers(){if(MK)return MK;MK=new Map();try{const D=JSON.parse(document.
 /* --- UI --- */
 function tSel(id){const s=$("#"+id);if(s&&!s.options.length)CHRS.forEach(c=>s.insertAdjacentHTML("beforeend",`<option${c==="5B"?" selected":""}>${c}</option>`));}
 /* one button can show several panes; nothing is removed, related tools sit together */
-const TGROUP={genes:["genes","gsearch","homolog"],enrich:["enrich","gokegg"],sgene:["sgene","wild","rgenes"]};
+const TGROUP={genes:["genes","gsearch","homolog"],enrich:["enrich","gokegg"],sgene:["mgeviz","sgene","wild","bwgenes","rgenes"]};
 /* ---- Tool groups: Genetic tools and Genomic tools ---- */
 const TG={grp:"genetic",pane:null,
-  G:{genetic:{title:"Genetic tools",items:[["Meta-QTL","pane","pmq"],["Meta-GWAS","pane","pmg"],["High-confidence loci","pane","pmi"],["Region search","view","region"],["Candidate gene mapping","view","finemap"],["Locus list","pane","sgene"],["Marker lookup","pane","markers"],["Annotate your GWAS/QTL hits","pane","anno"]]},
+  G:{genetic:{title:"Genetic tools",items:[["Major genes explorer","pane","sgene"],["Meta-QTL","pane","pmq"],["Meta-GWAS","pane","pmg"],["Mega locus viewer","pane","pmi"],["Region search","view","region"],["Candidate gene mapping","view","finemap"],["Marker lookup","pane","markers"],["Annotate your GWAS/QTL hits","pane","anno"]]},
      genomic:{title:"Genomic tools",items:[["Genome browser and BLAST","view","sequence"],["Sequence toolkit","pane","seqkit"],["Genes","pane","genes"],["Standard primer design","pane","pcr"],["KASP primer design","pane","kasp"],["CAPS enzyme finder","pane","caps"],["Coordinate converter","pane","conv"],["Enrichment","pane","enrich"],["Network and response map","pane","netmap"],["In-silico expression (DEGs)","pane","expr"],["miRNA finder","pane","mirfind"],["miRNA targets","pane","mirtgt"]]}}};
 function tgGroupOf(pane){for(const g in TG.G)if(TG.G[g].items.some(it=>it[1]==="pane"&&it[2]===pane))return g;return "genomic";}
 function tgEnsurePane(){const items=TG.G[TG.grp].items.filter(it=>it[1]==="pane").map(it=>it[2]);if(!TG.pane||!items.includes(TG.pane))tTab(items[0]);else tTab(TG.pane);}
@@ -3666,6 +3670,38 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
     $("#mtGo").onclick=known;$("#mtScan").onclick=scan;$("#mtEx").onclick=()=>{$("#mtSeq").value=">tae-miR156 (canonical)\nUGACAGAAGAGAGUGAGCAC";$("#mtChr").value="7A";scan();};
     $("#mtName").addEventListener("keydown",e=>{if(e.key==="Enter")known();});
     const p=$("#tp-mirtgt");new MutationObserver(()=>{if(p.style.display!=="none"&&!p.dataset.l){p.dataset.l="1";fillList();}}).observe(p,{attributes:true,attributeFilter:["style"]});}
+  document.readyState==="loading"?document.addEventListener("DOMContentLoaded",init):init();
+})();
+</script>
+<script>
+/* Major genes explorer: chromosome histogram, species pie, bread wheat-origin genes */
+(function(){const GC=new Set(["DG","CG","SG"]);
+  const genes=dis=>Object.values(st.reports).filter(r=>GC.has(r.cls)&&(!dis||r.disease===dis));
+  const spOf=r=>isWild(r)?(wildSpecies(r)||"Wild / alien (species not given)").split("; ")[0]:"Triticum aestivum (bread wheat)";
+  function viz(){const box=$("#mgViz");if(!box||typeof st==="undefined"||!st.reports)return;const dis=$("#mgDis").value;const L=genes(dis);
+    // de-duplicate genes by name+chromosome so one gene reported by many papers counts once
+    const seen=new Map();L.forEach(r=>{const k=(r.name||"").replace(/\s+/g,"")+"|"+r.chr;if(!seen.has(k))seen.set(k,r);});const U=[...seen.values()];
+    const chr=CHRS.filter(c=>/^[1-7][ABD]$/.test(c));const bw={},wd={};chr.forEach(c=>{bw[c]=0;wd[c]=0;});U.forEach(r=>{if(!(r.chr in bw))return;(isWild(r)?wd:bw)[r.chr]++;});
+    const mx=Math.max(1,...chr.map(c=>bw[c]+wd[c]));const W=640,H=260,l=40,b=34,t=16,bw_=(W-l-10)/chr.length;
+    let h=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="Genes per chromosome" id="mgHist"><text x="${l}" y="12" font-size="11" font-weight="600">Named genes per chromosome (${U.length} genes)</text>`;
+    const y=v=>H-b-(H-b-t)*v/mx;for(let k=0;k<=4;k++){const v=Math.round(mx*k/4);h+=`<line x1="${l}" x2="${W-10}" y1="${y(v)}" y2="${y(v)}" stroke="#ddd"/><text x="${l-4}" y="${y(v)+3}" font-size="9" text-anchor="end">${v}</text>`;}
+    chr.forEach((c,i)=>{const x=l+i*bw_+2,w=bw_-4;const y1=y(bw[c]),y2=y(bw[c]+wd[c]);h+=`<rect x="${x}" y="${y1}" width="${w}" height="${H-b-y1}" fill="#3b7d4f"><title>${c}: ${bw[c]} bread wheat</title></rect><rect x="${x}" y="${y2}" width="${w}" height="${y1-y2}" fill="#d9a441"><title>${c}: ${wd[c]} wild / alien</title></rect><text x="${x+w/2}" y="${H-b+12}" font-size="9" text-anchor="middle">${c}</text>`;});
+    h+=`<rect x="${l}" y="${H-12}" width="10" height="8" fill="#3b7d4f"/><text x="${l+14}" y="${H-5}" font-size="9">Bread wheat origin</text><rect x="${l+120}" y="${H-12}" width="10" height="8" fill="#d9a441"/><text x="${l+134}" y="${H-5}" font-size="9">Wild / alien origin</text></svg>`;
+    const sp={};U.forEach(r=>{const k=spOf(r);sp[k]=(sp[k]||0)+1;});const E=Object.entries(sp).sort((a,b)=>b[1]-a[1]);const top=E.slice(0,9),rest=E.slice(9).reduce((a,x)=>a+x[1],0);if(rest)top.push(["Other species",rest]);
+    const PAL=["#3b7d4f","#d9a441","#4e79a7","#e15759","#76b7b2","#b07aa1","#f28e2b","#9c755f","#59a14f","#bab0ac"];const tot=top.reduce((a,x)=>a+x[1],0)||1;
+    let p=`<svg viewBox="0 0 640 260" width="100%" style="max-width:640px" role="img" aria-label="Genes by species of origin" id="mgPie"><text x="10" y="12" font-size="11" font-weight="600">Named genes by species of origin</text>`;let a0=-Math.PI/2;const cx=130,cy=140,R=95;
+    top.forEach(([k,v],i)=>{const a1=a0+2*Math.PI*v/tot;const large=a1-a0>Math.PI?1:0;const x0=cx+R*Math.cos(a0),y0=cy+R*Math.sin(a0),x1=cx+R*Math.cos(a1),y1=cy+R*Math.sin(a1);
+      p+=top.length===1?`<circle cx="${cx}" cy="${cy}" r="${R}" fill="${PAL[i]}"/>`:`<path d="M${cx},${cy} L${x0.toFixed(1)},${y0.toFixed(1)} A${R},${R} 0 ${large} 1 ${x1.toFixed(1)},${y1.toFixed(1)} Z" fill="${PAL[i%PAL.length]}" stroke="#fff"><title>${esc(k)}: ${v}</title></path>`;a0=a1;
+      p+=`<rect x="260" y="${30+i*21}" width="12" height="12" fill="${PAL[i%PAL.length]}"/><text x="278" y="${40+i*21}" font-size="11"><tspan font-style="italic">${esc(k)}</tspan> ${v} (${(100*v/tot).toFixed(0)}%)</text>`;});
+    p+=`</svg>`;box.innerHTML=h+p+`<p class="small muted">Each named gene is counted once per chromosome even when several papers report it. Origin is read from the gene name and the record's source note; genes without a stated alien donor are counted as bread wheat origin.</p>`;}
+  function bw(){const out=$("#bwOut");const L=genes("").filter(r=>!isWild(r)).sort((a,b)=>CHRS.indexOf(a.chr)-CHRS.indexOf(b.chr)||(a.name||"").localeCompare(b.name||""));
+    const posOf=r=>{const x=co(r,MAIN)||{};return x.start!=null&&x.start!==""?`${fmt(x.start)}–${fmt(x.end)}`:(x.peak!=null&&x.peak!==""?fmt(x.peak):"–");};
+    const nm=new Set(L.map(r=>(r.name||"").replace(/\s+/g,"")));
+    out.innerHTML=`<p class="small"><b>${nm.size}</b> named genes of bread wheat origin (${L.length} records). <button class="btn" id="bwCsv" type="button">Save (CSV)</button></p><div class="tscroll"><table class="tbl" id="bwTbl"><thead><tr><th>Gene</th><th>Class</th><th>Disease</th><th>Chr</th><th>Position (v2.1, Mb)</th><th>Resistance source</th><th>Source</th></tr></thead><tbody>${L.map(r=>`<tr data-id="${esc(r.id)}" style="cursor:pointer"><td><b>${esc(r.name)}</b></td><td>${esc(r.cls)}</td><td class="small"><span class="dchip"><span class="sw" style="background:${DCOL[r.disease]||"#888"}"></span>${esc(r.disease)}</span></td><td>${esc(r.chr)}</td><td class="num">${posOf(r)}</td><td class="small">${esc(donorOf(r))}</td><td class="small">${esc(srcShort(r.source))}</td></tr>`).join("")}</tbody></table></div>`;
+    $("#bwTbl tbody").onclick=e=>{const tr=e.target.closest("tr[data-id]");if(tr)renderDrawer(tr.dataset.id);};
+    $("#bwCsv").onclick=()=>saveText("WheatTraitMap_bread_wheat_origin_genes.csv",toCSV([["id","gene","class","disease","chr","position_v2.1_Mb","resistance_source","source","citation"]].concat(L.map(r=>[r.id,r.name,r.cls,r.disease,r.chr,posOf(r),donorOf(r),srcShort(r.source),st.sources[r.source]?.citation||""]))));}
+  function init(){const d=$("#mgDis");if(!d)return;$("#bwGo").onclick=bw;d.onchange=viz;
+    const p=$("#tp-mgeviz");new MutationObserver(()=>{if(p.style.display!=="none"){if(!d.dataset.f){d.dataset.f=1;[...new Set(Object.values(st.reports).filter(r=>GC.has(r.cls)).map(r=>r.disease))].sort().forEach(x=>d.insertAdjacentHTML("beforeend",`<option>${esc(x)}</option>`));}viz();}}).observe(p,{attributes:true,attributeFilter:["style"]});}
   document.readyState==="loading"?document.addEventListener("DOMContentLoaded",init):init();
 })();
 </script>
