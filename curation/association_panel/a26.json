@@ -1,0 +1,932 @@
+[
+ {
+  "source": "Kokhmetova2021",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 191,
+  "panel_unit": "lines",
+  "panel_desc": "Kazakhstan, Russia and CIMMYT hexaploid wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "PubMed abstract (PMID 33505423); full text not retrieved",
+  "records": [],
+  "comment": "GWAS with DArTseq SNPs, seedling and adult plant tan spot (Race 1 and Race 5). Abstract names known genes tsn1 and tsc2; records R063/R064 (Tsc1, Tsc2, class SG) are known-gene hits and not verified individually. Abstract says 34 MTA; best 25 lines not named in abstract."
+ },
+ {
+  "source": "Genes2022WB",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 350,
+  "panel_unit": "genotypes",
+  "panel_desc": "Indian wheat genotypes",
+  "best_lines": "HI 8819",
+  "population": "",
+  "where": "PubMed abstract (PMID 35456402)",
+  "records": [],
+  "comment": "350 genotypes = 298 bread wheat + 52 durum, 7554 DArTseq SNPs, 12 field experiments (Bangladesh, Bolivia). 2NS translocation was the only major source of resistance. HI 8819 is the only durum with 2NS and the most resistant (abstract). Three non-2NS SNPs listed in records are consistent with abstract (2B_180938790, 5A_618682953, 7A_752501634 approx positions)."
+ },
+ {
+  "source": "A_FHB_040",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 265,
+  "panel_unit": "lines",
+  "panel_desc": "Canadian and European durum wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC10601657 Methods 2.1 and Abstract",
+  "records": [],
+  "comment": "Single and multi-locus GWAS, 13,504 SNPs, 31 QTL. Fhb1 (R0918) is not mapped by this paper: it is only mentioned as a Sumai 3 gene (and present in one introgression parent), so R0918 should be checked/removed for this source. QTN records V1108-V1134 are from the multi-locus GWAS."
+ },
+ {
+  "source": "A_crown_rot_006",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 435,
+  "panel_unit": "introgression lines",
+  "panel_desc": "Yanzhan1-derived wheat introgression lines",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC8131038 main text paragraph 2 (short letter, abstract absent)",
+  "records": [],
+  "comment": "GWAS with Wheat 660K SNP array, 4 environments, 65 significant SNPs mostly on 4B; TaDIR-B1 (TraesCS4B02G385500) is the candidate gene. Also a DH population (Bainong64/Jingshuang16, 181 lines) QTL analysis was mentioned as support, but the listed marker AX-110467582 comes from the GWAS panel."
+ },
+ {
+  "source": "A_crown_rot_007",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 286,
+  "panel_unit": "accessions",
+  "panel_desc": "Aegilops tauschii accessions",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC9562832 Abstract and Methods",
+  "records": [],
+  "comment": "6,739 SNPs; 2 SNPs on 2D and 4 on 7D. Five moderately resistant accessions (DI<20) from Afghanistan, China, Iran, Uzbekistan, Turkey are not named in the abstract."
+ },
+ {
+  "source": "Emebiri2021FPS",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 177,
+  "panel_unit": "genotypes",
+  "panel_desc": "Australian bread wheat varieties",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC8358121 Methods (177 hexaploid genotypes, 8012 DArTseq loci) and Abstract",
+  "records": [],
+  "comment": "GWAS found six DArTseq markers. Germplasm total was 242 (177 bread wheat varieties plus durum, triticale, 46 CIMMYT KB-resistant lines) but the GWAS marker set was scored on 177 hexaploid genotypes. Ideal parent genotype ZVS13_385 carried all favourable alleles (abstract), not a panel best-line list."
+ },
+ {
+  "source": "Enteshari2026BMC",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 175,
+  "panel_unit": "genotypes",
+  "panel_desc": "Globally diverse wheat genotypes",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC13647690 Introduction and Methods",
+  "records": [],
+  "comment": "175 genotypes = 58 improved Iranian cultivars, 22 international cultivars, 95 accessions of various origins. Resistant checks Mace and Snowmass were used (not stated as panel best lines)."
+ },
+ {
+  "source": "Pfrieme2022FPS",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 250,
+  "panel_unit": "accessions",
+  "panel_desc": "Hexaploid wheat accessions (gauze house screening panel subset)",
+  "best_lines": "Fisht",
+  "population": "",
+  "where": "PMC9047360 Abstract and Methods",
+  "records": [],
+  "comment": "Screening panel was 500 accessions (363 wild/domesticated species, 29 synthetics, 108 winter wheat varieties); GWAS used the 250 hexaploid accessions genotyped with 15k iSelect chip. Loci were then tested in four biparental populations (FixFa, FixS, FixRe, RexFi) for validation, but the 35 records are GWAS MTAs. Fisht is the only cultivar resistant to WDV in the panel (abstract: 'one cultivar was identified')."
+ },
+ {
+  "source": "Tong2024TAG",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC11233289 Abstract/review text",
+  "records": [
+   {
+    "id": "V2567",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2568",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2569",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2570",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2571",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2572",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2573",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2574",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2575",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2576",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2577",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2578",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2579",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2580",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2581",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2582",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2583",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2584",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2585",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2586",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2587",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2588",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2589",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2590",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2591",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2592",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2593",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2594",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2595",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2596",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2597",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2598",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2599",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2600",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2601",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2602",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2603",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2604",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2605",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   },
+   {
+    "id": "V2606",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": "atlas compilation"
+   }
+  ],
+  "comment": "Review/atlas compiling 920 QTL and genes from 170 published studies on three rusts (IWGSC RefSeq v2.1); not an original mapping study. Only 40 of 306 records were supplied in the batch (records_truncated). Records should be traced to the original studies, not this paper."
+ },
+ {
+  "source": "OA_Qiao2024integr",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 335,
+  "panel_unit": "accessions",
+  "panel_desc": "Yunnan wheat landraces and cultivars",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC11040869 Abstract",
+  "records": [],
+  "comment": "311 landraces plus 24 cultivars from Yunnan, southwestern China; GWAS plus transcriptome to find receptor kinase genes. Records are physical-position MTAs."
+ },
+ {
+  "source": "OA_Miedaner2024mappin",
+  "paper_matches": true,
+  "type": "biparental",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "Seven segregating winter wheat populations (Pop1 Axioma x Memory; Pop2 Mocca x Stamm 1; Pop3 Mocca x LG Character; Pop4 Mocca x Stamm 2; Pop5 Gedser x Memory; Pop6 Spontan x Bonanza; Pop7 Edward x KWS Montana), 600 progenies phenotyped, 563 genotyped, 25k SNP array",
+  "where": "PMC11377555 Tables 3 and 4, footnote on effect sign, Table 5",
+  "records": [
+   {
+    "id": "OA0098",
+    "type": "biparental",
+    "donor": "Memory",
+    "donor_where": "Table 3 Sr31 marker; negative effect = allele from parent 2 (Memory is parent 2 in Pop1 and Pop5; Table 5 shows iag95 Sr31 present in Memory)",
+    "comment": "Sr31 stem rust, Pop1 and Pop5"
+   },
+   {
+    "id": "OA0099",
+    "type": "biparental",
+    "donor": "Memory (Pop1, Pop5); Stamm 1 (Pop2); Stamm 2 (Pop4)",
+    "donor_where": "Table 3 Sr24 marker, negative effect = parent 2 allele; Table 5 Sr24 present in Memory, Stamm1, Stamm2",
+    "comment": "Sr24 stem rust, four populations"
+   },
+   {
+    "id": "OA0100",
+    "type": "biparental",
+    "donor": "Stamm 1 (Pop2); LG Character (Pop3); Memory (Pop5); KWS Montana (Pop7)",
+    "donor_where": "Tables 3 and 4, Sr38/Yr17 marker, negative effect = parent 2 allele",
+    "comment": "Sr38/Yr17 on 2A, detected for both stem and yellow rust"
+   },
+   {
+    "id": "OA0101",
+    "type": "biparental",
+    "donor": "Mocca",
+    "donor_where": "Table 3 Pop2, effect +0.5 = allele from parent 1 (Mocca)",
+    "comment": "stem rust minor QTL 6D"
+   },
+   {
+    "id": "OA0102",
+    "type": "biparental",
+    "donor": "Axioma",
+    "donor_where": "Table 4 Pop1, effect +1.1 = parent 1",
+    "comment": "yellow rust 3A"
+   },
+   {
+    "id": "OA0103",
+    "type": "biparental",
+    "donor": "Axioma",
+    "donor_where": "Table 4 Pop1, effect +0.5 = parent 1",
+    "comment": "yellow rust 3B"
+   },
+   {
+    "id": "OA0104",
+    "type": "biparental",
+    "donor": "Stamm 1",
+    "donor_where": "Table 4 Pop2, effect -1.2 = parent 2",
+    "comment": "yellow rust 2B"
+   },
+   {
+    "id": "OA0105",
+    "type": "biparental",
+    "donor": "Mocca",
+    "donor_where": "Table 4 Pop4, effect +0.7 = parent 1",
+    "comment": "yellow rust 5A"
+   },
+   {
+    "id": "OA0106",
+    "type": "biparental",
+    "donor": "Bonanza",
+    "donor_where": "Table 4 Pop6, effect -1.0 = parent 2",
+    "comment": "yellow rust 3B"
+   },
+   {
+    "id": "OA0107",
+    "type": "biparental",
+    "donor": "KWS Montana",
+    "donor_where": "Table 4 Pop7, effect -1.5 = parent 2",
+    "comment": "yellow rust 4B"
+   }
+  ],
+  "comment": "Atlas label 'Association panel' is wrong: these are linkage (marker regression) QTL in seven biparental populations. Donor read from the table footnote (negative effect = allele from parent 2, positive = parent 1), checked against Sr31/Sr24 PCR tests in Table 5. Parents were pre-selected from earlier GWAS on German diversity panels, which is not this analysis."
+ },
+ {
+  "source": "OA_Yihunie2025geneti",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 186,
+  "panel_unit": "genotypes",
+  "panel_desc": "ICARDA elite spring bread wheat lines",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC12781280 Abstract and Results",
+  "records": [],
+  "comment": "186 elite bread wheat lines from ICARDA, 17,920 SNPs, five Ethiopian environments; 8 highly resistant genotypes (CI 3-10%) not named in text read."
+ },
+ {
+  "source": "A_FHB_031",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 354,
+  "panel_unit": "genotypes",
+  "panel_desc": "soft red winter wheat (SRWW) genotypes",
+  "best_lines": "",
+  "population": "",
+  "where": "Publisher abstract page (LSU repository); full text not read",
+  "records": [],
+  "comment": "GWAS plus genomic selection, 42 significant SNPs on 17 chromosomes, FHB nurseries in Arkansas and Louisiana 2014-2017."
+ },
+ {
+  "source": "A_Tan_spot_027",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 535,
+  "panel_unit": "accessions",
+  "panel_desc": "spring wheat accessions",
+  "best_lines": "",
+  "population": "",
+  "where": "EuropePMC abstract of Crop Science 2013 paper",
+  "records": [],
+  "comment": "Association mapping with 832 DArT markers, isolate AR CrossB10 (ToxA-lacking, Arkansas); 11 QTL on 1A, 1D, 2B, 2D, 6A, 7A. Full text not read."
+ },
+ {
+  "source": "V_SzaboHever2023",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 510,
+  "panel_unit": "lines",
+  "panel_desc": "Global Durum Wheat Panel (GDP)",
+  "best_lines": "",
+  "population": "",
+  "where": "PubMed abstract (PMID 37199466)",
+  "records": [],
+  "comment": "Tsr7, Tsc1, Tsc2, 2AS and 5B loci; records V1105-V1107 are SNP MTAs, individual assignment not checked."
+ },
+ {
+  "source": "CGS_10039",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [],
+  "comment": "Could not find the cited paper: 10th Int. Wheat Genetics Symposium proceedings (2003) is not in PubMed or indexed; the citation text is also garbled (merged with an unrelated reference list). Records are designated genes (YrBat, Yr33; class DG), and the title describes bulk segregant analysis (other), not an association panel."
+ },
+ {
+  "source": "OA_Marone2013geneti",
+  "paper_matches": true,
+  "type": "other",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC3765315 Abstract",
+  "records": [
+   {
+    "id": "OA0398",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": ""
+   },
+   {
+    "id": "OA0399",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": ""
+   },
+   {
+    "id": "OA0400",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": ""
+   },
+   {
+    "id": "OA0401",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": ""
+   },
+   {
+    "id": "OA0402",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": ""
+   },
+   {
+    "id": "OA0403",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": ""
+   },
+   {
+    "id": "OA0404",
+    "type": "",
+    "donor": "",
+    "donor_where": "",
+    "comment": ""
+   }
+  ],
+  "comment": "Not an association study: five QTL in a durum RIL population Creso x Pedroso plus a QTL meta-analysis (24 MQTL from 62 mapping populations, 80+ QTL and 51 genes). The 7 records are marker intervals, probably MQTL or Creso x Pedroso QTL; which is not verified, donor not stated."
+ },
+ {
+  "source": "OA_Zegeye2014genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 181,
+  "panel_unit": "SHWs",
+  "panel_desc": "synthetic hexaploid wheats (SHW)",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC4143293 / PubMed abstract",
+  "records": [],
+  "comment": "9K iSelect SNP GWAS, seedling and adult plant stripe rust, Ethiopia 2011. 40 of 44 records were supplied."
+ },
+ {
+  "source": "OA_Emebiri2019unrave",
+  "paper_matches": true,
+  "type": "mixed",
+  "panel_n": 144,
+  "panel_unit": "genotypes",
+  "panel_desc": "Australian varieties plus CIMMYT accessions",
+  "best_lines": "",
+  "population": "WH542 x HD29 RIL and WH542 x W485 RIL (Karnal bunt)",
+  "where": "PMC6505162 Methods (Plant materials) and Table 2 'Parent with fav. allele' column",
+  "records": [
+   {
+    "id": "OA0582",
+    "type": "biparental",
+    "donor": "WH542",
+    "donor_where": "Table 2, WH542xHD29, IWA1644 1A; text says allele inherited from susceptible parent WH542",
+    "comment": "12.2% PVE"
+   },
+   {
+    "id": "OA0583",
+    "type": "biparental",
+    "donor": "HD29",
+    "donor_where": "Table 2, WH542xHD29, IWB57185 3B",
+    "comment": "major QTL 27.8% PVE"
+   },
+   {
+    "id": "OA0584",
+    "type": "biparental",
+    "donor": "W485",
+    "donor_where": "Table 2, WH542xW485, IWB59865 1B",
+    "comment": ""
+   },
+   {
+    "id": "OA0585",
+    "type": "biparental",
+    "donor": "WH542",
+    "donor_where": "Table 2, WH542xW485, IWB2650 1D",
+    "comment": ""
+   },
+   {
+    "id": "OA0586",
+    "type": "biparental",
+    "donor": "W485",
+    "donor_where": "Table 2, WH542xW485, IWA4550 5D",
+    "comment": ""
+   },
+   {
+    "id": "OA0587",
+    "type": "biparental",
+    "donor": "W485",
+    "donor_where": "Table 2, WH542xW485, IWA349 6B",
+    "comment": ""
+   },
+   {
+    "id": "OA0588",
+    "type": "biparental",
+    "donor": "WH542",
+    "donor_where": "Table 2, WH542xW485, IWA7816 6D",
+    "comment": ""
+   },
+   {
+    "id": "OA0589",
+    "type": "biparental",
+    "donor": "WH542",
+    "donor_where": "Table 2, WH542xW485, IWB34881 7A",
+    "comment": ""
+   },
+   {
+    "id": "OA0590",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "Table 2 GWA panel, favourable-allele line RAC655"
+   },
+   {
+    "id": "OA0591",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "GWA panel, favourable-allele line RAC655"
+   },
+   {
+    "id": "OA0592",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "GWA panel, favourable-allele line Batavia"
+   },
+   {
+    "id": "OA0593",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "GWA panel, favourable-allele line Batavia"
+   },
+   {
+    "id": "OA0594",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "GWA panel, favourable-allele line RAC655"
+   },
+   {
+    "id": "OA0595",
+    "type": "association",
+    "donor": "",
+    "donor_where": "",
+    "comment": "GWA panel, favourable-allele line RAC655"
+   }
+  ],
+  "comment": "Records OA0582-OA0589 are linkage QTL from two RIL populations (resistant parents HD29 and W485, susceptible WH542; abstract says both parents contribute alleles at the 3B and 1A loci). OA0590-OA0595 are GWAS markers. Panel size 144 = 119 genotypes (mostly Australian varieties) plus 25 CIMMYT accessions, two numbers stated separately in Methods. In Table 2 the GWAS column gives one line name (RAC655, Batavia) next to the effect; it is a line carrying the favourable allele, not stated as a best-line list."
+ },
+ {
+  "source": "OA_Mu2020genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 857,
+  "panel_unit": "cultivars and breeding lines",
+  "panel_desc": "U.S. winter wheat cultivars and breeding lines",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC7350909 Abstract",
+  "records": [],
+  "comment": "GWAS with GMS markers plus 18 known Yr gene/QTL markers; 51 loci. 35 records supplied."
+ },
+ {
+  "source": "OA_Mourad2022genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 198,
+  "panel_unit": "genotypes",
+  "panel_desc": "diverse spring wheat panel from 22 countries",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC9258335 Abstract and Methods",
+  "records": [],
+  "comment": "Seedling leaf rust (Egyptian Pt races), GWAS with GBS-SNP and 9K-SNP. Ten stable genotypes from five countries are not named in text read."
+ },
+ {
+  "source": "OA_Shahinnia2022genome",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 230,
+  "panel_unit": "cultivars and breeding lines",
+  "panel_desc": "Northern and Central European winter wheat",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC9519682 Abstract",
+  "records": [],
+  "comment": "8812 SNPs (25K iSelect), adult plant stripe rust, 12 stable SNPs on six chromosomes; validated in populations of 1065, 1001 and 175 lines (not the association panel)."
+ },
+ {
+  "source": "E7_2018050029",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 371,
+  "panel_unit": "varieties",
+  "panel_desc": "European elite wheat varieties (357 winter, 14 spring)",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC12809923 Abstract and Methods",
+  "records": [],
+  "comment": "Adult-stage STB infection, 35k and 90k SNP arrays, GWAS plus genomic prediction; DOI matches the cited Plant Genome paper."
+ },
+ {
+  "source": "PM_ls2022836723",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 8316,
+  "panel_unit": "genotypes",
+  "panel_desc": "German gene bank winter wheat collection",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC8922026 Abstract and Methods",
+  "records": [],
+  "comment": "8316 genotypes phenotyped (Methods also give 8487 tested); GBS data after filtering covered 8070 genotypes (PGR plus a separate Elite panel of 171 varieties). GWAS was done on the PGR panel only; exact PGR panel n not found. 73 MTA, 51 regions. 40 of 73 records supplied."
+ },
+ {
+  "source": "PM_ls2020570863",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 726,
+  "panel_unit": "lines",
+  "panel_desc": "four multi-parental wheat populations (Chinese landrace and synthetic donors)",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC7859110 Abstract",
+  "records": [],
+  "comment": "Multi-parental populations (717 lines plus nine parents = 726) analysed by whole-genome association, not by biparental linkage mapping; markers significant on 2A, 2B, 2D in each population."
+ },
+ {
+  "source": "Y26_s12864026133252",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 412,
+  "panel_unit": "lines",
+  "panel_desc": "elite hard winter wheat RGON panel",
+  "best_lines": "",
+  "population": "",
+  "where": "PubMed abstract (PMID 43127292)",
+  "records": [],
+  "comment": "MRASeq 15,368 SNPs, BLINK and FarmCPU, 7 MTAs; 32 resistant lines and 17 highly resistant lines are not named in the abstract."
+ },
+ {
+  "source": "Y26_s41598026697266",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [],
+  "comment": "Could not find the cited paper: not in PubMed, EuropePMC DOI search or web search (Scientific Reports 2026, MGIDI powdery mildew)."
+ },
+ {
+  "source": "Y26_pdis0325",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 300,
+  "panel_unit": "lines",
+  "panel_desc": "PGRC hexaploid wheat accessions (pure lines)",
+  "best_lines": "",
+  "population": "",
+  "where": "Europe PMC abstract of Plant Disease 110:2109-2120",
+  "records": [],
+  "comment": "300 pure lines selected from 4,000 PGRC Triticum accessions; 182 QTN, 13 QTL. Eight most resistant lines are not named in abstract. 40 of 76 records supplied."
+ },
+ {
+  "source": "SH_vasisthankacharyabsravat",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [],
+  "comment": "Could not find the cited paper (Plant Pathology 75(6) e70336, 2026): no hit in PubMed, EuropePMC or web search."
+ },
+ {
+  "source": "SH_bhadanadkaurpkaurrravatv",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 225,
+  "panel_unit": "genotypes",
+  "panel_desc": "CIMMYT spring wheat germplasm",
+  "best_lines": "",
+  "population": "",
+  "where": "Publisher abstract page (BHU institutional repository copy, Wiley abstract); authors not listed there",
+  "records": [],
+  "comment": "12,160 SNPs, 22 marker loci on 14 chromosomes (seven known, 15 new), adult plant, three seasons 2018/19 to 2020/21. Record count (22) matches."
+ },
+ {
+  "source": "SH_kaurrvasisthankravatvkmi",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 286,
+  "panel_unit": "genotypes",
+  "panel_desc": "WAMI panel",
+  "best_lines": "",
+  "population": "",
+  "where": "PMC10675159 Results (LD decay and Manhattan plots for 286 lines of the WAMI panel)",
+  "records": [],
+  "comment": "Adult plant powdery mildew BLUP across 2020-21 to 2022-23. 40 of 56 records supplied."
+ },
+ {
+  "source": "SH_sheikhiahmedskumarjtyagi",
+  "paper_matches": false,
+  "type": "",
+  "panel_n": null,
+  "panel_unit": "",
+  "panel_desc": "",
+  "best_lines": "",
+  "population": "",
+  "where": "",
+  "records": [],
+  "comment": "Could not find the cited paper (Physiological and Molecular Plant Pathology 140:102978, 2025): no hit in PubMed or web search."
+ },
+ {
+  "source": "WU2025NG",
+  "paper_matches": true,
+  "type": "association",
+  "panel_n": 2191,
+  "panel_unit": "accessions",
+  "panel_desc": "worldwide wheat accessions (variome data)",
+  "best_lines": "",
+  "population": "",
+  "where": "Europe PMC abstract of Nature Genetics 57:2017-2027",
+  "records": [],
+  "comment": "GWAS landscape of 431 YR loci from 47,000+ response records; also cloned Yr5x, Yr6/Pm5 and YrKB (TaEDR2-B). Records beyond the 40 supplied of 437 not checked."
+ }
+]
