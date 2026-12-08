@@ -4,7 +4,7 @@ WheatBase: A Trait Discovery Atlas for Wheat. A physical genomic atlas and web d
 
 **Website:** https://neerajvasistha-netize.github.io/WheatBase/
 
-Maintained by **Neeraj Kumar Vasistha**, Plant Genomics Lab, Department of Genetics and
+Maintained by **Neeraj Kumar Vasistha**, Plant Informatics, Department of Genetics and
 Plant Breeding, Rajiv Gandhi University, Rono Hills, Itanagar, Arunachal Pradesh 791112, India.
 ORCID [0000-0001-5527-340X](https://orcid.org/0000-0001-5527-340X).
 
