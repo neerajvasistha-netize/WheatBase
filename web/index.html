@@ -4004,5 +4004,20 @@ document.readyState==="loading"?document.addEventListener("DOMContentLoaded",ini
     if(!window.__toolsGo)toolsHook();window.__toolsGo("pcr",m[1],m[2],m[3]);};
   document.readyState==="loading"?document.addEventListener("DOMContentLoaded",()=>setTimeout(go,300)):setTimeout(go,300);})();
 </script>
+<script id="th-sort-js">
+/* Click a column header to sort (Major genes explorer panels and Mega locus viewer); click again to reverse */
+(function(){const SEL="#tp-mgeviz,#tp-sgene,#tp-wild,#tp-bwgenes,#tp-rgenes,#pmiOut";
+  const css=document.createElement("style");css.textContent=`:is(${SEL}) table thead th{cursor:pointer;user-select:none}:is(${SEL}) table thead th:hover{text-decoration:underline}:is(${SEL}) th[data-sd]::after{content:attr(data-sd);margin-left:4px;font-size:10px}`;document.head.appendChild(css);
+  const val=td=>(td?td.textContent:"").replace(/\bView\b/g,"").trim();
+  const numOf=t=>{const m=t.replace(/,/g,"").match(/^[−-]?\d+(\.\d+)?/);return m?parseFloat(m[0].replace("−","-")):null;};
+  document.addEventListener("click",e=>{const th=e.target.closest("th");if(!th||e.target.closest("button,a,input,select"))return;const tb=th.closest("table");if(!tb||!tb.closest(SEL)||!th.closest("thead"))return;
+    const body=tb.tBodies[0];if(!body)return;const idx=[...th.parentNode.children].indexOf(th);
+    body.querySelectorAll("tr.pvDetRow").forEach(r=>r.remove());
+    const asc=th.dataset.sd!=="▲";tb.querySelectorAll("thead th").forEach(h=>delete h.dataset.sd);th.dataset.sd=asc?"▲":"▼";
+    const rows=[...body.rows];const v=rows.map(r=>val(r.cells[idx]));const CH=/^[1-7][ABD]$/,allChr=v.filter(Boolean).every(t=>CH.test(t))&&v.some(Boolean),chrK=t=>(+t[0])*3+"ABD".indexOf(t[1]);const allNum=!allChr&&v.filter(Boolean).every(t=>numOf(t)!=null)&&v.some(Boolean);
+    const ord=rows.map((r,i)=>[r,v[i]]);ord.sort((a,b)=>{if(!a[1]&&b[1])return 1;if(a[1]&&!b[1])return -1;
+      const c=allChr?chrK(a[1])-chrK(b[1]):allNum?numOf(a[1])-numOf(b[1]):a[1].localeCompare(b[1],undefined,{numeric:true,sensitivity:"base"});return asc?c:-c;});
+    ord.forEach(([r])=>body.appendChild(r));});})();
+</script>
 </body>
 </html>
