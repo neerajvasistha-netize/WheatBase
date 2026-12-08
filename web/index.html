@@ -983,7 +983,7 @@ const MAPSKIP=/^(multiple|mixed|several)\b|\bcomplex$/i;
 function mapCounts(list){const A=st.asm,c={};(list||filtered()).forEach(r=>{if(anchored(r,A)&&!MAPSKIP.test(r.disease||""))c[r.disease]=(c[r.disease]||0)+1;});return c;}
 const MAPMIN=2;
 let MAPN=null;function mapNames(){if(!MAPN){const A=st.asm,c={};Object.values(st.reports).forEach(r=>{if(anchored(r,A)&&!MAPSKIP.test(r.disease||""))c[r.disease]=(c[r.disease]||0)+1;});MAPN=DIS.map(d=>d[0]).filter(n=>(c[n]||0)>=MAPMIN).sort((a,b)=>c[b]-c[a]||a.localeCompare(b));}return MAPN;}
-function mapDefault(){const n=mapNames();st.dOn=new Set(n.length?[n[0]]:[]);}
+function mapDefault(){const n=mapNames();st.dOn=new Set(n.includes("Stripe rust")?["Stripe rust"]:n.length?[n[0]]:[]);}
 function renderLegend(){renderMapLegend(filtered());renderTraitMenu();}
 function renderMapLegend(list){if(!st.dOnInit){st.dOnInit=true;mapDefault();}const c=mapCounts(list);
   const on=mapNames().filter(n=>st.dOn.has(n));const N=mapNames().length;
