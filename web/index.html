@@ -438,6 +438,8 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
 .ctb-fix{margin:6px 0 4px}
 .rv-card{margin:10px 0}
 @media (max-width:640px){.ctb-grid{grid-template-columns:1fr}.ctb-btn{margin-left:0}}
+
+@media (min-width:700px){.navbar nav.tabs{flex-shrink:0;overflow:visible}}
 </style>
 </head>
 <body>
@@ -452,9 +454,9 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
   <div class="navbar">
   <nav class="tabs" aria-label="Sections">
     <a href="#browse" data-view="browse">Home</a>
-    <a href="#phenomics" data-view="phenomics">Phenomics tools</a>
     <a href="#genetic" data-view="genetic">Genetic tools</a>
     <a href="#genomic" data-view="genomic">Genomic tools</a>
+    <a href="#phenomics" data-view="phenomics">Phenotypic tools</a>
     <a href="#papers" data-view="papers">Papers to curate</a>
     <a href="#downloads" data-view="downloads">Downloads</a>
     <a href="#about" data-view="about">About &amp; changes</a>
@@ -563,7 +565,7 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
       <button class="btn primary" id="fmGo" type="button">Map candidate genes</button>
     </div>
     <p class="small muted">All genes, QTL, QTNs and MTAs from every study and disease that fall in the region are combined. Precise positions (genes, QTNs, significant SNPs, QTL peaks) count more than wide QTL intervals, and grade A counts more than D. The core interval is where the evidence concentrates; the rest of the region is trimmed. Defence-related genes (NLR, WAK, receptor kinases, PR proteins, ABC transporters) in the core are listed as candidates. Results change automatically as records are added or corrected.</p>
-    <div id="fmOut"><p class="small muted">Choose a region and press “Map candidate genes”, or use “Candidate genes of this region →” in Region search.</p></div>
+    <div id="fmOut"><p class="small muted">Choose a region and press “Map candidate genes”, or use “Candidate genes of this region →” in Genomic interval search.</p></div>
   </div>
 </section>
 <section class="view" id="v-sequence">
@@ -1284,9 +1286,9 @@ function tSel(id){const s=$("#"+id);if(s&&!s.options.length)CHRS.forEach(c=>s.in
 const TGROUP={genes:["genes","gsearch","homolog"],enrich:["enrich","gokegg"],sgene:["mgeviz","sgene","wild","bwgenes","rgenes"]};
 /* ---- Tool groups: Genetic tools and Genomic tools ---- */
 const TG={grp:"genetic",pane:null,
-  G:{genetic:{title:"Genetic tools",items:[["Major genes explorer","pane","sgene"],["Meta-QTL","pane","pmq"],["Meta-GWAS","pane","pmg"],["Mega locus viewer","pane","pmi"],["Region search","view","region"],["Candidate gene mapping","view","finemap"],["Marker lookup","pane","markers"],["Annotate your GWAS/QTL hits","pane","anno"]]},
+  G:{genetic:{title:"Genetic tools",items:[["Meta-QTL","pane","pmq"],["Meta-GWAS","pane","pmg"],["Genomic interval search","view","region"],["Candidate gene mapping","view","finemap"],["Marker lookup","pane","markers"],["Annotate your GWAS/QTL hits","pane","anno"],["Major genes explorer","pane","sgene"],["Mega locus viewer","pane","pmi"]]},
      genomic:{title:"Genomic tools",items:[["Genome browser and BLAST","view","sequence"],["Sequence toolkit","pane","seqkit"],["Genes","pane","genes"],["Standard primer design","pane","pcr"],["KASP primer design","pane","kasp"],["CAPS enzyme finder","pane","caps"],["Coordinate converter","pane","conv"],["Enrichment","pane","enrich"],["Network and response map","pane","netmap"],["In-silico expression (DEGs)","pane","expr"],["miRNA finder","pane","mirfind"],["miRNA targets","pane","mirtgt"],["Promoter finder","pane","promo"]]},
-     phenomics:{title:"Phenomics tools",items:[["Disease identification and severity","pane","phdis"],["Leaf health","pane","phleaf"],["Seed health","pane","phseed"],["Root system architecture","pane","phroot"]]}}};
+     phenomics:{title:"Phenotypic tools",items:[["Disease identification and severity","pane","phdis"],["Leaf health","pane","phleaf"],["Seed health","pane","phseed"],["Root system architecture","pane","phroot"]]}}};
 function tgGroupOf(pane){for(const g in TG.G)if(TG.G[g].items.some(it=>it[1]==="pane"&&it[2]===pane))return g;return "genomic";}
 function tgEnsurePane(){const items=TG.G[TG.grp].items.filter(it=>it[1]==="pane").map(it=>it[2]);if(!TG.pane||!items.includes(TG.pane))tTab(items[0]);else tTab(TG.pane);}
 function tgRender(view){const grp=view==="region"||view==="finemap"?"genetic":view==="sequence"?"genomic":view==="tools"?TG.grp:null;if(!grp)return;
@@ -2549,6 +2551,21 @@ function runPMG(){const o={ld:{A:+$("#pmgLdA").value||3,B:+$("#pmgLdB").value||3
   $("#pmgCsv").onclick=()=>saveText("WheatBase_metaGWAS.csv",toCSV([["region","chr","lead_Mb","SNPs_low_Mb","SNPs_high_Mb","LD_low_Mb","LD_high_Mb","n_studies","n_studies_with_p","n_MTAs","combined_minus_log10_p","method","passes_Bonferroni","diseases_(studies)","known_genes","known_QTL_(study)","n_known_QTL","n_known_QTL_studies","overlapping_meta_QTL","pangenome_assemblies","genes","defence_genes","study_best_MTAs"]].concat(sig.map(s=>[s.id,s.c,s.mid.toFixed(3),s.lo.toFixed(3),s.hi.toFixed(3),s.ldLo.toFixed(3),s.ldHi.toFixed(3),s.k,s.kp,s.n,s.mlp!=null?s.mlp.toFixed(3):"",o.method,s.mlp!=null&&s.mlp>=thr?"yes":"no",ddText(s.dd),s.kg.map(g=>g.name).join("; "),s.kq.map(r=>r.name+" ["+srcShort(r.source)+"]").join("; "),s.kq.length,s.kqS,s.mq.join("; "),s.pc.of?s.pc.n+"/"+s.pc.of:"",s.genes,s.def,s.top.map(a=>a.r.name+" ["+srcShort(a.r.source)+(a.p!=null?", p="+a.p.toExponential(2):"")+"]").join("; ")]))));}
 /* ---- High-confidence loci: meta-QTL confidence intervals that overlap meta-GWAS LD intervals ---- */
 let PMI=null;
+/* Mega locus viewer: histogram of mega loci per chromosome (multi-trait stacked) and pie of loci by main trait */
+function pmiViz(V){if(!V||!V.length)return"";const chr=CHRS.filter(c=>/^[1-7][ABD]$/.test(c));const m={},u={};chr.forEach(c=>{m[c]=0;u[c]=0;});
+  V.forEach(x=>{if(x.c in m)(x.multi?m:u)[x.c]++;});const mx=Math.max(1,...chr.map(c=>m[c]+u[c]));const W=640,H=260,l=40,b=34,t=18,bw=(W-l-10)/chr.length,y=v=>H-b-(H-b-t)*v/mx;
+  let h=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="Mega loci per chromosome"><text x="${l}" y="12" font-size="11" font-weight="600">Mega loci per chromosome (${V.length} loci)</text>`;
+  for(let k=0;k<=4;k++){const v=Math.round(mx*k/4);h+=`<line x1="${l}" x2="${W-10}" y1="${y(v)}" y2="${y(v)}" stroke="#ddd"/><text x="${l-4}" y="${y(v)+3}" font-size="9" text-anchor="end">${v}</text>`;}
+  chr.forEach((c,i)=>{const x=l+i*bw+2,w=bw-4,y1=y(u[c]),y2=y(u[c]+m[c]);h+=`<rect x="${x}" y="${y1}" width="${w}" height="${H-b-y1}" fill="#3b7d4f"><title>${c}: ${u[c]} single-trait</title></rect><rect x="${x}" y="${y2}" width="${w}" height="${y1-y2}" fill="#d9a441"><title>${c}: ${m[c]} multi-trait</title></rect><text x="${x+w/2}" y="${H-b+12}" font-size="9" text-anchor="middle">${c}</text>`;});
+  h+=`<rect x="${l}" y="${H-12}" width="10" height="8" fill="#3b7d4f"/><text x="${l+14}" y="${H-5}" font-size="9">Single-trait</text><rect x="${l+100}" y="${H-12}" width="10" height="8" fill="#d9a441"/><text x="${l+114}" y="${H-5}" font-size="9">Multi-trait</text></svg>`;
+  const tr={};V.forEach(x=>{const n={};x.q.mem.map(p=>p.r).concat(x.g.mem.map(a=>a.r)).forEach(r=>{n[r.disease]=(n[r.disease]||0)+1;});const top=Object.entries(n).sort((a,b)=>b[1]-a[1])[0];const k=top?top[0]:"Unknown";tr[k]=(tr[k]||0)+1;});
+  const E=Object.entries(tr).sort((a,b)=>b[1]-a[1]);const T=E.slice(0,9),rest=E.slice(9).reduce((a,x)=>a+x[1],0);if(rest)T.push(["Other traits",rest]);
+  const PAL=["#3b7d4f","#d9a441","#4e79a7","#e15759","#76b7b2","#b07aa1","#f28e2b","#9c755f","#59a14f","#bab0ac"],tot=T.reduce((a,x)=>a+x[1],0)||1;
+  let p=`<svg viewBox="0 0 640 260" width="100%" style="max-width:640px" role="img" aria-label="Mega loci by main trait"><text x="10" y="12" font-size="11" font-weight="600">Mega loci by main trait (trait with the most supporting records)</text>`;let a0=-Math.PI/2;const cx=130,cy=140,R=95;
+  T.forEach(([k,v],i)=>{const a1=a0+2*Math.PI*v/tot,lg=a1-a0>Math.PI?1:0,x0=cx+R*Math.cos(a0),y0=cy+R*Math.sin(a0),x1=cx+R*Math.cos(a1),y1=cy+R*Math.sin(a1);
+    p+=T.length===1?`<circle cx="${cx}" cy="${cy}" r="${R}" fill="${PAL[0]}"><title>${esc(k)}: ${v}</title></circle>`:`<path d="M${cx},${cy} L${x0.toFixed(1)},${y0.toFixed(1)} A${R},${R} 0 ${lg} 1 ${x1.toFixed(1)},${y1.toFixed(1)} Z" fill="${PAL[i%PAL.length]}" stroke="#fff"><title>${esc(k)}: ${v}</title></path>`;a0=a1;
+    p+=`<rect x="260" y="${30+i*21}" width="12" height="12" fill="${PAL[i%PAL.length]}"/><text x="278" y="${40+i*21}" font-size="11">${esc(k)}: ${v} (${Math.round(100*v/tot)}%)</text>`;});
+  p+=`</svg>`;return `<div class="row" style="gap:12px;align-items:flex-start;margin:6px 0 10px"><div style="flex:1 1 320px;min-width:0">${h}</div><div style="flex:1 1 320px;min-width:0">${p}</div></div>`;}
 function runPMI(){const out=$("#pmiOut");if(!out)return;if(!PMQ||!PMG){out.innerHTML=`<p class="small muted">Waiting for the meta-QTL and meta-GWAS results…</p>`;return;}
   const L=[];for(const q of PMQ.res){for(const g of PMG.sig){if(g.c!==q.c)continue;const lo=Math.max(q.lo,g.ldLo),hi=Math.min(q.hi,g.ldHi);if(hi<lo)continue;
       const recs=q.mem.map(p=>p.r).concat(g.mem.map(a=>a.r));const srcs=new Set([...q.srcs,...g.srcs]);const dis=[...new Set(recs.map(r=>r.disease))],dd=disSum(recs),multi=isMulti(dd);
@@ -2561,7 +2578,7 @@ function runPMI(){const out=$("#pmiOut");if(!out)return;if(!PMQ||!PMG){out.inner
   PMI={L};metaStamp("pmi");const only=$("#pmiMulti")&&$("#pmiMulti").checked;const V=only?L.filter(x=>x.multi):L;
   const nmd=L.filter(x=>x.multi).length,nkg=L.filter(x=>x.kg.length).length;
   out.innerHTML=`<p class="small"><b>${L.length}</b> mega loci where a meta-QTL (${PMQ.res.length} in total) overlaps a meta-GWAS region (${PMG.sig.length} in total); <b>${nmd}</b> are multi-trait (two or more traits, each backed by two or more studies), <b>${nkg}</b> contain a catalogued resistance or susceptibility gene. Ranked by breeding priority. <button class="btn" id="pmiCsv" type="button">Save (CSV)</button></p>
-   <div class="tscroll"><table class="tbl"><thead><tr><th>Locus</th><th>Chr</th><th>Overlap (Mb)</th><th>Meta-QTL</th><th>Meta-GWAS</th><th>Studies</th><th>Diseases</th><th title="Catalogued genes and linkage-mapped QTL for the same diseases inside the overlap">Known genes/QTL</th><th>Genes (defence)</th><th>Pangenome</th><th>Markers to test</th><th>Priority</th><th></th></tr></thead><tbody>${V.map(x=>`<tr${x.multi?' style="background:rgba(217,165,33,.12)"':""}><td><b>${x.id}</b></td><td>${x.c}</td><td class="num">${x.lo.toFixed(2)}–${x.hi.toFixed(2)}</td><td class="small">${x.q.id} (${x.q.mem.length} QTL, ${x.q.studies} studies)</td><td class="small">${x.g.id} (${x.g.k} studies${x.g.mlp!=null?", −log10 p "+x.g.mlp.toFixed(1):""})</td><td class="num">${x.srcs.size}</td><td class="small">${ddChips(x.dd)}</td><td class="small">${kgqHTML(x.kg,x.kq)}</td><td class="num">${x.genes} (${x.def})</td><td class="num">${x.pc.of?x.pc.n+"/"+x.pc.of:"–"}</td><td class="small">${esc(x.mk.slice(0,4).join(", "))||"–"}</td><td class="num">${x.score}</td><td><button class="btn tgo" type="button" data-k="genes" data-c="${x.c}" data-f="${x.lo}" data-t="${x.hi}">Genes</button> <button class="btn rgView" type="button" data-id="${x.id}">View</button></td></tr>`).join("")}</tbody></table></div><div id="pmiDetail"></div>
+   ${pmiViz(V)}<div class="tscroll"><table class="tbl"><thead><tr><th>Locus</th><th>Chr</th><th>Overlap (Mb)</th><th>Meta-QTL</th><th>Meta-GWAS</th><th>Studies</th><th>Diseases</th><th title="Catalogued genes and linkage-mapped QTL for the same diseases inside the overlap">Known genes/QTL</th><th>Genes (defence)</th><th>Pangenome</th><th>Markers to test</th><th>Priority</th><th></th></tr></thead><tbody>${V.map(x=>`<tr${x.multi?' style="background:rgba(217,165,33,.12)"':""}><td><b>${x.id}</b></td><td>${x.c}</td><td class="num">${x.lo.toFixed(2)}–${x.hi.toFixed(2)}</td><td class="small">${x.q.id} (${x.q.mem.length} QTL, ${x.q.studies} studies)</td><td class="small">${x.g.id} (${x.g.k} studies${x.g.mlp!=null?", −log10 p "+x.g.mlp.toFixed(1):""})</td><td class="num">${x.srcs.size}</td><td class="small">${ddChips(x.dd)}</td><td class="small">${kgqHTML(x.kg,x.kq)}</td><td class="num">${x.genes} (${x.def})</td><td class="num">${x.pc.of?x.pc.n+"/"+x.pc.of:"–"}</td><td class="small">${esc(x.mk.slice(0,4).join(", "))||"–"}</td><td class="num">${x.score}</td><td><button class="btn tgo" type="button" data-k="genes" data-c="${x.c}" data-f="${x.lo}" data-t="${x.hi}">Genes</button> <button class="btn rgView" type="button" data-id="${x.id}">View</button></td></tr>`).join("")}</tbody></table></div><div id="pmiDetail"></div>
    <p class="small muted">Priority = number of independent studies, +2 if multi-trait, +1 for a catalogued gene in the overlap, +1 if the meta-GWAS combined p passes its Bonferroni threshold, +1 if the overlap is 2 Mb or less, +1 if the locus projects to at least 80% of the pangenome assemblies. Known genes/QTL: catalogued genes and linkage-mapped QTL (members of the meta-QTL included) for the same diseases inside the overlap. Markers to test: the most frequently reported markers of the member MTAs and QTL. Highlighted: multi-disease.</p>`;
   out.querySelectorAll(".rlink").forEach(a=>a.onclick=e=>{e.preventDefault();renderDrawer(a.dataset.rid);});
   $("#pmiCsv").onclick=()=>saveText("WheatBase_mega_loci.csv",toCSV([["locus","chr","overlap_low_Mb","overlap_high_Mb","union_low_Mb","union_high_Mb","meta_QTL","meta_GWAS","n_independent_studies","diseases_(studies)","multi_disease","known_genes","known_QTL_(study)","n_known_QTL","genes","defence_genes","pangenome_assemblies","markers_to_test","priority_score","studies"]].concat(L.map(x=>[x.id,x.c,x.lo.toFixed(3),x.hi.toFixed(3),x.ulo.toFixed(3),x.uhi.toFixed(3),x.q.id,x.g.id,x.srcs.size,ddText(x.dd),x.multi?"yes":"no",x.kg.map(g=>g.name).join("; "),x.kq.map(r=>r.name+" ["+srcShort(r.source)+"]").join("; "),x.kq.length,x.genes,x.def,x.pc.of?x.pc.n+"/"+x.pc.of:"",x.mk.join("; "),x.score,[...x.srcs].map(srcShort).join("; ")]))));}
@@ -3757,7 +3774,7 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
 })();
 </script>
 <script>
-/* ===== Phenomics tools, promoter finder, AI assistant, guided tour, join button ===== */
+/* ===== Phenotypic tools, promoter finder, AI assistant, guided tour, join button ===== */
 (function(){
 const DISN=()=>DIS.map(d=>d[0]);
 let CL=null;const claudeNs=async n=>{try{return window.claude&&window.claude.use?await window.claude.use(n):null;}catch(e){return null;}};
@@ -3936,7 +3953,7 @@ const TOUR=[
  ["#genetic","[data-gid='pmg']","Meta-GWAS combines published marker-trait associations into regions supported by independent studies."],
  ["#genetic","[data-gid='pmi']","The Mega locus viewer shows where meta-QTL and meta-GWAS agree: the strongest regions for breeding, ranked by priority."],
  ["#genomic","[data-gid='sequence']","Genomic tools: the genome browser and BLAST, gene lists, primer and KASP design, enrichment, expression, miRNA and promoter analysis."],
- ["#phenomics","[data-gid='phdis']","Phenomics tools: identify a disease and its severity from a leaf photo, and measure leaf health, seed health and root system architecture."],
+ ["#phenomics","[data-gid='phdis']","Phenotypic tools: identify a disease and its severity from a leaf photo, and measure leaf health, seed health and root system architecture."],
  ["#browse","#ctbNav","Contribute new records or corrections, or join the WheatBase group. Every submission is checked by the curator. Ask me anything with the Ask button."]];
 const TT={i:0,auto:false,timer:null,tts:null};
 async function startTour(){TT.i=0;TT.auto=true;TT.tts=await claudeNs("tts");tourShow();}
@@ -3965,7 +3982,7 @@ function init(){css();
   $("#prmGo").onclick=promo;$("#prmEx").onclick=()=>{$("#prmQ").value="TraesCS5B02G059000\nTraesCS3B02G137000\nTraesCS7D02G080300";promo();};
   window.addEventListener("hashchange",()=>{["pd","pl","ps","pr"].forEach(stopCam);});
   const fab=document.createElement("button");fab.type="button";fab.className="as-fab";fab.textContent="Ask WheatBase";fab.onclick=asOpen;document.body.appendChild(fab);
-  const sx=document.getElementById("stats");if(sx&&!$("#joinBtn")){const w=document.createElement("div");w.style.cssText="text-align:center;margin:-4px 0 10px";w.innerHTML=`<button type="button" class="btn" id="joinBtn">Join the WheatBase group</button> <button type="button" class="btn" id="tourBtn">Take the guided tour</button>`;sx.after(w);$("#joinBtn").onclick=()=>window.WTM_contribute&&WTM_contribute("join");$("#tourBtn").onclick=startTour;}
+  if(!$("#tourFab")){const tf=document.createElement("button");tf.type="button";tf.id="tourFab";tf.className="as-fab as-fab2";tf.textContent="Take WheatBase tour";tf.onclick=startTour;document.body.insertBefore(tf,fab);const pos=()=>{tf.style.right=(18+fab.offsetWidth+10)+"px";};pos();addEventListener("resize",pos);}
   window.WTM_tour=startTour;}
 document.readyState==="loading"?document.addEventListener("DOMContentLoaded",init):init();
 })();
