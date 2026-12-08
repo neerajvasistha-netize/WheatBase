@@ -2788,15 +2788,18 @@ async function getSeq(c,s21,e21){if(s21>e21)[s21,e21]=[e21,s21];const errs=[];
   try{const P=await seqPack(c,s,e);if(P)return {sq:P.sq,s:P.s,e:P.e,asm:"IWGSC RefSeq v1.0",coord:`chr${c}:${P.s.toLocaleString()}–${P.e.toLocaleString()} (RefSeq v1.0, from the copy stored in the atlas: up to 6 kb at each record's position)`,id:`chr${c}:${P.s}-${P.e} Triticum aestivum Chinese Spring IWGSC RefSeq v1.0 (stored copy)`};errs.push("region not in the stored copy");}
   catch(x){errs.push("stored copy not readable");}
   const er=new Error(errs.join("; "));er.offline=true;throw er;}
-/* Stored Chinese Spring RefSeq v1.0 sequence: 6 kb at the position of every record (seq/index.json + seq/<chr>.txt), used where the genome services cannot be reached (Claude page) */
+/* Stored Chinese Spring RefSeq v1.0 sequence: 6 kb at the position of every record (seq/index.json + seq/<chr>.2bit.txt, 2 bits per base, base64), used where the genome services cannot be reached (Claude page) */
 const SEQPACK={idx:null,chr:{}};
 async function seqPack(c,s,e){
   if(!SEQPACK.idx){const r=await fetch("seq/index.json");if(!r.ok)return null;SEQPACK.idx=await r.json();}
-  const L=SEQPACK.idx[c];if(!L)return null;let lo=0,hi=L.length-1,k=-1;
+  const L=SEQPACK.idx.win[c];if(!L)return null;let lo=0,hi=L.length-1,k=-1;
   while(lo<=hi){const m=(lo+hi)>>1;if(L[m][1]<s)lo=m+1;else if(L[m][0]>s)hi=m-1;else{k=m;break;}}
   if(k<0)return null;
-  if(!SEQPACK.chr[c]){const r=await fetch("seq/"+c+".txt");if(!r.ok)return null;SEQPACK.chr[c]=await r.text();}
-  const [rs,re,off]=L[k],ee=Math.min(e,re);return {sq:SEQPACK.chr[c].slice(off+(s-rs),off+(ee-rs)+1),s,e:ee};}
+  if(!SEQPACK.chr[c]){const r=await fetch("seq/"+c+".2bit.txt");if(!r.ok)return null;const bin=atob((await r.text()).trim()),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);SEQPACK.chr[c]=u;}
+  const [rs,re,off]=L[k],ee=Math.min(e,re),a0=off+(s-rs),a1=off+(ee-rs),u=SEQPACK.chr[c],B="ACGT",out=new Array(a1-a0+1);
+  for(let i=a0;i<=a1;i++)out[i-a0]=B[(u[i>>2]>>(6-2*(i&3)))&3];
+  for(const [p,n] of (SEQPACK.idx.n[c]||[]))for(let i=Math.max(p,a0);i<Math.min(p+n,a1+1);i++)out[i-a0]="N";
+  return {sq:out.join(""),s,e:ee};}
 const SEQ_OFFLINE=`This preview of the atlas runs in a protected page that may not contact other servers, so the genome sequence cannot be read here. On the RGU server the sequence is read from the atlas's own copy of the Chinese Spring RefSeq v2.1 genome (folder genome/v2.1/; see About &amp; changes → Deployment), so this viewer and the primer tool work without any outside service.`;
 async function showSeq(c,s21,e21,el){
   if(!el)return;if(s21>e21)[s21,e21]=[e21,s21];const len=Math.round((e21-s21)*1e6)+1;
