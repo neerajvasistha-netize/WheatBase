@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WheatBase</title>
-<link rel="canonical" href="https://neerajvasistha-netize.github.io/WheatNHR-Atlas/">
+<link rel="canonical" href="https://neerajvasistha-netize.github.io/WheatBase/">
 <!-- seed files start downloading in parallel while the page loads -->
 <link rel="preload" href="seed_cgsw.json" as="fetch" crossorigin="anonymous">
 <link rel="preload" href="seed_ad57.json" as="fetch" crossorigin="anonymous">
@@ -1478,7 +1478,7 @@ function gvInit(){
   document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a.glink");if(!a)return;e.preventDefault();e.stopPropagation();gvOpen(a.dataset.gene);},true);
   try{const q=new URLSearchParams(location.search).get("gene");if(q&&/^TraesCS/.test(q))setTimeout(()=>gvOpen(q),300);}catch(e){}
 }
-const GV_SITE="https://neerajvasistha-netize.github.io/WheatNHR-Atlas/";
+const GV_SITE="https://neerajvasistha-netize.github.io/WheatBase/";
 const GV_FT={domain:"Domain",family:"Family",homologous_superfamily:"Homologous superfamily",repeat:"Repeat",active_site:"Active site",binding_site:"Binding site",conserved_site:"Conserved site",ptm:"PTM site",site:"Site"};
 function gvDomains(f){const out=[];if(!f)return out;for(const [k,v] of Object.entries(f)){const es=(v&&v.entries)||[];es.forEach(d=>out.push({type:k,tname:GV_FT[k]||k.replace(/_/g," "),name:d.name,desc:d.description,db:d.db,ipr:d.interpro||"",start:+d.start,end:+d.end}));}
   return out.sort((a,b)=>a.start-b.start||b.end-a.end);}
@@ -3378,7 +3378,7 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
 (function(){
   const $=q=>document.querySelector(q);
   const ATLAS="WheatBase: A Trait Discovery Atlas for Wheat",REL="Release v1.0",ASM="IWGSC RefSeq v2.1";
-  const SITE="https://neerajvasistha-netize.github.io/WheatNHR-Atlas/";
+  const SITE="https://neerajvasistha-netize.github.io/WheatBase/";
   const LAB="Plant Genomics Lab, Department of Genetics and Plant Breeding, Rajiv Gandhi University, Itanagar, Arunachal Pradesh, India";
   const JSPDF="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js";
   const SVG2PDF="https://cdn.jsdelivr.net/npm/svg2pdf.js@2.2.3/dist/svg2pdf.umd.min.js";

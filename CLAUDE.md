@@ -1,8 +1,8 @@
 # WheatRLA repository: rules for Claude
 
 The atlas lives in two places that must stay identical:
-- GitHub: the `web/` folder of this repo, published by GitHub Pages at
-  https://neerajvasistha-netize.github.io/WheatNHR-Atlas/ (deploys automatically on every push to `web/`).
+- GitHub: the `web/` folder of this repo (neerajvasistha-netize/WheatBase, formerly WheatNHR-Atlas), published by GitHub Pages at
+  https://neerajvasistha-netize.github.io/WheatBase/ (deploys automatically on every push to `web/`).
 - Claude: the private artifact "WheatRLA Database", slug `32c869ac-708e-4b31-90c1-b5907dd3ddc9`.
 
 ## Source of truth: this repo's `web/` folder
