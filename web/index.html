@@ -1692,7 +1692,7 @@ function runSeqKit(){const s=($("#tqSeq").value||"").replace(/^>.*$/mg,"").toUpp
   <h4>Translation</h4>${[0,1,2].map(f=>`<div class="small muted">Frame +${f+1}</div><div class="seqbox mono">${esc(tr(s.slice(f)))}</div>`).join("")}${[0,1,2].map(f=>`<div class="small muted">Frame −${f+1}</div><div class="seqbox mono">${esc(tr(revc(s).slice(f)))}</div>`).join("")}`;}
 async function loadRegionSeq(c,f,t,ta,msg){if(t-f>0.02)t=f+0.02;msg.textContent="Loading sequence…";
   try{const R=await getSeq(c,f,t);ta.value=`>${R.id}\n`+R.sq;msg.textContent=`Loaded ${R.sq.length.toLocaleString()} bp, ${R.coord} (up to 20 kb).`;}
-  catch(err){if(err.offline){const a=v21to10(c,f),b=v21to10(c,t);if(a!=null&&b!=null){const s0=Math.max(1,Math.round(Math.min(a,b)*1e6)),e0=Math.round(Math.max(a,b)*1e6);msg.innerHTML=`Cannot load inside this preview. <a href="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=${NCBIACC[c]}&rettype=fasta&seq_start=${s0}&seq_stop=${e0}" target="_blank" rel="noopener">Open the FASTA (NCBI)</a>, copy it and paste it below.`;return;}}msg.innerHTML=esc(String(err.message||err));}}
+  catch(err){if(err.offline){const a=v21to10(c,f),b=v21to10(c,t);if(a!=null&&b!=null){const s0=Math.max(1,Math.round(Math.min(a,b)*1e6)),e0=Math.round(Math.max(a,b)*1e6);msg.innerHTML=`The Claude page cannot reach the genome sequence. <a href="https://neerajvasistha-netize.github.io/WheatBase/?pcr=${encodeURIComponent(c)}:${(+f).toFixed(3)}-${(+t).toFixed(3)}#tools" target="_blank" rel="noopener"><b>Design primers for this region on the WheatBase website</b></a> (opens in your browser, loads the sequence and designs the primers), or <a href="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=${NCBIACC[c]}&rettype=fasta&seq_start=${s0}&seq_stop=${e0}" target="_blank" rel="noopener">open the FASTA (NCBI)</a>, copy it and paste it below.`;return;}}msg.innerHTML=esc(String(err.message||err));}}
 function toolsHook(){["tgChr","teChr","tpChr"].forEach(tSel);document.querySelectorAll(".ttab").forEach(b=>b.onclick=()=>tTab(b.dataset.t));
   const on=(id,f)=>{const e=$("#"+id);if(e)e.onclick=f;};on("tgGo",runGenes);on("tsGo",runGeneSearch);on("teGo",runEnrich);on("tmGo",runMarkers);on("tpGo",runPCR);on("tkGo",runKASP);on("tqGo",runSeqKit);on("tqGene",runGenePred);hook2();hook3();hookPMQ();hookPMG();hookSG();hookNET();
   on("tpLoad",()=>loadRegionSeq($("#tpChr").value,num($("#tpFrom").value)??0,num($("#tpTo").value)??0,$("#tpSeq"),$("#tpMsg")));
@@ -3963,6 +3963,13 @@ document.readyState==="loading"?document.addEventListener("DOMContentLoaded",ini
   if(cell&&cell.tagName==="TD"&&!cell.textContent.trim()&&!cell.querySelector("button")){const idx=[...tr.children].indexOf(cell);cell.remove();const th=box.querySelector("thead tr");if(th&&th.children[idx]&&!th.children[idx].textContent.trim())th.children[idx].remove();}});}
  function watch(id){const box=document.getElementById(id);if(!box)return;mv(box);new MutationObserver(()=>mv(box)).observe(box,{childList:true,subtree:false});}
  const go=()=>["pmqOut","pmgOut","pmiOut"].forEach(watch);document.readyState==="loading"?document.addEventListener("DOMContentLoaded",go):go();})();
+</script>
+<script id="url-tool-js">
+/* ?pcr=1A:8.518-9.518 opens the primer tool for that region and designs primers (used by the link on the Claude page) */
+(function(){const q=new URLSearchParams(location.search).get("pcr");if(!q)return;const m=q.match(/^([1-7][ABD]):([\d.]+)-([\d.]+)$/);if(!m)return;
+  let n=0;const go=()=>{n++;if(typeof toolsHook!=="function"||typeof st==="undefined"||!document.querySelector("#tp-pcr")){if(n<200)setTimeout(go,150);return;}
+    if(!window.__toolsGo)toolsHook();window.__toolsGo("pcr",m[1],m[2],m[3]);};
+  document.readyState==="loading"?document.addEventListener("DOMContentLoaded",()=>setTimeout(go,300)):setTimeout(go,300);})();
 </script>
 </body>
 </html>
