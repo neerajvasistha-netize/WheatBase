@@ -2,7 +2,7 @@
 # Download PDFs for the WheatBase "not yet downloaded" paper list
 #
 # Order tried for each paper:
-#   1. PubMed Central (free)              - via Europe PMC PDF render
+#   1. PubMed Central (free)              - PMC open-data store, then Europe PMC
 #   2. Unpaywall (free, legal OA copies)  - needs your email
 #   3. Publisher PDF link                 - works for paywalled papers only when
 #                                           you are on the RGU campus network/VPN
@@ -112,12 +112,12 @@ log <- if (file.exists(LOG_FILE)) read.csv(LOG_FILE, stringsAsFactors = FALSE) e
 
 for (k in seq_len(nrow(papers))) {
   p    <- papers[k, ]
-  doi  <- trimws(as.character(p$DOI))
+  doi  <- trimws(as.character(p$DOI)); if (is.na(doi) || doi == "NA") doi <- ""
   pmc  <- if (!is.na(pmc_col)) trimws(as.character(p[[pmc_col]])) else NA
   dest <- file.path(OUT_DIR, safe_name(p$No., p$Authors, p$Year, p$Title))
 
   if (file.exists(dest)) next                                   # already done
-  if (doi %in% log$DOI[log$status == "downloaded"]) next
+  if (doi != "" && doi %in% log$DOI[log$status == "downloaded"]) next
 
   src <- NA
   # 1. PubMed Central (PMC open-data store on AWS, then Europe PMC)
