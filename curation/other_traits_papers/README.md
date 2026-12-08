@@ -8,3 +8,6 @@ Built by: `pm.py` (PubMed search, one query per trait group), `fetch.py` (PubMed
 journals), `filt.py` (filters and trait grouping), `build.py` (dedupe against the atlas by DOI and title), `xl.py` (workbook).
 Removed: papers already in the atlas, stress and disease/insect papers, reviews, meta-QTL studies, other crops.
 Google Scholar was not searched (no automated access).
+
+## Not yet downloaded (8 Dec 2026, afternoon)
+`WheatBase_papers_not_yet_downloaded.xlsx` (built by `xl2.py`): the 1,601 papers of the list that are in Zotero without a PDF (360 already downloaded), sorted by access (PMC, open access, paywalled, unknown).
