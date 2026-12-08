@@ -1707,7 +1707,9 @@ function toolsHook(){["tgChr","teChr","tpChr"].forEach(tSel);document.querySelec
 function toolBlock(r){const x=co(r,MAIN);let lo=null,hi=null;if(x&&x.chr){lo=x.start!=null&&x.start!==""?+x.start:(x.peak!=null&&x.peak!==""?+x.peak-0.5:null);hi=x.end!=null&&x.end!==""?+x.end:(x.peak!=null&&x.peak!==""?+x.peak+0.5:null);}
   const b=(k,label,extra)=>`<button class="btn tgo" type="button" data-k="${k}" data-c="${esc(x?.chr||"")}" data-f="${lo??""}" data-t="${hi??""}" data-x="${esc(extra||"")}">${label}</button>`;
   const sq=(r.snpseq||[])[0];const mk=String(r.marker||"").split(/\s*[\/;,]\s*|\s+/).filter(Boolean).join(" ");
-  return `<h3 style="font-size:15px">Analysis tools</h3><div class="wolinks">${lo!=null?b("genes","Genes in this region")+b("pcr","Design primers in this region"):""}${sq?b("kasp","KASP primers for "+esc(sq.m.split(" ")[0]),sq.s):""}${mk?b("markers","Look up markers",mk):""}</div>`;}
+  const onSite=/github\.io$/.test(location.hostname);
+  const pcrB=onSite?b("pcr","Design primers in this region"):`<a class="btn" style="text-decoration:none" href="https://neerajvasistha-netize.github.io/WheatBase/?pcr=${encodeURIComponent(x?.chr||"")}:${(+lo).toFixed(3)}-${(+hi).toFixed(3)}#tools" target="_blank" rel="noopener" title="Opens on the WheatBase website, which can load the genome sequence">Design primers in this region ↗</a>`;
+  return `<h3 style="font-size:15px">Analysis tools</h3><div class="wolinks">${lo!=null?b("genes","Genes in this region")+pcrB:""}${sq?b("kasp","KASP primers for "+esc(sq.m.split(" ")[0]),sq.s):""}${mk?b("markers","Look up markers",mk):""}</div>`;}
 document.addEventListener("click",e=>{const t=e.target.closest(".tgo");if(!t)return;if(!window.__toolsGo&&typeof toolsHook==="function")toolsHook();window.__toolsGo?.(t.dataset.k,t.dataset.c,t.dataset.f,t.dataset.t,t.dataset.x);});
 
 /* ---- more tools: coordinate converter, GWAS hit annotator, CAPS finder ---- */
