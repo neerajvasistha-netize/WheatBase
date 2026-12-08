@@ -452,9 +452,9 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
   <div class="navbar">
   <nav class="tabs" aria-label="Sections">
     <a href="#browse" data-view="browse">Home</a>
+    <a href="#phenomics" data-view="phenomics">Phenomics tools</a>
     <a href="#genetic" data-view="genetic">Genetic tools</a>
     <a href="#genomic" data-view="genomic">Genomic tools</a>
-    <a href="#phenomics" data-view="phenomics">Phenomics tools</a>
     <a href="#papers" data-view="papers">Papers to curate</a>
     <a href="#downloads" data-view="downloads">Downloads</a>
     <a href="#about" data-view="about">About &amp; changes</a>
@@ -3745,7 +3745,7 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
 (function(){
 const DISN=()=>DIS.map(d=>d[0]);
 let CL=null;const claudeNs=async n=>{try{return window.claude&&window.claude.use?await window.claude.use(n):null;}catch(e){return null;}};
-const sampleNs=async()=>{if(CL!==null)return CL;CL=await claudeNs("sample");return CL;};
+const sampleNs=async()=>{if(CL)return CL;const v=await claudeNs("sample");if(v)CL=v;return v;};
 const H=s=>esc(String(s==null?"":s));
 /* ---------- image input: file, camera capture, live camera ---------- */
 const IMG={};
@@ -3818,13 +3818,25 @@ function rootAnalyse(cv){const {m:m0,W,H:Hh}=fgMask(cv);const {out}=comps(m0,W,H
   $("#prOut").innerHTML=`<table class="tbl" style="max-width:520px"><tbody>${R.map(([a,b])=>`<tr><td>${a}</td><td class="num"><b>${b}</b></td></tr>`).join("")}</tbody></table><p class="small"><button class="btn" id="prCsv" type="button">Save (CSV)</button></p><p class="small muted">Yellow: traced root centre lines; blue: convex hull. Overlapping roots are traced as one, so length and tips are lower bounds for dense root systems; scanned roots in a water tray give the best tracing.</p>`;
   $("#prCsv").onclick=()=>saveText("WheatTraitMap_root_architecture.csv",toCSV([["trait","value"]].concat(R)));return R;}
 /* ---------- Claude vision ---------- */
-async function claudeImage(cv,prompt){const sm=await sampleNs();if(!sm)return {err:"na"};try{const lim=await sm.limits();if(!lim||!lim.images)return {err:"na"};}catch(e){return {err:"na"};}
+async function claudeImage(cv,prompt){if(!(window.claude&&window.claude.use))return {err:"na",why:"site"};const sm=await sampleNs();if(!sm)return {err:"na",why:"off"};
+  if(typeof sm.limits==="function"){try{const lim=await sm.limits();if(lim&&lim.images===false)return {err:"na",why:"noimg"};}catch(e){}}
   const b=await blobOf(cv);try{const v=await sm.json(prompt,{images:[b],cache:false});return {v};}catch(e){return {err:e&&e.code||"error",msg:e&&e.message};}}
-const naMsg=`<p class="small muted">Claude's reading of the photo is available on the WheatTraitMap page in Claude; here the colour-based measurements are shown.</p>`;
+const naWhy={site:"Claude's disease identification works on the WheatTraitMap page inside Claude (claude.ai); on this website only the colour measurements are available.",
+  off:"Claude could not be reached from this page. If Claude asked for permission to look at photos, allow it (artifact menu: Permissions), then press Identify again.",
+  noimg:"Reading photos is not enabled for Claude on this account, so only the colour measurements are shown."};
+let naMsg=`<p class="small muted">${naWhy.site}</p>`;
+function colourGuess(lh){if(!lh)return "";const G=[];
+  if(lh.pus>=0.8)G.push(["Rust (leaf, stripe or stem rust)",`orange pustule-coloured tissue ${lh.pus.toFixed(1)}%`]);
+  if(lh.nec>=2&&lh.chl>=0.8)G.push(["Leaf spot or blotch (spot blotch, tan spot, Septoria)",`brown lesions ${lh.nec.toFixed(1)}% with yellow halos ${lh.chl.toFixed(1)}%`]);
+  else if(lh.nec>=2)G.push(["Necrotic lesions (blotch diseases, or senescence and injury)",`brown tissue ${lh.nec.toFixed(1)}%`]);
+  if(lh.chl>=4&&lh.pus<0.8&&lh.nec<2)G.push(["Chlorosis (virus such as BYDV or WSMV, nutrient deficiency, or early infection)",`yellow tissue ${lh.chl.toFixed(1)}%`]);
+  if(!G.length)G.push(["No clear symptoms",`${lh.green.toFixed(1)}% of the visible tissue is healthy green`]);
+  return `<div class="panel" style="margin-top:8px"><p style="margin:0 0 4px"><b>Colour-based indication</b> <span class="small muted">(a rough guess from symptom colours, not an identification)</span></p><ul class="small" style="margin:0;padding-left:18px">${G.map(g=>`<li><b>${H(g[0])}</b>: ${H(g[1])}</li>`).join("")}</ul></div>`;}
 async function identify(){const cv=IMG.pd.canvas;if(!cv)return;const out=$("#pdOut");out.innerHTML=`<p class="small muted">Claude is looking at the photo…</p>`;
   const prompt=`You are a wheat pathologist. Look at the photo of a wheat plant part. Decide which disease best explains the symptoms. Choose from this list of wheat diseases (use these exact names when one fits): ${DISN().join("; ")}. If the image shows no disease, say "Healthy"; if it is not wheat or the image is unusable, say "Not assessable"; if it is more likely a nutrient deficiency, abiotic stress, insect damage or a disease not in the list, name it. Return JSON only: {"disease":string,"confidence":"high"|"medium"|"low","organ":string,"symptoms_seen":[string],"look_alikes":[{"name":string,"how_to_tell":string}],"severity_percent":number (0-100, share of the visible tissue showing symptoms),"severity_class":"none"|"trace"|"low"|"moderate"|"high"|"very high","next_steps":[string]}.`;
   const R=await claudeImage(cv,prompt);const lh=leafAnalyse(cv);/* colour severity as a cross-check, into plOut-like box */
-  if(R.err==="na"){out.innerHTML=naMsg+leafBox(lh);return;}if(R.err){out.innerHTML=`<p class="msg err">Claude could not read the photo (${H(R.err)}). ${R.err==="rate_limited"?"Try again in a minute.":""}</p>`+leafBox(lh);return;}
+  if(R.err==="na"){out.innerHTML=`<p class="small muted">${naWhy[R.why]||naWhy.site}</p>`+colourGuess(lh)+leafBox(lh);return;}
+  if(R.err){const m=R.err==="not_granted"?"Permission to use Claude was declined. Allow it from the artifact's Permissions menu and press Identify again.":R.err==="rate_limited"?"Too many requests just now: try again in a minute.":`Claude could not read the photo (${H(R.err)}${R.msg?": "+H(String(R.msg).slice(0,160)):""}).`;out.innerHTML=`<p class="msg err">${m}</p>`+colourGuess(lh)+leafBox(lh);return;}
   const v=R.v||{};const inAtlas=DISN().includes(v.disease);const nRec=inAtlas?Object.values(st.reports).filter(r=>r.disease===v.disease).length:0;
   out.innerHTML=`<div class="panel" style="margin-top:8px"><h3 style="margin:0 0 4px">${H(v.disease||"–")} <span class="small muted" style="font-weight:400">· confidence ${H(v.confidence||"–")}${v.organ?" · "+H(v.organ):""}</span></h3>
    <p><b>Severity:</b> ${v.severity_percent!=null?H(v.severity_percent)+"% of visible tissue":"–"} (${H(v.severity_class||"–")})${lh?` · colour analysis: ${lh.sev.toFixed(1)}% non-green`:""}</p>
@@ -3837,11 +3849,11 @@ async function identify(){const cv=IMG.pd.canvas;if(!cv)return;const out=$("#pdO
 function leafBox(lh){return lh?`<p class="small">Colour analysis: <b>${lh.sev.toFixed(1)}%</b> of the visible tissue is not healthy green (chlorotic ${lh.chl.toFixed(1)}%, orange ${lh.pus.toFixed(1)}%, brown ${lh.nec.toFixed(1)}%).</p>`:"";}
 async function leafAsk(){const cv=IMG.pl.canvas;if(!cv)return;const box=$("#plAI");box.innerHTML=`<p class="small muted">Asking Claude…</p>`;
   const R=await claudeImage(cv,`You are a wheat plant health specialist. Describe the health of the wheat leaf in the photo. Return JSON only: {"overall":"healthy"|"mild symptoms"|"moderate symptoms"|"severe symptoms","likely_causes":[{"cause":string,"confidence":"high"|"medium"|"low"}],"observations":[string],"advice":[string]}.`);
-  if(R.err==="na"){box.innerHTML=naMsg;return;}if(R.err){box.innerHTML=`<p class="msg err">Claude could not read the photo (${H(R.err)}).</p>`;return;}const v=R.v||{};
+  if(R.err==="na"){box.innerHTML=`<p class="small muted">${naWhy[R.why]||naWhy.site}</p>`;return;}if(R.err){box.innerHTML=`<p class="msg err">Claude could not read the photo (${H(R.err)}).</p>`;return;}const v=R.v||{};
   box.innerHTML=`<div class="panel" style="margin-top:8px"><p><b>${H(v.overall||"–")}</b>${(v.likely_causes||[]).length?" · likely: "+(v.likely_causes||[]).map(c=>`${H(c.cause)} (${H(c.confidence)})`).join(", "):""}</p>${(v.observations||[]).length?`<p class="small">${(v.observations||[]).map(H).join("; ")}</p>`:""}${(v.advice||[]).length?`<p class="small"><b>Advice:</b> ${(v.advice||[]).map(H).join("; ")}</p>`:""}<p class="small muted">From one photo; not a diagnosis.</p></div>`;}
 async function seedAsk(){const cv=IMG.ps.canvas;if(!cv)return;const box=$("#psAI");box.innerHTML=`<p class="small muted">Asking Claude…</p>`;
   const R=await claudeImage(cv,`You are a seed health analyst. Look at the wheat seeds in the photo. Return JSON only: {"seed_count_estimate":number,"sound_percent":number,"defects":[{"defect":string,"percent":number,"likely_cause":string}],"comments":[string]}. Defects to consider: black point, Fusarium-damaged (scabby, chalky, shrivelled), Karnal bunt, common bunt, sprouted, broken, insect-damaged, shrivelled, discoloured.`);
-  if(R.err==="na"){box.innerHTML=naMsg;return;}if(R.err){box.innerHTML=`<p class="msg err">Claude could not read the photo (${H(R.err)}).</p>`;return;}const v=R.v||{};
+  if(R.err==="na"){box.innerHTML=`<p class="small muted">${naWhy[R.why]||naWhy.site}</p>`;return;}if(R.err){box.innerHTML=`<p class="msg err">Claude could not read the photo (${H(R.err)}).</p>`;return;}const v=R.v||{};
   box.innerHTML=`<div class="panel" style="margin-top:8px"><p><b>Sound seeds: ${H(v.sound_percent)}%</b> of about ${H(v.seed_count_estimate)}</p>${(v.defects||[]).length?`<table class="tbl" style="max-width:560px"><thead><tr><th>Defect</th><th>%</th><th>Likely cause</th></tr></thead><tbody>${(v.defects||[]).map(d=>`<tr><td>${H(d.defect)}</td><td class="num">${H(d.percent)}</td><td class="small">${H(d.likely_cause)}</td></tr>`).join("")}</tbody></table>`:""}${(v.comments||[]).length?`<p class="small">${(v.comments||[]).map(H).join("; ")}</p>`:""}<p class="small muted">Claude's visual estimate; confirm with a seed health test (blotter or agar plate) for seed-borne pathogens.</p></div>`;}
 /* ---------- Promoter finder ---------- */
 const CRE=[["TATA-box","TATAAA","core","Core promoter"],["CAAT-box","CCAAT","core","Core promoter, enhancer"],["Inr","YTCANTYY","core","Initiator"],
@@ -3941,6 +3953,14 @@ function init(){css();
   window.WTM_tour=startTour;}
 document.readyState==="loading"?document.addEventListener("DOMContentLoaded",init):init();
 })();
+</script>
+<script>
+/* View buttons sit under the meta-QTL / meta-GWAS / mega-locus name in the first column */
+(function(){function mv(box){if(!box)return;box.querySelectorAll("tbody tr").forEach(tr=>{const b=tr.querySelector(".pmqView,.rgView");if(!b)return;const td0=tr.firstElementChild;if(!td0||td0.contains(b))return;const cell=b.parentElement;
+  const w=document.createElement("div");w.style.marginTop="4px";w.appendChild(b);td0.appendChild(w);b.style.padding="2px 10px";
+  if(cell&&cell.tagName==="TD"&&!cell.textContent.trim()&&!cell.querySelector("button")){const idx=[...tr.children].indexOf(cell);cell.remove();const th=box.querySelector("thead tr");if(th&&th.children[idx]&&!th.children[idx].textContent.trim())th.children[idx].remove();}});}
+ function watch(id){const box=document.getElementById(id);if(!box)return;mv(box);new MutationObserver(()=>mv(box)).observe(box,{childList:true,subtree:false});}
+ const go=()=>["pmqOut","pmgOut","pmiOut"].forEach(watch);document.readyState==="loading"?document.addEventListener("DOMContentLoaded",go):go();})();
 </script>
 </body>
 </html>
