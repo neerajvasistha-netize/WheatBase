@@ -4063,5 +4063,7 @@ document.readyState==="loading"?document.addEventListener("DOMContentLoaded",ini
   document.addEventListener("mouseup",()=>{if(box){if(moved)suppress=true;box.classList.remove("dragging");}box=null;setTimeout(()=>{suppress=false;},0);});
   document.addEventListener("click",e=>{if(suppress){e.stopPropagation();e.preventDefault();suppress=false;}},true);})();
 </script>
+<style id="firstcol-nowrap">th:first-child,td:first-child{white-space:nowrap}td.wrap1,th.wrap1{white-space:normal;min-width:180px}</style>
+<script id="firstcol-js">(function(){let q=0;function run(){q=0;document.querySelectorAll("tr>td:first-child:not([data-fc]),tr>th:first-child:not([data-fc])").forEach(c=>{c.setAttribute("data-fc","1");if((c.textContent||"").trim().length>40)c.classList.add("wrap1")})}new MutationObserver(()=>{if(!q)q=setTimeout(run,150)}).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener("DOMContentLoaded",run);})();</script>
 </body>
 </html>
