@@ -1699,15 +1699,16 @@ function toolsHook(){["tgChr","teChr","tpChr"].forEach(tSel);document.querySelec
   const g=$("#tgCls");if(g&&g.options.length<3)(genesAll().cl||[]).forEach(c=>c!=="other"&&g.insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
   window.__toolsGo=(k,c,f,t,extra)=>{if(location.hash!=="#tools")location.hash="#tools";else route();setTimeout(()=>{tTab(k);
       if(k==="genes"){$("#tgChr").value=c;$("#tgFrom").value=(+f).toFixed(3);$("#tgTo").value=(+t).toFixed(3);runGenes();}
-      if(k==="pcr"){$("#tpChr").value=c;$("#tpFrom").value=(+f).toFixed(3);$("#tpTo").value=(+t).toFixed(3);loadRegionSeq(c,+f,+t,$("#tpSeq"),$("#tpMsg"));}
+      if(k==="pcr"){$("#tpChr").value=c;$("#tpFrom").value=(+f).toFixed(3);$("#tpTo").value=(+t).toFixed(3);$("#tpSeq").value="";$("#tpOut").innerHTML="";Promise.resolve(loadRegionSeq(c,+f,+t,$("#tpSeq"),$("#tpMsg"))).then(()=>{if(($("#tpSeq").value||"").replace(/^>.*$/mg,"").replace(/\s/g,"").length>=100)runPCR();});}
       if(k==="kasp"){$("#tkSeq").value=extra||"";runKASP();$("#tzSeq").value=extra||"";}
-      if(k==="markers"){$("#tmQ").value=extra||"";runMarkers();}},60);};
+      if(k==="markers"){$("#tmQ").value=extra||"";runMarkers();}
+      const pn=document.getElementById("tp-"+k);if(pn)setTimeout(()=>pn.scrollIntoView({behavior:"smooth",block:"start"}),120);},60);};
   const rb=$("#rWO");if(rb)rb.onclick=()=>window.__toolsGo("genes",$("#rChr").value,num($("#rFrom").value)??0,num($("#rTo").value)??0);}
 function toolBlock(r){const x=co(r,MAIN);let lo=null,hi=null;if(x&&x.chr){lo=x.start!=null&&x.start!==""?+x.start:(x.peak!=null&&x.peak!==""?+x.peak-0.5:null);hi=x.end!=null&&x.end!==""?+x.end:(x.peak!=null&&x.peak!==""?+x.peak+0.5:null);}
   const b=(k,label,extra)=>`<button class="btn tgo" type="button" data-k="${k}" data-c="${esc(x?.chr||"")}" data-f="${lo??""}" data-t="${hi??""}" data-x="${esc(extra||"")}">${label}</button>`;
   const sq=(r.snpseq||[])[0];const mk=String(r.marker||"").split(/\s*[\/;,]\s*|\s+/).filter(Boolean).join(" ");
   return `<h3 style="font-size:15px">Analysis tools</h3><div class="wolinks">${lo!=null?b("genes","Genes in this region")+b("pcr","Design primers in this region"):""}${sq?b("kasp","KASP primers for "+esc(sq.m.split(" ")[0]),sq.s):""}${mk?b("markers","Look up markers",mk):""}</div>`;}
-document.addEventListener("click",e=>{const t=e.target.closest(".tgo");if(!t)return;window.__toolsGo?.(t.dataset.k,t.dataset.c,t.dataset.f,t.dataset.t,t.dataset.x);});
+document.addEventListener("click",e=>{const t=e.target.closest(".tgo");if(!t)return;if(!window.__toolsGo&&typeof toolsHook==="function")toolsHook();window.__toolsGo?.(t.dataset.k,t.dataset.c,t.dataset.f,t.dataset.t,t.dataset.x);});
 
 /* ---- more tools: coordinate converter, GWAS hit annotator, CAPS finder ---- */
 let G10=null;function v10to21(c,p){const G=genesAll();G10=G10||{};if(!G10[c])G10[c]=((G.g&&G.g[c])||[]).filter(x=>x[4]>=0).map(x=>[x[4]/1000,x[0]]).sort((a,b)=>a[0]-b[0]);const g=G10[c];if(!g.length)return null;
