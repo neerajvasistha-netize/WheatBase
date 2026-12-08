@@ -440,6 +440,11 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
 @media (max-width:640px){.ctb-grid{grid-template-columns:1fr}.ctb-btn{margin-left:0}}
 
 @media (min-width:700px){.navbar nav.tabs{flex-shrink:0;overflow:visible}}
+
+/* compact columns everywhere: tables only as wide as their content; even padding so text never touches */
+table,.tbl{width:auto;max-width:none}
+th,td,.tbl th,.tbl td{padding:5px 10px}
+body{padding-bottom:72px}
 </style>
 </head>
 <body>
@@ -610,7 +615,7 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
       <button class="ttab" type="button" data-t="genes">Genes</button>
             <button class="ttab" type="button" data-t="enrich">Enrichment</button>
             <button class="ttab" type="button" data-t="sgene">Major genes explorer</button>
-            <button class="ttab" type="button" data-t="markers">Marker lookup</button>
+            <button class="ttab" type="button" data-t="markers">Marker mapping</button>
       <button class="ttab" type="button" data-t="pcr">PCR primer design</button>
       <button class="ttab" type="button" data-t="kasp">KASP primer design</button>
       <button class="ttab" type="button" data-t="caps">CAPS enzyme finder</button>
@@ -1286,7 +1291,7 @@ function tSel(id){const s=$("#"+id);if(s&&!s.options.length)CHRS.forEach(c=>s.in
 const TGROUP={genes:["genes","gsearch","homolog"],enrich:["enrich","gokegg"],sgene:["mgeviz","sgene","wild","bwgenes","rgenes"]};
 /* ---- Tool groups: Genetic tools and Genomic tools ---- */
 const TG={grp:"genetic",pane:null,
-  G:{genetic:{title:"Genetic tools",items:[["Meta-QTL","pane","pmq"],["Meta-GWAS","pane","pmg"],["Genomic interval search","view","region"],["Candidate gene mapping","view","finemap"],["Marker lookup","pane","markers"],["Annotate your GWAS/QTL hits","pane","anno"],["Major genes explorer","pane","sgene"],["Mega locus viewer","pane","pmi"]]},
+  G:{genetic:{title:"Genetic tools",items:[["Meta-QTL","pane","pmq"],["Meta-GWAS","pane","pmg"],["Genomic interval search","view","region"],["Candidate gene mapping","view","finemap"],["Marker mapping","pane","markers"],["Annotate your GWAS/QTL hits","pane","anno"],["Major genes explorer","pane","sgene"],["Mega locus viewer","pane","pmi"]]},
      genomic:{title:"Genomic tools",items:[["Genome browser and BLAST","view","sequence"],["Sequence toolkit","pane","seqkit"],["Genes","pane","genes"],["Standard primer design","pane","pcr"],["KASP primer design","pane","kasp"],["CAPS enzyme finder","pane","caps"],["Coordinate converter","pane","conv"],["Enrichment","pane","enrich"],["Network and response map","pane","netmap"],["In-silico expression (DEGs)","pane","expr"],["miRNA finder","pane","mirfind"],["miRNA targets","pane","mirtgt"],["Promoter finder","pane","promo"]]},
      phenomics:{title:"Phenotypic tools",items:[["Disease identification and severity","pane","phdis"],["Leaf health","pane","phleaf"],["Seed health","pane","phseed"],["Root system architecture","pane","phroot"]]}}};
 function tgGroupOf(pane){for(const g in TG.G)if(TG.G[g].items.some(it=>it[1]==="pane"&&it[2]===pane))return g;return "genomic";}
@@ -2551,21 +2556,40 @@ function runPMG(){const o={ld:{A:+$("#pmgLdA").value||3,B:+$("#pmgLdB").value||3
   $("#pmgCsv").onclick=()=>saveText("WheatBase_metaGWAS.csv",toCSV([["region","chr","lead_Mb","SNPs_low_Mb","SNPs_high_Mb","LD_low_Mb","LD_high_Mb","n_studies","n_studies_with_p","n_MTAs","combined_minus_log10_p","method","passes_Bonferroni","diseases_(studies)","known_genes","known_QTL_(study)","n_known_QTL","n_known_QTL_studies","overlapping_meta_QTL","pangenome_assemblies","genes","defence_genes","study_best_MTAs"]].concat(sig.map(s=>[s.id,s.c,s.mid.toFixed(3),s.lo.toFixed(3),s.hi.toFixed(3),s.ldLo.toFixed(3),s.ldHi.toFixed(3),s.k,s.kp,s.n,s.mlp!=null?s.mlp.toFixed(3):"",o.method,s.mlp!=null&&s.mlp>=thr?"yes":"no",ddText(s.dd),s.kg.map(g=>g.name).join("; "),s.kq.map(r=>r.name+" ["+srcShort(r.source)+"]").join("; "),s.kq.length,s.kqS,s.mq.join("; "),s.pc.of?s.pc.n+"/"+s.pc.of:"",s.genes,s.def,s.top.map(a=>a.r.name+" ["+srcShort(a.r.source)+(a.p!=null?", p="+a.p.toExponential(2):"")+"]").join("; ")]))));}
 /* ---- High-confidence loci: meta-QTL confidence intervals that overlap meta-GWAS LD intervals ---- */
 let PMI=null;
+/* Shared chart helpers: trait x chromosome heatmap and the clickable "what is behind this" list */
+function hmSVG(title,rows,cols,cnt,key,note){if(!rows.length)return"";const cw=26,rh=20,l=Math.min(230,10+Math.max(...rows.map(r=>r.length))*6.2),t=34,W=l+cols.length*cw+12,H=t+rows.length*rh+30;let mx=1;rows.forEach(r=>cols.forEach(c=>{mx=Math.max(mx,cnt(r,c));}));
+  const col=v=>{if(!v)return"#f4f6f4";const f=Math.pow(v/mx,.6);const a=[232,244,234],b=[20,92,58];return`rgb(${a.map((x,i)=>Math.round(x+(b[i]-x)*f)).join(",")})`;};
+  let h=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="${esc(title)}"><text x="4" y="13" font-size="11" font-weight="600">${esc(title)}</text>`;
+  cols.forEach((c,j)=>{h+=`<text x="${l+j*cw+cw/2}" y="${t-6}" font-size="9" text-anchor="middle">${c}</text>`;});
+  rows.forEach((r,i)=>{h+=`<text x="${l-6}" y="${t+i*rh+rh/2+3}" font-size="10" text-anchor="end">${esc(r.length>36?r.slice(0,35)+"…":r)}</text>`;
+    cols.forEach((c,j)=>{const v=cnt(r,c);h+=`<rect x="${l+j*cw+1}" y="${t+i*rh+1}" width="${cw-2}" height="${rh-2}" rx="3" fill="${col(v)}" ${v?`data-k="${esc(key+"|"+r+"|"+c)}" style="cursor:pointer"`:""}><title>${esc(r)} on ${c}: ${v}</title></rect>`;
+      if(v)h+=`<text x="${l+j*cw+cw/2}" y="${t+i*rh+rh/2+3}" font-size="9" text-anchor="middle" fill="${v/mx>.45?"#fff":"#1d2b22"}" pointer-events="none">${v}</text>`;});});
+  h+=`<text x="4" y="${H-8}" font-size="9" fill="#5b6b60">${esc(note||"Darker = more; click a cell to list what is behind it.")}</text></svg>`;return h;}
+function detailList(box,title,head,rows){if(!box)return;box.innerHTML=`<div class="panel" style="padding:10px 12px;margin:8px 0;border:1px solid var(--line);border-radius:10px"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b>${esc(title)}</b><button type="button" class="btn" data-close>Close</button></div><div class="tscroll" style="max-height:360px;overflow:auto;margin-top:6px"><table class="tbl"><thead><tr>${head.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div></div>`;
+  box.querySelector("[data-close]").onclick=()=>{box.innerHTML="";};box.scrollIntoView({behavior:"smooth",block:"nearest"});}
 /* Mega locus viewer: histogram of mega loci per chromosome (multi-trait stacked) and pie of loci by main trait */
 function pmiViz(V){if(!V||!V.length)return"";const chr=CHRS.filter(c=>/^[1-7][ABD]$/.test(c));const m={},u={};chr.forEach(c=>{m[c]=0;u[c]=0;});
   V.forEach(x=>{if(x.c in m)(x.multi?m:u)[x.c]++;});const mx=Math.max(1,...chr.map(c=>m[c]+u[c]));const W=640,H=260,l=40,b=34,t=18,bw=(W-l-10)/chr.length,y=v=>H-b-(H-b-t)*v/mx;
   let h=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="Mega loci per chromosome"><text x="${l}" y="12" font-size="11" font-weight="600">Mega loci per chromosome (${V.length} loci)</text>`;
   for(let k=0;k<=4;k++){const v=Math.round(mx*k/4);h+=`<line x1="${l}" x2="${W-10}" y1="${y(v)}" y2="${y(v)}" stroke="#ddd"/><text x="${l-4}" y="${y(v)+3}" font-size="9" text-anchor="end">${v}</text>`;}
-  chr.forEach((c,i)=>{const x=l+i*bw+2,w=bw-4,y1=y(u[c]),y2=y(u[c]+m[c]);h+=`<rect x="${x}" y="${y1}" width="${w}" height="${H-b-y1}" fill="#3b7d4f"><title>${c}: ${u[c]} single trait (multiple alleles or studies)</title></rect><rect x="${x}" y="${y2}" width="${w}" height="${y1-y2}" fill="#d9a441"><title>${c}: ${m[c]} multi-trait</title></rect><text x="${x+w/2}" y="${H-b+12}" font-size="9" text-anchor="middle">${c}</text>`;});
+  chr.forEach((c,i)=>{const x=l+i*bw+2,w=bw-4,y1=y(u[c]),y2=y(u[c]+m[c]);h+=`<rect x="${x}" y="${y1}" width="${w}" height="${H-b-y1}" fill="#3b7d4f" data-k="ch|${c}|s" style="cursor:pointer"><title>${c}: ${u[c]} single trait (multiple alleles or studies)</title></rect><rect x="${x}" y="${y2}" width="${w}" height="${y1-y2}" fill="#d9a441" data-k="ch|${c}|m" style="cursor:pointer"><title>${c}: ${m[c]} multi-trait</title></rect><text x="${x+w/2}" y="${H-b+12}" font-size="9" text-anchor="middle">${c}</text>`;});
   h+=`<rect x="${l}" y="${H-12}" width="10" height="8" fill="#3b7d4f"/><text x="${l+14}" y="${H-5}" font-size="9">Single trait with multiple alleles or multiple studies loci</text><rect x="${l+300}" y="${H-12}" width="10" height="8" fill="#d9a441"/><text x="${l+314}" y="${H-5}" font-size="9">Multi-trait</text></svg>`;
-  const tr={};V.forEach(x=>{const n={};x.q.mem.map(p=>p.r).concat(x.g.mem.map(a=>a.r)).forEach(r=>{n[r.disease]=(n[r.disease]||0)+1;});const top=Object.entries(n).sort((a,b)=>b[1]-a[1])[0];const k=top?top[0]:"Unknown";tr[k]=(tr[k]||0)+1;});
+  const tr={};V.forEach(x=>{const n={};x.q.mem.map(p=>p.r).concat(x.g.mem.map(a=>a.r)).forEach(r=>{n[r.disease]=(n[r.disease]||0)+1;});const top=Object.entries(n).sort((a,b)=>b[1]-a[1])[0];const k=top?top[0]:"Unknown";x._mt=k;tr[k]=(tr[k]||0)+1;});
   const E=Object.entries(tr).sort((a,b)=>b[1]-a[1]);const T=E.slice(0,9),rest=E.slice(9).reduce((a,x)=>a+x[1],0);if(rest)T.push(["Other traits",rest]);
   const PAL=["#3b7d4f","#d9a441","#4e79a7","#e15759","#76b7b2","#b07aa1","#f28e2b","#9c755f","#59a14f","#bab0ac"],tot=T.reduce((a,x)=>a+x[1],0)||1;
   let p=`<svg viewBox="0 0 640 260" width="100%" style="max-width:640px" role="img" aria-label="Mega loci by main trait"><text x="10" y="12" font-size="11" font-weight="600">Mega loci by main trait (trait with the most supporting records)</text>`;let a0=-Math.PI/2;const cx=130,cy=140,R=95;
   T.forEach(([k,v],i)=>{const a1=a0+2*Math.PI*v/tot,lg=a1-a0>Math.PI?1:0,x0=cx+R*Math.cos(a0),y0=cy+R*Math.sin(a0),x1=cx+R*Math.cos(a1),y1=cy+R*Math.sin(a1);
-    p+=T.length===1?`<circle cx="${cx}" cy="${cy}" r="${R}" fill="${PAL[0]}"><title>${esc(k)}: ${v}</title></circle>`:`<path d="M${cx},${cy} L${x0.toFixed(1)},${y0.toFixed(1)} A${R},${R} 0 ${lg} 1 ${x1.toFixed(1)},${y1.toFixed(1)} Z" fill="${PAL[i%PAL.length]}" stroke="#fff"><title>${esc(k)}: ${v}</title></path>`;a0=a1;
+    const dk=esc("tr|"+k+"|");p+=T.length===1?`<circle cx="${cx}" cy="${cy}" r="${R}" fill="${PAL[0]}" data-k="${dk}" style="cursor:pointer"><title>${esc(k)}: ${v}</title></circle>`:`<path d="M${cx},${cy} L${x0.toFixed(1)},${y0.toFixed(1)} A${R},${R} 0 ${lg} 1 ${x1.toFixed(1)},${y1.toFixed(1)} Z" fill="${PAL[i%PAL.length]}" stroke="#fff" data-k="${dk}" style="cursor:pointer"><title>${esc(k)}: ${v}</title></path>`;a0=a1;
     p+=`<rect x="260" y="${30+i*21}" width="12" height="12" fill="${PAL[i%PAL.length]}"/><text x="278" y="${40+i*21}" font-size="11">${esc(k)}: ${v} (${Math.round(100*v/tot)}%)</text>`;});
-  p+=`</svg>`;return `<div class="row" style="gap:12px;align-items:flex-start;margin:6px 0 10px"><div style="flex:1 1 320px;min-width:0">${h}</div><div style="flex:1 1 320px;min-width:0">${p}</div></div>`;}
+  p+=`</svg>`;const top=E.slice(0,12).map(x=>x[0]),hm=hmSVG("Mega loci by main trait and chromosome",top,chr,(r,c)=>V.filter(x=>x.c===c&&x._mt===r).length,"hm");PMI_V=V;
+  return `<div class="row" style="gap:12px;align-items:flex-start;margin:6px 0 4px"><div style="flex:1 1 320px;min-width:0">${h}</div><div style="flex:1 1 320px;min-width:0">${p}</div></div><div style="margin:4px 0 4px;overflow-x:auto">${hm}</div><p class="small muted" style="margin:0 0 6px">Click any bar, slice or heatmap cell to list the mega loci behind it with their resistance sources.</p><div id="pmiList"></div>`;}
+let PMI_V=[];
+function pmiPick(k){const [t,a,b]=k.split("|");const V=PMI_V.filter(x=>t==="ch"?x.c===a&&(b==="m"?x.multi:!x.multi):t==="tr"?x._mt===a||(a==="Other traits"&&!PMI_V.slice(0,0).length&&false):x._mt===a&&x.c===b);
+  const L=t==="tr"&&a==="Other traits"?(()=>{const n={};PMI_V.forEach(x=>{n[x._mt]=(n[x._mt]||0)+1;});const top9=new Set(Object.entries(n).sort((p,q)=>q[1]-p[1]).slice(0,9).map(z=>z[0]));return PMI_V.filter(x=>!top9.has(x._mt));})():V;
+  const title=t==="ch"?`${a}: ${L.length} ${b==="m"?"multi-trait":"single-trait"} mega loci`:t==="tr"?`${a}: ${L.length} mega loci`:`${a} on ${b}: ${L.length} mega loci`;
+  const don=x=>{const D={};x.q.mem.map(p=>p.r).concat(x.g.mem.map(z=>z.r)).forEach(r=>{const d=donorOf(r)||(isWild(r)?(wildSpecies(r)||""):"");if(d)D[d]=(D[d]||0)+1;});const e=Object.entries(D).sort((p,q)=>q[1]-p[1]),nm=e.filter(z=>!isAP(z[0])),ap=e.filter(z=>isAP(z[0])).length;const parts=nm.slice(0,5).map(z=>esc(z[0]));if(nm.length>5)parts.push(`+${nm.length-5} more donors`);if(ap)parts.push(`${ap} association panel${ap>1?"s":""}`);return parts.length?parts.join("; "):"–";};
+  detailList($("#pmiList"),title,["Locus","Chr","Overlap (Mb)","Traits (studies)","Studies","Resistance sources (donor lines / panels)","Known genes"],L.map(x=>`<tr><td><b>${x.id}</b></td><td>${x.c}</td><td class="num">${x.lo.toFixed(2)}–${x.hi.toFixed(2)}</td><td class="small">${ddChips(x.dd,4)}</td><td class="num">${x.srcs.size}</td><td class="small">${don(x)}</td><td class="small">${esc(x.kg.slice(0,4).map(g=>g.name||g[0]||g).join(", "))||"–"}</td></tr>`));}
+document.addEventListener("click",e=>{const el=e.target.closest&&e.target.closest("#pmiOut [data-k]");if(el)pmiPick(el.getAttribute("data-k"));});
 function runPMI(){const out=$("#pmiOut");if(!out)return;if(!PMQ||!PMG){out.innerHTML=`<p class="small muted">Waiting for the meta-QTL and meta-GWAS results…</p>`;return;}
   const L=[];for(const q of PMQ.res){for(const g of PMG.sig){if(g.c!==q.c)continue;const lo=Math.max(q.lo,g.ldLo),hi=Math.min(q.hi,g.ldHi);if(hi<lo)continue;
       const recs=q.mem.map(p=>p.r).concat(g.mem.map(a=>a.r));const srcs=new Set([...q.srcs,...g.srcs]);const dis=[...new Set(recs.map(r=>r.disease))],dd=disSum(recs),multi=isMulti(dd);
@@ -3745,6 +3769,7 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
 </script>
 <script>
 /* Major genes explorer: chromosome histogram, species pie, bread wheat-origin genes */
+let MG_U=[],MG_TOP=new Set();
 (function(){const GC=new Set(["DG","CG","SG"]);
   const genes=dis=>Object.values(st.reports).filter(r=>GC.has(r.cls)&&(!dis||r.disease===dis));
   const spOf=r=>isWild(r)?(wildSpecies(r)||"Wild / alien (species not given)").split("; ")[0]:"Triticum aestivum (bread wheat)";
@@ -3755,15 +3780,23 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
     const mx=Math.max(1,...chr.map(c=>bw[c]+wd[c]));const W=640,H=260,l=40,b=34,t=16,bw_=(W-l-10)/chr.length;
     let h=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="Genes per chromosome" id="mgHist"><text x="${l}" y="12" font-size="11" font-weight="600">Named genes per chromosome (${U.length} genes)</text>`;
     const y=v=>H-b-(H-b-t)*v/mx;for(let k=0;k<=4;k++){const v=Math.round(mx*k/4);h+=`<line x1="${l}" x2="${W-10}" y1="${y(v)}" y2="${y(v)}" stroke="#ddd"/><text x="${l-4}" y="${y(v)+3}" font-size="9" text-anchor="end">${v}</text>`;}
-    chr.forEach((c,i)=>{const x=l+i*bw_+2,w=bw_-4;const y1=y(bw[c]),y2=y(bw[c]+wd[c]);h+=`<rect x="${x}" y="${y1}" width="${w}" height="${H-b-y1}" fill="#3b7d4f"><title>${c}: ${bw[c]} bread wheat</title></rect><rect x="${x}" y="${y2}" width="${w}" height="${y1-y2}" fill="#d9a441"><title>${c}: ${wd[c]} wild / alien</title></rect><text x="${x+w/2}" y="${H-b+12}" font-size="9" text-anchor="middle">${c}</text>`;});
+    chr.forEach((c,i)=>{const x=l+i*bw_+2,w=bw_-4;const y1=y(bw[c]),y2=y(bw[c]+wd[c]);h+=`<rect x="${x}" y="${y1}" width="${w}" height="${H-b-y1}" fill="#3b7d4f" data-g="ch|${c}|bw" style="cursor:pointer"><title>${c}: ${bw[c]} bread wheat</title></rect><rect x="${x}" y="${y2}" width="${w}" height="${y1-y2}" fill="#d9a441" data-g="ch|${c}|wd" style="cursor:pointer"><title>${c}: ${wd[c]} wild / alien</title></rect><text x="${x+w/2}" y="${H-b+12}" font-size="9" text-anchor="middle">${c}</text>`;});
     h+=`<rect x="${l}" y="${H-12}" width="10" height="8" fill="#3b7d4f"/><text x="${l+14}" y="${H-5}" font-size="9">Bread wheat origin</text><rect x="${l+120}" y="${H-12}" width="10" height="8" fill="#d9a441"/><text x="${l+134}" y="${H-5}" font-size="9">Wild / alien origin</text></svg>`;
     const sp={};U.forEach(r=>{const k=spOf(r);sp[k]=(sp[k]||0)+1;});const E=Object.entries(sp).sort((a,b)=>b[1]-a[1]);const top=E.slice(0,9),rest=E.slice(9).reduce((a,x)=>a+x[1],0);if(rest)top.push(["Other species",rest]);
     const PAL=["#3b7d4f","#d9a441","#4e79a7","#e15759","#76b7b2","#b07aa1","#f28e2b","#9c755f","#59a14f","#bab0ac"];const tot=top.reduce((a,x)=>a+x[1],0)||1;
     let p=`<svg viewBox="0 0 640 260" width="100%" style="max-width:640px" role="img" aria-label="Genes by species of origin" id="mgPie"><text x="10" y="12" font-size="11" font-weight="600">Named genes by species of origin</text>`;let a0=-Math.PI/2;const cx=130,cy=140,R=95;
     top.forEach(([k,v],i)=>{const a1=a0+2*Math.PI*v/tot;const large=a1-a0>Math.PI?1:0;const x0=cx+R*Math.cos(a0),y0=cy+R*Math.sin(a0),x1=cx+R*Math.cos(a1),y1=cy+R*Math.sin(a1);
-      p+=top.length===1?`<circle cx="${cx}" cy="${cy}" r="${R}" fill="${PAL[i]}"/>`:`<path d="M${cx},${cy} L${x0.toFixed(1)},${y0.toFixed(1)} A${R},${R} 0 ${large} 1 ${x1.toFixed(1)},${y1.toFixed(1)} Z" fill="${PAL[i%PAL.length]}" stroke="#fff"><title>${esc(k)}: ${v}</title></path>`;a0=a1;
+      const dg=esc("sp|"+k+"|");p+=top.length===1?`<circle cx="${cx}" cy="${cy}" r="${R}" fill="${PAL[i]}" data-g="${dg}" style="cursor:pointer"/>`:`<path d="M${cx},${cy} L${x0.toFixed(1)},${y0.toFixed(1)} A${R},${R} 0 ${large} 1 ${x1.toFixed(1)},${y1.toFixed(1)} Z" fill="${PAL[i%PAL.length]}" stroke="#fff" data-g="${dg}" style="cursor:pointer"><title>${esc(k)}: ${v}</title></path>`;a0=a1;
       p+=`<rect x="260" y="${30+i*21}" width="12" height="12" fill="${PAL[i%PAL.length]}"/><text x="278" y="${40+i*21}" font-size="11"><tspan font-style="italic">${esc(k)}</tspan> ${v} (${(100*v/tot).toFixed(0)}%)</text>`;});
-    p+=`</svg>`;box.innerHTML=h+p+`<p class="small muted">Each named gene is counted once per chromosome even when several papers report it. Origin is read from the gene name and the record's source note; genes without a stated alien donor are counted as bread wheat origin.</p>`;}
+    p+=`</svg>`;MG_U=U;MG_TOP=new Set(top.map(x=>x[0]));const dz={};U.forEach(r=>{dz[r.disease]=(dz[r.disease]||0)+1;});const rowsD=Object.entries(dz).sort((a,b)=>b[1]-a[1]).slice(0,14).map(x=>x[0]);
+    const hm=hmSVG("Named genes by disease and chromosome",rowsD,chr,(d,c)=>U.filter(r=>r.disease===d&&r.chr===c).length,"hm");
+    box.innerHTML=h+p+`<div style="overflow-x:auto;margin:6px 0">${hm}</div><p class="small muted" style="margin:0 0 4px">Click any bar, slice or heatmap cell to list the genes behind it with their resistance source.</p><div id="mgList"></div><p class="small muted">Each named gene is counted once per chromosome even when several papers report it. Origin is read from the gene name and the record's source note; genes without a stated alien donor are counted as bread wheat origin.</p>`;}
+  function pick(k){const [t,a,b]=k.split("|");const U=MG_U;const L=U.filter(r=>t==="ch"?r.chr===a&&(b==="wd"?isWild(r):!isWild(r)):t==="sp"?(a==="Other species"?!MG_TOP.has(spOf(r)):spOf(r)===a):r.disease===a&&r.chr===b).sort((x,y)=>CHRS.indexOf(x.chr)-CHRS.indexOf(y.chr)||(x.name||"").localeCompare(y.name||""));
+    const posOf=r=>{const x=co(r,MAIN)||{};return x.start!=null&&x.start!==""?`${fmt(x.start)}–${fmt(x.end)}`:(x.peak!=null&&x.peak!==""?fmt(x.peak):"–");};
+    const title=t==="ch"?`${a}: ${L.length} ${b==="wd"?"wild / alien-origin":"bread wheat-origin"} genes`:t==="sp"?`${a}: ${L.length} genes`:`${a} on ${b}: ${L.length} genes`;
+    detailList($("#mgList"),title,["Gene","Class","Disease","Chr","Position (v2.1, Mb)","Resistance source","Species of origin","Study"],L.map(r=>`<tr data-id="${esc(r.id)}" style="cursor:pointer"><td><b>${esc(r.name)}</b></td><td>${esc(r.cls)}</td><td class="small">${esc(r.disease)}</td><td>${esc(r.chr)}</td><td class="num">${posOf(r)}</td><td class="small">${esc(donorOf(r))||"–"}</td><td class="small"><i>${esc(spOf(r))}</i></td><td class="small">${esc(srcShort(r.source))}</td></tr>`));
+    const tb=$("#mgList tbody");if(tb)tb.onclick=e=>{const tr=e.target.closest("tr[data-id]");if(tr)renderDrawer(tr.dataset.id);};}
+  document.addEventListener("click",e=>{const el=e.target.closest&&e.target.closest("#mgViz [data-g],#mgViz [data-k]");if(el)pick(el.getAttribute("data-g")||el.getAttribute("data-k"));});
   function bw(){const out=$("#bwOut");const L=genes("").filter(r=>!isWild(r)).sort((a,b)=>CHRS.indexOf(a.chr)-CHRS.indexOf(b.chr)||(a.name||"").localeCompare(b.name||""));
     const posOf=r=>{const x=co(r,MAIN)||{};return x.start!=null&&x.start!==""?`${fmt(x.start)}–${fmt(x.end)}`:(x.peak!=null&&x.peak!==""?fmt(x.peak):"–");};
     const nm=new Set(L.map(r=>(r.name||"").replace(/\s+/g,"")));
