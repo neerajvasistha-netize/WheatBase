@@ -1032,11 +1032,14 @@ function qAuto(){const q=qStr();const SEL=window.WTM_clsSel;
   renderLegend();renderTable();
   const rw=$("#recWrap"),sb=$("#showRec");if(rw&&rw.hidden){rw.hidden=false;if(sb){sb.textContent="Hide records";sb.setAttribute("aria-expanded","true");}}}
 function trOk(r){const N=mapNames();return st.dOn.size>=N.length||st.dOn.has(r.disease);}
+/* record table: show only the locus name; markers, populations and type words stay in their own columns */
+function locName(n){let s=String(n==null?"":n),p;do{p=s;s=s.replace(/\s*[\(\[][^()\[\]]*[\)\]]/g,"");}while(s!==p);
+  s=s.replace(/\s{2,}/g," ").replace(/^[\s,;:]+|[\s,;:]+$/g,"").trim();return s||String(n);}
 function renderTable(){LODAVG=null;const list=filtered();renderIdeo(list);const rows=sorted(list.filter(trOk));
   const nd=rows.filter(r=>!anchored(r,st.asm)).length;
   $("#countLine").textContent=`${rows.length} of ${Object.keys(st.reports).length} reports shown${nd?` (${nd} without a position on ${st.asm})`:""}. Positions in Mb on IWGSC ${st.asm}; ⚑ marks a conversion to check (see record details).`;
   $("#tbl tbody").innerHTML=rows.length?rows.map(r=>{const c=co(r,st.asm)||{};const fl=c.flag&&!OKFLAGS.has(c.flag)?c.flag:"";const na=!anchored(r,st.asm);
-    const hq=qHit(r);return `<tr data-id="${r.id}"${hq?' class="qhit"':''}><td class="loc"><b>${hq?markQ(r.name):esc(r.name)}</b></td><td>${esc(r.cls)}</td>
+    const hq=qHit(r);return `<tr data-id="${r.id}"${hq?' class="qhit"':''}><td class="loc"${locName(r.name)!==String(r.name)?` title="${esc(r.name)}"`:""}><b>${hq?markQ(locName(r.name)):esc(locName(r.name))}</b></td><td>${esc(r.cls)}</td>
     <td><span class="dchip"><span class="sw" style="background:${DCOL[r.disease]||"#888"}"></span>${esc(r.disease)}</span></td>
     <td>${esc(c.chr||r.chr)}</td>${na?`<td class="num muted" colspan="3" title="No physical position in the paper; shown in the table only">${r.arm?esc(r.arm)+" arm only":"chromosome only"}</td>`:`<td class="num">${fmt(c.start)}</td><td class="num">${fmt(c.end)}</td><td class="num">${fmt(c.peak!=null&&c.peak!==""?c.peak:(c.start!=null&&c.end!=null&&c.start!==""?(+c.start + +c.end)/2:""))}${fl?` <span class="muted" title="${esc(FLAGTXT[fl]||fl)}">⚑</span>`:""}</td>`}
     <td class="small mono mk" title="${esc(r.marker)}">${esc(r.marker)}</td><td class="num">${lodCell(r)}</td><td><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></td><td class="small c-don">${isAP(donorOf(r))?'<span class="muted" title="Association study: the resistance comes from many panel members, not one genotype">'+esc(donorOf(r))+'</span>':esc(donorOf(r))}</td><td class="small c-cty">${esc(countryOf(r))}</td><td class="small ref">${srcLink(r.source)}</td></tr>`;}).join("")
