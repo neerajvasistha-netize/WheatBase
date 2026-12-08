@@ -10,7 +10,7 @@ for c in sorted(by):
     for s,e,sq in sorted(by[c]):
         L.append([s,e,off]);parts.append(sq);off+=len(sq)
     idx[c]=L
-    with gzip.GzipFile(f'/home/claude/wheatnhr-atlas/web/seq/{c}.txt.gz','wb',compresslevel=9,mtime=0) as fh: fh.write(''.join(parts).encode())
-    tot+=os.path.getsize(f'/home/claude/wheatnhr-atlas/web/seq/{c}.txt.gz')
+    open(f'/home/claude/wheatnhr-atlas/web/seq/{c}.txt','w').write(''.join(parts))
+    tot+=os.path.getsize(f'/home/claude/wheatnhr-atlas/web/seq/{c}.txt')
 json.dump(idx,open('/home/claude/wheatnhr-atlas/web/seq/index.json','w'),separators=(',',':'))
 print(len(d),'regions',round(tot/1e6,1),'MB gz', round(os.path.getsize('/home/claude/wheatnhr-atlas/web/seq/index.json')/1e3),'KB index')
