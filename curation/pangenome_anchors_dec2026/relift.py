@@ -1,15 +1,17 @@
 import json,glob,csv,os,re,sys,collections
-sys.path.insert(0,'/mnt/user-data/uploads/WheatNHR_liftover');import liftover_atlas as L
-c=json.load(open('/mnt/user-data/uploads/WheatNHR_liftover/output/_ref_cache.json'))
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','liftover_tools'));import liftover_atlas as L
+import gzip
+HERE=os.path.dirname(os.path.abspath(__file__))
+c=json.load(gzip.open(os.path.join(HERE,'..','liftover_tools','_ref_cache.json.gz'),'rt'))
 ref={g:tuple(v) for g,v in c['ref'].items()}
 v21={g:tuple(v) for g,v in c['v21'].items()}
 rev=collections.defaultdict(list);[rev[ch].append((g,(ch,p))) for g,(ch,p) in v21.items()]
 anc=collections.defaultdict(list);[anc[ch].append((g,(ch,p))) for g,(ch,p) in ref.items()]
 NAMES={"alchemy":"Alchemy","arinalrfor":"ArinaLrFor","jagger":"Jagger","julius":"Julius","kariega":"Kariega","lancer":"Lancer","landmark":"Landmark","mace":"Mace","mattis":"SY Mattis","norin61":"Norin 61","paragon":"Paragon","renan":"Renan","stanley":"Stanley"}
 T={}
-for f in sorted(glob.glob('/home/claude/work/anch/full/anchors_*.tsv')):
+for f in sorted(glob.glob(os.path.join(HERE,'anchors_*.tsv.gz'))):
     k=re.sub(r'anchors_Triticum_aestivum_','',os.path.basename(f)).split('.')[0]
-    T[NAMES[k]]={r['v11_gene']:(r['chr'],float(r['mid_Mb'])) for r in csv.DictReader(open(f),delimiter='\t')}
+    T[NAMES[k]]={r['v11_gene']:(r['chr'],float(r['mid_Mb'])) for r in csv.DictReader(gzip.open(f,'rt'),delimiter='\t')}
 REDO={'unmapped','few_anchors','wide_gap',None}
 GOOD={'ok':3,'inverted':2,'other_chromosome':1,'wide_gap':1,'few_anchors':0,'unmapped':-1,None:-2}
 def v1(r):
@@ -54,7 +56,7 @@ def fix(r):
         else: stat['kept']+=1
     return ch_
 if __name__=='__main__':
-    W='/home/claude/wheatnhr-atlas/web/'
+    W=os.path.join(HERE,'..','..','web')+'/'
     for f in sorted(glob.glob(W+'seed*.json')):
         try: d=json.load(open(f))
         except: continue

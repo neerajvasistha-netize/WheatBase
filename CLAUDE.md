@@ -25,6 +25,20 @@ Never edit the artifact without committing the same files here.
 Keep large data out of index.html where possible: put records in separate JSON files that the page
 loads, so updates stay small and can be synced.
 
+## GitHub is the complete copy; the Claude page has a size limit
+- This repository holds everything needed to rebuild and update the atlas: `web/` (the site), `curation/` (lists,
+  extraction scripts, source tables) and the tools in `curation/liftover_tools/` (gene-anchor liftover, RefSeq gene
+  cache, v1.1 to v2.1 ID map) and `curation/pangenome_anchors_dec2026/` (anchors for the 13 cultivar assemblies,
+  `relift.py`). Work from a clone of this repo; nothing should depend on files on the owner's Mac. When a session
+  needs data, take it from here first.
+- The Claude artifact can hold at most 256 MiB in one version (web/ is already about 240 MB) and the page cannot
+  fetch anything from other sites at run time, GitHub included. Before publishing new data files to the artifact,
+  check the size of `web/`. If a feature's data does not fit, keep it on GitHub/the website only and make the Claude
+  page fall back gracefully (as the primer tool does: 20 kb from NCBI on the website, the stored 6 kb copy in
+  `web/seq/` on the Claude page).
+- Large source data that the site does not load (full anchor sets, caches) goes under `curation/`, gzipped, with
+  each file under 100 MB (GitHub's per-file limit).
+
 ## Curation files
 All atlas-making material (paper lists, screening decisions, download trackers, curation notes) is kept in this
 repository under `curation/` (one subfolder per module, e.g. `curation/biotroph_papers/`). Update the files there
