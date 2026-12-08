@@ -17,13 +17,13 @@
 # Stop and re-run any time; finished papers are skipped.
 #
 #   install.packages(c("httr", "jsonlite"))     # once
-#   source("/Users/neerajvasistha/Downloads/Other_traits/download_remaining_paywalled.R")
+#   source("/Users/neerajvasistha/Downloads/WheatBase_PDFs_other_traits/download_remaining_paywalled.R")
 # ---------------------------------------------------------------------------
 
 library(httr)
 library(jsonlite)
 
-BASE_DIR      <- "/Users/neerajvasistha/Downloads/Other_traits"
+BASE_DIR      <- "/Users/neerajvasistha/Downloads/WheatBase_PDFs_other_traits"
 EMAIL         <- "neeraj.vasistha@rgu.ac.in"   # for Unpaywall only
 ELSEVIER_KEY  <- ""                            # paste your Elsevier API key here (optional)
 WILEY_TOKEN   <- ""                            # paste your Wiley TDM token here (optional)

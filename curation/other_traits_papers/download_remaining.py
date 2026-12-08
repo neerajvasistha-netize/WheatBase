@@ -2,7 +2,7 @@
 """Download the remaining WheatBase papers from Terminal (no extra installs).
 
 Run ON THE RGU CAMPUS NETWORK or RGU VPN (publishers give subscribed PDFs by network):
-    python3 ~/Downloads/Other_traits/download_remaining.py
+    python3 ~/Downloads/WheatBase_PDFs_other_traits/download_remaining.py
 
 Optional free keys (register with your RGU email) - paste below:
     Elsevier API key : https://dev.elsevier.com
@@ -14,7 +14,7 @@ run again to continue (finished papers are skipped).
 """
 import csv, json, os, re, sys, time, urllib.parse, urllib.request
 
-BASE_DIR     = os.path.expanduser("~/Downloads/Other_traits")
+BASE_DIR     = os.path.expanduser("~/Downloads/WheatBase_PDFs_other_traits")
 EMAIL        = "neeraj.vasistha@rgu.ac.in"   # Unpaywall only
 ELSEVIER_KEY = ""                            # optional
 WILEY_TOKEN  = ""                            # optional

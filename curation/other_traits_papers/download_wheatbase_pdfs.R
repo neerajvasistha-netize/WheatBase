@@ -11,7 +11,7 @@
 # Before running:
 #   install.packages(c("httr", "jsonlite", "readxl"))
 #   The list WheatBase_papers_not_yet_downloaded.xlsx must be in BASE_DIR (below).
-#   Run with: source("/Users/neerajvasistha/Downloads/Other_traits/download_wheatbase_pdfs.R")
+#   Run with: source("/Users/neerajvasistha/Downloads/WheatBase_PDFs_other_traits/download_wheatbase_pdfs.R")
 #
 # The script can be stopped and run again: PDFs already saved are skipped.
 # Results are written to download_log.csv (one row per paper).
@@ -22,7 +22,7 @@ library(jsonlite)
 library(readxl)
 
 EMAIL     <- "neeraj.vasistha@rgu.ac.in"           # used only for the Unpaywall API
-BASE_DIR  <- "/Users/neerajvasistha/Downloads/Other_traits"
+BASE_DIR  <- "/Users/neerajvasistha/Downloads/WheatBase_PDFs_other_traits"
 LIST_FILE <- file.path(BASE_DIR, "WheatBase_papers_not_yet_downloaded.xlsx")
 SHEET     <- "Not yet downloaded"
 OUT_DIR   <- BASE_DIR                                 # PDFs are saved straight into this folder
