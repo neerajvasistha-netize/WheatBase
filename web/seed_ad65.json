@@ -33,8 +33,8 @@
 },
 "Alchemy": {
 "chr": "1B",
-"flag": "unmapped",
-"qc": "tag not found on 1B; nearest match 1A 13,586,731 bp with 1 mismatch (probably the homoeologous copy), not used"
+"flag": "ok",
+"peak": 21.377
 },
 "ArinaLrFor": {
 "chr": "1B",
@@ -155,8 +155,8 @@
 },
 "Jagger": {
 "chr": "7A",
-"flag": "unmapped",
-"qc": "tag not found (more than 3 mismatches)"
+"flag": "ok",
+"peak": 741.356
 },
 "Julius": {
 "chr": "7A",
@@ -190,8 +190,8 @@
 },
 "Norin 61": {
 "chr": "7A",
-"flag": "unmapped",
-"qc": "tag not found (more than 3 mismatches)"
+"flag": "ok",
+"peak": 734.277
 },
 "Paragon": {
 "chr": "7A",
@@ -207,8 +207,8 @@
 },
 "SY Mattis": {
 "chr": "7A",
-"flag": "unmapped",
-"qc": "tag not found (more than 3 mismatches)"
+"flag": "ok",
+"peak": 735.27
 },
 "Stanley": {
 "chr": "7A",
@@ -743,8 +743,8 @@
 },
 "Mace": {
 "chr": "1A",
-"flag": "unmapped",
-"qc": "tag not found (more than 3 mismatches)"
+"flag": "inverted",
+"peak": 557.153
 },
 "Norin 61": {
 "chr": "1A",
@@ -829,8 +829,8 @@
 },
 "Julius": {
 "chr": "6A",
-"flag": "unmapped",
-"qc": "tag not found on 6A; nearest match 6B 12,682,606 bp with 3 mismatches (homoeologous copy), not used"
+"flag": "ok",
+"peak": 10.499
 },
 "Kariega": {
 "chr": "6A",
@@ -870,8 +870,8 @@
 },
 "Renan": {
 "chr": "6A",
-"flag": "unmapped",
-"qc": "tag not found on 6A; nearest match 6B 13,126,235 bp with 3 mismatches (homoeologous copy), not used"
+"flag": "ok",
+"peak": 5.799
 },
 "SY Mattis": {
 "chr": "6A",
@@ -1031,8 +1031,8 @@
 },
 "Alchemy": {
 "chr": "2A",
-"flag": "unmapped",
-"qc": "tag not found (more than 3 mismatches)"
+"flag": "inverted",
+"peak": 634.198
 },
 "ArinaLrFor": {
 "chr": "2A",
@@ -1141,8 +1141,8 @@
 },
 "Alchemy": {
 "chr": "1B",
-"flag": "unmapped",
-"qc": "tag not found (more than 3 mismatches)"
+"flag": "ok",
+"peak": 510.837
 },
 "ArinaLrFor": {
 "chr": "1B",
@@ -1200,8 +1200,8 @@
 },
 "Renan": {
 "chr": "1B",
-"flag": "unmapped",
-"qc": "tag matches several sites equally well (1B 598,334,117 bp, 1B 611,096,467 bp, 0 mismatches); not placed"
+"flag": "ok",
+"peak": 598.327
 },
 "SY Mattis": {
 "chr": "1B",

@@ -30,6 +30,84 @@
 "start": 698.529,
 "end": 709.77,
 "flag": "converted from RefSeq v2.1"
+},
+"Alchemy": {
+"chr": "5A",
+"flag": "ok",
+"start": 562.583,
+"end": 568.69
+},
+"ArinaLrFor": {
+"chr": "5A",
+"flag": "ok",
+"start": 695.902,
+"end": 710.019
+},
+"Jagger": {
+"chr": "5A",
+"flag": "ok",
+"start": 700.71,
+"end": 710.821
+},
+"Julius": {
+"chr": "5A",
+"flag": "ok",
+"start": 696.466,
+"end": 707.345
+},
+"Kariega": {
+"chr": "5A",
+"flag": "ok",
+"start": 702.411,
+"end": 714.323
+},
+"Lancer": {
+"chr": "5A",
+"flag": "inverted",
+"start": 694.887,
+"end": 705.761
+},
+"Landmark": {
+"chr": "5A",
+"flag": "ok",
+"start": 700.027,
+"end": 710.18
+},
+"Mace": {
+"chr": "5A",
+"flag": "ok",
+"start": 690.051,
+"end": 698.667
+},
+"SY Mattis": {
+"chr": "5A",
+"flag": "ok",
+"start": 688.493,
+"end": 697.816
+},
+"Norin 61": {
+"chr": "5A",
+"flag": "ok",
+"start": 699.728,
+"end": 709.693
+},
+"Paragon": {
+"chr": "5A",
+"flag": "inverted",
+"start": 1.393,
+"end": 14.628
+},
+"Renan": {
+"chr": "5A",
+"flag": "ok",
+"start": 701.503,
+"end": 712.539
+},
+"Stanley": {
+"chr": "5A",
+"flag": "ok",
+"start": 701.66,
+"end": 715.32
 }
 }
 },
@@ -231,8 +309,8 @@
 },
 "Paragon": {
 "chr": "5A",
-"peak": 876.671,
-"flag": "wide_gap"
+"flag": "inverted",
+"peak": 55.628
 },
 "Renan": {
 "chr": "5A",
