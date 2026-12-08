@@ -3991,7 +3991,13 @@ const TOUR=[
  ["#phenomics","[data-gid='phdis']","Phenotypic tools: identify a disease and its severity from a leaf photo, and measure leaf health, seed health and root system architecture."],
  ["#browse","#ctbNav","Contribute new records or corrections, or join the WheatBase group. Every submission is checked by the curator. Ask me anything with the Ask button."]];
 const TT={i:0,auto:false,timer:null,tts:null};
-async function startTour(){TT.i=0;TT.auto=true;TT.tts=await claudeNs("tts");tourShow();}
+function webTTS(){const S=window.speechSynthesis;if(!S||typeof SpeechSynthesisUtterance==="undefined")return null;let vs=[];const pick=()=>{vs=S.getVoices()||[];};pick();try{S.addEventListener("voiceschanged",pick);}catch(e){}
+  const voice=()=>vs.find(v=>/^en(-|_)(IN|GB|US)/i.test(v.lang)&&/natural|google|samantha|daniel|rishi|veena/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang))||null;
+  return {speak(txt){return new Promise((res,rej)=>{try{S.cancel();const u=new SpeechSynthesisUtterance(txt);const v=voice();if(v)u.voice=v;u.lang=(v&&v.lang)||"en-GB";u.rate=1;u.onend=()=>res();u.onerror=e=>(e&&(e.error==="interrupted"||e.error==="canceled"))?rej({code:"viewer_stopped"}):rej({code:"error"});S.speak(u);/* Chrome pauses long utterances: keep it going */const k=setInterval(()=>{if(!S.speaking){clearInterval(k);return;}S.pause();S.resume();},10000);u.addEventListener("end",()=>clearInterval(k));u.addEventListener("error",()=>clearInterval(k));}catch(e){rej({code:"error"});}});},stop(){try{S.cancel();}catch(e){}}};}
+async function startTour(){TT.i=0;TT.auto=true;
+  /* outside the Claude page (GitHub website) use the browser's own speech; start it inside the click so browsers allow audio */
+  let w=null;if(!(window.claude&&window.claude.use)){w=webTTS();if(w){try{const u=new SpeechSynthesisUtterance(" ");u.volume=0;window.speechSynthesis.speak(u);}catch(e){}}}
+  TT.tts=w||await claudeNs("tts")||webTTS();tourShow();}
 function tourEnd(){clearTimeout(TT.timer);const o=$("#tourOv");if(o)o.remove();try{TT.tts&&TT.tts.stop();}catch(e){}}
 function tourShow(){clearTimeout(TT.timer);const [h,sel,txt]=TOUR[TT.i];if(location.hash!==h)location.hash=h;
   setTimeout(()=>{let o=$("#tourOv");if(!o){o=document.createElement("div");o.id="tourOv";o.innerHTML=`<div class="tour-hl" id="tourHl"></div><div class="tour-card" id="tourCard" role="dialog" aria-live="polite"></div>`;document.body.appendChild(o);}
@@ -3999,9 +4005,9 @@ function tourShow(){clearTimeout(TT.timer);const [h,sel,txt]=TOUR[TT.i];if(locat
     if(el){el.scrollIntoView({block:"center",behavior:"smooth"});}
     setTimeout(()=>{if(el){const r=el.getBoundingClientRect();hl.style.cssText=`display:block;left:${r.left-6}px;top:${r.top-6}px;width:${r.width+12}px;height:${Math.min(r.height+12,window.innerHeight*.7)}px`;const below=r.bottom+180<window.innerHeight;card.style.left=Math.max(12,Math.min(window.innerWidth-372,r.left))+"px";card.style.top=(below?r.bottom+14:Math.max(12,r.top-190))+"px";}else{hl.style.display="none";card.style.left="50%";card.style.top="30%";card.style.transform="translateX(-50%)";}
       card.innerHTML=`<div class="small muted">Step ${TT.i+1} of ${TOUR.length}</div><p style="margin:6px 0 10px">${H(txt)}</p><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn" type="button" id="tPrev"${TT.i?"":" disabled"}>Back</button><button class="btn primary" type="button" id="tNext">${TT.i===TOUR.length-1?"Finish":"Next"}</button><button class="btn" type="button" id="tAuto">${TT.auto?"Pause":"Play"}</button><button class="btn" type="button" id="tEnd">Close</button></div>`;
-      $("#tPrev").onclick=()=>{TT.i--;tourShow();};$("#tNext").onclick=()=>{if(TT.i>=TOUR.length-1){tourEnd();return;}TT.i++;tourShow();};$("#tEnd").onclick=tourEnd;$("#tAuto").onclick=()=>{TT.auto=!TT.auto;tourShow();};
+      $("#tPrev").onclick=()=>{TT.i--;tourShow();};$("#tNext").onclick=()=>{if(TT.i>=TOUR.length-1){tourEnd();return;}TT.i++;tourShow();};$("#tEnd").onclick=tourEnd;$("#tAuto").onclick=()=>{TT.auto=!TT.auto;if(!TT.auto){try{TT.tts&&TT.tts.stop();}catch(e){}}tourShow();};
       const adv=()=>{if(TT.auto&&TT.i<TOUR.length-1){TT.i++;tourShow();}};
-      if(TT.auto){if(TT.tts){TT.tts.speak(txt).then(()=>{TT.timer=setTimeout(adv,700);}).catch(()=>{TT.timer=setTimeout(adv,6500);});}else TT.timer=setTimeout(adv,Math.max(5000,txt.length*55));}},350);},250);}
+      if(TT.auto){if(TT.tts){const me=TT.i;TT.tts.speak(txt).then(()=>{if(TT.i===me)TT.timer=setTimeout(adv,700);}).catch(e=>{if(TT.i===me&&!(e&&e.code==="viewer_stopped"))TT.timer=setTimeout(adv,6500);});}else TT.timer=setTimeout(adv,Math.max(5000,txt.length*55));}},350);},250);}
 /* ---------- styles and wiring ---------- */
 function css(){const st_=document.createElement("style");st_.textContent=`.as-fab{position:fixed;right:18px;bottom:18px;z-index:60;border-radius:24px;padding:10px 16px;background:#1f5c3f;color:#fff;border:0;box-shadow:0 6px 18px rgba(0,0,0,.2);font-weight:600;cursor:pointer}
 .as-panel{position:fixed;right:18px;bottom:72px;z-index:61;width:min(380px,calc(100vw - 32px));height:min(520px,70vh);background:var(--card,#fff);border:1px solid var(--line,#ddd);border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.22);display:flex;flex-direction:column}
