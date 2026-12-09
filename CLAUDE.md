@@ -41,6 +41,18 @@ loads, so updates stay small and can be synced.
 - Large source data that the site does not load (full anchor sets, caches) goes under `curation/`, gzipped, with
   each file under 100 MB (GitHub's per-file limit).
 
+## When the owner supplies new loci (standing rule)
+Update every part of the atlas in the same change, not only the records:
+1. Records: new `web/seed_*.json` file(s) (<4 MB each) listed in index.html's seed list; skip papers already in the atlas (DOI),
+   drop rows whose chromosome contradicts the locus name and exact duplicate rows; never invent values the source lacks.
+2. Positions: RefSeq v1.0 and v2.1 (liftover_tools) and all 13 cultivars (`curation/pangenome_anchors_dec2026/relift.py`).
+3. Traits: map to existing DIS traits; add a DIS entry only when nothing fits.
+4. Papers list: one `PA_` entry per new source in `seed_ab01.json`, citation checked against Crossref.
+5. Tools and analyses read st.reports live (home statistics, trait menu, map, records table, Meta-QTL, Meta-GWAS, Mega locus viewer,
+   Genomic interval search, Candidate gene mapping, Marker mapping, Annotate hits, Major genes explorer, CSV): after the import,
+   load the page headless and confirm the new records appear in the statistics, the trait menu and a Meta-QTL/Meta-GWAS run.
+6. Curation note and scripts under `curation/<module>/`; check the artifact size before publishing.
+
 ## Curation files
 All atlas-making material (paper lists, screening decisions, download trackers, curation notes) is kept in this
 repository under `curation/` (one subfolder per module, e.g. `curation/biotroph_papers/`). Update the files there
