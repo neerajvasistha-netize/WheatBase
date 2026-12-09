@@ -36,6 +36,8 @@ loads, so updates stay small and can be synced.
   check the size of `web/`. If a feature's data does not fit, keep it on GitHub/the website only and make the Claude
   page fall back gracefully (as the primer tool does: 20 kb from NCBI on the website, the stored 6 kb copy in
   `web/seq/` on the Claude page).
+- Kept on GitHub/the website only (removed from the Claude artifact, Dec 2026): `web/gb/prom_*.txt` (promoter sequences, ~72 MB).
+  Do not publish them to the artifact; the promoter tool on the Claude page tells users to open the website.
 - Large source data that the site does not load (full anchor sets, caches) goes under `curation/`, gzipped, with
   each file under 100 MB (GitHub's per-file limit).
 
