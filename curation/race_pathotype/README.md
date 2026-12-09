@@ -9,5 +9,5 @@ overlap >= 75%, or (3) first author + year from the citation/short name/key, acc
 of that author and year has the record's trait. The value is copied exactly as written in the sheet and stored as
 `race` under `sources` in web/seed_fields.json.
 
-Display (index.html, raceOf): pathogen/pest traits show the stored value; the sheet text is shown unchanged; biotic records with no match show "Not yet recorded"; abiotic, yield and other traits
+Display (index.html, raceOf): pathogen/pest traits show the stored value; the sheet text is shown unchanged; biotic records with no match show "Not available"; abiotic, yield and other traits
 show "Not applicable (not a pathogen or pest trait)".
