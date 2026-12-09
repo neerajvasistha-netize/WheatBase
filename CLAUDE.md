@@ -44,7 +44,8 @@ loads, so updates stay small and can be synced.
 ## When the owner supplies new loci (standing rule)
 Update every part of the atlas in the same change, not only the records:
 1. Records: new `web/seed_*.json` file(s) (<4 MB each) listed in index.html's seed list; skip papers already in the atlas (DOI),
-   drop rows whose chromosome contradicts the locus name and exact duplicate rows; never invent values the source lacks.
+   drop rows whose chromosome contradicts the locus name and duplicate rows of the SAME reference (same DOI); the same locus
+   reported by different references is always kept, one record per reference; never invent values the source lacks.
 2. Positions: RefSeq v1.0 and v2.1 (liftover_tools) and all 13 cultivars (`curation/pangenome_anchors_dec2026/relift.py`).
 3. Traits: map to existing DIS traits; add a DIS entry only when nothing fits.
 4. Papers list: one `PA_` entry per new source in `seed_ab01.json`, citation checked against Crossref.

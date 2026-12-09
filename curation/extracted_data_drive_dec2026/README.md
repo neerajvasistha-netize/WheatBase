@@ -10,12 +10,13 @@ Pipeline (load.py -> cr*.py -> build.py -> place.py -> pangenome relift.py):
 - Position, in order: marker/gene positions marked "Verified" in Independent_and_v21_Coords (grade B); v2.1 coordinates in that
   sheet; the published physical interval when an assembly is stated and the interval is not reversed and <=150 Mb (grade C);
   the marker in the atlas marker table (grade C, in silico). Otherwise the record is kept with its chromosome only (grade D).
-- Dropped: rows whose locus name carries a chromosome different from the chromosome column (179), exact duplicate rows of the same
-  study/locus/position (3,716; one per environment in the sheet).
+- Dropped: rows whose locus name carries a chromosome different from the chromosome column (179), duplicate rows of the same reference
+  (same DOI) and locus/position/marker (3,719; mostly one row per environment). The same locus reported by different
+  references is kept (one record per reference). Two PDFs of one paper (Liao et al. 2008) were merged into one source.
 - Trait: workbook category -> atlas trait; 14_Photosynthesis and 20_Genomic_Tools_Diversity_Other QTL names are read by prefix
   (QPh, QHd, QTkw ...); the rest of 20_ goes to the new trait "Other agronomic traits".
 - "Gene" rows (all "Predicted candidate") are entered as MTA with "(predicted candidate gene)" in the note.
 - Citations rebuilt from Crossref (DOI from the sheet, or looked up by title where the sheet reference was broken: titlefix.json);
   2 of 661 studies keep the sheet/filename citation.
 - LOD, PVE, P value and favourable allele/donor columns are empty in the workbooks, so those fields stay empty.
-Result: web/seed_dx01-04.json, 13,394 records (DX-00001...), 5,988 with positions; 661 papers added to the Papers list.
+Result: web/seed_dx01-04.json, 13,391 records (DX-00001...), with positions where available; 660 papers added to the Papers list.
