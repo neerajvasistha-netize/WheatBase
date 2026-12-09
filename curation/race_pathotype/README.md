@@ -11,3 +11,9 @@ of that author and year has the record's trait. The value is copied exactly as w
 
 Display (index.html, raceOf): pathogen/pest traits show the stored value; the sheet text is shown unchanged; biotic records with no match show "Not available"; abiotic, yield and other traits
 show "Not applicable (not a pathogen or pest trait)".
+
+## Country and genotype for abiotic stress and other traits (9 Dec 2026)
+fields_match.py matches the sources of non-biotic records to the Abiotic_Stress_Papers, Yield_Other_Traits_Papers and
+General_Wheat_Papers sheets (Biotic sheet as fallback) by DOI, title, or a unique first author + year, and copies
+"Research Conducted Country & Location" (-> sources.country) and "Genotype(s) Responsible for Desirable Trait / Panel & Size"
+(-> sources.donor) into web/seed_fields.json exactly as written. A record's own country/donor value still wins.
