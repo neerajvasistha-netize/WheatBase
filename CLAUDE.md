@@ -38,6 +38,10 @@ loads, so updates stay small and can be synced.
   `web/seq/` on the Claude page).
 - Kept on GitHub/the website only (removed from the Claude artifact, Dec 2026): `web/gb/prom_*.txt` (promoter sequences, ~72 MB).
   Do not publish them to the artifact; the promoter tool on the Claude page tells users to open the website.
+- When the Claude artifact is full (owner's standing instruction): ALWAYS update GitHub/the website completely anyway, and publish to
+  the artifact only what fits under the limit (code first, then seed files). Seed files that do not fit stay listed in index.html; the
+  Claude page skips a missing seed (404) and shows a note pointing to the website (`#website-only-note`). Tell the owner which files
+  are website-only.
 - Large source data that the site does not load (full anchor sets, caches) goes under `curation/`, gzipped, with
   each file under 100 MB (GitHub's per-file limit).
 
