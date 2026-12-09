@@ -30,3 +30,7 @@ only where the sheet gives one, 'None' treated as empty).
 Genotype column shortened at the owner's request (9 Dec 2026): each sheet sentence was read and reduced to the genotype/cross names and
 population or panel size that the sentence itself states (e.g. "Hanxuan 10 × Lumai 14, 150 DH lines", "207 accessions"); nothing was
 added that the sentence does not contain. Sentences that name no study material were left empty (60 of 647). Mapping in genotype_short/.
+Desirable-allele genotypes (9 Dec 2026): WheatBase_Desirable_Allele_Genotypes.xlsx (owner's Gemini run; 1,303 loci with a genotype).
+Matched by DOI -> Study_ID, locus name and chromosome to 661 DX records and written as record-level donor in seed_fields.json
+(overrides the study-level cross/panel). Rejected: 277 non-names ("the", numbers) and 71 genotypes that are not one of the stated
+parents of the cross (abbreviations such as YM12 = Yangmai 12 accepted). Map in genotype_short/desirable_allele_by_record.json.
