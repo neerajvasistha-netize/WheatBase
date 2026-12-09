@@ -130,7 +130,7 @@ for x in L:
        'curation':"owner's extraction (Dec 2026)",
        'evidence':'','note':note,'asm':{}}
     if ref=='RefSeq v2.1' and s is not None: r['asm']['RefSeq v2.1']={'chr':ch,'flag':'as_reported','start':round(s/1e6,3),'end':round(e/1e6,3)}
-    cm=re.findall(r'(?<![0-9])([1-7][ABD])(?![0-9a-z])',r['name'])
+    cm=re.findall(r'(?<![0-9A-Za-z])([1-7][ABD])(?![0-9])',r['name'])
     if cm and r['chr'] not in cm: skip['chromosome in name differs from the chromosome column (dropped)']+=1; k-=1; continue
     dk=((srcs[key]['url'] or key).lower(),r['name'],r['chr'],r['start'],r['end'],r['marker'],r['disease'])  # same reference only; identical loci from different references are kept
     if dk in SEEN: skip['duplicate row (same study, locus, position)']+=1; k-=1; continue
