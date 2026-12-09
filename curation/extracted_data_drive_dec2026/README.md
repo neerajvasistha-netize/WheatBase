@@ -27,3 +27,6 @@ Location" -> sources.country and "Genotype(s) Responsible for Desirable Trait / 
 copied exactly as written, for the 660 DX sources (by Study_ID) and 2 existing atlas sources (by DOI), only where empty.
 Updated the same day from the owner's corrected WheatBase_Genotypes_and_Countries_1.xlsx (replaces the first file's values; country now
 only where the sheet gives one, 'None' treated as empty).
+Genotype column shortened at the owner's request (9 Dec 2026): each sheet sentence was read and reduced to the genotype/cross names and
+population or panel size that the sentence itself states (e.g. "Hanxuan 10 × Lumai 14, 150 DH lines", "207 accessions"); nothing was
+added that the sentence does not contain. Sentences that name no study material were left empty (60 of 647). Mapping in genotype_short/.
