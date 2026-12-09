@@ -17,3 +17,9 @@ fields_match.py matches the sources of non-biotic records to the Abiotic_Stress_
 General_Wheat_Papers sheets (Biotic sheet as fallback) by DOI, title, or a unique first author + year, and copies
 "Research Conducted Country & Location" (-> sources.country) and "Genotype(s) Responsible for Desirable Trait / Panel & Size"
 (-> sources.donor) into web/seed_fields.json exactly as written. A record's own country/donor value still wins.
+
+## Removed (9 Dec 2026)
+At the owner's request the values taken from the summary sheet (race/pathotype/isolate, and the country and genotype
+added for abiotic and other traits) were removed again; web/seed_fields.json is back to its state before 9 Dec.
+The Race / pathotype / isolate column stays (empty for pathogen and pest traits until the owner supplies values;
+"Not applicable" for other traits). The matching scripts here can be rerun on a corrected sheet.
