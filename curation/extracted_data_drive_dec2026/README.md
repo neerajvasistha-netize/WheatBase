@@ -25,3 +25,5 @@ Result: web/seed_dx01-04.json, 13,386 records (DX-00001...), with positions wher
 WheatBase_Genotypes_and_Countries.xlsx (owner-supplied, sheet Genotypes_and_Countries, 1,914 studies): "Research Conducted Country &
 Location" -> sources.country and "Genotype(s) Responsible for Desirable Trait / Panel & Size" -> sources.donor in web/seed_fields.json,
 copied exactly as written, for the 660 DX sources (by Study_ID) and 2 existing atlas sources (by DOI), only where empty.
+Updated the same day from the owner's corrected WheatBase_Genotypes_and_Countries_1.xlsx (replaces the first file's values; country now
+only where the sheet gives one, 'None' treated as empty).
