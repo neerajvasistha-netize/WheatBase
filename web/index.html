@@ -2562,12 +2562,12 @@ let PMI=null;
 /* Shared chart helpers: trait x chromosome heatmap and the clickable "what is behind this" list */
 function hmSVG(title,rows,cols,cnt,key,note){if(!rows.length)return"";const cw=26,rh=20,l=Math.min(230,10+Math.max(...rows.map(r=>r.length))*6.2),t=34,W=l+cols.length*cw+12,H=t+rows.length*rh+30;let mx=1;rows.forEach(r=>cols.forEach(c=>{mx=Math.max(mx,cnt(r,c));}));
   const col=v=>{if(!v)return"#f4f6f4";const f=Math.pow(v/mx,.6);const a=[232,244,234],b=[20,92,58];return`rgb(${a.map((x,i)=>Math.round(x+(b[i]-x)*f)).join(",")})`;};
-  let h=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="${esc(title)}"><text x="4" y="13" font-size="11" font-weight="600">${esc(title)}</text>`;
+  let h=`<div class="hm-hint">&#128070; <b>Tap or click any numbered square</b> to see the ${/gene/i.test(title)?"genes":"loci"} in it; the list opens just below the charts. The number is how many ${/gene/i.test(title)?"genes":"loci"}; darker squares have more.</div><svg class="hm-svg" viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="${esc(title)}"><text x="4" y="13" font-size="11" font-weight="600">${esc(title)}</text>`;
   cols.forEach((c,j)=>{h+=`<text x="${l+j*cw+cw/2}" y="${t-6}" font-size="9" text-anchor="middle">${c}</text>`;});
   rows.forEach((r,i)=>{h+=`<text x="${l-6}" y="${t+i*rh+rh/2+3}" font-size="10" text-anchor="end">${esc(r.length>36?r.slice(0,35)+"…":r)}</text>`;
     cols.forEach((c,j)=>{const v=cnt(r,c);h+=`<rect x="${l+j*cw+1}" y="${t+i*rh+1}" width="${cw-2}" height="${rh-2}" rx="3" fill="${col(v)}" ${v?`data-k="${esc(key+"|"+r+"|"+c)}" style="cursor:pointer"`:""}><title>${esc(r)} on ${c}: ${v}</title></rect>`;
       if(v)h+=`<text x="${l+j*cw+cw/2}" y="${t+i*rh+rh/2+3}" font-size="9" text-anchor="middle" fill="${v/mx>.45?"#fff":"#1d2b22"}" pointer-events="none">${v}</text>`;});});
-  h+=`<text x="4" y="${H-8}" font-size="9" fill="#5b6b60">${esc(note||"Darker = more; click a cell to list what is behind it.")}</text></svg>`;return h;}
+  h+=`<text x="4" y="${H-8}" font-size="9" fill="#5b6b60">${esc(note||"Darker = more loci. Tap a numbered square to list them.")}</text></svg>`;return h;}
 function detailList(box,title,head,rows){if(!box)return;box.innerHTML=`<div class="panel" style="padding:10px 12px;margin:8px 0;border:1px solid var(--line);border-radius:10px"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b>${esc(title)}</b><button type="button" class="btn" data-close>Close</button></div><div class="tscroll" style="max-height:360px;overflow:auto;margin-top:6px"><table class="tbl"><thead><tr>${head.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div></div>`;
   box.querySelector("[data-close]").onclick=()=>{box.innerHTML="";};box.scrollIntoView({behavior:"smooth",block:"nearest"});}
 /* Mega locus viewer: histogram of mega loci per chromosome (multi-trait stacked) and pie of loci by main trait */
@@ -4074,5 +4074,6 @@ document.readyState==="loading"?document.addEventListener("DOMContentLoaded",ini
 </script>
 <style id="firstcol-nowrap">th:first-child,td:first-child{white-space:nowrap}td.wrap1,th.wrap1{white-space:normal;min-width:180px}</style>
 <script id="firstcol-js">(function(){let q=0;function run(){q=0;document.querySelectorAll("tr>td:first-child:not([data-fc]),tr>th:first-child:not([data-fc])").forEach(c=>{c.setAttribute("data-fc","1");if((c.textContent||"").trim().length>40)c.classList.add("wrap1")})}new MutationObserver(()=>{if(!q)q=setTimeout(run,150)}).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener("DOMContentLoaded",run);})();</script>
+<style id="hm-hint-css">.hm-hint{display:inline-block;margin:6px 0 4px;padding:6px 10px;border-radius:8px;background:#fff7d6;border:1px solid #e6c65a;color:#4a3b00;font-size:13px}.hm-svg rect[data-k]:hover{stroke:#c9a227;stroke-width:2}</style>
 </body>
 </html>
