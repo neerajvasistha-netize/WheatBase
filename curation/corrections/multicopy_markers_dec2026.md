@@ -1,0 +1,5 @@
+# Markers with several positions on the same chromosome (10 Dec 2026)
+
+Owner's request: check loci placed from a marker that occurs at more than one place.
+Audit of all positioned records placed from the atlas marker table or by in silico PCR (16,132): the marker of 12 record copies (10 loci) has two copies more than 10 Mb apart on the record's own chromosome, and the position used sits on one of them. Positions were not changed (the source gives no basis to choose); every copy is listed in the note and grades A/B were lowered to C. List: multicopy_markers_dec2026.tsv. Script: multicopy_markers_dec2026.py. Live database records S44-047 and S101-001 updated in the database and in web/seed_live.json.
+Copies 1-10 Mb apart (e.g. Xgwm210 1.3/3.4 Mb, Xgwm371 446.0/447.2 Mb) do not change the placement and were left as they are. Markers that also map to other chromosomes were placed on the chromosome the source states, so they need no change. In silico PCR products with two copies (Xu et al. 2022: 6D116-9, 7D104) were already noted in their records.

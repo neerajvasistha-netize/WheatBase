@@ -1,0 +1,13 @@
+seed	id	source	marker	chr	assembly	position_used_Mb	all_positions_Mb
+seed_cgsw.json	K0238	CGS_10344	Xwmc366	3B	RefSeq v1.0	230.03	230.03; 312.86
+seed_cgsw.json	K0370	Kumar2009TAG	Xgwm67	5B	RefSeq v1.0	315.53	304.45; 315.53
+seed_cgsw.json	K0445	CGS_10797	Xgwm67	5B	RefSeq v1.0	315.53	304.45; 315.53
+seed_ad71.json	K0409	CGS_10717	Xgwm666	3A	RefSeq v1.0	723.89	180.03; 723.89
+seed_ad82.json	PM-0001	PM_jcj201404009	Xwmc366	3B	RefSeq v1.0	230.03	230.03; 312.86
+seed_ad97.json	K0370	Kumar2009TAG	Xgwm67	5B	RefSeq v1.0	315.53	304.45; 315.53
+seed_ad98.json	SH-1567	PZ_022eac55e2	Xgwm666	3A	RefSeq v1.0	180.03	180.03; 723.89
+seed_ad98.json	SH-1572	P94_s1068100999597	Psp3027	1A	RefSeq v1.0	32.08	32.08; 85.36
+seed_live.json	S101-001	Arraiano2007TAG	Xgwm67	5B	RefSeq v1.0	315.53	304.45; 315.53
+seed_live.json	S44-047	A_STB_013	gwm666	3A	RefSeq v1.0	180.03	180.03; 723.89
+seed_ad64.json	S101-001	Arraiano2007TAG	Xgwm67	5B	RefSeq v1.0	315.53	304.45; 315.53
+seed_ab06.json	AB-09618	AB_Rebetzke2008	gwm67	5B	RefSeq v1.0	304.45	304.45; 315.53
