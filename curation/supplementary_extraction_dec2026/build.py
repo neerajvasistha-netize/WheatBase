@@ -24,7 +24,7 @@ def trait(r):
         return 'Other agronomic traits'
     if c.startswith('Abiotic') and 'heat' in tl: return 'Heat stress'
     if c in CAT: return CAT[c]
-    if t=='Cd': return 'Cadmium accumulation'
+    if t=='Cd': return 'Cadmium Toxicity'
     if t in ELEM: return 'Grain quality'
     if re.match(r'(?i)FT(begin|end)|flowering time|heading',t): return 'Phenology'
     return 'Other agronomic traits'

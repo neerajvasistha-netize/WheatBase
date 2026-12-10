@@ -20,7 +20,7 @@ def trait(r):
     if c=='Disease: Powdery mildew' and t=='PM': return 'Powdery mildew'
     if c.startswith('Abiotic') and 'Heat susceptibility' in t: return 'Heat stress'
     if c in CAT: return CAT[c]
-    if t=='Cd': return 'Cadmium accumulation'
+    if t=='Cd': return 'Cadmium Toxicity'
     if t in ELEM: return 'Grain quality'
     return 'Other agronomic traits'
 v=lambda x:'' if str(x).strip().lower() in('ns','nan','none','') else str(x).strip()
