@@ -57,3 +57,6 @@ mmc18 (genotypes of known plant-height loci), mmc19 (cloning/expression primers)
 
 ## Yang et al. 2022 (10.3389/fpls.2022.899292), owner-supplied Data Sheet 1 (10 Dec 2026)
 web/seed_sx09.json: 16 predicted candidate TF genes from Table S11 (genes in previously reported QTL and selective regions; the study maps no loci itself). Other tables (TF catalogue, diversity, haplotypes, dN/dS, network) are not loci. Script: yang2022.py.
+
+## Xu et al. 2022 (10.3389/fpls.2022.939544), owner-supplied Table_1.XLSX (10 Dec 2026)
+web/seed_sx10.json: 40 significant SNP regions for radicle length from Table S3 (-log10P > 3.5, four environments); positions in Mb taken as RefSeq v1.0. Other sheets (accessions, qPCR primers, RNA-seq, proteome, KEGG) are not loci. Script: xu2022.py.
