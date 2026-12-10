@@ -9,3 +9,10 @@ Imported: web/seed_sx01.json, 1,393 records (SX-00001...), 8 studies (one row dr
 Positions: v1.0 records lifted to v2.1 (gene anchors), v2.1 records converted to v1.0, all 13 cultivars by relift.py.
 Traits: categories mapped to DIS traits; element symbols (Ni, Mn, Cu, ...) to Grain quality, Cd to Cadmium accumulation, FTbegin/FTend to Phenology; other unexplained abbreviations kept under Other agronomic traits.
 Citations: DOIs resolve at doi.org; Crossref metadata confirmed for Semagn 2022 and Zapata 2026 (Crossref busy for the rest; titles from the extraction's Folder_Summaries).
+
+## Unplaced loci added (10 Dec 2026, owner: "add all loci, in silico PCR later")
+web/seed_sx02.json + seed_sx03.json: 7,832 records (SX-20001...), 48 new studies, grade D, no physical position (start/end/peak null);
+the reported position, assembly (if any), cM and markers are kept in the note for in silico placement. 3 rows dropped (chromosome in name contradicts chr).
+Trait labels: "Disease: Rust" / "Fungal/viral" rows in the extraction were mostly root or quality abbreviations (SRL, SRT, SDW, SPROT...) and were put under
+Other agronomic traits; PM -> Powdery mildew; heat susceptibility index -> Heat stress. Only 30 of these rows carry a marker name, so most need markers from the papers before in silico PCR.
+Citations from the extraction's Folder_Summaries (20 studies without a parsed first author are listed by DOI); not yet checked against Crossref. Script: b2.py.
