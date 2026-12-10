@@ -2340,12 +2340,20 @@ function physBasis(r){if(r.grade==="D")return null;const x=co(r,MAIN);if(!x||!x.
   const t=(r.note||"")+" "+(r.curation||"");if(/interpolated on|interpolated positions|IntegratedMQTLmap|consensus genetic map|consensus maps/i.test(t))return "interp";
   return r.grade==="C"?"marker":"reported";}
 const lodOfStat=r=>{const m=String(r.stat||"").match(/LOD\s*(\d+(?:\.\d+)?)/i);return m?+m[1]:null;};
+/* PVE as a percentage, or null when the field holds no usable PVE (Dec 2026): reads scientific notation (5.2E-2),
+   ignores marker or environment codes stored in the field (IWB6924, 22MY), converts R2 fractions to % (field says "fraction",
+   or every PVE of that source is <= 1), and drops values over 100. */
+let PVEF={n:-1,frac:null};
+function pveRaw(v){v=String(v==null?"":v).trim();if(!v)return null;if(/^[A-Za-z]+[\w.\-]*\d|^\d+[A-Za-z]{2,}/.test(v))return null;const m=v.match(/[-+]?\d*\.?\d+(?:[eE][-+−]?\d+)?/);if(!m)return null;const x=Number(m[0].replace("−","-"));return isFinite(x)&&x>=0?x:null;}
+function pveFracSrc(){const n=Object.keys(st.reports).length;if(PVEF.n===n&&PVEF.frac)return PVEF.frac;const mx={},ct={};for(const r of Object.values(st.reports)){const x=pveRaw(r.pve);if(x==null)continue;mx[r.source]=Math.max(mx[r.source]||0,x);ct[r.source]=(ct[r.source]||0)+1;}
+  const f=new Set();for(const s in mx)if(ct[s]>=3&&mx[s]<=1)f.add(s);PVEF={n,frac:f};return f;}
+function pveNum(r){let x=pveRaw(r.pve);if(x==null)return null;if(/fraction/i.test(String(r.pve))||pveFracSrc().has(r.source))x*=100;return x>100?null:x;}
 function pmqInputs(o){const out=[];o.skip={nopos:0,interp:0,long:0};for(const r of Object.values(st.reports)){if(!o.cls.has(r.cls))continue;if(o.dis.size&&!o.dis.has(r.disease))continue;
     const bas=physBasis(r);if(!bas){o.skip.nopos++;continue;}if(!o.basis.has(bas)){o.skip.interp++;continue;}
     const x=co(r,MAIN);const s=x.start!=null&&x.start!==""?+x.start:null,e=x.end!=null&&x.end!==""?+x.end:null,pk=x.peak!=null&&x.peak!==""?+x.peak:null;
     let mid,sd,len;if(s!=null&&e!=null){const lo=Math.min(s,e),hi=Math.max(s,e);len=hi-lo;if(len>o.maxLen){o.skip.long++;continue;}mid=pk!=null&&pk>=lo&&pk<=hi?pk:(lo+hi)/2;sd=Math.max(len,0.2)/3.92;}
     else if(pk!=null||s!=null){mid=pk!=null?pk:s;const w=(r.cls==="MTA"||r.cls==="QTN")?o.wSNP:o.wQTL;sd=w/1.96;len=2*w;}else{o.skip.nopos++;continue;}
-    const lod=lodOfStat(r);const pve=+(String(r.pve||"").match(/\d+(?:\.\d+)?/)||[0])[0];
+    const lod=lodOfStat(r);const pve=(pveNum(r)||0);
     const w=(GWT[r.grade]||1)*(1+Math.min(pve,50)/50)*(lod?1+Math.min(lod,20)/20:1);
     if(!isFinite(mid)||!isFinite(sd)||sd<=0)continue;out.push({r,c:x.chr,x:mid,sd,len,bas,lod,w:isFinite(w)&&w>0?w:(GWT[r.grade]||1)});}return out;}
 /* catalogued genes (designated R genes, cloned genes, susceptibility genes) with a physical position in [lo,hi] */
@@ -2411,7 +2419,7 @@ function runPMQ(cb){const o={cls:new Set([...document.querySelectorAll(".pmqCls:
       for(const m of cl){const mem=m.members.map(i=>P[i]);const studies=new Set(mem.map(p=>p.r.source)),dis=[...new Set(mem.map(p=>p.r.disease))];if(mem.length<o.minN||studies.size<o.minS)continue;j++;
         const lo=Math.max(0,m.mu-m.ci),hi=m.mu+m.ci;const G=genesAll();const gs=(G.g[c]||[]).filter(g=>g[0]>=lo&&g[0]<=hi);
         const kg=knownGenesIn(c,lo,hi),gv=gwasIn(c,lo,hi,new Set(mem.map(p=>p.r.id))).filter(g=>!studies.has(g.r.source)&&new Set(mem.map(p=>trFam(p.r.disease))).has(trFam(g.r.disease))),gvS=new Set(gv.map(g=>g.r.source)),pc=panCons(mem.map(p=>p.r)),lods=mem.map(p=>p.lod).filter(v=>v!=null);
-        const dd=disSum(mem.map(p=>p.r));const mid_=new Set(mem.map(p=>p.r.id)),kq=knownQTLIn(c,lo,hi,new Set(dis)).filter(r=>!mid_.has(r.id));res.push({id:`MQTL-${c}.${j}`,c,mu:m.mu,lo,hi,mem,studies:studies.size,srcs:studies,dis,dd,multi:isMulti(dd),kg,kq,mg:[],gv,gvS,pc,lodMax:lods.length?Math.max(...lods):null,nLod:lods.length,cls:[...new Set(mem.map(p=>p.r.cls))],pve:mem.map(p=>+(String(p.r.pve||"").match(/\d+(?:\.\d+)?/)||[0])[0]).filter(Boolean),genes:gs.length,def:gs.filter(g=>g[2]>0).length,inlen:mem.reduce((a,p)=>a+Math.min(p.len,o.maxLen),0)/mem.length});}
+        const dd=disSum(mem.map(p=>p.r));const mid_=new Set(mem.map(p=>p.r.id)),kq=knownQTLIn(c,lo,hi,new Set(dis)).filter(r=>!mid_.has(r.id));res.push({id:`MQTL-${c}.${j}`,c,mu:m.mu,lo,hi,mem,studies:studies.size,srcs:studies,dis,dd,multi:isMulti(dd),kg,kq,mg:[],gv,gvS,pc,lodMax:lods.length?Math.max(...lods):null,nLod:lods.length,cls:[...new Set(mem.map(p=>p.r.cls))],pve:mem.map(p=>(pveNum(p.r)||0)).filter(Boolean),genes:gs.length,def:gs.filter(g=>g[2]>0).length,inlen:mem.reduce((a,p)=>a+Math.min(p.len,o.maxLen),0)/mem.length});}
       out.innerHTML=`<p class="small muted">Fitting mixture models… ${ci_}/${chrs.length} chromosomes</p>`;setTimeout(step,0);};
   const finish=()=>{pmqStats(res,IN);PMQ={res,o,IN};metaStamp("pmq");
     const nm=res.filter(r=>r.multi).length;

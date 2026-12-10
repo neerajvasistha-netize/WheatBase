@@ -56,3 +56,6 @@ chromosomes: gene density (RefSeq v2.1 genes in genes_all.json), which tracks re
 All values are in the tables (columns "Studies obs/exp (FDR q)", "I2 (p het.)", "FDR q") and in the CSV exports.
 First run on 10 Dec 2026: 922 meta-QTL, 57 enriched (q < 0.05), 303 homogeneous (I2 < 50%); 1,833 meta-GWAS regions, 1,745 with
 combined-p q < 0.05 (inputs are already significant associations), 21 enriched in independent studies (q < 0.05).
+
+## PVE values (10 Dec 2026)
+Mean PVE of MQTL-1B.26 showed 887.8%: the member SX-05427 (Yu et al. 2021) had the marker IWB6924 in its PVE field and the page read 6924. Fixes: index.html reads PVE through pveNum() (scientific notation such as 5.2E-2 read correctly; marker/environment codes ignored; R2 fractions converted to % when the field says 'fraction' or every PVE of that source is <= 1; values over 100 dropped), used for the meta-QTL weights and mean PVE; 266 PVE fields that held marker or environment codes were emptied, the code kept in the note (curation/corrections/pve_field_cleanup_dec2026.py). MQTL-1B.26 mean PVE is now 25.5%. Because PVE enters the locus weights, the mixture model now gives 883 meta-QTL (was 922).
