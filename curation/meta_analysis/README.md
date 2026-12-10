@@ -77,3 +77,14 @@ pveNum() re-counted all 63,000 records on every call (Object.keys), so Meta-QTL 
 Run on 10 Dec 2026: 827 meta-QTL (median 95% CI 2.8 Mb), 38 enriched in studies (q < 0.05), 211 with I2 < 50%; 714 validated by GWAS
 (wider, more honest CIs contain more GWAS loci); 1,830 meta-GWAS regions; 1,147 high-confidence overlaps. Meta-GWAS LD windows are
 still the placeholder settings (A 3, B 3, D 5 Mb) until cited values are supplied.
+
+## Meta-GWAS LD windows (10 Dec 2026, owner: "take standard LD which is acceptable in several papers")
+Defaults now A 4.2, B 4.8, D 8.0 Mb (were placeholders 3/3/5): means of two bread wheat panels genotyped with the 35K Axiom array
+that report LD decay per subgenome on the physical map:
+- Kumar S, Kumari J, Bhusal N, et al. (2020) Front Plant Sci 11:549743, doi 10.3389/fpls.2020.549743: 205 accessions, 11,911 SNPs;
+  A 3.2, B 4.3, D 6.8 Mb (whole genome 6.4 Mb) at the background r2 0.167.
+- Devate NB, Krishna H, Parmeshwarappa SKV, et al. (2022) Front Plant Sci 13:943033, doi 10.3389/fpls.2022.943033: 282 lines,
+  10,546 SNPs; A 5.24, B 5.26, D 9.22 Mb (whole genome 7.15 Mb) at half LD decay.
+Both show slower decay in the D genome, the usual pattern in wheat. Densely genotyped panels (GBS, exome capture) report much
+shorter decay (e.g. well under 1 Mb), so these array-based values are conservative. Result: 1,389 meta-GWAS regions (wider windows
+merge neighbouring regions; was 1,830), 19 enriched in independent studies (q < 0.05), 1,130 high-confidence overlaps.
