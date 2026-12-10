@@ -34,3 +34,8 @@ Würschum et al. 2020 now contributes its significant loci only (65 rows). 17 st
 - Citations of all 49 studies taken from each paper's first page (owner's ChatGPT check): sources, record notes and PA_SX entries updated; no study is listed by DOI any more. All 49 DOIs resolve at doi.org; Crossref titles matched for the 3 it returned (Crossref busy for the rest).
 - 10.1093/plphys/kiaf154: paper's threshold -log10(P) >= 3 (29,101 SNPs, 46 traits); all 5,084 records have P <= 0.001, so all pass; the threshold is added to each record's note.
 - Trait_reextraction sheet was empty (Task C not yet done).
+
+## Roth et al. 2024 (10.1093/jxb/erad481), from the owner-supplied Dataset S1 (10 Dec 2026)
+web/seed_sx04.json: 214 MTA records from the 191 rows typed "associated SNP" in sheet Table_Gene_List_MTA_dist (the 22,013 gene rows and 2,922 background SNP rows are not loci).
+Trait per SNP from column D2 (intersection of traits); one record per trait. PH[max] -> Plant height; t[PH[start]], t[PH[stop]] -> Phenology; T[min], lrc, r[max] and multivariate (MV) -> Other agronomic traits (temperature response of stem elongation).
+Positions in bp, taken as RefSeq v1.0 (the file's genes carry v1.0 IDs on the same coordinates); lifted to v2.1 and the 13 cultivars. Script: roth.py.
