@@ -40,3 +40,19 @@ assemblies). Markers to test: most frequently reported markers of the member MTA
 
 Exports: WheatTraitMap_metaQTL.csv, WheatTraitMap_metaQTL_members.csv, WheatTraitMap_metaGWAS.csv,
 WheatTraitMap_high_confidence_loci.csv.
+
+## Statistics added (10 Dec 2026, owner's request: statistics suited to physical positions)
+Positions in Mb are not genetic distances, so the tests use a background that follows how published loci are spread along wheat
+chromosomes: gene density (RefSeq v2.1 genes in genes_all.json), which tracks recombination (gene-rich distal regions).
+- Study enrichment (meta-QTL and meta-GWAS): for every study with loci on the chromosome, P(study hits the window) =
+  1 - prod over its loci of (1 - share of the chromosome's genes in the window); for meta-QTL the window is the CI widened by each
+  locus's own 95% half-width, for meta-GWAS the LD interval. The observed number of independent studies is compared with this
+  Poisson-binomial distribution (exact), giving observed/expected studies and p; Benjamini-Hochberg FDR q over all clusters/regions.
+  Clusters are found from the same data, so q ranks support and is not an exact post-selection test.
+- Heterogeneity (meta-QTL): Cochran's Q of member positions around the peak, sum((x_i - mu)/sd_i)^2 with n-1 df, p from the chi-square
+  distribution, and I2 = (Q - df)/Q. I2 under 50%: members consistent with one locus; high I2: the cluster may join neighbouring loci.
+- Meta-GWAS combined p: each study's smallest p among its m associations in the region is Sidak-adjusted, 1-(1-p)^m, before Fisher or
+  Stouffer, so studies that report many SNPs in one region are not favoured; Bonferroni and BH FDR over regions.
+All values are in the tables (columns "Studies obs/exp (FDR q)", "I2 (p het.)", "FDR q") and in the CSV exports.
+First run on 10 Dec 2026: 922 meta-QTL, 57 enriched (q < 0.05), 303 homogeneous (I2 < 50%); 1,833 meta-GWAS regions, 1,745 with
+combined-p q < 0.05 (inputs are already significant associations), 21 enriched in independent studies (q < 0.05).
