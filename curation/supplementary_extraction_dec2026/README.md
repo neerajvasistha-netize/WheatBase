@@ -74,3 +74,6 @@ Script: zanke2015.py.
 
 ## Dong et al. 2025 TAG (CID) and Suleman et al. 2025 Mol Breeding (plant height), owner-supplied ESM (10 Dec 2026)
 web/seed_sx14.json: Dong 2025 Table S3 GWAS-derived CID QTL regions (Other agronomic traits; Dong 2025 already had 23 marker records in seed_dx04, same-name rows dropped) and 371 Suleman 2025 plant-height SNPs (ESM 2 'Table S5'), positions taken as RefSeq v1.0. Script: dong_suleman.py.
+
+## Liu et al. 2018 (fpls.2018.01584) and Schulthess et al. 2017 (jxb/erx214), owner-supplied (10 Dec 2026)
+web/seed_sx15.json: 182 spike-trait SNPs of Liu 2018 (Suppl. Tables 9-13, Mb on RefSeq v1.0) and Schulthess 2017 markers associated with grain yield and a second trait (Tables S4-S9; one record per marker and trait; placed via the marker table, unplaced ones grade D; rows duplicating the 2 earlier records in seed_dx01 dropped). Script: liu_schulthess.py.
