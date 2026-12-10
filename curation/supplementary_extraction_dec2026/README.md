@@ -21,3 +21,11 @@ Citations from the extraction's Folder_Summaries (20 studies without a parsed fi
 web/seed_sx04-07.json: 12,424 unplaced records (SX-40001...), grade D, from 10.1007/s00122-025-04980-2 (carbon isotope discrimination GWAS; 6,776) and 10.1093/plphys/kiaf154 (5,648).
 Not added: 8,365 rows whose trait column held only a chromosome label ("Chr 2B") or a number ("1"): all 6,056 rows of Würschum et al. 2020 (10.1007/s00122-019-03522-x) and 2,309 of kiaf154. These look like whole SNP tables, not loci.
 Scripts: b3.py, b4.py.
+
+## REPLACED by the threshold-filtered extraction (10 Dec 2026, evening)
+The owner re-ran the extraction with significance thresholds (WheatBase_Supplementary_Atlas.xlsx, 195,915 rows, 175 studies).
+All earlier SX records (seed_sx01-07, 21,649 records) were removed and rebuilt from this file (clean.py, build.py):
+removed 112,091 rows with no real trait (trait "not named", "GWAS p-value", sheet/chromosome labels, numbers), 41,546 with missing/shifted chromosome,
+23,230 from studies already in the atlas, 6,623 gene-ID lists, 18 eQTL rows; 3 rows dropped for chromosome conflict.
+Now: web/seed_sx01-03.json, 12,404 records from 49 studies: 1,481 placed (RefSeq v1.0/v2.1 Mb, all assemblies by relift.py), 10,923 unplaced (grade D, for in silico PCR).
+Würschum et al. 2020 now contributes its significant loci only (65 rows). 17 studies are listed by DOI (no first author in the extraction). Citations not yet checked against Crossref.
