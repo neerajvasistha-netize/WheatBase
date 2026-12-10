@@ -29,3 +29,8 @@ removed 112,091 rows with no real trait (trait "not named", "GWAS p-value", shee
 23,230 from studies already in the atlas, 6,623 gene-ID lists, 18 eQTL rows; 3 rows dropped for chromosome conflict.
 Now: web/seed_sx01-03.json, 12,404 records from 49 studies: 1,481 placed (RefSeq v1.0/v2.1 Mb, all assemblies by relift.py), 10,923 unplaced (grade D, for in silico PCR).
 Würschum et al. 2020 now contributes its significant loci only (65 rows). 17 studies are listed by DOI (no first author in the extraction). Citations not yet checked against Crossref.
+
+## Citations and kiaf154 threshold (10 Dec 2026, WheatBase_StillToNote.xlsx from the owner)
+- Citations of all 49 studies taken from each paper's first page (owner's ChatGPT check): sources, record notes and PA_SX entries updated; no study is listed by DOI any more. All 49 DOIs resolve at doi.org; Crossref titles matched for the 3 it returned (Crossref busy for the rest).
+- 10.1093/plphys/kiaf154: paper's threshold -log10(P) >= 3 (29,101 SNPs, 46 traits); all 5,084 records have P <= 0.001, so all pass; the threshold is added to each record's note.
+- Trait_reextraction sheet was empty (Task C not yet done).
