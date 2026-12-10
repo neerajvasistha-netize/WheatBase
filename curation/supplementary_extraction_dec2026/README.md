@@ -77,3 +77,12 @@ web/seed_sx14.json: Dong 2025 Table S3 GWAS-derived CID QTL regions (Other agron
 
 ## Liu et al. 2018 (fpls.2018.01584) and Schulthess et al. 2017 (jxb/erx214), owner-supplied (10 Dec 2026)
 web/seed_sx15.json: 182 spike-trait SNPs of Liu 2018 (Suppl. Tables 9-13, Mb on RefSeq v1.0) and Schulthess 2017 markers associated with grain yield and a second trait (Tables S4-S9; one record per marker and trait; placed via the marker table, unplaced ones grade D; rows duplicating the 2 earlier records in seed_dx01 dropped). Script: liu_schulthess.py.
+
+## Ma et al. 2023 (fpls.2023.1138696), owner-supplied (10 Dec 2026)
+web/seed_sx16.json: 273 QTL x environment rows of Supplementary Table S2 (14 yield-related traits), placed from flanking AX markers via the marker table (unplaced ones grade D). The 2 earlier summary records of this paper in seed_dx01 were replaced. Tables S4-S7 (genes in intervals) and S3 (KASP) not imported as loci. Script: ma2023.py. Also: last 'Cadmium accumulation' trait labels in seed_ab01 changed to 'Cadmium Toxicity'.
+
+## Xu et al. 2022 TAG, Guan et al. 2020 TAG, Peng et al. 2018 FPS (10 Dec 2026)
+- seed_sx17.json: Xu 2022 (s00122-021-03971-3), 141 QTL x environment rows from ESM2 Tables S7/S9; all grade D (own markers; primers from Table S3 kept in notes for in silico PCR). Script xu2022tag.py.
+- seed_sx18.json: Guan 2020 (s00122-020-03622-z), 5 stable TGW QTL on 4B placed from the paper's own map (Table S2, RefSeq v1.0 positions of markers inside each CI) plus 9 putative candidate genes (Table S8). Script guan2020.py.
+- seed_sx19.json: Peng 2018 (fpls.2018.01196), 332 QTNs from Supplementary Table S4 (bp taken as RefSeq v1.0); source columns differ by model, values kept as given in notes. Script peng2018.py.
+- seed_sx20.json: Zapata et al. 2026 TAG (s00122-026-05247-0), 206 heterotic/dominance associations (hQTL/dQTL) for GY, HD, PH and leaf rust from ESM1 Tables S4-S7 (RefSeq v2.1). Table S3 MTAs were already in seed_sx06 (SX_004). Script zapata2026.py.
