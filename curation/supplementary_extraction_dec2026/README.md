@@ -54,3 +54,6 @@ Physical interval: markers of the paper's own genetic map (Suppl. Table 1) insid
 web/seed_sx08.json: 1,600 significant SNPs (Supplemental Table 15, mmc12) for 11 traits. Full names given for PH, HD, MD, TGW, GL, GW, SL, SPS; ET, SN and GT kept as abbreviations (Other agronomic traits) until defined from the article.
 Table S15 gives bp positions without naming the assembly: taken as RefSeq v1.0 (flagged in notes, grade B). Not imported: mmc8 (literature QTL overlapping sweeps), mmc14 (QTL-sweep overlaps),
 mmc18 (genotypes of known plant-height loci), mmc19 (cloning/expression primers). Script: li2022.py.
+
+## Yang et al. 2022 (10.3389/fpls.2022.899292), owner-supplied Data Sheet 1 (10 Dec 2026)
+web/seed_sx09.json: 16 predicted candidate TF genes from Table S11 (genes in previously reported QTL and selective regions; the study maps no loci itself). Other tables (TF catalogue, diversity, haplotypes, dN/dS, network) are not loci. Script: yang2022.py.
