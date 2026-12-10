@@ -16,3 +16,8 @@ the reported position, assembly (if any), cM and markers are kept in the note fo
 Trait labels: "Disease: Rust" / "Fungal/viral" rows in the extraction were mostly root or quality abbreviations (SRL, SRT, SDW, SPROT...) and were put under
 Other agronomic traits; PM -> Powdery mildew; heat susceptibility index -> Heat stress. Only 30 of these rows carry a marker name, so most need markers from the papers before in silico PCR.
 Citations from the extraction's Folder_Summaries (20 studies without a parsed first author are listed by DOI); not yet checked against Crossref. Script: b2.py.
+
+## Bulk studies added (10 Dec 2026, owner's request)
+web/seed_sx04-07.json: 12,424 unplaced records (SX-40001...), grade D, from 10.1007/s00122-025-04980-2 (carbon isotope discrimination GWAS; 6,776) and 10.1093/plphys/kiaf154 (5,648).
+Not added: 8,365 rows whose trait column held only a chromosome label ("Chr 2B") or a number ("1"): all 6,056 rows of Würschum et al. 2020 (10.1007/s00122-019-03522-x) and 2,309 of kiaf154. These look like whole SNP tables, not loci.
+Scripts: b3.py, b4.py.
