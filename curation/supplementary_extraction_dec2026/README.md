@@ -49,3 +49,8 @@ SX records re-split into seed_sx01-03, 05-06 (<4 MB each); seed_sx04 = Roth et a
 ## Kumar et al. 2016 (10.3835/plantgenome2015.09.0081), from the owner-supplied supplementary file (10 Dec 2026)
 web/seed_sx07.json: 61 QTL (Suppl. Table 2: 185 environment-wise detections; one record per QTL and trait, best-LOD environment, all environments listed).
 Physical interval: markers of the paper's own genetic map (Suppl. Table 1) inside each LOD-2 interval, looked up in data/markerpos_all.json.gz on the same chromosome (RefSeq v1.0; outliers >50 Mb from the median dropped); 54 placed (grade C), 7 unplaced (grade D). Script: kumar.py.
+
+## Li et al. 2022 Mol Plant (10.1016/j.molp.2022.01.004), owner-supplied mmc8/12/14/18/19 (10 Dec 2026)
+web/seed_sx08.json: 1,600 significant SNPs (Supplemental Table 15, mmc12) for 11 traits. Full names given for PH, HD, MD, TGW, GL, GW, SL, SPS; ET, SN and GT kept as abbreviations (Other agronomic traits) until defined from the article.
+Table S15 gives bp positions without naming the assembly: taken as RefSeq v1.0 (flagged in notes, grade B). Not imported: mmc8 (literature QTL overlapping sweeps), mmc14 (QTL-sweep overlaps),
+mmc18 (genotypes of known plant-height loci), mmc19 (cloning/expression primers). Script: li2022.py.
