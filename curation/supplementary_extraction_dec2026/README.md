@@ -45,3 +45,7 @@ place_by_marker.py: SNP positions from Roth et al. 2024 Dataset S1 (3,113 SNPs, 
 (no start/peak) whose locus name or marker matches a marker in the table ON THE SAME CHROMOSOME was given that position (grade C, note "Placed in silico (Dec 2026)").
 Placed 7,254 of 21,630 unplaced records (7,184 from this extraction, 70 older). lift_placed.py lifted them to v2.1; relift.py added the 13 cultivars.
 SX records re-split into seed_sx01-03, 05-06 (<4 MB each); seed_sx04 = Roth et al. 2024.
+
+## Kumar et al. 2016 (10.3835/plantgenome2015.09.0081), from the owner-supplied supplementary file (10 Dec 2026)
+web/seed_sx07.json: 61 QTL (Suppl. Table 2: 185 environment-wise detections; one record per QTL and trait, best-LOD environment, all environments listed).
+Physical interval: markers of the paper's own genetic map (Suppl. Table 1) inside each LOD-2 interval, looked up in data/markerpos_all.json.gz on the same chromosome (RefSeq v1.0; outliers >50 Mb from the median dropped); 54 placed (grade C), 7 unplaced (grade D). Script: kumar.py.
