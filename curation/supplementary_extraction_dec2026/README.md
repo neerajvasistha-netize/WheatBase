@@ -66,3 +66,8 @@ web/seed_sx11.json: 138 QTL (198 rows of Suppl. Tables 4-5 grouped by trait, lin
 
 ## Juliana et al. 2022 (10.3389/fpls.2022.903819), owner-supplied Data Sheets 1-2 (10 Dec 2026)
 web/seed_sx12.json: grain Zn/Fe MTAs from Tables S4 (Bonferroni-significant), S5/S7/S9 (significant in several datasets) with effects from S6/S8/S10; one record per marker and trait, best P. Positions in bp taken as RefSeq v1.0 (not named in the tables). Data Sheet 2 (LD matrices) not loci. Script: juliana2022.py.
+
+## Zanke et al. 2015 (10.3389/fpls.2015.00644), owner-supplied Data Sheet 1 zip (10 Dec 2026)
+web/seed_sx13.json: 659 TGW MTAs (SSR and 90K SNP; -log10P > 3.0; Supplemental Files 10A/B, 11A/B), one record per marker with best environment; 404 placed via the marker table (grade C), 255 unplaced. Replaces the 6 earlier records of this study in seed_sx06.
+Not imported: Kiseleva et al. 2025 (ijms262211159) is already in the atlas (26 records, seed_dx02); Marcotuli et al. 2022 (fgene.2022.982418) compiles loci of earlier GWAS studies into a consensus/meta map (meta-QTL studies are excluded).
+Script: zanke2015.py.
