@@ -19,7 +19,7 @@ for s,(full,ab,cat) in T.items():
             except: return v
         txt='; '.join(f"{t}: "+', '.join(f"{k} {fmt(v)}" for k,v in kv.items()) for t,kv in parts.items())
         mb=int(c[2])/1e6
-        reps.append({"id":f"SX-Z{len(reps)+1:04d}","name":c[0],"cls":"MTA","disease":cat,"chr":c[1],"start":None,"end":None,"peak":mb,"ref":"RefSeq v2.1","marker":c[0],"pve":"","stat":"",
+        reps.append({"id":f"SX-ZP{len(reps)+1:04d}","name":c[0],"cls":"MTA","disease":cat,"chr":c[1],"start":None,"end":None,"peak":mb,"ref":"RefSeq v2.1","marker":c[0],"pve":"","stat":"",
           "source":"SX_004","grade":"B","curation":"owner-supplied ESM1 (Supplementary Tables S4-S7) of Zapata et al. 2026 (TAG); Dec 2026","evidence":f"Heterosis/dominance of {full} ({ab}): heterotic (hQTL) and dominance (dQTL) association",
           "note":f"Heterotic (hQTL) or dominance (dQTL) association for {full} ({ab}) in the central European multi-parental hybrid wheat population (Zapata et al. 2026, {s.replace('Supplementary ','')}). Position {c[1]} {c[2]} bp (IWGSC RefSeq v2.1, as stated in the table). Raw P-value and PVE per series and test: {txt}.",
           "asm":{"RefSeq v2.1":{"chr":c[1],"flag":"as_reported","peak":mb}}})

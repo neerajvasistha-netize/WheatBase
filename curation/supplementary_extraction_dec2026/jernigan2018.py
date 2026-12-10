@@ -12,7 +12,7 @@ for _,r in d.iterrows():
     c=[str(x).strip() if str(x)!='nan' else '' for x in r.tolist()]
     if c[0]: cls=c[0]
     if not re.fullmatch(r'[1-7][ABD]',c[4]): continue
-    rec={"id":f"SX-J{len(reps)+1:04d}","name":c[2],"cls":"MTA","disease":"Grain quality","chr":c[4],"start":None,"end":None,"peak":None,"ref":"RefSeq v1.0","marker":f"{c[2]} ({c[3]})","pve":c[8][:6],"stat":f"P {c[7][:8]}",
+    rec={"id":f"SX-JG{len(reps)+1:04d}","name":c[2],"cls":"MTA","disease":"Grain quality","chr":c[4],"start":None,"end":None,"peak":None,"ref":"RefSeq v1.0","marker":f"{c[2]} ({c[3]})","pve":c[8][:6],"stat":f"P {c[7][:8]}",
       "source":"DX_WB_B28_1365","grade":"C","curation":"owner-supplied Supplementary Table 4 of Jernigan et al. 2018 (Front Plant Sci); Dec 2026","evidence":f"End-use quality: {cls} class, trait {c[1]}",
       "note":f"MTA for end-use quality trait {c[1]} ({cls} characteristics) in adapted soft white winter wheat (Jernigan et al. 2018). SNP {c[2]} ({c[3]}), {c[4]} {c[5]} cM; alleles {c[6]}; P {c[7]}; r2 {c[8]}. "}
     p=mpos([c[2],c[3]],c[4])
