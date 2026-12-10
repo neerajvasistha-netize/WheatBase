@@ -14,3 +14,12 @@ Grades restored for these. Still unresolved (no placed flanking marker): K0445 (
 
 ## Tour text (10 Dec 2026)
 The first tour step said the atlas is 'on IWGSC RefSeq version 2.1', heard as the atlas version. Now: 'Welcome to WheatBase version 1 ... Positions are shown on ... IWGSC RefSeq v2.1, and can be switched to RefSeq v1.0 or to 13 other wheat cultivar genomes.'
+
+## Remaining unplaced records (10 Dec 2026, owner asked for in silico PCR of all unplaced markers)
+Of 15,030 unplaced records: 10,721 name no marker (nothing to amplify); 2,535 name array SNPs (IWB/AX/BS...) not in the marker
+table, which need SNP flanking sequences, not primers; about 485 name SSRs, but public primer sequences exist for only 63 of these
+markers (BARC, GWM, WMC lists already run on the target chromosomes in Nov 2026); GrainGenes (CFA, CFD, GDM and later WMC/GWM
+primers) cannot be reached from the session. 1,712 records list markers that map only to other chromosomes (chromosome conflict,
+kept unplaced by the atlas rule).
+Placed now (place_from_marker_table_dec2026.py): 39 records whose markers gained a position on the record's own chromosome since
+import (grade C); 27 left unplaced (5 earlier decisions kept, 4 wrong arm, 13 markers more than 30 Mb apart, 5 only a multi-copy marker).
