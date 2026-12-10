@@ -60,3 +60,9 @@ web/seed_sx09.json: 16 predicted candidate TF genes from Table S11 (genes in pre
 
 ## Xu et al. 2022 (10.3389/fpls.2022.939544), owner-supplied Table_1.XLSX (10 Dec 2026)
 web/seed_sx10.json: 40 significant SNP regions for radicle length from Table S3 (-log10P > 3.5, four environments); positions in Mb taken as RefSeq v1.0. Other sheets (accessions, qPCR primers, RNA-seq, proteome, KEGG) are not loci. Script: xu2022.py.
+
+## Liu et al. 2019 Mol Breeding (10.1007/s11032-019-1040-1), owner-supplied ESM 7-9 (10 Dec 2026)
+web/seed_sx11.json: 138 QTL (198 rows of Suppl. Tables 4-5 grouped by trait, linkage group and flanking markers; best-LOD environment, all listed). 74 placed from flanking markers in the marker table (grade C), 64 unplaced (grade D). Paper was already in the atlas with 4 marker records (seed_dx04); the QTL table is new information. ESM 9 (comparison with earlier studies) not imported. Script: liu2019.py.
+
+## Juliana et al. 2022 (10.3389/fpls.2022.903819), owner-supplied Data Sheets 1-2 (10 Dec 2026)
+web/seed_sx12.json: grain Zn/Fe MTAs from Tables S4 (Bonferroni-significant), S5/S7/S9 (significant in several datasets) with effects from S6/S8/S10; one record per marker and trait, best P. Positions in bp taken as RefSeq v1.0 (not named in the tables). Data Sheet 2 (LD matrices) not loci. Script: juliana2022.py.
