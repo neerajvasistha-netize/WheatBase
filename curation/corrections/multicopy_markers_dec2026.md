@@ -26,3 +26,6 @@ import (grade C); 27 left unplaced (5 earlier decisions kept, 4 wrong arm, 13 ma
 
 ## Grain protein and micronutrients as separate traits (10 Dec 2026)
 Owner: micronutrients and grain protein are different traits. New DIS traits 'Grain protein content' and 'Grain micronutrients' (Quality group). Records of 'Grain quality' whose reported trait(s) are all grain protein (GPC, grain protein content/deviation, crude or soluble protein) or all grain micronutrients (Fe, Zn, Mn, Cu, Se, Mo, B, Ni) were moved (224 and 1,559 record copies; 224 and 1,454 records in the atlas); records reporting both or together with other quality traits stay in Grain quality; root/shoot/leaf element concentrations untouched. Papers-list category 'Grain micronutrients (Zn, Fe, Se)' renamed 'Grain micronutrients'. Script: split_grain_quality_dec2026.py.
+
+## Grain micronutrient subclasses (10 Dec 2026)
+One trait per element under a new trait-menu group 'Grain micronutrients' (group Micronutrient): Grain iron (Fe) 693 (includes GFeC, GFe, Fe), Grain zinc (Zn) 654 (GZnC, GZn, GrZnc, Zn), Grain nickel (Ni) 42, Grain manganese (Mn) 39, Grain copper (Cu) 24, Grain micronutrients (several elements) 2; Se, Mo and B defined but no records yet (shown when records exist). Script: micronutrient_subclasses_dec2026.py.
