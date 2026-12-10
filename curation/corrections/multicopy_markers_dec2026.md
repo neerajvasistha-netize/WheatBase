@@ -23,3 +23,6 @@ primers) cannot be reached from the session. 1,712 records list markers that map
 kept unplaced by the atlas rule).
 Placed now (place_from_marker_table_dec2026.py): 39 records whose markers gained a position on the record's own chromosome since
 import (grade C); 27 left unplaced (5 earlier decisions kept, 4 wrong arm, 13 markers more than 30 Mb apart, 5 only a multi-copy marker).
+
+## Grain protein and micronutrients as separate traits (10 Dec 2026)
+Owner: micronutrients and grain protein are different traits. New DIS traits 'Grain protein content' and 'Grain micronutrients' (Quality group). Records of 'Grain quality' whose reported trait(s) are all grain protein (GPC, grain protein content/deviation, crude or soluble protein) or all grain micronutrients (Fe, Zn, Mn, Cu, Se, Mo, B, Ni) were moved (224 and 1,559 record copies; 224 and 1,454 records in the atlas); records reporting both or together with other quality traits stay in Grain quality; root/shoot/leaf element concentrations untouched. Papers-list category 'Grain micronutrients (Zn, Fe, Se)' renamed 'Grain micronutrients'. Script: split_grain_quality_dec2026.py.
