@@ -59,3 +59,6 @@ combined-p q < 0.05 (inputs are already significant associations), 21 enriched i
 
 ## PVE values (10 Dec 2026)
 Mean PVE of MQTL-1B.26 showed 887.8%: the member SX-05427 (Yu et al. 2021) had the marker IWB6924 in its PVE field and the page read 6924. Fixes: index.html reads PVE through pveNum() (scientific notation such as 5.2E-2 read correctly; marker/environment codes ignored; R2 fractions converted to % when the field says 'fraction' or every PVE of that source is <= 1; values over 100 dropped), used for the meta-QTL weights and mean PVE; 266 PVE fields that held marker or environment codes were emptied, the code kept in the note (curation/corrections/pve_field_cleanup_dec2026.py). MQTL-1B.26 mean PVE is now 25.5%. Because PVE enters the locus weights, the mixture model now gives 883 meta-QTL (was 922).
+
+## Speed fix (10 Dec 2026)
+pveNum() re-counted all 63,000 records on every call (Object.keys), so Meta-QTL took about 77 s. The per-source fraction list is now built once per run (pmqInputs); Meta-QTL runs in about 11 s again, Meta-GWAS about 2.5 s, page load unchanged (about 3 s headless).

@@ -2345,10 +2345,10 @@ const lodOfStat=r=>{const m=String(r.stat||"").match(/LOD\s*(\d+(?:\.\d+)?)/i);r
    or every PVE of that source is <= 1), and drops values over 100. */
 let PVEF={n:-1,frac:null};
 function pveRaw(v){v=String(v==null?"":v).trim();if(!v)return null;if(/^[A-Za-z]+[\w.\-]*\d|^\d+[A-Za-z]{2,}/.test(v))return null;const m=v.match(/[-+]?\d*\.?\d+(?:[eE][-+−]?\d+)?/);if(!m)return null;const x=Number(m[0].replace("−","-"));return isFinite(x)&&x>=0?x:null;}
-function pveFracSrc(){const n=Object.keys(st.reports).length;if(PVEF.n===n&&PVEF.frac)return PVEF.frac;const mx={},ct={};for(const r of Object.values(st.reports)){const x=pveRaw(r.pve);if(x==null)continue;mx[r.source]=Math.max(mx[r.source]||0,x);ct[r.source]=(ct[r.source]||0)+1;}
+function pveFracSrc(fresh){if(PVEF.frac&&!fresh)return PVEF.frac;const n=0;const mx={},ct={};for(const r of Object.values(st.reports)){const x=pveRaw(r.pve);if(x==null)continue;mx[r.source]=Math.max(mx[r.source]||0,x);ct[r.source]=(ct[r.source]||0)+1;}
   const f=new Set();for(const s in mx)if(ct[s]>=3&&mx[s]<=1)f.add(s);PVEF={n,frac:f};return f;}
 function pveNum(r){let x=pveRaw(r.pve);if(x==null)return null;if(/fraction/i.test(String(r.pve))||pveFracSrc().has(r.source))x*=100;return x>100?null:x;}
-function pmqInputs(o){const out=[];o.skip={nopos:0,interp:0,long:0};for(const r of Object.values(st.reports)){if(!o.cls.has(r.cls))continue;if(o.dis.size&&!o.dis.has(r.disease))continue;
+function pmqInputs(o){pveFracSrc(true);const out=[];o.skip={nopos:0,interp:0,long:0};for(const r of Object.values(st.reports)){if(!o.cls.has(r.cls))continue;if(o.dis.size&&!o.dis.has(r.disease))continue;
     const bas=physBasis(r);if(!bas){o.skip.nopos++;continue;}if(!o.basis.has(bas)){o.skip.interp++;continue;}
     const x=co(r,MAIN);const s=x.start!=null&&x.start!==""?+x.start:null,e=x.end!=null&&x.end!==""?+x.end:null,pk=x.peak!=null&&x.peak!==""?+x.peak:null;
     let mid,sd,len;if(s!=null&&e!=null){const lo=Math.min(s,e),hi=Math.max(s,e);len=hi-lo;if(len>o.maxLen){o.skip.long++;continue;}mid=pk!=null&&pk>=lo&&pk<=hi?pk:(lo+hi)/2;sd=Math.max(len,0.2)/3.92;}
