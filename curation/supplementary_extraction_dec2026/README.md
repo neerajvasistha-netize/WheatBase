@@ -71,3 +71,6 @@ web/seed_sx12.json: grain Zn/Fe MTAs from Tables S4 (Bonferroni-significant), S5
 web/seed_sx13.json: 659 TGW MTAs (SSR and 90K SNP; -log10P > 3.0; Supplemental Files 10A/B, 11A/B), one record per marker with best environment; 404 placed via the marker table (grade C), 255 unplaced. Replaces the 6 earlier records of this study in seed_sx06.
 Not imported: Kiseleva et al. 2025 (ijms262211159) is already in the atlas (26 records, seed_dx02); Marcotuli et al. 2022 (fgene.2022.982418) compiles loci of earlier GWAS studies into a consensus/meta map (meta-QTL studies are excluded).
 Script: zanke2015.py.
+
+## Dong et al. 2025 TAG (CID) and Suleman et al. 2025 Mol Breeding (plant height), owner-supplied ESM (10 Dec 2026)
+web/seed_sx14.json: Dong 2025 Table S3 GWAS-derived CID QTL regions (Other agronomic traits; Dong 2025 already had 23 marker records in seed_dx04, same-name rows dropped) and 371 Suleman 2025 plant-height SNPs (ESM 2 'Table S5'), positions taken as RefSeq v1.0. Script: dong_suleman.py.
