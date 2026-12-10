@@ -62,3 +62,18 @@ Mean PVE of MQTL-1B.26 showed 887.8%: the member SX-05427 (Yu et al. 2021) had t
 
 ## Speed fix (10 Dec 2026)
 pveNum() re-counted all 63,000 records on every call (Object.keys), so Meta-QTL took about 77 s. The per-source fraction list is now built once per run (pmqInputs); Meta-QTL runs in about 11 s again, Meta-GWAS about 2.5 s, page load unchanged (about 3 s headless).
+
+## Independence and random effects (10 Dec 2026, owner: "fix the problem")
+1. One observation per study per locus (meta-QTL): loci of the same study on the same chromosome whose centres lie within each
+   other's 95% intervals (several environments, years, traits or models of one population) are merged before the mixture is fitted
+   (collapseStudy in index.html). Position = precision-weighted mean; sd = median sd of the reports (not reduced: not independent).
+   9,601 records -> 7,832 independent loci. The member CSV still lists every record, with the merge noted.
+2. Independent study identity (studyOf): sources with the same DOI are one study; a compiled record naming "Original study: Author
+   et al. YEAR" joins the atlas source of that paper when exactly one source has that first author and year (otherwise it is its own
+   study). Used for study counts, minimum-studies filters, disease study counts, GWAS validation (other studies only), enrichment,
+   meta-GWAS clumping/combination and the high-confidence loci.
+3. Random-effects meta-QTL (DerSimonian-Laird): tau2 = max(0,(Q-df)/(sum w - sum w^2/sum w)), peak = sum w*x/sum w* with
+   w* = 1/(sd^2+tau2), 95% CI = peak +/- 1.96/sqrt(sum w*). A heterogeneous cluster gets a wider interval; tau2 is in the CSV.
+Run on 10 Dec 2026: 827 meta-QTL (median 95% CI 2.8 Mb), 38 enriched in studies (q < 0.05), 211 with I2 < 50%; 714 validated by GWAS
+(wider, more honest CIs contain more GWAS loci); 1,830 meta-GWAS regions; 1,147 high-confidence overlaps. Meta-GWAS LD windows are
+still the placeholder settings (A 3, B 3, D 5 Mb) until cited values are supplied.
