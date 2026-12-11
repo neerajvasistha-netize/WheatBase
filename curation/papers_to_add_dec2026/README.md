@@ -1,2 +1,3 @@
 # Papers still to add (11 Dec 2026)
-Crossref search (45 queries x 3 periods, 73,828 records) filtered to wheat QTL/GWAS/QTN/gene-mapping journal articles not yet in WheatBase: 1,681 papers (979 QTL mapping, 444 GWAS/QTN, 258 gene mapping). Excel and BibTeX here; method in the Excel sheet 'How this list was made'. Scripts: atlas_dois.py (DOIs already in the atlas or screened), search.py, filt.py, build.py.
+Crossref search (45 queries x 3 periods, 73,828 records) filtered to wheat QTL/GWAS/QTN/gene-mapping journal articles not yet in WheatBase: 1,640 papers (949 QTL mapping, 438 GWAS/QTN, 253 gene mapping; titles cleaned of HTML entities, remote-sensing papers removed). Excel and BibTeX here; method in the Excel sheet 'How this list was made'. Scripts: atlas_dois.py (DOIs already in the atlas or screened), search.py, filt.py, build.py.
+Split by trait group (split.py): WheatBase_papers_to_add_by_trait.zip, one PDF (with DOI links) and one BibTeX file per trait group.
