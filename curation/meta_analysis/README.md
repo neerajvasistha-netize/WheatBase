@@ -88,3 +88,11 @@ that report LD decay per subgenome on the physical map:
 Both show slower decay in the D genome, the usual pattern in wheat. Densely genotyped panels (GBS, exome capture) report much
 shorter decay (e.g. well under 1 Mb), so these array-based values are conservative. Result: 1,389 meta-GWAS regions (wider windows
 merge neighbouring regions; was 1,830), 19 enriched in independent studies (q < 0.05), 1,130 high-confidence overlaps.
+
+## Candidate genes inside the analyses (14 Dec 2026)
+Owner: no candidate genes with Meta-QTL, Meta-GWAS and the Mega locus viewer. The detail view shared by the three (pmqView) now
+holds a "Candidate genes" section: the high-confidence genes of the IWGSC RefSeq v2.1 annotation inside the interval (meta-QTL 95%
+CI, meta-GWAS LD interval, mega-locus overlap), defence-related classes first and then by distance to the peak, with class counts,
+v1.1 and v2.1 gene IDs, position, distance to the peak, description, a CSV of all of them and a button to the gene tools. When no
+gene lies inside, the nearest defence-related genes within 2 Mb are named. The Meta-GWAS table gained a "Genes (defence)" column
+(Meta-QTL and the Mega locus viewer already had one) and its CSV two columns, genes_in_LD_interval and defence_related_genes.
