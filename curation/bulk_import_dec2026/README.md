@@ -12,9 +12,16 @@ Pipeline
    Study metadata: Crossref where it answered, otherwise the workbooks' own index sheets.
 2. `curation/pangenome_anchors_dec2026/relift.py` - positions for the 13 cultivar assemblies
    (all 62,149 placed records).
-3. `split_seeds.py` - writes `web/seed_ex01.json` ... `seed_ex34.json` (each under 3.6 MB, whole
-   studies kept together), adds them to index.html's seed list, and adds one `PA_` entry per study
-   to `seed_ab01.json`.
+3. Split into two kinds of seed file (each under 3.6 MB), both listed in index.html's seed list:
+   - `web/seed_ex01.json` ... `seed_ex23.json`: the records, with RefSeq v1.0 and v2.1 positions
+     (whole studies kept together);
+   - `web/seed_exasm01.json` ... `seed_exasm12.json`: `{id, asm}` overlays carrying the 13 cultivar
+     assemblies. The loader's merge branch (used before only for seed_ad64.json) now covers any seed
+     whose name contains "asm", so these add assemblies to records already loaded.
+   One `PA_` entry per study is added to `seed_ab01.json`.
+   Splitting the cultivar positions off keeps the artifact's share of the records as high as the
+   256 MiB cap allows: the Claude page falls back to RefSeq v2.1/v1.0 for records whose overlay or
+   seed is website-only.
 
 Traits added to DIS for this import: English grain aphid, Wheat insect pests (group Insect, with a
 new "Insect pests" category in TRAIT_TREE), Soil-borne wheat mosaic virus, Root lesion nematode.
