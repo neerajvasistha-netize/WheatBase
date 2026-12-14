@@ -887,7 +887,7 @@ try{
     const papers=FGET("fast/papers.json");
     SEED={reports:reports.concat(FGET("fast/pa.json")),sources:FGET("fast/sources.json"),
           papers:Object.values(papers),livePapers:papers};
-    window.__FAST={man,loaded:Object.create(null),chr:tab.chr,flag:FL,anote:AN,detDone:false};
+    window.__FAST={man,loaded:Object.create(null),noasm:Object.create(null),chr:tab.chr,flag:FL,anote:AN,detDone:false};
   }
 }catch(e){console.error("fast bundles unavailable, loading the seed files",e);SEED=null;}
 if(!SEED){
@@ -917,9 +917,12 @@ function fastAsmMerge(a,o){const CH=FASTB.chr,FL=FASTB.flag;
     (r.asm=r.asm||{})[a]=d;const s=SEED_ASM[k];if(s){s.asm=s.asm||{};s.asm[a]=d;}}}
 function ensureDet(id){if(!FASTB||FASTB.detDone)return;const f=fastShard(FASTB.man.det,id);if(!f||FASTB.loaded[f])return;
   const o=fastSync("fast/"+f);if(o){FASTB.loaded[f]=1;fastDet(o);}}
-function ensureAsm(a,id){if(!FASTB)return;const L=FASTB.man.asmc[a];if(!L)return;const f=fastShard(L,id);if(!f||FASTB.loaded[f])return;
-  const o=fastSync("fast/"+f);if(o){FASTB.loaded[f]=1;fastAsmMerge(a,o);}}
-function ensureAsmAll(a){if(!FASTB)return;const L=FASTB.man.asmc[a];if(!L)return;
+function ensureAsm(a,id){if(!FASTB||FASTB.noasm[a])return;const L=FASTB.man.asmc[a];if(!L)return;const f=fastShard(L,id);if(!f||FASTB.loaded[f])return;
+  const o=fastSync("fast/"+f);
+  /* the Claude page carries the records and their notes but not the cultivar shards (256 MiB cap):
+     an assembly whose shard is not served is dropped from the assembly list instead of showing empty rows */
+  if(o){FASTB.loaded[f]=1;fastAsmMerge(a,o);}else{FASTB.noasm[a]=1;}}
+function ensureAsmAll(a){if(!FASTB||FASTB.noasm[a])return;const L=FASTB.man.asmc[a];if(!L)return;
   L.forEach(([f])=>{if(FASTB.loaded[f])return;const o=fastSync("fast/"+f);if(o){FASTB.loaded[f]=1;fastAsmMerge(a,o);}});}
 function ensureRecord(id){if(!FASTB)return;ensureDet(id);Object.keys(FASTB.man.asmc).forEach(a=>ensureAsm(a,id));}
 if(FASTB)window.addEventListener("load",()=>{const list=FASTB.man.det.map(x=>x[0]);let i=0,run=0;
@@ -946,7 +949,7 @@ function co(r,a){a=a||BASE;const A=asmOf(r);const x=A[a];
   /* a record reported on RefSeq v2.x is already on the main frame: use its own coordinates when no separate entry exists */
   if(!x&&a===MAIN&&/^RefSeq v2/.test(r.ref||""))return {chr:r.chr,start:r.start,end:r.end,peak:r.peak,flag:"as_reported"};
   return x||null;}
-function asms(){const s=new Set([MAIN,BASE]);if(window.__FAST)Object.keys(window.__FAST.man.asmc).forEach(a=>s.add(a));Object.values(st.reports).forEach(r=>Object.keys(asmOf(r)).forEach(k=>{if(k[0]!=="_")s.add(k);}));
+function asms(){const s=new Set([MAIN,BASE]);if(window.__FAST)Object.keys(window.__FAST.man.asmc).forEach(a=>{if(!window.__FAST.noasm[a])s.add(a);});Object.values(st.reports).forEach(r=>Object.keys(asmOf(r)).forEach(k=>{if(k[0]!=="_")s.add(k);}));
   const rank=a=>a===MAIN?0:a===BASE?1:2;return [...s].sort((a,b)=>rank(a)-rank(b)||a.localeCompare(b));}
 function pos(r,a){const c=co(r,a);if(!c)return null;const s=num(c.start),e=num(c.end),p=num(c.peak);return p!=null?p:(s!=null&&e!=null?(s+e)/2:(s!=null?s:null));}
 function iv(r,a){const c=co(r,a);if(!c)return null;const s=num(c.start),e=num(c.end),p=pos(r,a);if(p==null)return null;

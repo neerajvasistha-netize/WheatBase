@@ -82,9 +82,11 @@ when the bundles are present; the seed-file path stays in index.html as the fall
 3. load the page headless and check the record count, the trait menu and a Meta-QTL/Meta-GWAS run;
 4. commit, push, and republish `index.html` plus the changed `fast/` files to the artifact.
 
-The artifact carries `index.html`, `fast/` and `seed_base.json` only: the seed files themselves are
-website-only (they are the build input, and leaving them out keeps the artifact under its 256 MiB cap with
-every record present on the Claude page).
+The artifact carries `index.html`, `fast/core*`, `fast/det*`, the small `fast/` files and `seed_base.json`.
+Website-only, because the artifact is near its 256 MiB cap: all `web/seed_*.json` (the build input) and
+`fast/asmc_*` (cultivar positions, about 49 MB). When a cultivar shard is not served the page marks that
+assembly unavailable (`__FAST.noasm`) and leaves it out of the assembly list, so the Claude page shows every
+record on RefSeq v2.1/v1.0 with its notes, and the website shows the 13 cultivar assemblies as well.
 
 ## Curation files
 All atlas-making material (paper lists, screening decisions, download trackers, curation notes) is kept in this
