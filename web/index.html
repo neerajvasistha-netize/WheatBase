@@ -508,7 +508,7 @@ body{padding-bottom:72px}
   <div class="tbl-wrap" id="recWrap" hidden><table id="tbl"><thead><tr>
     <th data-sort="name">Locus / gene</th><th data-sort="cls">Class</th><th data-sort="disease">Disease</th><th data-sort="chr">Chr</th>
     <th data-sort="start" class="r">Start</th><th data-sort="end" class="r">End</th><th data-sort="peak" class="r">Peak</th>
-    <th data-sort="marker">Marker</th><th data-sort="lod" class="r" title="LOD reported by the original source; blank when not given">LOD</th><th data-sort="grade">Grade</th><th data-sort="donor" class="c-don" title="Genotype that carries the resistance or desirable allele or gene (for abiotic stress and other traits, the genotype or panel given for the study); not applicable to association (GWAS) panels">Resistance source</th><th data-sort="country" class="c-cty" title="Country where the study (phenotyping) was conducted">Country</th><th data-sort="race" class="c-race" title="Pathogen race, pathotype or isolate used in the study (pathogen and pest traits only)">Race / pathotype / isolate</th><th data-sort="source">Reference</th></tr></thead><tbody></tbody></table></div>
+    <th data-sort="marker">Marker</th><th data-sort="lod" class="r" title="LOD reported by the original source; blank when not given">LOD</th><th data-sort="grade">Grade</th><th data-sort="donor" class="c-don" title="Genotype that carries the resistance or desirable allele or gene (for abiotic stress and other traits, the genotype or panel given for the study); not applicable to association (GWAS) panels">Resistance source</th><th data-sort="country" class="c-cty" title="Country where the study (phenotyping) was conducted">Country</th><th data-sort="race" class="c-race" title="Report-specific race, pathotype or isolate. Paper-level mentions require verification for each report.">Race / pathotype / isolate</th><th data-sort="source">Reference</th></tr></thead><tbody></tbody></table></div>
 </section>
 
 <section class="view" id="v-region">
@@ -902,13 +902,15 @@ try{const x=new XMLHttpRequest();x.open("GET","seed_fields.json",false);x.send()
 }  /* end of the seed-file fallback */
 const donorOf=r=>r.donor||((typeof st!=="undefined"&&st.sources&&st.sources[r.source])||{}).donor||"";const isAP=d=>/^Association panel/.test(d||"");const countryOf=r=>r.country||((st.sources[r.source]||{}).country)||"";
 const RACE_BIO=["Necrotroph","Hemibiotroph","Biotroph","Virus","Bacterium","Nematode","Insect"];
-// A source can discuss multiple rusts, including background literature.
-// Exclude stem-rust labels from stripe-rust reports without rewriting the citation.
+// A paper may mention multiple diseases or cite unrelated studies.
+// Only an explicit report field can establish a report-level attribution.
 const raceOf = r => {
   const trait = DIS.find(d => d[0] === r.disease);
   if (!trait || !RACE_BIO.includes(trait[2])) return "Not applicable (not a pathogen or pest trait)";
-  const value = r.race || st.sources[r.source]?.race || "";
-  if (!value) return "Not available";
+  const value = r.race?.trim();
+  if (!value) {
+    return st.sources[r.source]?.race?.trim() ? "Not verified for this report" : "Not available";
+  }
   if (r.disease !== "Stripe rust") return value;
   const stemLabel = /\b(?:Ug[\s-]?99|TTKSK|TTSK)\b/i;
   if (!stemLabel.test(value)) return value;
