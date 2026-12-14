@@ -1,0 +1,20 @@
+# One Worker serves the atlas: the static site from web/ and the API from worker/index.js.
+# Deployed by .github/workflows/cloudflare.yml on every push to main.
+name = "wheatbase"
+main = "worker/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[assets]
+directory = "../web"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wheatbase"
+database_id = "REPLACE_WITH_DATABASE_ID"   # wrangler d1 create wheatbase prints this
+
+[observability]
+enabled = true

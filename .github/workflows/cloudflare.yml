@@ -1,0 +1,91 @@
+name: Deploy atlas to Cloudflare (site + D1)
+
+on:
+  push:
+    branches: [main]
+    paths: ['web/**', 'cloudflare/**', '.github/workflows/cloudflare.yml']
+  workflow_dispatch:
+    inputs:
+      full_import:
+        description: 'Reload every row into D1 (313k writes - needs the Workers Paid plan; the daily free limit is 100k)'
+        type: boolean
+        default: false
+
+concurrency:
+  group: cloudflare
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      DB: wheatbase
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+
+      - name: Find or create the D1 database
+        run: |
+          set -euo pipefail
+          ID=$(npx -y wrangler@4 d1 list --json | jq -r --arg n "$DB" '.[] | select(.name==$n) | .uuid' | head -1)
+          if [ -z "$ID" ]; then
+            echo "creating D1 database $DB"
+            npx -y wrangler@4 d1 create "$DB" >/dev/null
+            ID=$(npx -y wrangler@4 d1 list --json | jq -r --arg n "$DB" '.[] | select(.name==$n) | .uuid' | head -1)
+            echo "FIRST_RUN=1" >> "$GITHUB_ENV"
+          fi
+          test -n "$ID"
+          sed -i "s/REPLACE_WITH_DATABASE_ID/$ID/" cloudflare/wrangler.toml
+          echo "database $DB -> $ID"
+
+      - name: Read the hashes already in D1
+        id: hashes
+        run: |
+          set -euo pipefail
+          if [ "${{ inputs.full_import }}" = "true" ] || [ "${FIRST_RUN:-}" = "1" ]; then
+            echo "mode=full" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          : > /tmp/hashes.json
+          node -e '
+            const {execFileSync}=require("child_process");const fs=require("fs");
+            const rows=[];let off=0;
+            for(;;){
+              const out=execFileSync("npx",["-y","wrangler@4","d1","execute",process.env.DB,"--remote","--json",
+                "--command",`SELECT id,hash FROM reports LIMIT 20000 OFFSET ${off}`],{maxBuffer:1<<30,encoding:"utf8"});
+              let got=[];try{const j=JSON.parse(out.slice(out.indexOf("[")));got=(j[0]&&j[0].results)||[];}catch(e){break;}
+              rows.push(...got); if(got.length<20000) break; off+=20000;
+            }
+            fs.writeFileSync("/tmp/hashes.json",JSON.stringify(rows));
+            console.log("rows in D1:",rows.length);
+          ' || echo "[]" > /tmp/hashes.json
+          echo "mode=diff" >> "$GITHUB_OUTPUT"
+
+      - name: Build the import SQL from web/fast
+        run: |
+          set -euo pipefail
+          cd cloudflare
+          if [ "${{ steps.hashes.outputs.mode }}" = "full" ]; then
+            python3 -I build_d1.py --full
+          else
+            python3 -I build_d1.py --diff /tmp/hashes.json
+          fi
+          ls -la d1 | head -5; du -sh d1
+
+      - name: Apply the SQL to D1
+        run: |
+          set -euo pipefail
+          cd cloudflare
+          shopt -s nullglob
+          for f in d1/*.sql; do
+            echo "applying $f"
+            npx -y wrangler@4 d1 execute "$DB" --remote --yes --file "$f"
+          done
+
+      - name: Deploy the Worker and the site
+        run: |
+          set -euo pipefail
+          cd cloudflare
+          npx -y wrangler@4 deploy
