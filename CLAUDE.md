@@ -58,6 +58,34 @@ Update every part of the atlas in the same change, not only the records:
    load the page headless and confirm the new records appear in the statistics, the trait menu and a Meta-QTL/Meta-GWAS run.
 6. Curation note and scripts under `curation/<module>/`; check the artifact size before publishing.
 
+
+## How the page loads (since December 2026): fast bundles
+`web/fast/` holds the page's load path, built by `curation/fastload_dec2026/build_core.py` from a dump of
+`st.reports` taken from the live page (see that folder's README):
+- `fast/core01..08.json` - columnar core: every field needed to draw, filter and analyse, with RefSeq v1.0/v2.1
+  positions. Read synchronously at startup (about 22 MB, ~4 MB on the wire).
+- `fast/pa.json`, `fast/rare.json`, `fast/sources.json`, `fast/papers.json` - paper entries, rare fields, sources.
+- `fast/det01..20.json` - note and evidence, fetched in parallel in the background after first paint.
+- `fast/asmc_<assembly>_NN.json` - the 13 cultivar assemblies, fetched per record when a drawer or a download
+  needs them (`ensureRecord`, `ensureAsmAll`).
+- `fast/manifest.json` - the file list, with the id range of every det and asmc shard.
+
+`web/seed_*.json` (and `web/seed_base.json`, the records that used to be inline in index.html) remain the
+**source of truth**: new loci are still added there, exactly as before. They are no longer fetched by the page
+when the bundles are present; the seed-file path stays in index.html as the fallback and runs whenever
+`fast/manifest.json` is missing.
+
+**After changing any seed file, rebuild the bundles and verify, or the page will still show the old data:**
+1. serve `web/` and dump the records: see `curation/fastload_dec2026/README.md` (Playwright, with the bundles
+   disabled, so the dump comes from the seed files);
+2. `python3 -I curation/fastload_dec2026/build_core.py`;
+3. load the page headless and check the record count, the trait menu and a Meta-QTL/Meta-GWAS run;
+4. commit, push, and republish `index.html` plus the changed `fast/` files to the artifact.
+
+The artifact carries `index.html`, `fast/` and `seed_base.json` only: the seed files themselves are
+website-only (they are the build input, and leaving them out keeps the artifact under its 256 MiB cap with
+every record present on the Claude page).
+
 ## Curation files
 All atlas-making material (paper lists, screening decisions, download trackers, curation notes) is kept in this
 repository under `curation/` (one subfolder per module, e.g. `curation/biotroph_papers/`). Update the files there
