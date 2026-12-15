@@ -774,7 +774,7 @@ body{padding-bottom:72px}
     <h2>Coordinates</h2>
     <p><b>Reference frame.</b> The atlas is shown on IWGSC RefSeq v2.1 by default; RefSeq v1.0 (and v1.1, which shares its coordinates) and 13 chromosome-level pangenome assemblies can be selected with “Show positions on”. Every record keeps the position and assembly given in its source paper (column “Published on”). Positions published on RefSeq v1.0/v1.1 (or with no stated version, treated as v1.0) were converted to v2.1 and the cultivars; positions published on v2.0/v2.1 were converted back to v1.0. Merged loci, shared regions and region search are calculated on the assembly being shown.</p>
 <p><b>Conversion.</b> IWGSC v1.1 high-confidence genes within ±5 Mb of a locus are used as anchors: through the IWGSC v1.1 → v2.1 gene mapping for RefSeq v2.1, and by matching gene sequences (minimap2; identity ≥ 95%, coverage ≥ 60%) for the pangenome cultivars. Anchors off the local collinear trend are discarded and each locus end moves with its nearest anchor. A leave-one-out test on 2,000 genes per assembly gave median errors of 0.3–1.2 kb, with 97.5–99.8% of positions within 0.5 Mb. Each conversion carries a quality note.</p>
-<p><b>Curation status.</b> Records are marked as from atlas release 1.2, hand-curated from the paper, or automatically extracted from the paper text (grade B, “auto-extracted … verify against paper”), which should be checked before release. Loci reported only on genetic maps (cM) were placed at the RefSeq v1.0 positions of their linked or flanking SSR markers from Zhao et al. (2019, J Genet 98:69) and of the GWM primers of Röder et al. (1998, Genetics 149:2007–2023), located on RefSeq v1.0 by exact primer matching (128 of 129 markers in both sources agree within 1 Mb); these carry grade C (one marker) or B (flanking markers within 25 Mb) and a note saying so.</p>
+<p><b>Curation status.</b> Records are marked as from atlas release 1.2, hand-curated from the paper, or automatically extracted from the paper text (grade B, “auto-extracted … verify against paper”), which should be checked before release. Loci reported only on genetic maps (cM) are placed at the RefSeq v1.0 position of a linked or flanking marker, by four routes, each named in the record’s note: positions of SSR markers from Zhao et al. (2019, J Genet 98:69) and of the GWM primers of Röder et al. (1998, Genetics 149:2007–2023) located by exact primer matching (128 of 129 markers in both sources agree within 1 Mb); in-silico PCR of the published GWM (IPK), BARC (USDA-ARS) and WMC primer pairs against all 22 RefSeq v1.0 sequences (December 2026: 437 of 508 pairs amplify, 2,712 products); the GrainGenes wheat SSR reference-map sequences, paired into products where the list gives both primers (1,543 of 2,157 markers); and the published physical mapping of SSR, MAS and DArT assays onto the Chinese Spring pseudomolecules. A marker places a record only when it resolves to a single locus on the chromosome the source itself reported; a marker that maps only to another chromosome leaves the record unplaced. These carry grade B (in-silico PCR product or mapped assay) or C (marker table, single sequence match, or flanking markers within 25 Mb).</p>
     <h2>Anchoring grades</h2>
     <ul><li><b>A</b> position given by the original study from sequence-anchored markers or genes</li><li><b>B</b> rounded, flanking-marker, approximate or second-hand position</li><li><b>C</b> pre-RefSeq pseudomolecule</li><li><b>D</b> chromosome arm or deletion bin only (not drawn)</li></    <h2>How to contribute</h2>
     <p>The atlas is readable by anyone with the link. <b>No reader can change a record.</b> Writing to
@@ -787,7 +787,7 @@ body{padding-bottom:72px}
     <a href="mailto:neeraj.vasistha@rgu.ac.in">neeraj.vasistha@rgu.ac.in</a>. Corrections accepted
     into the atlas are recorded in the record's note, so the provenance of every change is visible.</p>
     <h2>How to cite</h2>
-    <p>Vasistha NK et al. WheatBase: A Trait Discovery Atlas for Wheat (manuscript in preparation). Database release v1.0, November 2026.</p>
+    <p>Vasistha NK et al. WheatBase: A Trait Discovery Atlas for Wheat (manuscript in preparation). Database release v1.0, December 2026.</p>
   </div>
   <div class="panel">
     <h2>Recent changes</h2>
@@ -809,7 +809,7 @@ body{padding-bottom:72px}
     </div>
     <div>
       <h4>How to cite</h4>
-      <p class="small cite" id="citeTxt">Vasistha NK et al. WheatBase: A Trait Discovery Atlas for Wheat (manuscript in preparation). Database release v1.0, November 2026.</p>
+      <p class="small cite" id="citeTxt">Vasistha NK et al. WheatBase: A Trait Discovery Atlas for Wheat (manuscript in preparation). Database release v1.0, December 2026.</p>
       <button class="btn" type="button" id="citeCopy">Copy citation</button> <span class="small muted" id="citeMsg" aria-live="polite"></span>
     </div>
     <div>
