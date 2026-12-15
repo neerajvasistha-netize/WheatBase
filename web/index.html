@@ -943,7 +943,8 @@ Object.entries(SEED.sources).forEach(([k,v])=>st.sources[k]=v);
 if(!SEED.livePapers)SEED.papers.forEach(p=>st.papers[p.id]=p);
 /* paper entries that arrive in a seed file (one per new source atimport) live in st.reports as PA_ records;
    the live papers collection does not hold them, so add the ones it lacks to the curation list */
-function mergeSeedPapers(){Object.values(st.reports).forEach(r=>{if(/^PA_/.test(r.id)&&!st.papers[r.id])st.papers[r.id]={...r};});}
+/* A PA_ entry is a paper, not a locus: it belongs in the papers list and must never be counted or drawn as a record. */
+function mergeSeedPapers(){Object.entries(st.reports).forEach(([k,r])=>{if(/^PA_/.test(r.id||k)){if(!st.papers[r.id||k])st.papers[r.id||k]={...r};delete st.reports[k];}});}
 mergeSeedPapers();
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
