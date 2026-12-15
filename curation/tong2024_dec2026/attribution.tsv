@@ -1,0 +1,1235 @@
+id	name	chr	peak_Mb	original_study	source_key	supp_table	cross	population	size
+V2238	Yr34	5A	660.7349	Bariana et al. 2006	Bariana2006TAG	S2			
+V2520	QSr.spa-6A	6A	13.2947	Kumar et al. 2021b	P95_0706066120201843073	S2			
+V2397	QSr.spa-1B	1B	462.8665	Kumar et al. 2021b	P95_0706066120201843073	S2			
+V2418	QSr.umn-2B.2	2B	45.2669	Bajgain et al. 2016	PX_7ce696a231	S2	NAM Population	RIL	852
+V1647	QLr.B22-1A	1A	0.0008	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1648	QLr.cim-1AS	1A	5.1317	Lan et al. 2015	PX_0c1e1850b5	S2	Avocet × Sujata	RIL	148
+V1649	QLr.cim-1AS	1A	6.3	Zhang et al. 2022	P95_s00122022042069	S2	KU3067 × Apav	RIL	148
+V1650	Qlr.inra-1Aa	1A	9.4616	Azzimonti et al. 2014	OS_Azzimonti2014	S2	Apache × Balance	DH	91
+V1651	QLr.jkl-1A.1	1A	10.07	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1652	QLr.spa-1A	1A	35.5573	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1653	QLr.cau-1AS	1A	457.3037	Du et al. 2015	OS_Du2015	S2	Luke × Aquileja; Luke × AQ24788-83	RIL	149; 307
+V1654	QLr.ipbb-1A.2	1A	562.3026	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1655	QLr.hebau-1AL	1A	574.0069	Zhou et al. 2014	PZ_0e0b7c5b8c	S2	Shanghai 3 × Carbird//Naxos	RIL	164
+V1656	QLr.hbu-1BL.1	1B	0.0011	Qi et al. 2016	P95_s2095311914609746	S2	W014204 × Zhengzhou 5389; Fuyu3 × Zhengzhou 5389	F2:3	215; 163
+V1657	QLr.crc-1BL	1B	0.0012	Rosa et al. 2019	K8_yto05190159r	S2	Toropi 6.4 × Thacher	DH	168
+V1658	Lr55	1B	5.5748	Pietrusińska et al. 2021	OS_Pietrusiska2021	S2			
+V1659	QLr.gpg-1BS	1B	64.1246	Desiderio et al. 2014	PX_523e7ddc5f	S2	Latino × MG5323	RIL	110
+V1660	Lr33	1B	78.8796	Che, M et al. 2019	OS_Che2019	S2			
+V1661	Lr44	1B	78.8796	Dyck et al. 1994	OS_Dyck1994	S2			
+V1662	QLr.ipbb-1B.4	1B	215.6976	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1663	QLr.ifa-1B	1B	221.886	Buerstmay et al. 2014	OS_Buerstmay2014	S2	Capo × Arina; Capo × Furore	RIL	233; 201
+V1664	QLrs.B22-1B	1B	221.886	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1665	Lr71	1B	228.6796	Singh et al. 2013c	PX_fd09a8b1b6	S2			
+V1666	-	1B	228.6796	Messmer et al. 2000	P2_001220050055	S2	Forno × Oberkulmer	RIL	226
+V1667	Lr75	1B	228.6796	Singla et al. 2017	CGS_11053	S2			
+V1668	QLr.usw-1BL.1	1B	341.9339	Kthiri et al. 2019	OA_Kthiri2019mappin	S2	Gaza × ATRED #2; Arnacoris × ATRED #2; Saragolla × ATRED #2	RIL	238; 219; 204
+V1669	QLr.tam-1B	1B	386.9979	Basnet et al. 2014	OS_Basnet2014	S2			
+V1670	QLr.cim-1BL	1B	580.6325	Ponce-Molina et al. 2018	OS_PonceMolina2018	S2	Avocet × Chilero	RIL	96
+V1671	QLr.cim-1BL	1B	584.855	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V1672	QLr.cim-1BL	1B	585.2951	Lan et al. 2014	K8_is07130707re	S2	Avocet × Francolin#1	RIL	141
+V1673	-	1B	598.2302	Schnurbusch et al. 2004	PY_07cd401942	S2	Arina × Forno	F5:7	240
+V1674	QLr.hebau-1BL	1B	625.8153	Zhang et al. 2019b	PZ_2d851a921f	S2	SW 8588 × Thatcher	RIL	144
+V1675	QLr.caas-1BL	1B	653.3272	Ren et al. 2012c	PZ_421407138c	S2			
+V1676	Lr46-Yr29-Sr58	1B	661.855	Li et al. 2020	OA_Li2020genome	S2	Atred#2 × Heller#1	RIL	134
+V1677	QLr.cim-1BL	1B	669.85	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V1678	-	1B	670.7498	Suenage et al.  2003	OS_Suenage2003	S2			
+V1679	QLr.cim-1BL.1	1B	671.45	Yuan et al. 2020	P95_pdis10192198re	S2	Apav#1 × Ableu#1	RIL	142
+V1680	QLr.hebau-1BL	1B	672.1	Gebrewahid et al. 2020	OS_Gebrewahid2020	S2	Fuyu3 × Zhengzhou 5389	RIL	147
+V1681	QLr.usw-1BL.2	1B	678.0231	Kthiri et al. 2019	OA_Kthiri2019mappin	S2	Gaza × ATRED #2; Arnacoris × ATRED #2; Saragolla × ATRED #2	RIL	238; 219; 204
+V1682	QLr.hebau-1BL	1B	678.965	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V1683	QLr.cim-1BL	1B	680.2951	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V1684	QLr.B22-1B	1B	681.2336	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1685	QLr.hzau-1BL	1B	681.2336	Zhou et al. 2021a	P95_pdis09201933re	S2			
+V1686	-	1B	681.2336	William et al. 2006	K8_101139g06052	S2	Avocet S × Pavon76	RIL	146
+V1687	QLr.hebau-1BL	1B	682.5593	Xu et al. 2021	AB_Xu2021	S2	Xu'ai × Zhengzhou 5389	F2:3	155
+V1688	-	1B	683.9946	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V1689	QLr.spa-1B	1B	687.0878	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1690	QLr.cim-1BL	1B	689.2275	Rosewarne et al. 2015	P2_103201503172	S2	Avocet × Chapio	RIL	277
+V1691	QLr.hebau-1BL	1B	694.369	Zhang et al. 2017a	Zhang2017IJMS	S2			
+V1692	QLr.hbu-1BL.2	1B	695.5016	Qi et al. 2016	P95_s2095311914609746	S2	W014204 × Zhengzhou 5389; Fuyu3 × Zhengzhou 5389	F2:3	215; 163
+V1693	-	1B	851.7152	Rosewarne et al. 2012	K8_01220121786x	S2	Avocet  × Pastor	RIL	148
+V1694	Lr21	1D	0.44	Huang et al. 2003	PX_67fc84db45	S2			
+V1695	QLr.spa-1D	1D	1.3404	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1696	QLr.spa-1D	1D	2.8515	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1697	QLrs.B22-1D	1D	4.3593	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1698	QLr.B22-1D	1D	4.3593	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1699	Lr60	1D	4.3593	Hiebert et al. 2008	P94_cropsci2007080480	S2			
+V1700	QLr.spa-1D	1D	4.441	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1701	QLr.tam-1D	1D	7.2617	Basnet et al. 2014	OS_Basnet2014	S2			
+V1702	Lr42	1D	8.28	Lin et al. 2022	Lin2022TAG	S2			
+V1703	QLr.cim-1DS	1D	11.816	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V1704	QLr.cim-1DL	1D	425.3035	Ponce-Molina et al. 2018	OS_PonceMolina2018	S2	Avocet × Chilero	RIL	96
+V1705	QLr.spa-2A.2	2A	0.0048	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1706	Lr65	2A	1.6398	Zhang et al. 2021a	PZ_ae213f298c	S2			
+V1707	Lr17a	2A	5.8818	Bremenkamp-Barrett et al. 2008	CGS_10572	S2			
+V1708	QLr.hebau-2AS	2A	10.7158	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V1709	QLr.cim-2AS	2A	12.15	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V1710	QLr.cim-2AS	2A	15.35	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V1711	Qlr.inra-2Ab	2A	63.4807	Azzimonti et al. 2014	OS_Azzimonti2014	S2	Apache × Balance	DH	91
+V1712	QLr.hebau-2AS	2A	355.4581	Xu et al. 2021	AB_Xu2021	S2	Xu'ai × Zhengzhou 5389	F2:3	155
+V1713	-	2A	430.4788	Schnurbusch et al. 2004	PY_07cd401942	S2	Arina × Forno	F5:7	240
+V1714	QLr.spa-2A	2A	564.0188	Singh et al. 2014	PZ_ec979ff282	S2	Carberry x AC Cadillac	DH	261
+V1715	Lr45	2A	583.0207	Naik et al. 2015	P95_s1103201502344	S2			
+V1716	QLr.spa-2A.1	2A	615.0929	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1717	QLr.ifa-2AL	2A	633.81	Buerstmay et al. 2014	OS_Buerstmay2014	S2	Capo × Arina; Capo × Furore	RIL	233; 201
+V1718	QLr.cim-2AL	2A	649.35	Zhang et al. 2022	P95_s00122022042069	S2	KU3067 × Apav	RIL	148
+V1719	QLr.hebau-2AL	2A	726.2373	Zhang et al. 2017b	Zhang2017IJMS	S2			
+V1720	QLr.mna-2BS	2B	2.3831	Tsilo et al. 2014	P2_yto10130276r	S2	MN98550-5 × MN99394-1	RIL	139
+V1721	Lr16	2B	5.0812	McCartney et al. 2005	P94_s1103200459487	S2			
+V1722	QLr.hzau-2BS	2B	5.1274	Zhou et al. 2021a	P95_pdis09201933re	S2			
+V1723	QLr.spa-2B.1	2B	7.474	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1724	QLr.usw-2BS	2B	9.4975	Kthiri et al. 2019	OA_Kthiri2019mappin	S2	Gaza × ATRED #2; Arnacoris × ATRED #2; Saragolla × ATRED #2	RIL	238; 219; 204
+V1725	QLr.cim-2BS	2B	9.5306	Lan et al. 2015	PX_0c1e1850b5	S2	Avocet × Sujata	RIL	148
+V1726	QLr.cim-2BS	2B	18.9	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V1727	QLr.spa-2B	2B	27.3292	Singh et al. 2014	PZ_ec979ff282	S2	Carberry x AC Cadillac	DH	261
+V1728	QLr.spa-2B.2	2B	34.7622	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1729	Lr48	2B	81.1656	Bansal et al. 2008	CGS_10565	S2			
+V1730	Qlr.inra-2B	2B	120.8837	Azzimonti et al. 2014	OS_Azzimonti2014	S2	Apache × Balance	DH	91
+V1731	QLr.hebau-2BS	2B	128.8	Gebrewahid et al. 2020	OS_Gebrewahid2020	S2	Fuyu3 × Zhengzhou 5389	RIL	147
+V1732	QLr.ifa-2BS	2B	132.522	Buerstmay et al. 2014	OS_Buerstmay2014	S2	Capo × Arina; Capo × Furore	RIL	233; 201
+V1733	QLr.hebau-2BS	2B	139.5828	Zhou et al. 2014	PZ_0e0b7c5b8c	S2	Shanghai 3 × Carbird//Naxos	RIL	164
+V1734	QLr.hebau-2BS	2B	157.47	Xu et al. 2021	AB_Xu2021	S2	Xu'ai × Zhengzhou 5389	F2:3	155
+V1735	QLr.hbu-2BS.2	2B	157.4701	Qi et al. 2016	P95_s2095311914609746	S2	W014204 × Zhengzhou 5389; Fuyu3 × Zhengzhou 5389	F2:3	215; 163
+V1736	Lr13-Ne2	2B	165.68	Hewitt et al. 2021	OS_Hewitt2021	S2			
+V1737	QLr.cdl-2BS	2B	165.6929	Kolmer et al. 2021	OS_Kolmer2021	S2	AC Taber × Thatcher	RIL	183
+V1738	QLr.hebau-2BS	2B	165.6929	Zhang et al. 2017b	Zhang2017IJMS	S2			
+V1739	QLr.cim-2BL	2B	167.4777	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V1740	QLr.hbu-2BS.1	2B	378.5897	Qi et al. 2016	P95_s2095311914609746	S2	W014204 × Zhengzhou 5389; Fuyu3 × Zhengzhou 5389	F2:3	215; 163
+V1741	QLr.cau-2BL	2B	597.88	Zhang et al. 2021	PZ_ae213f298c	S2	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V1742	QLr.cau-2BL	2B	616.48	Zhang et al. 2021	PZ_ae213f298c	S2	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V1743	QLr.hebau-2BL	2B	666.4293	Xu et al. 2021	AB_Xu2021	S2	Xu'ai × Zhengzhou 5389	F2:3	155
+V1744	QLr.cim-2BC	2B	713.385	Li et al. 2020	OA_Li2020genome	S2	Atred#2 × Heller#1	RIL	134
+V1745	QLr.crc-2BL	2B	766.9963	Rosa et al. 2019	K8_yto05190159r	S2	Toropi 6.4 × Thacher	DH	168
+V1746	QLr.ifa-2BL	2B	797.8907	Buerstmay et al. 2014	OS_Buerstmay2014	S2	Capo × Arina; Capo × Furore	RIL	233; 201
+V1747	QLr.mna-2DS	2D	0.0057	Tsilo et al. 2014	P2_yto10130276r	S2	MN98550-5 × MN99394-1	RIL	139
+V1748	Lr80	2D	6.8427	Kumar et al. 2021a	P95_0706066120201843073	S2			
+V1749	Lr39-41	2D	6.8427	Singh et al. 2004	OS_Singh2004	S2			
+V1750	Qlr.inra-2D	2D	14.5701	Azzimonti et al. 2014	OS_Azzimonti2014	S2	Apache × Balance	DH	91
+V1751	QLr.cim-2DS	2D	15.2425	Lan et al. 2017	OA_Lan2017charac	S2	UC1110 × PI610750	RIL	186
+V1752	QLr.hebau-2DS	2D	16.5865	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V1753	Lr22a	2D	16.73	Thind et al. 2017	OS_Thind2017	S2			
+V1754	-	2D	19.3483	Schnurbusch et al. 2004	PY_07cd401942	S2	Arina × Forno	F5:7	240
+V1755	QLr.dms-2D.2	2D	32.0339	Zou et al. 2017	K8_103201707461	S2	Attila × CDC Go	RIL	167
+V1756	Lr11	2D	43.3635	Darino et al. 2015	CGS_11074	S2			
+V1757	QLr.hebau-2DS.2	2D	63.1604	Zhang et al. 2019b	PZ_2d851a921f	S2	SW 8588 × Thatcher	RIL	144
+V1758	QLr.spa-2D.2	2D	64.8744	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1759	QLr.dms-2D.1	2D	81.6494	Zou et al. 2017	K8_103201707461	S2	Attila × CDC Go	RIL	167
+V1760	QLr.hebau-2DS	2D	385.5589	Zhang et al. 2017a	Zhang2017IJMS	S2			
+V1761	QLr.spa-2D.1	2D	437.1935	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1762	QLr.cim-2DL	2D	505.7933	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V1763	-	2D	515.2102	Schnurbusch et al. 2004	PY_07cd401942	S2	Arina × Forno	F5:7	240
+V1764	QLr.hebau-2DL	2D	570.76	Zhou et al. 2014	PZ_0e0b7c5b8c	S2	Shanghai 3 × Carbird//Naxos	RIL	164
+V1765	-	2D	600.7911	Rosewarne et al. 2012	K8_01220121786x	S2	Avocet  × Pastor	RIL	148
+V1766	QLr.cim-2DL	2D	612.2223	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V1767	Lr54	2D	654.5396	Heyns et al. 2011	OS_Heyns2011	S2			
+V1768	QLr.B22-2D	2D	662.7409	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1769	Lr15	2D	662.7409	Dholakia et al. 2013	OS_Dholakia2013	S2			
+V1770	QLr.ifa-2DS	2D	694.0	Buerstmay et al. 2014	OS_Buerstmay2014	S2	Capo × Arina; Capo × Furore	RIL	233; 201
+V1771	Lr63	3A	10.4694	Kolmer et al. 2010	CGS_10875	S2			
+V1772	QLr.ipbb-3A.2	3A	19.9222	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1773	Lr66	3A	175.5068	Marais et al. 2010b	OS_Marais2010	S2			
+V1774	QLr.hebau-3A	3A	534.7033	Zhang et al. 2017b	Zhang2017IJMS	S2			
+V1775	QLr.hebau-3AL	3A	582.1847	Zhang et al. 2019b	PZ_2d851a921f	S2	SW 8588 × Thatcher	RIL	144
+V1776	QLr.fcu-3AL	3A	637.766	Chu et al. 2009	A_Tan_spot_025	S2	TA4152-60 × ND495	DH	120
+V1777	QLr.hebau-3AL	3A	718.4	Gebrewahid et al. 2020	OS_Gebrewahid2020	S2	Fuyu3 × Zhengzhou 5389	RIL	147
+V1778	QLr.dms-3A	3A	727.1414	Zou et al. 2017	K8_103201707461	S2	Attila × CDC Go	RIL	167
+V1779	QLr.cdl-3BS	3B	0.0075	Kolmer et al. 2021	OS_Kolmer2021	S2	AC Taber × Thatcher	RIL	183
+V1780	QLr.ifa-3BS	3B	1.17	Buerstmay et al. 2014	OS_Buerstmay2014	S2	Capo × Arina; Capo × Furore	RIL	233; 201
+V1781	Sr2-Lr27-Yr30	3B	1.17	Kaur et al. 2009	CGS_10632	S2	HD2009 × WL711	RIL	92
+V1782	QLr.crc-3BS	3B	1.3261	Rosa et al. 2019	K8_yto05190159r	S2	Toropi 6.4 × Thacher	DH	168
+V1783	QLr.hwwg-3BS.1	3B	5.2403	Li et al. 2017a	CJ_yto04160170r	S2	Ning7840 × Clark	RIL	127
+V1784	QLr.hebau-3BS	3B	7.4695	Zhang et al. 2017b	Zhang2017IJMS	S2			
+V1785	QLr.ifa-3BS	3B	10.1927	Buerstmay et al. 2014	OS_Buerstmay2014	S2	Capo × Arina; Capo × Furore	RIL	233; 201
+V1786	QLr.cdl-3BS.2	3B	12.413	Kolmer et al. 2018	PX_8d0f5a9804	S2	Thatcher*3 × Toropi 3A12A; Thatcher*3 × Toropi 4A21A	RIL	100; 100
+V1787	QLr.spa-3B	3B	16.0649	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1788	QLr.cim-3BS.1	3B	128.1955	Lan et al. 2014	K8_is07130707re	S2	Avocet × Francolin#1	RIL	141
+V1789	QLr.usw-3B	3B	295.244	Kthiri et al. 2019	OA_Kthiri2019mappin	S2	Gaza × ATRED #2; Arnacoris × ATRED #2; Saragolla × ATRED #2	RIL	238; 219; 204
+V1790	QLr.hzau-3BL	3B	510.3758	Zhou et al. 2021a	P95_pdis09201933re	S2			
+V1791	QLr.fcu-3BL	3B	601.6114	Chu et al. 2009	A_Tan_spot_025	S2	TA4152-60 × ND495	DH	120
+V1792	QLr.hebau-3BL	3B	776.7929	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V1793	Lr32	3D	25.3481	Thomas et al. 2010	CGS_10874	S2			
+V1794	QLr.crc-3DS	3D	58.8534	Rosa et al. 2019	K8_yto05190159r	S2	Toropi 6.4 × Thacher	DH	168
+V1795	QLr.cim-3DC	3D	89.2658	Lan et al. 2014	K8_is07130707re	S2	Avocet × Francolin#1	RIL	141
+V1796	Qlr.inra-3Db	3D	99.4275	Azzimonti et al. 2014	OS_Azzimonti2014	S2	Apache × Balance	DH	91
+V1797	QLr.cim-3DS	3D	136.4	Yuan et al. 2020	P95_pdis10192198re	S2	Apav#1 × Ableu#1	RIL	142
+V1798	QLr.tam-3D	3D	147.1114	Basnet et al. 2014	OS_Basnet2014	S2			
+V1799	QLr.cim-3DC	3D	204.4545	Lan et al. 2017	OA_Lan2017charac	S2	UC1110 × PI610750	RIL	186
+V1800	QLr.hebau-3DS	3D	261.0666	Zhang et al. 2019b	PZ_2d851a921f	S2	SW 8588 × Thatcher	RIL	144
+V1801	QLr.cim-3DL	3D	336.6573	Rosewarne et al. 2015	P2_103201503172	S2	Avocet × Chapio	RIL	277
+V1802	QLr.B22-3D	3D	357.0734	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1803	QLr.spa-4A	4A	476.0834	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1804	QLr.ipbb-4A.2	4A	589.9999	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1805	QLr.hebau-4AL	4A	598.0556	Zhang et al. 2017b	Zhang2017IJMS	S2			
+V1806	QLr.jkl-4A.1	4A	634.74	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1807	QLr.jkl-4A.2	4A	726.21	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1808	Lr28	4A	748.4401	Bipinraj et al. 2011	OS_Bipinraj2011	S2			
+V1809	QLr.spa-4B.2	4B	38.2348	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1810	QLr.cdl-4BS	4B	104.644	Kolmer et al. 2018	PX_8d0f5a9804	S2	Thatcher*3 × Toropi 3A12A; Thatcher*3 × Toropi 4A21A	RIL	100; 100
+V1811	-	4B	118.2057	Schnurbusch et al. 2004	PY_07cd401942	S2	Arina × Forno	F5:7	240
+V1812	-	4B	236.4104	William et al. 2006	K8_101139g06052	S2	Avocet S × Pavon76	RIL	146
+V1813	QLr.hebau-4B	4B	455.6905	Xu et al. 2021	AB_Xu2021	S2	Xu'ai × Zhengzhou 5389	F2:3	155
+V1814	Lr25	4B	455.6905	Singh et al. 2012	P95_s1103201297984	S2			
+V1815	Lr12-Lr31	4B	543.7813	Zhang et al. 2017b	Zhang2017IJMS	S2			
+V1816	QLr.hebau-4B	4B	563.2733	Zhang et al. 2017b	Zhang2017IJMS	S2			
+V1817	Lr49	4B	607.1348	Bansal et al. 2008	CGS_10565	S2			
+V1818	QLrs.B22-4B	4B	639.9375	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1819	QLr.spa-4B	4B	652.888	Singh et al. 2014	PZ_ec979ff282	S2	Carberry x AC Cadillac	DH	261
+V1820	Qlr.inra-4Bb	4B	657.3707	Azzimonti et al. 2014	OS_Azzimonti2014	S2	Apache × Balance	DH	91
+V1821	QLr.spa-4B.1	4B	708.1462	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1822	QLrs.B22-4D	4D	9.1922	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1823	QLr.fcu-4DL	4D	55.7536	Chu et al. 2009	A_Tan_spot_025	S2	TA4152-60 × ND495	DH	120
+V1824	QLr.hebau-4DL	4D	404.7673	Zhang et al. 2019b	PZ_2d851a921f	S2	SW 8588 × Thatcher	RIL	144
+V1825	Lr67-Yr46-Sr55	4D	405.67	Moore et al. 2015	CGS_11070	S2			
+V1826	QLr.ipbb-4D.1	4D	455.547	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1827	QLr.jkl-4D.1	4D	464.99	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1828	Qlr.inra-4Da	4D	498.7025	Azzimonti et al. 2014	OS_Azzimonti2014	S2	Apache × Balance	DH	91
+V1829	QLr.hwwg-5AS	5A	8.8345	Li et al. 2017a	CJ_yto04160170r	S2	Ning7840 × Clark	RIL	127
+V1830	QLr.cim-5AC	5A	450.9652	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V1831	QLr.hebau-5AL	5A	464.3174	Gebrewahid et al. 2020	OS_Gebrewahid2020	S2	Fuyu3 × Zhengzhou 5389	RIL	147
+V1832	QLr.jkl-5A.1	5A	481.9	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1833	QLr.spa-5A	5A	528.8098	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1834	QLr.cim-5AL	5A	587.2	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V1835	QLr.crc-5AL	5A	591.2037	Rosa et al. 2019	K8_yto05190159r	S2	Toropi 6.4 × Thacher	DH	168
+V1836	QLr.hebau-5AL	5A	592.2343	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V1837	QLr.hebau-5AL	5A	623.5126	Zhang et al. 2019b	PZ_2d851a921f	S2	SW 8588 × Thatcher	RIL	144
+V1838	-	5A	714.0742	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V1839	Lr52	5B	8.2493	Hiebert et al. 2005	CGS_10035	S2			
+V1840	QLr.ifa-5BL	5B	477.1562	Buerstmay et al. 2014	OS_Buerstmay2014	S2	Capo × Arina; Capo × Furore	RIL	233; 201
+V1841	QLr.hebau-5B	5B	521.1809	Zhou et al. 2014	PZ_0e0b7c5b8c	S2	Shanghai 3 × Carbird//Naxos	RIL	164
+V1842	QLr.ipbb-5B.2	5B	550.0387	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1843	QLr.cau-5BL	5B	559.44	Wang et al. 2022b	OS_Wang2022	S2			
+V1844	Lr18	5B	576.2934	Sadeghabad et al. 2017	OS_Sadeghabad2017	S2			
+V1845	QLr.fcu-5BL	5B	586.7463	Chu et al. 2009	A_Tan_spot_025	S2	TA4152-60 × ND495	DH	120
+V1846	QLr.hebau-5BL	5B	622.9445	Zhang et al. 2017b	Zhang2017IJMS	S2			
+V1847	QLr.vt-5B.2	5B	664.4338	Carpenter et al. 2017	OS_Carpenter2017	S2	Pioneer '25R47' × Jamestown	RIL	186
+V1848	QLr.vt-5B.1	5B	695.1758	Carpenter et al. 2017	OS_Carpenter2017	S2	Pioneer '25R47' × Jamestown	RIL	186
+V1849	QLr.cdl-5BL	5B	696.878	Kolmer 2015a	P2_103201502749	S2			
+V1850	Lr70	5D	5.3109	Hiebert et al. 2014	CGS_10904	S2			
+V1851	Lr76	5D	8.8648	Bansal et al. 2017	OS_Bansal2017	S2			
+V1852	QLr.crc-5DS	5D	31.9939	Rosa et al. 2019	K8_yto05190159r	S2	Toropi 6.4 × Thacher	DH	168
+V1853	QLr.cdl-5DS	5D	33.0448	Kolmer et al. 2018	PX_8d0f5a9804	S2	Thatcher*3 × Toropi 3A12A; Thatcher*3 × Toropi 4A21A	RIL	100; 100
+V1854	Lr78	5D	39.3525	Kolmer et al. 2018	PX_8d0f5a9804	S2	Thatcher*3 × Toropi 3A12A; Thatcher*3 × Toropi 4A21A	RIL	100; 100
+V1855	Lr57	5D	349.6445	Kuraparthy et al. 2007	CGS_10328	S2			
+V1856	QLr.cau-5DL1	5D	437.3479	Zhang et al. 2021	PZ_ae213f298c	S2	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V1857	QLr.hebau-5DL	5D	438.6	Gebrewahid et al. 2020	OS_Gebrewahid2020	S2	Fuyu3 × Zhengzhou 5389	RIL	147
+V1858	QLr.cau-5DL2	5D	524.7673	Zhang et al. 2021	PZ_ae213f298c	S2	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V1859	QLr.cau-5DL	5D	529.73	Wang et al. 2022b	OS_Wang2022	S2			
+V1860	QLr.hebau-5DL	5D	563.6768	Zhang et al. 2019b	PZ_2d851a921f	S2	SW 8588 × Thatcher	RIL	144
+V1861	Lr1	5D	568.85	Cloutier et al. 2007	CGS_10561	S2			
+V1862	QLr.spa-6A	6A	1.7442	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1863	Lr62	6A	10.564	Marais et al. 2009	P95_s1068100999739	S2			
+V1864	Qlr.inra-6Aa	6A	18.3476	Azzimonti et al. 2014	OS_Azzimonti2014	S2	Apache × Balance	DH	91
+V1865	QLr.ipbb-6A.4	6A	27.9576	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1866	QLr.ipbb-6A.5	6A	48.9992	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1867	QLrs.B22-6A	6A	142.0	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1868	Lr56	6A	142.0	Marais et al. 2010a	OS_Marais2010	S2			
+V1869	QLr.hwwg-6AS	6A	153.3653	Li et al. 2017a	CJ_yto04160170r	S2	Ning7840 × Clark	RIL	127
+V1870	QLr.hebau-6AL	6A	483.9987	Xu et al. 2021	AB_Xu2021	S2	Xu'ai × Zhengzhou 5389	F2:3	155
+V1871	-	6A	607.0474	William et al. 2006	K8_101139g06052	S2	Avocet S × Pavon76	RIL	146
+V1872	Lr64	6A	617.1602	Kolmer et al. 2019	OS_Kolmer2019	S2			
+V1873	QLr.usw-6BS	6B	2.7058	Kthiri et al. 2019	OA_Kthiri2019mappin	S2	Gaza × ATRED #2; Arnacoris × ATRED #2; Saragolla × ATRED #2	RIL	238; 219; 204
+V1874	QLr.jkl-6B.1	6B	25.91	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1875	QLr.caas-6BS.1	6B	39.3389	Ren et al. 2012c	PZ_421407138c	S2			
+V1876	Lr53	6B	40.4782	Dadkhodaie et al. 2011	CGS_10780	S2			
+V1877	Lr61	6B	40.4782	Herrera-Foessel et al. 2008	CGS_10485	S2			
+V1878	QLr.caas-6BS.2	6B	122.508	Ren et al. 2012c	PZ_421407138c	S2			
+V1879	QLr.fcu-6BL	6B	347.6695	Chu et al. 2009	A_Tan_spot_025	S2	TA4152-60 × ND495	DH	120
+V1880	Lr9	6B	402.87	Wang et al. 2023	P95_jcj202309006	S2			
+V1881	Lr36	6B	438.4106	Pourkhorshid et al. 2022	OS_Pourkhorshid2022	S2			
+V1882	QLr.spa-6B	6B	454.3193	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1883	QLr.cim-6BL	6B	535.95	Zhang et al. 2022	P95_s00122022042069	S2	KU3067 × Apav	RIL	148
+V1884	QLr.usw-6BL	6B	669.7649	Kthiri et al. 2019	OA_Kthiri2019mappin	S2	Gaza × ATRED #2; Arnacoris × ATRED #2; Saragolla × ATRED #2	RIL	238; 219; 204
+V1885	QLr.spa-6B	6B	670.5865	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1886	QLr.cim-6BL	6B	694.665	Li et al. 2020	OA_Li2020genome	S2	Atred#2 × Heller#1	RIL	134
+V1887	QLr.jkl-6B.2	6B	712.67	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1888	Lr3	6B	721.5616	Kolmer 2015b	P2_103201502749	S2			
+V1889	QLr.B22-6D	6D	17.2579	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1890	QLrs.B22-6D	6D	30.795	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1891	QLr.cau-6DL	6D	286.58	Wang et al. 2022b	OS_Wang2022	S2			
+V1892	Lr38	6D	398.3508	Mebrate et al. 2008	OS_Mebrate2008	S2			
+V1893	QLr.mna-7AL	7A	14.7793	Tsilo et al. 2014	P2_yto10130276r	S2	MN98550-5 × MN99394-1	RIL	139
+V1894	Lr47	7A	57.9225	Helguera et al. 2000	OS_Helguera2000	S2			
+V1895	QLr.jkl-7A.1	7A	63.11	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1896	QLr.jkl-7A.2	7A	84.77	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1897	QLr.spa-7A	7A	135.3029	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1898	QLr.ipbb-7A.3	7A	614.3134	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1899	Qlr.inra-7Aa	7A	669.5026	Azzimonti et al. 2014	OS_Azzimonti2014	S2	Apache × Balance	DH	91
+V1900	QLr.spa-7A	7A	697.6111	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1901	QLr.cim-7AL	7A	700.25	Zhang et al. 2022	P95_s00122022042069	S2	KU3067 × Apav	RIL	148
+V1902	QLr.jkl-7A.3	7A	712.31	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1903	QLr.spa-7A	7A	729.5294	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1904	Lr72	7B	10.4834	Herrera-Foessel et al. 2014	OS_HerreraFoessel2014	S2			
+V1905	QLr.spa-7B.1	7B	26.3864	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1906	QLr.spa-7B.1	7B	26.3873	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1907	QLr.ubo-7B.2	7B	43.0904	Maccaferri et al. 2008	P94_s0012200808575	S2	Colosseo × Lloyd	RIL	176
+V1908	QLr.ubo-7B.1	7B	69.0735	Maccaferri et al. 2008	P94_s0012200808575	S2	Colosseo × Lloyd	RIL	176
+V1909	QLr.hebau-7BS	7B	112.4266	Zhou et al. 2014	PZ_0e0b7c5b8c	S2	Shanghai 3 × Carbird//Naxos	RIL	164
+V1910	-	7B	137.9728	Schnurbusch et al. 2004	PY_07cd401942	S2	Arina × Forno	F5:7	240
+V1911	-	7B	171.7332	Messmer et al. 2000	P2_001220050055	S2	Forno × Oberkulmer	RIL	226
+V1912	QLr.gpg-7BL-2	7B	592.6314	Desiderio et al. 2014	PX_523e7ddc5f	S2	Latino × MG5323	RIL	110
+V1913	QLr.gpg-7BL-1	7B	613.5299	Desiderio et al. 2014	PX_523e7ddc5f	S2	Latino × MG5323	RIL	110
+V1914	QLr.hebau-7BL	7B	624.5805	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V1915	QLr.cim-7BL	7B	624.5805	Lan et al. 2015	PX_0c1e1850b5	S2	Avocet × Sujata	RIL	148
+V1916	QLr.cim-7BL	7B	657.1615	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V1917	QLr.hbu-7BL	7B	679.3874	Qi et al. 2016	P95_s2095311914609746	S2	W014204 × Zhengzhou 5389; Fuyu3 × Zhengzhou 5389	F2:3	215; 163
+V1918	QLr.ipbb-7B.3	7B	696.5153	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1919	-	7B	701.419	Rosewarne et al. 2012	K8_01220121786x	S2	Avocet  × Pastor	RIL	148
+V1920	QLr.spa-7B.2	7B	711.6054	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1921	QLr.spa-7B.2	7B	723.892	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1922	Qlr.inra-5Bb-7Bb	7B	731.1078	Azzimonti et al. 2014	OS_Azzimonti2014	S2	Apache × Balance	DH	91
+V1923	QLr.usw-7BL	7B	740.5454	Kthiri et al. 2019	OA_Kthiri2019mappin	S2	Gaza × ATRED #2; Arnacoris × ATRED #2; Saragolla × ATRED #2	RIL	238; 219; 204
+V1924	QLr.cim-7BL	7B	745.0	Yuan et al. 2020	P95_pdis10192198re	S2	Apav#1 × Ableu#1	RIL	142
+V1925	Lr14a	7B	753.2566	Kolodziej et al. 2021	OS_Kolodziej2021	S2			
+V1926	Lr68	7B	753.2566	Herrera-Foessel et al. 2012	OS_HerreraFoessel2012	S2			
+V1927	QLr.cim-7BL	7B	753.3	Zhang et al. 2022	P95_s00122022042069	S2	KU3067 × Apav	RIL	148
+V1928	QLr.spa-7B.2	7B	754.2586	Bokore et al. 2020	OA_Bokore2020mappin	S2	Carberry × AC Cadilac; Carberry × Vesper; Carberry × Lillian; Vesper × Stettler; Stettler × Red Fife	DH	812; 188; 283; 94; 218
+V1929	QLr.jkl-7D.1	7D	16.12	Rollar et al. 2021	OA_Rollar2021quanti	S2	Event, BAYB4535, Potenzial, Bussard, Firl3565, Format, Julius, Ambition	MAGIC	394
+V1930	QLr.B22-7D	7D	41.9079	Naz et al. 2008	P2_01220080738y	S2	Batis × Syn022L//Batis	BC2F3:5	250
+V1931	QLr.hbu-7DS	7D	42.1771	Qi et al. 2016	P95_s2095311914609746	S2	W014204 × Zhengzhou 5389; Fuyu3 × Zhengzhou 5389	F2:3	215; 163
+V1932	Lr34-Yr18-Sr57	7D	48.94	Krattinger et al. 2009	CGS_10648	S2			
+V1933	QLr.cim-7DS	7D	49.0081	Rosewarne et al. 2015	P2_103201503172	S2	Avocet × Chapio	RIL	277
+V1934	QLr.cim-7DS	7D	49.0082	Lan et al. 2014	K8_is07130707re	S2	Avocet × Francolin#1	RIL	141
+V1935	QLr.hebau-7DS	7D	52.7855	Zhou et al. 2014	PZ_0e0b7c5b8c	S2	Shanghai 3 × Carbird//Naxos	RIL	164
+V1936	QLr.hebau-7DS	7D	54.1233	Zhang et al. 2017a	Zhang2017IJMS	S2			
+V1937	-	7D	55.2169	Suenage et al.  2003	OS_Suenage2003	S2			
+V1938	QLr.hebau-7DS	7D	56.6214	Zhang et al. 2017b	Zhang2017IJMS	S2			
+V1939	-	7D	300.6404	Schnurbusch et al. 2004	PY_07cd401942	S2	Arina × Forno	F5:7	240
+V1940	QLr.hebau-7DL	7D	516.4161	Zhang et al. 2019b	PZ_2d851a921f	S2	SW 8588 × Thatcher	RIL	144
+V1941	QLr.ipbb-7D.1	7D	553.2977	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V1942	Lr19	7D	565.1475	Gupta et al. 2006	OS_Gupta2006	S2			
+V1943	QYrpd.swust-1AS	1A	2.1265	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V1944	QYr.caas-1AS	1A	9.0176	Wang et al. 2021a	OA_Wang2021molecu	S2	Taichung 29 × Dabaimai	RIL	202
+V1945	QYrus.vt-1AS	1A	9.6608	Christopher et al. 2013a	K8_ci2012020086	S2	USG 3555 × Neuse	RIL	288
+V1946	QYr.AYH-1AS	1A	24.8805	Long et al. 2021	OS_Long2021	S2	Anyuehong × Taichung 29	RIL	110
+V1947	QYr.sgi-1A	1A	32.6275	Prins et al. 2011	OS_Prins2011	S2	Kariega × Avocet S	DH	254
+V1948	QYr.lrdc-1A.1	1A	44.5206	Farzand et al. 2022	NK_Farzand2022	S2	AAC Cameron × P2711	RIL	252
+V1949	QYr.hebau-1AL	1A	175.2713	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V1950	QYr.hebau-1AL	1A	243.6594	Yan et al. 2021	V_Yan2021	S2	Fundulea 900 ×  Thatcher	RIL	176
+V1951	-	1A	356.0994	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V1952	QYr.caas-1AL	1A	391.5914	Ren et al. 2012a	PZ_421407138c	S2	Shanghai 3/Catbird × Naxos	RIL	166
+V1953	QYr.gaas-1AL	1A	508.1242	Bai et al. 2022	OS_Bai2022	S2	Huixianhong × Pascal	RIL	220
+V1954	QYr.spa-1A	1A	545.1198	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V1955	QYr.lrdc-1A.2	1A	566.25	Farzand et al. 2022	NK_Farzand2022	S2	AAC Cameron × P2711	RIL	252
+V1956	QYr.cim-1AL	1A	570.35	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V1957	QYrsv.swust-1AL	1A	573.1547	Zhou et al. 2021b	P95_pdis09201933re	S2			
+V1958	QYr.spa-1A	1A	579.3596	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V1959	QYrPI197734.wgp-1A	1A	592.0759	Liu et al. 2020a	OA_Liu2020genome	S2			
+V1960	QYr.cim-1BS	1B	5.35	Zhang et al. 2022	P95_s00122022042069	S2	KU3067 × Apav	RIL	148
+V1961	Yr84	1B	10.0076	Klymiuk et al. 2022	OS_Klymiuk2022	S2			
+V1962	QYr.caas-1BL.1RS	1B	24.3098	Ren et al. 2012a	PZ_421407138c	S2	Shanghai 3/Catbird × Naxos	RIL	166
+V1963	Qyr.gaas.1B	1B	25.4806	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V1964	Yr85	1B	40.6183	Feng et al. 2023	P95_pdis11222600re	S2			
+V1965	Yr15	1B	68.21	Klymiuk et al. 2018	OS_Klymiuk2018	S2			
+V1966	Yr64	1B	78.8796	Cheng et al. 2014	CGS_11030	S2			
+V1967	QYr.wrsggl1-1BS	1B	177.0604	Kandel et al. 2017	OS_Kandel2017	S2	Avocet S × PI 480035	RIL	110
+V1968	QYrco.wpg-1B.2	1B	195.7715	Case et al. 2014	OA_Case2014mappin	S2	Brundage × Coda	RIL	268
+V1969	Yr65	1B	225.2828	Cheng et al. 2014	CGS_11030	S2			
+V1970	QYrdr.wgp-1BL.1	1B	353.5545	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V1971	QYr.cim-1BL	1B	412.531	Pretorius et al. 2017	OS_Pretorius2017	S2			
+V1972	QYr.sicau-1B.1	1B	416.9181	Ma et al. 2019	PZ_7bd5923b0e	S2	20828 × Chuannong 16	RIL	199
+V1973	QYrcw.nwafu-1BL (Yr29-Lr46)	1B	488.48	Zeng et al. 2019a	K8_122019032882	S2	Chakwal 86 × Mingxian 169	RIL	128
+V1974	QYrpd.swust-1BL	1B	527.3718	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V1975	-	1B	532.624	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V1976	QYr.spa-1B	1B	578.9731	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V1977	QYrsv.swust-1BL.1	1B	646.9455	Zhou et al. 2021b	P95_pdis09201933re	S2			
+V1978	Lr46-Yr29-Sr58	1B	661.855	Li et al. 2020	OA_Li2020genome	S2	Atred#2 × Heller#1	RIL	134
+V1979	QYr.rcrrc.1B	1B	667.1	Tehseen et al. 2022	OA_Tehseen2022qtlmap	S2	130675 × Avocet S	DH	190
+V1980	QYr.spa-1B	1B	667.2804	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V1981	QYr.sdau-1B	1B	667.55	Pang et al. 2022	OA_Pang2022mappin	S2	Tutoumai × Siyang 936	RIL	155
+V1982	QYr.ucw-1BL	1B	669.1367	Cobo et al. 2018	K8_ci2018040286	S2	Klein Proteo  ×  Klein Chaja	RIL	96
+V1983	QYr.cim-1BL	1B	670.05	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V1984	QYr.hbau-1BL	1B	671.2314	Gebrewahid et al. 2020b	OS_Gebrewahid2020	S2	Mianyang351-15 × Zhengzhou5389	RIL	150
+V1985	QYr.sicau-1B.3	1B	675.4226	Ma et al. 2019	PZ_7bd5923b0e	S2	20828 × Chuannong 16	RIL	199
+V1986	QYrPI181410.wgp-1BL	1B	675.6444	Liu et al. 2020b	OA_Liu2020genome	S2			
+V1987	Qyr.gaas.1B.1	1B	675.9001	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V1988	QYr.crc-1BL	1B	676.5136	Rosa et al. 2019	K8_yto05190159r	S2	Toropi 6.4 × Thacher	DH	168
+V1989	QYr.spa-1B	1B	676.645	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V1990	QYrsn.nwafu-1BL	1B	676.9785	Huang et al. 2021	P95_pdis07201516re	S2	Avocet S × Shaannong 33	RIL	161
+V1991	QYr.sicau-1BL	1B	677.5796	Wang et al. 2022a	OS_Wang2022	S2			
+V1992	QYrdr.wgp-1BL.2	1B	678.9687	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V1993	QYrsk.wgp-1BL	1B	679.017	Liu et al. 2019	PZ_47cf8c5be5	S2	Avocet S × Skiles	DH	129
+V1994	QYrsv.swust-1BL.2	1B	679.752	Zhou et al. 2021b	P95_pdis09201933re	S2			
+V1995	QYr.cim-1BL	1B	680.2951	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V1996	QYr.hebau-1BL	1B	680.7035	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V1997	QYrCW357-1BL	1B	682.1613	Huang et al. 2022	OS_Huang2022	S2	Changwu 357-9 × Avocet S	RIL	167
+V1998	QPst.jic-1B	1B	682.6141	Melichar et al. 2008	K8_012200807836	S2	Guardian × Avocet S	F3	178
+V1999	QYr.hebau-1BL	1B	683.202	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V2000	-	1B	683.9946	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V2001	QYr.nwafu-1BL.3 (Yr29)	1B	684.3064	Liu et al. 2023	EX_10_1007_S00122_023_04438_3	S2	Jimai 44 × Jimai 229	RIL	295
+V2002	-	1B	687.6536	William et al. 2006	K8_101139g06052	S2	Avocet S × Pavon76	RIL	146
+V2003	QYr.caas-1DS	1D	1.7262	Ren et al. 2012a	PZ_421407138c	S2	Shanghai 3/Catbird × Naxos	RIL	166
+V2004	QYrdr.wgp-1DS	1D	4.4387	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V2005	QYryz.caas-1DS	1D	8.0964	Zhu et al. 2023	OS_Zhu2023	S2	Yangmai 16 × Zhongmai 895	DH	171
+V2006	QYrst.orr-1DS	1D	10.1883	Vazquez et al. 2012	OS_Vazquez2012	S2	Stephens × Platte	RIL	156
+V2007	QYrsn.nwafu-1DS	1D	10.2271	Huang et al. 2021	P95_pdis07201516re	S2	Avocet S × Shaannong 33	RIL	161
+V2008	Qyr.gaas.1D.1	1D	10.2301	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2009	Qyr.gaas.1D	1D	11.7948	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2010	Qyr.nwafu-1DS	1D	16.9795	Liu et al. 2023	EX_10_1007_S00122_023_04438_3	S2	Jimai 44 × Jimai 229	RIL	295
+V2011	QYrpd.swust-1DL	1D	381.2054	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2012	QYr.hbau-1DL	1D	464.89	Gebrewahid et al. 2020b	OS_Gebrewahid2020	S2	Mianyang351-15 × Zhengzhou5389	RIL	150
+V2013	QYr.sun-2A	2A	0.0065	Bansal et al. 2013	CGS_11027	S2	Wollaroi × Bansi	RIL	92
+V2014	Yr17	2A	1.6398	Paillard et al. 2012	K8_012201218858	S2	Apache × Taldor	DH	182
+V2015	QYr.sicau-2AS	2A	7.8923	Wang et al. 2022a	OS_Wang2022	S2			
+V2016	QYr.hebau-2AS	2A	8.5522	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V2017	QYrtb.orz-2AS	2A	14.5701	Vazquez et al. 2015	OS_Vazquez2015	S2	Tubbs × NSA-98-0995; Einstein × Tubbs	RIL	271; 259
+V2018	QYr.lrdc-2A.1	2A	20.45	Farzand et al. 2022	NK_Farzand2022	S2	AAC Cameron × P2711	RIL	252
+V2019	Qyr.gaas.2A	2A	25.4602	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2020	QYrva.vt-2AS	2A	26.2642	Christopher et al. 2013b	K8_ci2012020086	S2	VA00W-38 × Pioneer Brand 26R46	RIL	182
+V2021	QYrsv.swust-2AS	2A	28.3071	Zhou et al. 2021b	P95_pdis09201933re	S2			
+V2022	QYr.ucw-2AS	2A	30.7578	Lowe et al. 2011	K8_012201115730	S2	UC1110 × PI610750	RIL	186
+V2023	QYr.cim-2AS	2A	32.35	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V2024	QYr.ufs-2A	2A	34.4576	Agenbag et al. 2012	CGS_10933	S2	Yr16DH70 × Palmiet	RIL	201
+V2025	QYr.GX-2AS	2A	39.4786	Wang et al. 2021b	OA_Wang2021molecu	S2	Gaoxianguangtoumai × Taichung 29	RIL	249
+V2026	QYr.hebau-2AS	2A	41.4505	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V2027	-	2A	141.3077	Christiansen et al. 2006	K8_012200501287	S2	Solist × Deben, Kris × Deben and Kris × Wasmo	DH	138
+V2028	QYr.cim-2AS	2A	238.5008	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V2029	QYrpd.swust-2AS	2A	247.6238	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2030	QYr.uga-2AS	2A	251.3828	Hao et al. 2011	CGS_10914	S2	Pioneer 26R61 × AGS 2000	RIL	178
+V2031	QYrsn.nwafu-2AS.2	2A	328.252	Huang et al. 2021	P95_pdis07201516re	S2	Avocet S × Shaannong 33	RIL	161
+V2032	QYr.inra-2AL	2A	338.1803	Mallard et al. 2005	CGS_10279	S2			
+V2033	QYrns.orz-2AL	2A	468.1362	Vazquez et al. 2015	OS_Vazquez2015	S2	Tubbs × NSA-98-0995; Einstein × Tubbs	RIL	271; 259
+V2034	QYr.nwafu-2AL	2A	496.8278	Liu et al. 2021a	P95_s00122021038016	S2	P10090 ×  Mingxian 169	RIL	110
+V2035	QYrCW357-2AL	2A	532.2969	Huang et al. 2022	OS_Huang2022	S2	Changwu 357-9 × Avocet S	RIL	167
+V2036	QYr.sicau-2AL	2A	533.7478	Wang et al. 2022a	OS_Wang2022	S2			
+V2037	Yr32	2A	535.0268	Eriksen et al. 2004	OS_Eriksen2004	S2			
+V2038	QYr.spa-2A	2A	594.9362	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2039	QYr.lrdc-2A.2	2A	601.227	Farzand et al. 2022	NK_Farzand2022	S2	AAC Cameron × P2711	RIL	252
+V2040	QYr.spa-2A	2A	641.0273	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2041	Qyr.gaas.2A.1	2A	653.104	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2042	-	2A	654.09	Christiansen et al. 2006	K8_012200501287	S2	Solist × Deben, Kris × Deben and Kris × Wasmo	DH	138
+V2043	QYr.inra-2AL	2A	689.6714	Paillard et al. 2012	K8_012201218858	S2	Apache × Taldor	DH	182
+V2044	QYr.ifa-2AL	2A	712.796	Buerstmayr et al. 2014	K8_012201423570	S2	Capo × Arina; Capo × Furore	RIL	172; 201
+V2045	QYrqn.nwafu-2AL	2A	715.3052	Zeng et al. 2019c	K8_122019032882	S2	Mingxian 169 × P10078; Zhengmai 9023 × Snb“S”	RIL; F2:3	124; 197
+V2046	QYryz.caas-2AL (Yr86)	2A	715.4735	Zhu et al. 2023	OS_Zhu2023	S2	Yangmai 16 × Zhongmai 895	DH	171
+V2047	QYr.rcrrc.2A	2A	756.35	Tehseen et al. 2022	OA_Tehseen2022qtlmap	S2	130675 × Avocet S	DH	190
+V2048	QYr.cim-2AL	2A	763.65	Zhang et al. 2022	P95_s00122022042069	S2	KU3067 × Apav	RIL	148
+V2049	QYr.niab-2B	2B	0.0173	Powell et al. 2013	CGS_10962	S2	Claire × Lemhi	F3; DH	183; 78
+V2050	QYr.inra-2BS	2B	6.8427	Dedryver et al. 2009	CGS_10689	S2	Renan × Récital	RIL	194
+V2051	QYrsv.swust-2BS	2B	7.4211	Zhou et al. 2021b	P95_pdis09201933re	S2			
+V2052	QYr.spa-2B.1	2B	32.0054	Singh et al. 2014	PZ_ec979ff282	S2	Carberry x AC Cadillac	DH	261
+V2053	QYr.cim-2BS	2B	37.9977	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V2054	Qyr.gaas.2B	2B	41.9733	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2055	QYr.spa-2B	2B	51.3704	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2056	QYr.pa-2B	2B	52.0616	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2057	QYr.sgi-2B.1	2B	54.6497	Prins et al. 2011	OS_Prins2011	S2	Kariega × Avocet S	DH	254
+V2058	QYr.lrdc-2B	2B	57.8	Farzand et al. 2022	NK_Farzand2022	S2	AAC Cameron × P2711	RIL	252
+V2059	QYrlu.cau-2BS1	2B	74.8449	Guo et al. 2008	P94_phyto9870803	S2	Aquileja × Luke	F3	326
+V2060	QYr.ucw-2BS	2B	76.3346	Cobo et al. 2018	K8_ci2018040286	S2	Klein Proteo  ×  Klein Chaja	RIL	96
+V2061	QYrid.ui-2B.1	2B	81.1656	Chen et al. 2012	P95_s110320129804x	S2	Rio Blanco × IDO444	RIL	169
+V2062	QYrid.ui-2B.2	2B	81.1656	Chen et al. 2012	P95_s110320129804x	S2	Rio Blanco × IDO444	RIL	169
+V2063	QYr.sgi-2B.1	2B	108.4588	Ramburan et al. 2004	CGS_10184	S2	Kariega ×  Avocet S	DH	150
+V2064	QYrlo.wpg-2BS	2B	115.3863	Carter et al. 2009	OS_Carter2009	S2	Louise × Penawawa	RIL	188
+V2065	QYr.cim-2BS	2B	122.3137	Pretorius et al. 2017	OS_Pretorius2017	S2			
+V2066	QYr.hebau-2BS	2B	134.2499	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V2067	QYrhm.nwafu-2BC	2B	139.9418	Yuan et al. 2018	OA_Yuan2018qtlmap	S2	Humai15 × Mingxian 169	F2:3; RIL	181; 177
+V2068	Qyryac.nwafu-2BS	2B	141.0869	Li et al. 2017b	CJ_yto04160170r	S2	YacoS × Mingxian169	F2; F3	198; 184
+V2069	QYr.sgi-2B.1	2B	157.47	Agenbag et al. 2014	K8_103201401584	S2	Kariega × Avocet S	F2	1020
+V2070	Qyrlov.nwafu-2BS	2B	160.3638	Wu et al. 2017	PZ_c85c7c0ecf	S2			
+V2071	QYrel.wgp-2BS	2B	181.6805	Liu et al. 2019b	PZ_47cf8c5be5	S2			
+V2072	Qyr.nwafu-2BS	2B	192.6033	Liu et al. 2023	EX_10_1007_S00122_023_04438_3	S2	Jimai 44 × Jimai 229	RIL	295
+V2073	Yr31	2B	195.6487	Yang et al. 2013	K8_012201320878	S2	Avocet × Chapio	RIL	277
+V2074	QYr.ucw-2BS	2B	198.8206	Lowe et al. 2011	K8_012201115730	S2	UC1110 × PI610750	RIL	186
+V2075	QYrhm.nwafu-2BC	2B	221.9299	Yuan et al. 2018	OA_Yuan2018qtlmap	S2	Humai15 × Mingxian 169	F2:3; RIL	181; 177
+V2076	QYrAvS.wgp-2BL	2B	243.1919	Liu et al. 2020b	OA_Liu2020genome	S2			
+V2077	QYrpd.swust-2BL.1	2B	247.6238	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2078	QYr.sgi-2B.1	2B	301.0577	Pretorius et al. 2017	OS_Pretorius2017	S2			
+V2079	QYrlu.cau-2BS2	2B	323.8338	Guo et al. 2008	P94_phyto9870803	S2	Aquileja × Luke	F3	326
+V2080	QYr.crc-2BS	2B	342.5976	Rosa et al. 2019	K8_yto05190159r	S2	Toropi 6.4 × Thacher	DH	168
+V2081	QYr.caas-2BS.1	2B	417.6206	Bin et al. 2012	OS_Bin2012	S2	Ibis × Huixianhong	F3	237
+V2082	QYr.ifa-2BL	2B	423.7512	Buerstmayr et al. 2014	K8_012201423570	S2	Capo × Arina; Capo × Furore	RIL	172; 201
+V2083	-	2B	470.7788	Yuan et al. 2018	OA_Yuan2018qtlmap	S2	Humai15 × Mingxian 169	F2:3; RIL	181; 177
+V2084	QYr.inra-2BL	2B	519.481	Paillard et al. 2012	K8_012201218858	S2	Apache × Taldor	DH	182
+V2085	QYr.nafu-2BL	2B	556.6174	Zhou et al. 2015a	PZ_ad7d5605c7	S2	Mingxian 169 × P9897	F3	172
+V2086	QYrqn.nwafu-2BL	2B	579.3554	Zeng et al. 2019c	K8_122019032882	S2	Mingxian 169 × P10078; Zhengmai 9023 × Snb“S”	RIL; F2:3	124; 197
+V2087	QYr.inra-2BL	2B	594.0331	Mallard et al. 2005	CGS_10279	S2			
+V2088	Yr53	2B	605.8444	Xu et al. 2013	OS_Xu2013	S2			
+V2089	QYr.inra-3Bcent	2B	609.6019	Dedryver et al. 2009	CGS_10689	S2	Renan × Récital	RIL	194
+V2090	QYr.inra-2BS	2B	629.2046	Mallard et al. 2005	CGS_10279	S2			
+V2091	QYrdr.wgp-2BL	2B	636.8364	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V2092	Yr41	2B	660.7349	Luo et al. 2005	P94_phyto951266	S2			
+V2093	QYrSM155.1	2B	661.1075	Zhou et al. 2022a	OA_Zhou2022genome	S2			
+V2094	QYrsnb.nwafu-2BL	2B	691.0834	Zeng et al. 2019b	K8_122019032882	S2	Qinnong 142 × Avocet S	RIL	165
+V2095	Yr7	2B	693.31	Marchal et al. 2018	OS_Marchal2018	S2			
+V2096	Qyr.gaas.2B.1	2B	710.4207	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2097	QYraq.cau-2BL	2B	713.1555	Guo et al. 2008	P94_phyto9870803	S2	Aquileja × Luke	F3	326
+V2098	QYrns.orz-2BL	2B	714.8096	Vazquez et al. 2015	OS_Vazquez2015	S2	Tubbs × NSA-98-0995; Einstein × Tubbs	RIL	271; 259
+V2099	QYr.caas-2BL	2B	721.8786	Ren et al. 2012a	PZ_421407138c	S2	Shanghai 3/Catbird × Naxos	RIL	166
+V2100	-	2B	771.0485	Christiansen et al. 2006	K8_012200501287	S2	Solist × Deben, Kris × Deben and Kris × Wasmo	DH	138
+V2101	QYrAvS.wgp-2BS	2B	774.6895	Liu et al. 2020b	OA_Liu2020genome	S2			
+V2102	QYrpd.swust-2BL.2	2B	785.6816	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2103	QYrpd.swust-2BL.3	2B	793.1031	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2104	QYrpd.swust-2BL.4	2B	793.5812	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2105	Yrq1	2D	16.9931	Cao et al. 2012	K8_09201201111x	S2	Yanzhan 1 × Xichang 76-9	RIL	118
+V2106	QYr.hbau-2DS	2D	20.5669	Gebrewahid et al. 2020b	OS_Gebrewahid2020	S2	Mianyang351-15 × Zhengzhou5389	RIL	150
+V2107	QYr.nwafu-2DS	2D	68.1063	Liu et al. 2021a	P95_s00122021038016	S2	P10090 ×  Mingxian 169	RIL	110
+V2108	QYr.caas-2DS	2D	366.5365	Lu et al. 2009	K8_012200911396	S2	Libellula × Huixianhong	F3	244
+V2109	QYr.ufs-2D	2D	496.7974	Agenbag et al. 2012	CGS_10933	S2	Yr16DH70 × Palmiet	RIL	201
+V2110	Qyr.gaas.2D	2D	511.5531	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2111	QYr.niab-2D.1	2D	515.2102	Powell et al. 2013	CGS_10962	S2	Claire × Lemhi	F3; DH	183; 78
+V2112	QYr.caas-2DL	2D	550.2638	Ren et al. 2012a	PZ_421407138c	S2	Shanghai 3/Catbird × Naxos	RIL	166
+V2113	QYr.inra-2DS	2D	588.9755	Mallard et al. 2005	CGS_10279	S2			
+V2114	QYr.niab-2D.2	2D	648.8838	Powell et al. 2013	CGS_10962	S2	Claire × Lemhi	F3; DH	183; 78
+V2115	Yr54	2D	654.3459	Basnet et al. 2014	OS_Basnet2014	S2			
+V2116	Yr76	3A	0.0001	Xiang et al. 2016	P95_phyto01160045fi	S2			
+V2117	QYr.cim-3AS	3A	8.6	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V2118	QYr.ifa-3AS	3A	19.0435	Buerstmayr et al. 2014	K8_012201423570	S2	Capo × Arina; Capo × Furore	RIL	172; 201
+V2119	Yrq2	3A	21.3896	Cao et al. 2012	K8_09201201111x	S2	Yanzhan 1 × Xichang 76-9	RIL	118
+V2120	QYrsv.swust-3AS	3A	26.5711	Zhou et al. 2021b	P95_pdis09201933re	S2			
+V2121	QYr.dms-3A	3A	47.3754	Zou et al. 2017	K8_103201707461	S2	Attila × CDC Go	RIL	167
+V2122	QYr.hbau-3AS	3A	50.594	Gebrewahid et al. 2020b	OS_Gebrewahid2020	S2	Mianyang351-15 × Zhengzhou5389	RIL	150
+V2123	QYrne.vt-3A	3A	54.7619	Christopher et al. 2013a	K8_ci2012020086	S2	USG 3555 × Neuse	RIL	288
+V2124	-	3A	301.5113	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V2125	QYrdr.wgp-3AL	3A	555.9971	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V2126	QYr.rcrrc.3A	3A	678.8	Tehseen et al. 2022	OA_Tehseen2022qtlmap	S2	130675 × Avocet S	DH	190
+V2127	QYr.hebau-3AL	3A	719.1267	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V2128	QYrpd.swust-3AL.2	3A	725.7365	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2129	QYrpd.swust-3AL.1	3A	733.3349	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2130	QYr.inra-3BS	3B	0.0195	Dedryver et al. 2009	CGS_10689	S2	Renan × Récital	RIL	194
+V2131	QYr.cim-3BS	3B	0.0195	Yang et al. 2013	K8_012201320878	S2	Avocet × Chapio	RIL	277
+V2132	Qyrlov.nwafu-3BS	3B	0.4322	Wu et al. 2017	PZ_c85c7c0ecf	S2			
+V2133	-	3B	0.5947	Suenaga et al. 2003	K8_to2003937881	S2	Fukuho-komugi × Oligoculm	DH	107
+V2134	QYr.spa-3B.2	3B	0.9206	Singh et al. 2014	PZ_ec979ff282	S2	Carberry x AC Cadillac	DH	261
+V2135	QYr.spa-3B.1	3B	1.1555	Singh et al. 2014	PZ_ec979ff282	S2	Carberry x AC Cadillac	DH	261
+V2136	QYr.ifa-3BS	3B	1.17	Buerstmayr et al. 2014	K8_012201423570	S2	Capo × Arina; Capo × Furore	RIL	172; 201
+V2137	Sr2-Lr27-Yr30	3B	1.17	Kaur et al. 2009	CGS_10632	S2	HD2009 × WL711	RIL	92
+V2138	Yr57	3B	2.5065	Randhawa et al. 2015	CGS_10963	S2			
+V2139	QYrhm.nwafu-3BS	3B	5.8015	Yuan et al. 2018	OA_Yuan2018qtlmap	S2	Humai15 × Mingxian 169	F2:3; RIL	181; 177
+V2140	QYr.rcrrc.3B.1	3B	8.0	Tehseen et al. 2022	OA_Tehseen2022qtlmap	S2	130675 × Avocet S	DH	190
+V2141	QYrsk.wgp-3BS	3B	9.0404	Liu et al. 2019	PZ_47cf8c5be5	S2	Avocet S × Skiles	DH	129
+V2142	QYr.nafu-3BS	3B	9.6385	Zhou et al. 2015b	PZ_ad7d5605c7	S2	Mingxian 169 × Caoxuan 5	F3	176
+V2143	QYr.lrdc-3B	3B	10.05	Farzand et al. 2022	NK_Farzand2022	S2	AAC Cameron × P2711	RIL	252
+V2144	QYr.cim-3BS	3B	10.75	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V2145	QYrblu.nwafu-3BS	3B	12.5751	Huang et al. 2019	OS_Huang2019	S2	Mingxian 169 × P9936	RIL	186
+V2146	QYrto.swust-3BS	3B	13.9355	Zhou et al. 2019	PZ_8fde110b35	S2	Mingxian 169 × Toni	RIL	171
+V2147	QYr.spa-3B	3B	16.0649	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2148	QYr.sun-3B	3B	19.1267	Bariana et al. 2010	K8_06810100240x	S2	Kukri × Janz	DH	180
+V2149	QYrr-3B	3B	19.2575	Chuneja et al. 2006	OS_Chuneja2006	S2			
+V2150	QYrpi.vt-3BL	3B	19.2575	Christopher et al. 2013b	K8_ci2012020086	S2	VA00W-38 × Pioneer Brand 26R46	RIL	182
+V2151	QYrhm.nwafu-3BS	3B	26.031	Yuan et al. 2018	OA_Yuan2018qtlmap	S2	Humai15 × Mingxian 169	F2:3; RIL	181; 177
+V2152	QYr.cim-3BS	3B	27.6376	Pretorius et al. 2017	OS_Pretorius2017	S2			
+V2153	QYr.uga-3BS.3	3B	66.3494	Hao et al. 2011	CGS_10914	S2	Pioneer 26R61 × AGS 2000	RIL	178
+V2154	QYr.nafu-3BS	3B	129.5522	Zhou et al. 2015a	PZ_ad7d5605c7	S2	Mingxian 169 × P9897	F3	172
+V2155	QYr.uga-3BS.2	3B	134.0	Hao et al. 2011	CGS_10914	S2	Pioneer 26R61 × AGS 2000	RIL	178
+V2156	-	3B	174.5041	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V2157	QYrbr.wpg.3B.2	3B	278.8007	Case et al. 2014	OA_Case2014mappin	S2	Brundage × Coda	RIL	268
+V2158	QYrcw.nwafu-3BS	3B	340.2817	Zeng et al. 2019a	K8_122019032882	S2	Chakwal 86 × Mingxian 169	RIL	128
+V2159	QYrPI197734.wgp-3B	3B	495.8597	Liu et al. 2020a	OA_Liu2020genome	S2			
+V2160	QYr.rcrrc.3B.2	3B	580.1	Tehseen et al. 2022	OA_Tehseen2022qtlmap	S2	130675 × Avocet S	DH	190
+V2161	QYr.sun-3B	3B	753.934	Bansal et al. 2013	CGS_11027	S2	Wollaroi × Bansi	RIL	92
+V2162	Yr82	3B	757.2954	Pakeerathan et al. 2019	OS_Pakeerathan2019	S2			
+V2163	QYrex.wgp-3BL	3B	823.0553	Lin and Chen 2009	CGS_10672	S2			
+V2166	QYr.ucw-3D	3D	42.337	Cobo et al. 2018	K8_ci2018040286	S2	Klein Proteo  ×  Klein Chaja	RIL	96
+V2167	QYr.cim-3DS	3D	80.2	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V2168	QYr.cim-3DC	3D	204.4545	Lan et al. 2017	OA_Lan2017charac	S2	UC1110 × PI610750	RIL	186
+V2169	QYrsn.nwafu-3DS	3D	273.3881	Huang et al. 2021	P95_pdis07201516re	S2	Avocet S × Shaannong 33	RIL	161
+V2170	QYrr-3D	3D	283.9502	Chuneja et al. 2006	OS_Chuneja2006	S2			
+V2171	QYr.cim-3D	3D	358.4529	Yang et al. 2013	K8_012201320878	S2	Avocet × Chapio	RIL	277
+V2172	QYr.gaas-3DL	3D	358.9411	Bai et al. 2022	OS_Bai2022	S2	Huixianhong × Pascal	RIL	220
+V2173	QYrsn.nwafu-3DL	3D	397.2458	Huang et al. 2021	P95_pdis07201516re	S2	Avocet S × Shaannong 33	RIL	161
+V2174	QYr.hbau-3DL	3D	466.9377	Gebrewahid et al. 2020b	OS_Gebrewahid2020	S2	Mianyang351-15 × Zhengzhou5389	RIL	150
+V2175	Yr71	3D	606.9292	Bariana et al. 2016	OS_Bariana2016	S2			
+V2176	QYrcen.nwafu-4AL	4A	5.7039	Mu et al. 2019	P95_s1103201909916	S2			
+V2177	QYrel.wgp-4AL	4A	9.5236	Liu et al. 2019b	PZ_47cf8c5be5	S2			
+V2178	QYr.sgi-4A.2	4A	21.9171	Prins et al. 2011	OS_Prins2011	S2	Kariega × Avocet S	DH	254
+V2179	QYrst.orr-4AL	4A	54.6785	Vazquez et al. 2012	OS_Vazquez2012	S2	Stephens × Platte	RIL	156
+V2180	QYrPI181410.wgp-4AS	4A	233.2565	Liu et al. 2020b	OA_Liu2020genome	S2			
+V2181	QYr.spa-4A	4A	300.9001	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2182	QYr.sicau-4A	4A	370.8689	Ma et al. 2019	PZ_7bd5923b0e	S2	20828 × Chuannong 16	RIL	199
+V2183	QYr.sgi-4A.1	4A	382.685	Pretorius et al. 2017	OS_Pretorius2017	S2			
+V2184	QYr.hebau-4AL	4A	383.5496	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V2185	QYrid.ui-4A	4A	412.6036	Chen et al. 2012	P95_s110320129804x	S2	Rio Blanco × IDO444	RIL	169
+V2186	QYr.spa-4A	4A	465.0788	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2187	QYr.dms-4A	4A	551.2539	Zou et al. 2017	K8_103201707461	S2	Attila × CDC Go	RIL	167
+V2188	QYr.sgi-4A.1	4A	687.8252	Agenbag et al. 2014	K8_103201401584	S2	Kariega × Avocet S	F2	1020
+V2189	QYrsv.swust-4AL	4A	706.3613	Zhou et al. 2021b	P95_pdis09201933re	S2			
+V2190	Yr60	4A	744.7239	Herrera-Foessel. 2015	OS_HerreraFoessel2015	S2			
+V2191	QYr.hebau-4BS	4B	5.04	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V2192	QYr.hebau-4BS	4B	15.0273	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V2193	QYrva.vt-4BL	4B	101.7036	Christopher et al. 2013b	K8_ci2012020086	S2	VA00W-38 × Pioneer Brand 26R46	RIL	182
+V2194	QYrhm.nwafu-4B-6A	4B	199.5492	Yuan et al. 2018	OA_Yuan2018qtlmap	S2	Humai15 × Mingxian 169	F2:3; RIL	181; 177
+V2195	Yr62	4B	253.4109	Lu et al. 2014	P95_s0012201423120	S2			
+V2196	QYr.spa-4B	4B	275.2085	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2197	QYr.spa-4B	4B	276.6625	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2198	Yr50	4B	296.6046	Liu et al. 2013	P95_s0012201320446	S2			
+V2199	QYrPI181410.wgp-4BL	4B	319.1932	Liu et al. 2020b	OA_Liu2020genome	S2			
+V2200	QYr.ufs-4B	4B	447.3132	Agenbag et al. 2012	CGS_10933	S2	Yr16DH70 × Palmiet	RIL	201
+V2201	QYr.caas-4BL	4B	478.1924	Lu et al. 2009	K8_012200911396	S2	Libellula × Huixianhong	F3	244
+V2202	QYrus.vt-4BL	4B	478.1924	Christopher et al. 2013a	K8_ci2012020086	S2	USG 3555 × Neuse	RIL	288
+V2203	-	4B	482.0228	William et al. 2006	K8_101139g06052	S2	Avocet S × Pavon76	RIL	146
+V2204	QYrhm.nwafu-4B	4B	493.0888	Yuan et al. 2018	OA_Yuan2018qtlmap	S2	Humai15 × Mingxian 169	F2:3; RIL	181; 177
+V2205	QYr.crc-4BL	4B	542.8316	Rosa et al. 2019	K8_yto05190159r	S2	Toropi 6.4 × Thacher	DH	168
+V2206	QYrsk.wgp-4BL	4B	549.5745	Liu et al. 2019	PZ_47cf8c5be5	S2	Avocet S × Skiles	DH	129
+V2207	QYr.inra-4B	4B	563.009	Paillard et al. 2012	K8_012201218858	S2	Apache × Taldor	DH	182
+V2209	QYr.caas-4BS	4B	607.1348	Wang et al. 2021a	OA_Wang2021molecu	S2	Taichung 29 × Dabaimai	RIL	202
+V2210	QYr.nwafu-4BL.2	4B	627.0292	Liu et al. 2021a	P95_s00122021038016	S2	P10090 ×  Mingxian 169	RIL	110
+V2211	QYr.spa-4B	4B	640.8939	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2212	Qyr.gaas.4B	4B	659.2846	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2213	QYr.spa-4B	4B	661.1026	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2214	QYrst.orr-4BS	4B	664.6789	Vazquez et al. 2012	OS_Vazquez2012	S2	Stephens × Platte	RIL	156
+V2215	Qyr.gaas.4B.1	4B	666.8859	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2216	-	4B	680.0779	Suenaga et al. 2003	K8_to2003937881	S2	Fukuho-komugi × Oligoculm	DH	107
+V2217	Yr28	4D	1.69	Zhang et al. 2019a	PZ_2d851a921f	S2	Pingyuan 50 × Mingxian 169	DH	137
+V2218	Qyr.gaas.4D	4D	3.7547	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2219	Yr46	4D	231.8674	Herrera-Foessel. 2011	CGS_10678	S2			
+V2220	Lr67-Yr46-Sr55	4D	405.67	Moore et al. 2015	CGS_11070	S2			
+V2221	QYr.caas-4DL	4D	433.072	Ren et al. 2012b	PZ_421407138c	S2	Bainong64 × Jingshuang16	DH	179
+V2222	-	4D	469.1591	Suenaga et al. 2003	K8_to2003937881	S2	Fukuho-komugi × Oligoculm	DH	107
+V2223	-	4D	476.1347	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V2224	Qyr.gaas.5A.1	5A	6.7629	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2225	QYr.gaas-5AL	5A	62.5824	Bai et al. 2022	OS_Bai2022	S2	Huixianhong × Pascal	RIL	220
+V2226	QYr.ifa-5A	5A	87.0257	Buerstmayr et al. 2014	K8_012201423570	S2	Capo × Arina; Capo × Furore	RIL	172; 201
+V2227	Qyr.gaas.5A	5A	452.2683	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2228	QYr.hebau-5AL	5A	464.3175	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V2229	QYrsv.swust-5AL.1	5A	512.8082	Zhou et al. 2021b	P95_pdis09201933re	S2			
+V2230	QYr.crc-5AL	5A	515.8771	Rosa et al. 2019	K8_yto05190159r	S2	Toropi 6.4 × Thacher	DH	168
+V2231	QYrPI181410.wgp-5AS	5A	535.0218	Liu et al. 2020b	OA_Liu2020genome	S2			
+V2232	YrU1	5A	549.28	Wang et al. 2020	PZ_99f22a6422	S2			
+V2233	Qyr.gaas.5A.2	5A	576.1681	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2234	QYr.hebau-5AL	5A	580.1257	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V2235	QYrsk.wgp-5AL	5A	583.6437	Liu et al. 2019	PZ_47cf8c5be5	S2	Avocet S × Skiles	DH	129
+V2236	QYr.lrdc-5A	5A	602.45	Farzand et al. 2022	NK_Farzand2022	S2	AAC Cameron × P2711	RIL	252
+V2237	QYr.rcrrc.5A	5A	639.8	Tehseen et al. 2022	OA_Tehseen2022qtlmap	S2	130675 × Avocet S	DH	190
+V2238	Yr34	5A	660.7349	Bariana et al. 2006	Bariana2006TAG	S2			
+V2239	QYr.caas-5AL.2	5A	668.2612	Ren et al. 2012a	PZ_421407138c	S2	Shanghai 3/Catbird × Naxos	RIL	166
+V2240	QYrsv.swust-5AL.2	5A	672.6945	Zhou et al. 2021b	P95_pdis09201933re	S2			
+V2241	QYr.spa-5A	5A	679.4999	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2242	QYrdr.wgp-5AL	5A	695.1031	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V2243	QYrns.orz-5AL	5A	700.4865	Vazquez et al. 2015	OS_Vazquez2015	S2	Tubbs × NSA-98-0995; Einstein × Tubbs	RIL	271; 259
+V2244	Yr48	5A	700.4865	Lowe et al. 2011	K8_012201115730	S2	UC1110 × PI610750	RIL	186
+V2245	-	5A	714.0742	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V2246	QYr.uga-5B	5B	3.6697	Hao et al. 2011	CGS_10914	S2	Pioneer 26R61 × AGS 2000	RIL	178
+V2247	QYr.inra-5BL.2	5B	8.2493	Mallard et al. 2005	CGS_10279	S2			
+V2248	Yr47	5B	8.2493	Bansal et al. 2011	CGS_10679	S2			
+V2249	QYrel.wgp-5BS	5B	18.2622	Liu et al. 2019b	PZ_47cf8c5be5	S2			
+V2250	QYrPI181410.wgp-5BL.1	5B	23.2125	Liu et al. 2020b	OA_Liu2020genome	S2			
+V2251	QYr.ufs-5B	5B	26.6294	Agenbag et al. 2012	CGS_10933	S2	Yr16DH70 × Palmiet	RIL	201
+V2252	QYrPI181410.wgp-5BL.2	5B	178.1625	Liu et al. 2020b	OA_Liu2020genome	S2			
+V2253	QYr.cim-5BL	5B	234.4557	Yang et al. 2013	K8_012201320878	S2	Avocet × Chapio	RIL	277
+V2254	Yr-tem-5B.2	5B	317.2175	Feng et al. 2010	OS_Feng2010	S2			
+V2255	Yr-tem-5B.1	5B	401.8843	Feng et al. 2010	OS_Feng2010	S2			
+V2256	QYr.inra-5BL.1	5B	419.8629	Mallard et al. 2005	CGS_10279	S2			
+V2257	QYrco.wpg-5B	5B	419.8629	Case et al. 2014	OA_Case2014mappin	S2	Brundage × Coda	RIL	268
+V2258	QYrns.orz-5BL	5B	437.6193	Vazquez et al. 2015	OS_Vazquez2015	S2	Tubbs × NSA-98-0995; Einstein × Tubbs	RIL	271; 259
+V2259	-	5B	480.5077	Suenaga et al. 2003	K8_to2003937881	S2	Fukuho-komugi × Oligoculm	DH	107
+V2260	QYr.caas-5BL.3	5B	480.7927	Ren et al. 2012a	PZ_421407138c	S2	Shanghai 3/Catbird × Naxos	RIL	166
+V2261	QYr.spa-5B	5B	490.6942	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2262	QYr.caas-5BL.1	5B	510.9842	Lu et al. 2009	K8_012200911396	S2	Libellula × Huixianhong	F3	244
+V2263	QYr.YBZR-5BL	5B	529.1604	Deng et al. 2022	P95_jcj202110011	S2			
+V2264	QYr.AYH-5BL	5B	539.1529	Long et al. 2021	OS_Long2021	S2	Anyuehong × Taichung 29	RIL	110
+V2265	QYrdr.wgp-5BL.2	5B	545.5361	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V2266	QYr.dms-5B	5B	549.9173	Zou et al. 2017	K8_103201707461	S2	Attila × CDC Go	RIL	167
+V2267	QYr.nwafu-5BL.1	5B	594.2962	Liu et al. 2021a	P95_s00122021038016	S2	P10090 ×  Mingxian 169	RIL	110
+V2268	QYr.caas-5BL.2	5B	603.7856	Lu et al. 2009	K8_012200911396	S2	Libellula × Huixianhong	F3	244
+V2269	QYrdr.wgp-5BL.1	5B	622.6144	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V2270	QYr.sdau-5B	5B	637.55	Pang et al. 2022	OA_Pang2022mappin	S2	Tutoumai × Siyang 936	RIL	155
+V2271	QYr.usw-5B	5B	637.8454	Lin et al. 2018	K8_lpone0203283	S2	Kofa × W9262-260D3	DH	155
+V2272	QYr.spa-5B	5B	638.9102	Singh et al. 2014	PZ_ec979ff282	S2	Carberry x AC Cadillac	DH	261
+V2273	QYr.sun-5B	5B	661.7076	Bansal et al. 2013	CGS_11027	S2	Wollaroi × Bansi	RIL	92
+V2274	QYr.nwafu-5BL.2	5B	663.4124	Liu et al. 2021a	P95_s00122021038016	S2	P10090 ×  Mingxian 169	RIL	110
+V2275	QYr.spa-5B	5B	671.1815	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2276	QYr.cim-5BL	5B	686.3011	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V2277	Qyr.gaas.5B	5B	689.2545	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2278	Yr70	5D	8.8648	Bansal et al. 2017	OS_Bansal2017	S2			
+V2279	QYrdr.wgp-5DL	5D	554.2139	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V2280	QYrbr.wpg-5D	5D	555.4058	Case et al. 2014	OA_Case2014mappin	S2	Brundage × Coda	RIL	268
+V2281	QYr.uga-6AS	6A	2.4689	Hao et al. 2011	CGS_10914	S2	Pioneer 26R61 × AGS 2000	RIL	178
+V2282	Yr81	6A	8.0896	Gessese et al. 2019	OS_Gessese2019	S2			
+V2283	QYrex.wgp-6AS	6A	10.564	Lin and Chen 2009	CGS_10672	S2			
+V2284	QYrel.wgp-6AS	6A	17.204	Liu et al. 2019b	PZ_47cf8c5be5	S2			
+V2285	Yrq3	6A	19.0381	Cao et al. 2012	K8_09201201111x	S2	Yanzhan 1 × Xichang 76-9	RIL	118
+V2286	-	6A	24.0061	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V2287	QYr. sicau-6AS	6A	35.7966	Wang et al. 2022a	OS_Wang2022	S2			
+V2288	QYr.sicau-6A	6A	93.1788	Ma et al. 2019	PZ_7bd5923b0e	S2	20828 × Chuannong 16	RIL	199
+V2289	QYr.cim-6AL	6A	102.3834	Pretorius et al. 2017	OS_Pretorius2017	S2			
+V2290	-	6A	142.0	William et al. 2006	K8_101139g06052	S2	Avocet S × Pavon76	RIL	146
+V2291	YrP10090	6A	377.0146	Liu et al. 2021b	P95_s00122021038016	S2	Ruihua 520 ×  Fengdecun 12	RIL	226
+V2292	QYrpl.orr-6AL	6A	473.1892	Vazquez et al. 2012	OS_Vazquez2012	S2	Stephens × Platte	RIL	156
+V2293	QYr.YBZR-6AL	6A	514.108	Deng et al. 2022	P95_jcj202110011	S2			
+V2294	-	6A	533.0258	Yuan et al. 2018	OA_Yuan2018qtlmap	S2	Humai15 × Mingxian 169	F2:3; RIL	181; 177
+V2295	QYren.orz-6AL	6A	553.5547	Vazquez et al. 2015	OS_Vazquez2015	S2	Tubbs × NSA-98-0995; Einstein × Tubbs	RIL	271; 259
+V2296	QYr.ufs-6A	6A	608.1114	Prins et al. 2011	OS_Prins2011	S2	Kariega × Avocet S	DH	254
+V2297	QYr.nwafu-6AL (YrJ44)	6A	612.1976	Liu et al. 2023	EX_10_1007_S00122_023_04438_3	S2	Jimai 44 × Jimai 229	RIL	295
+V2298	Qyr.gaas.6A	6A	612.3738	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2299	-	6B	0.0307	William et al. 2006	K8_101139g06052	S2	Avocet S × Pavon76	RIL	146
+V2300	QYrqn.nwafu-6BS	6B	18.469	Zeng et al. 2019c	K8_122019032882	S2	Mingxian 169 × P10078; Zhengmai 9023 × Snb“S”	RIL; F2:3	124; 197
+V2301	Yr35	6B	25.9865	Marais et al. 2005	P95_j14390523200501116x	S2			
+V2302	QYr.caas-6BS.3	6B	39.3389	Ren et al. 2012b	PZ_421407138c	S2	Bainong64 × Jingshuang16	DH	179
+V2303	QYr. sicau-6BS	6B	82.6906	Wang et al. 2022a	OS_Wang2022	S2			
+V2304	QYr.caas-6BS.2	6B	86.5869	Ren et al. 2012a	PZ_421407138c	S2	Shanghai 3/Catbird × Naxos	RIL	166
+V2305	QYrsk.wgp-6B	6B	102.9197	Liu et al. 2019	PZ_47cf8c5be5	S2	Avocet S × Skiles	DH	129
+V2306	QYr.cim-6BS	6B	116.5	Liu et al. 2022	PX_1294b8a82d	S2	Apav#1 × Mucuy	RIL	138
+V2307	QYrsn.nwafu-6BS	6B	121.2316	Huang et al. 2021	P95_pdis07201516re	S2	Avocet S × Shaannong 33	RIL	161
+V2308	Qyr.gaas.6B	6B	123.7837	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2309	QYr.spa-6B	6B	139.325	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2310	QYrCW357-6BS	6B	149.3892	Huang et al. 2022	OS_Huang2022	S2	Changwu 357-9 × Avocet S	RIL	167
+V2311	Yr78	6B	160.3757	Dong et al. 2017	PX_c60688f247	S2			
+V2312	-	6B	306.8655	Christiansen et al. 2006	K8_012200501287	S2	Solist × Deben, Kris × Deben and Kris × Wasmo	DH	138
+V2313	-	6B	334.4848	Suenaga et al. 2003	K8_to2003937881	S2	Fukuho-komugi × Oligoculm	DH	107
+V2314	QYrdr.wgp-6BL.1	6B	347.4738	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V2315	QYrpi.vt-6BL	6B	351.619	Christopher et al. 2013b	K8_ci2012020086	S2	VA00W-38 × Pioneer Brand 26R46	RIL	182
+V2316	QYr.caas-6BS.1	6B	355.0572	Bin et al. 2012	OS_Bin2012	S2	Ibis × Huixianhong	F3	237
+V2317	QYrpd.swust-6BL	6B	372.595	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2318	QYrst.wgp.6BS.2	6B	393.3282	Santra et al. 2008	P94_s0012200808205	S2			
+V2319	QYr.nwafu-6BL	6B	463.5118	Wu et al. 2018	P95_s0012201831137	S2			
+V2320	QYr.inra-6B	6B	465.876	Dedryver et al. 2009	CGS_10689	S2	Renan × Récital	RIL	194
+V2321	QYr.sicau-6B	6B	525.015	Hou et al. 2023	P95_jxberad085	S2	N2496 × CN16	RIL	123
+V2322	QYr.sdau-6B	6B	549.55	Pang et al. 2022	OA_Pang2022mappin	S2	Tutoumai × Siyang 936	RIL	155
+V2323	QYr.nwafu-6BL.2	6B	608.2937	Zeng et al. 2019b	K8_122019032882	S2	Qinnong 142 × Avocet S	RIL	165
+V2324	QYr.nwafu-6BL.2	6B	614.8417	Zeng et al. 2019b	K8_122019032882	S2	Qinnong 142 × Avocet S	RIL	165
+V2325	QYrdr.wgp-6BL.2	6B	627.0784	Hou et al. 2015	PX_96cfe62938	S2	Druchamp × Michigan Amber	RIL	94
+V2326	QYrst.wgp.6BS.1	6B	725.5208	Santra et al. 2008	P94_s0012200808205	S2			
+V2327	QYr.hebau-6DS	6D	6.2177	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V2329	QYr.ufs-6D	6D	267.3027	Agenbag et al. 2012	CGS_10933	S2	Yr16DH70 × Palmiet	RIL	201
+V2330	QYrpd.swust-6DL	6D	368.6279	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2331	QYr.hebau-6DL	6D	489.983	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V2332	QYrpd.swust-7AS	7A	20.4765	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2333	QYr.sgi-7A.2	7A	25.3579	Prins et al. 2011	OS_Prins2011	S2	Kariega × Avocet S	DH	254
+V2334	QYrSM155.2	7A	86.9646	Zhou et al. 2022a	OA_Zhou2022genome	S2			
+V2335	QYr.caas-7AS	7A	89.5884	Ren et al. 2012b	PZ_421407138c	S2	Bainong64 × Jingshuang16	DH	179
+V2336	QYr.sgi-7A.1	7A	355.6874	Prins et al. 2011	OS_Prins2011	S2	Kariega × Avocet S	DH	254
+V2337	-	7A	383.3279	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V2339	-	7A	452.4289	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V2340	QYrpd.swust-7AL	7A	658.4473	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2341	Yr52	7B	0.0006	Ren et al. 2012c	PZ_421407138c	S2			
+V2343	QYr.nwafu-7BL.2	7B	88.2822	Liu et al. 2021a	P95_s00122021038016	S2	P10090 ×  Mingxian 169	RIL	110
+V2344	Yr79	7B	237.4705	Feng et al. 2018	P95_phyto11170375r	S2			
+V2345	-	7B	296.2886	Suenaga et al. 2003	K8_to2003937881	S2	Fukuho-komugi × Oligoculm	DH	107
+V2346	QYr.spa-7B.1	7B	298.3521	Singh et al. 2014	PZ_ec979ff282	S2	Carberry x AC Cadillac	DH	261
+V2347	QYrst.orr-7BS	7B	342.0957	Vazquez et al. 2012	OS_Vazquez2012	S2	Stephens × Platte	RIL	156
+V2348	QYrel.wgp-7BL	7B	429.6989	Liu et al. 2019b	PZ_47cf8c5be5	S2			
+V2349	QYr.nwafu-7BL.1	7B	487.245	Liu et al. 2021a	P95_s00122021038016	S2	P10090 ×  Mingxian 169	RIL	110
+V2350	-	7B	506.7829	Roseswarne et al. 2012	OS_Roseswarne2012	S2			
+V2351	QYr.caas-7BL.1	7B	561.6587	Ren et al. 2012a	PZ_421407138c	S2	Shanghai 3/Catbird × Naxos	RIL	166
+V2352	QYr.hebau-7BL	7B	624.5805	Zhang et al. 2019c	PZ_2d851a921f	S2			
+V2353	QYr.niab-7B	7B	647.9964	Powell et al. 2013	CGS_10962	S2	Claire × Lemhi	F3; DH	183; 78
+V2354	QYr.cim-7BL	7B	657.1615	Calvo-Salazar et al. 2015	P2_is07140718re	S2	Avocet-YrA × Kenya Kongoni	RIL	148
+V2356	QYr.hebau-7BL	7B	679.2441	Yan et al. 2021	V_Yan2021	S2	Fundulea 900 ×  Thatcher	RIL	176
+V2357	Yrq4	7B	679.3873	Cao et al. 2012	K8_09201201111x	S2	Yanzhan 1 × Xichang 76-9	RIL	118
+V2358	QYrblu.nwafu-7BL	7B	705.4609	Huang et al. 2019	OS_Huang2019	S2	Mingxian 169 × P9936	RIL	186
+V2359	QYr.spa-7B.2	7B	705.5027	Singh et al. 2014	PZ_ec979ff282	S2	Carberry x AC Cadillac	DH	261
+V2360	QYrcen.nwafu-7BL	7B	717.3256	Mu et al. 2019	P95_s1103201909916	S2			
+V2361	QYr. sicau-7BL	7B	718.1693	Wang et al. 2022a	OS_Wang2022	S2			
+V2362	QYr.caas-7BL.2	7B	718.2764	Ren et al. 2012a	PZ_421407138c	S2	Shanghai 3/Catbird × Naxos	RIL	166
+V2363	QYr.usw-7B	7B	720.7388	Lin et al. 2018	K8_lpone0203283	S2	Kofa × W9262-260D3	DH	155
+V2364	QYr.hebau-7BL	7B	727.269	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V2365	QYr.cim-7BL	7B	729.35	Zhang et al. 2022	P95_s00122022042069	S2	KU3067 × Apav	RIL	148
+V2366	Qyr.gaas.7B	7B	744.742	Cheng e al. 2022	OA_Cheng2022qtlmap	S2			
+V2367	QYr.hbau-7BL	7B	752.6044	Gebrewahid et al. 2020b	OS_Gebrewahid2020	S2	Mianyang351-15 × Zhengzhou5389	RIL	150
+V2368	QYrus.vt-7D	7D	9.5033	Christopher et al. 2013a	K8_ci2012020086	S2	USG 3555 × Neuse	RIL	288
+V2369	-	7D	17.7009	Suenaga et al. 2003	K8_to2003937881	S2	Fukuho-komugi × Oligoculm	DH	107
+V2370	Lr34-Yr18	7D	27.9609	Prins et al. 2011	OS_Prins2011	S2	Kariega × Avocet S	DH	254
+V2371	Lr34-Yr18-Sr57	7D	48.94	Krattinger et al. 2009	CGS_10648	S2			
+V2372	QYr.YBZR-7DS	7D	49.2469	Deng et al. 2022	P95_jcj202110011	S2			
+V2373	QYr.hebau-7DS	7D	53.7807	Yan et al. 2021	V_Yan2021	S2	Fundulea 900 ×  Thatcher	RIL	176
+V2374	QYr.caas-7DS	7D	54.1233	Lu et al. 2009	K8_012200911396	S2	Libellula × Huixianhong	F3	244
+V2375	QYr.spa-7D	7D	54.8506	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2376	QYr.AYH-7DS	7D	54.9691	Long et al. 2021	OS_Long2021	S2	Anyuehong × Taichung 29	RIL	110
+V2377	QYr.sgi-7D	7D	55.2169	Ramburan et al. 2004	CGS_10184	S2	Kariega ×  Avocet S	DH	150
+V2378	QYr.GX-7DS	7D	55.3443	Wang et al. 2021b	OA_Wang2021molecu	S2	Gaoxianguangtoumai × Taichung 29	RIL	249
+V2379	QYr.spa-7D	7D	59.9883	Bokore et al. 2017	PX_22f00c1cc3	S2	Vesper × Lillian; Vesper × Stettler; Carberry × Vesper; Stettler × Red Fife; Carberry × AC Cadillac	DH	281; 94; 188; 218; 775
+V2380	QYr.rcrrc.7D	7D	104.55	Tehseen et al. 2022	OA_Tehseen2022qtlmap	S2	130675 × Avocet S	DH	190
+V2381	Yr33	7D	334.8438	Zahravi et al. 2003	CGS_10039	S2			
+V2382	Qyr.nwafu-7DL	7D	453.2771	Liu et al. 2023	EX_10_1007_S00122_023_04438_3	S2	Jimai 44 × Jimai 229	RIL	295
+V2383	QYrpd.swust-7DL	7D	455.0969	Zhou et al. 2022b	OA_Zhou2022genome	S2			
+V2384	QYrsk.wgp-7DL	7D	567.2478	Liu et al. 2019	PZ_47cf8c5be5	S2	Avocet S × Skiles	DH	129
+V2385	QYr.hebau-7DL	7D	596.2827	Gebrewahid et al. 2020a	OS_Gebrewahid2020	S2	Fuyu 3 × Zhengzhou 5389	RIL	147
+V2386	QYrmx.nwafu-7DS	7D	635.6562	Yuan et al. 2018	OA_Yuan2018qtlmap	S2	Humai15 × Mingxian 169	F2:3; RIL	181; 177
+V2387	QSr.ipk-1A	1A	10.8935	Haile et al. 2012	PX_d519ccd07f	S2	Sebatel × Kristal	RIL	95
+V2388	QSr.umn-1A	1A	15.2104	Bajgain et al. 2015	OS_Bajgain2015	S2	RB07 × MN06113-8	RIL	141
+V2389	-	1A	416.6599	Singh et al. 2013d	PX_fd09a8b1b6	S2			
+V2390	-	1A	429.8567	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2391	QSr.ace-1A	1A	586.6537	Aoun et al. 2019	OA_Aoun2019mappin	S2	Rusty × PI 192051-1	F6	180
+V2392	QSr.cdl-1AL	1A	720.9813	Rouse et al. 2014	CGS_11010	S2	Thatcher × Mcneal	RIL	160
+V2393	-	1B	184.8761	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2394	QSr.cim-1B	1B	184.8761	Njau et al. 2013	CGS_10975	S2	Avocet S × Pavon 76	RIL	298
+V2395	QSr.ipbb-1B.4	1B	215.7738	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2396	QSr.sun-1BS	1B	228.6796	Getie et al. 2016	P2_103201605370	S2	Spark × Rialto	DH	126
+V2397	QSr.spa-1B	1B	462.8665	Kumar et al. 2021b	P95_0706066120201843073	S2			
+V2398	Lr46-Yr29-Sr58	1B	661.855	Li et al. 2020	OA_Li2020genome	S2	Atred#2 × Heller#1	RIL	134
+V2399	QSr.umn.1B	1B	670.4	Rauf et al., 2022	P95_csc220728	S2			
+V2400	QSrGH.cs-1BL	1B	692.0	Mago et al. 2022	OS_Mago2022	S2	Glossy Huguenot × M14	RIL	192
+V2401	Sr50	1D	11.58	Mago et al. 2015	OS_Mago2015	S2			
+V2402	Sr33	1D	11.86	Periyannan et al. 2013	P95_science1239028	S2			
+V2403	SrTA1662 (Sr66)	1D	11.89	Arora et al. 2019	OS_Arora2019	S2			
+V2404	QSr.rwg-1D	1D	13.6573	Sharma et al. 2021	OS_Sharma2021	S2	ND495 × Largo	RIL	226
+V2405	Sr45	1D	20.89	Steuernagel et al. 2016	OS_Steuernagel2016	S2			
+V2406	QSr.ipbb-1D.1	1D	116.7395	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2407	QSr.sun-1D	1D	494.8134	Kaur et al. 2009	CGS_10632	S2	HD2009 × WL711	RIL	92
+V2408	QSr.umn.2A	2A	21.3	Rauf et al., 2022	P95_csc220728	S2			
+V2409	QSr.ipbb-2A.2	2A	26.7899	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2410	QSr.ipk-2A	2A	159.024	Haile et al. 2012	PX_d519ccd07f	S2	Sebatel × Kristal	RIL	95
+V2411	QSrGH.cs-2AL	2A	689.5	Mago et al. 2022	OS_Mago2022	S2	Glossy Huguenot × M14	RIL	192
+V2412	-	2B	1.809	Singh et al. 2013a	PX_fd09a8b1b6	S2	PBW343 × Muu	RIL	141
+V2413	QSr.ipbb-2B.3	2B	8.6889	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2414	-	2B	11.3903	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2415	QSr.cdl-2BS	2B	15.0105	Rouse et al. 2014	CGS_11010	S2	Thatcher × Mcneal	RIL	160
+V2416	QSr.umn.2B.1	2B	16.0095	Rauf et al., 2022	P95_csc220728	S2			
+V2417	QSr.rwg-2B.1	2B	33.2805	Sharma et al. 2021	OS_Sharma2021	S2	ND495 × Largo	RIL	226
+V2418	QSr.umn-2B.2	2B	45.2669	Bajgain et al. 2016	PX_7ce696a231	S2	NAM Population	RIL	852
+V2419	QSr.umn-2B.2	2B	45.9642	Bajgain et al. 2015	OS_Bajgain2015	S2	RB07 × MN06113-8	RIL	141
+V2420	QSr.cdl-2BS.2	2B	69.1977	Kosgey et al. 2021	OS_Kosgey2021	S2	LMPG-6 × CI 14275	RIL	113
+V2421	QTL-2B-IT	2B	71.4504	Baraibar et al. 2020	OS_Baraibar2020	S2	INIA Tero × Baguette 13; BR23//CEP19/PF85490/3 × Baguette 13	RIL	174; 107
+V2422	QSr.ace-2B	2B	80.7681	Zurn et al. 2018	OS_Zurn2018	S2	LMPG-6 × PI 362698-1	RIL	151
+V2423	QSr.ufs-2B.2	2B	108.4588	Prins et al. 2016	OS_Prins2016	S2	W1406 × 37-07; W6979 × 37-07	DH	184; 184
+V2424	QSr.ufs-2B.1	2B	125.2046	Prins et al. 2016	OS_Prins2016	S2	W1406 × 37-07; W6979 × 37-07	DH	184; 184
+V2425	QTL-2B-BR	2B	143.9	Baraibar et al. 2020	OS_Baraibar2020	S2	INIA Tero × Baguette 13; BR23//CEP19/PF85490/3 × Baguette 13	RIL	174; 107
+V2426	QSr.ipbb-2B.4	2B	182.1039	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2427	QSr.rwg-2B	2B	371.5053	Saini et al. 2018	P2_10320180833y	S2	Lebsock × PI 94749	DH	146
+V2428	QSr.fcu-2B	2B	432.1025	Sharma et al. 2019	PZ_af69ffb8c8	S2	Rusty × PI 193883	RIL	190
+V2429	-	2B	452.1958	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2430	QSr.spa-2B.1_x000D_	2B	526.3592	Singh et al. 2013b	PX_fd09a8b1b6	S2	Sachem × Strongfield	DH	71
+V2431	OSr.umn.2B.2	2B	615.3531	Rauf et al., 2022	P95_csc220728	S2			
+V2432	-	2B	643.0929	Kolmer et al. 2011	CGS_10902	S2	RL6071 × RL6058	RIL	92
+V2433	QSr.ace-2B	2B	658.1366	Aoun et al. 2019	OA_Aoun2019mappin	S2	Rusty × PI 192051-1	F6	180
+V2434	Sr9h	2B	675.5476	Babiker et al. 2016	P95_phyto08160294r	S2	LMPG-6 × CItr 4311	DH	121
+V2435	QSr.sun-2B	2B	717.2443	Kaur et al. 2009	CGS_10632	S2	HD2009 × WL711	RIL	92
+V2436	QSr.rwg-2B.2	2B	746.7178	Sharma et al. 2021	OS_Sharma2021	S2	ND495 × Largo	RIL	226
+V2437	Sr28	2B	759.5674	Babiker et al. 2017	OS_Babiker2017	S2	LMPG-6 × PI 177906	DH; F5:8	138; 140
+V2438	QSr.umn.2B.3	2B	769.7	Rauf et al., 2022	P95_csc220728	S2			
+V2439	-	2B	793.512	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2440	Sr46	2D	8.16	Arora et al. 2019	OS_Arora2019	S2			
+V2441	QSr.ipbb-2D.2	2D	8.9005	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2442	QSr.umn.2D	2D	9.2624	Rauf et al., 2022	P95_csc220728	S2			
+V2443	QSr.rwg-2D	2D	12.5587	Sharma et al. 2021	OS_Sharma2021	S2	ND495 × Largo	RIL	226
+V2444	QSr.abr-2DS	2D	23.3455	Babiker et al. 2015	OS_Babiker2015	S2	LMPG-6 × PI 374670	DH	192
+V2445	QSr.ufs-2D	2D	141.3347	Prins et al. 2016	OS_Prins2016	S2	W1406 × 37-07; W6979 × 37-07	DH	184; 184
+V2446	QSr.umn.3A.1	3A	13.035	Rauf et al., 2022	P95_csc220728	S2			
+V2447	QSr.umn.3A.2	3A	69.5037	Rauf et al., 2022	P95_csc220728	S2			
+V2448	QSr_CxS.3A.2	3A	108.65	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2449	QSr_CxS.3A.1	3A	124.25	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2450	Sr35	3A	711.42	Saintenac et al. 2013	CGS_11140	S2			
+V2451	QSr.cim-3B	3B	0.0007	Njau et al. 2013	CGS_10975	S2	Avocet S × Pavon 76	RIL	298
+V2452	-	3B	0.0007	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2453	Sr2-Lr27-Yr30	3B	1.17	Kaur et al. 2009	CGS_10632	S2	HD2009 × WL711	RIL	92
+V2454	QSr.ipk-3B	3B	1.17	Haile et al. 2012	PX_d519ccd07f	S2	Sebatel × Kristal	RIL	95
+V2455	-	3B	5.5489	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2456	-	3B	5.5496	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2457	QSr-3BS	3B	6.7	Zhang et al. 2023	MG_Zhang2023	S2			
+V2458	OSr.umn.3B.1	3B	8.6	Rauf et al., 2022	P95_csc220728	S2			
+V2459	QSr.ufs-3B	3B	11.5298	Prins et al. 2016	OS_Prins2016	S2	W1406 × 37-07; W6979 × 37-07	DH	184; 184
+V2460	QSr.spa-3B.1_x000D_	3B	12.413	Singh et al. 2013b	PX_fd09a8b1b6	S2	Sachem × Strongfield	DH	71
+V2461	QSr.cnl-3B	3B	144.058	Megerssa et al. 2022	OS_Megerssa2022	S2	DAKIYE × Reichenbachii	RIL	224
+V2462	QSr.umn.3B.2	3B	225.4537	Rauf et al., 2022	P95_csc220728	S2			
+V2463	QSr.ace-3B	3B	253.587	Zurn et al. 2018	OS_Zurn2018	S2	LMPG-6 × PI 362698-1	RIL	151
+V2464	QSr-3BL	3B	501.1	Zhang et al. 2023	MG_Zhang2023	S2			
+V2465	Sr12	3B	517.8599	Rouse et al. 2014	CGS_11010	S2	Thatcher × Mcneal	RIL	160
+V2466	QSr.cdl-3B.2	3B	524.478	Kosgey et al. 2021	OS_Kosgey2021	S2	LMPG-6 × CI 14275	RIL	113
+V2467	-	3B	759.4811	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2468	QSr.ipbb-3D.1	3D	137.3536	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2469	Sr24	3D	593.2066	Zwart et al. 2008	OS_Zwart2008	S2	CPI133872 × Janz	DH	111
+V2470	QSr.ufs-3D	3D	609.0707	Prins et al. 2016	OS_Prins2016	S2	W1406 × 37-07; W6979 × 37-07	DH	184; 184
+V2471	-	4A	0.002	Singh et al. 2013d	PX_fd09a8b1b6	S2			
+V2472	QSr.spa-4A	4A	32.7356	Kumar et al. 2021b	P95_0706066120201843073	S2			
+V2473	QSr-4AS	4A	68.5	Zhang et al. 2023	MG_Zhang2023	S2			
+V2474	QSr.ace-4A	4A	309.0879	Aoun et al. 2019	OA_Aoun2019mappin	S2	Rusty × PI 192051-1	F6	180
+V2475	QSr.rwg-4A	4A	370.6815	Saini et al. 2018	P2_10320180833y	S2	Lebsock × PI 94749	DH	146
+V2476	QSr-4AL	4A	449.3	Zhang et al. 2023	MG_Zhang2023	S2			
+V2477	QSr.ufs-4A	4A	631.4542	Prins et al. 2016	OS_Prins2016	S2	W1406 × 37-07; W6979 × 37-07	DH	184; 184
+V2478	QSr.umn-4A	4A	640.935	Bajgain et al. 2015	OS_Bajgain2015	S2	RB07 × MN06113-8	RIL	141
+V2479	QSr_LxM.4A.1	4A	718.4	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2480	QSr_LxM.4A.2	4A	718.4	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2481	QSr.cdl-4AL	4A	742.5567	Kosgey et al. 2021	OS_Kosgey2021	S2	LMPG-6 × CI 14275	RIL	113
+V2482	-	4A	747.6435	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2483	QSr.umn.4B	4B	4.8525	Rauf et al., 2022	P95_csc220728	S2			
+V2484	QSr.umn-4B.1	4B	21.21	Bajgain et al. 2015	OS_Bajgain2015	S2	RB07 × MN06113-8	RIL	141
+V2485	QSr.umn-4B.2	4B	23.4404	Bajgain et al. 2015	OS_Bajgain2015	S2	RB07 × MN06113-8	RIL	141
+V2486	QSr.cim-4B	4B	23.5265	Njau et al. 2013	CGS_10975	S2	Avocet S × Pavon 76	RIL	298
+V2487	QSr.spa-4B.1	4B	37.6969	Singh et al. 2013b	PX_fd09a8b1b6	S2	Sachem × Strongfield	DH	71
+V2488	QSr.umn-4B.1	4B	161.3658	Bajgain et al. 2016	PX_7ce696a231	S2	NAM Population	RIL	852
+V2489	-	4B	183.0439	Singh et al. 2013d	PX_fd09a8b1b6	S2			
+V2490	QSr.umn-4B.2	4B	273.6524	Bajgain et al. 2016	PX_7ce696a231	S2	NAM Population	RIL	852
+V2491	QSr.cnl-4B	4B	279.7715	Megerssa et al. 2022	OS_Megerssa2022	S2	DAKIYE × Reichenbachii	RIL	224
+V2492	QSr.sun-4B	4B	381.5389	Kaur et al. 2009	CGS_10632	S2	HD2009 × WL711	RIL	92
+V2493	Qsr-ufs-4DS.1	4D	127.0897	Chemonges et al. 2022	OS_Chemonges2022	S2	PAN 3161 × Line 37-07	F2	128
+V2494	Lr67-Yr46-Sr55	4D	405.67	Moore et al. 2015	CGS_11070	S2			
+V2495	QSr.ufs-4D	4D	619.2116	Prins et al. 2016	OS_Prins2016	S2	W1406 × 37-07; W6979 × 37-07	DH	184; 184
+V2496	Sr60 (WKS2)	5A	4.29	Chen et al. 2020	EX_10_1007_S42976_020_00019_Y	S2			
+V2497	QSr.sun-5A	5A	13.3543	Getie et al. 2016	P2_103201605370	S2	Spark × Rialto	DH	126
+V2498	QSr.spa-5A	5A	46.2369	Singh et al. 2013b	PX_fd09a8b1b6	S2	Sachem × Strongfield	DH	71
+V2499	QSr-5AL	5A	586.6	Zhang et al. 2023	MG_Zhang2023	S2			
+V2500	QSr.ipbb-5A.3	5A	598.3829	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2501	QSr.ipbb-5A.2	5A	673.8158	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2502	-	5B	116.3481	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2503	-	5B	234.4557	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2504	-	5B	449.0335	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2505	-	5B	533.7614	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2506	QSr.ipbb-5B.1	5B	547.0105	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2507	-	5B	585.7841	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2508	-	5B	589.3057	Singh et al. 2013a	PX_fd09a8b1b6	S2	PBW343 × Muu	RIL	141
+V2509	QSr.ipk-5B	5B	594.9431	Haile et al. 2012	PX_d519ccd07f	S2	Sebatel × Kristal	RIL	95
+V2510	QSr.spa-5B.1	5B	601.0956	Singh et al. 2013b	PX_fd09a8b1b6	S2	Sachem × Strongfield	DH	71
+V2511	QSr.spa-5B	5B	655.1757	Kumar et al. 2021b	P95_0706066120201843073	S2			
+V2512	QSr.umn.5D	5D	422.348	Rauf et al., 2022	P95_csc220728	S2			
+V2513	QSr.umn.6A.1	6A	2.4083	Rauf et al., 2022	P95_csc220728	S2			
+V2514	QSr.ufs-6A	6A	3.7806	Prins et al. 2016	OS_Prins2016	S2	W1406 × 37-07; W6979 × 37-07	DH	184; 184
+V2515	QSr_NCCR.6A.1	6A	4.3	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2516	QTL-6A-IT	6A	6.05	Baraibar et al. 2020	OS_Baraibar2020	S2	INIA Tero × Baguette 13; BR23//CEP19/PF85490/3 × Baguette 13	RIL	174; 107
+V2517	QSr.ace-6A	6A	7.1689	Zurn et al. 2018	OS_Zurn2018	S2	LMPG-6 × PI 362698-1	RIL	151
+V2518	QTL-6A-BR	6A	7.35	Baraibar et al. 2020	OS_Baraibar2020	S2	INIA Tero × Baguette 13; BR23//CEP19/PF85490/3 × Baguette 13	RIL	174; 107
+V2519	QSr.rwg-6A.1	6A	11.7393	Saini et al. 2018	P2_10320180833y	S2	Lebsock × PI 94749	DH	146
+V2520	QSr.spa-6A	6A	13.2947	Kumar et al. 2021b	P95_0706066120201843073	S2			
+V2521	QSr_CxN.6A.1	6A	16.9	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2522	QSr.cdl-6A	6A	53.6197	Kosgey et al. 2021	OS_Kosgey2021	S2	LMPG-6 × CI 14275	RIL	113
+V2523	QSr.ipk-6A	6A	58.9495	Haile et al. 2012	PX_d519ccd07f	S2	Sebatel × Kristal	RIL	95
+V2524	QSr.rwg-6A.2	6A	216.0	Saini et al. 2018	P2_10320180833y	S2	Lebsock × PI 94749	DH	146
+V2525	QSr.umn.6A.2	6A	581.4571	Rauf et al., 2022	P95_csc220728	S2			
+V2526	QSr_NCCR.6A.2	6A	597.15	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2527	QSr_CxN.6A.2	6A	603.7	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2528	QSr_CxS.6A.1	6A	609.7	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2529	QSr_CxS.6A.2	6A	609.7	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2530	QSr_NCCR.6A.3	6A	613.2	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2531	Sr26	6A	613.68	Zhang et al. 2020	P95_jcj202009012	S2			
+V2532	QSr.rwg-6A	6A	614.1483	Sharma et al. 2021	OS_Sharma2021	S2	ND495 × Largo	RIL	226
+V2533	Sr13	6A	618.03	Zhang et al. 2017	Zhang2017IJMS	S2	Zhou 8425B × Chinese Spring	RIL	244
+V2534	QSr.fcu-6A	6A	620.1613	Sharma et al. 2019	PZ_af69ffb8c8	S2	Rusty × PI 193883	RIL	190
+V2535	QSr.ipbb-6B.5	6B	19.0773	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2536	QSr.ipbb-6B.6	6B	107.6688	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2537	-	6B	635.1602	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2538	QSr_LxM.6B.2	6B	690.2	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2539	QSr_LxM.6B.3	6B	690.2	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2540	QSr_LxM.6B.1	6B	693.0	Marone et al. 2022	OA_Marone2022qtlmap	S2	Ciccio × Svevo; Cirillo × Neodur; Latino × MG5323; Neodur/Claudio//Colosseo/(Rascon/2*Tarro)	RIL	120; 148; 110; 338
+V2541	QSr.ipbb-6B.7	6B	695.8607	Genievskaya et al. 2020	OA_Genievskaya2020genome	S2	Pamyati Azieva × Paragon	RIL	98
+V2542	-	6B	717.4934	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2543	QSr.abr-6DS.1	6D	4.662	Babiker et al. 2017	OS_Babiker2017	S2	LMPG-6 × PI 177906	DH; F5:8	138; 140
+V2544	QSr.spa-6D	6D	5.1076	Singh et al. 2013b	PX_fd09a8b1b6	S2	Sachem × Strongfield	DH	71
+V2545	OSr.umn.6D	6D	7.5043	Rauf et al., 2022	P95_csc220728	S2			
+V2546	Qsr.ace-6D1	6D	7.5634	Zurn et al. 2018	OS_Zurn2018	S2	LMPG-6 × PI 362698-1	RIL	151
+V2547	QSr.umn-6D	6D	126.9647	Bajgain et al. 2015	OS_Bajgain2015	S2	RB07 × MN06113-8	RIL	141
+V2548	QSr.umn.7A	7A	47.772	Rauf et al., 2022	P95_csc220728	S2			
+V2549	QSr.ace-7A	7A	70.8978	Aoun et al. 2019	OA_Aoun2019mappin	S2	Rusty × PI 192051-1	F6	180
+V2550	-	7A	314.5191	Singh et al. 2013a	PX_fd09a8b1b6	S2	PBW343 × Muu	RIL	141
+V2551	-	7A	394.4538	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2552	QSr.sun-7A	7A	448.8175	Kaur et al. 2009	CGS_10632	S2	HD2009 × WL711	RIL	92
+V2553	QSr.ipk-7A.2	7A	615.5352	Haile et al. 2012	PX_d519ccd07f	S2	Sebatel × Kristal	RIL	95
+V2554	QSr.abr-7AL	7A	670.9419	Babiker et al. 2015	OS_Babiker2015	S2	LMPG-6 × PI 374670	DH	192
+V2555	Sr22	7A	694.67	Steuernagel et al. 2016	OS_Steuernagel2016	S2			
+V2556	Qsr.ace-7A2	7A	719.5884	Zurn et al. 2018	OS_Zurn2018	S2	LMPG-6 × PI 362698-1	RIL	151
+V2557	QSr.cnl-7B	7B	682.9012	Megerssa et al. 2022	OS_Megerssa2022	S2	DAKIYE × Reichenbachii	RIL	224
+V2558	QSr.spa-7B	7B	714.8948	Singh et al. 2013b	PX_fd09a8b1b6	S2	Sachem × Strongfield	DH	71
+V2559	QSr-7BL	7B	723.3	Zhang et al. 2023	MG_Zhang2023	S2			
+V2560	QSr.iuy-7B	7B	735.0	Baraibar et al. 2020	OS_Baraibar2020	S2	INIA Tero × Baguette 13; BR23//CEP19/PF85490/3 × Baguette 13	RIL	174; 107
+V2561	QSr.ipk-7B	7B	743.5821	Haile et al. 2012	PX_d519ccd07f	S2	Sebatel × Kristal	RIL	95
+V2562	QSr-7DS	7D	47.4	Zhang et al. 2023	MG_Zhang2023	S2			
+V2563	Lr34-Yr18-Sr57	7D	48.94	Krattinger et al. 2009	CGS_10648	S2			
+V2564	Sr43	7D	618.49	Yu et al. 2023	EX_10_1134_S1022795423010039	S2			
+V2565	QSr.spa-7D	7D	624.5808	Singh et al. 2013b	PX_fd09a8b1b6	S2	Sachem × Strongfield	DH	71
+V2566	-	7D	761.2101	Bhavani et al. 2011	OS_Bhavani2011	S2	PBW343 × Kingbird; PBW343 × Kiritati; PBW343 × Juchi; PBW343 × Huirivis#1; PBW343 × Muu; Avocet × Pavon 76	RIL	198; 223; 223; 148; 148; 178
+V2567	-	1A	13.23	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2568	QLr.uga-1AL	1A	343.41	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2569	qNV.Lr-1A	1A	537.1475	Riaz et al. 2018	OS_Riaz2018	S5			
+V2570	QLr-1BS.1	1B	6.0	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2571	Lr-1B	1B	39.6467	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2572	-	1B	54.08	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2573	qNV.Lr-1B.1	1B	78.7778	Riaz et al. 2018	OS_Riaz2018	S5			
+V2574	-	1B	80.5501	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2575	-	1B	93.0274	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2576	-	1B	130.128	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2577	QLr-1BS.2	1B	140.2	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2578	-	1B	334.8924	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2579	-	1B	346.87	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2580	-	1B	429.6707	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2581	-	1B	451.1433	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2582	QLr.uga-1BL	1B	627.95	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2583	QLr-1BL	1B	668.1	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2584	qNV.Lr-1B.2	1B	685.5129	Riaz et al. 2018	OS_Riaz2018	S5			
+V2585	Lr-1D	1D	308.5	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2586	QLr-1D	1D	410.6561	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2587	-	1D	485.71	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2588	-	2A	3.45	Baranwal et al. 2022	P95_pbr13021	S5			
+V2589	-	2A	86.9	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2590	qNV.Lr-2A.1	2A	141.5132	Riaz et al. 2018	OS_Riaz2018	S5			
+V2591	Lr-2AL	2A	364.4	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2592	QLr-2AL.1	2A	505.5607	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2593	qNV.Lr-2A.2	2A	623.6639	Riaz et al. 2018	OS_Riaz2018	S5			
+V2594	QLr-2AL.2	2A	734.3	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2595	-	2A	754.5471	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2596	QLr-2AL.3	2A	804.8423	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2597	-	2B	93.1	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2598	Lr-2BS.1	2B	126.2267	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2599	QLr.uga-2BS	2B	135.69	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2600	Lr-2BS.2	2B	162.9058	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2601	QLr-2BS	2B	162.9058	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2602	qNV.Lr-2B.2	2B	757.059	Riaz et al. 2018	OS_Riaz2018	S5			
+V2603	-	2B	785.9	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2604	-	2B	799.9917	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2605	qNV.Lr-2B.3	2B	805.9451	Riaz et al. 2018	OS_Riaz2018	S5			
+V2606	Lr-3AS	3A	57.9	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2607	qNV.Lr-3A.1	3A	527.0574	Riaz et al. 2018	OS_Riaz2018	S5			
+V2608	-	3A	686.2	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2609	qNV.Lr-3A.3	3A	711.0781	Riaz et al. 2018	OS_Riaz2018	S5			
+V2610	QLr-3AL	3A	742.8	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2611	qNV.Lr-3B.1	3B	2.6474	Riaz et al. 2018	OS_Riaz2018	S5			
+V2612	Lr-3BS	3B	11.1	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2613	-	3B	140.5	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2614	-	3B	750.14	Baranwal et al. 2022	P95_pbr13021	S5			
+V2615	Lr-3DS	3D	5.0	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2616	-	3D	170.5	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2617	-	3D	351.1	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2618	-	3D	613.7	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2619	QLr.uga-4AS	4A	1.89	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2620	Lr-4AL	4A	601.3	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2621	QLr-4AL	4A	709.7702	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2622	-	4A	733.0	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2623	qNV.Lr-4A	4A	752.6148	Riaz et al. 2018	OS_Riaz2018	S5			
+V2624	QLr-4BS.1	4B	14.1	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2625	QLr-4BS.2	4B	96.6	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2626	QLr.uga-4BL	4B	469.02	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2627	-	4B	550.03	Baranwal et al. 2022	P95_pbr13021	S5			
+V2628	-	4B	619.45	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2629	QLr.uga-5AS	5A	4.85	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2630	QLr.uga-5AL	5A	5.6	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2631	-	5A	22.9282	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2632	-	5A	30.0413	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2633	-	5A	30.042	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2634	-	5A	30.4352	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2635	Lr-5AL	5A	573.6194	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2636	qNV.Lr-5A	5A	638.7577	Riaz et al. 2018	OS_Riaz2018	S5			
+V2637	Lr-5BS	5B	8.9	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2638	qNV.Lr-5B.2	5B	434.6478	Riaz et al. 2018	OS_Riaz2018	S5			
+V2639	Lr-5BL.1	5B	465.2826	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2640	QLr-5BL	5B	521.6413	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2641	-	5B	531.89	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2642	Lr-5BL.2	5B	680.6	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2643	Lr-5DL	5D	568.6651	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2644	-	6A	2.0527	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2645	QLr.uga-6AL2	6A	5.4	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2646	qNV.Lr-6A.1	6A	6.4331	Riaz et al. 2018	OS_Riaz2018	S5			
+V2647	QLr.uga-6AL1	6A	9.5	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2648	-	6A	13.6	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2649	-	6A	34.97	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2650	-	6A	424.6	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2651	qNV.Lr-6A.3	6A	494.1554	Riaz et al. 2018	OS_Riaz2018	S5			
+V2652	-	6A	522.684	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2653	QLr-6BS.1	6B	30.2	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2654	Lr-6BS.1	6B	133.1712	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2655	Lr-6BS.2	6B	199.8	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2656	Lr-6BL	6B	494.5195	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2657	QLr-6BL	6B	688.3	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2658	-	6B	716.0	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2659	qNV.Lr-6B.2	6B	722.5502	Riaz et al. 2018	OS_Riaz2018	S5			
+V2660	-	6D	328.3501	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2661	-	6D	482.2441	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2662	-	6D	492.5768	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2663	-	6D	494.5846	Leonova et al. 2020	OA_Leonova2020genome	S5			
+V2664	QLr.uga-7AS	7A	5.3	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2665	QLr-7AS	7A	30.8	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2666	qNV.Lr-7A.1	7A	36.0974	Riaz et al. 2018	OS_Riaz2018	S5			
+V2667	-	7A	232.75	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2668	-	7A	565.35	Zatybekov et al. 2021	PX_7cf63e6b62	S5			
+V2669	QLr-7AL	7A	619.2	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2670	-	7A	725.7296	Baranwal et al. 2022	P95_pbr13021	S5			
+V2671	Lr-7BS	7B	1.0	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2672	QLr.uga-7BL	7B	7.2	Sapkota et al. 2019	P95_plantgenome2019050033	S5			
+V2673	QLr-7BS	7B	190.3	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2674	Lr-7BL.1	7B	608.9	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2675	-	7B	699.15	Baranwal et al. 2022	P95_pbr13021	S5			
+V2676	Lr-7BL.2	7B	756.7533	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2677	-	7D	45.5	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2678	qNV.Lr-7D	7D	48.9567	Riaz et al. 2018	OS_Riaz2018	S5			
+V2679	Lr-7DL.1	7D	519.1008	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2680	Lr-7DL.2	7D	618.3	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2681	QYr.nwafu-1AS	1A	28.72	Wu et al. 2020	P95_pdis12192663re	S5			
+V2682	-	1A	63.3	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2683	QYr.nwafu-1AL	1A	556.3	Wu et al. 2020	P95_pdis12192663re	S5			
+V2684	QYr.hbaas-1BS	1B	9.7	Jia et al. 2020	OA_Jia2020genome	S5			
+V2685	QYr.nwafu-1BS.1	1B	17.54	Wu et al. 2020	P95_pdis12192663re	S5			
+V2686	QYr.nwafu-1BS.2	1B	39.83	Wu et al. 2020	P95_pdis12192663re	S5			
+V2687	QYr.nwafu-1BS.3	1B	203.1	Wu et al. 2020	P95_pdis12192663re	S5			
+V2688	QYr.nwafu-1BL	1B	326.0	Wu et al. 2020	P95_pdis12192663re	S5			
+V2689	QYr-1B	1B	331.5762	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2690	-	1B	397.67	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2691	QYr-1BL.1	1B	592.0	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2692	QYr.nmbu.1B	1B	629.0	Lin et al. 2023	PD2023FCR	S5			
+V2693	-	1B	670.2	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2694	QYr-1BL.2	1B	684.7996	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2695	QYr.nwafu-1DS.1	1D	2.49	Wu et al. 2020	P95_pdis12192663re	S5			
+V2696	QYr-1DS	1D	8.5934	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2697	QYr.hbaas-1DS	1D	8.6	Jia et al. 2020	OA_Jia2020genome	S5			
+V2698	-	1D	100.82	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2699	QYr.nwafu-1DS.2	1D	134.45	Wu et al. 2020	P95_pdis12192663re	S5			
+V2700	QYr.nwafu-2AS	2A	1.5	Wu et al. 2020	P95_pdis12192663re	S5			
+V2701	QYr.hbaas-2AS	2A	13.8	Jia et al. 2020	OA_Jia2020genome	S5			
+V2702	QYr.nmbu.2A.1	2A	55.0	Lin et al. 2023	PD2023FCR	S5			
+V2703	QYr-2AL.1	2A	505.5607	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2704	QYr.nmbu.2A.2	2A	723.0	Lin et al. 2023	PD2023FCR	S5			
+V2705	-	2A	726.08	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2706	QYr-2AL.2	2A	735.6	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2707	-	2A	736.6	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2708	QYr.nwafu-2BS.1	2B	34.06	Wu et al. 2020	P95_pdis12192663re	S5			
+V2709	-	2B	64.09	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2710	QYr.nwafu-2BS.2	2B	153.86	Wu et al. 2020	P95_pdis12192663re	S5			
+V2711	-	2B	157.7	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2712	-	2B	439.2	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2713	-	2B	440.2	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2714	QYr.hbaas-2BL	2B	453.3	Jia et al. 2020	OA_Jia2020genome	S5			
+V2715	-	2B	547.1	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2716	-	2B	553.6	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2717	-	2B	584.82	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2718	-	2B	698.0	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2719	QYr.nmbu.2B.1	2B	716.5	Lin et al. 2023	PD2023FCR	S5			
+V2720	QYr-2BS.1	2B	764.8928	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2721	QYr.nwafu-2BL	2B	796.8	Wu et al. 2020	P95_pdis12192663re	S5			
+V2722	QYr.nwafu-2DS	2D	5.92	Wu et al. 2020	P95_pdis12192663re	S5			
+V2723	QYr.nmbu.2D	2D	34.0	Lin et al. 2023	PD2023FCR	S5			
+V2724	-	2D	498.27	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2725	-	2D	633.88	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2726	QYr.nmbu.3A.1	3A	7.0	Lin et al. 2023	PD2023FCR	S5			
+V2727	QYr.nmbu.3A.2	3A	481.5	Lin et al. 2023	PD2023FCR	S5			
+V2728	QYr.hbaas-3AL	3A	502.8	Jia et al. 2020	OA_Jia2020genome	S5			
+V2729	QYr-3AL	3A	715.1268	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2730	QYr.nwafu-3AL	3A	721.32	Wu et al. 2020	P95_pdis12192663re	S5			
+V2731	qNV.Yr-3A.5	3A	738.9	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2732	qNV.Yr-3B	3B	5.3	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2733	QYr-3BS	3B	6.078	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2734	QYr.nwafu-3BS	3B	8.77	Wu et al. 2020	P95_pdis12192663re	S5			
+V2735	QYr.hbaas-3BS	3B	9.1	Jia et al. 2020	OA_Jia2020genome	S5			
+V2736	-	3B	35.6	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2737	-	3B	739.04	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2738	QYr-3BL	3B	759.8682	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2739	QYr.nwafu-3BL	3B	791.26	Wu et al. 2020	P95_pdis12192663re	S5			
+V2740	QYr.nmbu.3B	3B	818.5	Lin et al. 2023	PD2023FCR	S5			
+V2741	-	3D	18.7	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2742	qNV.Yr-3D.1	3D	374.0	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2743	qNV.Yr-3D.2	3D	582.5	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2744	QYr.nmbu.3D	3D	610.0	Lin et al. 2023	PD2023FCR	S5			
+V2745	QYr-4AL	4A	27.2721	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2746	qNV.Yr-4A.2	4A	252.7	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2747	QYr.nmbu.4A	4A	631.0	Lin et al. 2023	PD2023FCR	S5			
+V2748	qNV.Yr-4A.1	4A	668.4	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2749	-	4A	670.0	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2750	QYr.nwafu-4AL	4A	686.38	Wu et al. 2020	P95_pdis12192663re	S5			
+V2751	-	4B	447.5425	Baranwal et al. 2022	P95_pbr13021	S5			
+V2752	QYr.hbaas-4BL.1	4B	531.3	Jia et al. 2020	OA_Jia2020genome	S5			
+V2753	QYr.hbaas-4BL.2	4B	558.1	Jia et al. 2020	OA_Jia2020genome	S5			
+V2754	QYr-4BL.1	4B	562.7698	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2755	QYr.hbaas-4BL.3	4B	579.4	Jia et al. 2020	OA_Jia2020genome	S5			
+V2756	-	4B	581.1	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2757	QYr-4BL.2	4B	588.1813	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2758	QYr.nwafu-4BL	4B	640.1	Wu et al. 2020	P95_pdis12192663re	S5			
+V2759	qNV.Yr-4D.1	4D	158.4	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2760	QYr.nmbu.4D	4D	439.0	Lin et al. 2023	PD2023FCR	S5			
+V2761	qNV.Yr-4D.2	4D	439.3	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2762	QYr.hbaas-4DL	4D	477.9	Jia et al. 2020	OA_Jia2020genome	S5			
+V2763	QYr.nwafu-5AS	5A	26.45	Wu et al. 2020	P95_pdis12192663re	S5			
+V2764	QYr-5AS	5A	30.0	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2765	QYr.nmbu.5A.1	5A	489.0	Lin et al. 2023	PD2023FCR	S5			
+V2766	QYr.nmbu.5A.2	5A	505.5	Lin et al. 2023	PD2023FCR	S5			
+V2767	qNV.Yr-5A	5A	524.8	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2768	QYr.nwafu-5AL	5A	538.85	Wu et al. 2020	P95_pdis12192663re	S5			
+V2769	-	5A	605.0	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2770	-	5A	609.87	Baranwal et al. 2022	P95_pbr13021	S5			
+V2771	-	5A	708.4	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2772	qNV.Yr-5B.1	5B	15.3	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2773	QYr.nwafu-5BS	5B	40.79	Wu et al. 2020	P95_pdis12192663re	S5			
+V2774	qNV.Yr-5B.2	5B	42.3	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2775	qNV.Yr-5B.3	5B	54.2	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2776	-	5B	485.57	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2777	QYr-5BL.1	5B	511.7	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2778	QYr.nmbu.5B.1	5B	516.5	Lin et al. 2023	PD2023FCR	S5			
+V2779	QYr.nwafu-5BL	5B	522.83	Wu et al. 2020	P95_pdis12192663re	S5			
+V2780	QYr.nmbu.5B.2	5B	546.0	Lin et al. 2023	PD2023FCR	S5			
+V2781	-	5B	551.67	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2782	qNV.Yr-5B.4	5B	590.0	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2783	QYr-5BL.2	5B	698.0683	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2784	QYr.nwafu-5DS	5D	33.7	Wu et al. 2020	P95_pdis12192663re	S5			
+V2785	qNV.Yr-5D	5D	424.0	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2786	-	6A	436.09	Baranwal et al. 2022	P95_pbr13021	S5			
+V2787	QYr.nwafu-6AS	6A	562.27	Wu et al. 2020	P95_pdis12192663re	S5			
+V2788	QYr.nmbu.6A	6A	605.0	Lin et al. 2023	PD2023FCR	S5			
+V2789	-	6A	609.4	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2790	-	6A	611.3	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2791	-	6A	611.3	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2792	qNV.Yr-6A	6A	616.3	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2793	QYr-6BS	6B	8.8	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2794	qNV.Yr-6B.1	6B	18.0	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2795	qNV.Yr-6B.2	6B	20.7	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2796	QYr.nmbu.6B	6B	103.5	Lin et al. 2023	PD2023FCR	S5			
+V2797	qNV.Yr-6B.3	6B	117.1	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2798	QYr.nwafu-6BS	6B	146.84	Wu et al. 2020	P95_pdis12192663re	S5			
+V2799	qNV.Yr-6B.4	6B	576.5	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2800	QYr.nwafu-6BL	6B	711.76	Wu et al. 2020	P95_pdis12192663re	S5			
+V2801	qNV.Yr-6B.5	6B	715.8	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2802	QYr.hbaas-6DS	6D	6.0	Jia et al. 2020	OA_Jia2020genome	S5			
+V2803	-	6D	317.41	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2804	QYr.nwafu-6DL	6D	457.24	Wu et al. 2020	P95_pdis12192663re	S5			
+V2805	-	6D	461.39	Baranwal et al. 2022	P95_pbr13021	S5			
+V2806	-	7A	34.92	Baranwal et al. 2022	P95_pbr13021	S5			
+V2807	-	7A	90.7	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2808	-	7A	110.07	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2809	QYr.nwafu-7AS	7A	133.03	Wu et al. 2020	P95_pdis12192663re	S5			
+V2810	-	7A	207.9	Messoadi et al. 2022	OS_Messoadi2022	S5			
+V2811	-	7A	515.2	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2812	QYr-7A	7A	553.4	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2813	QYr.nwafu-7AL	7A	569.4	Wu et al. 2020	P95_pdis12192663re	S5			
+V2814	qNV.Yr-7A.1	7A	648.3	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2815	QYr-7AL.1	7A	670.8	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2816	qNV.Yr-7A.2	7A	712.3	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2817	QYr-7AL.2	7A	721.9	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2818	QYr.nmbu.7A	7A	727.5	Lin et al. 2023	PD2023FCR	S5			
+V2819	QYr.nmbu.7B	7B	62.0	Lin et al. 2023	PD2023FCR	S5			
+V2820	QYr.nwafu-7BS	7B	134.02	Wu et al. 2020	P95_pdis12192663re	S5			
+V2821	qNV.Yr-7B.2	7B	138.7	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2822	qNV.Yr-7B.1	7B	170.5	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2823	QYr.nwafu-7BC	7B	329.36	Wu et al. 2020	P95_pdis12192663re	S5			
+V2824	-	7B	416.63	Baranwal et al. 2022	P95_pbr13021	S5			
+V2825	qNV.Yr-7B.3	7B	614.1	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2826	QYr-7BL.1	7B	631.5484	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2827	QYr-7BL.2	7B	678.6	Zhang et al. 2021	PZ_ae213f298c	S5	Auileja × Hongmazha; RL6058 × Hongmazha	RIL	120; 371
+V2828	-	7B	686.7	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2829	QY.rhbaas-7BL	7B	704.3	Jia et al. 2020	OA_Jia2020genome	S5			
+V2830	QYr.nwafu-7BL	7B	708.96	Wu et al. 2020	P95_pdis12192663re	S5			
+V2831	qNV.Yr-7B.4	7B	718.1	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2832	qNV.Yr-7D.1	7D	65.9	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2833	qNV.Yr-7D.2	7D	103.6	Jambuthenne et al. 2022	OS_Jambuthenne2022	S5			
+V2834	-	7D	414.3	Shahinnia et al. 2022	OA_Shahinnia2022genome	S5			
+V2835	QYr.nwafu-7DL	7D	619.89	Wu et al. 2020	P95_pdis12192663re	S5			
+V2836	EWYP1B.1	1B	10.7285	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2837	EWYP1B.3	1B	316.9171	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2838	EWYP1B.2	1B	329.49	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2839	EWYP1B.4	1B	532.57	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2840	EWYP1B.5	1B	629.26	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2841	-	1D	28.5	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2842	QSr.nbpgr-2AL-4117-6	2A	767.01	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2843	QSr.nbpgr-2AL-40A	2A	778.92	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2844	-	2B	429.1	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2845	QSr.nbpgr-2B-4117-6L	2B	549.19	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2846	-	2B	689.9	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2847	-	2D	33.9	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2848	QSr.nbpgr-2DL-4117-6	2D	552.14	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2849	EWYP3A	3A	102.21	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2850	QSr.nbpgr-3AS-40A	3A	128.52	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2851	-	3A	543.7	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2852	QSr.nbpgr-3AL-11	3A	739.95	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2853	EWYP3B.1	3B	5.59	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2854	EWYP3B.2	3B	7.37	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2855	-	3B	34.7	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2856	QSr.nbpgr-3BL_11	3B	802.93	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2857	QSr.nbpgr-3BL_40-3	3B	816.52	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2858	QSr.nbpgr-3DS_11	3D	6.4	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2859	QSr.nbpgr-3DL_APR	3D	417.5	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2860	-	3D	613.7	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2861	EWYP4A	4A	9.93	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2862	QSr.nbpgr-4AL_APR	4A	599.32	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2863	EWYP4B	4B	232.88	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2864	-	5A	582.1	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2865	QSr.nbpgr-5BS_APR	5B	38.36	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2866	EWYP5B	5B	571.48	Shewabez et al. 2022	OS_Shewabez2022	S5			
+V2867	-	5D	448.9	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2868	QSr.nbpgr-5DL_11	5D	458.68	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2869	-	6A	2.2	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2870	QSr.nbpgr-6AS_11	6A	2.73	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2871	-	6A	11.2	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2872	QSr.nbpgr-6AL_APR	6A	584.99	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2873	-	6A	600.4	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2874	-	6A	615.8	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2875	QSr.nbpgr-6DS_40-3	6D	55.93	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2876	QSr.nbpgr-6DL-4117-6	6D	460.74	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2877	-	7A	35.6	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2878	-	7A	701.6	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2879	-	7B	136.3	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2880	QSr.nbpgr-7BS_APR	7B	200.9	Pradhan et al. 2023	P95_pdis09222242re	S5			
+V2881	-	7B	716.3	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2882	-	7D	58.3	Joukhadar et al. 2020	OS_Joukhadar2020	S5			
+V2883	QSr.nbpgr-7DS_APR	7D	92.64	Pradhan et al. 2023	P95_pdis09222242re	S5			
