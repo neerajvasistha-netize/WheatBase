@@ -1,0 +1,1320 @@
+id	name	cls	trait	chr	peak_Mb	marker	pve	stat	original_study	seed_file
+V1693	-	QTL	Leaf rust	1B		wPT-5580—wPT-3179	6.7	LOD 4.4	Rosewarne et al	seed_ad60.json
+V1768	QLr.B22-2D	QTL	Leaf rust	2D	72.3878	Xgwm102	3.1		Naz et al	seed_ad60.json
+V1769	Lr15	DG	Leaf rust	2D	72.3878	Xgwm102			Dholakia et al	seed_ad60.json
+V1770	QLr.ifa-2DS	QTL	Leaf rust	2D	16.8795	wPt-6780	28.5	LOD 15.7	Buerstmay et al	seed_ad60.json
+V1821	QLr.spa-4B.1	QTL	Leaf rust	4B		Tdurum_contig12204_1131	2	LOD 3.5	Bokore et al	seed_ad60.json
+V2216	-	QTL	Stripe rust	4B	641.4823	Xgwm6—Xgwm538	12.3	LOD 5.3	Suenaga et al	seed_ad60.json
+V2392	QSr.cdl-1AL	QTL	Stem rust	1A		XwPt6869—XwPt0827			Rouse et al	seed_ad60.json
+V2495	QSr.ufs-4D	QTL	Stem rust	4D	104.7441	wPt-8886—psp3103			Prins et al	seed_ad60.json
+V2566	-	QTL	Stem rust	7D		XwPt-1859—XwPt-731810	9.3	LOD 3.4	Bhavani et al	seed_ad60.json
+V2238	Yr34	DG	Stripe rust	5A	660.7349	Xgwm410			Bariana et al	seed_ad63.json
+R98-001	QLr.B22-1A	QTL	Leaf rust	1A	570.0473	Xgwm99	3.3		Naz et al	seed_ad64.json
+R98-002	QLr.hbu-2BS.1	QTL	Leaf rust	2B		Xgwm410–Xwmc770	38.3	LOD 37.9	Qi et al	seed_ad64.json
+R98-003	QLr.hebau-2DS	QTL	Leaf rust	2D		Xgwm261–Xgwm484	3.5	LOD 3.4	Zhang et al	seed_ad64.json
+R98-004	Lr66	DG	Leaf rust	3A	214.1427	Xgwm674			Marais et al	seed_ad64.json
+R98-005	QLr.cim-3DC	QTL	Leaf rust	3D	109.5544	gwm341–barc1119	23.3	LOD 16.9	Lan et al	seed_ad64.json
+R98-006	-	QTL	Leaf rust	4B	59.6052	gwm368–gwm540a	10.7	LOD 5.8	Schnurbusch et al	seed_ad64.json
+R98-007	-	QTL	Leaf rust	4B	59.6052	Xgwm368	6.1	LOD 2.8	William et al	seed_ad64.json
+R98-008	QLr.hebau-4B	QTL	Leaf rust	4B		Xgwm251–Xgwm149	18.3	LOD 6.8	Xu et al	seed_ad64.json
+R98-009	Lr25	DG	Leaf rust	4B	568.5561	Xgwm251			Singh et al	seed_ad64.json
+R98-010	QLr.ubo-7B.1	QTL	Leaf rust	7B	97.9399	Xwmc405.1–Xgwm573	19.4	LOD 4.6	Maccaferri et al	seed_ad64.json
+R98-011	-	QTL	Leaf rust	7B	97.9399	sfr.BE427461–gwm573b	8.8	LOD 4.8	Schnurbusch et al	seed_ad64.json
+R98-012	-	QTL	Stripe rust	2A		wmc382–gwm071d	27	LOD 6.2	Christiansen et al	seed_ad64.json
+R98-013	QYr.uga-2AS	QTL	Stripe rust	2A	28.2049	Xbarc124–Xgwm359	56	LOD 25.6	Hao et al	seed_ad64.json
+R98-014	QYr.inra-2AL	QTL	Stripe rust	2A	716.5455	gpw4496–gwm294	3.87	LOD 4.27	Paillard et al	seed_ad64.json
+R98-015	QYr.ucw-2BS	QTL	Stripe rust	2B	73.6179	gwm429–barc230	4.5	LOD 5.9	Lowe et al	seed_ad64.json
+R98-016	QYrlu.cau-2BS2	QTL	Stripe rust	2B	100.848	Xgwm148–Xabrc167	41.5	LOD 8.8	Guo et al	seed_ad64.json
+R98-017	QYr.caas-2BS.1	QTL	Stripe rust	2B	100.848	Xgwm148–Xwmc360	29.9	LOD 9.66	Bin et al	seed_ad64.json
+R98-018	Yr41	DG	Stripe rust	2B	95.3352	Xgwm410			Luo et al	seed_ad64.json
+R98-019	QYr.caas-2DS	QTL	Stripe rust	2D		Xcfd51–Xgwm261	9.9	LOD 8	Lu et al	seed_ad64.json
+R98-020	QYr.cim-3DC	QTL	Stripe rust	3D	109.5544	gwm341–barc1119	8.9	LOD 4.5	Lan et al	seed_ad64.json
+R98-021	QYrid.ui-4A	QTL	Stripe rust	4A	51.139	Xgwm165–Xgwm495	7	LOD 3	Chen et al	seed_ad64.json
+R98-022	Yr62	DG	Stripe rust	4B	568.5561	Xgwm251–Xgwm192			Lu et al	seed_ad64.json
+R98-023	QYr.ufs-4B	QTL	Stripe rust	4B		Xgwm165–Xgwm495	11.7	LOD 7.6	Agenbag et al	seed_ad64.json
+R98-024	QYr.caas-4BL	QTL	Stripe rust	4B		Xgwm165–Xgwm149	5.1	LOD 3.57	Lu et al	seed_ad64.json
+R98-025	QYrus.vt-4BL	QTL	Stripe rust	4B		gwm165–gwm149	82.5	LOD 31.5	Christopher et al	seed_ad64.json
+R98-026	QYrhm.nwafu-4B	QTL	Stripe rust	4B		IWB61846–Xgwm251	8	LOD 3.2	Yuan et al	seed_ad64.json
+R98-027	Yr46	DG	Stripe rust	4D		Xgwm165–Xgwm192			Herrera-Foessel	seed_ad64.json
+R98-028	Yr-tem-5B.1	QTL	Stripe rust	5B	315.5345	barc89–wms67	37.33	LOD 4.44	Feng et al	seed_ad64.json
+R98-029	QYr.inra-5BL.1	QTL	Stripe rust	5B	504.3019	Xgwm639a–Xgwm639c	26	LOD 9.7	Mallard et al	seed_ad64.json
+R98-031	-	QTL	Stripe rust	6A	579.1258	Xwmc201–Xgwm570	8.5	LOD 3.6	Yuan et al	seed_ad64.json
+R98-032	-	QTL	Stripe rust	6B	88.9987	gwm518–wmc341	25	LOD 6.26	Christiansen et al	seed_ad64.json
+R98-033	QYrpi.vt-6BL	QTL	Stripe rust	6B	430.0822	wpt7935–gwm88	13.5	LOD 5.3	Christopher et al	seed_ad64.json
+R98-034	QYrst.wgp.6BS.1	QTL	Stripe rust	6B	44.5042	Xgwm132–Xgwm705	43	LOD 8.31	Santra et al	seed_ad64.json
+R98-035	QYr.sgi-7A.2	QTL	Stripe rust	7A	681.3885	gwm332–wPt3226	10	LOD 5.2	Prins et al	seed_ad64.json
+V1770	QLr.ifa-2DS	QTL	Leaf rust	2D	16.8795	wPt-6780	28.5	LOD 15.7	Buerstmay et al	seed_ad96.json
+V2520	QSr.spa-6A	QTL	Stem rust	6A	13.2947	IAAV8377—wPt-5652	71.53	LOD 22.2	Kumar et al	seed_ad98.json
+V2397	QSr.spa-1B	QTL	Stem rust	1B	462.8665	wPt-2389—Ku_c8767_1245	13.88	LOD 4.6	Kumar et al	seed_ad98.json
+V2418	QSr.umn-2B.2	QTL	Stem rust	2B	45.2669	2B_295548243—2B_4526688	0.09	LOD 5.6	Bajgain et al	seed_ad98.json
+V1647	QLr.B22-1A	QTL	Leaf rust	1A	0.0008	Xgwm99	3.3		Naz et al	seed_base.json
+V1648	QLr.cim-1AS	QTL	Leaf rust	1A	5.1317	wPt-9752—Xgdm33	8.2	LOD 4.5	Lan et al	seed_base.json
+V1649	QLr.cim-1AS	QTL	Leaf rust	1A	6.3	1204785|F|0–68:T>C—1224449|F|0–31:T>C	12	LOD 7.5	Zhang et al	seed_base.json
+V1650	Qlr.inra-1Aa	QTL	Leaf rust	1A	9.4616	cfd15b			Azzimonti et al	seed_base.json
+V1651	QLr.jkl-1A.1	QTL	Leaf rust	1A	10.07	CAP8_c2448_355	11	LOD 5.81	Rollar et al	seed_base.json
+V1652	QLr.spa-1A	QTL	Leaf rust	1A	35.5573	IACX1465	8.6	LOD 15.1	Bokore et al	seed_base.json
+V1653	QLr.cau-1AS	QTL	Leaf rust	1A	457.3037	gpw2246	52.6	LOD 17.8	Du et al	seed_base.json
+V1654	QLr.ipbb-1A.2	QTL	Leaf rust	1A	562.3026	RAC875_c12348_720—BS00022824_51	16	LOD 4.6	Genievskaya et al	seed_base.json
+V1655	QLr.hebau-1AL	QTL	Leaf rust	1A	574.0069	Xbarc213—Xcfa2219	8.2	LOD 5.6	Zhou et al	seed_base.json
+V1656	QLr.hbu-1BL.1	QTL	Leaf rust	1B	0.0011	Xwmc830—csLV46G22	8.4	LOD 8.8	Qi et al	seed_base.json
+V1657	QLr.crc-1BL	QTL	Leaf rust	1B	0.0012	csLV46—BobWhite_rep_c62955_567	16.61	LOD 19.1	Rosa et al	seed_base.json
+V1658	Lr55	DG	Leaf rust	1B	5.5748	Xwmc406			Pietrusińska et al	seed_base.json
+V1659	QLr.gpg-1BS	QTL	Leaf rust	1B	64.1246	Kukri_c52742_114	49.51	LOD 20.98	Desiderio et al	seed_base.json
+V1660	Lr33	DG	Leaf rust	1B	78.8796	Xgwm413			Che, M et al	seed_base.json
+V1661	Lr44	DG	Leaf rust	1B	78.8796	Xgwm413			Dyck et al	seed_base.json
+V1662	QLr.ipbb-1B.4	QTL	Leaf rust	1B	215.6976	Excalibur_c29707_318—Kukri_c36151_170	13.6	LOD 3.2	Genievskaya et al	seed_base.json
+V1663	QLr.ifa-1B	QTL	Leaf rust	1B	221.886	Xgwm11	11.4	LOD 8.9	Buerstmay et al	seed_base.json
+V1664	QLrs.B22-1B	QTL	Leaf rust	1B	221.886	Xgwm11	3.8		Naz et al	seed_base.json
+V1665	Lr71	DG	Leaf rust	1B	228.6796	Xgwm18			Singh et al	seed_base.json
+V1666	-	QTL	Leaf rust	1B	228.6796	Xpsr949—Xgwm18	15		Messmer et al	seed_base.json
+V1667	Lr75	DG	Leaf rust	1B	228.6796	Xgwm18			Singla et al	seed_base.json
+V1668	QLr.usw-1BL.1	QTL	Leaf rust	1B	341.9339	BS00060686_51—Kukri_c46030_412	17.7	LOD 8.9	Kthiri et al	seed_base.json
+V1669	QLr.tam-1B	QTL	Leaf rust	1B	386.9979	wPt-668027—cSLV46G22	25.6	LOD 17.5	Basnet et al	seed_base.json
+V1670	QLr.cim-1BL	QTL	Leaf rust	1B	580.6325	1164928—2289154	74.5	LOD 42.9	Ponce-Molina et al	seed_base.json
+V1671	QLr.cim-1BL	QTL	Leaf rust	1B	584.855	tPt-6091—wPt-1770	24	LOD 9	Calvo-Salazar et al	seed_base.json
+V1672	QLr.cim-1BL	QTL	Leaf rust	1B	585.2951	csLV46—wPt-9028	36.9	LOD 25.4	Lan et al	seed_base.json
+V1673	-	QTL	Leaf rust	1B	598.2302	gwm604—OA93	31.5	LOD 19.7	Schnurbusch et al	seed_base.json
+V1674	QLr.hebau-1BL	QTL	Leaf rust	1B	625.8153	AX-109949200—AX-110968810	14.6	LOD 9.3	Zhang et al	seed_base.json
+V1675	QLr.caas-1BL	QTL	Leaf rust	1B	653.3272	Xgwm153.2—Xwmc44	28.5	LOD 8.8	Ren et al	seed_base.json
+V1676	Lr46-Yr29-Sr58	DG	Multiple rusts	1B	661.855	csLV46G22—AX-95152083	46.8	LOD 18	Li et al	seed_base.json
+V1677	QLr.cim-1BL	QTL	Leaf rust	1B	669.85	1102414-1132278|F|0_20:C>T	33.6	LOD 12.3	Liu et al	seed_base.json
+V1678	-	QTL	Leaf rust	1B	670.7498	Xwmc44	17.4		Suenage et al	seed_base.json
+V1679	QLr.cim-1BL.1	QTL	Leaf rust	1B	671.45	5411162|F|0-35:A>C-35:A>C—1132278|F|0-20:C>T-20:C>T	51.6	LOD 37.9	Yuan et al	seed_base.json
+V1680	QLr.hebau-1BL	QTL	Leaf rust	1B	672.1	AX-109898596—AX-109273019	18.9	LOD 5.5	Gebrewahid et al	seed_base.json
+V1681	QLr.usw-1BL.2	QTL	Leaf rust	1B	678.0231	wsnp_Ex_c4436_7981188—BS00000010_51	7.1	LOD 3.16	Kthiri et al	seed_base.json
+V1682	QLr.hebau-1BL	QTL	Leaf rust	1B	678.965	AX-89740962—AX-108930953	14.1	LOD 6.5	Zhang et al	seed_base.json
+V1683	QLr.cim-1BL	QTL	Leaf rust	1B	680.2951	wPt-1770—csLV46G22	28	LOD 16	Calvo-Salazar et al	seed_base.json
+V1684	QLr.B22-1B	QTL	Leaf rust	1B	681.2336	Xgwm259	6.3		Naz et al	seed_base.json
+V1685	QLr.hzau-1BL	QTL	Leaf rust	1B	681.2336	cslv46G2—gwm259	69	LOD 41.7	Zhou et al	seed_base.json
+V1686	-	QTL	Leaf rust	1B	681.2336	Xgwm259	61.6	LOD 33.9	William et al	seed_base.json
+V1687	QLr.hebau-1BL	QTL	Leaf rust	1B	682.5593	Xwmc44—Xwmc728	31	LOD 13.3	Xu et al	seed_base.json
+V1688	-	QTL	Leaf rust	1B	683.9946	Lr46/Yr29—Xgwm818	25.4	LOD 31.2	Rosewarne et al	seed_base.json
+V1689	QLr.spa-1B	QTL	Leaf rust	1B	687.0878	wsnp_Ex_c1058_2020681	3.7	LOD 2.2	Bokore et al	seed_base.json
+V1690	QLr.cim-1BL	QTL	Leaf rust	1B	689.2275	XcsLV46G22—1B-wPt4721	16	LOD 7.5	Rosewarne et al	seed_base.json
+V1691	QLr.hebau-1BL	QTL	Leaf rust	1B	694.369	csLv46G2—Xwmc728	11.5	LOD 6.4	Zhang et al	seed_base.json
+V1692	QLr.hbu-1BL.2	QTL	Leaf rust	1B	695.5016	Xbarc80—Xwmc728	15.5	LOD 14.6	Qi et al	seed_base.json
+V1693	-	QTL	Leaf rust	1B	851.7152	wPT-5580—wPT-3179	6.7	LOD 4.4	Rosewarne et al	seed_base.json
+V1694	Lr21	DG	Leaf rust	1D	0.44	TraesCS1D03G0002900			Huang et al	seed_base.json
+V1695	QLr.spa-1D	QTL	Leaf rust	1D	1.3404	Kukri_c2408_784	34.1	LOD 23.5	Bokore et al	seed_base.json
+V1696	QLr.spa-1D	QTL	Leaf rust	1D	2.8515	RAC875_c2070_566	21.9	LOD 9.7	Bokore et al	seed_base.json
+V1697	QLrs.B22-1D	QTL	Leaf rust	1D	4.3593	Xbarc149	49		Naz et al	seed_base.json
+V1698	QLr.B22-1D	QTL	Leaf rust	1D	4.3593	Xbarc149	14.6		Naz et al	seed_base.json
+V1699	Lr60	DG	Leaf rust	1D	4.3593	barc149			Hiebert et al	seed_base.json
+V1700	QLr.spa-1D	QTL	Leaf rust	1D	4.441	BobWhite_c4303_524	44.8	LOD 12.5	Bokore et al	seed_base.json
+V1701	QLr.tam-1D	QTL	Leaf rust	1D	7.2617	wPt-666067—wPt667180	35.2	LOD 23.6	Basnet et al	seed_base.json
+V1702	Lr42	DG	Leaf rust	1D	8.28	TraesCS1D03G0035300			Lin et al	seed_base.json
+V1703	QLr.cim-1DS	QTL	Leaf rust	1D	11.816	wPt-3738—wPt-4471	21	LOD 11	Calvo-Salazar et al	seed_base.json
+V1704	QLr.cim-1DL	QTL	Leaf rust	1D	425.3035	wPt-741613—snp999473	22.6	LOD 5.9	Ponce-Molina et al	seed_base.json
+V1705	QLr.spa-2A.2	QTL	Leaf rust	2A	0.0048	Kukri_c46040_620	8.8	LOD 3.6	Bokore et al	seed_base.json
+V1706	Lr65	DG	Leaf rust	2A	1.6398	Xbarc212			Zhang et al	seed_base.json
+V1707	Lr17a	DG	Leaf rust	2A	5.8818	Xgwm614			Bremenkamp-Barrett et al	seed_base.json
+V1708	QLr.hebau-2AS	QTL	Leaf rust	2A	10.7158	Xcfd36—Xwms636	10.9	LOD 5.1	Zhang et al	seed_base.json
+V1709	QLr.cim-2AS	QTL	Leaf rust	2A	12.15	100033379|F|0_5:A>G—3952334	25.5	LOD 19.4	Liu et al	seed_base.json
+V1710	QLr.cim-2AS	QTL	Leaf rust	2A	15.35	997868—1085721	24.2	LOD 20.9	Liu et al	seed_base.json
+V1711	Qlr.inra-2Ab	QTL	Leaf rust	2A	63.4807	wPt8464			Azzimonti et al	seed_base.json
+V1712	QLr.hebau-2AS	QTL	Leaf rust	2A	355.4581	Xwmc522—Xbarc264	8.7	LOD 3.8	Xu et al	seed_base.json
+V1713	-	QTL	Leaf rust	2A	430.4788	cfa2263c—sfr.BE590525	12	LOD 6.7	Schnurbusch et al	seed_base.json
+V1714	QLr.spa-2A	QTL	Leaf rust	2A	564.0188	rPt-9611	6.1	LOD 3.7	Singh et al	seed_base.json
+V1715	Lr45	DG	Leaf rust	2A	583.0207	Xcfd168			Naik et al	seed_base.json
+V1716	QLr.spa-2A.1	QTL	Leaf rust	2A	615.0929	BS00041816_51	4.1	LOD 7.1	Bokore et al	seed_base.json
+V1717	QLr.ifa-2AL	QTL	Leaf rust	2A	633.81	tPt-8937	25.7	LOD 13.4	Buerstmay et al	seed_base.json
+V1718	QLr.cim-2AL	QTL	Leaf rust	2A	649.35	1010332|F|0–55:G>A—3959842|F|0–17:A>G	11.4	LOD 12.1	Zhang et al	seed_base.json
+V1719	QLr.hebau-2AL	QTL	Leaf rust	2A	726.2373	Excalibur_c96_670—BS00057060_51	6.6	LOD 5.2	Zhang et al	seed_base.json
+V1720	QLr.mna-2BS	QTL	Leaf rust	2B	2.3831	Xwmc382a	33.6	LOD 19.4	Tsilo et al	seed_base.json
+V1721	Lr16	DG	Leaf rust	2B	5.0812	Xwmc764			McCartney et al	seed_base.json
+V1722	QLr.hzau-2BS	QTL	Leaf rust	2B	5.1274	AX-109918460—gwm210	4.5	LOD 3.6	Zhou et al	seed_base.json
+V1723	QLr.spa-2B.1	QTL	Leaf rust	2B	7.474	Excalibur_c39493_251	2	LOD 3.4	Bokore et al	seed_base.json
+V1724	QLr.usw-2BS	QTL	Leaf rust	2B	9.4975	Tdurum_contig76118_145—wsnp_Ex_c18354_27181086	42.3	LOD 23.67	Kthiri et al	seed_base.json
+V1725	QLr.cim-2BS	QTL	Leaf rust	2B	9.5306	wPt-8058—Xwmc661	8.6	LOD 4.2	Lan et al	seed_base.json
+V1726	QLr.cim-2BS	QTL	Leaf rust	2B	18.9	1100485|F|0_14:C>T-1224458	13.1	LOD 11.9	Liu et al	seed_base.json
+V1727	QLr.spa-2B	QTL	Leaf rust	2B	27.3292	wPt-732018—wPt7883	4.9	LOD 3	Singh et al	seed_base.json
+V1728	QLr.spa-2B.2	QTL	Leaf rust	2B	34.7622	Kukri_c53810_137	8.7	LOD 15.5	Bokore et al	seed_base.json
+V1729	Lr48	DG	Leaf rust	2B	81.1656	Xgwm429b			Bansal et al	seed_base.json
+V1730	Qlr.inra-2B	QTL	Leaf rust	2B	120.8837	gwm120			Azzimonti et al	seed_base.json
+V1731	QLr.hebau-2BS	QTL	Leaf rust	2B	128.8	AX-110578293—AX-111507209	14.5	LOD 9.1	Gebrewahid et al	seed_base.json
+V1732	QLr.ifa-2BS	QTL	Leaf rust	2B	132.522	wPt-6471	19.2	LOD 13.9	Buerstmay et al	seed_base.json
+V1733	QLr.hebau-2BS	QTL	Leaf rust	2B	139.5828	XwPt8548—XwPt2314	37.4	LOD 21.6	Zhou et al	seed_base.json
+V1734	QLr.hebau-2BS	QTL	Leaf rust	2B	157.47	Xbarc55—Xgwm374	37.5	LOD 15.9	Xu et al	seed_base.json
+V1735	QLr.hbu-2BS.2	QTL	Leaf rust	2B	157.4701	Xbarc55—Xgwm374	28.5	LOD 23.8	Qi et al	seed_base.json
+V1736	Lr13-Ne2	DG	Leaf rust	2B	165.68	TraesCS2B03G0442800			Hewitt et al	seed_base.json
+V1737	QLr.cdl-2BS	QTL	Leaf rust	2B	165.6929	IWA3257	56	LOD 31.98	Kolmer et al	seed_base.json
+V1738	QLr.hebau-2BS	QTL	Leaf rust	2B	165.6929	JD_c767_567—BS00102480_51	10.6	LOD 7.8	Zhang et al	seed_base.json
+V1739	QLr.cim-2BL	QTL	Leaf rust	2B	167.4777	wPt-6174—wPt-8548	21	LOD 12	Calvo-Salazar et al	seed_base.json
+V1740	QLr.hbu-2BS.1	QTL	Leaf rust	2B	378.5897	Xgwm410—Xwmc770	38.3	LOD 37.9	Qi et al	seed_base.json
+V1741	QLr.cau-2BL	QTL	Leaf rust	2B	597.88	Ta2BL_ssr7	36	LOD 33.8	Zhang et al	seed_base.json
+V1742	QLr.cau-2BL	QTL	Leaf rust	2B	616.48	IWB21922	57	LOD 23.6	Zhang et al	seed_base.json
+V1743	QLr.hebau-2BL	QTL	Leaf rust	2B	666.4293	Xbarc361—Xbarc159	10.7	LOD 3.7	Xu et al	seed_base.json
+V1744	QLr.cim-2BC	QTL	Leaf rust	2B	713.385	AX-94529286—AX-94833805	18	LOD 11.5	Li et al	seed_base.json
+V1745	QLr.crc-2BL	QTL	Leaf rust	2B	766.9963	Kukri_c34553_188—Tdurum_contig94203_610	11.12	LOD 4.29	Rosa et al	seed_base.json
+V1746	QLr.ifa-2BL	QTL	Leaf rust	2B	797.8907	wPt-6643	10.5	LOD 6.8	Buerstmay et al	seed_base.json
+V1747	QLr.mna-2DS	QTL	Leaf rust	2D	0.0057	Xwmc453	15.7	LOD 10.2	Tsilo et al	seed_base.json
+V1748	Lr80	DG	Leaf rust	2D	6.8427	gwm210			Kumar et al	seed_base.json
+V1749	Lr39-41	DG	Leaf rust	2D	6.8427	Xgwm210			Singh et al	seed_base.json
+V1750	Qlr.inra-2D	QTL	Leaf rust	2D	14.5701	cfd36b			Azzimonti et al	seed_base.json
+V1751	QLr.cim-2DS	QTL	Leaf rust	2D	15.2425	cfd36—gwm455	26.6	LOD 15.5	Lan et al	seed_base.json
+V1752	QLr.hebau-2DS	QTL	Leaf rust	2D	16.5865	AX-111031419—AX-109507893	23.7	LOD 10.6	Zhang et al	seed_base.json
+V1753	Lr22a	DG	Leaf rust	2D	16.73	TraesCS2D03G0082600			Thind et al	seed_base.json
+V1754	-	QTL	Leaf rust	2D	19.3483	gdm35—cfd53	14.8	LOD 8.2	Schnurbusch et al	seed_base.json
+V1755	QLr.dms-2D.2	QTL	Leaf rust	2D	32.0339	D_F5XZDLF02HWOJZ_227—RAC875_c24641_720	8.6	LOD 3.9	Zou et al	seed_base.json
+V1756	Lr11	DG	Leaf rust	2D	43.3635	wmc574			Darino et al	seed_base.json
+V1757	QLr.hebau-2DS.2	QTL	Leaf rust	2D	63.1604	AX-108903243—AX-110055353	14.6	LOD 9.1	Zhang et al	seed_base.json
+V1758	QLr.spa-2D.2	QTL	Leaf rust	2D	64.8744	Kukri_rep_c105822_804	36.1	LOD 21.1	Bokore et al	seed_base.json
+V1759	QLr.dms-2D.1	QTL	Leaf rust	2D	81.6494	RAC875_rep_c72220_143— RAC875_rep_c73201_205	6.9	LOD 3.2	Zou et al	seed_base.json
+V1760	QLr.hebau-2DS	QTL	Leaf rust	2D	385.5589	Xgwm261—Xgwm484	3.5	LOD 3.4	Zhang et al	seed_base.json
+V1761	QLr.spa-2D.1	QTL	Leaf rust	2D	437.1935	Ex_c2115_3369	2.3	LOD 3.9	Bokore et al	seed_base.json
+V1762	QLr.cim-2DL	QTL	Leaf rust	2D	505.7933	wPt-668017—wPt-666518	5	LOD 3	Calvo-Salazar et al	seed_base.json
+V1763	-	QTL	Leaf rust	2D	515.2102	glk302—gwm539	15.6	LOD 8.3	Schnurbusch et al	seed_base.json
+V1764	QLr.hebau-2DL	QTL	Leaf rust	2D	570.76	XwPt2781—Xcfd233	5.7	LOD 4.1	Zhou et al	seed_base.json
+V1765	-	QTL	Leaf rust	2D	600.7911	wPT-8319—wPT-3728	9.8	LOD 4.8	Rosewarne et al	seed_base.json
+V1766	QLr.cim-2DL	QTL	Leaf rust	2D	612.2223	wPt-2781—Xbarc159	6	LOD 3	Calvo-Salazar et al	seed_base.json
+V1767	Lr54	DG	Leaf rust	2D	654.5396	Xcfd50			Heyns et al	seed_base.json
+V1768	QLr.B22-2D	QTL	Leaf rust	2D	662.7409	Xgwm102	3.1		Naz et al	seed_base.json
+V1769	Lr15	DG	Leaf rust	2D	662.7409	Xgwm102			Dholakia et al	seed_base.json
+V1770	QLr.ifa-2DS	QTL	Leaf rust	2D	694.0	wPt-6780	28.5	LOD 15.7	Buerstmay et al	seed_base.json
+V1771	Lr63	DG	Leaf rust	3A	10.4694	Xbarc57			Kolmer et al	seed_base.json
+V1772	QLr.ipbb-3A.2	QTL	Leaf rust	3A	19.9222	Excalibur_c74666_291—RFL_Contig1896_1236	16.2	LOD 5.1	Genievskaya et al	seed_base.json
+V1773	Lr66	DG	Leaf rust	3A	175.5068	Xgwm674			Marais et al	seed_base.json
+V1774	QLr.hebau-3A	QTL	Leaf rust	3A	534.7033	wsnp_Ex_c1660_3159173—Tdurum_contig5096_193	2.9	LOD 3	Zhang et al	seed_base.json
+V1775	QLr.hebau-3AL	QTL	Leaf rust	3A	582.1847	AX-109036576—AX-111464284	10.1	LOD 7	Zhang et al	seed_base.json
+V1776	QLr.fcu-3AL	QTL	Leaf rust	3A	637.766	Xcfa2183—Xgwm666	36	LOD 17	Chu et al	seed_base.json
+V1777	QLr.hebau-3AL	QTL	Leaf rust	3A	718.4	AX-111087037—AX-110964176	4.9	LOD 3.1	Gebrewahid et al	seed_base.json
+V1778	QLr.dms-3A	QTL	Leaf rust	3A	727.1414	wsnp_BE495175A_Ta_1_1—Kukri_c49927_151	5.9	LOD 2.7	Zou et al	seed_base.json
+V1779	QLr.cdl-3BS	QTL	Leaf rust	3B	0.0075	IWB30730	11	LOD 4.03	Kolmer et al	seed_base.json
+V1780	QLr.ifa-3BS	QTL	Leaf rust	3B	1.17	Xgwm389	6.8	LOD 4.6	Buerstmay et al	seed_base.json
+V1781	Sr2-Lr27-Yr30	DG	Multiple rusts	3B	1.17	gwm389			Kaur et al	seed_base.json
+V1782	QLr.crc-3BS	QTL	Leaf rust	3B	1.3261	Excalibur_rep_c114249_187—BS00011532_51	3.96	LOD 6.17	Rosa et al	seed_base.json
+V1783	QLr.hwwg-3BS.1	QTL	Leaf rust	3B	5.2403	IWA4654—IWA1702	19.2	LOD 10.8	Li et al	seed_base.json
+V1784	QLr.hebau-3BS	QTL	Leaf rust	3B	7.4695	BobWhite_c9711_71—Excalibur_c6330_1158	3.5	LOD 2.8	Zhang et al	seed_base.json
+V1785	QLr.ifa-3BS	QTL	Leaf rust	3B	10.1927	wPt-10192	40.1	LOD 21.2	Buerstmay et al	seed_base.json
+V1786	QLr.cdl-3BS.2	QTL	Leaf rust	3B	12.413	barc147	14	LOD 3.01	Kolmer et al	seed_base.json
+V1787	QLr.spa-3B	QTL	Leaf rust	3B	16.0649	Tdurum_contig79629_538	2.3	LOD 4	Bokore et al	seed_base.json
+V1788	QLr.cim-3BS.1	QTL	Leaf rust	3B	128.1955	wPt-664393—wPt-5390	30.4	LOD 21.4	Lan et al	seed_base.json
+V1789	QLr.usw-3B	QTL	Leaf rust	3B	295.244	Tdurum_contig33168_461—RAC875_rep_c82061_78	9.4	LOD 4.24	Kthiri et al	seed_base.json
+V1790	QLr.hzau-3BL	QTL	Leaf rust	3B	510.3758	AX-110442253—AX-111221059	16.4	LOD 9.4	Zhou et al	seed_base.json
+V1791	QLr.fcu-3BL	QTL	Leaf rust	3B	601.6114	Xbarc164—Xfcp544	20	LOD 8.3	Chu et al	seed_base.json
+V1792	QLr.hebau-3BL	QTL	Leaf rust	3B	776.7929	AX-111014259—AX-111534420	5.6	LOD 2.8	Zhang et al	seed_base.json
+V1793	Lr32	DG	Leaf rust	3D	25.3481	barc135			Thomas et al	seed_base.json
+V1794	QLr.crc-3DS	QTL	Leaf rust	3D	58.8534	BobWhite_c16071_165—wsnp_Ra_c17636_26538543	2.87	LOD 5.22	Rosa et al	seed_base.json
+V1795	QLr.cim-3DC	QTL	Leaf rust	3D	89.2658	wPt-741512—wPt-742537	25.4	LOD 4.3	Lan et al	seed_base.json
+V1796	Qlr.inra-3Db	QTL	Leaf rust	3D	99.4275	gpw4163			Azzimonti et al	seed_base.json
+V1797	QLr.cim-3DS	QTL	Leaf rust	3D	136.4	1233406—3941237	4	LOD 7	Yuan et al	seed_base.json
+V1798	QLr.tam-3D	QTL	Leaf rust	3D	147.1114	wPt-672034—Xbarc125	4	LOD 4.7	Basnet et al	seed_base.json
+V1799	QLr.cim-3DC	QTL	Leaf rust	3D	204.4545	gwm341—barc1119	23.3	LOD 16.9	Lan et al	seed_base.json
+V1800	QLr.hebau-3DS	QTL	Leaf rust	3D	261.0666	AX-111490323—AX-109688927	20	LOD 11.8	Zhang et al	seed_base.json
+V1801	QLr.cim-3DL	QTL	Leaf rust	3D	336.6573	Xgdm8—Xgdm128	8.7	LOD 5	Rosewarne et al	seed_base.json
+V1802	QLr.B22-3D	QTL	Leaf rust	3D	357.0734	Xgwm52	3.4		Naz et al	seed_base.json
+V1803	QLr.spa-4A	QTL	Leaf rust	4A	476.0834	Ex_c70424_465	7	LOD 4.7	Bokore et al	seed_base.json
+V1804	QLr.ipbb-4A.2	QTL	Leaf rust	4A	589.9999	IAAV7104—Excalibur_c25699_113	12.1	LOD 3.3	Genievskaya et al	seed_base.json
+V1805	QLr.hebau-4AL	QTL	Leaf rust	4A	598.0556	BobWhite_c15697_675—Ra_c1082_1100	3.4	LOD 3.4	Zhang et al	seed_base.json
+V1806	QLr.jkl-4A.1	QTL	Leaf rust	4A	634.74	Kukri_rep_c109167_89	31	LOD 21.7	Rollar et al	seed_base.json
+V1807	QLr.jkl-4A.2	QTL	Leaf rust	4A	726.21	BobWhite_c47168_598	50	LOD 57.6	Rollar et al	seed_base.json
+V1808	Lr28	DG	Leaf rust	4A	748.4401	Xwmc313			Bipinraj et al	seed_base.json
+V1809	QLr.spa-4B.2	QTL	Leaf rust	4B	38.2348	BS00021984_51	2.6	LOD 4.5	Bokore et al	seed_base.json
+V1810	QLr.cdl-4BS	QTL	Leaf rust	4B	104.644	wPt-5497	16	LOD 3.37	Kolmer et al	seed_base.json
+V1811	-	QTL	Leaf rust	4B	118.2057	gwm368—gwm540a	10.7	LOD 5.8	Schnurbusch et al	seed_base.json
+V1812	-	QTL	Leaf rust	4B	236.4104	Xgwm368	6.1	LOD 2.8	William et al	seed_base.json
+V1813	QLr.hebau-4B	QTL	Leaf rust	4B	455.6905	Xgwm251—Xgwm149	18.3	LOD 6.8	Xu et al	seed_base.json
+V1814	Lr25	DG	Leaf rust	4B	455.6905	Xgwm251			Singh et al	seed_base.json
+V1815	Lr12-Lr31	DG	Leaf rust	4B	543.7813	gwm149			Zhang et al	seed_base.json
+V1816	QLr.hebau-4B	QTL	Leaf rust	4B	563.2733	BS00022181_51—BS00041093_51	24.4	LOD 17.1	Zhang et al	seed_base.json
+V1817	Lr49	DG	Leaf rust	4B	607.1348	Xbarc163			Bansal et al	seed_base.json
+V1818	QLrs.B22-4B	QTL	Leaf rust	4B	639.9375	Xwmc349	6.6		Naz et al	seed_base.json
+V1819	QLr.spa-4B	QTL	Leaf rust	4B	652.888	wPt-5303—wPt-1849	5.4	LOD 3.2	Singh et al	seed_base.json
+V1820	Qlr.inra-4Bb	QTL	Leaf rust	4B	657.3707	wPt3608			Azzimonti et al	seed_base.json
+V1821	QLr.spa-4B.1	QTL	Leaf rust	4B	708.1462	Tdurum_contig12204_1131	2	LOD 3.5	Bokore et al	seed_base.json
+V1822	QLrs.B22-4D	QTL	Leaf rust	4D	9.1922	Xbarc1118	3.4		Naz et al	seed_base.json
+V1823	QLr.fcu-4DL	QTL	Leaf rust	4D	55.7536	Xgdm61—Xcfa2173	13	LOD 4.6	Chu et al	seed_base.json
+V1824	QLr.hebau-4DL	QTL	Leaf rust	4D	404.7673	AX-109122044—AX-111002463	11	LOD 7.9	Zhang et al	seed_base.json
+V1825	Lr67-Yr46-Sr55	DG	Multiple rusts	4D	405.67	TraesCS4D03G0585200			Moore et al	seed_base.json
+V1826	QLr.ipbb-4D.1	QTL	Leaf rust	4D	455.547	TA020319-0161—BS00022436_51	12.3	LOD 3.7	Genievskaya et al	seed_base.json
+V1827	QLr.jkl-4D.1	QTL	Leaf rust	4D	464.99	AX-95126745	9	LOD 5.37	Rollar et al	seed_base.json
+V1828	Qlr.inra-4Da	QTL	Leaf rust	4D	498.7025	cfd84			Azzimonti et al	seed_base.json
+V1829	QLr.hwwg-5AS	QTL	Leaf rust	5A	8.8345	IWA2145—IWA5053	7.5	LOD 4.4	Li et al	seed_base.json
+V1830	QLr.cim-5AC	QTL	Leaf rust	5A	450.9652	wPt-3187—wPt-7769	5	LOD 3	Calvo-Salazar et al	seed_base.json
+V1831	QLr.hebau-5AL	QTL	Leaf rust	5A	464.3174	AX-109446853—AX-111495975	5.8	LOD 3.8	Gebrewahid et al	seed_base.json
+V1832	QLr.jkl-5A.1	QTL	Leaf rust	5A	481.9	IAAV2363	8	LOD 4.81	Rollar et al	seed_base.json
+V1833	QLr.spa-5A	QTL	Leaf rust	5A	528.8098	BobWhite_c1387_798	5.4	LOD 9.4	Bokore et al	seed_base.json
+V1834	QLr.cim-5AL	QTL	Leaf rust	5A	587.2	1204040|F|0_64:G>C—1141498|F|0_63:T>C	6.9	LOD 6.1	Liu et al	seed_base.json
+V1835	QLr.crc-5AL	QTL	Leaf rust	5A	591.2037	Excalibur_rep_c11129_125—Kukri_c12384_430	16.78	LOD 16.35	Rosa et al	seed_base.json
+V1836	QLr.hebau-5AL	QTL	Leaf rust	5A	592.2343	AX-110679506—AX-110996595	7.1	LOD 3.6	Zhang et al	seed_base.json
+V1837	QLr.hebau-5AL	QTL	Leaf rust	5A	623.5126	AX-110414471—AX-109408919	4.3	LOD 3	Zhang et al	seed_base.json
+V1838	-	QTL	Leaf rust	5A	714.0742	wPT-0373—wPT-0837	7.4	LOD 5.5	Rosewarne et al	seed_base.json
+V1839	Lr52	DG	Leaf rust	5B	8.2493	Xgwm234			Hiebert et al	seed_base.json
+V1840	QLr.ifa-5BL	QTL	Leaf rust	5B	477.1562	wPt-6971	7.4	LOD 5	Buerstmay et al	seed_base.json
+V1841	QLr.hebau-5B	QTL	Leaf rust	5B	521.1809	Xtpt7755—Xbarc128a	6	LOD 3.6	Zhou et al	seed_base.json
+V1842	QLr.ipbb-5B.2	QTL	Leaf rust	5B	550.0387	Kukri_rep_c98079_222—BS00075815_51	15.2	LOD 4.3	Genievskaya et al	seed_base.json
+V1843	QLr.cau-5BL	QTL	Leaf rust	5B	559.44	IWB12416	13	LOD 4.8	Wang et al	seed_base.json
+V1844	Lr18	DG	Leaf rust	5B	576.2934	Xwmc75			Sadeghabad et al	seed_base.json
+V1845	QLr.fcu-5BL	QTL	Leaf rust	5B	586.7463	Xgdm116—Xbarc59	10	LOD 4.85	Chu et al	seed_base.json
+V1846	QLr.hebau-5BL	QTL	Leaf rust	5B	622.9445	wsnp_Ex_c3175_5864335—BobWhite_c16916_658	5.4	LOD 4.4	Zhang et al	seed_base.json
+V1847	QLr.vt-5B.2	QTL	Leaf rust	5B	664.4338	IWB32871—IWB26068	8.1	LOD 9.5	Carpenter et al	seed_base.json
+V1848	QLr.vt-5B.1	QTL	Leaf rust	5B	695.1758	IWB7835—IWB24418	22.1	LOD 9.1	Carpenter et al	seed_base.json
+V1849	QLr.cdl-5BL	QTL	Leaf rust	5B	696.878	wPt-4091—wPt-2373	20	LOD 4.3	Kolmer 2015a	seed_base.json
+V1850	Lr70	DG	Leaf rust	5D	5.3109	wmc233			Hiebert et al	seed_base.json
+V1851	Lr76	DG	Leaf rust	5D	8.8648	Xgwm190			Bansal et al	seed_base.json
+V1852	QLr.crc-5DS	QTL	Leaf rust	5D	31.9939	Xcfa2104-5D—Xcfd189-5D	4.63	LOD 6.42	Rosa et al	seed_base.json
+V1853	QLr.cdl-5DS	QTL	Leaf rust	5D	33.0448	IWA6289	53	LOD 15.41	Kolmer et al	seed_base.json
+V1854	Lr78	DG	Leaf rust	5D	39.3525	cfd189			Kolmer et al	seed_base.json
+V1855	Lr57	DG	Leaf rust	5D	349.6445	Xpsr128			Kuraparthy et al	seed_base.json
+V1856	QLr.cau-5DL1	QTL	Leaf rust	5D	437.3479	IWB44302	6	LOD 3.7	Zhang et al	seed_base.json
+V1857	QLr.hebau-5DL	QTL	Leaf rust	5D	438.6	AX-108731228—AX-108773937	9.2	LOD 3.7	Gebrewahid et al	seed_base.json
+V1858	QLr.cau-5DL2	QTL	Leaf rust	5D	524.7673	IWB10112	7	LOD 4.1	Zhang et al	seed_base.json
+V1859	QLr.cau-5DL	QTL	Leaf rust	5D	529.73	IWB10111	12	LOD 4.4	Wang et al	seed_base.json
+V1860	QLr.hebau-5DL	QTL	Leaf rust	5D	563.6768	AX-110374586—AX-108770574	22.6	LOD 21.2	Zhang et al	seed_base.json
+V1861	Lr1	DG	Leaf rust	5D	568.85	TraesCS5D03G1233100			Cloutier et al	seed_base.json
+V1862	QLr.spa-6A	QTL	Leaf rust	6A	1.7442	BobWhite_c39821_195	8.3	LOD 14.7	Bokore et al	seed_base.json
+V1863	Lr62	DG	Leaf rust	6A	10.564	Xgwm334			Marais et al	seed_base.json
+V1864	Qlr.inra-6Aa	QTL	Leaf rust	6A	18.3476	wPt671799			Azzimonti et al	seed_base.json
+V1865	QLr.ipbb-6A.4	QTL	Leaf rust	6A	27.9576	Excalibur_rep_c105463_330—Ku_c37893_495	25.7	LOD 8.6	Genievskaya et al	seed_base.json
+V1866	QLr.ipbb-6A.5	QTL	Leaf rust	6A	48.9992	BobWhite_c30930_192—BS00022992_51	15.1	LOD 4.8	Genievskaya et al	seed_base.json
+V1867	QLrs.B22-6A	QTL	Leaf rust	6A	142.0	Xgwm427	3.7		Naz et al	seed_base.json
+V1868	Lr56	DG	Leaf rust	6A	142.0	Xgwm427			Marais et al	seed_base.json
+V1869	QLr.hwwg-6AS	QTL	Leaf rust	6A	153.3653	Xbarc23—IWA3321	7.1	LOD 4.1	Li et al	seed_base.json
+V1870	QLr.hebau-6AL	QTL	Leaf rust	6A	483.9987	Xwmc201–Xwmc169	17.3	LOD 5.2	Xu et al	seed_base.json
+V1871	-	QTL	Leaf rust	6A	607.0474	Xgwm617	4.4	LOD 2.35	William et al	seed_base.json
+V1872	Lr64	DG	Leaf rust	6A	617.1602	K-IWB59855			Kolmer et al	seed_base.json
+V1873	QLr.usw-6BS	QTL	Leaf rust	6B	2.7058	RAC875_c82406_177—CAP7_c10772_156	74.5	LOD 70.7	Kthiri et al	seed_base.json
+V1874	QLr.jkl-6B.1	QTL	Leaf rust	6B	25.91	AX-94557244	8	LOD 4.83	Rollar et al	seed_base.json
+V1875	QLr.caas-6BS.1	QTL	Leaf rust	6B	39.3389	Xwmc487—Xcfd13	11.4	LOD 5.5	Ren et al	seed_base.json
+V1876	Lr53	DG	Leaf rust	6B	40.4782	Xwmc487			Dadkhodaie et al	seed_base.json
+V1877	Lr61	DG	Leaf rust	6B	40.4782	Xwmc487			Herrera-Foessel et al	seed_base.json
+V1878	QLr.caas-6BS.2	QTL	Leaf rust	6B	122.508	Xgwm518—Xwmc398	9.7	LOD 3.7	Ren et al	seed_base.json
+V1879	QLr.fcu-6BL	QTL	Leaf rust	6B	347.6695	Xbarc5—Xgwm469.2	12	LOD 3.9	Chu et al	seed_base.json
+V1880	Lr9	DG	Leaf rust	6B	402.87	TraesCS6B03G0677700			Wang et al	seed_base.json
+V1881	Lr36	DG	Leaf rust	6B	438.4106	Xgwm88			Pourkhorshid et al	seed_base.json
+V1882	QLr.spa-6B	QTL	Leaf rust	6B	454.3193	BobWhite_c36415_378	7.7	LOD 4.7	Bokore et al	seed_base.json
+V1883	QLr.cim-6BL	QTL	Leaf rust	6B	535.95	1200827|F|0–33:A>G—1001678|F|0–37:A>G	17.9	LOD 31.2	Zhang et al	seed_base.json
+V1884	QLr.usw-6BL	QTL	Leaf rust	6B	669.7649	wsnp_Ex_c45713_51429315—GENE-3689_293	21.3	LOD 12.3	Kthiri et al	seed_base.json
+V1885	QLr.spa-6B	QTL	Leaf rust	6B	670.5865	BS00010993_51	8	LOD 3.9	Bokore et al	seed_base.json
+V1886	QLr.cim-6BL	QTL	Leaf rust	6B	694.665	AX-95209190—AX-94562707	28.5	LOD 15.8	Li et al	seed_base.json
+V1887	QLr.jkl-6B.2	QTL	Leaf rust	6B	712.67	RAC875_c57692_88	1	LOD 54.66	Rollar et al	seed_base.json
+V1888	Lr3	DG	Leaf rust	6B	721.5616	wPt-6878			Kolmer 2015b	seed_base.json
+V1889	QLr.B22-6D	QTL	Leaf rust	6D	17.2579	Xgwm469	2		Naz et al	seed_base.json
+V1890	QLrs.B22-6D	QTL	Leaf rust	6D	30.795	Xcfd132	3.2		Naz et al	seed_base.json
+V1891	QLr.cau-6DL	QTL	Leaf rust	6D	286.58	cfd188-IWB55857	64	LOD 44.8	Wang et al	seed_base.json
+V1892	Lr38	DG	Leaf rust	6D	398.3508	Xbarc273			Mebrate et al	seed_base.json
+V1893	QLr.mna-7AL	QTL	Leaf rust	7A	14.7793	XwPt1601	8.1	LOD 4.3	Tsilo et al	seed_base.json
+V1894	Lr47	DG	Leaf rust	7A	57.9225	Xgwm60			Helguera et al	seed_base.json
+V1895	QLr.jkl-7A.1	QTL	Leaf rust	7A	63.11	BS00011330_51	5	LOD 5.15	Rollar et al	seed_base.json
+V1896	QLr.jkl-7A.2	QTL	Leaf rust	7A	84.77	wsnp_Ku_ c26530_36497050	8	LOD 5.21	Rollar et al	seed_base.json
+V1897	QLr.spa-7A	QTL	Leaf rust	7A	135.3029	BS00063860_51	2.2	LOD 3.8	Bokore et al	seed_base.json
+V1898	QLr.ipbb-7A.3	QTL	Leaf rust	7A	614.3134	Ra_c4601_2417—CAP7_c7296_88	11.7	LOD 3.4	Genievskaya et al	seed_base.json
+V1899	Qlr.inra-7Aa	QTL	Leaf rust	7A	669.5026	wPt0790—gpw4050			Azzimonti et al	seed_base.json
+V1900	QLr.spa-7A	QTL	Leaf rust	7A	697.6111	BS00053365_51	3	LOD 7.6	Bokore et al	seed_base.json
+V1901	QLr.cim-7AL	QTL	Leaf rust	7A	700.25	1111941|F|0–50:T>C—4992965|F|0–22:A>G	21.7	LOD 18.4	Zhang et al	seed_base.json
+V1902	QLr.jkl-7A.3	QTL	Leaf rust	7A	712.31	BS00011622_51	7	LOD 4.82	Rollar et al	seed_base.json
+V1903	QLr.spa-7A	QTL	Leaf rust	7A	729.5294	tplb0031i24_1212	11.2	LOD 5.6	Bokore et al	seed_base.json
+V1904	Lr72	DG	Leaf rust	7B	10.4834	barc279			Herrera-Foessel et al	seed_base.json
+V1905	QLr.spa-7B.1	QTL	Leaf rust	7B	26.3864	Ex_c101666_634	8.6	LOD 15.5	Bokore et al	seed_base.json
+V1906	QLr.spa-7B.1	QTL	Leaf rust	7B	26.3873	Kukri_c109962_396	3.7	LOD 4.2	Bokore et al	seed_base.json
+V1907	QLr.ubo-7B.2	QTL	Leaf rust	7B	43.0904	Xbarc340.2—312780	76.9	LOD 47.9	Maccaferri et al	seed_base.json
+V1908	QLr.ubo-7B.1	QTL	Leaf rust	7B	69.0735	Xwmc405.1—Xgwm573	19.4	LOD 4.6	Maccaferri et al	seed_base.json
+V1909	QLr.hebau-7BS	QTL	Leaf rust	7B	112.4266	XwPt7653—Xgwm573	5.3	LOD 3.8	Zhou et al	seed_base.json
+V1910	-	QTL	Leaf rust	7B	137.9728	sfr.BE427461—gwm573b	8.8	LOD 4.8	Schnurbusch et al	seed_base.json
+V1911	-	QTL	Leaf rust	7B	171.7332	Xpsr952—Xgwm46	7.6		Messmer et al	seed_base.json
+V1912	QLr.gpg-7BL-2	QTL	Leaf rust	7B	592.6314	Kukri_c1957_581	17.77	LOD 6.33	Desiderio et al	seed_base.json
+V1913	QLr.gpg-7BL-1	QTL	Leaf rust	7B	613.5299	Tdurum_contig9966_724	25.81	LOD 13.14	Desiderio et al	seed_base.json
+V1914	QLr.hebau-7BL	QTL	Leaf rust	7B	624.5805	AX-110568331—Xcfa2040	18.4	LOD 7.2	Zhang et al	seed_base.json
+V1915	QLr.cim-7BL	QTL	Leaf rust	7B	624.5805	Xcfa2040—Xwmc526	15.2	LOD 4.7	Lan et al	seed_base.json
+V1916	QLr.cim-7BL	QTL	Leaf rust	7B	657.1615	wPt-9925—wPt-0194	7	LOD 4	Calvo-Salazar et al	seed_base.json
+V1917	QLr.hbu-7BL	QTL	Leaf rust	7B	679.3874	Xbarc32—Xwmc273	4.3	LOD 4.7	Qi et al	seed_base.json
+V1918	QLr.ipbb-7B.3	QTL	Leaf rust	7B	696.5153	BS00023023_51—wsnp_Ex_c5653_9937062	15.7	LOD 4.9	Genievskaya et al	seed_base.json
+V1919	-	QTL	Leaf rust	7B	701.419	wPT-4342—wPT-8921	11.5	LOD 7.6	Rosewarne et al	seed_base.json
+V1920	QLr.spa-7B.2	QTL	Leaf rust	7B	711.6054	RAC875_c57326_85	10.6	LOD 21.3	Bokore et al	seed_base.json
+V1921	QLr.spa-7B.2	QTL	Leaf rust	7B	723.892	BS00108630_51	6.2	LOD 3.1	Bokore et al	seed_base.json
+V1922	Qlr.inra-5Bb-7Bb	QTL	Leaf rust	7B	731.1078	wPt7720			Azzimonti et al	seed_base.json
+V1923	QLr.usw-7BL	QTL	Leaf rust	7B	740.5454	Tdurum_contig30545_715–Bobwhite_c42202_158	65.9	LOD 49.3	Kthiri et al	seed_base.json
+V1924	QLr.cim-7BL	QTL	Leaf rust	7B	745.0	1121184-1033503|F|0-6:A>G-6:A>Gd	31.3	LOD 30.6	Yuan et al	seed_base.json
+V1925	Lr14a	DG	Leaf rust	7B	753.2566	Xgwm146			Kolodziej et al	seed_base.json
+V1926	Lr68	DG	Leaf rust	7B	753.2566	Xgwm146			Herrera-Foessel et al	seed_base.json
+V1927	QLr.cim-7BL	QTL	Leaf rust	7B	753.3	1024468|F|0–22:C>T—3951774|F|0–29:G>C	17.2	LOD 32.9	Zhang et al	seed_base.json
+V1928	QLr.spa-7B.2	QTL	Leaf rust	7B	754.2586	RFL_Contig71_386	9.8	LOD 6.5	Bokore et al	seed_base.json
+V1929	QLr.jkl-7D.1	QTL	Leaf rust	7D	16.12	AX-94930280	28	LOD 31.42	Rollar et al	seed_base.json
+V1930	QLr.B22-7D	QTL	Leaf rust	7D	41.9079	Xbarc352	1.9		Naz et al	seed_base.json
+V1931	QLr.hbu-7DS	QTL	Leaf rust	7D	42.1771	cssfr1—Xcfd31	44.5	LOD 37.4	Qi et al	seed_base.json
+V1932	Lr34-Yr18-Sr57	DG	Multiple rusts	7D	48.94	TraesCS7D03G0183600			Krattinger et al	seed_base.json
+V1933	QLr.cim-7DS	QTL	Leaf rust	7D	49.0081	Xgwm295—wPt-1100	60	LOD 20	Rosewarne et al	seed_base.json
+V1934	QLr.cim-7DS	QTL	Leaf rust	7D	49.0082	wPt-744857—gwm295	4.2	LOD 3.5	Lan et al	seed_base.json
+V1935	QLr.hebau-7DS	QTL	Leaf rust	7D	52.7855	Xgwm1220-Xswm10	4.4	LOD 3	Zhou et al	seed_base.json
+V1936	QLr.hebau-7DS	QTL	Leaf rust	7D	54.1233	Xgwm295-csLV34	75.2	LOD 48.5	Zhang et al	seed_base.json
+V1937	-	QTL	Leaf rust	7D	55.2169	Xgwm295.1	45.2		Suenage et al	seed_base.json
+V1938	QLr.hebau-7DS	QTL	Leaf rust	7D	56.6214	Kukri_c92151_216—CSLV34	18.6	LOD 14.4	Zhang et al	seed_base.json
+V1939	-	QTL	Leaf rust	7D	300.6404	cfd66—gwm1002	55.6	LOD 41.8	Schnurbusch et al	seed_base.json
+V1940	QLr.hebau-7DL	QTL	Leaf rust	7D	516.4161	AX-109932021—AX-110373242	9.6	LOD 6.9	Zhang et al	seed_base.json
+V1941	QLr.ipbb-7D.1	QTL	Leaf rust	7D	553.2977	Kukri_c16416_647—BS00062644_51	11.6	LOD 4.2	Genievskaya et al	seed_base.json
+V1942	Lr19	DG	Leaf rust	7D	565.1475	Xgdm67			Gupta et al	seed_base.json
+V1943	QYrpd.swust-1AS	QTL	Stripe rust	1A	2.1265	IWB22569—IWB6621	12.72	LOD 2.96	Zhou et al	seed_base.json
+V1944	QYr.caas-1AS	QTL	Stripe rust	1A	9.0176	Xgwm136—Xcfd15	45.97	LOD 11.25	Wang et al	seed_base.json
+V1945	QYrus.vt-1AS	QTL	Stripe rust	1A	9.6608	cfa2153—wPt671698	17	LOD 4	Christopher et al	seed_base.json
+V1946	QYr.AYH-1AS	QTL	Stripe rust	1A	24.8805	AX-110567377—AX-111086914	13.4	LOD 3.3	Long et al	seed_base.json
+V1947	QYr.sgi-1A	QTL	Stripe rust	1A	32.6275	s15m19D—wPt3698	5.5	LOD 5	Prins et al	seed_base.json
+V1948	QYr.lrdc-1A.1	QTL	Stripe rust	1A	44.5206	Tdurum_contig47183_205	7.2	LOD 4.5	Farzand et al	seed_base.json
+V1949	QYr.hebau-1AL	QTL	Stripe rust	1A	175.2713	AX-109403007—AX-110502416	2.8	LOD 7.9	Gebrewahid et al	seed_base.json
+V1950	QYr.hebau-1AL	QTL	Stripe rust	1A	243.6594	gwm164—wmc611	21.5	LOD 6.1	Yan et al	seed_base.json
+V1951	-	QTL	Stripe rust	1A	356.0994	wPT-6005—wPT-4709	4.1	LOD 4.9	Roseswarne et al	seed_base.json
+V1952	QYr.caas-1AL	QTL	Stripe rust	1A	391.5914	XwPt-2406—Xwmc59	8.2	LOD 3.8	Ren et al	seed_base.json
+V1953	QYr.gaas-1AL	QTL	Stripe rust	1A	508.1242	AX-111218361—AX-110577861	15.9	LOD 27.2	Bai et al	seed_base.json
+V1954	QYr.spa-1A	QTL	Stripe rust	1A	545.1198	Kukri_c13463_728—Excalibur_rep_c110054_341	7.6	LOD 3.7	Bokore et al	seed_base.json
+V1955	QYr.lrdc-1A.2	QTL	Stripe rust	1A	566.25	Kukri_c52420_112	6	LOD 3.7	Farzand et al	seed_base.json
+V1956	QYr.cim-1AL	QTL	Stripe rust	1A	570.35	987869|F|0_42:A>C—989816|F|0_24:A>C	4.4	LOD 7.8	Liu et al	seed_base.json
+V1957	QYrsv.swust-1AL	QTL	Stripe rust	1A	573.1547	IWB31650—IWB36087	4.32	LOD 20	Zhou et al	seed_base.json
+V1958	QYr.spa-1A	QTL	Stripe rust	1A	579.3596	Excalibur_c16947_114—Ra_c2227_825	14.7	LOD 3.3	Bokore et al	seed_base.json
+V1959	QYrPI197734.wgp-1A	QTL	Stripe rust	1A	592.0759	IWA2015—IWB6759	20.7	LOD 14.31	Liu et al	seed_base.json
+V1960	QYr.cim-1BS	QTL	Stripe rust	1B	5.35	4991863|F|0–7:C>A—1043386|F|0–14:A>G	20.5	LOD 20.6	Zhang et al	seed_base.json
+V1961	Yr84	DG	Stripe rust	1B	10.0076	usw316			Klymiuk et al	seed_base.json
+V1962	QYr.caas-1BL.1RS	QTL	Stripe rust	1B	24.3098	Xgdm33a—Xbarc8	27.6	LOD 16.3	Ren et al	seed_base.json
+V1963	Qyr.gaas.1B	QTL	Stripe rust	1B	25.4806	AX-111572690—AX-94847267	1.89	LOD 3.04	Cheng e al	seed_base.json
+V1964	Yr85	DG	Stripe rust	1B	40.6183	IWA2583—IWA7480			Feng et al	seed_base.json
+V1965	Yr15	DG	Stripe rust	1B	68.21	TraesCS1B03G0201000			Klymiuk et al	seed_base.json
+V1966	Yr64	DG	Stripe rust	1B	78.8796	Xgwm413—Xgdm33			Cheng et al	seed_base.json
+V1967	QYr.wrsggl1-1BS	QTL	Stripe rust	1B	177.0604	Xbarc187—Xcfd59	88	LOD 56.9	Kandel et al	seed_base.json
+V1968	QYrco.wpg-1B.2	QTL	Stripe rust	1B	195.7715	Xbarc119—Xbarc137	14	LOD 9.6	Case et al	seed_base.json
+V1969	Yr65	DG	Stripe rust	1B	225.2828	Xgwm18—Xgwm11			Cheng et al	seed_base.json
+V1970	QYrdr.wgp-1BL.1	QTL	Stripe rust	1B	353.5545	Xwmc611—Xwmc694	10.19	LOD 4.06	Hou et al	seed_base.json
+V1971	QYr.cim-1BL	QTL	Stripe rust	1B	412.531	wPt-1770—wPt-9028	24.4	LOD 13.7	Pretorius et al	seed_base.json
+V1972	QYr.sicau-1B.1	QTL	Stripe rust	1B	416.9181	Xwmc156—Xwmc216	39.45	LOD 28.98	Ma et al	seed_base.json
+V1973	QYrcw.nwafu-1BL (Yr29-Lr46)	QTL	Stripe rust	1B	488.48	AX-95026093—AX-94701609	17.7	LOD 10.1	Zeng et al	seed_base.json
+V1974	QYrpd.swust-1BL	QTL	Stripe rust	1B	527.3718	IWB42604—IWB10630	12.6	LOD 3.54	Zhou et al	seed_base.json
+V1975	-	QTL	Stripe rust	1B	532.624	wPT-6240—wPT-8168	5.1	LOD 6.6	Roseswarne et al	seed_base.json
+V1976	QYr.spa-1B	QTL	Stripe rust	1B	578.9731	RAC875_c9082_267—Tdurum_contig61914_169	15.2	LOD 3.4	Bokore et al	seed_base.json
+V1977	QYrsv.swust-1BL.1	QTL	Stripe rust	1B	646.9455	IWB11625—IWA3497	3.25	LOD 19.6	Zhou et al	seed_base.json
+V1978	Lr46-Yr29-Sr58	DG	Multiple rusts	1B	661.855	csLV46G22—AX-95152083	46.8	LOD 18	Li et al	seed_base.json
+V1979	QYr.rcrrc.1B	QTL	Stripe rust	1B	667.1	3953714—1001398	3.4	LOD 2.5	Tehseen et al	seed_base.json
+V1980	QYr.spa-1B	QTL	Stripe rust	1B	667.2804	BobWhite_c40868_120—wsnp_Ra_c53181_56932563	7.6	LOD 4.8	Bokore et al	seed_base.json
+V1981	QYr.sdau-1B	QTL	Stripe rust	1B	667.55	KASP_63005—KASP_19405			Pang et al	seed_base.json
+V1982	QYr.ucw-1BL	QTL	Stripe rust	1B	669.1367	IWA3998—IWA7892	54.6	LOD 10	Cobo et al	seed_base.json
+V1983	QYr.cim-1BL	QTL	Stripe rust	1B	670.05	cslv46G22—4005225|F|0_9:T>G	30.1	LOD 10.6	Liu et al	seed_base.json
+V1984	QYr.hbau-1BL	QTL	Stripe rust	1B	671.2314	AX-110946149—Lr46/Yr29	20.6	LOD 20.6	Gebrewahid et al	seed_base.json
+V1985	QYr.sicau-1B.3	QTL	Stripe rust	1B	675.4226	AX-108726041—AX-111548801	18.21	LOD 21.18	Ma et al	seed_base.json
+V1986	QYrPI181410.wgp-1BL	QTL	Stripe rust	1B	675.6444	IWB6507—IWB72918	10.5	LOD 6.4	Liu et al	seed_base.json
+V1987	Qyr.gaas.1B.1	QTL	Stripe rust	1B	675.9001	AX-108745931—AX-108726041	5.08	LOD 4.29	Cheng e al	seed_base.json
+V1988	QYr.crc-1BL	QTL	Stripe rust	1B	676.5136	Bobwhite_c8293_236—CsLV46	12.66	LOD 18.26	Rosa et al	seed_base.json
+V1989	QYr.spa-1B	QTL	Stripe rust	1B	676.645	CAP7_rep_c6352_375—wsnp_Ex_c38849_46284348	2.1	LOD 3.6	Bokore et al	seed_base.json
+V1990	QYrsn.nwafu-1BL	QTL	Stripe rust	1B	676.9785	AX-108745708—AX-110483673	18.9	LOD 12.4	Huang et al	seed_base.json
+V1991	QYr.sicau-1BL	QTL	Stripe rust	1B	677.5796	AX-111056129—AX-108839316	37.6	LOD 23.4	Wang et al	seed_base.json
+V1992	QYrdr.wgp-1BL.2	QTL	Stripe rust	1B	678.9687	IWA3893—Xgwm259	31.04	LOD 11.29	Hou et al	seed_base.json
+V1993	QYrsk.wgp-1BL	QTL	Stripe rust	1B	679.017	IWB14436—IWB34471	14.54	LOD 10.96	Liu et al	seed_base.json
+V1994	QYrsv.swust-1BL.2	QTL	Stripe rust	1B	679.752	IWB5732—IWB9706	21.17	LOD 61.7	Zhou et al	seed_base.json
+V1995	QYr.cim-1BL	QTL	Stripe rust	1B	680.2951	wPt-1770—csLV46G22	35	LOD 17	Calvo-Salazar et al	seed_base.json
+V1996	QYr.hebau-1BL	QTL	Stripe rust	1B	680.7035	AX-109898596—AX-109273019	21.6	LOD 6.6	Gebrewahid et al	seed_base.json
+V1997	QYrCW357-1BL	QTL	Stripe rust	1B	682.1613	AX-110020417	29.1	LOD 12.4	Huang et al	seed_base.json
+V1998	QPst.jic-1B	QTL	Stripe rust	1B	682.6141	Xgwm259—Xgwm818	45	LOD 12.6	Melichar et al	seed_base.json
+V1999	QYr.hebau-1BL	QTL	Stripe rust	1B	683.202	AX-109299717—AX-109892648	17.5	LOD 7.2	Zhang et al	seed_base.json
+V2000	-	QTL	Stripe rust	1B	683.9946	Xgwm818—XcsLV46	15.1	LOD 23	Roseswarne et al	seed_base.json
+V2001	QYr.nwafu-1BL.3 (Yr29)	QTL	Stripe rust	1B	684.3064	AX-94871279—AX-109346236	18.5	LOD 17.9	Liu et al	seed_base.json
+V2002	-	QTL	Stripe rust	1B	687.6536	Xgwm140—Xgwm259	36.5	LOD 17.1	William et al	seed_base.json
+V2003	QYr.caas-1DS	QTL	Stripe rust	1D	1.7262	XUgwm353—Xgdm33b	5.8	LOD 3.9	Ren et al	seed_base.json
+V2004	QYrdr.wgp-1DS	QTL	Stripe rust	1D	4.4387	Xwmc432—IWA2268	19.07	LOD 9.88	Hou et al	seed_base.json
+V2005	QYryz.caas-1DS	QTL	Stripe rust	1D	8.0964	AX-108987790—AX-111722085	9.3	LOD 5.2	Zhu et al	seed_base.json
+V2006	QYrst.orr-1DS	QTL	Stripe rust	1D	10.1883	wPt-9181—wPt-7946	11	LOD 3.3	Vazquez et al	seed_base.json
+V2007	QYrsn.nwafu-1DS	QTL	Stripe rust	1D	10.2271	AX-110480216—AX-111475929	6.5	LOD 4	Huang et al	seed_base.json
+V2008	Qyr.gaas.1D.1	QTL	Stripe rust	1D	10.2301	AX-94444445—AX-95126907	9.49	LOD 8.55	Cheng e al	seed_base.json
+V2009	Qyr.gaas.1D	QTL	Stripe rust	1D	11.7948	AX-110147378—AX-109183884	1.69	LOD 2.94	Cheng e al	seed_base.json
+V2010	Qyr.nwafu-1DS	QTL	Stripe rust	1D	16.9795	AX-111540850—AX-111853381	15.9	LOD 8.1	Liu et al	seed_base.json
+V2011	QYrpd.swust-1DL	QTL	Stripe rust	1D	381.2054	IWB59384—IWB27489	13.05	LOD 3.6	Zhou et al	seed_base.json
+V2012	QYr.hbau-1DL	QTL	Stripe rust	1D	464.89	AX-111135128—AX-111085909	12.7	LOD 10	Gebrewahid et al	seed_base.json
+V2013	QYr.sun-2A	QTL	Stripe rust	2A	0.0065	wPt-7285—wPt-1722	12	LOD 3.4	Bansal et al	seed_base.json
+V2014	Yr17	DG	Stripe rust	2A	1.6398	barc212—SC-Y15	25.95	LOD 18.39	Paillard et al	seed_base.json
+V2015	QYr.sicau-2AS	QTL	Stripe rust	2A	7.8923	AX-111557864—AX-111015252	16.7	LOD 12.4	Wang et al	seed_base.json
+V2016	QYr.hebau-2AS	QTL	Stripe rust	2A	8.5522	Xbarc1138—Xcfd36	16.8	LOD 8.7	Zhang et al	seed_base.json
+V2017	QYrtb.orz-2AS	QTL	Stripe rust	2A	14.5701	408426—cfd36	25.6	LOD 27.5	Vazquez et al	seed_base.json
+V2018	QYr.lrdc-2A.1	QTL	Stripe rust	2A	20.45	VPM	20.6	LOD 9.5	Farzand et al	seed_base.json
+V2019	Qyr.gaas.2A	QTL	Stripe rust	2A	25.4602	cfd36—AX-110576889	45.52	LOD 44.61	Cheng e al	seed_base.json
+V2020	QYrva.vt-2AS	QTL	Stripe rust	2A	26.2642	wpt7721—Xgwm296b	81.8	LOD 28.6	Christopher et al	seed_base.json
+V2021	QYrsv.swust-2AS	QTL	Stripe rust	2A	28.3071	IWB7877—IWB72720	3.86	LOD 11.9	Zhou et al	seed_base.json
+V2022	QYr.ucw-2AS	QTL	Stripe rust	2A	30.7578	wPt-3896—cfa2201	2.3	LOD 3.1	Lowe et al	seed_base.json
+V2023	QYr.cim-2AS	QTL	Stripe rust	2A	32.35	1208841—978751	26.2	LOD 30.4	Liu et al	seed_base.json
+V2024	QYr.ufs-2A	QTL	Stripe rust	2A	34.4576	wPt-733314—wPt-0003	47.8	LOD 18.8	Agenbag et al	seed_base.json
+V2025	QYr.GX-2AS	QTL	Stripe rust	2A	39.4786	AX-109957471—AX-110026721	27	LOD 8.1	Wang et al	seed_base.json
+V2026	QYr.hebau-2AS	QTL	Stripe rust	2A	41.4505	AX-111018125—AX-110099691	9.3	LOD 8.4	Gebrewahid et al	seed_base.json
+V2027	-	QTL	Stripe rust	2A	141.3077	wmc382—gwm071d	27	LOD 6.2	Christiansen et al	seed_base.json
+V2028	QYr.cim-2AS	QTL	Stripe rust	2A	238.5008	Xbarc124—wPt-1722	6	LOD 3	Calvo-Salazar et al	seed_base.json
+V2029	QYrpd.swust-2AS	QTL	Stripe rust	2A	247.6238	IWB62645—IWB52560	12.67	LOD 3.58	Zhou et al	seed_base.json
+V2030	QYr.uga-2AS	QTL	Stripe rust	2A	251.3828	Xbarc124—Xgwm359	56	LOD 25.6	Hao et al	seed_base.json
+V2031	QYrsn.nwafu-2AS.2	QTL	Stripe rust	2A	328.252	AX-108857922—AX-111730999	36.1	LOD 21.2	Huang et al	seed_base.json
+V2032	QYr.inra-2AL	QTL	Stripe rust	2A	338.1803	Xgwm382a—Xgwm359	24	LOD 6.08	Mallard et al	seed_base.json
+V2033	QYrns.orz-2AL	QTL	Stripe rust	2A	468.1362	wPt-7011—wPt-7024	33.6	LOD 25.8	Vazquez et al	seed_base.json
+V2034	QYr.nwafu-2AL	QTL	Stripe rust	2A	496.8278	AX-94417710—AX-111141805	9.1	LOD 6.4	Liu et al	seed_base.json
+V2035	QYrCW357-2AL	QTL	Stripe rust	2A	532.2969	AX-110974948	6.3	LOD 5.4	Huang et al	seed_base.json
+V2036	QYr.sicau-2AL	QTL	Stripe rust	2A	533.7478	AX-110943358—AX-109879152	10.5	LOD 7.5	Wang et al	seed_base.json
+V2037	Yr32	DG	Stripe rust	2A	535.0268	Xwmc198			Eriksen et al	seed_base.json
+V2038	QYr.spa-2A	QTL	Stripe rust	2A	594.9362	BobWhite_c2002_100—BobWhite_c6356_87	37	LOD 9.4	Bokore et al	seed_base.json
+V2039	QYr.lrdc-2A.2	QTL	Stripe rust	2A	601.227	BS00022301_51	5.5	LOD 3.6	Farzand et al	seed_base.json
+V2040	QYr.spa-2A	QTL	Stripe rust	2A	641.0273	BS00041816_51—BS00022241_51	26	LOD 15.2	Bokore et al	seed_base.json
+V2041	Qyr.gaas.2A.1	QTL	Stripe rust	2A	653.104	AX-110538140—AX-110155009	4.35	LOD 4.3	Cheng e al	seed_base.json
+V2042	-	QTL	Stripe rust	2A	654.09	wmc198a—wmc181	41	LOD 10.17	Christiansen et al	seed_base.json
+V2043	QYr.inra-2AL	QTL	Stripe rust	2A	689.6714	gpw4496—gwm294	3.87	LOD 4.27	Paillard et al	seed_base.json
+V2044	QYr.ifa-2AL	QTL	Stripe rust	2A	712.796	wPt-8596—Xgwm312	16.3	LOD 11.9	Buerstmayr et al	seed_base.json
+V2045	QYrqn.nwafu-2AL	QTL	Stripe rust	2A	715.3052	Xwmc170—AX-94895021	11.4	LOD 9.8	Zeng et al	seed_base.json
+V2046	QYryz.caas-2AL (Yr86)	QTL	Stripe rust	2A	715.4735	AX-110122753—AX-110429464	54.1	LOD 28.5	Zhu et al	seed_base.json
+V2047	QYr.rcrrc.2A	QTL	Stripe rust	2A	756.35	1091012—4991129	20.6	LOD 11.6	Tehseen et al	seed_base.json
+V2048	QYr.cim-2AL	QTL	Stripe rust	2A	763.65	5370736|F|0–13:C>T—1269847|F|0–7:T>A	7.4	LOD 9.1	Zhang et al	seed_base.json
+V2049	QYr.niab-2B	QTL	Stripe rust	2B	0.0173	wPt-7200—wPt-4002	21.7	LOD 2.9	Powell et al	seed_base.json
+V2050	QYr.inra-2BS	QTL	Stripe rust	2B	6.8427	Xgwm210a—Xfbb67c	16.48	LOD 12.94	Dedryver et al	seed_base.json
+V2051	QYrsv.swust-2BS	QTL	Stripe rust	2B	7.4211	IWB32200—IWB22938	3.46	LOD 20.7	Zhou et al	seed_base.json
+V2052	QYr.spa-2B.1	QTL	Stripe rust	2B	32.0054	wPt-1964—Xwmc154	4.5	LOD 3.1	Singh et al	seed_base.json
+V2053	QYr.cim-2BS	QTL	Stripe rust	2B	37.9977	wPt-3949—wPt-8072	12	LOD 5	Calvo-Salazar et al	seed_base.json
+V2054	Qyr.gaas.2B	QTL	Stripe rust	2B	41.9733	AX-109528193—AX-110426897	1.99	LOD 2.7	Cheng e al	seed_base.json
+V2055	QYr.spa-2B	QTL	Stripe rust	2B	51.3704	Tdurum_contig29563_183—BS00003613_51	14.5	LOD 6	Bokore et al	seed_base.json
+V2056	QYr.pa-2B	QTL	Stripe rust	2B	52.0616	wsnp_Ex_c19260_28187434—BobWhite_c41535_52	11.1	LOD 6.7	Bokore et al	seed_base.json
+V2057	QYr.sgi-2B.1	QTL	Stripe rust	2B	54.6497	barc200—wPt6278	45.7	LOD 29.4	Prins et al	seed_base.json
+V2058	QYr.lrdc-2B	QTL	Stripe rust	2B	57.8	Tdurum_contig54704_176	14	LOD 8	Farzand et al	seed_base.json
+V2059	QYrlu.cau-2BS1	QTL	Stripe rust	2B	74.8449	Xwmc154—Xgwm148	36.6	LOD 7.7	Guo et al	seed_base.json
+V2060	QYr.ucw-2BS	QTL	Stripe rust	2B	76.3346	IWA8420—wmc477	46.4	LOD 8.5	Cobo et al	seed_base.json
+V2061	QYrid.ui-2B.1	QTL	Stripe rust	2B	81.1656	wPt-9668—Xgwm429	25	LOD 12.3	Chen et al	seed_base.json
+V2062	QYrid.ui-2B.2	QTL	Stripe rust	2B	81.1656	Xgwm429—Xbarc91	31	LOD 16.5	Chen et al	seed_base.json
+V2063	QYr.sgi-2B.1	QTL	Stripe rust	2B	108.4588	Xgwm148—s12m60A	46	LOD 20.5	Ramburan et al	seed_base.json
+V2064	QYrlo.wpg-2BS	QTL	Stripe rust	2B	115.3863	Xwmc474—Xgwm148	68	LOD 62.3	Carter et al	seed_base.json
+V2065	QYr.cim-2BS	QTL	Stripe rust	2B	122.3137	YrF—wmc474	24.8	LOD 12.3	Pretorius et al	seed_base.json
+V2066	QYr.hebau-2BS	QTL	Stripe rust	2B	134.2499	AX-110578293—AX-111507209	12.6	LOD 7.09	Gebrewahid et al	seed_base.json
+V2067	QYrhm.nwafu-2BC	QTL	Stripe rust	2B	139.9418	IWB26631—IWB40714	45.8	LOD 8.8	Yuan et al	seed_base.json
+V2068	Qyryac.nwafu-2BS	QTL	Stripe rust	2B	141.0869	BS00022657_51—IACX6411	51.9	LOD 27.6	Li et al	seed_base.json
+V2069	QYr.sgi-2B.1	QTL	Stripe rust	2B	157.47	Xbarc55—Xwmc344	22.5	LOD 25.7	Agenbag et al	seed_base.json
+V2070	Qyrlov.nwafu-2BS	QTL	Stripe rust	2B	160.3638	IWA5830—IWA5377	31.6	LOD 19.3	Wu et al	seed_base.json
+V2071	QYrel.wgp-2BS	QTL	Stripe rust	2B	181.6805	IWB11750—IWB27810	15.84	LOD 6.54	Liu et al	seed_base.json
+V2072	Qyr.nwafu-2BS	QTL	Stripe rust	2B	192.6033	AX-111559203—AX-112285965	7.8	LOD 5.6	Liu et al	seed_base.json
+V2073	Yr31	DG	Stripe rust	2B	195.6487	wPt-7026—wPt-0079	11.8	LOD 6.6	Yang et al	seed_base.json
+V2074	QYr.ucw-2BS	QTL	Stripe rust	2B	198.8206	gwm429—barc230	4.5	LOD 5.9	Lowe et al	seed_base.json
+V2075	QYrhm.nwafu-2BC	QTL	Stripe rust	2B	221.9299	IWA1981—IWB34732	47.2	LOD 25.2	Yuan et al	seed_base.json
+V2076	QYrAvS.wgp-2BL	QTL	Stripe rust	2B	243.1919	IWB51607—IWB47487	7.2	LOD 4	Liu et al	seed_base.json
+V2077	QYrpd.swust-2BL.1	QTL	Stripe rust	2B	247.6238	IWB62645—IWB52560	9.92	LOD 2.71	Zhou et al	seed_base.json
+V2078	QYr.sgi-2B.1	QTL	Stripe rust	2B	301.0577	TA1988_4550—wmc592	36	LOD 31.8	Pretorius et al	seed_base.json
+V2079	QYrlu.cau-2BS2	QTL	Stripe rust	2B	323.8338	Xgwm148—Xabrc167	41.5	LOD 8.8	Guo et al	seed_base.json
+V2080	QYr.crc-2BS	QTL	Stripe rust	2B	342.5976	Bobwhite_c8734_91—JD_c6368_651	17.78	LOD 11.03	Rosa et al	seed_base.json
+V2081	QYr.caas-2BS.1	QTL	Stripe rust	2B	417.6206	Xgwm148—Xwmc360	29.9	LOD 9.66	Bin et al	seed_base.json
+V2082	QYr.ifa-2BL	QTL	Stripe rust	2B	423.7512	wPt-7360—wPt-733641	16.8	LOD 12.2	Buerstmayr et al	seed_base.json
+V2083	-	QTL	Stripe rust	2B	470.7788	Xbarc160—Xbarc167	26.2	LOD 11.5	Yuan et al	seed_base.json
+V2084	QYr.inra-2BL	QTL	Stripe rust	2B	519.481	gpw3032—gpw4043	24.26	LOD 17.34	Paillard et al	seed_base.json
+V2085	QYr.nafu-2BL	QTL	Stripe rust	2B	556.6174	Xgpw5770—Xcfd73	17.7	LOD 6.9	Zhou et al	seed_base.json
+V2086	QYrqn.nwafu-2BL	QTL	Stripe rust	2B	579.3554	AX-94507002—AX-94562871	39.1	LOD 26.6	Zeng et al	seed_base.json
+V2087	QYr.inra-2BL	QTL	Stripe rust	2B	594.0331	Xgpw3032—Xcfd50a	70	LOD 17.92	Mallard et al	seed_base.json
+V2088	Yr53	DG	Stripe rust	2B	605.8444	Xwmc441			Xu et al	seed_base.json
+V2089	QYr.inra-3Bcent	QTL	Stripe rust	2B	609.6019	Xgwm131b—Xbcd131	15.26	LOD 7.86	Dedryver et al	seed_base.json
+V2090	QYr.inra-2BS	QTL	Stripe rust	2B	629.2046	Xbarc101	61	LOD 35.52	Mallard et al	seed_base.json
+V2091	QYrdr.wgp-2BL	QTL	Stripe rust	2B	636.8364	IWA839—IWA4294	13.72	LOD 6.9	Hou et al	seed_base.json
+V2092	Yr41	DG	Stripe rust	2B	660.7349	Xgwm410			Luo et al	seed_base.json
+V2093	QYrSM155.1	QTL	Stripe rust	2B	661.1075	AX-109583610—AX-110907562	47.9	LOD 32.7	Zhou et al	seed_base.json
+V2094	QYrsnb.nwafu-2BL	QTL	Stripe rust	2B	691.0834	AX-109400835—AX-95658192	17.3	LOD 20.5	Zeng et al	seed_base.json
+V2095	Yr7	DG	Stripe rust	2B	693.31	TraesCS2B03G1230600			Marchal et al	seed_base.json
+V2096	Qyr.gaas.2B.1	QTL	Stripe rust	2B	710.4207	AX-108837623—AX-110359903	1.9	LOD 3.22	Cheng e al	seed_base.json
+V2097	QYraq.cau-2BL	QTL	Stripe rust	2B	713.1555	Xwmc175—Xwmc332	61.5	LOD 13.9	Guo et al	seed_base.json
+V2098	QYrns.orz-2BL	QTL	Stripe rust	2B	714.8096	408290—wPt-0950	30	LOD 20.1	Vazquez et al	seed_base.json
+V2099	QYr.caas-2BL	QTL	Stripe rust	2B	721.8786	XwPt-8460—XwPt-3755	12.2	LOD 4.9	Ren et al	seed_base.json
+V2100	-	QTL	Stripe rust	2B	771.0485	wmc332—wmc317a	21	LOD 4.46	Christiansen et al	seed_base.json
+V2101	QYrAvS.wgp-2BS	QTL	Stripe rust	2B	774.6895	IWB13249—IWB11101	5.6	LOD 3.1	Liu et al	seed_base.json
+V2102	QYrpd.swust-2BL.2	QTL	Stripe rust	2B	785.6816	IWB44066—IWB30421	12.97	LOD 3.58	Zhou et al	seed_base.json
+V2103	QYrpd.swust-2BL.3	QTL	Stripe rust	2B	793.1031	IWB7605—IWB25791	13.15	LOD 3.48	Zhou et al	seed_base.json
+V2104	QYrpd.swust-2BL.4	QTL	Stripe rust	2B	793.5812	IWB5978—IWB62759	11.59	LOD 3.18	Zhou et al	seed_base.json
+V2105	Yrq1	QTL	Stripe rust	2D	16.9931	Xgdm5—Xgwm296	48.1	LOD 21.8	Cao et al	seed_base.json
+V2106	QYr.hbau-2DS	QTL	Stripe rust	2D	20.5669	AX-109486828—AX-109403444	9.9	LOD 7.5	Gebrewahid et al	seed_base.json
+V2107	QYr.nwafu-2DS	QTL	Stripe rust	2D	68.1063	AX-89563243—AX-111128536	10.9	LOD 7.3	Liu et al	seed_base.json
+V2108	QYr.caas-2DS	QTL	Stripe rust	2D	366.5365	Xcfd51—Xgwm261	9.9	LOD 8	Lu et al	seed_base.json
+V2109	QYr.ufs-2D	QTL	Stripe rust	2D	496.7974	Xgwm102—wPt-664520	10.3	LOD 6.6	Agenbag et al	seed_base.json
+V2110	Qyr.gaas.2D	QTL	Stripe rust	2D	511.5531	AX-109229475—AX-110833961	3.55	LOD 4.66	Cheng e al	seed_base.json
+V2111	QYr.niab-2D.1	QTL	Stripe rust	2D	515.2102	Xgwm539—EST22	25.4	LOD 3.6	Powell et al	seed_base.json
+V2112	QYr.caas-2DL	QTL	Stripe rust	2D	550.2638	XwPt-6752—Xcfd47	10.2	LOD 5.6	Ren et al	seed_base.json
+V2113	QYr.inra-2DS	QTL	Stripe rust	2D	588.9755	Xgwm102—Xgwm539	69	LOD 10.9	Mallard et al	seed_base.json
+V2114	QYr.niab-2D.2	QTL	Stripe rust	2D	648.8838	wPt-7408—Xgwm301a	28.7	LOD 5.1	Powell et al	seed_base.json
+V2115	Yr54	DG	Stripe rust	2D	654.3459	wPt-667162—wPt-667054			Basnet et al	seed_base.json
+V2116	Yr76	DG	Stripe rust	3A	0.0001	Xwmc1—Xwmc532			Xiang et al	seed_base.json
+V2117	QYr.cim-3AS	QTL	Stripe rust	3A	8.6	4536273—4009657	3.8	LOD 6.8	Liu et al	seed_base.json
+V2118	QYr.ifa-3AS	QTL	Stripe rust	3A	19.0435	wPt-0714—wPt-9634	5.6	LOD 4.5	Buerstmayr et al	seed_base.json
+V2119	Yrq2	QTL	Stripe rust	3A	21.3896	Xwmc11—Xgwm369	10.5	LOD 5.2	Cao et al	seed_base.json
+V2120	QYrsv.swust-3AS	QTL	Stripe rust	3A	26.5711	IWB7237—IWB8523	3.02	LOD 15.5	Zhou et al	seed_base.json
+V2121	QYr.dms-3A	QTL	Stripe rust	3A	47.3754	Tdurum_contig74920_757—RAC875_c45016_79	8	LOD 3.3	Zou et al	seed_base.json
+V2122	QYr.hbau-3AS	QTL	Stripe rust	3A	50.594	AX-111491666—AX-110551014	7.1	LOD 4.5	Gebrewahid et al	seed_base.json
+V2123	QYrne.vt-3A	QTL	Stripe rust	3A	54.7619	wPt7608—wPt1681	14.8	LOD 3.1	Christopher et al	seed_base.json
+V2124	-	QTL	Stripe rust	3A	301.5113	wPT-6422—wPT-7890	3.2	LOD 11	Roseswarne et al	seed_base.json
+V2125	QYrdr.wgp-3AL	QTL	Stripe rust	3A	555.9971	IWA6834—IWA602	13.85	LOD 6.23	Hou et al	seed_base.json
+V2126	QYr.rcrrc.3A	QTL	Stripe rust	3A	678.8	2253031—3022046	3.7	LOD 2.4	Tehseen et al	seed_base.json
+V2127	QYr.hebau-3AL	QTL	Stripe rust	3A	719.1267	AX-111087037—AX-110964176	8.9	LOD 3.9	Gebrewahid et al	seed_base.json
+V2128	QYrpd.swust-3AL.2	QTL	Stripe rust	3A	725.7365	IWA95—IWB13994	16.1	LOD 4.37	Zhou et al	seed_base.json
+V2129	QYrpd.swust-3AL.1	QTL	Stripe rust	3A	733.3349	IWB34554—IWB3508	12.96	LOD 3.57	Zhou et al	seed_base.json
+V2130	QYr.inra-3BS	QTL	Stripe rust	3B	0.0195	Xgwm533	10.93	LOD 7.7	Dedryver et al	seed_base.json
+V2131	QYr.cim-3BS	QTL	Stripe rust	3B	0.0195	Pbc—Xgwm533	18	LOD 19.2	Yang et al	seed_base.json
+V2132	Qyrlov.nwafu-3BS	QTL	Stripe rust	3B	0.4322	IWB57990—IWB6491	43.2	LOD 27.3	Wu et al	seed_base.json
+V2133	-	QTL	Stripe rust	3B	0.5947	Xgwm389—Xgwm533.2	24.5	LOD 5.7	Suenaga et al	seed_base.json
+V2134	QYr.spa-3B.2	QTL	Stripe rust	3B	0.9206	wPt-740957—wPt-742222	5.6	LOD 4.9	Singh et al	seed_base.json
+V2135	QYr.spa-3B.1	QTL	Stripe rust	3B	1.1555	wPt-8855—wPt-7984	9.4	LOD 6.8	Singh et al	seed_base.json
+V2136	QYr.ifa-3BS	QTL	Stripe rust	3B	1.17	Xbarc133—Xgwm389	12.1	LOD 9.2	Buerstmayr et al	seed_base.json
+V2137	Sr2-Lr27-Yr30	DG	Multiple rusts	3B	1.17	gwm389			Kaur et al	seed_base.json
+V2138	Yr57	DG	Stripe rust	3B	2.5065	BS00062676—Xgwm389			Randhawa et al	seed_base.json
+V2139	QYrhm.nwafu-3BS	QTL	Stripe rust	3B	5.8015	IWB66970—IWB23457	8.9	LOD 5.6	Yuan et al	seed_base.json
+V2140	QYr.rcrrc.3B.1	QTL	Stripe rust	3B	8.0	5971264—1685999	12.8	LOD 8.3	Tehseen et al	seed_base.json
+V2141	QYrsk.wgp-3BS	QTL	Stripe rust	3B	9.0404	IWB67768—IWA7230	28.22	LOD 18.78	Liu et al	seed_base.json
+V2142	QYr.nafu-3BS	QTL	Stripe rust	3B	9.6385	Xgwm533.2—Xgwm493	38.1	LOD 17.3	Zhou et al	seed_base.json
+V2143	QYr.lrdc-3B	QTL	Stripe rust	3B	10.05	RFL_Contig4531_1195	6	LOD 4	Farzand et al	seed_base.json
+V2144	QYr.cim-3BS	QTL	Stripe rust	3B	10.75	1315407|F|0_8:G>A—1318182	10.7	LOD 8.5	Liu et al	seed_base.json
+V2145	QYrblu.nwafu-3BS	QTL	Stripe rust	3B	12.5751	AX-111487728—AX-109919508	23	LOD 16.8	Huang et al	seed_base.json
+V2146	QYrto.swust-3BS	QTL	Stripe rust	3B	13.9355	AX-94509749—AX-94998050	55	LOD 29.3	Zhou et al	seed_base.json
+V2147	QYr.spa-3B	QTL	Stripe rust	3B	16.0649	UMN10—Tdurum_contig79629_538	3.6	LOD 6.2	Bokore et al	seed_base.json
+V2148	QYr.sun-3B	QTL	Stripe rust	3B	19.1267	wPt-8238—wPt-6973	5	LOD 2.6	Bariana et al	seed_base.json
+V2149	QYrr-3B	QTL	Stripe rust	3B	19.2575	Xfba190—Xgwm493	13.83	LOD 4.12	Chuneja et al	seed_base.json
+V2150	QYrpi.vt-3BL	QTL	Stripe rust	3B	19.2575	gwm493—wpt11278	6.6	LOD 2.7	Christopher et al	seed_base.json
+V2151	QYrhm.nwafu-3BS	QTL	Stripe rust	3B	26.031	Xbarc87—IWB39254	10.8	LOD 4.4	Yuan et al	seed_base.json
+V2152	QYr.cim-3BS	QTL	Stripe rust	3B	27.6376	wPt-741331—wPt-741750	7.4	LOD 3.5	Pretorius et al	seed_base.json
+V2153	QYr.uga-3BS.3	QTL	Stripe rust	3B	66.3494	wPt-1612—wPt-7486	5	LOD 3.1	Hao et al	seed_base.json
+V2154	QYr.nafu-3BS	QTL	Stripe rust	3B	129.5522	Xbarc133—Xwmc533.2	30.5	LOD 14.2	Zhou et al	seed_base.json
+V2155	QYr.uga-3BS.2	QTL	Stripe rust	3B	134.0	wPt-730063—wPt-9579	7	LOD 3.6	Hao et al	seed_base.json
+V2156	-	QTL	Stripe rust	3B	174.5041	wPT-2458—wPT-0036	4.6	LOD 16.2	Roseswarne et al	seed_base.json
+V2157	QYrbr.wpg.3B.2	QTL	Stripe rust	3B	278.8007	wPt-9432—Xgdm8	1	LOD 31.2	Case et al	seed_base.json
+V2158	QYrcw.nwafu-3BS	QTL	Stripe rust	3B	340.2817	AX-94437233—AX-95240191	47.4	LOD 18.9	Zeng et al	seed_base.json
+V2159	QYrPI197734.wgp-3B	QTL	Stripe rust	3B	495.8597	IWB10591—IWA6297	46.8	LOD 33.34	Liu et al	seed_base.json
+V2160	QYr.rcrrc.3B.2	QTL	Stripe rust	3B	580.1	5370854—4909542	11.6	LOD 2.7	Tehseen et al	seed_base.json
+V2161	QYr.sun-3B	QTL	Stripe rust	3B	753.934	wPt-7454—wPt-2698	35	LOD 9.74	Bansal et al	seed_base.json
+V2162	Yr82	DG	Stripe rust	3B	757.2954	sunKASP_300			Pakeerathan et al	seed_base.json
+V2163	QYrex.wgp-3BL	QTL	Stripe rust	3B	823.0553	Xgwm299—Xwgp66	16.4	LOD 9.9	Lin and Chen 2009	seed_base.json
+V2164	Yr66	DG	Stripe rust	3D	0.9344	IWB47165—IWB18087			Catalogue of gene symbols for wheat	seed_base.json
+V2165	Yr49	DG	Stripe rust	3D	7.0929	Xwgp7321—Xgwm161			Catalogue of gene symbols for wheat	seed_base.json
+V2166	QYr.ucw-3D	QTL	Stripe rust	3D	42.337	gdm72—cfd62	25.4	LOD 3.5	Cobo et al	seed_base.json
+V2167	QYr.cim-3DS	QTL	Stripe rust	3D	80.2	2261207—1143346	7.7	LOD 9.6	Liu et al	seed_base.json
+V2168	QYr.cim-3DC	QTL	Stripe rust	3D	204.4545	gwm341—barc1119	8.9	LOD 4.5	Lan et al	seed_base.json
+V2169	QYrsn.nwafu-3DS	QTL	Stripe rust	3D	273.3881	AX-109446046—AX-94498685	9.4	LOD 4.1	Huang et al	seed_base.json
+V2170	QYrr-3D	QTL	Stripe rust	3D	283.9502	Xgwm456—Xbcd134	14	LOD 4.38	Chuneja et al	seed_base.json
+V2171	QYr.cim-3D	QTL	Stripe rust	3D	358.4529	Xgdm8—Xgdm128	13.5	LOD 9	Yang et al	seed_base.json
+V2172	QYr.gaas-3DL	QTL	Stripe rust	3D	358.9411	AX-111460455—AX-108798599	20.3	LOD 18.1	Bai et al	seed_base.json
+V2173	QYrsn.nwafu-3DL	QTL	Stripe rust	3D	397.2458	AX-110950126—AX-109582945	12.2	LOD 9.2	Huang et al	seed_base.json
+V2174	QYr.hbau-3DL	QTL	Stripe rust	3D	466.9377	AX-109333872—AX-108884636	4.4	LOD 3.7	Gebrewahid et al	seed_base.json
+V2175	Yr71	DG	Stripe rust	3D	606.9292	Xgwm114			Bariana et al	seed_base.json
+V2176	QYrcen.nwafu-4AL	QTL	Stripe rust	4A	5.7039	AX-94695204—AX-94996273	18.4	LOD 6.9	Mu et al	seed_base.json
+V2177	QYrel.wgp-4AL	QTL	Stripe rust	4A	9.5236	IWB56668—IWB18740	17.18	LOD 7.83	Liu et al	seed_base.json
+V2178	QYr.sgi-4A.2	QTL	Stripe rust	4A	21.9171	wPt0538—wPt1961	19.7	LOD 10.4	Prins et al	seed_base.json
+V2179	QYrst.orr-4AL	QTL	Stripe rust	4A	54.6785	wPt-9901—wPt-0032	7	LOD 3	Vazquez et al	seed_base.json
+V2180	QYrPI181410.wgp-4AS	QTL	Stripe rust	4A	233.2565	IWB57099—IWB6643	11.2	LOD 3.3	Liu et al	seed_base.json
+V2181	QYr.spa-4A	QTL	Stripe rust	4A	300.9001	wsnp_Ex_c21197_30325539—tplb0022j01_1046	13.9	LOD 7.1	Bokore et al	seed_base.json
+V2182	QYr.sicau-4A	QTL	Stripe rust	4A	370.8689	AX-109858991—AX-109982633	4.87	LOD 4.61	Ma et al	seed_base.json
+V2183	QYr.sgi-4A.1	QTL	Stripe rust	4A	382.685	wPt6404—wmc313	12.7	LOD 13.1	Pretorius et al	seed_base.json
+V2184	QYr.hebau-4AL	QTL	Stripe rust	4A	383.5496	AX-109373210—AX-109366086	3.5	LOD 3.3	Gebrewahid et al	seed_base.json
+V2185	QYrid.ui-4A	QTL	Stripe rust	4A	412.6036	Xgwm165—Xgwm495	7	LOD 3	Chen et al	seed_base.json
+V2186	QYr.spa-4A	QTL	Stripe rust	4A	465.0788	BobWhite_c20163_456—BS00022052_51	8	LOD 4.4	Bokore et al	seed_base.json
+V2187	QYr.dms-4A	QTL	Stripe rust	4A	551.2539	wsnp_RFL_Contig25_2082245—wsnp_Ra_c33762_42584098	8.5	LOD 3.4	Zou et al	seed_base.json
+V2188	QYr.sgi-4A.1	QTL	Stripe rust	4A	687.8252	Xbarc78—Xwmc219	12.9	LOD 26.4	Agenbag et al	seed_base.json
+V2189	QYrsv.swust-4AL	QTL	Stripe rust	4A	706.3613	IWB11158—IWB36731	4.6	LOD 15.2	Zhou et al	seed_base.json
+V2190	Yr60	DG	Stripe rust	4A	744.7239	Xwmc776—Xwmc313			Herrera-Foessel	seed_base.json
+V2191	QYr.hebau-4BS	QTL	Stripe rust	4B	5.04	AX-108730259—AX-110740087	16.2	LOD 3.4	Gebrewahid et al	seed_base.json
+V2192	QYr.hebau-4BS	QTL	Stripe rust	4B	15.0273	AX-109867593—AX-111641369	5.5	LOD 3.2	Zhang et al	seed_base.json
+V2193	QYrva.vt-4BL	QTL	Stripe rust	4B	101.7036	wmc48a—wmc652	27.3	LOD 12.6	Christopher et al	seed_base.json
+V2194	QYrhm.nwafu-4B-6A	QTL	Stripe rust	4B	199.5492	IWB8350—IWB46525	27.4	LOD 3.4	Yuan et al	seed_base.json
+V2195	Yr62	DG	Stripe rust	4B	253.4109	Xgwm251—Xgwm192			Lu et al	seed_base.json
+V2196	QYr.spa-4B	QTL	Stripe rust	4B	275.2085	BS00056495_51—Tdurum_contig27799_114	5.9	LOD 3.1	Bokore et al	seed_base.json
+V2197	QYr.spa-4B	QTL	Stripe rust	4B	276.6625	Tdurum_contig27799_114—RAC875_c22142_333	5.6	LOD 9.8	Bokore et al	seed_base.json
+V2198	Yr50	DG	Stripe rust	4B	296.6046	Xbarc1096—Xwmc47			Liu et al	seed_base.json
+V2199	QYrPI181410.wgp-4BL	QTL	Stripe rust	4B	319.1932	IWB80—IWB51659	50	LOD 15.1	Liu et al	seed_base.json
+V2200	QYr.ufs-4B	QTL	Stripe rust	4B	447.3132	Xgwm165—Xgwm495	11.7	LOD 7.6	Agenbag et al	seed_base.json
+V2201	QYr.caas-4BL	QTL	Stripe rust	4B	478.1924	Xgwm165—Xgwm149	5.1	LOD 3.57	Lu et al	seed_base.json
+V2202	QYrus.vt-4BL	QTL	Stripe rust	4B	478.1924	gwm165—gwm149	82.5	LOD 31.5	Christopher et al	seed_base.json
+V2203	-	QTL	Stripe rust	4B	482.0228	XpAGGmCTG10—Xgwm495	13	LOD 4.5	William et al	seed_base.json
+V2204	QYrhm.nwafu-4B	QTL	Stripe rust	4B	493.0888	IWB61846—Xgwm251	8	LOD 3.2	Yuan et al	seed_base.json
+V2205	QYr.crc-4BL	QTL	Stripe rust	4B	542.8316	RAC875_rep_c72961_977—BS00048794_51	19.97	LOD 7.44	Rosa et al	seed_base.json
+V2206	QYrsk.wgp-4BL	QTL	Stripe rust	4B	549.5745	IWB433—IWB13720	41.83	LOD 23.76	Liu et al	seed_base.json
+V2207	QYr.inra-4B	QTL	Stripe rust	4B	563.009	gwm495—wmc47	14.54	LOD 9.17	Paillard et al	seed_base.json
+V2208	Yr68	DG	Stripe rust	4B	599.6128	IWB74301—IWB28394			Catalogue of gene symbols for wheat	seed_base.json
+V2209	QYr.caas-4BS	QTL	Stripe rust	4B	607.1348	Xwmc652—Xgpw4388	43.38	LOD 13.93	Wang et al	seed_base.json
+V2210	QYr.nwafu-4BL.2	QTL	Stripe rust	4B	627.0292	AX-111121224—AX-89518393	17.5	LOD 6.9	Liu et al	seed_base.json
+V2211	QYr.spa-4B	QTL	Stripe rust	4B	640.8939	tplb0061a20_153—RAC875_rep_c119568_203	12.4	LOD 6.3	Bokore et al	seed_base.json
+V2212	Qyr.gaas.4B	QTL	Stripe rust	4B	659.2846	AX-111556599—AX-110016820	2.79	LOD 4.12	Cheng e al	seed_base.json
+V2213	QYr.spa-4B	QTL	Stripe rust	4B	661.1026	BobWhite_rep_c63332_67—Ex_c45493_761	12.6	LOD 5.2	Bokore et al	seed_base.json
+V2214	QYrst.orr-4BS	QTL	Stripe rust	4B	664.6789	wPt5265—312980	12	LOD 5.2	Vazquez et al	seed_base.json
+V2215	Qyr.gaas.4B.1	QTL	Stripe rust	4B	666.8859	AX-109410422—AX-110036160	2.57	LOD 4.45	Cheng e al	seed_base.json
+V2216	-	QTL	Stripe rust	4B	680.0779	Xgwm6—Xgwm538	12.3	LOD 5.3	Suenaga et al	seed_base.json
+V2217	Yr28	DG	Stripe rust	4D	1.69	TraesCS4D03G0006500			Zhang et al	seed_base.json
+V2218	Qyr.gaas.4D	QTL	Stripe rust	4D	3.7547	AX-111688098—AX-110768844	4.49	LOD 4.64	Cheng e al	seed_base.json
+V2219	Yr46	DG	Stripe rust	4D	231.8674	Xgwm165—Xgwm192			Herrera-Foessel	seed_base.json
+V2220	Lr67-Yr46-Sr55	DG	Multiple rusts	4D	405.67	TraesCS4D03G0585200			Moore et al	seed_base.json
+V2221	QYr.caas-4DL	QTL	Stripe rust	4D	433.072	Xwmc331—Xgwm165	8	LOD 3.3	Ren et al	seed_base.json
+V2222	-	QTL	Stripe rust	4D	469.1591	Xwmc331—Xwmc399	8	LOD 7	Suenaga et al	seed_base.json
+V2223	-	QTL	Stripe rust	4D	476.1347	wPT-4572—wPT-6880	4.9	LOD 11.8	Roseswarne et al	seed_base.json
+V2224	Qyr.gaas.5A.1	QTL	Stripe rust	5A	6.7629	AX-109019768—AX-108808620	3.13	LOD 2.68	Cheng e al	seed_base.json
+V2225	QYr.gaas-5AL	QTL	Stripe rust	5A	62.5824	AX-111523523—AX-110028503	17.3	LOD 16.4	Bai et al	seed_base.json
+V2226	QYr.ifa-5A	QTL	Stripe rust	5A	87.0257	barc117—wPt-2426	7.4	LOD 10.3	Buerstmayr et al	seed_base.json
+V2227	Qyr.gaas.5A	QTL	Stripe rust	5A	452.2683	AX-109471543—AX-110616505	1.88	LOD 3.29	Cheng e al	seed_base.json
+V2228	QYr.hebau-5AL	QTL	Stripe rust	5A	464.3175	AX-109446853—AX-111495975	5.1	LOD 3	Gebrewahid et al	seed_base.json
+V2229	QYrsv.swust-5AL.1	QTL	Stripe rust	5A	512.8082	IWA5118—IWB60872	2.1	LOD 13.8	Zhou et al	seed_base.json
+V2230	QYr.crc-5AL	QTL	Stripe rust	5A	515.8771	tp1b0036c11_641—BS00067816_51	56.05	LOD 42.84	Rosa et al	seed_base.json
+V2231	QYrPI181410.wgp-5AS	QTL	Stripe rust	5A	535.0218	IWB10594—IWB7246	4.2	LOD 3.4	Liu et al	seed_base.json
+V2232	YrU1	QTL	Stripe rust	5A	549.28	TraesCS5A03G0826500			Wang et al	seed_base.json
+V2233	Qyr.gaas.5A.2	QTL	Stripe rust	5A	576.1681	AX-110169414—AX-111590180	4.25	LOD 3.58	Cheng e al	seed_base.json
+V2234	QYr.hebau-5AL	QTL	Stripe rust	5A	580.1257	AX-110909761—AX-110957925	9.1	LOD 4.9	Zhang et al	seed_base.json
+V2235	QYrsk.wgp-5AL	QTL	Stripe rust	5A	583.6437	IWB53812—IWB1737	12.52	LOD 7.79	Liu et al	seed_base.json
+V2236	QYr.lrdc-5A	QTL	Stripe rust	5A	602.45	RFL_Contig316_572	8.4	LOD 5.7	Farzand et al	seed_base.json
+V2237	QYr.rcrrc.5A	QTL	Stripe rust	5A	639.8	1141822—1087201	3.8	LOD 2.5	Tehseen et al	seed_base.json
+V2238	Yr34	DG	Stripe rust	5A	660.7349	Xgwm410			Bariana et al	seed_base.json
+V2239	QYr.caas-5AL.2	QTL	Stripe rust	5A	668.2612	XwPt-1903—Xwmc727	3.2	LOD 2.4	Ren et al	seed_base.json
+V2240	QYrsv.swust-5AL.2	QTL	Stripe rust	5A	672.6945	IWB71794—IWB71147	3.81	LOD 16.7	Zhou et al	seed_base.json
+V2241	QYr.spa-5A	QTL	Stripe rust	5A	679.4999	CAP11_c2623_196—BS00022838_51	6.4	LOD 4	Bokore et al	seed_base.json
+V2242	QYrdr.wgp-5AL	QTL	Stripe rust	5A	695.1031	IWA2947—IWA6988	17.22	LOD 5.24	Hou et al	seed_base.json
+V2243	QYrns.orz-5AL	QTL	Stripe rust	5A	700.4865	Awn-gwm291	7.4	LOD 8	Vazquez et al	seed_base.json
+V2244	Yr48	DG	Stripe rust	5A	700.4865	Xwmc727—Xgwm291			Lowe et al	seed_base.json
+V2245	-	QTL	Stripe rust	5A	714.0742	wPT-0837—wPT-5231	3.9	LOD 13.2	Roseswarne et al	seed_base.json
+V2246	QYr.uga-5B	QTL	Stripe rust	5B	3.6697	wPt-665267—Xgdm152	5	LOD 3.3	Hao et al	seed_base.json
+V2247	QYr.inra-5BL.2	QTL	Stripe rust	5B	8.2493	Xgwm234—XDuPw115a	32	LOD 11.17	Mallard et al	seed_base.json
+V2248	Yr47	DG	Stripe rust	5B	8.2493	Xsun180—Xgwm234			Bansal et al	seed_base.json
+V2249	QYrel.wgp-5BS	QTL	Stripe rust	5B	18.2622	IWB15048—IWA420	14.75	LOD 6.51	Liu et al	seed_base.json
+V2250	QYrPI181410.wgp-5BL.1	QTL	Stripe rust	5B	23.2125	IWB34702—IWB5907	15.1	LOD 4.7	Liu et al	seed_base.json
+V2251	QYr.ufs-5B	QTL	Stripe rust	5B	26.6294	wPt-7114—Xbarc74	5.7	LOD 3.8	Agenbag et al	seed_base.json
+V2252	QYrPI181410.wgp-5BL.2	QTL	Stripe rust	5B	178.1625	IWB59968—IWB20628	17.3	LOD 4.8	Liu et al	seed_base.json
+V2253	QYr.cim-5BL	QTL	Stripe rust	5B	234.4557	Xbarc109—Xbarc74	6.9	LOD 11.1	Yang et al	seed_base.json
+V2254	Yr-tem-5B.2	QTL	Stripe rust	5B	317.2175	Wmc235—wms604	33.12	LOD 4.99	Feng et al	seed_base.json
+V2255	Yr-tem-5B.1	QTL	Stripe rust	5B	401.8843	barc89—wms67	37.33	LOD 4.44	Feng et al	seed_base.json
+V2256	QYr.inra-5BL.1	QTL	Stripe rust	5B	419.8629	Xgwm639a—Xgwm639c	26	LOD 9.7	Mallard et al	seed_base.json
+V2257	QYrco.wpg-5B	QTL	Stripe rust	5B	419.8629	Xiwa5488—Xgwm639	1	LOD 34.1	Case et al	seed_base.json
+V2258	QYrns.orz-5BL	QTL	Stripe rust	5B	437.6193	wPt4628—wPt-8285	23.6	LOD 18.8	Vazquez et al	seed_base.json
+V2259	-	QTL	Stripe rust	5B	480.5077	Xgwm499—Xbcd9	16.1	LOD 10.4	Suenaga et al	seed_base.json
+V2260	QYr.caas-5BL.3	QTL	Stripe rust	5B	480.7927	XwPt-2707—Xbarc275	7.8	LOD 5.2	Ren et al	seed_base.json
+V2261	QYr.spa-5B	QTL	Stripe rust	5B	490.6942	Tdurum_contig12551_233—GENE-3619_1219	10.9	LOD 3.3	Bokore et al	seed_base.json
+V2262	QYr.caas-5BL.1	QTL	Stripe rust	5B	510.9842	Xwmc415—Xwmc537	7.2	LOD 8.19	Lu et al	seed_base.json
+V2263	QYr.YBZR-5BL	QTL	Stripe rust	5B	529.1604	AX-111002705—AX-109337325	10.9	LOD 2.9	Deng et al	seed_base.json
+V2264	QYr.AYH-5BL	QTL	Stripe rust	5B	539.1529	AX-109337325—AX-110400764	21.4	LOD 5.1	Long et al	seed_base.json
+V2265	QYrdr.wgp-5BL.2	QTL	Stripe rust	5B	545.5361	IWA8391—IWA3025	13.29	LOD 5.41	Hou et al	seed_base.json
+V2266	QYr.dms-5B	QTL	Stripe rust	5B	549.9173	BobWhite_c48435_288—RAC875_c28794_361	6.7	LOD 2.8	Zou et al	seed_base.json
+V2267	QYr.nwafu-5BL.1	QTL	Stripe rust	5B	594.2962	AX-111152749—AX-110508006	6.3	LOD 7.1	Liu et al	seed_base.json
+V2268	QYr.caas-5BL.2	QTL	Stripe rust	5B	603.7856	Xbarc142—Xgwm604	2.6	LOD 2.53	Lu et al	seed_base.json
+V2269	QYrdr.wgp-5BL.1	QTL	Stripe rust	5B	622.6144	IWA2093—IWA2365	36.04	LOD 12.89	Hou et al	seed_base.json
+V2270	QYr.sdau-5B	QTL	Stripe rust	5B	637.55	/			Pang et al	seed_base.json
+V2271	QYr.usw-5B	QTL	Stripe rust	5B	637.8454	RAC875_c38873_1118—wsnp_Ku_c4427_8029592	25.1	LOD 9.17	Lin et al	seed_base.json
+V2272	QYr.spa-5B	QTL	Stripe rust	5B	638.9102	Xbarc-142—tPt-3144	5.2	LOD 3.1	Singh et al	seed_base.json
+V2273	QYr.sun-5B	QTL	Stripe rust	5B	661.7076	barc0142—wPt-0837	9	LOD 2.71	Bansal et al	seed_base.json
+V2274	QYr.nwafu-5BL.2	QTL	Stripe rust	5B	663.4124	AX-109827342—AX-94987192	9	LOD 5.7	Liu et al	seed_base.json
+V2275	QYr.spa-5B	QTL	Stripe rust	5B	671.1815	BS00088733_51—BS00022139_51	8.6	LOD 4.5	Bokore et al	seed_base.json
+V2276	QYr.cim-5BL	QTL	Stripe rust	5B	686.3011	barc59—wPt-3922	8	LOD 4	Calvo-Salazar et al	seed_base.json
+V2277	Qyr.gaas.5B	QTL	Stripe rust	5B	689.2545	AX-110689592—AX-109479506	6.22	LOD 4.98	Cheng e al	seed_base.json
+V2278	Yr70	DG	Stripe rust	5D	8.8648	Xgwm190			Bansal et al	seed_base.json
+V2279	QYrdr.wgp-5DL	QTL	Stripe rust	5D	554.2139	IWA701—IWA8404	11.94	LOD 5.14	Hou et al	seed_base.json
+V2280	QYrbr.wpg-5D	QTL	Stripe rust	5D	555.4058	Xwmc765—Xbarc144	12	LOD 7.9	Case et al	seed_base.json
+V2281	QYr.uga-6AS	QTL	Stripe rust	6A	2.4689	wPt-671561—wPt-7840	6	LOD 4.4	Hao et al	seed_base.json
+V2282	Yr81	DG	Stripe rust	6A	8.0896	gwm459			Gessese et al	seed_base.json
+V2283	QYrex.wgp-6AS	QTL	Stripe rust	6A	10.564	Xgwm334—Xwgp56	19.1	LOD 10.5	Lin and Chen 2009	seed_base.json
+V2284	QYrel.wgp-6AS	QTL	Stripe rust	6A	17.204	IWA705—IWB13777	20.48	LOD 8.45	Liu et al	seed_base.json
+V2285	Yrq3	QTL	Stripe rust	6A	19.0381	Xgwm334—Xbarc3	10.2	LOD 5.5	Cao et al	seed_base.json
+V2286	-	QTL	Stripe rust	6A	24.0061	wPT-2573—wPT-0959	7.1	LOD 7.4	Roseswarne et al	seed_base.json
+V2287	QYr. sicau-6AS	QTL	Stripe rust	6A	35.7966	AX-108904013—AX-89321181	3.6	LOD 2.8	Wang et al	seed_base.json
+V2288	QYr.sicau-6A	QTL	Stripe rust	6A	93.1788	AX-94548199—AX-111101235	1.98	LOD 4.54	Ma et al	seed_base.json
+V2289	QYr.cim-6AL	QTL	Stripe rust	6A	102.3834	wPt-743476—wPt-744881	9.6	LOD 4.6	Pretorius et al	seed_base.json
+V2290	-	QTL	Stripe rust	6A	142.0	XpAAGmCGA4—Xgwm427	6	LOD 3	William et al	seed_base.json
+V2291	YrP10090	QTL	Stripe rust	6A	377.0146	AX-111103596—AX-110585473	34.3	LOD 9.5	Liu et al	seed_base.json
+V2292	QYrpl.orr-6AL	QTL	Stripe rust	6A	473.1892	wPt-1642—378849	6	LOD 3	Vazquez et al	seed_base.json
+V2293	QYr.YBZR-6AL	QTL	Stripe rust	6A	514.108	AX-109842268—AX-109829293	14.7	LOD 4	Deng et al	seed_base.json
+V2294	-	QTL	Stripe rust	6A	533.0258	Xwmc201—Xgwm570	8.5	LOD 3.6	Yuan et al	seed_base.json
+V2295	QYren.orz-6AL	QTL	Stripe rust	6A	553.5547	wPt-4229—wPt-8124	31.4	LOD 33.7	Vazquez et al	seed_base.json
+V2296	QYr.ufs-6A	QTL	Stripe rust	6A	608.1114	wpt5550—psp3152	3.2	LOD 5.6	Prins et al	seed_base.json
+V2297	QYr.nwafu-6AL (YrJ44)	QTL	Stripe rust	6A	612.1976	AX-109373479—AX-109563479	25.2	LOD 18.1	Liu et al	seed_base.json
+V2298	Qyr.gaas.6A	QTL	Stripe rust	6A	612.3738	AX-109558600—AX-109542604	25.87	LOD 26.27	Cheng e al	seed_base.json
+V2299	-	QTL	Stripe rust	6B	0.0307	Xgwm58—XpAGGmCAA1	14	LOD 7.6	William et al	seed_base.json
+V2300	QYrqn.nwafu-6BS	QTL	Stripe rust	6B	18.469	AX-95235011—AX-95188301	20.1	LOD 14.2	Zeng et al	seed_base.json
+V2301	Yr35	DG	Stripe rust	6B	25.9865	Xcfd1			Marais et al	seed_base.json
+V2302	QYr.caas-6BS.3	QTL	Stripe rust	6B	39.3389	Xwmc487—Xcfd13	6.2	LOD 2.4	Ren et al	seed_base.json
+V2303	QYr. sicau-6BS	QTL	Stripe rust	6B	82.6906	AX-108936780—AX-109858727	6.5	LOD 4.1	Wang et al	seed_base.json
+V2304	QYr.caas-6BS.2	QTL	Stripe rust	6B	86.5869	Xwmc104—XwPt-0259	5.7	LOD 2.9	Ren et al	seed_base.json
+V2305	QYrsk.wgp-6B	QTL	Stripe rust	6B	102.9197	IWB41786—IWB56561	16.92	LOD 10.61	Liu et al	seed_base.json
+V2306	QYr.cim-6BS	QTL	Stripe rust	6B	116.5	1128426|F|0_22:C>T—1109468|F|0_15:G>A	10.4	LOD 10.2	Liu et al	seed_base.json
+V2307	QYrsn.nwafu-6BS	QTL	Stripe rust	6B	121.2316	AX-108908139—AX-109914013	18.5	LOD 12.4	Huang et al	seed_base.json
+V2308	Qyr.gaas.6B	QTL	Stripe rust	6B	123.7837	AX-109408478—AX-110409180	6.66	LOD 6.72	Cheng e al	seed_base.json
+V2309	QYr.spa-6B	QTL	Stripe rust	6B	139.325	wsnp_Ex_c12577_20022294—IACX11060	33	LOD 19.2	Bokore et al	seed_base.json
+V2310	QYrCW357-6BS	QTL	Stripe rust	6B	149.3892	AX-109914318	12.4	LOD 10.6	Huang et al	seed_base.json
+V2311	Yr78	DG	Stripe rust	6B	160.3757	IWA7257—Xwmc737			Dong et al	seed_base.json
+V2312	-	QTL	Stripe rust	6B	306.8655	gwm518—wmc341	25	LOD 6.26	Christiansen et al	seed_base.json
+V2313	-	QTL	Stripe rust	6B	334.4848	Xwmc333.1—Xwmc398	3.8	LOD 5	Suenaga et al	seed_base.json
+V2314	QYrdr.wgp-6BL.1	QTL	Stripe rust	6B	347.4738	IWA3298—IWA6436	20.36	LOD 7.21	Hou et al	seed_base.json
+V2315	QYrpi.vt-6BL	QTL	Stripe rust	6B	351.619	wpt7935—gwm88	13.5	LOD 5.3	Christopher et al	seed_base.json
+V2316	QYr.caas-6BS.1	QTL	Stripe rust	6B	355.0572	Xwmc487—Xgwm768	4.1	LOD 2.47	Bin et al	seed_base.json
+V2317	QYrpd.swust-6BL	QTL	Stripe rust	6B	372.595	IWB41242—IWB21972	11.14	LOD 3.07	Zhou et al	seed_base.json
+V2318	QYrst.wgp.6BS.2	QTL	Stripe rust	6B	393.3282	Xbarc101—Xbarc136	45	LOD 6.83	Santra et al	seed_base.json
+V2319	QYr.nwafu-6BL	QTL	Stripe rust	6B	463.5118	IWB71602—IWB55937	37.2	LOD 30.2	Wu et al	seed_base.json
+V2320	QYr.inra-6B	QTL	Stripe rust	6B	465.876	Xcdo270—Xgwm193	4.99	LOD 6.03	Dedryver et al	seed_base.json
+V2321	QYr.sicau-6B	QTL	Stripe rust	6B	525.015	KASP-TXK-10—KASP-TXK-6	17	LOD 4.99	Hou et al	seed_base.json
+V2322	QYr.sdau-6B	QTL	Stripe rust	6B	549.55	/			Pang et al	seed_base.json
+V2323	QYr.nwafu-6BL.2	QTL	Stripe rust	6B	608.2937	AX-110913630—AX-111486170	56.8	LOD 22.1	Zeng et al	seed_base.json
+V2324	QYr.nwafu-6BL.2	QTL	Stripe rust	6B	614.8417	AX-111486170—AX-110396162	45.3	LOD 36.8	Zeng et al	seed_base.json
+V2325	QYrdr.wgp-6BL.2	QTL	Stripe rust	6B	627.0784	IWA4773—IWA3899	21.63	LOD 5.08	Hou et al	seed_base.json
+V2326	QYrst.wgp.6BS.1	QTL	Stripe rust	6B	725.5208	Xgwm132—Xgwm705	43	LOD 8.31	Santra et al	seed_base.json
+V2327	QYr.hebau-6DS	QTL	Stripe rust	6D	6.2177	AX-109915375—AX-95175830	9.3	LOD 2.8	Zhang et al	seed_base.json
+V2328	Yr77	DG	Stripe rust	6D	154.7342	Xbarc54—Xcfd188			Catalogue of gene symbols for wheat	seed_base.json
+V2329	QYr.ufs-6D	QTL	Stripe rust	6D	267.3027	Xgwm325—Xbarc175	7.6	LOD 4.2	Agenbag et al	seed_base.json
+V2330	QYrpd.swust-6DL	QTL	Stripe rust	6D	368.6279	IWB71500—IWA5986	16.36	LOD 4.68	Zhou et al	seed_base.json
+V2331	QYr.hebau-6DL	QTL	Stripe rust	6D	489.983	AX-108848475—AX-109273869	22.6	LOD 12	Gebrewahid et al	seed_base.json
+V2332	QYrpd.swust-7AS	QTL	Stripe rust	7A	20.4765	IWB11337—IWB72402	16.16	LOD 22.41	Zhou et al	seed_base.json
+V2333	QYr.sgi-7A.2	QTL	Stripe rust	7A	25.3579	gwm332—wPt3226	10	LOD 5.2	Prins et al	seed_base.json
+V2334	QYrSM155.2	QTL	Stripe rust	7A	86.9646	AX-89768766—AX-86173526	31.1	LOD 25.1	Zhou et al	seed_base.json
+V2335	QYr.caas-7AS	QTL	Stripe rust	7A	89.5884	Xbarc127—Xbarc174	6	LOD 2.3	Ren et al	seed_base.json
+V2336	QYr.sgi-7A.1	QTL	Stripe rust	7A	355.6874	wPt3226—wPt8302	3.3	LOD 3.1	Prins et al	seed_base.json
+V2337	-	QTL	Stripe rust	7A	383.3279	wPT-2260—wPT-2501	6.3	LOD 9.1	Roseswarne et al	seed_base.json
+V2338	Yr75	DG	Stripe rust	7A	445.7806	Xcfa2016—IWB36240			Catalogue of gene symbols for wheat	seed_base.json
+V2339	-	QTL	Stripe rust	7A	452.4289	wPT-4172—wPT-8149	3.3	LOD 5.9	Roseswarne et al	seed_base.json
+V2340	QYrpd.swust-7AL	QTL	Stripe rust	7A	658.4473	IWB796—IWB14178	17	LOD 5.3	Zhou et al	seed_base.json
+V2341	Yr52	DG	Stripe rust	7B	0.0006	Xwgp5258—Xbarc182			Ren et al	seed_base.json
+V2342	Yr63	DG	Stripe rust	7B	1.065	IWB33120—IWB52844			Catalogue of gene symbols for wheat	seed_base.json
+V2343	QYr.nwafu-7BL.2	QTL	Stripe rust	7B	88.2822	AX-111551132—AX-109421983	8.9	LOD 4.5	Liu et al	seed_base.json
+V2344	Yr79	DG	Stripe rust	7B	237.4705	Xbarc72—Xwmc335			Feng et al	seed_base.json
+V2345	-	QTL	Stripe rust	7B	296.2886	Xgwm573—Xgwm333	5.2	LOD 6.58	Suenaga et al	seed_base.json
+V2346	QYr.spa-7B.1	QTL	Stripe rust	7B	298.3521	wPt-3723—wPt-1826	2.9	LOD 3	Singh et al	seed_base.json
+V2347	QYrst.orr-7BS	QTL	Stripe rust	7B	342.0957	wPt-7653—wPt-4025	6	LOD 3.1	Vazquez et al	seed_base.json
+V2348	QYrel.wgp-7BL	QTL	Stripe rust	7B	429.6989	IWB10779—IWB73755	13.53	LOD 5.21	Liu et al	seed_base.json
+V2349	QYr.nwafu-7BL.1	QTL	Stripe rust	7B	487.245	AX-110498108—AX-111236639	7	LOD 4.2	Liu et al	seed_base.json
+V2350	-	QTL	Stripe rust	7B	506.7829	wPT-3190—wPT-1475	7.8	LOD 25.8	Roseswarne et al	seed_base.json
+V2351	QYr.caas-7BL.1	QTL	Stripe rust	7B	561.6587	XwPt-8106—Xbarc176	9.1	LOD 3.9	Ren et al	seed_base.json
+V2352	QYr.hebau-7BL	QTL	Stripe rust	7B	624.5805	Xcfa2040—Xwmc273	5.9	LOD 3.2	Zhang et al	seed_base.json
+V2353	QYr.niab-7B	QTL	Stripe rust	7B	647.9964	wPt-4057—wPt-1708	13	LOD 1.8	Powell et al	seed_base.json
+V2354	QYr.cim-7BL	QTL	Stripe rust	7B	657.1615	wPt-9925—wPt-0194	12	LOD 6	Calvo-Salazar et al	seed_base.json
+V2355	Yr67	DG	Stripe rust	7B	677.4922	IWB62475—IWB71995			Catalogue of gene symbols for wheat	seed_base.json
+V2356	QYr.hebau-7BL	QTL	Stripe rust	7B	679.2441	cfa2040—gwm344	10.1	LOD 3.9	Yan et al	seed_base.json
+V2357	Yrq4	QTL	Stripe rust	7B	679.3873	Xcfa2040—Xbarc32	9.6	LOD 6.1	Cao et al	seed_base.json
+V2358	QYrblu.nwafu-7BL	QTL	Stripe rust	7B	705.4609	AX-108818685—AX-111703868	36	LOD 19.7	Huang et al	seed_base.json
+V2359	QYr.spa-7B.2	QTL	Stripe rust	7B	705.5027	wPt-4300—wPt-0482	4.7	LOD 3.1	Singh et al	seed_base.json
+V2360	QYrcen.nwafu-7BL	QTL	Stripe rust	7B	717.3256	AX-94556751—AX-110366788	42.8	LOD 17.9	Mu et al	seed_base.json
+V2361	QYr. sicau-7BL	QTL	Stripe rust	7B	718.1693	AX-108952798—AX-110988227	35.2	LOD 17.4	Wang et al	seed_base.json
+V2362	QYr.caas-7BL.2	QTL	Stripe rust	7B	718.2764	Xgwm577—XwPt-4300	14.7	LOD 6.4	Ren et al	seed_base.json
+V2363	QYr.usw-7B	QTL	Stripe rust	7B	720.7388	BS00003929—BS00075300_51	30.4	LOD 11.47	Lin et al	seed_base.json
+V2364	QYr.hebau-7BL	QTL	Stripe rust	7B	727.269	wms577—barc1073	21.9	LOD 4.5	Gebrewahid et al	seed_base.json
+V2365	QYr.cim-7BL	QTL	Stripe rust	7B	729.35	1269410|F|0–8:G>A—7353602|F|0–9:A>G	12.6	LOD 13.9	Zhang et al	seed_base.json
+V2366	Qyr.gaas.7B	QTL	Stripe rust	7B	744.742	AX-109352027—AX-109988869	2.64	LOD 2.59	Cheng e al	seed_base.json
+V2367	QYr.hbau-7BL	QTL	Stripe rust	7B	752.6044	AX-108959083—Lr68	18.2	LOD 10.5	Gebrewahid et al	seed_base.json
+V2368	QYrus.vt-7D	QTL	Stripe rust	7D	9.5033	wPt745008—wPt744656	17.4	LOD 3.6	Christopher et al	seed_base.json
+V2369	-	QTL	Stripe rust	7D	17.7009	Xgwm885.1—Xgwm130	23.7	LOD 5.5	Suenaga et al	seed_base.json
+V2370	Lr34-Yr18	DG	Stripe rust	7D	27.9609	barc352—gwm111	35	LOD 43.3	Prins et al	seed_base.json
+V2371	Lr34-Yr18-Sr57	DG	Multiple rusts	7D	48.94	TraesCS7D03G0183600			Krattinger et al	seed_base.json
+V2372	QYr.YBZR-7DS	QTL	Stripe rust	7D	49.2469	AX-109857040—AX-109438291	18.8	LOD 5.2	Deng et al	seed_base.json
+V2373	QYr.hebau-7DS	QTL	Stripe rust	7D	53.7807	csLv34—barc92	13.7	LOD 5.6	Yan et al	seed_base.json
+V2374	QYr.caas-7DS	QTL	Stripe rust	7D	54.1233	csLV34—Xgwm295	32.2	LOD 16.16	Lu et al	seed_base.json
+V2375	QYr.spa-7D	QTL	Stripe rust	7D	54.8506	SNP12—RAC875_c57622_77	27.1	LOD 12.4	Bokore et al	seed_base.json
+V2376	QYr.AYH-7DS	QTL	Stripe rust	7D	54.9691	AX-109750388—AX-110052753	30.7	LOD 8.5	Long et al	seed_base.json
+V2377	QYr.sgi-7D	QTL	Stripe rust	7D	55.2169	Xgwm295—Ltn	29	LOD 11.5	Ramburan et al	seed_base.json
+V2378	QYr.GX-7DS	QTL	Stripe rust	7D	55.3443	AX-110502471—AX-109303704	15.6	LOD 6.6	Wang et al	seed_base.json
+V2379	QYr.spa-7D	QTL	Stripe rust	7D	59.9883	BobWhite_c40479_283—SNP12	28.9	LOD 20.7	Bokore et al	seed_base.json
+V2380	QYr.rcrrc.7D	QTL	Stripe rust	7D	104.55	1276810—1276810	5	LOD 3.6	Tehseen et al	seed_base.json
+V2381	Yr33	DG	Stripe rust	7D	334.8438	Xwmc437—Xwmc111			Zahravi et al	seed_base.json
+V2382	Qyr.nwafu-7DL	QTL	Stripe rust	7D	453.2771	AX-110967909—AX-108909298	3.9	LOD 4.9	Liu et al	seed_base.json
+V2383	QYrpd.swust-7DL	QTL	Stripe rust	7D	455.0969	IWB13547—IWB14996	11.38	LOD 3.17	Zhou et al	seed_base.json
+V2384	QYrsk.wgp-7DL	QTL	Stripe rust	7D	567.2478	IWB7447 —IWB63887	5.54	LOD 4.44	Liu et al	seed_base.json
+V2385	QYr.hebau-7DL	QTL	Stripe rust	7D	596.2827	AX-110938697—AX-111591751	19.6	LOD 13	Gebrewahid et al	seed_base.json
+V2386	QYrmx.nwafu-7DS	QTL	Stripe rust	7D	635.6562	IWB69295—IWB17584	23.7	LOD 4.7	Yuan et al	seed_base.json
+V2387	QSr.ipk-1A	QTL	Stem rust	1A	10.8935	Xbarc148—Xbarc119	5	LOD 3.7	Haile et al	seed_base.json
+V2388	QSr.umn-1A	QTL	Stem rust	1A	15.2104	wsnp_Ku_c5756_10191339—TP33660		LOD 2.9	Bajgain et al	seed_base.json
+V2389	-	QTL	Stem rust	1A	416.6599	wPt-0196			Singh et al	seed_base.json
+V2390	-	QTL	Stem rust	1A	429.8567	XwPt-0128—XwPt-734078	41.5	LOD 4.5	Bhavani et al	seed_base.json
+V2391	QSr.ace-1A	QTL	Stem rust	1A	586.6537	IWA3409—IWA5734	10	LOD 3.03	Aoun et al	seed_base.json
+V2392	QSr.cdl-1AL	QTL	Stem rust	1A	720.9813	XwPt6869—XwPt0827			Rouse et al	seed_base.json
+V2393	-	QTL	Stem rust	1B	184.8761	XwPt-1560—XwPt-7486	23.8	LOD 6	Bhavani et al	seed_base.json
+V2394	QSr.cim-1B	QTL	Stem rust	1B	184.8761	wpt-1560—wpt-7486	24.2	LOD 5.9	Njau et al	seed_base.json
+V2395	QSr.ipbb-1B.4	QTL	Stem rust	1B	215.7738	Excalibur_c29707_318—Kukri_c92979_195	15.7	LOD 4.2	Genievskaya et al	seed_base.json
+V2396	QSr.sun-1BS	QTL	Stem rust	1B	228.6796	gwm18			Getie et al	seed_base.json
+V2397	QSr.spa-1B	QTL	Stem rust	1B	462.8665	wPt-2389—Ku_c8767_1245			Kumar et al	seed_base.json
+V2398	Lr46-Yr29-Sr58	DG	Multiple rusts	1B	661.855	csLV46G22—AX-95152083	46.8	LOD 18	Li et al	seed_base.json
+V2399	QSr.umn.1B	QTL	Stem rust	1B	670.4	chr1B_670401542	13	LOD 7.3	Rauf et al	seed_base.json
+V2400	QSrGH.cs-1BL	QTL	Stem rust	1B	692.0	IWB5732—IWB73674			Mago et al	seed_base.json
+V2401	Sr50	DG	Stem rust	1D	11.58	TraesCS1D03G0053300			Mago et al	seed_base.json
+V2402	Sr33	DG	Stem rust	1D	11.86	TraesCS1D03G0054800			Periyannan et al	seed_base.json
+V2403	SrTA1662 (Sr66)	QTL	Stem rust	1D	11.89	TraesCS1D03G0054900			Arora et al	seed_base.json
+V2404	QSr.rwg-1D	QTL	Stem rust	1D	13.6573	IWB22674—IWB31245	16.8	LOD 7.8	Sharma et al	seed_base.json
+V2405	Sr45	DG	Stem rust	1D	20.89	TraesCS1D03G0081200			Steuernagel et al	seed_base.json
+V2406	QSr.ipbb-1D.1	QTL	Stem rust	1D	116.7395	BS00051826_51—BobWhite_rep_c65565_359	18	LOD 5	Genievskaya et al	seed_base.json
+V2407	QSr.sun-1D	QTL	Stem rust	1D	494.8134	wPT-4687		LOD 4.9	Kaur et al	seed_base.json
+V2408	QSr.umn.2A	QTL	Stem rust	2A	21.3	chr2A_21273919	37	LOD 24.7	Rauf et al	seed_base.json
+V2409	QSr.ipbb-2A.2	QTL	Stem rust	2A	26.7899	Kukri_c33374_1048—Tdurum_contig42153_5854	39.1	LOD 5.2	Genievskaya et al	seed_base.json
+V2410	QSr.ipk-2A	QTL	Stem rust	2A	159.024	Xgwm448—Xgwm1198	6	LOD 3.9	Haile et al	seed_base.json
+V2411	QSrGH.cs-2AL	QTL	Stem rust	2A	689.5	IWB6412—IWB58452			Mago et al	seed_base.json
+V2412	-	QTL	Stem rust	2B	1.809	XwPt-744022—XwPt-4916			Singh et al	seed_base.json
+V2413	QSr.ipbb-2B.3	QTL	Stem rust	2B	8.6889	RAC875_rep_c71112_400—Kukri_c1175_1577	12.2	LOD 3.9	Genievskaya et al	seed_base.json
+V2414	-	QTL	Stem rust	2B	11.3903	XwPt-744022—XwPt-1964	5.4	LOD 2.9	Bhavani et al	seed_base.json
+V2415	QSr.cdl-2BS	QTL	Stem rust	2B	15.0105	Xcfd238			Rouse et al	seed_base.json
+V2416	QSr.umn.2B.1	QTL	Stem rust	2B	16.0095	chr2B_16009483	7	LOD 3.4	Rauf et al	seed_base.json
+V2417	QSr.rwg-2B.1	QTL	Stem rust	2B	33.2805	IWA413—IWA2571	4.6	LOD 3	Sharma et al	seed_base.json
+V2418	QSr.umn-2B.2	QTL	Stem rust	2B	45.2669	2B_295548243—2B_4526688			Bajgain et al	seed_base.json
+V2419	QSr.umn-2B.2	QTL	Stem rust	2B	45.9642	wsnp_Ex_rep_c71023_69867676—TP38912			Bajgain et al	seed_base.json
+V2420	QSr.cdl-2BS.2	QTL	Stem rust	2B	69.1977	Tdurum_contig54704_176—BS00038820_51			Kosgey et al	seed_base.json
+V2421	QTL-2B-IT	QTL	Stem rust	2B	71.4504	snp_2B_142867158—snp_2B_767554814	23	LOD 15.8	Baraibar et al	seed_base.json
+V2422	QSr.ace-2B	QTL	Stem rust	2B	80.7681	IWB2335—IWB23589	34	LOD 12.4	Zurn et al	seed_base.json
+V2423	QSr.ufs-2B.2	QTL	Stem rust	2B	108.4588	gwm148			Prins et al	seed_base.json
+V2424	QSr.ufs-2B.1	QTL	Stem rust	2B	125.2046	barc7	8.76	LOD 4.79	Prins et al	seed_base.json
+V2425	QTL-2B-BR	QTL	Stem rust	2B	143.9	snp_2B_71304355—snp_2B_216469337	24.8	LOD 8.2	Baraibar et al	seed_base.json
+V2426	QSr.ipbb-2B.4	QTL	Stem rust	2B	182.1039	BS00041323_51—RAC875_c32503_134	8.9	LOD 2.9	Genievskaya et al	seed_base.json
+V2427	QSr.rwg-2B	QTL	Stem rust	2B	371.5053	Xgwm16—Xwmc175	0.4	LOD 5.92	Saini et al	seed_base.json
+V2428	QSr.fcu-2B	QTL	Stem rust	2B	432.1025	IWB56465—IWB55767	82.9	LOD 68.5	Sharma et al	seed_base.json
+V2429	-	QTL	Stem rust	2B	452.1958	Xwmc257	6.8	LOD 2.4	Bhavani et al	seed_base.json
+V2430	QSr.spa-2B.1_x000D_	QTL	Stem rust	2B	526.3592	wPt-6832	10.3	LOD 7.4	Singh et al	seed_base.json
+V2431	OSr.umn.2B.2	QTL	Stem rust	2B	615.3531	chr2B_615353135	9	LOD 5.6	Rauf et al	seed_base.json
+V2432	-	QTL	Stem rust	2B	643.0929	wPt4199—Xwmc175—wPt5680			Kolmer et al	seed_base.json
+V2433	QSr.ace-2B	QTL	Stem rust	2B	658.1366	IWA2261—IWA6399			Aoun et al	seed_base.json
+V2434	Sr9h	DG	Stem rust	2B	675.5476	IWB51807—IWA4357			Babiker et al	seed_base.json
+V2435	QSr.sun-2B	QTL	Stem rust	2B	717.2443	wPT-3378—wPT-4892			Kaur et al	seed_base.json
+V2436	QSr.rwg-2B.2	QTL	Stem rust	2B	746.7178	IWB71742—IWB73196	16.2	LOD 4	Sharma et al	seed_base.json
+V2437	Sr28	DG	Stem rust	2B	759.5674	IWB1208			Babiker et al	seed_base.json
+V2438	QSr.umn.2B.3	QTL	Stem rust	2B	769.7	chr2B_769717318	14	LOD 6.7	Rauf et al	seed_base.json
+V2439	-	QTL	Stem rust	2B	793.512	XwPt-7829—XwPt-2266	16.6	LOD 4.6	Bhavani et al	seed_base.json
+V2440	Sr46	DG	Stem rust	2D	8.16	TraesCS2D03G0030700			Arora et al	seed_base.json
+V2441	QSr.ipbb-2D.2	QTL	Stem rust	2D	8.9005	wsnp_Ex_rep_c80588_75758453—TA010191-1338	10	LOD 3	Genievskaya et al	seed_base.json
+V2442	QSr.umn.2D	QTL	Stem rust	2D	9.2624	chr2D_9262372	5	LOD 2.8	Rauf et al	seed_base.json
+V2443	QSr.rwg-2D	QTL	Stem rust	2D	12.5587	Xrwgs46—IWB43851	62.1	LOD 52.4	Sharma et al	seed_base.json
+V2444	QSr.abr-2DS	QTL	Stem rust	2D	23.3455	IWA989—IWB17693			Babiker et al	seed_base.json
+V2445	QSr.ufs-2D	QTL	Stem rust	2D	141.3347	wPt-731336	9.58	LOD 4.67	Prins et al	seed_base.json
+V2446	QSr.umn.3A.1	QTL	Stem rust	3A	13.035	chr3A_13035037	6	LOD 5.1	Rauf et al	seed_base.json
+V2447	QSr.umn.3A.2	QTL	Stem rust	3A	69.5037	chr3A_69503729	5	LOD 4.1	Rauf et al	seed_base.json
+V2448	QSr_CxS.3A.2	QTL	Stem rust	3A	108.65	IWB61873 —IWB71206	13	LOD 2.2	Marone et al	seed_base.json
+V2449	QSr_CxS.3A.1	QTL	Stem rust	3A	124.25	IWB73868—IWB71206	28	LOD 3.5	Marone et al	seed_base.json
+V2450	Sr35	DG	Stem rust	3A	711.42	TraesCS3A03G1122900			Saintenac et al	seed_base.json
+V2451	QSr.cim-3B	QTL	Stem rust	3B	0.0007	wpt-8093—wpt-7212	32.2	LOD 9.2	Njau et al	seed_base.json
+V2452	-	QTL	Stem rust	3B	0.0007	XwPt-8093—XwPt-7212	18.9	LOD 13.7	Bhavani et al	seed_base.json
+V2453	Sr2-Lr27-Yr30	DG	Multiple rusts	3B	1.17	gwm389			Kaur et al	seed_base.json
+V2454	QSr.ipk-3B	QTL	Stem rust	3B	1.17	Xgwm779—Xgwm389	34	LOD 8.6	Haile et al	seed_base.json
+V2455	-	QTL	Stem rust	3B	5.5489	XwPt-666139—XwPt-3921	36.5	LOD 15.8	Bhavani et al	seed_base.json
+V2456	-	QTL	Stem rust	3B	5.5496	XwPt-3921—XwPt-2757	41.5	LOD 10.9	Bhavani et al	seed_base.json
+V2457	QSr-3BS	QTL	Stem rust	3B	6.7	BS00011532_51			Zhang et al	seed_base.json
+V2458	OSr.umn.3B.1	QTL	Stem rust	3B	8.6	chr3B_8634715	7	LOD 5	Rauf et al	seed_base.json
+V2459	QSr.ufs-3B	QTL	Stem rust	3B	11.5298	cfa2226	6.97	LOD 3.24	Prins et al	seed_base.json
+V2460	QSr.spa-3B.1_x000D_	QTL	Stem rust	3B	12.413	Xbarc147	4.6	LOD 3	Singh et al	seed_base.json
+V2461	QSr.cnl-3B	QTL	Stem rust	3B	144.058	S3B_91123277—S3B_196992709			Megerssa et al	seed_base.json
+V2462	QSr.umn.3B.2	QTL	Stem rust	3B	225.4537	chr3B_225453676	8	LOD 4.3	Rauf et al	seed_base.json
+V2463	QSr.ace-3B	QTL	Stem rust	3B	253.587	IWB68368—IWA4847	45	LOD 15.4	Zurn et al	seed_base.json
+V2464	QSr-3BL	QTL	Stem rust	3B	501.1	BobWhite_c24718_225	10	LOD 14.2	Zhang et al	seed_base.json
+V2465	Sr12	DG	Stem rust	3B	517.8599	XwPt6047—XwPt0544			Rouse et al	seed_base.json
+V2466	QSr.cdl-3B.2	QTL	Stem rust	3B	524.478	Excalibur_c57658_54—IAAV3838			Kosgey et al	seed_base.json
+V2467	-	QTL	Stem rust	3B	759.4811	XwPt-8056—XwPt-800213	8.3	LOD 3.1	Bhavani et al	seed_base.json
+V2468	QSr.ipbb-3D.1	QTL	Stem rust	3D	137.3536	Ra_c10284_405—Kukri_c5252_107	11.3	LOD 3.1	Genievskaya et al	seed_base.json
+V2469	Sr24	DG	Stem rust	3D	593.2066	Xwmc169b—Lr24—P37M54e			Zwart et al	seed_base.json
+V2470	QSr.ufs-3D	QTL	Stem rust	3D	609.0707	wPt-732889—wPt-732908	8.33	LOD 3.75	Prins et al	seed_base.json
+V2471	-	QTL	Stem rust	4A	0.002	wPt-4596			Singh et al	seed_base.json
+V2472	QSr.spa-4A	QTL	Stem rust	4A	32.7356	D_GBF1XID01EMISV_148	6.5	LOD 3.8	Kumar et al	seed_base.json
+V2473	QSr-4AS	QTL	Stem rust	4A	68.5	RFL_Contig1053_65	3	LOD 4.5	Zhang et al	seed_base.json
+V2474	QSr.ace-4A	QTL	Stem rust	4A	309.0879	IWA603—IWA4657			Aoun et al	seed_base.json
+V2475	QSr.rwg-4A	QTL	Stem rust	4A	370.6815	Xmag3886—Xwmc219	0.37	LOD 30.73	Saini et al	seed_base.json
+V2476	QSr-4AL	QTL	Stem rust	4A	449.3	BobWhite_rep_c50115_136	2	LOD 3.5	Zhang et al	seed_base.json
+V2477	QSr.ufs-4A	QTL	Stem rust	4A	631.4542	wPt667130	7.67	LOD 3.01	Prins et al	seed_base.json
+V2478	QSr.umn-4A	QTL	Stem rust	4A	640.935	TP10795—wsnp_Ex_c2352_4405961	5.6	LOD 2.7	Bajgain et al	seed_base.json
+V2479	QSr_LxM.4A.1	QTL	Stem rust	4A	718.4	IWB9431—IWA2756	35	LOD 15.9	Marone et al	seed_base.json
+V2480	QSr_LxM.4A.2	QTL	Stem rust	4A	718.4	IWB9431—IWA2756	42	LOD 17.1	Marone et al	seed_base.json
+V2481	QSr.cdl-4AL	QTL	Stem rust	4A	742.5567	Tdurum_contig42019_1714—BS00009680_51	42.3	LOD 18.4	Kosgey et al	seed_base.json
+V2482	-	QTL	Stem rust	4A	747.6435	XwPt-5124—XwPt-6390	12.8	LOD 2.7	Bhavani et al	seed_base.json
+V2483	QSr.umn.4B	QTL	Stem rust	4B	4.8525	chr4B_4852517	4	LOD 3	Rauf et al	seed_base.json
+V2484	QSr.umn-4B.1	QTL	Stem rust	4B	21.21	wsnp_Ex_c6739_11646407—wsnp_Ku_c8075_13785546	5.9	LOD 2.8	Bajgain et al	seed_base.json
+V2485	QSr.umn-4B.2	QTL	Stem rust	4B	23.4404	wsnp_Ku_c8075_13785546—TP4428	12.3	LOD 5.6	Bajgain et al	seed_base.json
+V2486	QSr.cim-4B	QTL	Stem rust	4B	23.5265	wPt-2525—wpt-3091	8	LOD 2.9	Njau et al	seed_base.json
+V2487	QSr.spa-4B.1	QTL	Stem rust	4B	37.6969	wPt-744434—Xwmc617	6.1	LOD 4.5	Singh et al	seed_base.json
+V2488	QSr.umn-4B.1	QTL	Stem rust	4B	161.3658	4B_7771384—4B_249418276	2.775	LOD 4.6528	Bajgain et al	seed_base.json
+V2489	-	QTL	Stem rust	4B	183.0439	wPt-0872			Singh et al	seed_base.json
+V2490	QSr.umn-4B.2	QTL	Stem rust	4B	273.6524	4B_249418270—4B_299468755	1.966	LOD 5.4312	Bajgain et al	seed_base.json
+V2491	QSr.cnl-4B	QTL	Stem rust	4B	279.7715	S4B_8811137—S4B_550731907	4.7	LOD 2.5	Megerssa et al	seed_base.json
+V2492	QSr.sun-4B	QTL	Stem rust	4B	381.5389	wPT-1046	9	LOD 3.4	Kaur et al	seed_base.json
+V2493	Qsr-ufs-4DS.1	QTL	Stem rust	4D	127.0897	wmc720—wmc52	71.54	LOD 34.91	Chemonges et al	seed_base.json
+V2494	Lr67-Yr46-Sr55	DG	Multiple rusts	4D	405.67	TraesCS4D03G0585200			Moore et al	seed_base.json
+V2495	QSr.ufs-4D	QTL	Stem rust	4D	619.2116	wPt-8886—psp3103			Prins et al	seed_base.json
+V2496	Sr60 (WKS2)	DG	Stem rust	5A	4.29	TraesCS5A03G0010400			Chen et al	seed_base.json
+V2497	QSr.sun-5A	QTL	Stem rust	5A	13.3543	gwm443			Getie et al	seed_base.json
+V2498	QSr.spa-5A	QTL	Stem rust	5A	46.2369	wPt-5408	5.9	LOD 3.4	Singh et al	seed_base.json
+V2499	QSr-5AL	QTL	Stem rust	5A	586.6	BS00022071_51	12	LOD 12.2	Zhang et al	seed_base.json
+V2500	QSr.ipbb-5A.3	QTL	Stem rust	5A	598.3829	BS00036851_51—Excalibur_c27357_146	24.7	LOD 6.8	Genievskaya et al	seed_base.json
+V2501	QSr.ipbb-5A.2	QTL	Stem rust	5A	673.8158	BS00089076_51—CAP11_c2623_196	10.8	LOD 3	Genievskaya et al	seed_base.json
+V2502	-	QTL	Stem rust	5B	116.3481	XwPt-6014—XwPt-3661	7.1	LOD 3	Bhavani et al	seed_base.json
+V2503	-	QTL	Stem rust	5B	234.4557	Xbarc109	8	LOD 5	Bhavani et al	seed_base.json
+V2504	-	QTL	Stem rust	5B	449.0335	Xwms371—6NW2012ND	23	LOD 3.9	Bhavani et al	seed_base.json
+V2505	-	QTL	Stem rust	5B	533.7614	XwPt-2607—XwPt-1733	13.7	LOD 3.2	Bhavani et al	seed_base.json
+V2506	QSr.ipbb-5B.1	QTL	Stem rust	5B	547.0105	RAC875_rep_c114200_428—wsnp_RFL_Contig1548_762547	14.7	LOD 4.9	Genievskaya et al	seed_base.json
+V2507	-	QTL	Stem rust	5B	585.7841	XwPt-0750—XwPt-5896	16.5	LOD 4.2	Bhavani et al	seed_base.json
+V2508	-	QTL	Stem rust	5B	589.3057	Xwms604—XwPt-5896	8.9	LOD 4.5	Singh et al	seed_base.json
+V2509	QSr.ipk-5B	QTL	Stem rust	5B	594.9431	Xgwm408—Xbarc142	5.4	LOD 3.7	Haile et al	seed_base.json
+V2510	QSr.spa-5B.1	QTL	Stem rust	5B	601.0956	wPt-9205—wPt-5792	5.4	LOD 3.6	Singh et al	seed_base.json
+V2511	QSr.spa-5B	QTL	Stem rust	5B	655.1757	Tdurum_contig28868_84—BobWhite_c7818_278	11.95	LOD 4.5	Kumar et al	seed_base.json
+V2512	QSr.umn.5D	QTL	Stem rust	5D	422.348	chr5D_422348015	11	LOD 2.6	Rauf et al	seed_base.json
+V2513	QSr.umn.6A.1	QTL	Stem rust	6A	2.4083	chr6A_2408343	12	LOD 6.3	Rauf et al	seed_base.json
+V2514	QSr.ufs-6A	QTL	Stem rust	6A	3.7806	wPt-4270			Prins et al	seed_base.json
+V2515	QSr_NCCR.6A.1	QTL	Stem rust	6A	4.3	IWB40670 —IWB48751	27	LOD 39.1	Marone et al	seed_base.json
+V2516	QTL-6A-IT	QTL	Stem rust	6A	6.05	snp_6A_2869043—snp_6A_9321817	9	LOD 4.9	Baraibar et al	seed_base.json
+V2517	QSr.ace-6A	QTL	Stem rust	6A	7.1689	IWB49090—IWB2598	86	LOD 54.1	Zurn et al	seed_base.json
+V2518	QTL-6A-BR	QTL	Stem rust	6A	7.35	snp_2B_41105268—snp_2B_794129180	17.4	LOD 8.3	Baraibar et al	seed_base.json
+V2519	QSr.rwg-6A.1	QTL	Stem rust	6A	11.7393	Xhbe297—Xgpw2295	0.79	LOD 61.89	Saini et al	seed_base.json
+V2520	QSr.spa-6A	QTL	Stem rust	6A	13.2947	IAAV8377—wPt-5652			Kumar et al	seed_base.json
+V2521	QSr_CxN.6A.1	QTL	Stem rust	6A	16.9	Xgwm459—Xgwm1040	42	LOD 13.3	Marone et al	seed_base.json
+V2522	QSr.cdl-6A	QTL	Stem rust	6A	53.6197	Excalibur_c60006_452—BS00023627_51			Kosgey et al	seed_base.json
+V2523	QSr.ipk-6A	QTL	Stem rust	6A	58.9495	Xgwm494—Xgwm1150	9.3	LOD 6.5	Haile et al	seed_base.json
+V2524	QSr.rwg-6A.2	QTL	Stem rust	6A	216.0	Xwmc580—Xrwgsnp37	0.05	LOD 11.68	Saini et al	seed_base.json
+V2525	QSr.umn.6A.2	QTL	Stem rust	6A	581.4571	chr6A_581457113	8	LOD 4	Rauf et al	seed_base.json
+V2526	QSr_NCCR.6A.2	QTL	Stem rust	6A	597.15	IWB71246—IWB29924	36	LOD 54.9	Marone et al	seed_base.json
+V2527	QSr_CxN.6A.2	QTL	Stem rust	6A	603.7	Xgwm169— Ug99-6A	34	LOD 9.9	Marone et al	seed_base.json
+V2528	QSr_CxS.6A.1	QTL	Stem rust	6A	609.7	IWB73686—IWB69393	92	LOD 27.9	Marone et al	seed_base.json
+V2529	QSr_CxS.6A.2	QTL	Stem rust	6A	609.7	IWB73686—IWB69393	92	LOD 40.4	Marone et al	seed_base.json
+V2530	QSr_NCCR.6A.3	QTL	Stem rust	6A	613.2	IWB24237 —IWB44475	46	LOD 70.9	Marone et al	seed_base.json
+V2531	Sr26	DG	Stem rust	6A	613.68	TraesCS6A03G1010400			Zhang et al	seed_base.json
+V2532	QSr.rwg-6A	QTL	Stem rust	6A	614.1483	IWA441—IWB51469/IWB25644	21.3	LOD 23.5	Sharma et al	seed_base.json
+V2533	Sr13	DG	Stem rust	6A	618.03	TraesCS6A03G1032700			Zhang et al	seed_base.json
+V2534	QSr.fcu-6A	QTL	Stem rust	6A	620.1613	IWB34398—barc104	34.1	LOD 26.8	Sharma et al	seed_base.json
+V2535	QSr.ipbb-6B.5	QTL	Stem rust	6B	19.0773	RAC875_rep_c105224_352—Kukri_rep_c107077_360	17.3	LOD 4.6	Genievskaya et al	seed_base.json
+V2536	QSr.ipbb-6B.6	QTL	Stem rust	6B	107.6688	wsnp_Ex_c12618_20079758—wsnp_Ex_c1249_2399894	14.1	LOD 4.2	Genievskaya et al	seed_base.json
+V2537	-	QTL	Stem rust	6B	635.1602	XwPt-1541—XwPt-0171	13.4	LOD 2.7	Bhavani et al	seed_base.json
+V2538	QSr_LxM.6B.2	QTL	Stem rust	6B	690.2	Xwmc621a—IWB60699	44	LOD 18.5	Marone et al	seed_base.json
+V2539	QSr_LxM.6B.3	QTL	Stem rust	6B	690.2	Xwmc621a—IWB60699	41	LOD 16.9	Marone et al	seed_base.json
+V2540	QSr_LxM.6B.1	QTL	Stem rust	6B	693.0	IWB8910—IWB60699	68	LOD 23.3	Marone et al	seed_base.json
+V2541	QSr.ipbb-6B.7	QTL	Stem rust	6B	695.8607	wsnp_Ku_c43368_50890819—wsnp_Ku_c4910_8793327	19.2	LOD 4.7	Genievskaya et al	seed_base.json
+V2542	-	QTL	Stem rust	6B	717.4934	XwPt-5480—XwPt-9532	23.5	LOD 2.9	Bhavani et al	seed_base.json
+V2543	QSr.abr-6DS.1	QTL	Stem rust	6D	4.662	IWA2338—IWB262			Babiker et al	seed_base.json
+V2544	QSr.spa-6D	QTL	Stem rust	6D	5.1076	wPt-664770—wPt-741955	48.8	LOD 39.8	Singh et al	seed_base.json
+V2545	OSr.umn.6D	QTL	Stem rust	6D	7.5043	chr6D_7504260	5	LOD 2.6	Rauf et al	seed_base.json
+V2546	Qsr.ace-6D1	QTL	Stem rust	6D	7.5634	IWB262—IWB6902	80	LOD 44.4	Zurn et al	seed_base.json
+V2547	QSr.umn-6D	QTL	Stem rust	6D	126.9647	wsnp_BE445201D_Ta_1_1—TP16823	5.4	LOD 3.4	Bajgain et al	seed_base.json
+V2548	QSr.umn.7A	QTL	Stem rust	7A	47.772	chr7A_47772026	7	LOD 6.3	Rauf et al	seed_base.json
+V2549	QSr.ace-7A	QTL	Stem rust	7A	70.8978	IWA8390—IWA1805			Aoun et al	seed_base.json
+V2550	-	QTL	Stem rust	7A	314.5191	XwPt-8043—XwPt-2371	7.5	LOD 3.5	Singh et al	seed_base.json
+V2551	-	QTL	Stem rust	7A	394.4538	XwPt-8670—XwPt-744574	10.1	LOD 3.2	Bhavani et al	seed_base.json
+V2552	QSr.sun-7A	QTL	Stem rust	7A	448.8175	wPT-4515			Kaur et al	seed_base.json
+V2553	QSr.ipk-7A.2	QTL	Stem rust	7A	615.5352	Xbarc121—Xgwm984	7.3	LOD 3.4	Haile et al	seed_base.json
+V2554	QSr.abr-7AL	QTL	Stem rust	7A	670.9419	IWB46162—IWB28967			Babiker et al	seed_base.json
+V2555	Sr22	DG	Stem rust	7A	694.67	TraesCS7A03G1212700			Steuernagel et al	seed_base.json
+V2556	Qsr.ace-7A2	QTL	Stem rust	7A	719.5884	IWA1517—IWB9275	45	LOD 15.4	Zurn et al	seed_base.json
+V2557	QSr.cnl-7B	QTL	Stem rust	7B	682.9012	S7B_677752911—7B_688049535	7.2	LOD 2.7	Megerssa et al	seed_base.json
+V2558	QSr.spa-7B	QTL	Stem rust	7B	714.8948	wPt-3939	7.1	LOD 8.6	Singh et al	seed_base.json
+V2559	QSr-7BL	QTL	Stem rust	7B	723.3	TA001664-1167	3	LOD 3.5	Zhang et al	seed_base.json
+V2560	QSr.iuy-7B	QTL	Stem rust	7B	735.0	snp_7B_113572123—snp_7B_309747559	6.2	LOD 3.7	Baraibar et al	seed_base.json
+V2561	QSr.ipk-7B	QTL	Stem rust	7B	743.5821	Xgwm146—Xgwm344	12.6	LOD 7.3	Haile et al	seed_base.json
+V2562	QSr-7DS	QTL	Stem rust	7D	47.4	Lr34	3	LOD 3.1	Zhang et al	seed_base.json
+V2563	Lr34-Yr18-Sr57	DG	Multiple rusts	7D	48.94	TraesCS7D03G0183600			Krattinger et al	seed_base.json
+V2564	Sr43	DG	Stem rust	7D	618.49	TraesCS7D03G1219600			Yu et al	seed_base.json
+V2565	QSr.spa-7D	QTL	Stem rust	7D	624.5808	Xwmc273	3.8	LOD 4.4	Singh et al	seed_base.json
+V2566	-	QTL	Stem rust	7D	761.2101	XwPt-1859—XwPt-731810	9.3	LOD 3.4	Bhavani et al	seed_base.json
+V2567	-	MTA	Multiple rusts	1A	13.23	Kukri_c41943_535			Zatybekov et al	seed_base.json
+V2568	QLr.uga-1AL	MTA	Leaf rust	1A	343.41	IWA1952	6.3		Sapkota et al	seed_base.json
+V2569	qNV.Lr-1A	MTA	Leaf rust	1A	537.1475	1133392			Riaz et al	seed_base.json
+V2570	QLr-1BS.1	MTA	Leaf rust	1B	6.0	TA001594-0748	5.3		Zhang et al	seed_base.json
+V2571	Lr-1B	MTA	Leaf rust	1B	39.6467	JD_c12243_360	11.5		Zhang et al	seed_base.json
+V2572	-	MTA	Multiple rusts	1B	54.08	TA001473-0980			Zatybekov et al	seed_base.json
+V2573	qNV.Lr-1B.1	MTA	Leaf rust	1B	78.7778	1219818			Riaz et al	seed_base.json
+V2574	-	MTA	Leaf rust	1B	80.5501	IAAV2452	9		Leonova et al	seed_base.json
+V2575	-	MTA	Leaf rust	1B	93.0274	wsnp_Ku_rep_c71900_71624324	12		Leonova et al	seed_base.json
+V2576	-	MTA	Leaf rust	1B	130.128	RAC875_c8849_134	12		Leonova et al	seed_base.json
+V2577	QLr-1BS.2	MTA	Leaf rust	1B	140.2	TA003169-1042	6.1		Zhang et al	seed_base.json
+V2578	-	MTA	Leaf rust	1B	334.8924	BobWhite_c1456_615	19		Leonova et al	seed_base.json
+V2579	-	MTA	Multiple rusts	1B	346.87	BS00078431_51			Zatybekov et al	seed_base.json
+V2580	-	MTA	Leaf rust	1B	429.6707	wsnp_Ra_c8484_14372815	26		Leonova et al	seed_base.json
+V2581	-	MTA	Leaf rust	1B	451.1433	tplb0023b14_704	26		Leonova et al	seed_base.json
+V2582	QLr.uga-1BL	MTA	Leaf rust	1B	627.95	IWA415	6.9		Sapkota et al	seed_base.json
+V2583	QLr-1BL	MTA	Leaf rust	1B	668.1	GENE-0223_239	5.9		Zhang et al	seed_base.json
+V2584	qNV.Lr-1B.2	MTA	Leaf rust	1B	685.5129	2276699			Riaz et al	seed_base.json
+V2585	Lr-1D	MTA	Leaf rust	1D	308.5	Excalibur_c54055_694	5.1		Zhang et al	seed_base.json
+V2586	QLr-1D	MTA	Leaf rust	1D	410.6561	BS00014671_51	7.8		Zhang et al	seed_base.json
+V2587	-	MTA	Multiple rusts	1D	485.71	BS00063511_51			Zatybekov et al	seed_base.json
+V2588	-	MTA	Leaf rust	2A	3.45	IWB74529			Baranwal et al	seed_base.json
+V2589	-	MTA	Multiple rusts	2A	86.9	BobWhite_c14476_80			Zatybekov et al	seed_base.json
+V2590	qNV.Lr-2A.1	MTA	Leaf rust	2A	141.5132	1164339			Riaz et al	seed_base.json
+V2591	Lr-2AL	MTA	Leaf rust	2A	364.4	Kukri_c36017_162	5.5		Zhang et al	seed_base.json
+V2592	QLr-2AL.1	MTA	Leaf rust	2A	505.5607	GENE-1350_36	7.3		Zhang et al	seed_base.json
+V2593	qNV.Lr-2A.2	MTA	Leaf rust	2A	623.6639	1242099			Riaz et al	seed_base.json
+V2594	QLr-2AL.2	MTA	Leaf rust	2A	734.3	BS00023048_51	7.4		Zhang et al	seed_base.json
+V2595	-	MTA	Leaf rust	2A	754.5471	Excalibur_c18514_238	20		Leonova et al	seed_base.json
+V2596	QLr-2AL.3	MTA	Leaf rust	2A	804.8423	Tdurum_contig41912_893	7.3		Zhang et al	seed_base.json
+V2597	-	MTA	Leaf rust	2B	93.1	65326_2B			Joukhadar et al	seed_base.json
+V2598	Lr-2BS.1	MTA	Leaf rust	2B	126.2267	wsnp_Ku_c4042_7375890	7.9		Zhang et al	seed_base.json
+V2599	QLr.uga-2BS	MTA	Leaf rust	2B	135.69	IWA8221	19.4		Sapkota et al	seed_base.json
+V2600	Lr-2BS.2	MTA	Leaf rust	2B	162.9058	BS00040251_51	12.1		Zhang et al	seed_base.json
+V2601	QLr-2BS	MTA	Leaf rust	2B	162.9058	BS00040251_51	8.2		Zhang et al	seed_base.json
+V2602	qNV.Lr-2B.2	MTA	Leaf rust	2B	757.059	1140050			Riaz et al	seed_base.json
+V2603	-	MTA	Leaf rust	2B	785.9	40029_2B			Joukhadar et al	seed_base.json
+V2604	-	MTA	Leaf rust	2B	799.9917	Excalibur_c48404_59	13		Leonova et al	seed_base.json
+V2605	qNV.Lr-2B.3	MTA	Leaf rust	2B	805.9451	1112316			Riaz et al	seed_base.json
+V2606	Lr-3AS	MTA	Leaf rust	3A	57.9	RAC875_c6445_275	6.5		Zhang et al	seed_base.json
+V2607	qNV.Lr-3A.1	MTA	Leaf rust	3A	527.0574	1126760			Riaz et al	seed_base.json
+V2608	-	MTA	Leaf rust	3A	686.2	29375_3A			Joukhadar et al	seed_base.json
+V2609	qNV.Lr-3A.3	MTA	Leaf rust	3A	711.0781	3941106			Riaz et al	seed_base.json
+V2610	QLr-3AL	MTA	Leaf rust	3A	742.8	RAC875_ c65573_410	5		Zhang et al	seed_base.json
+V2611	qNV.Lr-3B.1	MTA	Leaf rust	3B	2.6474	1203924			Riaz et al	seed_base.json
+V2612	Lr-3BS	MTA	Leaf rust	3B	11.1	Excalibur_c37751_354	9.1		Zhang et al	seed_base.json
+V2613	-	MTA	Leaf rust	3B	140.5	20076_3B			Joukhadar et al	seed_base.json
+V2614	-	MTA	Leaf rust	3B	750.14	IWB53593			Baranwal et al	seed_base.json
+V2615	Lr-3DS	MTA	Leaf rust	3D	5.0	BobWhite_rep_c48843_720	7.2		Zhang et al	seed_base.json
+V2616	-	MTA	Leaf rust	3D	170.5	79646_3D			Joukhadar et al	seed_base.json
+V2617	-	MTA	Leaf rust	3D	351.1	50128_3D			Joukhadar et al	seed_base.json
+V2618	-	MTA	Leaf rust	3D	613.7	40680_3D			Joukhadar et al	seed_base.json
+V2619	QLr.uga-4AS	MTA	Leaf rust	4A	1.89	IWA1766	5.6		Sapkota et al	seed_base.json
+V2620	Lr-4AL	MTA	Leaf rust	4A	601.3	BobWhite_c19919_516	7.4		Zhang et al	seed_base.json
+V2621	QLr-4AL	MTA	Leaf rust	4A	709.7702	Tdurum_contig93100_149	11.5		Zhang et al	seed_base.json
+V2622	-	MTA	Leaf rust	4A	733.0	67745_4A			Joukhadar et al	seed_base.json
+V2623	qNV.Lr-4A	MTA	Leaf rust	4A	752.6148	1266809			Riaz et al	seed_base.json
+V2624	QLr-4BS.1	MTA	Leaf rust	4B	14.1	Ku_c71122_384	4.9		Zhang et al	seed_base.json
+V2625	QLr-4BS.2	MTA	Leaf rust	4B	96.6	Tdurum_contig93168_52	8.6		Zhang et al	seed_base.json
+V2626	QLr.uga-4BL	MTA	Leaf rust	4B	469.02	IWA4055	5.8		Sapkota et al	seed_base.json
+V2627	-	MTA	Leaf rust	4B	550.03	IWB59410			Baranwal et al	seed_base.json
+V2628	-	MTA	Multiple rusts	4B	619.45	Excalibur_c27349_166			Zatybekov et al	seed_base.json
+V2629	QLr.uga-5AS	MTA	Leaf rust	5A	4.85	IWA2143	7		Sapkota et al	seed_base.json
+V2630	QLr.uga-5AL	MTA	Leaf rust	5A	5.6	IWA5929	670.41		Sapkota et al	seed_base.json
+V2631	-	MTA	Leaf rust	5A	22.9282	Kukri_c8835_112	27		Leonova et al	seed_base.json
+V2632	-	MTA	Leaf rust	5A	30.0413	BS00094095_51	29		Leonova et al	seed_base.json
+V2633	-	MTA	Leaf rust	5A	30.042	GENE-3321_201	27		Leonova et al	seed_base.json
+V2634	-	MTA	Leaf rust	5A	30.4352	wsnp_Ex_rep_c69526_68472787	27		Leonova et al	seed_base.json
+V2635	Lr-5AL	MTA	Leaf rust	5A	573.6194	RAC875_c25339_200	5.6		Zhang et al	seed_base.json
+V2636	qNV.Lr-5A	MTA	Leaf rust	5A	638.7577	1118643			Riaz et al	seed_base.json
+V2637	Lr-5BS	MTA	Leaf rust	5B	8.9	Excalibur_c6967_1852	4.8		Zhang et al	seed_base.json
+V2638	qNV.Lr-5B.2	MTA	Leaf rust	5B	434.6478	1085450			Riaz et al	seed_base.json
+V2639	Lr-5BL.1	MTA	Leaf rust	5B	465.2826	Excalibur_c97559_331	8.2		Zhang et al	seed_base.json
+V2640	QLr-5BL	MTA	Leaf rust	5B	521.6413	BS00065996_51	6		Zhang et al	seed_base.json
+V2641	-	MTA	Multiple rusts	5B	531.89	GENE-2307_1216			Zatybekov et al	seed_base.json
+V2642	Lr-5BL.2	MTA	Leaf rust	5B	680.6	wsnp_Ex_c2870_5296539	5.5		Zhang et al	seed_base.json
+V2643	Lr-5DL	MTA	Leaf rust	5D	568.6651	RAC875_c14078_561	25.2		Zhang et al	seed_base.json
+V2644	-	MTA	Leaf rust	6A	2.0527	IAAV8633	20		Leonova et al	seed_base.json
+V2645	QLr.uga-6AL2	MTA	Leaf rust	6A	5.4	IWA8431	563.38		Sapkota et al	seed_base.json
+V2646	qNV.Lr-6A.1	MTA	Leaf rust	6A	6.4331	1138518			Riaz et al	seed_base.json
+V2647	QLr.uga-6AL1	MTA	Leaf rust	6A	9.5	IWA1497	586.32		Sapkota et al	seed_base.json
+V2648	-	MTA	Multiple rusts	6A	13.6	wsnp_Ex_rep_c68175_66950387			Zatybekov et al	seed_base.json
+V2649	-	MTA	Multiple rusts	6A	34.97	TA003021-1057			Zatybekov et al	seed_base.json
+V2650	-	MTA	Leaf rust	6A	424.6	47666_6A			Joukhadar et al	seed_base.json
+V2651	qNV.Lr-6A.3	MTA	Leaf rust	6A	494.1554	3950708			Riaz et al	seed_base.json
+V2652	-	MTA	Leaf rust	6A	522.684	BS00037006_51	13		Leonova et al	seed_base.json
+V2653	QLr-6BS.1	MTA	Leaf rust	6B	30.2	GENE-3872_608	9.1		Zhang et al	seed_base.json
+V2654	Lr-6BS.1	MTA	Leaf rust	6B	133.1712	BobWhite_c11042_284	5.1		Zhang et al	seed_base.json
+V2655	Lr-6BS.2	MTA	Leaf rust	6B	199.8	TA005139-0719	5.8		Zhang et al	seed_base.json
+V2656	Lr-6BL	MTA	Leaf rust	6B	494.5195	Kukri_c11397_1347	21.7		Zhang et al	seed_base.json
+V2657	QLr-6BL	MTA	Leaf rust	6B	688.3	BS00034554_51	5.6		Zhang et al	seed_base.json
+V2658	-	MTA	Leaf rust	6B	716.0	33694_6B			Joukhadar et al	seed_base.json
+V2659	qNV.Lr-6B.2	MTA	Leaf rust	6B	722.5502	2341955			Riaz et al	seed_base.json
+V2660	-	MTA	Leaf rust	6D	328.3501	GENE-4153_101	27		Leonova et al	seed_base.json
+V2661	-	MTA	Leaf rust	6D	482.2441	BS00063175_51	27		Leonova et al	seed_base.json
+V2662	-	MTA	Leaf rust	6D	492.5768	BobWhite_c13435_700	48		Leonova et al	seed_base.json
+V2663	-	MTA	Leaf rust	6D	494.5846	BS00070856_51	29		Leonova et al	seed_base.json
+V2664	QLr.uga-7AS	MTA	Leaf rust	7A	5.3	IWA7201	76.5		Sapkota et al	seed_base.json
+V2665	QLr-7AS	MTA	Leaf rust	7A	30.8	Tdurum_contig85217_286	5.5		Zhang et al	seed_base.json
+V2666	qNV.Lr-7A.1	MTA	Leaf rust	7A	36.0974	3021391			Riaz et al	seed_base.json
+V2667	-	MTA	Multiple rusts	7A	232.75	BobWhite_c24063_231			Zatybekov et al	seed_base.json
+V2668	-	MTA	Multiple rusts	7A	565.35	TA003458-0086			Zatybekov et al	seed_base.json
+V2669	QLr-7AL	MTA	Leaf rust	7A	619.2	RAC875_ c57656_170	7.1		Zhang et al	seed_base.json
+V2670	-	MTA	Leaf rust	7A	725.7296	IWB34640			Baranwal et al	seed_base.json
+V2671	Lr-7BS	MTA	Leaf rust	7B	1.0	Excalibur_c3489_182	8.4		Zhang et al	seed_base.json
+V2672	QLr.uga-7BL	MTA	Leaf rust	7B	7.2	IWA6401	544.14		Sapkota et al	seed_base.json
+V2673	QLr-7BS	MTA	Leaf rust	7B	190.3	BobWhite_rep_ c66957_84	4.8		Zhang et al	seed_base.json
+V2674	Lr-7BL.1	MTA	Leaf rust	7B	608.9	TA005844-0160	5.9		Zhang et al	seed_base.json
+V2675	-	MTA	Leaf rust	7B	699.15	IWB68677			Baranwal et al	seed_base.json
+V2676	Lr-7BL.2	MTA	Leaf rust	7B	756.7533	Excalibur_c26939_295	6.2		Zhang et al	seed_base.json
+V2677	-	MTA	Leaf rust	7D	45.5	27288_7D			Joukhadar et al	seed_base.json
+V2678	qNV.Lr-7D	MTA	Leaf rust	7D	48.9567	cssfr5			Riaz et al	seed_base.json
+V2679	Lr-7DL.1	MTA	Leaf rust	7D	519.1008	D_GDS7LZN01CWBG5_74	5.3		Zhang et al	seed_base.json
+V2680	Lr-7DL.2	MTA	Leaf rust	7D	618.3	Ku_c48337_1131	5.4		Zhang et al	seed_base.json
+V2681	QYr.nwafu-1AS	MTA	Stripe rust	1A	28.72	AX-109565026	3		Wu et al	seed_base.json
+V2682	-	MTA	Stripe rust	1A	63.3	53455_1A			Joukhadar et al	seed_base.json
+V2683	QYr.nwafu-1AL	MTA	Stripe rust	1A	556.3	AX-108783897	2.9		Wu et al	seed_base.json
+V2684	QYr.hbaas-1BS	MTA	Stripe rust	1B	9.7	IWB45438	6.7		Jia et al	seed_base.json
+V2685	QYr.nwafu-1BS.1	MTA	Stripe rust	1B	17.54	AX-109418656	4.4		Wu et al	seed_base.json
+V2686	QYr.nwafu-1BS.2	MTA	Stripe rust	1B	39.83	AX-108898523	6.7		Wu et al	seed_base.json
+V2687	QYr.nwafu-1BS.3	MTA	Stripe rust	1B	203.1	AX-110711112	4.9		Wu et al	seed_base.json
+V2688	QYr.nwafu-1BL	MTA	Stripe rust	1B	326.0	AX-109873988	5.2		Wu et al	seed_base.json
+V2689	QYr-1B	MTA	Stripe rust	1B	331.5762	Excalibur_c18876_334	4.9		Zhang et al	seed_base.json
+V2690	-	MTA	Stripe rust	1B	397.67	542318	8.6		Messoadi et al	seed_base.json
+V2691	QYr-1BL.1	MTA	Stripe rust	1B	592.0	IAAV8693	6.3		Zhang et al	seed_base.json
+V2692	QYr.nmbu.1B	MTA	Stripe rust	1B	629.0	AX-158521173—Tdurum_contig65853_242			Lin et al	seed_base.json
+V2693	-	MTA	Stripe rust	1B	670.2	46596_1B			Joukhadar et al	seed_base.json
+V2694	QYr-1BL.2	MTA	Stripe rust	1B	684.7996	IAAV4884	5.8		Zhang et al	seed_base.json
+V2695	QYr.nwafu-1DS.1	MTA	Stripe rust	1D	2.49	AX-94849392	6.1		Wu et al	seed_base.json
+V2696	QYr-1DS	MTA	Stripe rust	1D	8.5934	wsnp_Ku_c3682_6786230	7.5		Zhang et al	seed_base.json
+V2697	QYr.hbaas-1DS	MTA	Stripe rust	1D	8.6	IWA1787	6		Jia et al	seed_base.json
+V2698	-	MTA	Stripe rust	1D	100.82	596610	7.8		Messoadi et al	seed_base.json
+V2699	QYr.nwafu-1DS.2	MTA	Stripe rust	1D	134.45	AX-108917513	3.6		Wu et al	seed_base.json
+V2700	QYr.nwafu-2AS	MTA	Stripe rust	2A	1.5	AX-108928357	3.3		Wu et al	seed_base.json
+V2701	QYr.hbaas-2AS	MTA	Stripe rust	2A	13.8	IWB25308	6		Jia et al	seed_base.json
+V2702	QYr.nmbu.2A.1	MTA	Stripe rust	2A	55.0	AX-94639471—RAC875_ c4015_2175			Lin et al	seed_base.json
+V2703	QYr-2AL.1	MTA	Stripe rust	2A	505.5607	GENE-1350_36	7.5		Zhang et al	seed_base.json
+V2704	QYr.nmbu.2A.2	MTA	Stripe rust	2A	723.0	wsnp_Ex_ c16627_25162391 - AX-94482613			Lin et al	seed_base.json
+V2705	-	MTA	Stripe rust	2A	726.08	725783	7.5		Messoadi et al	seed_base.json
+V2706	QYr-2AL.2	MTA	Stripe rust	2A	735.6	wsnp_Ex_c24964_34219020	5		Zhang et al	seed_base.json
+V2707	-	MTA	Stripe rust	2A	736.6	47194_2A			Joukhadar et al	seed_base.json
+V2708	QYr.nwafu-2BS.1	MTA	Stripe rust	2B	34.06	AX-95244139	4.2		Wu et al	seed_base.json
+V2709	-	MTA	Stripe rust	2B	64.09	412394	8.5		Messoadi et al	seed_base.json
+V2710	QYr.nwafu-2BS.2	MTA	Stripe rust	2B	153.86	AX-94487286	3		Wu et al	seed_base.json
+V2711	-	MTA	Stripe rust	2B	157.7	RAC875_c1226_652	6		Shahinnia et al	seed_base.json
+V2712	-	MTA	Stripe rust	2B	439.2	IAAV1743	6		Shahinnia et al	seed_base.json
+V2713	-	MTA	Stripe rust	2B	440.2	Ra_c6266_136	6		Shahinnia et al	seed_base.json
+V2714	QYr.hbaas-2BL	MTA	Stripe rust	2B	453.3	IWA586	6.9		Jia et al	seed_base.json
+V2715	-	MTA	Stripe rust	2B	547.1	Jagger_c6853_60	6		Shahinnia et al	seed_base.json
+V2716	-	MTA	Stripe rust	2B	553.6	RFL_Contig4718_1269	5		Shahinnia et al	seed_base.json
+V2717	-	MTA	Stripe rust	2B	584.82	951688	7.4		Messoadi et al	seed_base.json
+V2718	-	MTA	Stripe rust	2B	698.0	35962_2B			Joukhadar et al	seed_base.json
+V2719	QYr.nmbu.2B.1	MTA	Stripe rust	2B	716.5	AX-94833805—BS00067907_51			Lin et al	seed_base.json
+V2720	QYr-2BS.1	MTA	Stripe rust	2B	764.8928	Excalibur_c36070_300	8		Zhang et al	seed_base.json
+V2721	QYr.nwafu-2BL	MTA	Stripe rust	2B	796.8	AX-94915683	2.6		Wu et al	seed_base.json
+V2722	QYr.nwafu-2DS	MTA	Stripe rust	2D	5.92	AX-110483654	4.7		Wu et al	seed_base.json
+V2723	QYr.nmbu.2D	MTA	Stripe rust	2D	34.0	PpdDD001			Lin et al	seed_base.json
+V2724	-	MTA	Stripe rust	2D	498.27	709240	5.1		Messoadi et al	seed_base.json
+V2725	-	MTA	Stripe rust	2D	633.88	836912	7.6		Messoadi et al	seed_base.json
+V2726	QYr.nmbu.3A.1	MTA	Stripe rust	3A	7.0	AX-158577637—AX-158577605			Lin et al	seed_base.json
+V2727	QYr.nmbu.3A.2	MTA	Stripe rust	3A	481.5	AX-94458766—wsnp_JD_ c5699_6859527			Lin et al	seed_base.json
+V2728	QYr.hbaas-3AL	MTA	Stripe rust	3A	502.8	IWB70396	7.4		Jia et al	seed_base.json
+V2729	QYr-3AL	MTA	Stripe rust	3A	715.1268	Kukri_c18258_440	6.1		Zhang et al	seed_base.json
+V2730	QYr.nwafu-3AL	MTA	Stripe rust	3A	721.32	AX-109327388	3.1		Wu et al	seed_base.json
+V2731	qNV.Yr-3A.5	MTA	Stripe rust	3A	738.9	1237203			Jambuthenne et al	seed_base.json
+V2732	qNV.Yr-3B	MTA	Stripe rust	3B	5.3	2307351			Jambuthenne et al	seed_base.json
+V2733	QYr-3BS	MTA	Stripe rust	3B	6.078	wsnp_Ex_c8360_14085858	4.7		Zhang et al	seed_base.json
+V2734	QYr.nwafu-3BS	MTA	Stripe rust	3B	8.77	AX-110739849	1.8		Wu et al	seed_base.json
+V2735	QYr.hbaas-3BS	MTA	Stripe rust	3B	9.1	IWB12253	5.5		Jia et al	seed_base.json
+V2736	-	MTA	Stripe rust	3B	35.6	62488_3B			Joukhadar et al	seed_base.json
+V2737	-	MTA	Stripe rust	3B	739.04	907150	7		Messoadi et al	seed_base.json
+V2738	QYr-3BL	MTA	Stripe rust	3B	759.8682	Kukri_c41129_344	4.9		Zhang et al	seed_base.json
+V2739	QYr.nwafu-3BL	MTA	Stripe rust	3B	791.26	AX-109859163	1.7		Wu et al	seed_base.json
+V2740	QYr.nmbu.3B	MTA	Stripe rust	3B	818.5	AX-94390743—AX-158579096			Lin et al	seed_base.json
+V2741	-	MTA	Stripe rust	3D	18.7	589106	7		Messoadi et al	seed_base.json
+V2742	qNV.Yr-3D.1	MTA	Stripe rust	3D	374.0	992483			Jambuthenne et al	seed_base.json
+V2743	qNV.Yr-3D.2	MTA	Stripe rust	3D	582.5	1228106			Jambuthenne et al	seed_base.json
+V2744	QYr.nmbu.3D	MTA	Stripe rust	3D	610.0	AX-94580748			Lin et al	seed_base.json
+V2745	QYr-4AL	MTA	Stripe rust	4A	27.2721	GENE-3043_279	6.5		Zhang et al	seed_base.json
+V2746	qNV.Yr-4A.2	MTA	Stripe rust	4A	252.7	1131408			Jambuthenne et al	seed_base.json
+V2747	QYr.nmbu.4A	MTA	Stripe rust	4A	631.0	Kukri_c33315_159—Kukri_rep_ c109463_264			Lin et al	seed_base.json
+V2748	qNV.Yr-4A.1	MTA	Stripe rust	4A	668.4	1120960			Jambuthenne et al	seed_base.json
+V2749	-	MTA	Stripe rust	4A	670.0	55279_4A			Joukhadar et al	seed_base.json
+V2750	QYr.nwafu-4AL	MTA	Stripe rust	4A	686.38	AX-109357331	2.1		Wu et al	seed_base.json
+V2751	-	MTA	Stripe rust	4B	447.5425	IWB49052			Baranwal et al	seed_base.json
+V2752	QYr.hbaas-4BL.1	MTA	Stripe rust	4B	531.3	IWB73717	6.9		Jia et al	seed_base.json
+V2753	QYr.hbaas-4BL.2	MTA	Stripe rust	4B	558.1	IWB63337	5.1		Jia et al	seed_base.json
+V2754	QYr-4BL.1	MTA	Stripe rust	4B	562.7698	Ra_c15473_681	5.2		Zhang et al	seed_base.json
+V2755	QYr.hbaas-4BL.3	MTA	Stripe rust	4B	579.4	IWB32927	5.8		Jia et al	seed_base.json
+V2756	-	MTA	Stripe rust	4B	581.1	AX-94684920	6		Shahinnia et al	seed_base.json
+V2757	QYr-4BL.2	MTA	Stripe rust	4B	588.1813	Ex_c9296_605	6.3		Zhang et al	seed_base.json
+V2758	QYr.nwafu-4BL	MTA	Stripe rust	4B	640.1	AX-89362089	3.4		Wu et al	seed_base.json
+V2759	qNV.Yr-4D.1	MTA	Stripe rust	4D	158.4	3021792			Jambuthenne et al	seed_base.json
+V2760	QYr.nmbu.4D	MTA	Stripe rust	4D	439.0	AX-94680941			Lin et al	seed_base.json
+V2761	qNV.Yr-4D.2	MTA	Stripe rust	4D	439.3	1117919			Jambuthenne et al	seed_base.json
+V2762	QYr.hbaas-4DL	MTA	Stripe rust	4D	477.9	IWB44356	6.2		Jia et al	seed_base.json
+V2763	QYr.nwafu-5AS	MTA	Stripe rust	5A	26.45	AX-89369801	1.4		Wu et al	seed_base.json
+V2764	QYr-5AS	MTA	Stripe rust	5A	30.0	RAC875_c61887_194	6.4		Zhang et al	seed_base.json
+V2765	QYr.nmbu.5A.1	MTA	Stripe rust	5A	489.0	Tdurum_contig59338_1902			Lin et al	seed_base.json
+V2766	QYr.nmbu.5A.2	MTA	Stripe rust	5A	505.5	AX-109326625—TA004548-0753			Lin et al	seed_base.json
+V2767	qNV.Yr-5A	MTA	Stripe rust	5A	524.8	1127003			Jambuthenne et al	seed_base.json
+V2768	QYr.nwafu-5AL	MTA	Stripe rust	5A	538.85	AX-108821981	4.8		Wu et al	seed_base.json
+V2769	-	MTA	Stripe rust	5A	605.0	61206_5A			Joukhadar et al	seed_base.json
+V2770	-	MTA	Stripe rust	5A	609.87	IWB10765			Baranwal et al	seed_base.json
+V2771	-	MTA	Stripe rust	5A	708.4	41078_5A			Joukhadar et al	seed_base.json
+V2772	qNV.Yr-5B.1	MTA	Stripe rust	5B	15.3	1088238			Jambuthenne et al	seed_base.json
+V2773	QYr.nwafu-5BS	MTA	Stripe rust	5B	40.79	AX-95658136	1.2		Wu et al	seed_base.json
+V2774	qNV.Yr-5B.2	MTA	Stripe rust	5B	42.3	1125706			Jambuthenne et al	seed_base.json
+V2775	qNV.Yr-5B.3	MTA	Stripe rust	5B	54.2	1104944			Jambuthenne et al	seed_base.json
+V2776	-	MTA	Stripe rust	5B	485.57	954980	7.6		Messoadi et al	seed_base.json
+V2777	QYr-5BL.1	MTA	Stripe rust	5B	511.7	BobWhite_c6094_447	9.7		Zhang et al	seed_base.json
+V2778	QYr.nmbu.5B.1	MTA	Stripe rust	5B	516.5	AX-108953209—wsnp_Ku_ c14202_22436656			Lin et al	seed_base.json
+V2779	QYr.nwafu-5BL	MTA	Stripe rust	5B	522.83	AX-111247705	6.2		Wu et al	seed_base.json
+V2780	QYr.nmbu.5B.2	MTA	Stripe rust	5B	546.0	Fcp001			Lin et al	seed_base.json
+V2781	-	MTA	Stripe rust	5B	551.67	583038	9.3		Messoadi et al	seed_base.json
+V2782	qNV.Yr-5B.4	MTA	Stripe rust	5B	590.0	1107669			Jambuthenne et al	seed_base.json
+V2783	QYr-5BL.2	MTA	Stripe rust	5B	698.0683	BobWhite_c32785_874	5		Zhang et al	seed_base.json
+V2784	QYr.nwafu-5DS	MTA	Stripe rust	5D	33.7	AX-89648518	5.3		Wu et al	seed_base.json
+V2785	qNV.Yr-5D	MTA	Stripe rust	5D	424.0	991465			Jambuthenne et al	seed_base.json
+V2786	-	MTA	Stripe rust	6A	436.09	IWB22858			Baranwal et al	seed_base.json
+V2787	QYr.nwafu-6AS	MTA	Stripe rust	6A	562.27	AX-109992036	3.3		Wu et al	seed_base.json
+V2788	QYr.nmbu.6A	MTA	Stripe rust	6A	605.0	AX-158600183—AX-95182345			Lin et al	seed_base.json
+V2789	-	MTA	Stripe rust	6A	609.4	Tdurum_contig29607_413	8		Shahinnia et al	seed_base.json
+V2790	-	MTA	Stripe rust	6A	611.3	Jagger_c1423_102	5		Shahinnia et al	seed_base.json
+V2791	-	MTA	Stripe rust	6A	611.3	GENE-4167_145	6		Shahinnia et al	seed_base.json
+V2792	qNV.Yr-6A	MTA	Stripe rust	6A	616.3	3022417			Jambuthenne et al	seed_base.json
+V2793	QYr-6BS	MTA	Stripe rust	6B	8.8	RAC875_c58425_286	5.3		Zhang et al	seed_base.json
+V2794	qNV.Yr-6B.1	MTA	Stripe rust	6B	18.0	1121581			Jambuthenne et al	seed_base.json
+V2795	qNV.Yr-6B.2	MTA	Stripe rust	6B	20.7	1229248			Jambuthenne et al	seed_base.json
+V2796	QYr.nmbu.6B	MTA	Stripe rust	6B	103.5	BS00022823_51—Tdurum_contig43872_549			Lin et al	seed_base.json
+V2797	qNV.Yr-6B.3	MTA	Stripe rust	6B	117.1	2290856			Jambuthenne et al	seed_base.json
+V2798	QYr.nwafu-6BS	MTA	Stripe rust	6B	146.84	AX-94832659	3		Wu et al	seed_base.json
+V2799	qNV.Yr-6B.4	MTA	Stripe rust	6B	576.5	1058394			Jambuthenne et al	seed_base.json
+V2800	QYr.nwafu-6BL	MTA	Stripe rust	6B	711.76	AX-94925274	4.6		Wu et al	seed_base.json
+V2801	qNV.Yr-6B.5	MTA	Stripe rust	6B	715.8	1109194			Jambuthenne et al	seed_base.json
+V2802	QYr.hbaas-6DS	MTA	Stripe rust	6D	6.0	IWB60233	5.2		Jia et al	seed_base.json
+V2803	-	MTA	Stripe rust	6D	317.41	589104	7.1		Messoadi et al	seed_base.json
+V2804	QYr.nwafu-6DL	MTA	Stripe rust	6D	457.24	AX-109450046	4.6		Wu et al	seed_base.json
+V2805	-	MTA	Stripe rust	6D	461.39	IWB21245			Baranwal et al	seed_base.json
+V2806	-	MTA	Stripe rust	7A	34.92	IWB10757			Baranwal et al	seed_base.json
+V2807	-	MTA	Stripe rust	7A	90.7	46670_7A			Joukhadar et al	seed_base.json
+V2808	-	MTA	Stripe rust	7A	110.07	939658	7.2		Messoadi et al	seed_base.json
+V2809	QYr.nwafu-7AS	MTA	Stripe rust	7A	133.03	AX-109436402	1.6		Wu et al	seed_base.json
+V2810	-	MTA	Stripe rust	7A	207.9	196716	7.1		Messoadi et al	seed_base.json
+V2811	-	MTA	Stripe rust	7A	515.2	BS00093016_51	5		Shahinnia et al	seed_base.json
+V2812	QYr-7A	MTA	Stripe rust	7A	553.4	wsnp_bq170165A_Ta_1_1	4.5		Zhang et al	seed_base.json
+V2813	QYr.nwafu-7AL	MTA	Stripe rust	7A	569.4	AX-108869002	3.2		Wu et al	seed_base.json
+V2814	qNV.Yr-7A.1	MTA	Stripe rust	7A	648.3	1244188			Jambuthenne et al	seed_base.json
+V2815	QYr-7AL.1	MTA	Stripe rust	7A	670.8	JD_c1201_631	9.2		Zhang et al	seed_base.json
+V2816	qNV.Yr-7A.2	MTA	Stripe rust	7A	712.3	1090077			Jambuthenne et al	seed_base.json
+V2817	QYr-7AL.2	MTA	Stripe rust	7A	721.9	Tdurum_contig66023_89	5.7		Zhang et al	seed_base.json
+V2818	QYr.nmbu.7A	MTA	Stripe rust	7A	727.5	Kukri_c18148_913—RFL_Contig2814_604			Lin et al	seed_base.json
+V2819	QYr.nmbu.7B	MTA	Stripe rust	7B	62.0	Kukri_c14766_484			Lin et al	seed_base.json
+V2820	QYr.nwafu-7BS	MTA	Stripe rust	7B	134.02	AX-111450131	2.1		Wu et al	seed_base.json
+V2821	qNV.Yr-7B.2	MTA	Stripe rust	7B	138.7	1059624			Jambuthenne et al	seed_base.json
+V2822	qNV.Yr-7B.1	MTA	Stripe rust	7B	170.5	1126816			Jambuthenne et al	seed_base.json
+V2823	QYr.nwafu-7BC	MTA	Stripe rust	7B	329.36	AX-94443704	3.6		Wu et al	seed_base.json
+V2824	-	MTA	Stripe rust	7B	416.63	IWA6589			Baranwal et al	seed_base.json
+V2825	qNV.Yr-7B.3	MTA	Stripe rust	7B	614.1	3026338			Jambuthenne et al	seed_base.json
+V2826	QYr-7BL.1	MTA	Stripe rust	7B	631.5484	wsnp_Ex_c10550_17231294	6		Zhang et al	seed_base.json
+V2827	QYr-7BL.2	MTA	Stripe rust	7B	678.6	Excalibur_rep_c74778_252	6.1		Zhang et al	seed_base.json
+V2828	-	MTA	Stripe rust	7B	686.7	AX-95154562	7		Shahinnia et al	seed_base.json
+V2829	QY.rhbaas-7BL	MTA	Stripe rust	7B	704.3	IWB64121	5.5		Jia et al	seed_base.json
+V2830	QYr.nwafu-7BL	MTA	Stripe rust	7B	708.96	AX-109913626	2.4		Wu et al	seed_base.json
+V2831	qNV.Yr-7B.4	MTA	Stripe rust	7B	718.1	1066421			Jambuthenne et al	seed_base.json
+V2832	qNV.Yr-7D.1	MTA	Stripe rust	7D	65.9	1105401			Jambuthenne et al	seed_base.json
+V2833	qNV.Yr-7D.2	MTA	Stripe rust	7D	103.6	2303363			Jambuthenne et al	seed_base.json
+V2834	-	MTA	Stripe rust	7D	414.3	AX-94720261	5		Shahinnia et al	seed_base.json
+V2835	QYr.nwafu-7DL	MTA	Stripe rust	7D	619.89	AX-111225948	1.7		Wu et al	seed_base.json
+V2836	EWYP1B.1	MTA	Stem rust	1B	10.7285	wsnp_Ku_c13229_21142792	7.14		Shewabez et al	seed_base.json
+V2837	EWYP1B.3	MTA	Stem rust	1B	316.9171	RAC875_c32894_1038	8.83		Shewabez et al	seed_base.json
+V2838	EWYP1B.2	MTA	Stem rust	1B	329.49	BobWhite_c22266_315	8.16		Shewabez et al	seed_base.json
+V2839	EWYP1B.4	MTA	Stem rust	1B	532.57	Kukri_c73734_175	8.37		Shewabez et al	seed_base.json
+V2840	EWYP1B.5	MTA	Stem rust	1B	629.26	BS00072791_51	7.61		Shewabez et al	seed_base.json
+V2841	-	MTA	Stem rust	1D	28.5	42165_1D			Joukhadar et al	seed_base.json
+V2842	QSr.nbpgr-2AL-4117-6	MTA	Stem rust	2A	767.01	AX-95113306	21		Pradhan et al	seed_base.json
+V2843	QSr.nbpgr-2AL-40A	MTA	Stem rust	2A	778.92	AX-95243730	39		Pradhan et al	seed_base.json
+V2844	-	MTA	Stem rust	2B	429.1	68403_2B			Joukhadar et al	seed_base.json
+V2845	QSr.nbpgr-2B-4117-6L	MTA	Stem rust	2B	549.19	AX-94563497	22		Pradhan et al	seed_base.json
+V2846	-	MTA	Stem rust	2B	689.9	20781_2B			Joukhadar et al	seed_base.json
+V2847	-	MTA	Stem rust	2D	33.9	26920_2D			Joukhadar et al	seed_base.json
+V2848	QSr.nbpgr-2DL-4117-6	MTA	Stem rust	2D	552.14	AX-95156431	22		Pradhan et al	seed_base.json
+V2849	EWYP3A	MTA	Stem rust	3A	102.21	Tdurum_contig777_260	7.12		Shewabez et al	seed_base.json
+V2850	QSr.nbpgr-3AS-40A	MTA	Stem rust	3A	128.52	AX-94821106	38		Pradhan et al	seed_base.json
+V2851	-	MTA	Stem rust	3A	543.7	67654_3A			Joukhadar et al	seed_base.json
+V2852	QSr.nbpgr-3AL-11	MTA	Stem rust	3A	739.95	AX-94681641	30		Pradhan et al	seed_base.json
+V2853	EWYP3B.1	MTA	Stem rust	3B	5.59	Tdurum_contig12899_342	6.9		Shewabez et al	seed_base.json
+V2854	EWYP3B.2	MTA	Stem rust	3B	7.37	tplb0059m03_622	5.95		Shewabez et al	seed_base.json
+V2855	-	MTA	Stem rust	3B	34.7	36792_3B			Joukhadar et al	seed_base.json
+V2856	QSr.nbpgr-3BL_11	MTA	Stem rust	3B	802.93	AX-94752977	31		Pradhan et al	seed_base.json
+V2857	QSr.nbpgr-3BL_40-3	MTA	Stem rust	3B	816.52	AX-94642697	25		Pradhan et al	seed_base.json
+V2858	QSr.nbpgr-3DS_11	MTA	Stem rust	3D	6.4	AX-95206580	31		Pradhan et al	seed_base.json
+V2859	QSr.nbpgr-3DL_APR	MTA	Stem rust	3D	417.5	AX-95214876	9		Pradhan et al	seed_base.json
+V2860	-	MTA	Stem rust	3D	613.7	46823_3D			Joukhadar et al	seed_base.json
+V2861	EWYP4A	MTA	Stem rust	4A	9.93	Tdurum_contig59603_74	6.4		Shewabez et al	seed_base.json
+V2862	QSr.nbpgr-4AL_APR	MTA	Stem rust	4A	599.32	AX-94492677	10		Pradhan et al	seed_base.json
+V2863	EWYP4B	MTA	Stem rust	4B	232.88	Excalibur_c29127_552	7.26		Shewabez et al	seed_base.json
+V2864	-	MTA	Stem rust	5A	582.1	81111_5A			Joukhadar et al	seed_base.json
+V2865	QSr.nbpgr-5BS_APR	MTA	Stem rust	5B	38.36	AX-94706157	11		Pradhan et al	seed_base.json
+V2866	EWYP5B	MTA	Stem rust	5B	571.48	RAC875_c30011_426	5.77		Shewabez et al	seed_base.json
+V2867	-	MTA	Stem rust	5D	448.9	61732_5D			Joukhadar et al	seed_base.json
+V2868	QSr.nbpgr-5DL_11	MTA	Stem rust	5D	458.68	AX-95240567	30		Pradhan et al	seed_base.json
+V2869	-	MTA	Stem rust	6A	2.2	10737_6A			Joukhadar et al	seed_base.json
+V2870	QSr.nbpgr-6AS_11	MTA	Stem rust	6A	2.73	AX-95148675	33		Pradhan et al	seed_base.json
+V2871	-	MTA	Stem rust	6A	11.2	41193_6A			Joukhadar et al	seed_base.json
+V2872	QSr.nbpgr-6AL_APR	MTA	Stem rust	6A	584.99	AX-95630259	9		Pradhan et al	seed_base.json
+V2873	-	MTA	Stem rust	6A	600.4	21222_6A			Joukhadar et al	seed_base.json
+V2874	-	MTA	Stem rust	6A	615.8	44475_6A			Joukhadar et al	seed_base.json
+V2875	QSr.nbpgr-6DS_40-3	MTA	Stem rust	6D	55.93	AX-95252437	21		Pradhan et al	seed_base.json
+V2876	QSr.nbpgr-6DL-4117-6	MTA	Stem rust	6D	460.74	AX-94541860	21		Pradhan et al	seed_base.json
+V2877	-	MTA	Stem rust	7A	35.6	40828_7A			Joukhadar et al	seed_base.json
+V2878	-	MTA	Stem rust	7A	701.6	39818_7A			Joukhadar et al	seed_base.json
+V2879	-	MTA	Stem rust	7B	136.3	46358_7B			Joukhadar et al	seed_base.json
+V2880	QSr.nbpgr-7BS_APR	MTA	Stem rust	7B	200.9	AX-95092109	12		Pradhan et al	seed_base.json
+V2881	-	MTA	Stem rust	7B	716.3	19742_7B			Joukhadar et al	seed_base.json
+V2882	-	MTA	Stem rust	7D	58.3	3122_7D			Joukhadar et al	seed_base.json
+V2883	QSr.nbpgr-7DS_APR	MTA	Stem rust	7D	92.64	AX-94512213	14		Pradhan et al	seed_base.json
+R98-001	QLr.B22-1A	QTL	Leaf rust	1A	570.0473	Xgwm99	3.3		Naz et al	seed_live.json
+R98-002	QLr.hbu-2BS.1	QTL	Leaf rust	2B		Xgwm410–Xwmc770	38.3	LOD 37.9	Qi et al	seed_live.json
+R98-003	QLr.hebau-2DS	QTL	Leaf rust	2D		Xgwm261–Xgwm484	3.5	LOD 3.4	Zhang et al	seed_live.json
+R98-004	Lr66	DG	Leaf rust	3A	214.1427	Xgwm674			Marais et al	seed_live.json
+R98-005	QLr.cim-3DC	QTL	Leaf rust	3D	109.5544	gwm341–barc1119	23.3	LOD 16.9	Lan et al	seed_live.json
+R98-006	-	QTL	Leaf rust	4B	59.6052	gwm368–gwm540a	10.7	LOD 5.8	Schnurbusch et al	seed_live.json
+R98-007	-	QTL	Leaf rust	4B	59.6052	Xgwm368	6.1	LOD 2.8	William et al	seed_live.json
+R98-008	QLr.hebau-4B	QTL	Leaf rust	4B		Xgwm251–Xgwm149	18.3	LOD 6.8	Xu et al	seed_live.json
+R98-009	Lr25	DG	Leaf rust	4B	568.5561	Xgwm251			Singh et al	seed_live.json
+R98-010	QLr.ubo-7B.1	QTL	Leaf rust	7B	97.9399	Xwmc405.1–Xgwm573	19.4	LOD 4.6	Maccaferri et al	seed_live.json
+R98-011	-	QTL	Leaf rust	7B	97.9399	sfr.BE427461–gwm573b	8.8	LOD 4.8	Schnurbusch et al	seed_live.json
+R98-012	-	QTL	Stripe rust	2A		wmc382–gwm071d	27	LOD 6.2	Christiansen et al	seed_live.json
+R98-013	QYr.uga-2AS	QTL	Stripe rust	2A	28.2049	Xbarc124–Xgwm359	56	LOD 25.6	Hao et al	seed_live.json
+R98-014	QYr.inra-2AL	QTL	Stripe rust	2A	716.5455	gpw4496–gwm294	3.87	LOD 4.27	Paillard et al	seed_live.json
+R98-015	QYr.ucw-2BS	QTL	Stripe rust	2B	73.6179	gwm429–barc230	4.5	LOD 5.9	Lowe et al	seed_live.json
+R98-016	QYrlu.cau-2BS2	QTL	Stripe rust	2B	100.848	Xgwm148–Xabrc167	41.5	LOD 8.8	Guo et al	seed_live.json
+R98-017	QYr.caas-2BS.1	QTL	Stripe rust	2B	100.848	Xgwm148–Xwmc360	29.9	LOD 9.66	Bin et al	seed_live.json
+R98-018	Yr41	DG	Stripe rust	2B	95.3352	Xgwm410			Luo et al	seed_live.json
+R98-019	QYr.caas-2DS	QTL	Stripe rust	2D		Xcfd51–Xgwm261	9.9	LOD 8	Lu et al	seed_live.json
+R98-020	QYr.cim-3DC	QTL	Stripe rust	3D	109.5544	gwm341–barc1119	8.9	LOD 4.5	Lan et al	seed_live.json
+R98-021	QYrid.ui-4A	QTL	Stripe rust	4A	51.139	Xgwm165–Xgwm495	7	LOD 3	Chen et al	seed_live.json
+R98-022	Yr62	DG	Stripe rust	4B	568.5561	Xgwm251–Xgwm192			Lu et al	seed_live.json
+R98-023	QYr.ufs-4B	QTL	Stripe rust	4B		Xgwm165–Xgwm495	11.7	LOD 7.6	Agenbag et al	seed_live.json
+R98-024	QYr.caas-4BL	QTL	Stripe rust	4B		Xgwm165–Xgwm149	5.1	LOD 3.57	Lu et al	seed_live.json
+R98-025	QYrus.vt-4BL	QTL	Stripe rust	4B		gwm165–gwm149	82.5	LOD 31.5	Christopher et al	seed_live.json
+R98-026	QYrhm.nwafu-4B	QTL	Stripe rust	4B		IWB61846–Xgwm251	8	LOD 3.2	Yuan et al	seed_live.json
+R98-027	Yr46	DG	Stripe rust	4D		Xgwm165–Xgwm192			Herrera-Foessel	seed_live.json
+R98-028	Yr-tem-5B.1	QTL	Stripe rust	5B	315.5345	barc89–wms67	37.33	LOD 4.44	Feng et al	seed_live.json
+R98-029	QYr.inra-5BL.1	QTL	Stripe rust	5B	504.3019	Xgwm639a–Xgwm639c	26	LOD 9.7	Mallard et al	seed_live.json
+R98-031	-	QTL	Stripe rust	6A	579.1258	Xwmc201–Xgwm570	8.5	LOD 3.6	Yuan et al	seed_live.json
+R98-032	-	QTL	Stripe rust	6B	88.9987	gwm518–wmc341	25	LOD 6.26	Christiansen et al	seed_live.json
+R98-033	QYrpi.vt-6BL	QTL	Stripe rust	6B	430.0822	wpt7935–gwm88	13.5	LOD 5.3	Christopher et al	seed_live.json
+R98-034	QYrst.wgp.6BS.1	QTL	Stripe rust	6B	44.5042	Xgwm132–Xgwm705	43	LOD 8.31	Santra et al	seed_live.json
+R98-035	QYr.sgi-7A.2	QTL	Stripe rust	7A	681.3885	gwm332–wPt3226	10	LOD 5.2	Prins et al	seed_live.json
