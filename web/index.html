@@ -903,7 +903,38 @@ const inl=document.getElementById("seed").textContent.trim();
 try{const x=new XMLHttpRequest();x.open("GET","seed_fields.json",false);x.send();if(x.status===200){const F=JSON.parse(x.responseText);const FR=F.records||{};SEED.reports.forEach(r=>{const f=FR[r.id];if(!f)return;if(f.donor&&!r.donor)r.donor=f.donor;if(f.country&&!r.country)r.country=f.country;});Object.entries(F.sources||{}).forEach(([k,v])=>{if(SEED.sources[k]&&v.country&&!SEED.sources[k].country)SEED.sources[k].country=v.country;if(SEED.sources[k]&&v.race&&!SEED.sources[k].race)SEED.sources[k].race=v.race;if(SEED.sources[k]&&v.donor&&!SEED.sources[k].donor)SEED.sources[k].donor=v.donor;});}}catch(e){}
 }  /* end of the seed-file fallback */
 const donorOf=r=>r.donor||((typeof st!=="undefined"&&st.sources&&st.sources[r.source])||{}).donor||"";const isAP=d=>/^Association panel/.test(d||"");const countryOf=r=>r.country||((st.sources[r.source]||{}).country)||"";
-const RACE_BIO=["Necrotroph","Hemibiotroph","Biotroph","Virus","Bacterium","Nematode","Insect"];const raceOf=r=>{const d=(typeof DIS!=="undefined"?DIS:[]).find(x=>x[0]===r.disease);if(!d||!RACE_BIO.includes(d[2]))return"Not applicable (not a pathogen or pest trait)";let v=r.race||((st.sources[r.source]||{}).race)||"";if(!v)return"Not available";return v;};const raceMuted=v=>/^(Not |Natural field)/.test(v);
+const RACE_BIO=["Necrotroph","Hemibiotroph","Biotroph","Virus","Bacterium","Nematode","Insect"];
+/* A paper on several diseases stores one race field for all of them. Where the field names the pathogen,
+   either as a label (Pst: ... ; Pt: ...) or as a prefix on each code (YR_110S119, LR_77-5, SR_40A), a record
+   is shown only the races of its own pathogen. Where nothing says which race belongs to which pathogen, the
+   whole field is shown and said to cover every pathogen in the paper, because guessing would be worse. */
+const RACE_TAG={"stripe rust":/^(pst|psh|yr)$/i,"leaf rust":/^(pt|lr)$/i,"stem rust":/^(pgt|sr)$/i,"stripe rust (yellow rust)":/^(pst|psh|yr)$/i,
+  "powdery mildew":/^(bgt|pm)$/i,"fusarium head blight":/^(fg|fhb)$/i,"septoria tritici blotch":/^(zt|stb)$/i,"tan spot":/^(ptr|ts)$/i};
+const ANYTAG=/\b(Pst|Pgt|Pt|Bgt|Fg|Psh|Zt|Ptr|YR|LR|SR|PM|FHB|STB|TS)\s*:/i;
+function raceForTrait(v,dis){const m=RACE_TAG[String(dis||"").toLowerCase()];if(!v)return v;
+  if(ANYTAG.test(v)){const parts=v.split(/\s*;?\s*(?=\b(?:Pst|Pgt|Pt|Bgt|Fg|Psh|Zt|Ptr|YR|LR|SR|PM|FHB|STB|TS)\s*:)/i).filter(Boolean);
+    if(parts.length>1||/:/.test(parts[0]||"")){
+      const keep=parts.filter(x=>{const t=(x.match(/^\s*([A-Za-z]+)\s*:/)||[])[1];return m&&t&&m.test(t);});
+      if(!m)return {text:v,all:true};
+      if(!keep.length)return {text:"",none:true};
+      v=keep.map(x=>x.replace(/^\s*[A-Za-z]+\s*:\s*/,"").replace(/[;,\s]+$/,"")).join("; ");}}
+  const tok=v.split(/\s*[;,]\s*/).filter(Boolean);
+  if(m&&tok.some(t=>/^(YR|LR|SR|PM|FHB|STB|TS)_/i.test(t))){
+    const keep=tok.filter(t=>{const p=(t.match(/^([A-Za-z]+)_/)||[])[1];return p?m.test(p):false;});
+    return {text:keep.map(t=>t.replace(/^[A-Za-z]+_/,"")).join("; "),none:!keep.length};}
+  return {text:v};}
+let _SRCDIS=null;
+function srcPathogens(src){if(!_SRCDIS){_SRCDIS=Object.create(null);const bio=new Set((typeof DIS!=="undefined"?DIS:[]).filter(x=>RACE_BIO.includes(x[2])).map(x=>x[0]));
+  Object.values(st.reports).forEach(r=>{if(!r.source||!bio.has(r.disease))return;(_SRCDIS[r.source]=_SRCDIS[r.source]||new Set()).add(r.disease);});}
+  return _SRCDIS[src]||new Set();}
+const raceOf=r=>{const d=(typeof DIS!=="undefined"?DIS:[]).find(x=>x[0]===r.disease);if(!d||!RACE_BIO.includes(d[2]))return"Not applicable (not a pathogen or pest trait)";
+  let v=r.race||((st.sources[r.source]||{}).race)||"";if(!v)return"Not available";
+  const o=raceForTrait(v,r.disease);if(!o)return v;
+  if(!o.none&&!o.all&&o.text===v&&srcPathogens(r.source).size>1)
+    return o.text+" (the paper covers "+[...srcPathogens(r.source)].join(" and ")+", and does not say which race belongs to which)";
+  if(o.none)return "Not reported for this disease in the paper";
+  if(o.all)return o.text+" (the paper lists races for more than one pathogen and does not say which belongs to which)";
+  return o.text;};const raceMuted=v=>/^(Not |Natural field)/.test(v);
 const st={reports:{},sources:{},papers:Object.assign({},SEED.livePapers||{}),changes:[],live:false,db:null,user:null,canWrite:false,canEdit:false,uid:null,
   asm:MAIN,dOn:new Set(DIS.map(d=>d[0])),sort:{k:"chr",dir:1},sel:null,pStat:""};
 SEED.reports.forEach(r=>st.reports[r.id]=r);
