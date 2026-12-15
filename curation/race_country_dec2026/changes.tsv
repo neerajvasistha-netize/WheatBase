@@ -1,0 +1,493 @@
+field	action	source_key	doi	old	new	confidence	evidence
+country	set	EX_10_7717_PEERJ_12350	10.7717/peerj.12350	USA	United States	high	"country: ""hard red winter wheat (HRWW) cultivars in the Southern Great Plains of the United States"" (M&M); sites: ""planted in five locations including Bushland,"
+country	set	EX_10_1016_J_FCR_2013_08_004	10.1016/j.fcr.2013.08.004	Australia	India	high	"country: ""at Varanasi, India"" (Results); site: ""Agricultural Research Farm, Institute of Agricultural Sciences, Banaras Hindu University, Varanasi"" (M&M 2.2); p"
+country	left as is (paper names none)	EX_10_2135_CROPSCI2014_02_0162	10.2135/cropsci2014.02.0162	China	China		unverified: Methods give no country
+country	set	EX_10_5504_BBEQ_2013_0008	10.5504/bbeq.2013.0008	USA	Japan	high	"race: none (domestication traits); country: ""trait measurements were performed at Kobe University, Kobe, Japan"" (Phenotypic assessment); panel: ""144 F2 plants w"
+country	set	EX_10_3923_PJBS_2022_516_530	10.3923/pjbs.2022.516.530	Mexico, Egypt	Egypt	high	"race: none (heat/drought yield traits); country: ""evaluated at Assiut ... and Nubariah ... under two sowing dates ... two seasons 2017/2018 and 2018/2019"" (M&M)"
+country	set	EX_10_1016_J_PLGENE_2026_100614	10.1016/j.plgene.2026.100614	Morocco / Egypt / Lebanon / Sudan	Morocco	high	"race: none (drought/heat yield traits); country: ""Merchouch and Sidi El Aidi (Morocco), Wad Medani (Sudan), Sids (Egypt), and Terbol ... (Lebanon)"" (2.1); panel"
+country	set	EX_10_1002_CSC2_20157	10.1002/csc2.20157	Australia	Canada	high	"race: none (agronomic traits); country: ""evaluated at the Edmonton Research Station ... Edmonton, Canada"" (2.1); panel: ""204 recombinant inbred lines (RILs) obt"
+country	left as is (paper names none)	EX_10_1139_G2012_028	10.1139/g2012-028	USA	USA		unverified: Methods give no country
+race	set	EX_10_1002_TPG2_20105	10.1002/tpg2.20105		Seedling: races TTKSK (isolate 04KEN156/04); JRCQC (isolate 09ETH08-1); TKTTF (isolate 13ETH18-1); TTRTF (isolate 14GEO189-1). Adult plant field: race TKTTF (TKTTF_MS18 bulk of isolates ETH-9TZaTX25, SR-BA-14, SR-BA-28, AM-S, AM-14, AM#-a1, Am-03; TKTTF_MS19 bulk of isolates AM-A4, Am-A17, AM-B28, DZ-A-8, DZ-A25, Gonder-A-2); race JRCQC (JRCQC_MS19 and JRCQC_MS20 trials bulk of isolates Ku#3, Ku#22, Ku#30, Am#6, BD#30)	medium	"race: ""evaluated against four Pgt races ... TTKSK, JRCQC, TKTTF, and TTRTF"" (M&M 2.1.1); country: ""biosafety level-3 greenhouse facility at the University of Mi"
+country	set	EX_10_1002_TPG2_20105	10.1002/tpg2.20105		USA	medium	"race: ""evaluated against four Pgt races ... TTKSK, JRCQC, TKTTF, and TTRTF"" (M&M 2.1.1); country: ""biosafety level-3 greenhouse facility at the University of Mi"
+country	left as is (paper names none)	EX_10_2135_CROPSCI2005_07_0206TPG	10.2135/cropsci2005.07.0206tpg	China, USA	China, USA		unverified: Methods give no country
+country	set	EX_10_1002_CSC2_70022	10.1002/csc2.70022	USA, Poland	USA	high	"race: ""roughly equiproportional mixture of six F. graminearum isolates"" (p. 4, M&M); country: ""Cunningham Research Station in Kinston, NC in 2018-2019"" (p. 3, M"
+country	left as is (paper names none)	EX_10_1016_J_JIA_2023_04_017	10.1016/j.jia.2023.04.017	China	China		unverified: Methods give no country
+country	set	EX_10_1093_AOB_MCZ041	10.1093/aob/mcz041	China	Beijing	medium	"country: ""grown at Shunyi Experiment Station, Beijing"" (p. 3, M&M); panel: ""323 winter wheat accessions"" (p. 3, M&M)"
+country	left as is (paper names none)	EX_10_1016_J_JIA_2023_06_030	10.1016/j.jia.2023.06.030	China	China		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1126_SCIADV_ADG1012	10.1126/sciadv.adg1012	China	China		unverified: Methods give no country
+country	set	EX_10_1002_AGG2_70299	10.1002/agg2.70299	Australia, Ethiopia	Ethiopia	high	"country: ""three key bread wheat-growing agro-ecological zones under rain-fed condition in Ethiopia"" (M&M 2.1); panel: ""A total of 220 bread wheat genotypes were"
+country	left as is (paper names none)	EX_10_3389_FPLS_2026_1847734	10.3389/fpls.2026.1847734	China	China		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1111_PCE_70332	10.1111/pce.70332	China	China		unverified: Methods give no country
+country	set	EX_10_1071_CP13349	10.1071/cp13349	Italy	Italy; Spain; Morocco; Tunisia; Syria; Lebanon	high	"race: not applicable; country: ""eight Mediterranean locations ... in Italy, Spain, Morocco, Tunisia, Syria and Lebanon"" (M&M, Field experiments); panel: ""RIL po"
+country	left as is (paper names none)	EX_10_1126_SCIADV_ADG1012	10.1126/sciadv.adg1012	China	China		unverified: Methods give no country
+race	set	EX_10_2135_CROPSCI2004_0704	10.2135/cropsci2004.0704		RWA biotype-1 population (described by Liu et al. 2002)	medium	"race: ""The RWA biotype-1 population used in this study"" (M&M); country: no experiment location stated in Methods; panel: ""Eleven mapping populations, each consi"
+country	left as is (paper names none)	EX_10_2135_CROPSCI2004_0704	10.2135/cropsci2004.0704	USA, South Africa	USA, South Africa		unverified: Methods give no country
+race	set	EX_10_1186_S12864_019_6005_6	10.1186/s12864-019-6005-6		mixed urediniospores of local Pst races: CYR32; CYR33; CYR34; G22-14; Su11-4; Su11-5; Su11-7 (mixture)	medium	"race: ""inoculated with mixed urediniospores of the local Pst races, including CYR32, CYR33, CYR34"" (Methods); country: ""Chongzhou ... in 2017 (CZ17) and 2018 (C"
+country	left as is (paper names none)	EX_10_1186_S12864_019_6005_6	10.1186/s12864-019-6005-6	China	China		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1002_STAR_201600077	10.1002/star.201600077	China	China		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1111_PBR_70011	10.1111/pbr.70011	China	China		unverified: Methods give no country
+race	set	EX_10_1094_PHYTO_12_16_0444_R	10.1094/phyto-12-16-0444-r		P. triticina race BBBQJ (single-pustule isolate CA1.2); P. graminis f. sp. tritici race TTKSK (isolate 04KEN156/04); for parental Lr gene check: P. triticina races BBBSJ; CBBQS; BBB/BN_Lr61 vir	high	"race: ""P. triticina race BBBQJ"" and ""P. graminis f. sp. tritici race TTKSK (isolate 04KEN156/04)"" (Methods); country: ""Agricultural Experiment Station Greenhous"
+country	left as is (paper names none)	EX_10_1094_PHYTO_12_16_0444_R	10.1094/phyto-12-16-0444-r	USA, Australia, Ethiopia	USA, Australia, Ethiopia		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_2135_CROPSCI2010_06_0359	10.2135/cropsci2010.06.0359	USA	USA		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1002_CSC2_20432	10.1002/csc2.20432	USA	USA		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_2135_CROPSCI2011_03_0172	10.2135/cropsci2011.03.0172	USA	USA		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1534_GENETICS_109_107706	10.1534/genetics.109.107706	China, Iran, Japan	China, Iran, Japan		unverified: Methods give no country
+country	set	EX_10_1002_TPG2_20394	10.1002/tpg2.20394		Germany	high	"race: not applicable; country: ""experimental station of Campus Klein-Altendorf, University of Bonn (50.61 N, 6.99 E ... Germany)"" (M&M 2.1); panel: ""A total of "
+country	set	EX_10_1002_CSC2_20745	10.1002/csc2.20745	USA, Canada, Japan	USA	medium	"race: ""showed the presence of speckled snow mold (Typhula spp.)"" (M&M 2.2); country: ""planted near Waterville and Mansfield, WA, where snow mold occurs frequent"
+race	set	EX_10_1111_PPA_13130	10.1111/ppa.13130		Strain F0609	high	"race: ""The F0609 strain, with strong pathogenicity"" (M&M); country: ""two locations (Xuanwu and Luhe) in Nanjing, China"" (M&M); panel: ""A RIL population derived "
+race	set	EX_10_1111_PBR_13057	10.1111/pbr.13057		mixture of four Fusarium graminearum strains (strain names not given in text); spray inoculation: strain not stated	medium	"race: ""mixture of four Fusarium graminearum strains using the single spikelet inoculation"" (2.2, M&M); country: ""disease nursery of Yangzhou Experimental Statio"
+country	set	EX_10_1111_PBR_13057	10.1111/pbr.13057	China, USA	China	medium	"race: ""mixture of four Fusarium graminearum strains using the single spikelet inoculation"" (2.2, M&M); country: ""disease nursery of Yangzhou Experimental Statio"
+country	left as is (paper names none)	EX_10_1155_2011_302543	10.1155/2011/302543	USA, UK	USA, UK		unverified: Methods give no country
+race	set	EX_10_1111_PBR_13247	10.1111/pbr.13247		isolate FC46 (Hohenheim 2020, 2021); isolate Fc91015 (Tulln 2021)	high	"race: ""artificial inoculation was performed with Fusarium culmorum isolate FC46"" (2.1, M&M); country: ""in Germany: Stuttgart-Hohenheim ... and in Austria: Tulln"
+country	set	EX_10_1111_PBR_13247	10.1111/pbr.13247	Germany / Austria	Germany	high	"race: ""artificial inoculation was performed with Fusarium culmorum isolate FC46"" (2.1, M&M); country: ""in Germany: Stuttgart-Hohenheim ... and in Austria: Tulln"
+country	left as is (paper names none)	EX_10_1094_PHYTO_02_16_0054_FI	10.1094/phyto-02-16-0054-fi	Germany, Turkey	Germany, Turkey		unverified: Methods give no country
+race	set	EX_10_1002_CSC2_70104	10.1002/csc2.70104		Great Plains (GP) biotype	medium	"race: ""Insects in this colony are of the Great Plains (GP) biotype"" (M&M 2.2); country: ""maintained in a greenhouse at 20 +/- 2 C"" no site (M&M 2.3); panel: ""BP"
+country	left as is (paper names none)	EX_10_1002_CSC2_70104	10.1002/csc2.70104	USA, Russia	USA, Russia		unverified: Methods give no country
+country	set	EX_10_1139_G10_066	10.1139/g10-066	China, USA	China	medium	"race: not applicable; country: ""planted in both Beijing and Luoyang (Henan Province) in 2006"" (M&M); panel: ""BC5F2 population of 85 plants"" (Plant materials)"
+country	set	EX_10_1002_TPG2_20030	10.1002/tpg2.20030	China	Pakistan	high	"race: not applicable; country: ""performed at the experimental field of the Department of Plant Sciences, Quaid-i-Azam University, Islamabad, Pakistan"" (M&M 2.1)"
+country	left as is (paper names none)	EX_10_2135_CROPSCI2013_08_0526	10.2135/cropsci2013.08.0526	China	China		unverified: Methods give no country
+country	set	EX_10_1002_CSC2_20038	10.1002/csc2.20038	China (Anyang, Henan; Suixi, Anhui)	China	medium	"race: not applicable; country: ""grown ... at Anyang in Henan Province and Suixi in Anhui Province"" (M&M 2.1); panel: ""A total of 166 elite bread wheat cultivars"
+country	set	EX_10_2298_GENSR20107B	10.2298/gensr20107b	USA	Saudi Arabia	high	"race: not applicable; country: ""at King Saud University (Riyadh, Saudi Arabia) ... Al-Qassim University (Buraydah, Saudi Arabia)"" (M&M); panel: ""population of 1"
+race	set	EX_10_1094_PHYTO_04_19_0143_R	10.1094/phyto-04-19-0143-r		races PSTv-4; PSTv-14; PSTv-18; PSTv-37; PSTv-40 (seedling tests); adult-plant field trials by natural infection, race not stated	high	"race: ""tested with P. striiformis f. sp. tritici races PSTv-4, PSTv-14, PSTv-18, PSTv-37, and PSTv-40"" (M&M); country: ""Spillman Agronomy Farm ... near Pullman,"
+country	set	EX_10_1094_PHYTO_04_19_0143_R	10.1094/phyto-04-19-0143-r	USA	United States	high	"race: ""tested with P. striiformis f. sp. tritici races PSTv-4, PSTv-14, PSTv-18, PSTv-37, and PSTv-40"" (M&M); country: ""Spillman Agronomy Farm ... near Pullman,"
+country	set	EX_10_1002_CSC2_20307	10.1002/csc2.20307	USA	United States	medium	"race: ""most aggressive local isolates of Fusarium graminearum were chosen"" (M&M 2.2); country: ""Kinston, NC ... Salisbury, MD; and Blacksburg, VA"" (M&M 2.1); pa"
+country	left as is (paper names none)	EX_10_1016_J_PLGENE_2023_100437	10.1016/j.plgene.2023.100437	Iran	Iran		unverified: Methods give no country
+country	set	EX_10_1111_PBR_70104	10.1111/pbr.70104	South Korea	Korea	high	"race: n/a; country: ""field trials were conducted across three distinct locations in Korea: Namyangju, Jeonju and Jinju"" (M&M 2.1); panel: ""a diverse panel of 28"
+race	set	EX_10_1002_CSC2_21026	10.1002/csc2.21026		strains F4; F15; F34; F7136 (four locally isolated highly virulent strains)	medium	"race: ""four locally isolated highly virulent strains F4, F15, F34, and F7136"" (2.3); country: ""Yangzhou experimental station"" (2.2, no country named); panel: ""w"
+country	left as is (paper names none)	EX_10_1002_CSC2_21026	10.1002/csc2.21026	China	China		unverified: Methods give no country
+country	left as is (paper names none)	P95_s2095311916613795	10.1016/s2095-3119(16	China	China		unverified: Methods give no country
+country	left as is (paper names none)	P95_s2095311916613771	10.1016/s2095-3119(16	China	China		unverified: Methods give no country
+country	left as is (paper names none)	P95_s2095311916616106	10.1016/s2095-3119(16	China	China		unverified: Methods give no country
+country	left as is (paper names none)	DX_WB_B17_0803	10.1016/s2095-3119(16	China	China		unverified: Methods give no country
+country	left as is (paper names none)	DX_WB_B17_0804	10.1016/s2095-3119(16	China	China		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1007_S00122_020_03740_8	10.1007/s00122-020-03740-8	Australia	Australia		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1590_1678_4685_GMB_2016_0207	10.1590/1678-4685-gmb-2016-0207	China	China		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1139_G03_089	10.1139/g03-089	USA, Canada	USA, Canada		unverified: Methods give no country
+race	set	EX_10_1002_CSC2_21060	10.1002/csc2.21060		isolates E09 and E20 (mixture of two highly virulent isolates; used for the 287-cultivar panel only)	medium	"race: ""inoculated with mixture of two highly virulent isolate, E09 and E20"" (p.2943, M&M 2.2); country: ""Xinxiang (Henan province), Shangqiu (Henan province), L"
+race	set	EX_10_30848_PJB2022_4_11	10.30848/pjb2022-4(11		races PSTv-101 (octal 161266); PSTv-76 (571262); PSTv-220 (541760); PSTv-221 (561242) at seedling stage; field Pakistan: spore suspension of multiple diverse races preserved at CDRI (mixed inoculum, no race codes; virulent to all 18 Yr differentials except Yr5, Yr10, Yr15, YrSP)	high	"race: ""four Pakistani Pst isolates representing four predominant races (Table 1)"" (M&M, Table 1); country: ""conducted in the greenhouse at Crop Disease Research"
+country	set	EX_10_30848_PJB2022_4_11	10.30848/pjb2022-4(11	USA, Pakistan, Morocco	Pakistan	high	"race: ""four Pakistani Pst isolates representing four predominant races (Table 1)"" (M&M, Table 1); country: ""conducted in the greenhouse at Crop Disease Research"
+country	set	EX_10_1111_J_1399_3054_2006_00841_X	10.1111/j.1399-3054.2006.00841.x	USA	Israel	high	"country: ""the University of Haifa, Israel (Mt. Carmel ...)"" (M&M, Plant material and experimental design); panel: ""homozygous RSLs: RSL14, RSL28 and RSL77"" plus"
+race	set	EX_10_1002_CSC2_70020	10.1002/csc2.70020		biotype Great Plains (GP)	medium	"race: ""HF biotype GP was used to infest the wheat seedlings"" (M&M 2.2); panel: ""a mapping population of 178 RILs"" (M&M 2.1); country: greenhouse location not st"
+country	left as is (paper names none)	EX_10_1002_CSC2_70020	10.1002/csc2.70020	USA, UK, Pakistan	USA, UK, Pakistan		unverified: Methods give no country
+race	set	EX_10_1111_PPA_13278	10.1111/ppa.13278		isolates Py6025 (i1); Py0925 (i2)	medium	"race: ""two isolates of MoT"" Py6025 (i1) and Py0925 (i2) (M&M 2.2); panel: ""doubled-haploid (DH) population with 107 lines"" (M&M 2.1); country: growth chamber lo"
+country	left as is (paper names none)	EX_10_1111_PPA_13278	10.1111/ppa.13278	India, UK, Mexico	India, UK, Mexico		unverified: Methods give no country
+race	set	EX_10_1002_PS_7598	10.1002/ps.7598		progeny of a single S. avenae individual (descendant of field-collected Yangling aphids); no biotype code	high	"race: ""progeny of a single S. avenae individual"" (M&M 2.3); sites: ""grown in Luoyang ... Henan province, during the 2021-2022"" (M&M 2.2); panel: ""163 wheat vari"
+country	left as is (paper names none)	EX_10_1002_JSF2_192	10.1002/jsf2.192	Australia, Mexico	Australia, Mexico		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1111_J_1439_0523_2005_01070_X	10.1111/j.1439-0523.2005.01070.x	UK, Italy	UK, Italy		unverified: Methods give no country
+race	set	EX_10_2135_CROPSCI2015_06_0390	10.2135/cropsci2015.06.0390		Mixture of four isolates: FG1; FG2; FG2-23; 10INSWF P5-2 (mycelia of the four isolates mixed and cultured together)	medium	"race: ""four F. graminearum isolates collected in Indiana: FG1, FG2, and FG2-23"" (M&M); country: ""Agronomy Center for Research and Education, Purdue University, "
+country	left as is (paper names none)	EX_10_2135_CROPSCI2015_06_0390	10.2135/cropsci2015.06.0390	China, USA, Poland	China, USA, Poland		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1016_J_CJ_2023_10_014	10.1016/j.cj.2023.10.014	China	China		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_1071_CP18321	10.1071/cp18321	China	China		unverified: Methods give no country
+race	set	EX_10_2135_CROPSCI2010_03_0135	10.2135/cropsci2010.03.0135		Fusarium culmorum isolate FC46	high	"race: ""highly aggressive Fusarium culmorum isolate (FC46)"" (M&M); country: ""five locations in Germany"" (M&M Field Design); panel: ""Anthus (N = 60) and one with "
+country	set	EX_10_2135_CROPSCI2010_03_0135	10.2135/cropsci2010.03.0135	Germany, Mexico	Germany	high	"race: ""highly aggressive Fusarium culmorum isolate (FC46)"" (M&M); country: ""five locations in Germany"" (M&M Field Design); panel: ""Anthus (N = 60) and one with "
+country	left as is (paper names none)	EX_10_1016_J_JPLPH_2013_10_001	10.1016/j.jplph.2013.10.001	USA, Germany, Japan	USA, Germany, Japan		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_2135_CROPSCI2015_05_0325	10.2135/cropsci2015.05.0325	USA, Canada	USA, Canada		unverified: Methods give no country
+race	set	EX_10_1094_MPMI_10_12_0235_R	10.1094/mpmi-10-12-0235-r		isolate Fg4	medium	"race: ""Fusarium graminearum isolate Fg4 was used to introduce"" (M&M); panel: ""Samples collected at 24 hai from the 80 RIL"" (M&M); country: greenhouse location n"
+country	left as is (paper names none)	EX_10_1094_MPMI_10_12_0235_R	10.1094/mpmi-10-12-0235-r	USA	USA		unverified: Methods give no country
+country	left as is (paper names none)	EX_10_2135_CROPSCI2001_1750	10.2135/cropsci2001.1750	Canada	Canada		unverified: Methods give no country
+race	set	EX_10_1111_PPA_70089	10.1111/ppa.70089		pathotype 21-0 (culture #330); pathotype 34-1,2,5,7 (culture #661)	medium	"race: ""were tested with two pathotypes"" (2.1, M&M); isolate origin: ""Both pathotypes originated"" (2.1, M&M); country: ""are maintained in liquid nitrogen at Plan"
+country	set	EX_10_1111_PPA_70089	10.1111/ppa.70089	Australia, Canada, Mexico	Australia	medium	"race: ""were tested with two pathotypes"" (2.1, M&M); isolate origin: ""Both pathotypes originated"" (2.1, M&M); country: ""are maintained in liquid nitrogen at Plan"
+country	left as is (paper names none)	EX_10_1139_G04_098	10.1139/g04-098	Canada	Canada		unverified: Methods give no country
+race	set	EX_10_1016_J_CJ_2022_09_007	10.1016/j.cj.2022.09.007		Mixture of four F. graminearum strains (strain names not given)	medium	"race: ""mixture of four F."" graminearum strains (2.3 M&M); country: ""Sihong experimental station (SH)"" in Jiangsu province (2.2 M&M); panel: ""A total of 205 F10 "
+country	left as is (paper names none)	EX_10_1016_J_PLANTSCI_2011_03_020	10.1016/j.plantsci.2011.03.020	China	China		unverified: Methods give no country
+country	set	EX_10_3724_SP_J_1006_2021_01053	10.3724/sp.j.1006.2021.01053	China, Mexico	China	medium	"race: none; country: ""种植于江苏省南京市"" (M&M 1.4); panel: ""NIL-ND 南大 2419 Nanda 2419 中优 9507 Zhongyou 9507"" (Table 1)"
+race	set	Kawaguchi2024BS	10.1270/jsbbs.23079		Pathotype I (Tsukuba isolate); Pathotype II (Date isolate); Pathotype III (Yanagawa isolate) in inoculation tests; field Pathotype III (Yanagawa) and Pathotype II (Date, Obihiro)	high	"race: ""isolates from Tsukuba (Pathotype I),"" (M&M); country: ""Fukuoka Prefecture, Kyushu region (33.1°N, 130.4°E)"" (M&M); panel: ""In the 151 RILs (F10) populati"
+race	set	EX_10_1111_PBR_12005	10.1111/pbr.12005		Mixture of four F. graminearum isolates (isolate codes Not reported)	medium	"race: ""of four F. graminearum isolates with a spore concentration of"" (M&M); country: ""plots were planted in Ridgetown, Ontario, in sin-"" (M&M, agronomy trials)"
+country	set	EX_10_1111_PBR_12005	10.1111/pbr.12005	USA, Canada	Canada	medium	"race: ""of four F. graminearum isolates with a spore concentration of"" (M&M); country: ""plots were planted in Ridgetown, Ontario, in sin-"" (M&M, agronomy trials)"
+race	set	EX_10_2135_CROPSCI2011_06_0331	10.2135/cropsci2011.06.0331		biotype RWA2	high	"race: \""Seven-day-old seedlings were infested with RWA2\"" (M&M); country: \""CSU Insectary greenhouse under ambient conditions\"" (M&M); panel: \""selfed to produc"
+country	set	EX_10_2135_CROPSCI2011_06_0331	10.2135/cropsci2011.06.0331	USA, Iran	United States	high	"race: \""Seven-day-old seedlings were infested with RWA2\"" (M&M); country: \""CSU Insectary greenhouse under ambient conditions\"" (M&M); panel: \""selfed to produc"
+race	set	EX_10_1007_S13353_020_00607_Y	10.1007/s13353-020-00607-y		Turkish cereal cyst nematode population (no pathotype named)	high	"race: ""The set was tested on a Turkish cereal cyst nematode"" (M&M); country: ""Agricultural Research Institute (TZARI) in Eskisehir, Turkey"" (M&M); panel: ""A set"
+country	set	EX_10_1007_S13353_020_00607_Y	10.1007/s13353-020-00607-y	Turkey (Eskisehir)	Turkey	high	"race: ""The set was tested on a Turkish cereal cyst nematode"" (M&M); country: ""Agricultural Research Institute (TZARI) in Eskisehir, Turkey"" (M&M); panel: ""A set"
+race	set	EX_10_1111_J_1439_0523_2004_00995_X	10.1111/j.1439-0523.2004.00995.x		greenbug clone characterized as biotype C; Russian wheat aphid: one clone isolated from the field (no biotype given)	medium	"race: biotype: ""biotype C (Castro et al. 1999)"" (M&M, Aphid populations); site: ""under natural conditions at La Plata"" (M&M); panel: ""A mapping population of 10"
+country	left as is (paper names none)	EX_10_1111_J_1439_0523_2004_00995_X	10.1111/j.1439-0523.2004.00995.x	UK, Argentina	UK, Argentina		unverified: Methods give no country
+race	set	V_Kalia2018	10.1111/pbr.12586	Not specified in extracted text	isolate AZ-00 of race 1	medium	"race: ""isolate AZ-00 of race 1 of Ptr"" (M&M 2.2); inoculation: ""at seedling stage in the greenhouse"" (M&M 2.2); panel: ""consisting of 140 families was"" (M&M 2.2"
+country	left as is (paper names none)	V_Kalia2018	10.1111/pbr.12586	USA	USA		unverified: Methods give no country
+race	set	EX_10_1111_PBR_12586	10.1111/pbr.12586		isolate AZ-00 of race 1	medium	"race: ""isolate AZ-00 of race 1 of Ptr"" (M&M 2.2); inoculation: ""at seedling stage in the greenhouse"" (M&M 2.2); panel: ""consisting of 140 families was"" (M&M 2.2"
+country	left as is (paper names none)	EX_10_1111_PBR_12586	10.1111/pbr.12586	USA, Mexico	USA, Mexico		unverified: Methods give no country
+race	set	EX_10_1111_PBR_12683	10.1111/pbr.12683		single-spore isolate FC46 (=IPO 39-01)	high	"race: ""FC46 (=IPO"" (M&M 2.3); country: ""in Southern Germany"" and ""in Northern Germany in 2017"" (M&M 2.2); panel: ""In this study, 585 winter wheat"" (M&M 2.1)"
+country	set	EX_10_1111_PBR_12683	10.1111/pbr.12683	Germany, Italy	Germany	high	"race: ""FC46 (=IPO"" (M&M 2.3); country: ""in Southern Germany"" and ""in Northern Germany in 2017"" (M&M 2.2); panel: ""In this study, 585 winter wheat"" (M&M 2.1)"
+race	set	EX_10_2135_CROPSCI2003_6440	10.2135/cropsci2003.6440		WCM colonies from Montana (MT), Kansas (KS) and Nebraska (NE); KS colony used for Cmc4 mapping, MT colony for Cmc3 mapping	medium	"race: ""colonies collected from Montana"" (M&M, Phenotypic Screening); inoculation: ""infested with 10 aviruliferous mites"" (M&M); panel: ""population of 63 F2 plan"
+country	left as is (paper names none)	EX_10_2135_CROPSCI2003_6440	10.2135/cropsci2003.6440	USA, Canada	USA, Canada		unverified: Methods give no country
+country	set	EX_10_1071_CP15312	10.1071/cp15312	Australia, France	Australia	low	"race: none stated in Methods; inoculation: ""inoculation of yellow spot pathogen and evaluation of the"" (M&M); country: ""of Western Australia, Crawley, Western A"
+race	set	EX_10_1111_PBR_12383	10.1111/pbr.12383		pathotype MFPS; pathotype TDBG (used singly for seedling screening and as a mixture)	medium	"race: ""pathotypes MFPS or TDBG, both of which are virulent on CS"" (M&M); race: ""mixture of TDBG and MFPS urediniospores urediniospores"" (M&M); panel: ""85–90 F2 "
+country	left as is (paper names none)	EX_10_1111_PBR_12383	10.1111/pbr.12383	USA, Australia, Canada	USA, Australia, Canada		unverified: Methods give no country
+race	cleared (placeholder)	A_FHB_009	10.1007/s10142-005-0007-y	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_STB_024	10.3390/agronomy11061108	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_crown_rot_019	10.1071/ar05419	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_crown_rot_022	10.1007/s00122-010-1296-7	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_multi_002	10.1371/journal.pone.0108179	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_sharp_eyespot_006	10.17221/74/2016-cjgpb	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_sharp_eyespot_012	10.3724/sp.j.1006.2025.51008	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_spot_blotch_021	10.1002/tpg2.20425	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Agostinelli2012	10.1007/s10681-011-0499-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Arseniuk2004	10.1023/b:euph.0000041589.47544.de	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Ban2000Euph	10.1023/a:1003951509797	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Bariana2006TAG	10.1007/s00122-006-0216-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Bernardo2012	10.1007/s11032-011-9565-y	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Buerstmayr1997CRC	10.1007/bf03543826	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Burt2011Pch1	10.1007/s00122-011-1674-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Burt2011TAG	10.1007/s00122-010-1427-1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10013		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10066		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10154		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10167		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10241		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10360		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10499		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10539		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10586		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10600		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10751		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10788		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_11003		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_FHB_005	10.1139/g03-033	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_FHB_006	10.1007/s00122-005-0156-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_FHB_007	10.1007/s00122-004-1772-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_FHB_008	10.1007/s00122-006-0249-7	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_FHB_022	10.1016/j.jia.2024.03.045	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_FHB_024	10.3835/plantgenome2015.04.0028	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_FHB_030	10.3389/fpls.2020.00206	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_FHB_032	10.1094/pdis-06-20-1361-re	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_FHB_049	10.3389/fgene.2022.1039841	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_SNB_005	10.3389/fpls.2018.00881	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_crown_rot_012	10.1111/j.1439-0523.2005.01163.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_crown_rot_024	10.1186/s12864-015-2105-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Aus2023TS	10.1007/s00122-023-04332-y	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	BMC2019FCR	10.1186/s12870-019-1758-2	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10220		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10420		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10498		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10649		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10745		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_11074		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_01220050087z	10.1007/s00122-005-0087-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_01220080850z	10.1007/s00122-008-0850-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_012201525278	10.1007/s00122-015-2527-8	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_01220152606x	10.1007/s00122-015-2606-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_012201832134	10.1007/s00122-018-3213-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_lpone0204362	10.1371/journal.pone.0204362	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_pls201800573	10.3389/fpls.2018.00573	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Chaturvedi2023SR	10.1038/s41598-023-32737-8	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Chen2007MB	10.1007/s11032-006-9049-7	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	K8_06810100240x	10.1007/s10681-010-0240-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	K8_103201401584	10.1007/s11032-014-0158-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_blast_002	10.1038/s41437-021-00480-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10479		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10836		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_11060		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_11182		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_2006_10274		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_023056207513	10.1023/a:1023056207513	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_068100422989	10.1007/s10681-004-2298-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_06810110495x	10.1007/s10681-011-0495-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_06810151612z	10.1007/s10681-015-1612-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_101139g02034	10.1139/g02-034	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_101139g03033	10.1139/g03-033	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_103201401806	10.1007/s11032-014-0180-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_103201502001	10.1007/s11032-015-0200-1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_103201707612	10.1007/s11032-017-0761-2	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_10320190937z	10.1007/s11032-019-0937-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_fcr201603011	10.1016/j.fcr.2016.03.011	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_jcj201310004	10.1016/j.cj.2013.10.004	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Corsi2020TAG	10.1007/s00122-019-03517-8	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Cruppe2023	10.1094/pdis-09-22-2030-re	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Downie2018	10.3389/fpls.2018.00881	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	E7_7001921770	10.1186/s12870-019-2177-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	E7_8020627117	10.1038/s41598-020-62711-7	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	E7_ms20133124	10.3390/ijms20133124	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	EsveltKlos2014	10.1111/ppa.12107	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Fhb9_2DL	10.1016/j.jia.2024.03.045	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Forte2014MB	10.1007/s11032-014-0175-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Fv2022	10.3389/fgene.2022.1039841	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Gahtyari2021	10.3390/plants10050973	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Gholizadeh2025MB	10.1007/s11032-025-01554-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Gilsinger2005TAG	10.1007/s00122-005-1953-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Grausgruber1997CRC	10.1007/bf03543831	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Guo2003TAG	10.1007/s00122-002-1129-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Guo2015TAG	10.1007/s00122-015-2586-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	He2021Her	10.1038/s41437-021-00480-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Herter2018TAG	10.1007/s00122-018-3076-8	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Hubei2020FHB	10.3389/fpls.2020.00206	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Iqbal2022Plants	10.3390/plants11212905	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Jamil2018Phyto	10.1094/phyto-02-18-0047-r	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Jiang2015Hered	10.1038/hdy.2014.104	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Kage2018EJPP	10.1007/s10658-017-1362-y	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Kaur2021FPS	10.3389/fpls.2021.650400	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Kumar2016MB	10.1007/s11032-016-0515-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Leonard2008TAG	10.1007/s00122-007-0664-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Lillemo2013TAG	10.1007/s00122-012-2012-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Lin2021TAG	10.1007/s00122-020-03686-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Lin2022TAG	10.1007/s00122-022-04210-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Liu2008CRC	10.1556/crc.36.2008.suppl.b.15	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Liu2017BMC	10.1186/s12870-017-1167-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Ma2012Euph	10.1007/s10681-011-0414-1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Martin2015TAG	10.1007/s00122-014-2437-1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Mergoum2013CRC	10.1556/crc.2013.0005	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Mohler2002TAG	10.1007/s00122-002-0919-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	NMBU2022FHB	10.1007/s00122-022-04109-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Naz2015PB	10.1111/pbr.12301	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	OA_Brar2018geneti	10.3389/fpls.2018.01497	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	OA_Long2019genome	10.3389/fpls.2019.00596	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_a1009672021411	10.1023/a:1009672021411	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_a1017573726512	10.1023/a:1017573726512	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_ar01040	10.1071/ar01040	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_bf00022299	10.1007/bf00022299	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_bf00222937	10.1007/bf00222937	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_cropsci2007010053	10.2135/cropsci2007.01.0053	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_g88103	10.1139/g88-103	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_genetics1642655	10.1093/genetics/164.2.655	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_j1365313x200301977x	10.1046/j.1365-313x.2003.01977.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_j14390523200701480x	10.1111/j.1439-0523.2007.01480.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s0012200210221	10.1007/s00122-002-1022-1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s0012200211120	10.1007/s00122-002-1112-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s0012200211392	10.1007/s00122-002-1139-2	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s0012200314444	10.1007/s00122-003-1444-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s0012200706546	10.1007/s00122-007-0654-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s0012200807360	10.1007/s00122-008-0736-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s0012200808575	10.1007/s00122-008-0857-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s0012200909620	10.1007/s00122-009-0962-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s0012201115779	10.1007/s00122-011-1577-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s1068100794943	10.1007/s10681-007-9494-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_a1003713219799	10.1023/a:1003713219799	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_bf00021064	10.1007/bf00021064	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_bf00222911	10.1007/bf00222911	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_bf00222919	10.1007/bf00222919	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_cropsci19980011183x00380	10.2135/cropsci1998.0011183x003800010039x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_ijgpb8031	10.31742/ijgpb.80.3.1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_j143905231995tb00753x	10.1111/j.1439-0523.1995.tb00753.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_j17447909200600275x	10.1111/j.1744-7909.2006.00275.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_pbr12674	10.1111/pbr.12674	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_pdis10192198re	10.1094/pdis-10-19-2198-re	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_plantgenome2018080055	10.3835/plantgenome2018.08.0055	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s001220050163	10.1007/s001220050163	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s0012201728686	10.1007/s00122-017-2868-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s0012201831765	10.1007/s00122-018-3176-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s00122019033852	10.1007/s00122-019-03385-2	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s106810131059z	10.1007/s10681-013-1059-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s1103201399033	10.1007/s11032-013-9903-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s1479262112000123	10.1017/s1479262112000123	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s1479262116000460	10.1017/s1479262116000460	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s209531191360297x	10.1016/s2095-3119(13	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PD2023FCR	10.1094/pdis-08-22-1861-re	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PM_006200801350	10.3724/sp.j.1006.2008.01350	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PM_006201101219	10.3724/sp.j.1006.2011.01219	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PM_033019052254	10.1007/s11033-019-05225-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PM_06810110620x	10.1007/s10681-011-0620-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PX_0988113564	10.1007/s001220051427	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PX_22f00c1cc3	10.1007/s00122-017-2980-7	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PX_2e85c2b7b7	10.1186/s12863-019-0736-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PX_650d4556a9	10.1007/s00122-023-04270-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PX_67fc84db45	10.1007/s00122-002-1146-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PX_8e1e29a230	10.1134/s1022795419110085	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PX_c0d85e35dd	10.3389/fpls.2025.1687331	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PX_d43dcab509	10.3390/plants15081264	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PX_dc07d63898	10.1007/s13353-014-0236-7	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PX_e511b3d79d	10.1007/s00122-016-2688-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PY_20fa6b11e1	10.1071/ar07378	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PY_30dc1e9447	10.1111/j.1439-0523.2006.01233.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PZ_022eac55e2	10.1007/s42976-024-00619-y	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PZ_2729e1e56a	10.1007/s00122-018-3067-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PZ_320987648d	10.1007/s00122-018-3265-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PZ_403dacc5e1	10.1007/s10681-021-02856-2	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PZ_95a203a34f	10.1007/s00122-018-3135-1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	QFhb3BL2025	10.1007/s00122-025-04936-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Rahman2021FCR	10.1016/j.fcr.2021.108106	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Rosyara2009TAG	10.1007/s00122-009-1010-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Roy2021FPS	10.3389/fpls.2021.641324	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	S4_P007	10.1371/journal.pone.0108179	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	S4_P011	10.1371/journal.pone.0208196	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	S4_P013	10.1094/phyto-02-18-0047-r	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	S4_P033	10.1186/s12870-017-1167-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	SH_bhadanadkaurpkaurrravatv	10.1111/ppa.14031	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	SH_kaurrvasisthankravatvkmi	10.3390/plants12223864	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	SUP_10_3389_fpls_2025_1604296	10.3389/fpls.2025.1604296	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Seneviratne2024	10.1101/2024.01.24.577084	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Slominska2020TAG	10.1007/s00122-019-03463-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Su2018TAG	10.1007/s00122-018-3159-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Tessmann2019CS	10.2135/cropsci2018.08.0492	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Timonova2013MB	10.1007/s11032-012-9776-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Tsn1B2_2025	10.21203/rs.3.rs-5953910/v1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Ahirwar2018	10.1371/journal.pone.0208196	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Arora2026	10.21203/rs.3.rs-8021535/v1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Basnet2011	10.1007/s10681-011-0495-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Bourdoncle2003	10.1023/a:1023056207513	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Brar2019	10.1186/s12870-019-1782-2	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Buerstmayr2015	10.1007/s00122-015-2527-8	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Cobertera2022	10.21203/rs.3.rs-2055288/v1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Concepcion2024	10.1038/s41598-024-69830-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Draeger2007	10.1007/s00122-007-0592-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_ElDoliefy2020	10.1007/s10681-020-02610-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_ElDoliefy2024	10.1007/s44372-024-00001-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_ErginbasOrakci2018	10.3390/ijms19092666	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Gunnaiah2012	10.1371/journal.pone.0040695	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Guo2006	10.1007/s10681-006-9153-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Halder2019	10.1186/s12870-019-2093-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Hamzehzarghani2008	10.4141/cjps07209	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Holzapfel2008	10.1007/s00122-008-0850-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Hu2020	10.1186/s12870-019-2177-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Karmacharya2026	10.1007/s00122-025-05148-8	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_LemesdaSilva2019	10.1007/s11032-019-0937-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Lewien2018	10.1371/journal.pone.0194698	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Li2019	10.1007/s11032-019-0969-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Li2022	10.1007/s00122-022-04080-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Li2023	10.1007/s00122-023-04380-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Liu2021b	10.1007/s00122-021-03893-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Mekonnen2021	10.3389/fpls.2021.671323	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Miedaner2008	10.1007/s10681-008-9832-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Ning2025	10.1007/s00122-025-04970-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Niwa2014	10.1270/jsbbs.64.90	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_P	10.1007/s10681-015-1539-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_P2025	10.54319/jjbs/180403	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Poole2012	10.1007/s00122-012-1818-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Sari2018	10.1371/journal.pone.0204362	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Sari2019	10.1186/s12864-019-6161-8	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Sidhu2019	10.1371/journal.pone.0214519	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Singh2018	10.3390/ijms19124054	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Soresi2017	10.1556/0806.45.2017.007	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Steed2022	10.3389/fpls.2022.943211	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_SukhwinderSingh2012	10.1371/journal.pone.0038008	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_SzaboHever2018	10.3389/fpls.2018.01829	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_TamburicIlincic2008	10.1007/s10681-008-9747-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Thambugala2020	10.1007/s00122-020-03631-y	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Vasistha2017	10.1007/s10681-017-2051-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Wilde2008	10.1007/s00122-008-0749-8	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Yang2005	10.1007/s00122-005-0087-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Yi2018	10.3389/fpls.2018.00573	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Zakieh2021	10.3389/fpls.2021.705006	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Zhang2004	10.1007/s10681-004-2298-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Zhang2009	10.1007/s11033-009-9809-7	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Zhang2018	10.1007/s11032-017-0761-2	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Zhu2015	10.1007/s10681-015-1612-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Zhu2025	10.1007/s00122-025-04864-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Wilde2007MB	10.1007/s11032-006-9067-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	X5_1849	10.1016/j.heliyon.2023.e15103	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	X5_1919	10.3390/ijms21124497	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Xiao2016MB	10.1007/s11032-016-0472-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Y26_pdis03250615re	10.1094/pdis-03-25-0615-re	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Y26_phyto02250071r	10.1094/phyto-02-25-0071-r	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Y26_s1287002609874z	10.1186/s12870-026-09874-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Y26_s1287002610229x	10.1186/s12870-026-10229-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Y_112	10.21203/rs.3.rs-335212/v1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Y_54	10.1371/journal.pone.0248184	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Y_98	10.21203/rs.3.rs-9610092/v1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Yang2010EJPP	10.1007/s10658-010-9680-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Yang2020Phyto	10.1094/phyto-05-20-0172-r	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Yuan2025MPP	10.1111/mpp.70103	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1004	10.3389/fpls.2020.01318	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1005	10.3390/genes11060699	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1021	10.1007/s10658-019-01829-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1039	10.1094/phyto-02-11-0054	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1104	10.1007/s11032-015-0200-1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1119	10.1002/tpg2.20031	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1123	10.1007/s00122-025-04907-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1174	10.3389/fpls.2024.1409095	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1229	10.1007/s10681-007-9626-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1301	10.3389/fpls.2024.1454473	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1329	10.1007/s13313-022-00873-w	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1340	10.3389/fpls.2021.778472	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1349	10.1007/s00122-018-3213-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1394	10.1371/journal.pone.0240029	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1443	10.1007/s00122-007-0601-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1503	10.1007/s11032-014-0180-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1511	10.21203/rs.3.rs-1965281/v1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Zanke2017TAG	10.1007/s00122-016-2830-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Zhang2009MB	10.1007/s11032-008-9211-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Zheng2015	10.1186/s12864-015-2105-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Zheng2017MB	10.1007/s11032-017-0708-7	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Zhu2014MB	10.1007/s11032-014-0111-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	OA_Sharma2025genome	10.1007/s00122-025-04858-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Pundir2022SR	10.1038/s41598-022-12988-7	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Singh2023FPS	10.3389/fpls.2022.1036064	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Hou2023TAG	10.1007/s00122-023-04289-y	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1328	10.1007/s00122-004-1628-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_FHB_035	10.3389/fpls.2022.946700	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_012200416286	10.1007/s00122-004-1628-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_genes9010019	10.3390/genes9010019	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Kumar2009TAG	10.1007/s00122-008-0938-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_101139g04104	10.1139/g04-104	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Shen2003	10.1007/s00122-002-1133-8	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	OA_Bo2026qtlmap	10.3390/plants15172684	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10114		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGSW_2015		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Hu2019b	10.1186/s12863-019-0748-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10239		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	K8_lpone0203283	10.1371/journal.pone.0203283	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_286301907486	10.1186/s12863-019-0748-6	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10109		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10025		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10031		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10344		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10897		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10933		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Kwiatek2012JPPR	10.2478/v10045-012-0040-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_j14390523200300940x	10.1046/j.1439-0523.2003.00940.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Pu2022	10.3390/plants11151912	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1401	10.3390/life12030372	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PY_8f75801060	10.1111/j.1439-0523.2006.01308.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Y26_plants15152351	10.3390/plants15152351	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_jjia202512048	10.1016/j.jia.2025.12.048	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	OA_Yuan2018qtlmap	10.3389/fpls.2018.00968	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	SH_vasisthankacharyabsravat	10.1111/ppa.70336	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	OA_Liu2018charac	10.3835/plantgenome2017.10.0087	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_crown_rot_020	10.1111/j.1439-0523.2006.01251.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Emebiri2021FPS	10.3389/fpls.2021.675859	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1239	10.3390/ijms22115580	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	SHW_STB2025	10.21203/rs.3.rs-9451480/v1	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Klahr	10.1023/b:molb.0000034075.99093.09	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Li	10.3389/fpls.2024.1457437	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Sheng2014TAG	10.1007/s00122-014-2361-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1347	10.3390/ijms232214233	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Kumar2018PLOS	10.1371/journal.pone.0192261	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	NK_Ciechanowska2022	10.1139/cjps-2022-0023	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CJ_yto12170392r	10.1094/phyto-12-17-0392-r	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_g95009	10.1139/g95-009	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10039	10.1016/j.jcs.06.003	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	ShenOhm2007MB	10.1007/s11032-007-9079-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10785		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_g09076	10.1139/g09-076	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Saintenac2018	10.1038/s41588-018-0051-x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_crown_rot_006	10.1111/pbi.13554	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1285	10.1534/g3.120.401234	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1333	10.1038/s41598-021-86362-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_delBlanco2003	10.1007/s00122-002-1137-4	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10058		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_0301		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10408		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10760		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_11027		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Lu2016	10.1007/s00122-015-2649-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Y26_jcj202605008	10.1016/j.cj.2026.05.008	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_g86087	10.1139/g86-087	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_phyto801129	10.1094/phyto-80-1129	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_j136530591992tb02450x	10.1111/j.1365-3059.1992.tb02450.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_g99113	10.1139/g99-113	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_j14390523200601282x	10.1111/j.1439-0523.2006.01282.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_j14390523201101882x	10.1111/j.1439-0523.2011.01882.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_jnbt201208500	10.1016/j.nbt.2012.08.500	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_6234cjgpb	10.17221/6234-cjgpb	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_spj1145200900044	10.3724/sp.j.1145.2009.00044	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_j01799541200300906x	10.1046/j.0179-9541.2003.00906.x	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_g03101	10.1139/g03-101	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s0042501829983	10.1007/s00425-018-2998-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Y26_phyto05260160r	10.1094/phyto-05-26-0160-r	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_phyto10250323r	10.1094/phyto-10-25-0323-r	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	CGS_10752		Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_pdis02250395re	10.1094/pdis-02-25-0395-re	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1283	10.1007/s10658-019-01795-y	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	A_spot_blotch_027	10.3389/fpls.2023.1098648	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Su2021	10.3389/fgene.2021.699342	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Review2023SB	10.3389/fpls.2023.1098648	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Francki2018	10.1139/gen-2017-0203	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Somers2005TAG	10.1007/s00122-005-0094-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Choura2016	10.1007/s12539-016-0164-9	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	V_Niwa2018	10.1186/s40066-017-0139-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s0012200208793	10.1007/s00122-002-0879-3	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Z_1075	10.1111/pbi.12850	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	SUP_10_1007_s00122_023_04352_8	10.1007/s00122-023-04352-8	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	PY_07cd401942	10.1094/phyto.2004.94.10.1036	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Hayden2004TAG	10.1007/s00122-004-1787-5	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Meyer2011Euph	10.1007/s10681-010-0266-0	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	Yu2008MolBiol	10.1134/s0026893308040043	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P94_s001220070551z	10.1007/s00122-007-0551-z	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_s0012201525367	10.1007/s00122-015-2536-7	Not specified in extracted text			the stored value is not a race
+race	cleared (placeholder)	P95_pl00002918	10.1007/pl00002918	Not specified in extracted text			the stored value is not a race
