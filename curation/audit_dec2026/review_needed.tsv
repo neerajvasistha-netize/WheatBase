@@ -1,0 +1,87 @@
+kind	record	doi	field	in the atlas	audit says	status
+correction	v5-No.1533	10.3389/fpls.2020.00748	Stress / Trait	Stripe rust (Yr); Leaf rust (Lr)	Stripe rust (Yr); Leaf rust (Lr); Stem rust (Sr)	INCORRECT
+correction	v5-No.1240	10.1186/s13104-016-1859-z	Stress / Trait	Stem rust (Sr); Fusarium head blight (FHB); Septoria nodorum blotch (SNB); Grain yield & yield components	Septoria nodorum blotch (SNB)	INCORRECT
+correction	v5-No.1559	10.3389/fpls.2021.777494	Source Filename	Liu et al. (2021).pdf	Liu et al. (2021).pdf (Note: stored in Drive as 'Zhu et al. (2020) [2].pdf')	AMBIGUOUS
+correction	v5-No.1559	10.3389/fpls.2021.777494	Reference (APS Plant Disease Style)	n.d.. Liu et al. (2021).	Liu, Y., Tong, H., Zhu, Z., Chen, L., Zou, J., Zhang, Y., Yang, L., Wu, H., and Gao, C. 2021. Investigation and Genome-Wide Association Analysis of Fusarium See	INCORRECT
+correction	v5-No.1559	10.3389/fpls.2021.777494	Stress / Trait	Fusarium head blight (FHB)	Fusarium seedling blight (FSB)	INCORRECT
+correction	v5-No.1195	10.1186/s12870-017-1167-3	Stress / Trait	Spot blotch (SB)	Black point (kernel discoloration; Bipolaris sorokiniana / Alternaria complex)	INCORRECT
+correction	R0263	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0264	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0265	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0266	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0267	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0268	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0269	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0270	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0271	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0272	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0273	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0274	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0275	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0276	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0277	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0278	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0279	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0280	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0281	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0282	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0283	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0284	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0285	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	R0286	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-068	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-069	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-070	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-071	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-073	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-074	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-075	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-076	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-077	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-078	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-079	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-080	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-081	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-082	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-083	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-084	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-085	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-086	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-087	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-088	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-089	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-090	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-091	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-092	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	S4-093	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	V1100	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	V1101	10.1186/s12870-017-1167-3	Disease	Spot blotch	Black point (expert review: separate from foliar Spot blotch)	EXPERT REVIEW REQUIRED
+correction	v5-No.653	10.1007/s11032-017-0707-8	Source Filename	Habib et al. (2020).pdf	Kankwatsa et al. (2017).pdf (Note: stored in Drive as 'Zhang et al. (2025).pdf')	INCORRECT
+correction	v5-No.653	10.1007/s11032-017-0707-8	Research Conducted Country & Location	USA; Australia	Australia (PBI Cobbitty, NSW)	AMBIGUOUS
+correction	v5-No.973	10.1094/PDIS-11-14-1131-RE	Reference (APS Plant Disease Style)	n.d.. Liu et al. (2015).	Liu, Z., El-Basyoni, I., Kariyawasam, G., Zhang, G., Fritz, A., Hansen, J., Marais, F., Friskop, A., Chao, S., Akhunov, E., and Baenziger, P. S. 2015. Evaluatio	INCORRECT
+unsupported attribution	v5-No.1533	10.3389/fpls.2020.00748	Race / Isolate / Pathotype Utilised	Ug99	Unsupported pathogen race attribution.	INCORRECT
+unsupported attribution	v5-No.1533	10.3389/fpls.2020.00748	Research Conducted Country & Location	Germany; Argentina	Reviewer affiliations misattributed as trial countries.	INCORRECT
+unsupported attribution	v5-No.1598	10.3389/fpls.2023.1223959	Genotype(s) / Loci	Loci/Genes: Pintos	Fabricated/misextracted locus name 'Pintos'.	INCORRECT
+unsupported attribution	R0687	10.3389/fpls.2023.1223959	Locus	Qsnb.cur-2AS2 (0.8-2.4 Mb)	Do not attribute Qsnb.cur-2AS2 to Navathe et al. (2023).	INCORRECT
+unsupported attribution	v5-No.1240	10.1186/s13104-016-1859-z	Stress / Trait & Race	Sr, FHB, Grain yield; TTKSK; Ug99; 12-12	Major unsupported attribution of unphenotyped diseases and races.	INCORRECT
+unsupported attribution	v5-No.1559	10.3389/fpls.2021.777494	Stress / Trait & Panel	FHB; 23/18 accessions; USA	Wrong disease (FHB vs FSB) and wrong panel size (23/18 vs 240).	INCORRECT
+unsupported attribution	v5-No.1195	10.1186/s12870-017-1167-3	Panel & Size	892 RIL; 12 wheat cultivars; Pingzhi	False population size and type.	INCORRECT
+unsupported attribution	K8-083	10.1007/s11032-017-0707-8	Source / Position	wsnp_Ex_c10257_16825240 (436.423 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-084	10.1007/s11032-017-0707-8	Source / Position	wsnp_RFL_Contig345_3579099 (436.423 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-085	10.1007/s11032-017-0707-8	Source / Position	wsnp_Ku_c13449_21442684 (432.9824 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-157	10.1007/s11032-017-0707-8	Source / Position	wsnp_CAP11_c1051_622082 (613.3901 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-158	10.1007/s11032-017-0707-8	Source / Position	wsnp_Ku_rep_c87658_81274182 (613.6993 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-159	10.1007/s11032-017-0707-8	Source / Position	wsnp_Ex_c410_811343 (730.1078 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-196	10.1007/s11032-017-0707-8	Source / Position	wsnp_Ku_c6065_10682577 (109.8434 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-197	10.1007/s11032-017-0707-8	Source / Position	wsnp_be496863A_Ta_2_3 (115.2061 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-198	10.1007/s11032-017-0707-8	Source / Position	wsnp_JD_rep_c64852_41324093 (115.2061 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-213	10.1007/s11032-017-0707-8	Source / Position	wsnp_Ex_c410_808213 (9.31 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-214	10.1007/s11032-017-0707-8	Source / Position	wsnp_Ex_c410_808635 (9.3104 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	K8-215	10.1007/s11032-017-0707-8	Source / Position	wsnp_Ex_c410_810250 (9.3123 Mb)	Position and significance derived from secondary meta-QTL study, not verified against Kankwatsa ESM Table S5.	SUPPLEMENT REQUIRED
+unsupported attribution	CJ-070	10.1007/s00122-018-3124-4	Markers	IWB3724, IWA864	Replace secondary compilation markers with original Table 4 markers.	INCORRECT
+ambiguous	R061	10.3389/fpls.2023.1223959	Published peak (Mb)	588.4	Text p. 4 (588.4 Mb) vs Table 3/4 (584,471,793 bp)	AMBIGUOUS
+ambiguous	S94-002	10.3389/fpls.2023.1223959	Chromosome Arm	1B (Q.CIM.snb.1BL / 1BS:1129298)	QTL name & text say 1BL; Table 3 Chr column says 1BS at 450.51 Mb	AMBIGUOUS
+ambiguous	S44-100	10.3390/agronomy9090510	Chromosome	2B (QStb-2BL)	Abstract says 1BL (typo), Table 1 & text p. 6 confirm 2BL (789.44-799.25 Mb)	VERIFIED
+ambiguous	nolod-S26-128	10.1186/s13104-016-1859-z	LOD	2.5 (default)	Table 4 omits LOD column; Fig. 5 (p. 7) plots peak LOD ~5.0 (threshold 2.9)	AMBIGUOUS
+ambiguous	V1102	10.1186/s12870-017-1167-3	Markers & Disease	IWB8705; Spot blotch	Not in Table 2 (Table 2 has IWB8709); Black point vs Spot blotch	AMBIGUOUS
+ambiguous	CJ-290	10.1007/s00122-018-3124-4	Statistic & PVE (%)	LOD 4.87 / 19.0%	LOD 4.87 is 16GH (R^2=10%); 19% is 15GH (LOD 7.75)	AMBIGUOUS
