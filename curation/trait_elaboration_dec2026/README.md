@@ -347,3 +347,38 @@ remaining 343 moved to Grain nickel (Ni), a class the atlas already had, with th
 
 While removing them, 4,459 entries in the cultivar-assembly shards still pointed at the dropped
 records; those are gone too, and no entry in any bundle now points at a record that is not there.
+
+## Ahmed et al. (2023) Frontiers in Genetics: trait rebuilt from the table's block structure
+
+Front Genet 13:1008024, doi 10.3389/fgene.2022.1008024, 493 records. 469 of them had `P.value` as
+their trait - the same column-header mistake as Merrick et al. - and only 24 carried a real name.
+
+Those 24 turned out to be the key. Each of the paper's three tables (Table_2, Table_3, Table_4) has
+**exactly eight rows with a trait name, in the same order in all three**, and that order is the
+owner's key for the paper: GL grain length, GW grain width, GD grain diameter, GR grain roundness,
+GC grain circumference, GSA grain surface area, TGW thousand-grain weight, GYP grain yield per
+plant. The source table names the trait once, on the first row of each block, and leaves the cell
+blank below it, so the extraction fell back to the column header for every other row.
+
+Forward-filling the trait within each table from the last named row assigns all 493 records, with
+every block contiguous and all eight traits present in each table. Classes: Grain area and shape
+238 (GD, GR, GC, GSA), Grain length 91, Thousand grain weight 70, Grain width 52, Grain yield 42.
+Four records had also been mis-classed outright, grain circumference under Grain quality and grain
+surface area under Other agronomic traits.
+
+## Peng et al. (2018) Frontiers in Plant Science: the amino acid was in the notes all along
+
+Front Plant Sci 9:1196, doi 10.3389/fpls.2018.01196, "Genome-Wide Association Studies of Free Amino
+Acid Levels by Six Multi-Locus Models in Bread Wheat", 332 records, all filed under Grain quality
+with no trait.
+
+Every one of the 332 notes already named its metabolite, so nothing had to be inferred: 20 free
+amino acids and related amines (Tyramine 41, Serotonin 30, Arginine 30, Tyrosine 28, Asparagine 23,
+Lysine 21, and so on), detected by seven models (pKWmEB 117, ISIS EM-BLASSO 92, mrMLM 45,
+FASTmrEMMA 38, pLARmEB 28, FASTmrMLM 8, MLM 4). Each record now reads, for example, "Free amino
+acid level: Aspartic acid (metabolite mr1327)", under a new class, Free amino acid content
+(Quality). Trait classes 147.
+
+**Nothing was dropped here.** 61 groups of records share a locus, which looks like redundancy, but
+they are 27 positions each associated with more than one amino acid - pleiotropy the paper reports,
+not repeats. Matching on locus, amino acid and model together gives zero duplicates.

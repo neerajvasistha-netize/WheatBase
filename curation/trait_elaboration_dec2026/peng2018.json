@@ -1,0 +1,1330 @@
+{
+"SX-P0001": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0002": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0003": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0004": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0005": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0006": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0007": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0008": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0009": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0010": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptophan (metabolite mr1346)"
+},
+"SX-P0011": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Alanine (metabolite mr1319)"
+},
+"SX-P0012": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0013": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0014": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Threonine (metabolite mr1323)"
+},
+"SX-P0015": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0016": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0017": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0018": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0019": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0020": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0021": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0022": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Alanine (metabolite mr1319)"
+},
+"SX-P0023": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0024": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptophan (metabolite mr1346)"
+},
+"SX-P0025": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0026": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Phenylalanine (metabolite mr1335)"
+},
+"SX-P0027": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Leucine (metabolite mr1325)"
+},
+"SX-P0028": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0029": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0030": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0031": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Threonine (metabolite mr1323)"
+},
+"SX-P0032": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0033": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0034": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0035": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0036": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0037": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0038": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0039": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0040": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Threonine (metabolite mr1323)"
+},
+"SX-P0041": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0042": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0043": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0044": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0045": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0046": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0047": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0048": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0049": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0050": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0051": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Threonine (metabolite mr1323)"
+},
+"SX-P0052": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Threonine (metabolite mr1323)"
+},
+"SX-P0053": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0054": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0055": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Threonine (metabolite mr1323)"
+},
+"SX-P0056": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Leucine (metabolite mr1325)"
+},
+"SX-P0057": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0058": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0059": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0060": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0061": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptophan (metabolite mr1346)"
+},
+"SX-P0062": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0063": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0064": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Alanine (metabolite mr1319)"
+},
+"SX-P0065": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0066": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Alanine (metabolite mr1319)"
+},
+"SX-P0067": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0068": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0069": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0070": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0071": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Methionine (metabolite mr1332)"
+},
+"SX-P0072": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Methionine (metabolite mr1332)"
+},
+"SX-P0073": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0074": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0075": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0076": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0077": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Leucine (metabolite mr1325)"
+},
+"SX-P0078": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Leucine (metabolite mr1325)"
+},
+"SX-P0079": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0080": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0081": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Alanine (metabolite mr1319)"
+},
+"SX-P0082": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0083": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Threonine (metabolite mr1323)"
+},
+"SX-P0084": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0085": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0086": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0087": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0088": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0089": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0090": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0091": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0092": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0093": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0094": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0095": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0096": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0097": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptophan (metabolite mr1346)"
+},
+"SX-P0098": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0099": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0100": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0101": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0102": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptophan (metabolite mr1346)"
+},
+"SX-P0103": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0104": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0105": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Leucine (metabolite mr1325)"
+},
+"SX-P0106": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0107": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0108": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0109": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Phenylalanine (metabolite mr1335)"
+},
+"SX-P0110": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0111": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Leucine (metabolite mr1325)"
+},
+"SX-P0112": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0113": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0114": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0115": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Methionine (metabolite mr1332)"
+},
+"SX-P0116": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0117": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0118": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Leucine (metabolite mr1325)"
+},
+"SX-P0119": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0120": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Phenylalanine (metabolite mr1335)"
+},
+"SX-P0121": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0122": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0123": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0124": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Alanine (metabolite mr1319)"
+},
+"SX-P0125": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Phenylalanine (metabolite mr1335)"
+},
+"SX-P0126": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0127": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0128": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0129": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0130": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Threonine (metabolite mr1323)"
+},
+"SX-P0131": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0132": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0133": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Alanine (metabolite mr1319)"
+},
+"SX-P0134": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0135": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0136": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0137": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0138": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0139": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0140": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0141": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptophan (metabolite mr1346)"
+},
+"SX-P0142": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptophan (metabolite mr1346)"
+},
+"SX-P0143": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0144": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0145": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0146": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0147": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0148": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0149": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0150": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0151": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0152": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0153": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0154": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Methionine (metabolite mr1332)"
+},
+"SX-P0155": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0156": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0157": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0158": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0159": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptophan (metabolite mr1346)"
+},
+"SX-P0160": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0161": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0162": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0163": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0164": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0165": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0166": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0167": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0168": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0169": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0170": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Methionine (metabolite mr1332)"
+},
+"SX-P0171": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Phenylalanine (metabolite mr1335)"
+},
+"SX-P0172": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0173": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0174": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0175": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Phenylalanine (metabolite mr1335)"
+},
+"SX-P0176": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0177": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Leucine (metabolite mr1325)"
+},
+"SX-P0178": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0179": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0180": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0181": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0182": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Methionine (metabolite mr1332)"
+},
+"SX-P0183": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0184": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0185": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0186": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0187": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0188": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0189": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0190": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Leucine (metabolite mr1325)"
+},
+"SX-P0191": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0192": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0193": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0194": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0195": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0196": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Leucine (metabolite mr1325)"
+},
+"SX-P0197": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0198": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0199": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0200": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0201": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Methionine (metabolite mr1332)"
+},
+"SX-P0202": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0203": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0204": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0205": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0206": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0207": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0208": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0209": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0210": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0211": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0212": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0213": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0214": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0215": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0216": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0217": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Alanine (metabolite mr1319)"
+},
+"SX-P0218": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0219": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0220": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0221": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Methionine (metabolite mr1332)"
+},
+"SX-P0222": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0223": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0224": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0225": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0226": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0227": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0228": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0229": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0230": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0231": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0232": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0233": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0234": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Alanine (metabolite mr1319)"
+},
+"SX-P0235": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Threonine (metabolite mr1323)"
+},
+"SX-P0236": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0237": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0238": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0239": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0240": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0241": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0242": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0243": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0244": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0245": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0246": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0247": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0248": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Histidine (metabolite mr1333)"
+},
+"SX-P0249": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0250": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0251": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0252": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0253": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0254": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0255": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0256": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0257": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0258": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0259": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0260": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0261": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0262": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0263": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0264": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0265": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0266": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0267": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0268": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0269": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0270": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0271": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0272": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0273": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0274": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0275": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0276": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0277": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0278": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0279": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Phenylalanine (metabolite mr1335)"
+},
+"SX-P0280": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0281": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0282": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0283": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0284": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Phenylalanine (metabolite mr1335)"
+},
+"SX-P0285": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0286": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Alanine (metabolite mr1319)"
+},
+"SX-P0287": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0288": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0289": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serine (metabolite mr1320)"
+},
+"SX-P0290": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0291": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0292": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0293": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tryptamine (metabolite mr1425)"
+},
+"SX-P0294": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0295": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Methionine (metabolite mr1332)"
+},
+"SX-P0296": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0297": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0298": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0299": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyramine (metabolite mr1446)"
+},
+"SX-P0300": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0301": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0302": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0303": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0304": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0305": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0306": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0307": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0308": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0309": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0310": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Serotonin (metabolite mr1047)"
+},
+"SX-P0311": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0312": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Phenylalanine (metabolite mr1335)"
+},
+"SX-P0313": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0314": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0315": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0316": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0317": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Valine (metabolite mr1322)"
+},
+"SX-P0318": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Glutamic acid (metabolite mr1331)"
+},
+"SX-P0319": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0320": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Tyrosine (metabolite mr1338)"
+},
+"SX-P0321": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Aspartic acid (metabolite mr1327)"
+},
+"SX-P0322": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0323": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0324": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0325": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Asparagine (metabolite mr1438)"
+},
+"SX-P0326": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+},
+"SX-P0327": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Isoleucine (metabolite mr1326)"
+},
+"SX-P0328": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0329": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Lysine (metabolite mr1330)"
+},
+"SX-P0330": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Methionine (metabolite mr1332)"
+},
+"SX-P0331": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Proline (metabolite mr1321)"
+},
+"SX-P0332": {
+"disease": "Free amino acid content",
+"trait": "Free amino acid level: Arginine (metabolite mr1336)"
+}
+}
