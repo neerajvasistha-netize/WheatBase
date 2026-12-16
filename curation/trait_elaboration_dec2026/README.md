@@ -284,3 +284,36 @@ records held only a peak position; each now carries the paper's own LD-based can
 (median width 1.00 Mb, range 0.74 to 38.03 Mb), so they are intervals rather than points in the
 region views and meta-analyses. Every peak falls inside its own interval. Meta-GWAS still returns
 1,632 regions.
+
+## Merrick et al. (2022) Frontiers in Plant Science: "P.value" was never a trait
+
+Front Plant Sci 12:772907, doi 10.3389/fpls.2021.772907, "Comparison of Single-Trait and Multi-Trait
+Genome-Wide Association Models and Inclusion of Correlated Traits in the Dissection of the Genetic
+Architecture of a Complex Trait in a Breeding Program", 266 records, all under "Other agronomic
+traits".
+
+The owner sent the paper's Table 5 and its footnote. Checking the records against it showed that
+none of the four values the extraction had stored as the trait is a trait:
+
+| Records | Stored as the trait | What it actually is |
+|---|---|---|
+| 103 | `P.value` | the **column header** of supplementary sheet ST-FDR, read as if it were the trait |
+| 73 | `COM` | a test of the paper's multi-trait GWAS model (sheet MT-BON) |
+| 72 | `FULL` | the other test of that model |
+| 16 | `EM` | the real trait: emergence from deep sowing |
+| 2 | `CL` | the real trait: coleoptile length |
+
+Done: the 103 `P.value` records no longer carry a trait at all and their notes say the sheet's own
+trait column was not captured, which is honest where "P.value" was not; EM goes to Germination and
+seedling vigour as "Deep-sowing seedling emergence (EM)"; CL goes to a new class, Coleoptile length
+(Agronomic). COM and FULL stay in the umbrella class, shown verbatim, with a note saying each is a
+model test and not a trait. Trait classes 146.
+
+Every one of the 266 notes now carries the paper's covariate key, which the owner supplied from the
+Table 5 footnote: N none; R reduced height (Rht) alleles; C BLUPs for coleoptile length; B both.
+Those letters are covariates and must never be read as traits or environments.
+
+Still needed to finish this paper: the trait column of `Data_Sheet_2.xlsx`, sheets ST-FDR and
+MT-BON. The study has only two traits, emergence and coleoptile length, so each of the 248
+unresolved rows is one of the two (or, for MT-BON, the pair tested jointly) - but which, per row,
+is not in the atlas and was not guessed.
