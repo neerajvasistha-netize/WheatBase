@@ -382,3 +382,29 @@ acid level: Aspartic acid (metabolite mr1327)", under a new class, Free amino ac
 **Nothing was dropped here.** 61 groups of records share a locus, which looks like redundancy, but
 they are 27 positions each associated with more than one amino acid - pleiotropy the paper reports,
 not repeats. Matching on locus, amino acid and model together gives zero duplicates.
+
+## Chou et al. (2022) BMC Plant Biology: seven grain-image traits named from the workbook
+
+BMC Plant Biol, doi 10.1186/s12870-022-03844-x, 451 records, all filed under Grain quality with only
+the paper's codes (ColorChannel1-3, GrainLength_mm, GrainWidth_mm, Area_mm2, Perimeter_mm).
+
+The owner sent the paper's supplementary workbooks. Table S7 holds one sheet per trait, each sheet
+named for it and each row carrying the code in a Trait column: S7.1 Grain Length, S7.2 Surface Area,
+S7.3 Perimeter, S7.4 Grain Width, S7.5 to S7.7 Color Channel 1, 2 and 3. Table S6.1 gives two years
+of phenotype data for the same seven grain-image traits.
+
+The sheets' row counts are 81, 19, 76, 4, 109, 117 and 45, which total 451 and match the atlas
+record for record, trait by trait, after the names were applied:
+
+| Records | Trait | Class |
+|---|---|---|
+| 117 | Grain colour channel 2 | Grain colour and pigments |
+| 109 | Grain colour channel 1 | Grain colour and pigments |
+| 81 | Grain length (mm) | Grain length |
+| 76 | Grain perimeter (mm) | Grain area and shape |
+| 45 | Grain colour channel 3 | Grain colour and pigments |
+| 19 | Grain surface area (mm2) | Grain area and shape |
+| 4 | Grain width (mm) | Grain width |
+
+What the three colour channels measure is not restated beyond the paper's own wording, which names
+them only as Color Channel 1, 2 and 3.
