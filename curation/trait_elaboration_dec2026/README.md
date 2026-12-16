@@ -167,3 +167,20 @@ left.
 
 Two classes added for this key: Leaf rolling (Agronomic) and Chlorophyll content (SPAD) (Physiology).
 Trait classes now 141.
+
+## Aili Li et al. (2022): abbreviation key applied (December 2026)
+
+Molecular Plant 15:504-519, doi 10.1016/j.molp.2022.01.004, 1,600 records. The owner supplied the
+key: PH plant height, HD heading date, GL grain length, SL spike length, MD maturation date.
+
+All five were already in the right class: the extraction had expanded them from this paper's
+Table S15 when the records were made, so no class changed. What the key adds is the trait itself on
+each record, which was blank for 1,508 of the 1,600; every record of this paper now carries one,
+PH, HD, GL, SL and MD from the owner's key and GW, TGW and SPS, which the extraction had already
+spelled out, from the table's own wording.
+
+The key does not cover the three codes that actually leave this paper unresolved, all of them under
+"Other agronomic traits": **SN (154 records), GT (115), ET (105)**. They are shown verbatim as the
+paper's own abbreviation and were not guessed. In a paper on plant architecture and grain yield each
+has an obvious-looking reading - spike number, grain thickness, effective tillers - and that is
+exactly why none was applied: these three need the article's own definition.
