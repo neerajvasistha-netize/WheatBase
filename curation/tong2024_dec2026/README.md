@@ -1,4 +1,17 @@
-# Tong et al. (2024) removed from the atlas, December 2026
+# Tong et al. (2024): removed, then restored under the original studies
+
+**Status, December 2026.** The removal described below was reversed on the owner's instruction.
+The 1,234 loci were restored and re-attributed to the studies that first reported them, using this
+folder's copy of the paper's own supplementary workbook: 906 rows matched sources already in the
+atlas, 75 new `OS_*` sources were created from the workbook's printed citations, the original donor,
+marker, LOD and R2/PVE values were taken from the workbook, 104 duplicates were dropped and 49 rows
+that could not be matched stayed under the compilation. See `attribution.tsv` and
+`duplicates_dropped.tsv`. The account below records why the removal was made and is kept for that
+reason only.
+
+---
+
+## The original removal note
 
 Tong J, Zhao C, Liu D, Jambuthenne DT, Sun M, Dinglasan E, Periyannan SK, Hickey LT, Hayes BJ
 (2024) Genome-wide atlas of rust resistance loci in wheat. Theoretical and Applied Genetics 137:179.
