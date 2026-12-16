@@ -233,3 +233,31 @@ false negatives, and reports both, so neither copy is wrong; but as atlas record
 same-study repeats of one locus. The region views already collapse them, since those dedup on study
 and marker, while counts and the records table still show both. Dropping the GLM copy of those 58,
 or marking the GLM set at a lower grade, both need the owner's word.
+
+## Shi et al. (2024) The Crop Journal: key applied in part (December 2026)
+
+The Crop Journal 12(1):222-231, doi 10.1016/j.cj.2023.10.014, "Genome-wide association study of
+seedling nitrogen-use efficiency-associated traits in common wheat", 364 records, all of which sat
+under "Root system architecture" whatever they measured.
+
+The owner supplied the paper's measurement list: PH plant height, RL root length, LL leaf length,
+LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight,
+RDW root dry weight, SDW seedling dry weight.
+
+Every code in the paper's Table S4 carries a trailing R that the key does not define (PHR, RLR, LLR,
+LWR, RFWR, RDWR, SFWR, SDWR, and four others). **What the R expresses was not established and is not
+recorded.** Another wheat NUE paper, Zhang et al. 2024 (BMC Genomics 25:7), defines its codes as the
+ratio of the trait under low nitrogen to the trait under high nitrogen, PHR among them, but that is
+a different study and this paper treated its panel with nitrogen and chlorate rather than two
+nitrogen levels, so the convention was not carried across. Each record's note says the base trait
+came from the owner's key and that the suffix is uninterpreted.
+
+134 records took a trait and, where it fitted, a new class: Leaf morphology (52, from LLR and LWR),
+Root system architecture (61, from RLR, RFWR and RDWR, unchanged), Seedling biomass (18, from SFWR
+and SDWR) and Plant height (3). Leaf morphology and Seedling biomass are new classes under
+Agronomic. Trait classes 145.
+
+Still unresolved, 230 records, shown verbatim as the paper's own abbreviations: **PDWR (207), PFWR
+(12), RSRR (10), CIR (1)**. PDWR alone is more than half this paper's records. Each has a reading
+that looks obvious in a nitrogen study - plant dry weight, plant fresh weight, root-to-shoot ratio,
+a comprehensive index - and none is in the owner's key, so none was applied.

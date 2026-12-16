@@ -1,0 +1,672 @@
+{
+"EXB046336": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-111256141. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: gpw4085. Position as reported: 64477589 bp (63252589-65702589). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046337": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-110481607. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: xgwm369. Position as reported: 26031824 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046338": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-110481607. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 26031824 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046339": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-110481607. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 26031824 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046340": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109826347. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 26033546 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046341": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109826347. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 26033546 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046342": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-111265814. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 26039338 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046343": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-111265814. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 26039338 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046344": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-111577953. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 26040447 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046345": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109481022. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 26041755 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046346": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109481022. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 26041755 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046347": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-111719390. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 26041929 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046348": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-111719390. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 26041929 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046349": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-111719390. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 26041929 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046350": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-110551244. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 26045457 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046351": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-110551244. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 26045457 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046352": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109305519. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 26134099 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046353": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109305519. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 26134099 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046354": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109305519. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 26134099 bp (26031824-26134099). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046355": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109078654. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: Xbarc51;qPHR3A.2. Position as reported: 710800604 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046356": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109078654. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 710800604 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046357": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-111721587. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 710825283 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046358": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-111721587. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 710825283 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046359": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109294021. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 710827026 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046360": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109364069. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 710827060 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046361": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109364069. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 710827060 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046362": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-89322884. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 710830927 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046363": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-89322884. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 710830927 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046364": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-95658205. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 710831978 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046365": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-95658205. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 710831978 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046366": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109844703. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 710832089 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046367": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-110666813. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 710867280 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046368": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-108818285. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 710869455 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046369": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-108818285. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 710869455 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046370": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-108818285. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 710869455 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046371": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109304844. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 710886561 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046372": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109304844. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 710886561 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046373": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-109304844. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 710886561 bp (710800604-710886561). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046374": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf length (LLR). Peak marker: AX-110371919. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 8384004 bp (7159004-9609004). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf length (LLR)"
+},
+"EXB046375": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-109319594. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: Xwmc550. Position as reported: 487744492 bp (486519492-488969492). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046376": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-108795130. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 105522069 bp (105032683-107502453). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046377": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-111107462. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 106610815 bp (105032683-107502453). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046378": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-111102764. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 107185414 bp (105032683-107502453). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046379": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-110034429. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 107383396 bp (105032683-107502453). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046380": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-109477061. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 107384373 bp (105032683-107502453). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046381": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-109406513. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 107502453 bp (105032683-107502453). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046382": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-110995609. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 696271525 bp (696271525-697594866). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046383": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-109433864. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 697589370 bp (696271525-697594866). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046384": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-111710665. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 697591177 bp (696271525-697594866). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046385": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-111710665. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 697591177 bp (696271525-697594866). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046386": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-108896331. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 697594866 bp (696271525-697594866). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046387": {
+"disease": "Leaf morphology",
+"note": "QTL reported by Shi et al. (2024) for Leaf width (LWR). Peak marker: AX-108896331. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 697594866 bp (696271525-697594866). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Leaf width (LWR)"
+},
+"EXB046607": {
+"disease": "Plant height",
+"note": "QTL reported by Shi et al. (2024) for Plant height (PHR). Peak marker: AX-94966634. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: Xwmc718. Position as reported: 705517505 bp (705517505-708695909). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Plant height (PHR)"
+},
+"EXB046608": {
+"disease": "Plant height",
+"note": "QTL reported by Shi et al. (2024) for Plant height (PHR). Peak marker: AX-111622875. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 705692317 bp (705517505-708695909). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Plant height (PHR)"
+},
+"EXB046609": {
+"disease": "Plant height",
+"note": "QTL reported by Shi et al. (2024) for Plant height (PHR). Peak marker: AX-108934170. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 708695909 bp (705517505-708695909). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Plant height (PHR)"
+},
+"EXB046610": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root dry weight (RDWR). Peak marker: AX-109416251. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 758018286 bp (758018286-758085550). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root dry weight (RDWR)"
+},
+"EXB046611": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root dry weight (RDWR). Peak marker: AX-111503840. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 758042144 bp (758018286-758085550). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root dry weight (RDWR)"
+},
+"EXB046612": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root dry weight (RDWR). Peak marker: AX-108914788. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 758082719 bp (758018286-758085550). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root dry weight (RDWR)"
+},
+"EXB046613": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root dry weight (RDWR). Peak marker: AX-110176078. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 758085550 bp (758018286-758085550). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root dry weight (RDWR)"
+},
+"EXB046614": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root dry weight (RDWR). Peak marker: AX-110924222. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: Xwmc18, gpw4085. Position as reported: 57192087 bp (55967087-58417087). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root dry weight (RDWR)"
+},
+"EXB046615": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-111217222. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: QRDW-2A.8. Position as reported: 755780067 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046616": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-109415159. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 755790278 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046617": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-109339189. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756137024 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046618": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-109390823. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756163895 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046619": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-109902409. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756166375 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046620": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-109106390. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756209730 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046621": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-109967053. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756276232 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046622": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-108780135. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756351896 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046623": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-109902566. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756355592 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046624": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-109864944. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756497251 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046625": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-110693088. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756502542 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046626": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-108902423. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756805754 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046627": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-110383230. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756805800 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046628": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-111018536. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 756823382 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046629": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-110546460. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 757108811 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046630": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-110915412. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 757528845 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046631": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-109365148. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 757536820 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046632": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-108797624. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 757808056 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046633": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-109881162. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 757920544 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046634": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-111714327. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 757944184 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046635": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-110624542. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 757944505 bp (755780067-757944505). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046636": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-110381277. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: qBpPR2B.2. Position as reported: 726047369 bp (726047369-726127163). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046637": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-94763889. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 726126342 bp (726047369-726127163). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046638": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-108977551. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 726127163 bp (726047369-726127163). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046639": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-110997238. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: barc165. Position as reported: 459345769 bp (459345769-459373358). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046640": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root fresh weight (RFWR). Peak marker: AX-111466243. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 459373358 bp (459345769-459373358). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root fresh weight (RFWR)"
+},
+"EXB046641": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110037933. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: QRDW-G\u00d7N.2A.1. Position as reported: 27554006 bp (26329006-28779006). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046642": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-111757421. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: Xwmc179;qGYPR2B.3. Position as reported: 568660621 bp (568660621-569017474). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046643": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-108963521. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 568668643 bp (568660621-569017474). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046644": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-111710628. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 569017474 bp (568660621-569017474). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046645": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-108977642. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: gpw4043a. Position as reported: 737490797 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046646": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110420288. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 737494891 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046647": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-109868854. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 737618563 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046648": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110548452. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 737623605 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046649": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-111530349. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 737686837 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046650": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-109365833. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 737794863 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046651": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110502639. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 737814922 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046652": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110005820. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 737817363 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046653": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-111514962. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 737853343 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046654": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-111497324. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 737867971 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046655": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-109884877. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738130197 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046656": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-111673785. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738174170 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046657": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110028556. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738177873 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046658": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-108807078. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738178363 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046659": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110662188. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738178597 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046660": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-109883138. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738178812 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046661": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110068786. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738179939 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046662": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110068786. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 738179939 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046663": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-108736153. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738276756 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046664": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110947255. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738434157 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046665": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-111495703. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738484285 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046666": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-109412013. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 738485052 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046667": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-109416853. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738494202 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046668": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110015385. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738499322 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046669": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-109381342. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E1; near QTL: NR. Position as reported: 738500001 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046670": {
+"disease": "Root system architecture",
+"note": "QTL reported by Shi et al. (2024) for Root length (RLR). Peak marker: AX-110948967. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 738677825 bp (737490797-738677825). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Root length (RLR)"
+},
+"EXB046681": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-94855254. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 10205599 bp (8980599-11430599). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046682": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-108887881. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 754683922 bp (754683922-758084422). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046683": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-109106390. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 756209730 bp (754683922-758084422). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046684": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-110915412. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 757528845 bp (754683922-758084422). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046685": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-109283955. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 757986791 bp (754683922-758084422). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046686": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-108947806. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 757990548 bp (754683922-758084422). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046687": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-109416251. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 758018286 bp (754683922-758084422). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046688": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-111519114. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 758084422 bp (754683922-758084422). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046689": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-108783304. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 494402333 bp (494402333-495122067). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046690": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-108827768. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 494533439 bp (494402333-495122067). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046691": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-111242526. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 494705774 bp (494402333-495122067). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046692": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-109271811. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 494812642 bp (494402333-495122067). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046693": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-110424510. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 495122067 bp (494402333-495122067). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046694": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-110122457. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 3788301 bp (2563301-5013301). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046695": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling dry weight (SDWR). Peak marker: AX-110639991. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=BLUP; near QTL: NR. Position as reported: 717888184 bp (716663184-719113184). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling dry weight (SDWR)"
+},
+"EXB046696": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling (stem and leaf) fresh weight (SFWR). Peak marker: AX-94912895. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 664393085 bp (663168085-665618085). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling (stem and leaf) fresh weight (SFWR)"
+},
+"EXB046697": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling (stem and leaf) fresh weight (SFWR). Peak marker: AX-109004717. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: qTKWR5B.2. Position as reported: 491104778 bp (491104778-491113256). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling (stem and leaf) fresh weight (SFWR)"
+},
+"EXB046698": {
+"disease": "Seedling biomass",
+"note": "QTL reported by Shi et al. (2024) for Seedling (stem and leaf) fresh weight (SFWR). Peak marker: AX-108846679. Population: Association panel. Threshold: P <= 1/Ne (1.4938e-5). Curation note: Env=E2; near QTL: NR. Position as reported: 491113256 bp (491104778-491113256). Source: mmc5.xlsx::Table S4. Extraction: Codex_ReExtraction_Master_Revised.xlsx. Base trait from the key the atlas owner supplied from the paper: PH plant height, RL root length, LL leaf length, LW leaf width, RN number of roots, RFW root fresh weight, SFW seedling (stem and leaf) fresh weight, RDW root dry weight, SDW seedling dry weight. The column in the paper's Table S4 carries a trailing R, which that key does not define and which is not interpreted here; the panel was grown under nitrogen and chlorate treatments.",
+"trait": "Seedling (stem and leaf) fresh weight (SFWR)"
+}
+}
