@@ -1,0 +1,183 @@
+{
+ "add": [
+  [
+   "Hessian fly",
+   "#c0712a",
+   "Insect"
+  ],
+  [
+   "Wheat blossom midge",
+   "#b8813f",
+   "Insect"
+  ],
+  [
+   "Wheat stem sawfly",
+   "#a9682b",
+   "Insect"
+  ],
+  [
+   "Stem solidness",
+   "#7f8a4e",
+   "Agronomic"
+  ],
+  [
+   "Dough rheology",
+   "#9c7b3b",
+   "Quality"
+  ],
+  [
+   "Falling number and alpha-amylase activity",
+   "#b89a52",
+   "Quality"
+  ],
+  [
+   "Gluten strength and content",
+   "#b1813c",
+   "Quality"
+  ],
+  [
+   "Grain hardness",
+   "#a9722f",
+   "Quality"
+  ],
+  [
+   "Sedimentation value",
+   "#c08a3e",
+   "Quality"
+  ],
+  [
+   "Starch and amylose content",
+   "#c2a267",
+   "Quality"
+  ],
+  [
+   "Test weight",
+   "#9e8244",
+   "Quality"
+  ],
+  [
+   "Anthocyanin pigmentation of coleoptile, culm and auricle",
+   "#8e4f8a",
+   "Pigmentation"
+  ],
+  [
+   "Black glume and grain pigmentation",
+   "#3f3a44",
+   "Pigmentation"
+  ],
+  [
+   "Blue aleurone",
+   "#3f5fa8",
+   "Pigmentation"
+  ],
+  [
+   "Purple pericarp",
+   "#6b3f8f",
+   "Pigmentation"
+  ],
+  [
+   "Red grain colour",
+   "#a83f3f",
+   "Pigmentation"
+  ],
+  [
+   "Yellow pigment content",
+   "#d4a62a",
+   "Pigmentation"
+  ],
+  [
+   "Nitrogen use efficiency",
+   "#6a8f3a",
+   "Use efficiency"
+  ],
+  [
+   "Phosphorus use efficiency",
+   "#8a9a46",
+   "Use efficiency"
+  ],
+  [
+   "Potassium use efficiency",
+   "#7d9a66",
+   "Use efficiency"
+  ],
+  [
+   "Radiation use efficiency",
+   "#a7b050",
+   "Use efficiency"
+  ],
+  [
+   "Water use efficiency",
+   "#4f8fa8",
+   "Use efficiency"
+  ],
+  [
+   "Biological nitrification inhibition",
+   "#5c8f6b",
+   "Physiology"
+  ],
+  [
+   "Photosynthesis and gas exchange",
+   "#3f9a74",
+   "Physiology"
+  ],
+  [
+   "Herbicide resistance",
+   "#8a7f4a",
+   "Biotechnology"
+  ],
+  [
+   "Tissue culture response and totipotency",
+   "#6f7fa8",
+   "Biotechnology"
+  ],
+  [
+   "Transformation response",
+   "#5f6f9a",
+   "Biotechnology"
+  ],
+  [
+   "Transgenic event",
+   "#7a6f8f",
+   "Biotechnology"
+  ],
+  [
+   "Apomixis",
+   "#9a6f8a",
+   "Hybridization"
+  ],
+  [
+   "Barnase-barstar hybridisation system",
+   "#8f6f7a",
+   "Hybridization"
+  ],
+  [
+   "Female sterility",
+   "#b07f9a",
+   "Hybridization"
+  ],
+  [
+   "Hybrid necrosis",
+   "#a85f5f",
+   "Hybridization"
+  ],
+  [
+   "Male sterility and cytoplasmic male sterility",
+   "#9a5f7a",
+   "Hybridization"
+  ],
+  [
+   "Restorer of fertility",
+   "#7f5f8f",
+   "Hybridization"
+  ],
+  [
+   "Self-incompatibility",
+   "#8f5f6f",
+   "Hybridization"
+  ]
+ ],
+ "move": {
+  "Grain colour and pigments": "Pigmentation",
+  "Nutrient use efficiency": "Use efficiency"
+ }
+}

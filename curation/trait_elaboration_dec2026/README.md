@@ -85,3 +85,45 @@ reproduces this without the patch script.
 * 424 abbreviations that only their own paper defines, 879 of them from one 2026 paper.
 * The umbrella classes that remain ("Other agronomic traits", 15,868) are still broad; splitting
   them further needs the traits above to be read from the papers, not guessed.
+
+## Trait vocabulary extended (December 2026)
+
+35 trait classes and 5 sections were added on the owner's request, and every section's traits are
+now held in alphabetical order in `DIS`.
+
+New sections, with their traits:
+
+* **Pigmentation** - anthocyanin pigmentation of coleoptile, culm and auricle; black glume and grain
+  pigmentation; blue aleurone; purple pericarp; red grain colour; yellow pigment content; and
+  "Grain colour and pigments", moved here out of Quality.
+* **Use efficiency** - nitrogen, phosphorus, potassium, radiation and water use efficiency, and
+  "Nutrient use efficiency", moved here out of Abiotic.
+* **Physiology** - biological nitrification inhibition; photosynthesis and gas exchange.
+* **Biotechnology** - herbicide resistance; tissue culture response and totipotency; transformation
+  response; transgenic event.
+* **Hybridization** - apomixis; barnase-barstar hybridisation system; female sterility; hybrid
+  necrosis; male sterility and cytoplasmic male sterility; restorer of fertility;
+  self-incompatibility.
+
+Added to existing sections: Hessian fly, wheat blossom midge and wheat stem sawfly (Insect); stem
+solidness (Agronomic); dough rheology, falling number and alpha-amylase activity, gluten strength
+and content, grain hardness, sedimentation value, starch and amylose content, and test weight
+(Quality).
+
+1,961 records moved into the new classes out of the umbrella ones, by matching the trait each record
+already carried: 1,434 nitrogen use efficiency, 187 yellow pigment content, 164 test weight, 49
+sedimentation value, 48 gluten strength, 36 grain hardness, 26 starch and amylose, 5 hybrid
+necrosis, 4 dough rheology, 3 red grain colour, 2 each male sterility and phosphorus use efficiency,
+1 falling number. Each keeps `_disease_was`.
+
+Two matches were rejected after checking: "carotenoid reflectance index" and the other remote-sensing
+indices are vegetation indices, not grain yellow pigment, so 4,707 such records were left under
+Vegetation indices; and dough rheology now matches only the instruments (farinograph, alveograph,
+mixograph, extensograph), not the phrase "dough strength", which had pulled in a glutenin-allele
+record.
+
+25 of the new classes hold no record yet. They are deliberately in the vocabulary so loci can be
+filed under them: the record form offers all 139, while the trait menu and the genetic tools' trait
+pickers list only classes that have records, since ticking an empty class would return nothing.
+Two colours that identified two classes each were separated (Exserohilum spike blight from Leaf rust,
+a clash that predates this pass, and nitrogen from nutrient use efficiency).
