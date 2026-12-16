@@ -261,3 +261,26 @@ Still unresolved, 230 records, shown verbatim as the paper's own abbreviations: 
 (12), RSRR (10), CIR (1)**. PDWR alone is more than half this paper's records. Each has a reading
 that looks obvious in a nitrogen study - plant dry weight, plant fresh weight, root-to-shoot ratio,
 a comprehensive index - and none is in the owner's key, so none was applied.
+
+### Li et al. (2019): checked against the owner's annotated Tables S2 and S3
+
+The owner sent both supplementary tables with the trait spelled out in a last column, one row per
+SAL (`li2019_owner_annotation.csv`). Checking the atlas against them, row by row:
+
+* All 963 SALs match an atlas record, one to one, with none left over on either side.
+* **All 963 peak SNPs match the stored marker**, and all 963 R2 values agree with the stored PVE.
+* Per-code counts match the paper's own Results text exactly: GLM 326 PH, 246 YPP, 82 CT, 28 RDB,
+  41 RDG, 45 RDWB, 102 RDWG (870); MLM 25, 16, 16, 15, 6, 10, 5 (93).
+* No record's class disagreed with the code, so the classes set from the Table 1 footnote stand.
+
+**42 rows of the annotation disagree with the code in their own row**, and the atlas follows the
+code, which is the paper's own column: 41 `GLM-RDG-*` rows are written "root depth at booting stage"
+although RDG is root depth at mid-grain fill (the 6 `MLM-RDG-*` rows are written correctly, so this
+looks like a fill-down over the GLM block), and one `RDWB` row is written "root depth at mid-grain
+fill stage" where RDWB is root dry weight at booting. Nothing in the atlas was changed for these.
+
+What the tables did add: **the Interval (bp) column, which the atlas had been discarding.** All 963
+records held only a peak position; each now carries the paper's own LD-based candidate region
+(median width 1.00 Mb, range 0.74 to 38.03 Mb), so they are intervals rather than points in the
+region views and meta-analyses. Every peak falls inside its own interval. Meta-GWAS still returns
+1,632 regions.
