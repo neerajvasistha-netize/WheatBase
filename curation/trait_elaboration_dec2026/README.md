@@ -285,35 +285,34 @@ records held only a peak position; each now carries the paper's own LD-based can
 region views and meta-analyses. Every peak falls inside its own interval. Meta-GWAS still returns
 1,632 regions.
 
-## Merrick et al. (2022) Frontiers in Plant Science: "P.value" was never a trait
+## Merrick et al. (2022) Frontiers in Plant Science: resolved from the paper and its data sheets
 
 Front Plant Sci 12:772907, doi 10.3389/fpls.2021.772907, "Comparison of Single-Trait and Multi-Trait
 Genome-Wide Association Models and Inclusion of Correlated Traits in the Dissection of the Genetic
-Architecture of a Complex Trait in a Breeding Program", 266 records, all under "Other agronomic
-traits".
+Architecture of a Complex Trait in a Breeding Program", 266 records, all of which had been filed
+under "Other agronomic traits".
 
-The owner sent the paper's Table 5 and its footnote. Checking the records against it showed that
-none of the four values the extraction had stored as the trait is a trait:
+None of the four values the extraction had stored as the trait was a trait: 103 read `P.value`, the
+column header of Data_Sheet_2 sheet ST-FDR; 73 `COM` and 72 `FULL`, two of the paper's multi-trait
+F-tests; and only 16 `EM` and 2 `CL` pointed at anything real. The owner sent the paper and both
+data sheets, which settle every row.
 
-| Records | Stored as the trait | What it actually is |
-|---|---|---|
-| 103 | `P.value` | the **column header** of supplementary sheet ST-FDR, read as if it were the trait |
-| 73 | `COM` | a test of the paper's multi-trait GWAS model (sheet MT-BON) |
-| 72 | `FULL` | the other test of that model |
-| 16 | `EM` | the real trait: emergence from deep sowing |
-| 2 | `CL` | the real trait: coleoptile length |
+**ST-FDR, 103 records: seedling emergence from deep sowing.** That sheet has no trait column because
+seedling emergence is its only trait - the paper's single-trait GWAS target. Its Covariate column
+holds none, Coleoptile, Rht or Rht_Coleoptile, matching the Table 5 footnote (N none; R reduced
+height alleles; C BLUPs for coleoptile length; B both), and those are covariates, not traits. None
+of the paper's three coleoptile-length markers (S1A_14084576, S6A_543395015, S2A_765677087) occurs
+in the sheet, which confirms it is emergence alone.
 
-Done: the 103 `P.value` records no longer carry a trait at all and their notes say the sheet's own
-trait column was not captured, which is honest where "P.value" was not; EM goes to Germination and
-seedling vigour as "Deep-sowing seedling emergence (EM)"; CL goes to a new class, Coleoptile length
-(Agronomic). COM and FULL stay in the umbrella class, shown verbatim, with a note saying each is a
-model test and not a trait. Trait classes 146.
+**MT-BON, 163 records: the multi-trait model over seedling emergence and coleoptile length.** Its
+Trait column holds the test, not the trait, and the paper's Methods define them: FULL is the
+full-model F-test, the marker genotype and its interaction against a null model, finding loci with
+common and with interaction effects; COM is the common genetic effect, the genetic model against a
+null model; EM and CL are the two traits' own sides of that model. Each record now says which test
+it is and over which pair of traits.
 
-Every one of the 266 notes now carries the paper's covariate key, which the owner supplied from the
-Table 5 footnote: N none; R reduced height (Rht) alleles; C BLUPs for coleoptile length; B both.
-Those letters are covariates and must never be read as traits or environments.
+Classes: Germination and seedling vigour 264, Coleoptile length 2. All 266 records carry a trait,
+and every note carries the covariate key so those letters cannot be read as traits again.
 
-Still needed to finish this paper: the trait column of `Data_Sheet_2.xlsx`, sheets ST-FDR and
-MT-BON. The study has only two traits, emergence and coleoptile length, so each of the 248
-unresolved rows is one of the two (or, for MT-BON, the pair tested jointly) - but which, per row,
-is not in the atlas and was not guessed.
+Not imported: four markers of ST-FDR (SUN_30130492, SUN_30130534, SUN_30130578, SUN_84017696, six
+rows) sit on chromosome "UN" with no genomic position, so they have no place in a physical atlas.
