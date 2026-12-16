@@ -512,3 +512,25 @@ under Germination and seedling vigour.
 **81 records carry the code `D`, which the key does not cover**, and it is shown verbatim as the
 paper's own abbreviation. The six DRC traits account for 256 of the 337 records and `D` for the
 other 81, so it is a seventh column of that supplementary sheet rather than a variant of the six.
+
+## Abdi et al. (2023) Scientific Reports: the Data sheet named its traits, the method sheets did not
+
+Sci Rep 13, doi 10.1038/s41598-023-36134-z, "Identification of novel putative alleles related to
+important agronomic traits of wheat using robust strategies in GWAS", 507 records.
+
+The owner supplied the paper's trait-description table, which gives five traits with their units:
+spike weight (g), grain number, grain yield (g/plant), thousand kernel weight (g) and spike
+internode length (cm). The workbook has six sheets, and they divide cleanly:
+
+* **Data, 318 records.** Each row names its trait, in two passes through the five traits (the
+  paper's two water regimes, well-watered and rain-fed). All 318 are now named: Spike internode
+  length 115 (to Spike compactness and density), Thousand kernel weight 76, Grain number 60, Spike
+  weight 37, Grain yield per plant 30.
+* **Classic, Grid, Hubert, Locanrore and Proj, 189 records.** These are the paper's robust-GWAS
+  method sheets, and every row of them had `P.value` as its trait - the column header again, as in
+  Merrick et al. (2022) and Ahmed et al. (2023). Unlike Ahmed's, these sheets carry no trait name on
+  any row, so there is no block to forward-fill from: the 189 now carry no trait and their notes say
+  the sheet's trait column was not captured and which five traits the paper measures.
+
+Finishing this paper needs the trait column of those five method sheets in
+`41598_2023_36134_MOESM3_ESM.xlsx`.
