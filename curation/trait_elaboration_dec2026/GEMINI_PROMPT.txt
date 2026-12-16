@@ -1,0 +1,100 @@
+TASK: extract trait definitions from wheat genetics papers. Read this whole message before you
+reply. Your first reply must be the data table described below and nothing else - no plan, no
+summary of these instructions, no list of options, no question about how to proceed.
+
+I curate WheatBase, a database of published wheat trait loci. 10443 of its records come from the 25
+papers listed at the end of this message, and for each of those records the database knows only an
+undefined abbreviation, or nothing at all about which trait was measured. Your job is to read each
+paper and report what its trait abbreviations mean, in its own words.
+
+I check every row you return against the paper. An invented definition is worse than no answer.
+
+=== HOW TO DO ONE PAPER ===
+
+1. Find the paper by its DOI: first in my Google Drive folder of wheat papers, then, if it is not
+   there, by searching the DOI on the web and opening the publisher's page or PubMed Central.
+2. Find where it defines its traits. Usually one of: a "Phenotyping" or "Phenotypic evaluation"
+   subsection of Materials and methods; an abbreviations list; the first mention in the
+   Introduction; a table or figure legend.
+3. For each abbreviation I ask about, report the full trait name in the paper's own words, the unit
+   if the paper gives one, where the definition sits, and a verbatim quote of at most 25 words that
+   shows it.
+4. If the paper uses an abbreviation but never defines it anywhere, report NOT_DEFINED_IN_PAPER.
+   Do NOT supply the usual meaning from the wider literature, and do NOT carry a meaning over from
+   another paper. The same letters mean different traits in different studies - SCN is "spikelet
+   compactness" in one wheat paper and "cereal cyst nematode" in another - so a definition taken
+   from general knowledge corrupts the database. This rule matters more than completeness.
+5. Where a paper's job says LIST ALL TRAITS THE PAPER MEASURED, give one row per trait analysed in
+   its GWAS or QTL tables, with NOT_ABBREVIATED in the abbreviation column.
+
+=== OUTPUT FORMAT ===
+
+Reply with a tab-separated table only. Start with this header row, copied exactly:
+
+source_key	doi	abbreviation	full_trait_name	unit	where_defined	verbatim_quote	confidence
+
+Then one row per abbreviation or trait. Fields:
+
+- source_key, doi: copy them unchanged from the paper's line in the list below.
+- abbreviation: exactly as written in that paper's DEFINE THESE list, or NOT_ABBREVIATED.
+- full_trait_name: the trait, fully spelled out, no abbreviations. Or one of the four fixed tokens
+  below.
+- unit: as the paper gives it (cm, g, days, %, score 1-9), or NOT_STATED.
+- where_defined: e.g. Methods, "Phenotypic evaluation" / Table 2 legend / Abbreviations list.
+- verbatim_quote: at most 25 words copied exactly from the paper. Replace any tab or line break
+  inside it with a single space.
+- confidence: high if the paper defines it explicitly; medium if you worked it out from context
+  inside that same paper - then say how in where_defined.
+
+Four situations get a fixed token in full_trait_name instead of a definition. Fill source_key, doi
+and abbreviation, and leave the remaining fields empty:
+
+- NOT_IN_DRIVE - you could not obtain the paper. Do not guess the trait from the title.
+- NOT_DEFINED_IN_PAPER - the paper uses the abbreviation but never defines it.
+- NOT_IN_PAPER - the abbreviation does not occur in the paper at all.
+- PAYWALLED - you reached only the abstract.
+
+Every paper in the list gets rows, including one you cannot obtain. Never skip a paper silently and
+never stop to ask whether to carry on.
+
+=== EXAMPLE OF A GOOD ROW ===
+
+Paper 10.1186/s12870-022-03874-5 defines nine GlutoPeak parameters in its Introduction. PMT gives:
+
+EX_10_1186_S12870_022_03874_5	10.1186/s12870-022-03874-5	PMT	Peak maximum time	s	Introduction, GlutoPeak parameter list	peak maximum time	high
+
+The same paper's A3 is "area from the first minimum to AM" - note that a definition may itself
+contain the paper's other abbreviations; keep it as the paper words it.
+
+=== THE PAPERS ===
+
+Columns: priority, source_key, doi, job. Work in this order.
+
+1	EX_10_1038_S41598_026_68046_Z	10.1038/s41598-026-68046-z	DEFINE THESE: AL
+2	EX_10_1093_AOB_MCZ041	10.1093/aob/mcz041	DEFINE THESE: PH; YPP; RDWG; CT; RDWB; RDG; RDB
+3	SX_037	10.3389/fpls.2022.835306	LIST ALL TRAITS THE PAPER MEASURED
+4	SX_008	10.1038/s41437-022-00503-7	LIST ALL TRAITS THE PAPER MEASURED
+5	SX_018	10.3389/fgene.2022.1008024	LIST ALL TRAITS THE PAPER MEASURED
+6	EX_10_1186_S12870_022_03844_X	10.1186/s12870-022-03844-x	DEFINE THESE: ColorChannel2; ColorChannel1; GrainLength_mm; Perimeter_mm; ColorChannel3; Area_mm2; GrainWidth_mm
+7	EX_10_1002_TPG2_20394	10.1002/tpg2.20394	DEFINE THESE: YII; NRE; NUpE; NHI; GrainN; NAB; LeafN; SPAD; StrohN; NUtE; Biomasse; NUEBio; Seedyield; NUEGrain
+8	SX_046	10.3390/agronomy11122519	LIST ALL TRAITS THE PAPER MEASURED
+9	EX_10_1007_S00122_026_05377_5	10.1007/s00122-026-05377-5	LIST ALL TRAITS THE PAPER MEASURED
+10	SX_011	10.1038/s41598-023-36134-z	LIST ALL TRAITS THE PAPER MEASURED
+11	SX_LI2022MP	10.1016/j.molp.2022.01.004	LIST ALL TRAITS THE PAPER MEASURED
+12	EX_10_1016_J_CJ_2023_10_014	10.1016/j.cj.2023.10.014	DEFINE THESE: PDWR; LLR; RLR; RFWR; SDWR; LWR; PFWR; RSRR; RDWR; PHR; SFWR; CIR
+13	EX_10_1111_PCE_70332	10.1111/pce.70332	DEFINE THESE: TRV; RPA; SPA; PPA; TRL; RSR; RAD; PDW; TRSA; PH; RDW; RPUE; RTN; PPUE; SDW; SPUE; RPC; SPC
+14	EX_10_3390_PLANTS14081262	10.3390/plants14081262	LIST ALL TRAITS THE PAPER MEASURED
+15	SX_PENG2018	10.3389/fpls.2018.01196	LIST ALL TRAITS THE PAPER MEASURED
+16	EX_10_1007_S00709_025_02031_7	10.1007/s00709-025-02031-7	DEFINE THESE: CT_3; SPAD_1; NDVI_3; EWD; SPAD_3; SRM; CT_1; CT_2; SRE_P; SSI; EWD_P; NDVI_2; SPAD_2; NDVI_1
+17	EX_10_3390_MICROORGANISMS11061615	10.3390/microorganisms11061615	LIST ALL TRAITS THE PAPER MEASURED
+18	EX_10_3389_FPLS_2023_1203253	10.3389/fpls.2023.1203253	LIST ALL TRAITS THE PAPER MEASURED
+19	EX_10_1007_S00299_026_04014_1	10.1007/s00299-026-04014-1	DEFINE THESE: D; RN-DRC; GR-DRC; RL-DRC; CL-DRC; GP-DRC
+20	EX_10_1007_S00122_026_05317_3	10.1007/s00122-026-05317-3	DEFINE THESE: CUT; SOLID
+21	EX_10_1007_S10681_023_03168_3	10.1007/s10681-023-03168-3	LIST ALL TRAITS THE PAPER MEASURED
+22	SX_034	10.3389/fpls.2021.772907	LIST ALL TRAITS THE PAPER MEASURED
+23	EX_10_1111_PBR_70011	10.1111/pbr.70011	DEFINE THESE: KPCV; KLCV; KACV; KWCV
+24	EX_10_1007_S10681_021_02861_5	10.1007/s10681-021-02861-5	LIST ALL TRAITS THE PAPER MEASURED
+25	SX_020	10.3389/fgene.2022.934757	LIST ALL TRAITS THE PAPER MEASURED
+
+Return the table now, starting with the header row. When you have finished these 25 I will reply
+"next" with the following batch.
