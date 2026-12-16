@@ -316,3 +316,34 @@ and every note carries the covariate key so those letters cannot be read as trai
 
 Not imported: four markers of ST-FDR (SUN_30130492, SUN_30130534, SUN_30130578, SUN_84017696, six
 rows) sit on chromosome "UN" with no genomic position, so they have no place in a physical atlas.
+
+### Merrick et al. (2022): the four unanchored markers added
+
+At the owner's request the four ST-FDR markers with no chromosomal position are now held as
+chromosome-only records (SX-060001 to SX-060004: SUN_30130492, SUN_30130534, SUN_30130578,
+SUN_84017696). Each carries chromosome UN, no position, grade D, the trait "Seedling emergence from
+deep sowing", its best P value and R2, and a note listing every model-by-year-by-covariate
+combination in which it was significant, with the reported bp on chrUn. This is the same shape as
+the paper's other 266 records, which are all chromosome-only too, and the atlas already held 12
+records on UN from other papers. The paper's single-trait side is now complete at its own stated
+count of 107 markers.
+
+## Shi et al. (2025) Plants: a nickel paper filed as heat stress, and imported twice
+
+Plants 14:1262, doi 10.3390/plants14081262, "Unveiling Novel Genetic Loci and Superior Alleles for
+Nickel Accumulation in Wheat via Genome-Wide Association Study". The owner flagged it: Ni is nickel.
+
+The atlas held **686 records for it, which are the same 343 loci imported twice** - identical on
+name, marker, chromosome, position, PVE and statistic, 343 keys present in both copies and none in
+only one. One copy was labelled "Agronomic / complex trait" and filed under Other agronomic traits;
+the other was labelled "Heat stress tolerance" and filed under **Heat stress**. The paper measures
+neither: its subject is Ni accumulation in wheat grains, studied because soil Ni pollution reaches
+people through the food chain.
+
+Done: the duplicate 343 dropped under the standing rule on duplicate rows of the same reference; the
+remaining 343 moved to Grain nickel (Ni), a class the atlas already had, with the trait recorded as
+"Grain nickel accumulation (Ni)" and a note saying what both labels had been. Heat stress falls from
+2,185 records to 1,842. Records 153,296 to 152,953.
+
+While removing them, 4,459 entries in the cultivar-assembly shards still pointed at the dropped
+records; those are gone too, and no entry in any bundle now points at a record that is not there.
