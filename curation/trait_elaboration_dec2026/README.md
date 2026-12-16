@@ -208,3 +208,28 @@ which reads as 277 marker-trait associations where the paper reports one QTL. Re
 candidate genes (`CG`) of a single locus would describe the paper better, but it is an interpretation
 of what the supplementary table lists, so it was not done unasked. 117 of the gene names occur more
 than once, at different positions, which fits several exonic variants per gene.
+
+## Li et al. (2019) Annals of Botany: key read from the paper (December 2026)
+
+Annals of Botany 124:993-1006, doi 10.1093/aob/mcz041, 963 records, the second paper on the
+worklist. The owner sent the PDF; its Table 1 footnote defines all seven codes, so the key is the
+paper's own:
+
+RDB root depth at booting stage; RDG root depth at mid-grain fill stage; RDWB root dry weight at
+booting stage; RDWG root dry weight at mid-grain fill stage; PH plant height; YPP yield per plant;
+CT canopy temperature.
+
+All 963 records sat under "Other agronomic traits". They now sit in four classes: Plant height
+(351), Grain yield (262, from YPP), Root system architecture (252, from RDB, RDG, RDWB and RDWG)
+and Canopy temperature (98), a class added for this key under Physiology. Trait classes 143.
+"Other agronomic traits" 15,797 to 14,834.
+
+Open, for the owner to decide: the 963 records are the paper's two analyses of the same panel,
+870 named `GLM-*` and 93 named `MLM-*`, which is the paper's own count for each model
+(Supplementary Tables S2 and S3). **58 peak markers appear twice, once from each model, for the same
+trait** - the same locus entered the atlas as two records. The paper treats the mixed linear model as
+the conservative result and the general linear model as the one with more false positives but fewer
+false negatives, and reports both, so neither copy is wrong; but as atlas records they are
+same-study repeats of one locus. The region views already collapse them, since those dedup on study
+and marker, while counts and the records table still show both. Dropping the GLM copy of those 58,
+or marking the GLM set at a lower grade, both need the owner's word.
