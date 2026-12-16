@@ -184,3 +184,27 @@ The key does not cover the three codes that actually leave this paper unresolved
 paper's own abbreviation and were not guessed. In a paper on plant architecture and grain yield each
 has an obvious-looking reading - spike number, grain thickness, effective tillers - and that is
 exactly why none was applied: these three need the article's own definition.
+
+## Yang et al. (2023): one trait, and the same gene list imported twice (December 2026)
+
+Euphytica, doi 10.1007/s10681-023-03168-3, "Characterization of a QTL on 7B for tiller number at the
+seedling stage in wheat landrace Yanda 1817". The owner confirmed that every locus of this paper is
+tiller number; the paper's own title says the same.
+
+The atlas held 554 records for it, in two wrong classes: 277 under "Spike and grain traits (trait
+not stated)" and 277 under "Drought stress". Comparing them on gene name, chromosome and position
+showed the two sets to be identical, key for key: the extraction had imported the same 277 genes of
+the 7B interval twice and labelled each copy differently. Neither label is the paper's trait.
+
+Done: the 277 duplicates dropped under the standing rule on duplicate rows of the same reference;
+the remaining 277 moved to a new class, Tiller number, with the trait recorded as "Tiller number at
+the seedling stage" and a note saying what the two labels had been. Records 153,569 to 153,292.
+Trait classes 142.
+
+Open, for the owner to decide: these 277 records are `TraesCS7B02G*` gene identifiers spanning
+7B 436-568 Mb, each marked "exonic", from a pre-filtered table with no per-row LOD or P value. They
+are the genes, or the exonic variants, of one QTL interval, yet each is stored as a separate MTA,
+which reads as 277 marker-trait associations where the paper reports one QTL. Reclassifying them as
+candidate genes (`CG`) of a single locus would describe the paper better, but it is an interpretation
+of what the supplementary table lists, so it was not done unasked. 117 of the gene names occur more
+than once, at different positions, which fits several exonic variants per gene.
