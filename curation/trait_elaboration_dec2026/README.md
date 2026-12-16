@@ -439,3 +439,49 @@ Nitrogen content is a new class because nitrogen concentration in grain, leaf, s
 biomass is a content trait, not an efficiency, and filing it with the efficiency ratios would have
 conflated the two. Trait classes 148. No duplicates: no two records of this paper share a trait and
 a locus.
+
+## Valente et al. (2023) Microorganisms: a PGPR interaction paper, imported twice
+
+Microorganisms 11:1615, doi 10.3390/microorganisms11061615, "Symbiotic Variations among Wheat
+Genotypes and Detection of Quantitative Trait Loci for Molecular Interaction with Auxin-Producing
+Azospirillum PGPR". The atlas held **324 records, which are the same 162 rows imported twice**: one
+copy from extraction batch 3, labelled a root architecture trait, and one from batch 7, labelled a
+mineral or heavy-metal trait. The paper measures neither.
+
+Its Table 3 lists the 22 regions with the PGPR trait each concerns, and each atlas record's locus
+name is that table's region number, so the assignment is exact: 77 records for ppdC expression in
+Azospirillum baldaniorum Sp245 on wheat roots, 14 for the ppdC induction rate and 71 for regions
+Table 3 marks as both. No region reached significance for root colonisation, which the paper states,
+so no record carries it. New class: Plant-microbe interaction (PGPR), under Physiology.
+
+The batch-7 copy was dropped. **The 162 kept records cannot be told apart within a region**: the
+extraction kept only the region number, not the individual markers, so region 19's 61 records are
+identical in the atlas though they stand for 61 distinct markers in Table S5. An earlier pass here
+would have collapsed them to 22 region records; that was reverted, because losing the marker count
+is a worse error than keeping indistinguishable rows.
+
+## Song et al. (2023) Frontiers in Plant Science: crease depth, filed as a mineral trait
+
+Front Plant Sci 14:1203253, doi 10.3389/fpls.2023.1203253, "Genome wide association and haplotype
+analyses for the crease depth trait in bread wheat". All 298 records were labelled "Mineral / heavy
+metal trait" under Grain quality - the third paper found with that label from the bulk batches, after
+Ren et al. (2025) and Valente et al. (2023). Crease depth is this paper's only trait; all 298 now
+read "Crease depth (CD)" under Grain area and shape. No duplicates.
+
+## Yu et al. (2021) Agronomy: the owner's key covers 208 of 445 records
+
+Agronomy 11:2519, doi 10.3390/agronomy11122519. The owner supplied the key for 15 codes: FPC flour
+protein content, GCD grain Cd concentration, GCO grain Co concentration, GMO grain Mo concentration,
+HDI hardness index, KD kernel diameter, and the mixograph midline parameters MLI, MLS, MLT, MPI,
+MPT, MRS, MRT, MTW and MTXW, with environments HY13 Hays KS 2013, BS14 Bushland TX 2014, ET14 Etter
+TX 2014 and MET-ADD the multi-environment additive-effect analysis.
+
+Those 15 cover 208 records: Dough rheology 160 (the nine mixograph parameters), Grain protein
+content 22, Grain hardness 11, Grain area and shape 10 (kernel diameter), Grain cadmium (Cd) 3,
+Grain cobalt (Co) 1, Grain molybdenum (Mo) 1. Grain cadmium and Grain cobalt are new classes.
+
+**19 codes covering 237 records are not in the key and were not guessed**: SKW (23), MTI (21),
+MTXI (21), MLV (18), MMST (18), MPV (18), MPW (17), MTXV (16), MTV (15), MRI (14), MRW (13),
+WAB (13), MTS (10), MLW (7), MRV (6), GRB (3), GSR (2), GLI (1), MTXS (1). Most follow the same
+midline naming as the key's mixograph codes, and the pattern makes a reading of each look obvious,
+which is exactly why none was applied without the paper's own definition.
