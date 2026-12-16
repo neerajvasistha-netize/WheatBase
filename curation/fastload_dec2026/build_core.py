@@ -24,7 +24,7 @@ def table(key):
     c=collections.Counter(r.get(key) for r in rows)
     vals=[v for v,_ in c.most_common() if v not in (None,'')]
     return vals,{v:i for i,v in enumerate(vals)}
-TKEYS=('cls','disease','chr','ref','grade','source','curation','donor','country')
+TKEYS=('cls','disease','chr','ref','grade','source','curation','donor','country','trait')
 cols={k:table(k) for k in TKEYS}
 CH=list(cols['chr'][0]);CHI=dict(cols['chr'][1])
 def chi(v):
@@ -55,14 +55,14 @@ C=collections.defaultdict(list); det={}; rare={}; asmc=collections.defaultdict(d
 for r in rows:
     C['id'].append(r['id']); C['name'].append(r.get('name') or '')
     for col,key in (('cls','cls'),('dis','disease'),('chr','chr'),('ref','ref'),('grade','grade'),
-                    ('src','source'),('cur','curation'),('don','donor'),('cty','country')):
+                    ('src','source'),('cur','curation'),('don','donor'),('cty','country'),('rt','trait')):
         C[col].append(chi(r.get(key)) if key=='chr' else cols[key][1].get(r.get(key),-1))
     C['start'].append(num(r.get('start'))); C['end'].append(num(r.get('end'))); C['peak'].append(num(r.get('peak')))
     C['marker'].append(r.get('marker') or ''); C['pve'].append('' if r.get('pve') in (None,'') else r['pve'])
     C['stat'].append(r.get('stat') or ''); C['effect'].append(r.get('effect') or '')
     a=r.get('asm'); A=a or {}
     C['v1'].append(enc(A.get('RefSeq v1.0'))); C['v21'].append(enc(A.get('RefSeq v2.1')))
-    C['fl'].append((1 if A.get('_note') else 0)|(2 if a is not None else 0))
+    C['fl'].append((1 if A.get('_note') else 0)|(2 if a is not None else 0)|(4 if r.get('trait_kind')=='code' else 0))
     C['an'].append(ani(A.get('_note')))
     d={k:r[k] for k in ('note','evidence') if k in r}
     if d: det[r['id']]=d
