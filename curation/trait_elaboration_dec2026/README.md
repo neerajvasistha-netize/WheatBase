@@ -127,3 +127,43 @@ filed under them: the record form offers all 139, while the trait menu and the g
 pickers list only classes that have records, since ticking an empty class would return nothing.
 Two colours that identified two classes each were separated (Exserohilum spike blight from Leaf rust,
 a clash that predates this pass, and nitrogen from nutrient use efficiency).
+
+## Zahedi et al. (2026): abbreviation key applied (December 2026)
+
+doi 10.1038/s41598-026-68046-z, 8,328 records, the largest unresolved paper on the worklist. The
+owner read the paper and supplied its key: DHE days to heading, SPAD chlorophyll determination,
+LR leaf rolling, PH plant height, SCN spikelet compactness, AL awn length.
+
+The key exposed a wrong trait class. **813 records had been filed under Leaf rust**, a biotrophic
+disease, because the extraction expanded the paper's LR column to "leaf rust resistance". In this
+paper LR is leaf rolling, a drought response, and the paper scores no rust at all. Those 813 records
+were appearing in leaf rust totals, in the disease map and in any leaf rust meta-QTL or meta-GWAS
+run. They now sit under a new class, Leaf rolling, and their notes say what the column was and what
+the extraction had made of it. Leaf rust fell from 2,911 records to 2,098.
+
+5,346 records changed class in all:
+
+| Records | Code | Was | Now |
+|---|---|---|---|
+| 1,973 | SCN | Drought stress | Spike compactness and density |
+| 1,386 | AL | Drought stress | Awn traits |
+| 879 | AL | Grain quality | Awn traits |
+| 813 | LR | Leaf rust | Leaf rolling (new class) |
+| 241 | SPAD | Drought stress, Grain yield | Chlorophyll content (SPAD) (new class) |
+| 38 | Awn-L | Drought stress | Awn traits |
+| 16 | DHE, PH | Drought stress | Days to heading, Plant height |
+
+A trait measured under drought is a trait, not a drought-tolerance locus, so the records filed as
+"Drought stress" moved to the trait each actually reports; the paper's genuine drought indices stay
+there (1,203 records).
+
+8,326 of the 8,328 records now carry a trait. Ten codes the key does not cover are shown verbatim
+as the paper's own abbreviation and were not guessed: GN (1,159), LW (480), SPS (250), TGW (191),
+GPS (102), SL (97), CT-GF (87), CT-gf-mean (76), GY (69), CT-Veg (61). SPS, TGW, GPS, SL, GY and
+the CT codes keep the classes the extraction had already given them.
+
+The source carries no race or pathotype, so nothing had to be withdrawn there when the rust records
+left.
+
+Two classes added for this key: Leaf rolling (Agronomic) and Chlorophyll content (SPAD) (Physiology).
+Trait classes now 141.
