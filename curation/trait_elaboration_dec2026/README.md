@@ -408,3 +408,34 @@ record for record, trait by trait, after the names were applied:
 
 What the three colour channels measure is not restated beyond the paper's own wording, which names
 them only as Color Channel 1, 2 and 3.
+
+## Koua et al. (2023) The Plant Genome: all fourteen codes from the paper's own footnotes
+
+The Plant Genome 17:e20394, doi 10.1002/tpg2.20394, "Genome-wide dissection and haplotype analysis
+identified candidate loci for nitrogen use efficiency under drought conditions in winter wheat",
+442 records, all filed under Nutrient use efficiency with only the supplementary column names.
+
+The paper defines every abbreviation in the footnotes of its Tables 1 and 2, so nothing was
+inferred: NAB nitrogen in aboveground plant biomass; NGr N content in grain; NHI nitrogen harvest
+index; NLf N content in leaves at anthesis; NRE nitrogen remobilization efficiency; NSt N content
+in straw; NUEBio nitrogen use efficiency for biomass production; NUEGr nitrogen use efficiency for
+grain yield production; NUpE nitrogen uptake efficiency; NUtE nitrogen utilization efficiency;
+PBW plant biomass weight; SDW shoot dry weight; SPAD chlorophyll content; YII effective
+photochemical quantum yield of PS II; GY grain yield. The supplementary column names are the
+German-influenced forms of the same traits, which is why they had looked opaque: Biomasse is plant
+biomass weight, StrohN is straw nitrogen (Stroh, straw), GrainN, LeafN, Seedyield and ShootDryMater
+likewise.
+
+| Records | Class |
+|---|---|
+| 151 | Photosynthesis and gas exchange (YII) |
+| 133 | Nitrogen use efficiency (NRE, NUpE, NUtE, NHI, NUEBio, NUEGr) |
+| 86 | Nitrogen content (NAB, NGr, NLf, NSt) - new class, under Macronutrient |
+| 42 | Biomass and straw yield (PBW, SDW) |
+| 18 | Chlorophyll content (SPAD) |
+| 12 | Grain yield (GY) |
+
+Nitrogen content is a new class because nitrogen concentration in grain, leaf, straw or whole
+biomass is a content trait, not an efficiency, and filing it with the efficiency ratios would have
+conflated the two. Trait classes 148. No duplicates: no two records of this paper share a trait and
+a locus.
