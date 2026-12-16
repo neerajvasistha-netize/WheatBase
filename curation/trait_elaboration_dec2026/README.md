@@ -485,3 +485,30 @@ MTXI (21), MLV (18), MMST (18), MPV (18), MPW (17), MTXV (16), MTV (15), MRI (14
 WAB (13), MTS (10), MLW (7), MRV (6), GRB (3), GSR (2), GLI (1), MTXS (1). Most follow the same
 midline naming as the key's mixograph codes, and the pattern makes a reading of each look obvious,
 which is exactly why none was applied without the paper's own definition.
+
+## Liu et al. (2026) Plant Cell Reports: SL is shoot length, not spike length
+
+doi 10.1007/s00299-026-04014-1, "Multi-environment genome-wide association study reveals genetic
+loci associated with drought tolerance during wheat germination", 337 records.
+
+The owner supplied the paper's key: GP germination potential (seeds germinated within 3 days over
+seeds tested), GR germination rate (within 7 days), SL shoot length, RL root length, RN root number
+and CL coleoptile length, each measured on the seventh day after germination, with DRC the drought
+resistance coefficient the paper uses to compare environments.
+
+It caught a misreading. **49 records of `SL-DRC` had been filed under Spike length** - in a paper
+whose traits are all measured on seven-day-old seedlings, where SL is shoot length. They now sit
+under Germination and seedling vigour.
+
+| Records | Code | Class |
+|---|---|---|
+| 79 | RN-DRC root number | Root system architecture |
+| 49 | GR-DRC germination rate | Germination and seedling vigour |
+| 49 | SL-DRC shoot length (was Spike length) | Germination and seedling vigour |
+| 43 | RL-DRC root length | Root system architecture |
+| 26 | CL-DRC coleoptile length | Coleoptile length |
+| 10 | GP-DRC germination potential | Germination and seedling vigour |
+
+**81 records carry the code `D`, which the key does not cover**, and it is shown verbatim as the
+paper's own abbreviation. The six DRC traits account for 256 of the 337 records and `D` for the
+other 81, so it is a seventh column of that supplementary sheet rather than a variant of the six.
