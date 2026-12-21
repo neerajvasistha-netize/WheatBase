@@ -1081,17 +1081,19 @@ const RACE_BIO=["Necrotroph","Hemibiotroph","Biotroph","Virus","Bacterium","Nema
    is shown only the races of its own pathogen. Where nothing says which race belongs to which pathogen, the
    whole field is shown and said to cover every pathogen in the paper, because guessing would be worse. */
 const RACE_TAG={"stripe rust":/^(pst|psh|yr)$/i,"leaf rust":/^(pt|lr)$/i,"stem rust":/^(pgt|sr)$/i,"stripe rust (yellow rust)":/^(pst|psh|yr)$/i,
-  "powdery mildew":/^(bgt|pm)$/i,"fusarium head blight":/^(fg|fhb)$/i,"septoria tritici blotch":/^(zt|stb)$/i,"tan spot":/^(ptr|ts)$/i};
+  "powdery mildew":/^(bgt|pm)$/i,"fusarium head blight":/^(fg|fhb)$/i,"septoria tritici blotch":/^(zt|stb)$/i,"tan spot":/^(ptr|ts)$/i,
+  "septoria nodorum blotch":/^(pn|snb)$/i,"spot blotch":/^(bs|sb)$/i,"wheat blast":/^(mo|wb)$/i,
+  "fusarium crown rot":/^(fc|fcr)$/i,"common bunt":/^(tc|cb)$/i,"bacterial leaf streak":/^(xt|bls)$/i};
 const ANYTAG=/\b(Pst|Pgt|Pt|Bgt|Fg|Psh|Zt|Ptr|YR|LR|SR|PM|FHB|STB|TS)\s*:/i;
 function raceForTrait(v,dis){const m=RACE_TAG[String(dis||"").toLowerCase()];if(!v)return v;
-  if(ANYTAG.test(v)){const parts=v.split(/\s*;?\s*(?=\b(?:Pst|Pgt|Pt|Bgt|Fg|Psh|Zt|Ptr|YR|LR|SR|PM|FHB|STB|TS)\s*:)/i).filter(Boolean);
+  if(ANYTAG.test(v)){const parts=v.split(/\s*;?\s*(?=\b(?:Pst|Pgt|Ptr|Pt|Bgt|Fg|Fc|Psh|Zt|Pn|Bs|Mo|Tc|Xt|YR|LR|SR|PM|FHB|STB|TS|SNB|SB|WB|FCR|CB|BLS)\s*:)/i).filter(Boolean);
     if(parts.length>1||/:/.test(parts[0]||"")){
       const keep=parts.filter(x=>{const t=(x.match(/^\s*([A-Za-z]+)\s*:/)||[])[1];return m&&t&&m.test(t);});
       if(!m)return {text:v,all:true};
       if(!keep.length)return {text:"",none:true};
       v=keep.map(x=>x.replace(/^\s*[A-Za-z]+\s*:\s*/,"").replace(/[;,\s]+$/,"")).join("; ");}}
   const tok=v.split(/\s*[;,]\s*/).filter(Boolean);
-  if(m&&tok.some(t=>/^(YR|LR|SR|PM|FHB|STB|TS)_/i.test(t))){
+  if(m&&tok.some(t=>/^(YR|LR|SR|PM|FHB|STB|TS|SNB|SB|WB|FCR|CB|BLS)_/i.test(t))){
     const keep=tok.filter(t=>{const p=(t.match(/^([A-Za-z]+)_/)||[])[1];return p?m.test(p):false;});
     return {text:keep.map(t=>t.replace(/^[A-Za-z]+_/,"")).join("; "),none:!keep.length};}
   return {text:v};}

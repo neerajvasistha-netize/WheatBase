@@ -1,0 +1,386 @@
+{
+"A_SNB_001": {
+"pid": "P005",
+"race": "Pn: Sn4; Sn2000; AR2-1; SnIr05H71a; NOR4; Ptr: Pti2; 86\u2013124; DW5; AR CrossB10"
+},
+"A_SNB_012": {
+"pid": "P002",
+"race": "Pn: MexSn4; Ptr: MexPtr1"
+},
+"A_SNB_018": {
+"pid": "P003",
+"race": "Pn: MexSn4; Ptr: MexPtr1"
+},
+"A_SNB_019": {
+"pid": "P075",
+"race": "Pn: MexSN-4; Ptr: MexPtr1"
+},
+"A_multi_002": {
+"pid": "P006",
+"race": "1; 5"
+},
+"Asuke2024": {
+"pid": "P004",
+"race": "Bgt: Th1; Th2; Mo: Triticum"
+},
+"Ballini2020": {
+"pid": "P063",
+"race": "Pt: AD2015; Pn: SE15017; Zt: P1a; M1a; Mo: BR43; BR32"
+},
+"CGS_10060": {
+"pid": "P027",
+"race": "Pt: MCJ/SP; Pst: 110 E143 A+"
+},
+"CGS_10139": {
+"pid": "P029",
+"race": "Pt: UVPrt2; UVPrt3; UVPrt4; UVPrt5; UVPrt8; UVPrt9; UVPrt10; UVPrt13; Pst: 6E16A-; 6E22A-"
+},
+"CGS_10203": {
+"pid": "P028",
+"race": "Pt: UVPrt8; Pst: 6E22A-"
+},
+"CGS_10263": {
+"pid": "P030",
+"race": "Pt: 104-2,3,6,7; 53-1,(6),7,10,11; Pgt: 40-1,2,3,4,5,6,7,8,9,11"
+},
+"CGS_10328": {
+"pid": "P034",
+"race": "Pt: PRTUS6; PRTUS25; PRTUS35; PNMQ; MCDL; Pst: KS2005"
+},
+"CGS_10537": {
+"pid": "P038",
+"race": "Pt: UVPrt8; UVPrt2; UVPrt3; UVPrt4; UVPrt5; UVPrt9; UVPrt10; UVPrt13; UVPrt18; 96-12-3 MBDS; 128-1 MBRJ; 95-74-2 MGBJ; 95-77-2 TJBJ; 20 FLQQ; 05-80-2 TDBJ; 153-1 NBBR; 05-70-2 MDPS; 84-1 PBTR; 05-69-1 MFPS; 101-1 MCBJ; 136-1-3 FBMT; 1-2 KFGJ; 17 SBDG; 01-182-2 LCGF; Pgt: UVPgt50; UVPgt52; UVPgt55; UVPgt57; Pst: 6E16A-; 6E22A-"
+},
+"CGS_10675": {
+"pid": "P126",
+"race": "Pt: 12-3 MBDS; Pst: 134 E16A+"
+},
+"CGS_10928": {
+"pid": "P042",
+"race": "Pt: MBJ/SP; MCJ/SP; NCJ/BN; MCJ/QM; Pst: Mex96.11; Mex08.13"
+},
+"CGS_11055": {
+"pid": "P044",
+"race": "Pt: 77-5; 77-1; 104-2; 77-2; 104-1,(2),3,(6),(7),11,13; 76-3,5,7,9,10,12+Lr37; Pst: 78S84; 46S119; 134 E16A+Yr17+Yr27+"
+},
+"CJ_012201013630": {
+"pid": "P089",
+"race": "Fc: CS3096; CS3005; Fg: CS3096; CS3005"
+},
+"Ceoloni2017": {
+"pid": "P064",
+"race": "UK99; CBS 109956"
+},
+"EX_10_1007_S00122_019_03374_5": {
+"pid": "P168",
+"race": "Pn: Sn4; Sn2000; Ptr: Asc1; 86-124; AR CrossB10"
+},
+"EX_10_1007_S00122_021_03851_W": {
+"pid": "P234",
+"race": "Pt: PRTUS54; PRTUS55; PRTUS25; PRTUS61; Pst: AR90-1"
+},
+"EX_10_1094_PHYTO_12_16_0444_R": {
+"pid": "P170",
+"race": "Pt: BBBQJ; Pgt: TTKSK"
+},
+"EX_10_1371_JOURNAL_PONE_0191305": {
+"pid": "P233",
+"race": "PSTv-14; PSTv-40"
+},
+"EX_10_3389_FPLS_2019_01324": {
+"pid": "P236",
+"race": "Fc: UK99; Fg: 3824"
+},
+"EX_10_3389_FPLS_2025_1524912": {
+"pid": "P022",
+"race": "Pn: 149-22_ToxA; 150-22_Tox1; 118-22_Tox3; Sn2K; Zt: 156-22; 154-22; 1-22"
+},
+"EX_10_3390_AGRONOMY10091285": {
+"pid": "P172",
+"race": "Pt: TQTMQ; TQKHT; TRTHT; Pgt: TKRTF; PKCTC; RKRTF"
+},
+"EX_10_3390_IJMS241512160": {
+"pid": "P173",
+"race": "Pt: MBJ/SP; Pgt: TTKSK; TTKST; TTKTK; TTKTT; Pst: MEX14.191; MEX16.04"
+},
+"Faris1999TAG": {
+"pid": "P066",
+"race": "Pt: TBD/TM; BBB/BN; NCJ/BN; Ptr: Pti2"
+},
+"He2014Euph": {
+"pid": "P207",
+"race": "MCJ/SP; MBJ/SP"
+},
+"Herter2019TAG": {
+"pid": "P067",
+"race": "Fg: FC46; Zt: BAZ 6/1/04; BAZ 8/8/04; S.t. 109; S.t. 111"
+},
+"Ilincic2019MB": {
+"pid": "P135",
+"race": "Fg: Q-06-23; ON-06-39; ON06-17; DF-FG-144; Zt: MG-9626; MG-2"
+},
+"Iqbal2022Plants": {
+"pid": "P087",
+"race": "Tc: L-16; T-19; Ptr: AB7-2; AB50-2"
+},
+"K8_103201707078": {
+"pid": "P144",
+"race": "Pt: 10-1,3,9,10,11,12; 26-12; 10-1,2,3,4,12; 53-1,4,(6),(7),10,11,12; 64-(6),(7),(10),11; 76-3,5,7,9,10,12 +Lr37; 76-1,3,5,10,12; 104-2,3,6,(7),12; 104-1,2,3,(6),(7),11,13; Pgt: 21-0; 98-1,2,3,5,6,7; 34-1,2,7 +Sr38; 34-1,2,3,4,5,6,7; 34-1,2,3,7,8,9; 34-1,2,3,6,7,8,9; 40-1,2,3,7,8,9; 343-1,2,3,4,5,6; 126-5,6,7,11; 34-2,4,5,6,7,11; 40-1,2,3,4,5,6,7,8,9,10,11; Pst: 104 E137 A+; 108 E141 A+; 111 E143 A+; 238 E143 A+; 134 E16 A+; 134 E16A+ Yr17+; 134 E16 A+ Yr17+ Yr27+; 134 E16A+ YrJ+ Yr27+; 150 E16 A+; 360 E137 A+; 64 E0 A-"
+},
+"Liu2015PD": {
+"pid": "P088",
+"race": "Pn: Sn4; Ptr: Pti2; DW5; 331-9; AR CrossB10"
+},
+"Navathe2023": {
+"pid": "P002",
+"race": "Pn: MexSn4; Ptr: MexPtr1"
+},
+"OA_Aoun2019mappin": {
+"pid": "P049",
+"race": "Pt: BBBQJ; BBBSJ; EEEEE; Pgt: TTKSK; TKTTF; JRCQC; QFCFC; TPMKC; TMLKC"
+},
+"OA_Genievskaya2022genome": {
+"pid": "P053",
+"race": "Pt: TGTGT; TQTGT; Pgt: THMTF; QHHSF"
+},
+"OA_Kokhmetova2023qtlmap": {
+"pid": "P045",
+"race": "Pt: MLTTH; TLTTR; THTTQ; TCTTR; TCPTQ; THTTR; Pst: 108E187; 110E191; 101E191"
+},
+"OA_Lan2017charac": {
+"pid": "P131",
+"race": "Pt: MBJ/SP; MCJ/SP; Pst: Mex96.11; Mex08.13"
+},
+"OA_Li2024mappin": {
+"pid": "P046",
+"race": "Bgt: Bgt27; Bgt1; Pst: CYR32; CYR33; CYR34"
+},
+"OA_Yang2017identi": {
+"pid": "P048",
+"race": "Bgt: Bgt6-11; Pst: Pst-CYR29; Pst-CYR32; PstCYR33; Pst-Su11-4; Pst-V26"
+},
+"P2_job201738120": {
+"pid": "P147",
+"race": "Pt: NKTSS; PKTTT; PTTPT; STTTK; TTTST; Pgt: FTTTC; TTTTC; TKTTC; PTQMC"
+},
+"P94_g04100": {
+"pid": "P151",
+"race": "Pt: MBDS; Pst: MEX96-11; 238E150"
+},
+"P94_phyto2003932153": {
+"pid": "P150",
+"race": "Pt: MCJ/SP; Pst: Mex96.11"
+},
+"P94_s1068100793550": {
+"pid": "P097",
+"race": "CYR31; CYR32"
+},
+"P95_g02040": {
+"pid": "P232",
+"race": "Pt: 96221; Bgt: 96249; 97028"
+},
+"P95_ijgpb7911": {
+"pid": "P105",
+"race": "Pt: 77-5; 77-2; 77-4; 162; 162A; 104B; Pgt: 40A"
+},
+"P95_j143905231997tb02164x": {
+"pid": "P163",
+"race": "Pt: Prt8; 223; 303; Bgt: 13; 17; 48; 53"
+},
+"P95_j14390523200000444x": {
+"pid": "P158",
+"race": "Pt: 303; Bgt: W13"
+},
+"P95_jjia202208039": {
+"pid": "P099",
+"race": "Bgt: E09; Pst: CYR32; CYR33; CYR34"
+},
+"P95_jjia202404012": {
+"pid": "P152",
+"race": "Bgt: E09; Pst: CYR32; CYR33; CYR34"
+},
+"P95_pdis02190380re": {
+"pid": "P108",
+"race": "Pt: THJS; PGTS; THND; PHTT; KHSS; FHJS; FGHQ; FHTS; HHTS; FHTT; FHKS; KHKQ; FHSS; Pst: CYR32; CYR33; CYR34; Gn22-1; Sull"
+},
+"P95_pdis02200323re": {
+"pid": "P157",
+"race": "Bgt: E09; E01; E02; E05; E06; E07; E11; E13; E15; E16; E17; E18; E20; E21; E23-(1); E23-(2); E26; E30-(1); E30-(2); E31; E32; E49; E50; Pst: CYR31; CYR32; CYR33; CYR34"
+},
+"P95_pdis08211599re": {
+"pid": "P153",
+"race": "CYR 32; CYR 33; CYR 34; Sull-4; Sull-5; Sull-7; G22-14"
+},
+"P95_pdis10192198re": {
+"pid": "P107",
+"race": "Pt: MBJ/SP; Pst: Mex14.141"
+},
+"P95_pdis9320124": {
+"pid": "P162",
+"race": "CY29; CY30; CY31; CY32; CYHy-14; 61009; 78028; 58893; 75078; 60105; 59791; 82517; 78080; 86094; 72107; 74187; 86036; 76088; 76093; 86106; 68009; 86107; 82061; 80551; 85019; PE92; CYR26; CYR27; CYR29; CYRSu-1; CYR30; CYR31; CYR32"
+},
+"P95_phyto02200061r": {
+"pid": "P102",
+"race": "CYR31; CYR32; CYR33; CYR34; SY5; SY6"
+},
+"P95_phyto07230236r": {
+"pid": "P154",
+"race": "Bgt: No. 15; E20; Pst: CYR32; CYR33; CYR34"
+},
+"P95_phyto08240264r": {
+"pid": "P155",
+"race": "Pt: 260; 165; 17-5-283; 17-5-271; Pst: CYR32; CYR33; CYR34"
+},
+"P95_s00122019032935": {
+"pid": "P165",
+"race": "Pt: 77-2; 77-5; 104-2; Pst: 78S84; 46S119"
+},
+"P95_s00122021037693": {
+"pid": "P166",
+"race": "Pt: THJH; PHTH; FHHS; FHRL; Pst: CYR32; CYR33; CYR34"
+},
+"P95_s00122022042069": {
+"pid": "P167",
+"race": "Bgt: E26; Pst: CYR32; CYR33; CYR34"
+},
+"P95_s1068100999739": {
+"pid": "P214",
+"race": "Pt: UVPrt8; Pst: 6E22A+"
+},
+"P95_s1068100999962": {
+"pid": "P215",
+"race": "Pt: UVPrt8; 96-12-3 MBDS; 128-1 MBRJ; 95-74-2 MGBJ; 77-2 TJBJ; 219-3 KBGJ; 10 PBLQ; Pgt: HFHJC; MCCFC; TMRTC; TPMKC; QCCJC; QFCSC; QTHJC; UVPgt52; Pst: 6E16"
+},
+"P95_s1103201297984": {
+"pid": "P106",
+"race": "Pt: BBG/BN; BBG/BP; Pgt: Ug99-type"
+},
+"P95_s120410160718y": {
+"pid": "P161",
+"race": "Pt: 77-5; Pst: 78S84; 46S119"
+},
+"PX_0c1e1850b5": {
+"pid": "P058",
+"race": "Pt: MBJ/SP; MCJ/SP; Pst: Mex96.11; Mex08.13"
+},
+"PX_23cab57822": {
+"pid": "P132",
+"race": "Pt: MBJ/SP; MCJ/SP; Pst: MEX96.11; MEX08.13"
+},
+"PX_3505aa1e06": {
+"pid": "P056",
+"race": "Pt: LR_77-1; LR_77-5; LR_77-9; LR_12-5; LR_104; LR_106-2; Pgt: SR_40A; SR_21A2; SR_11; SR_34-1; SR_40-3; SR_117-6; SR_122; Pst: YR_110S84; YR_110S119; YR_T; YR_238S119; YR_46S119"
+},
+"PX_65188c4461": {
+"pid": "P146",
+"race": "Pt: MBJ/SP; MCJ/SP; Pst: Mex96.11; Mex08.13; CYR32; CYR33; V26"
+},
+"PX_7cf63e6b62": {
+"pid": "P133",
+"race": "Pt: TQTMQ; TQKHT; TRTHT; Pgt: TKRTF; PKCTC; RKRTF"
+},
+"PX_af62ea7728": {
+"pid": "P057",
+"race": "Lr77-5; Lr77-9"
+},
+"PX_ea124d88a6": {
+"pid": "P229",
+"race": "Pt: THTT; THJH; PHTH; FHRL; Bgt: E09; E20; E23; E23-1; Pst: CYR32; CYR33; CYR34"
+},
+"PZ_1dd097f2d3": {
+"pid": "P060",
+"race": "Pt: UVPt2; UVPt9; UVPt13; Pgt: UVPgt57; UVPgt59; Pst: 6E22A+"
+},
+"PZ_6d5607f012": {
+"pid": "P090",
+"race": "Pt: THTT; Pst: CYR31; CYR32; CYR33; Shui4; Shui6; Hy6; Hy7; CYR29; Shui5; Hy8"
+},
+"S4_P004": {
+"pid": "P020",
+"race": "Xt: BLS-CS42; Bs: CS45"
+},
+"S4_P007": {
+"pid": "P006",
+"race": "1; 5"
+},
+"Stadlmeier2019G3": {
+"pid": "P082",
+"race": "St-SN-002; St-SN-004; BAZ 6/1/04; BAZ 8/8/04"
+},
+"V_Adhikari2012": {
+"pid": "P020",
+"race": "Xt: BLS-CS42; Bs: CS45"
+},
+"V_Ando2018": {
+"pid": "P233",
+"race": "PSTv-14; PSTv-40"
+},
+"V_Fedak2021": {
+"pid": "P116",
+"race": "Pt: 12-3 MBDS; 06-1-1 TDBG; Pgt: TTKSK"
+},
+"V_Halder2019": {
+"pid": "P114",
+"race": "Fg: Fg1; Pn: Sn2K; Ptr: Pti2; DW7"
+},
+"V_Hu2019": {
+"pid": "P079",
+"race": "Pn: MexSn4; Ptr: MexPtr1"
+},
+"V_Jighly2016": {
+"pid": "P191",
+"race": "Pn: WAC 4302; WAC 4305; WAC 4306; WAC 4309; Zt: 79.2.1A; Ptr: 03\u20130148; 03\u20130152; 03\u20130053"
+},
+"V_Kokhmetova2025": {
+"pid": "P022",
+"race": "Pn: 149-22_ToxA; 150-22_Tox1; 118-22_Tox3; Sn2K; Zt: 156-22; 154-22; 1-22"
+},
+"V_Li2010": {
+"pid": "P089",
+"race": "Fc: CS3096; CS3005; Fg: CS3096; CS3005"
+},
+"V_Lunde2025": {
+"pid": "P212",
+"race": "Fg: GZ3639; Pt: MNPSD; MPPSD; BBBQD; Pst: PSTv-37; Ptr: 1"
+},
+"V_Miedaner2019": {
+"pid": "P021",
+"race": "Fg: FC46; Pgt: TKTTF; TKPTF; MMMTF; MRRTF; MRMTF; Pst: Warrior; Warrior (-)"
+},
+"V_Phan2026": {
+"pid": "P012",
+"race": "W0238WY2; W0224MG"
+},
+"Wang2025MB": {
+"pid": "P003",
+"race": "Pn: MexSn4; Ptr: MexPtr1"
+},
+"X5_1871": {
+"pid": "P083",
+"race": "Pt: 10-1,3,9,10,11,12; 104-1,2,3,(6),(7),11 + Lr24; Zt: 79.2.1A; Pgt: 98-1,2,3,5,6; Pst: 134 E16A +"
+},
+"Y26_tpg270188": {
+"pid": "P092",
+"race": "Pt: 12-5; 77-5; 77\u20139; 104-2; Pgt: 11; 40A; 40\u20133; 117-6; Pst: 110S119; 238S119; 46S119; 47S103"
+},
+"Z_1228": {
+"pid": "P025",
+"race": "Pn: Sn4; Sn2000; Ptr: Pti2; 86\u2013124; 331\u20139; DW5"
+},
+"Z_1336": {
+"pid": "P112",
+"race": "Pn: Northam_WGT; 16FG168; Ptr: W0238WY2; W0224MG"
+},
+"Z_992": {
+"pid": "P231",
+"race": "Pgt: TPMK; Pst: Pstv-14; Pstv-37; Pstv-40"
+},
+"Zhang2011TAG": {
+"pid": "P068",
+"race": "09-10-2"
+},
+"ZhangX2016MB": {
+"pid": "P073",
+"race": "TPMKC; MCCFC; SCCSC; QFCSC; QCCSM; RCRSC; QTHJC; RKRQC; TTTTF"
+}
+}

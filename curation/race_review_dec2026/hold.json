@@ -1,0 +1,1109 @@
+[
+ {
+  "disease": "Septoria tritici blotch",
+  "label": "Ma04-9-4",
+  "article": "Gurung S (2014)",
+  "pdf_page": "p. 3",
+  "why": "The study reused earlier disease data alongside its own Septoria tritici blotch data.",
+  "source_id": "P006",
+  "atlas_source_keys": [
+   "A_multi_002",
+   "S4_P007"
+  ],
+  "doi": "10.1371/journal.pone.0108179"
+ },
+ {
+  "disease": "Bacterial leaf streak",
+  "label": "BLS-CS42 (formerly BLSW16)",
+  "article": "Gurung S (2014)",
+  "pdf_page": "p. 3",
+  "why": "The study reused earlier disease data alongside its own Septoria tritici blotch data.",
+  "source_id": "P006",
+  "atlas_source_keys": [
+   "A_multi_002",
+   "S4_P007"
+  ],
+  "doi": "10.1371/journal.pone.0108179"
+ },
+ {
+  "disease": "Spot blotch",
+  "label": "CS45",
+  "article": "Gurung S (2014)",
+  "pdf_page": "p. 3",
+  "why": "The study reused earlier disease data alongside its own Septoria tritici blotch data.",
+  "source_id": "P006",
+  "atlas_source_keys": [
+   "A_multi_002",
+   "S4_P007"
+  ],
+  "doi": "10.1371/journal.pone.0108179"
+ },
+ {
+  "disease": "Septoria nodorum blotch",
+  "label": "Sn2000",
+  "article": "Gurung S (2014)",
+  "pdf_page": "p. 3",
+  "why": "The study reused earlier disease data alongside its own Septoria tritici blotch data.",
+  "source_id": "P006",
+  "atlas_source_keys": [
+   "A_multi_002",
+   "S4_P007"
+  ],
+  "doi": "10.1371/journal.pone.0108179"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "03/7 (Brock), 08/21 (Solstice), 08/501 (Timber), 11/8 (Warrior), Lynx, Kranich, DK122/09, DK09/11, DK66/02, UK94/519, Ambition/Warrior, NIAB YR 11-140, 237E173V17, 239E175V17",
+  "article": "nan",
+  "pdf_page": "Table S2 and Table 1, pp. 5–6",
+  "why": "No identifier in YR_7 through YR_10 or YR_12. See Evidence for eight other trials.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "08/09, 11/15 (Stigg), 11/110 (Robigus)",
+  "article": "Gardner KA (2025)",
+  "pdf_page": "Table S2 and Table 1, pp. 5–6",
+  "why": "BR_1, BR_4 and BR_6 have no named isolates. BR_2 and BR_3 require confirmation.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "\tNatural infection",
+  "article": "Gardner KA (2025)",
+  "pdf_page": "Table S2 and Table 1, pp. 5–6",
+  "why": "No named isolate. PM_4 had no mildew infection.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Septoria tritici blotch",
+  "label": "\tNatural infection",
+  "article": "Gardner KA (2025)",
+  "pdf_page": "Table S2 and Table 1, pp. 5–6",
+  "why": "All eight ST trials report natural infection without named isolates.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "3/Germany",
+  "article": "Gardner KA (2025)",
+  "pdf_page": "Table S2, BR_2",
+  "why": "Table 1 reports both rusts. The pasted row says “Ps”. Confirm the organism before assigning these labels.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "12/Germany",
+  "article": "Gardner KA (2025)",
+  "pdf_page": "Table S2, BR_2",
+  "why": "Table 1 reports both rusts. The pasted row says “Ps”. Confirm the organism before assigning these labels.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "10/Germany",
+  "article": "Gardner KA (2025)",
+  "pdf_page": "Table S2, BR_2",
+  "why": "Table 1 reports both rusts. The pasted row says “Ps”. Confirm the organism before assigning these labels.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "41/Germany",
+  "article": "Gardner KA (2025)",
+  "pdf_page": "Table S2, BR_2",
+  "why": "Table 1 reports both rusts. The pasted row says “Ps”. Confirm the organism before assigning these labels.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "08/09 NIAB",
+  "article": "Gardner KA (2025)",
+  "pdf_page": "Table S2, BR_3",
+  "why": "The paper groups this trial under brown rust. The pasted row says “Ps”. Confirm the organism first.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "11/15 NIAB",
+  "article": "Gardner KA (2025)",
+  "pdf_page": "Table S2, BR_3",
+  "why": "The paper groups this trial under brown rust. The pasted row says “Ps”. Confirm the organism first.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "11/110 NIAB",
+  "article": "Gardner KA (2025)",
+  "pdf_page": "Table S2, BR_3",
+  "why": "The paper groups this trial under brown rust. The pasted row says “Ps”. Confirm the organism first.",
+  "source_id": "P009",
+  "atlas_source_keys": [
+   "Z_1123"
+  ],
+  "doi": "10.1007/s00122-025-04907-x"
+ },
+ {
+  "disease": "Septoria nodorum blotch",
+  "label": "Northam_WGT and 16FG168",
+  "article": "Phan HTT (2026)",
+  "pdf_page": "p. 6",
+  "why": "The authors pair the tan spot isolates with races 1 and 2 respectively. Check Table S3 for the nodorum panel.",
+  "source_id": "P012",
+  "atlas_source_keys": [
+   "V_Phan2026"
+  ],
+  "doi": "10.64898/2026.06.12.731808"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "nan",
+  "article": "Sukhwinder-Singh (2012)",
+  "pdf_page": "p. 2",
+  "why": "The authors describe separate rust trials and refer to earlier methods for Karnal bunt.",
+  "source_id": "P014",
+  "atlas_source_keys": [
+   "V_SukhwinderSingh2012"
+  ],
+  "doi": "10.1371/journal.pone.0038008"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "nan",
+  "article": "Sukhwinder-Singh (2012)",
+  "pdf_page": "p. 2",
+  "why": "The authors describe separate rust trials and refer to earlier methods for Karnal bunt.",
+  "source_id": "P014",
+  "atlas_source_keys": [
+   "V_SukhwinderSingh2012"
+  ],
+  "doi": "10.1371/journal.pone.0038008"
+ },
+ {
+  "disease": "Karnal bunt",
+  "label": "nan",
+  "article": "Sukhwinder-Singh (2012)",
+  "pdf_page": "p. 2",
+  "why": "The authors describe separate rust trials and refer to earlier methods for Karnal bunt.",
+  "source_id": "P014",
+  "atlas_source_keys": [
+   "V_SukhwinderSingh2012"
+  ],
+  "doi": "10.1371/journal.pone.0038008"
+ },
+ {
+  "disease": "Tan spot",
+  "label": "nan",
+  "article": "Sukhwinder-Singh (2012)",
+  "pdf_page": "p. 2",
+  "why": "Race 1 appears in the description of the parents. Confirm the actual panel in reference 29.",
+  "source_id": "P014",
+  "atlas_source_keys": [
+   "V_SukhwinderSingh2012"
+  ],
+  "doi": "10.1371/journal.pone.0038008"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "Natural inoculum",
+  "article": "Miedaner T (2019)",
+  "pdf_page": "p. 2",
+  "why": "The authors report natural mildew infection and a stripe rust mixture.",
+  "source_id": "P021",
+  "atlas_source_keys": [
+   "V_Miedaner2019"
+  ],
+  "doi": "10.1007/s00122-019-03472-4"
+ },
+ {
+  "disease": "Septoria tritici blotch",
+  "label": "170 6-22",
+  "article": "Alma Kokhmetova (2025)",
+  "pdf_page": "p. 3",
+  "why": "The PDF prints “170 6-22”. Keep this unresolved until the authors’ designation is clear.",
+  "source_id": "P022",
+  "atlas_source_keys": [
+   "EX_10_3389_FPLS_2025_1524912",
+   "V_Kokhmetova2025"
+  ],
+  "doi": "10.3389/fpls.2025.1524912"
+ },
+ {
+  "disease": "Septoria tritici blotch",
+  "label": "3-22",
+  "article": "Alma Kokhmetova (2025)",
+  "pdf_page": "p. 3",
+  "why": "The PDF prints “170 6-22”. Keep this unresolved until the authors’ designation is clear.",
+  "source_id": "P022",
+  "atlas_source_keys": [
+   "EX_10_3389_FPLS_2025_1524912",
+   "V_Kokhmetova2025"
+  ],
+  "doi": "10.3389/fpls.2025.1524912"
+ },
+ {
+  "disease": "Common bunt",
+  "label": "Local pathotypes",
+  "article": "Almuth E. Muellner (2020)",
+  "pdf_page": "p. 3",
+  "why": "Check the two bunt populations separately before entering a race.",
+  "source_id": "P024",
+  "atlas_source_keys": [
+   "EX_10_1007_S00122_020_03708_8",
+   "Muellner2021TAG"
+  ],
+  "doi": "10.1007/s00122-020-03708-8"
+ },
+ {
+  "disease": "Dwarf bunt",
+  "label": "L-18 and D-19",
+  "article": "Almuth E. Muellner (2020)",
+  "pdf_page": "p. 3",
+  "why": "Check the two bunt populations separately before entering a race.",
+  "source_id": "P024",
+  "atlas_source_keys": [
+   "EX_10_1007_S00122_020_03708_8",
+   "Muellner2021TAG"
+  ],
+  "doi": "10.1007/s00122-020-03708-8"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Local pathotypes",
+  "article": "Genievskaya Y (2020)",
+  "pdf_page": "p. 4",
+  "why": "The trial includes all three rusts. The authors describe bulk collections for leaf and stem rust.",
+  "source_id": "P051",
+  "atlas_source_keys": [
+   "OA_Genievskaya2020genome"
+  ],
+  "doi": "10.7717/peerj.9820"
+ },
+ {
+  "disease": "Stem rust",
+  "label": "Local pathotypes",
+  "article": "Genievskaya Y (2020)",
+  "pdf_page": "p. 4",
+  "why": "The trial includes all three rusts. The authors describe bulk collections for leaf and stem rust.",
+  "source_id": "P051",
+  "atlas_source_keys": [
+   "OA_Genievskaya2020genome"
+  ],
+  "doi": "10.7717/peerj.9820"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "Local pathotypes",
+  "article": "Genievskaya Y (2020)",
+  "pdf_page": "p. 4",
+  "why": "The trial includes all three rusts. The authors describe bulk collections for leaf and stem rust.",
+  "source_id": "P051",
+  "atlas_source_keys": [
+   "OA_Genievskaya2020genome"
+  ],
+  "doi": "10.7717/peerj.9820"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Local pathotypes",
+  "article": "Ciechanowska I (2022)",
+  "pdf_page": "p. 7–8",
+  "why": "Author manuscript. Both rusts were scored in field trials.",
+  "source_id": "P054",
+  "atlas_source_keys": [
+   "NK_Ciechanowska2022"
+  ],
+  "doi": "10.1139/cjps-2022-0023"
+ },
+ {
+  "disease": "Stem rust",
+  "label": "Local pathotypes",
+  "article": "Ciechanowska I (2022)",
+  "pdf_page": "p. 7–8",
+  "why": "Author manuscript. Both rusts were scored in field trials.",
+  "source_id": "P054",
+  "atlas_source_keys": [
+   "NK_Ciechanowska2022"
+  ],
+  "doi": "10.1139/cjps-2022-0023"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "Local pathotypes",
+  "article": "Dhillon GS (2026)",
+  "pdf_page": "p. 4",
+  "why": "Check the mildew assessment separately.",
+  "source_id": "P057",
+  "atlas_source_keys": [
+   "PX_af62ea7728"
+  ],
+  "doi": "10.1007/s12298-026-01845-w"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "Natural infection",
+  "article": "Bokore FE (2017)",
+  "pdf_page": "p. 4",
+  "why": "The stripe rust assessment used a mixture. Mildew severity was scored separately.",
+  "source_id": "P059",
+  "atlas_source_keys": [
+   "PX_22f00c1cc3"
+  ],
+  "doi": "10.1007/s00122-017-2980-7"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "Natural infection",
+  "article": "Bokore FE (2017)",
+  "pdf_page": "p. 4",
+  "why": "The stripe rust assessment used a mixture. Mildew severity was scored separately.",
+  "source_id": "P059",
+  "atlas_source_keys": [
+   "PX_22f00c1cc3"
+  ],
+  "doi": "10.1007/s00122-017-2980-7"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "Local pathotypes",
+  "article": "Singh A (2014)",
+  "pdf_page": "p. 3",
+  "why": "Natural stripe rust and prevalent prairie leaf rust races were assessed.",
+  "source_id": "P061",
+  "atlas_source_keys": [
+   "PZ_ec979ff282"
+  ],
+  "doi": "10.1007/s00122-014-2390-z"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Local pathotypes",
+  "article": "Singh A (2014)",
+  "pdf_page": "p. 3",
+  "why": "Natural stripe rust and prevalent prairie leaf rust races were assessed.",
+  "source_id": "P061",
+  "atlas_source_keys": [
+   "PZ_ec979ff282"
+  ],
+  "doi": "10.1007/s00122-014-2390-z"
+ },
+ {
+  "disease": "Fusarium head blight",
+  "label": "Local pathotypes",
+  "article": "Ceoloni C (2017)",
+  "pdf_page": "p. 4–5",
+  "why": "The head blight experiment refers to F. graminearum strains.",
+  "source_id": "P064",
+  "atlas_source_keys": [
+   "Ceoloni2017"
+  ],
+  "doi": "10.1007/s00122-017-2939-8"
+ },
+ {
+  "disease": "Fusarium head blight",
+  "label": "Local pathotypes",
+  "article": "Zhang X (2011)",
+  "pdf_page": "p. 2",
+  "why": "The authors describe F. graminearum isolates in the head blight assessment.",
+  "source_id": "P068",
+  "atlas_source_keys": [
+   "Zhang2011TAG"
+  ],
+  "doi": "10.1007/s00122-010-1441-3"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Local pathotypes",
+  "article": "Xiao X (2016)",
+  "pdf_page": "p. 3",
+  "why": "The authors reuse earlier leaf rust data. The historical stem rust references do not establish a third test.",
+  "source_id": "P069",
+  "atlas_source_keys": [
+   "Xiao2016MB"
+  ],
+  "doi": "10.1007/s11032-016-0472-0"
+ },
+ {
+  "disease": "Fusarium head blight",
+  "label": "Local pathotypes",
+  "article": "Xiao X (2016)",
+  "pdf_page": "p. 3",
+  "why": "The authors reuse earlier leaf rust data. The historical stem rust references do not establish a third test.",
+  "source_id": "P069",
+  "atlas_source_keys": [
+   "Xiao2016MB"
+  ],
+  "doi": "10.1007/s11032-016-0472-0"
+ },
+ {
+  "disease": "Fusarium head blight",
+  "label": "nan",
+  "article": "Zhang X (2016)",
+  "pdf_page": "p. 4",
+  "why": "The race list belongs to stem rust. The head blight assessment used F. graminearum.",
+  "source_id": "P073",
+  "atlas_source_keys": [
+   "ZhangX2016MB"
+  ],
+  "doi": "10.1007/s11032-016-0502-y"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "Natural infection",
+  "article": "Stadlmeier M (2019)",
+  "pdf_page": "p. 3",
+  "why": "Natural mildew infection and separate tan spot field trials.",
+  "source_id": "P082",
+  "atlas_source_keys": [
+   "Stadlmeier2019G3"
+  ],
+  "doi": "10.1534/g3.119.400068"
+ },
+ {
+  "disease": "Tan spot",
+  "label": "nan",
+  "article": "Stadlmeier M (2019)",
+  "pdf_page": "p. 3",
+  "why": "Natural mildew infection and separate tan spot field trials.",
+  "source_id": "P082",
+  "atlas_source_keys": [
+   "Stadlmeier2019G3"
+  ],
+  "doi": "10.1534/g3.119.400068"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Natural infection",
+  "article": "Zou J (2017)",
+  "pdf_page": "p. 3–4",
+  "why": "The authors refer to Perez-Lara et al. (2017) for assessment details.",
+  "source_id": "P086",
+  "atlas_source_keys": [
+   "K8_103201707461",
+   "V_Zou2017"
+  ],
+  "doi": "10.1007/s11032-017-0746-1"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "Natural infection",
+  "article": "Zou J (2017)",
+  "pdf_page": "p. 3–4",
+  "why": "The authors refer to Perez-Lara et al. (2017) for assessment details.",
+  "source_id": "P086",
+  "atlas_source_keys": [
+   "K8_103201707461",
+   "V_Zou2017"
+  ],
+  "doi": "10.1007/s11032-017-0746-1"
+ },
+ {
+  "disease": "Common bunt",
+  "label": "Natural infection",
+  "article": "Zou J (2017)",
+  "pdf_page": "p. 3–4",
+  "why": "The authors refer to Perez-Lara et al. (2017) for assessment details.",
+  "source_id": "P086",
+  "atlas_source_keys": [
+   "K8_103201707461",
+   "V_Zou2017"
+  ],
+  "doi": "10.1007/s11032-017-0746-1"
+ },
+ {
+  "disease": "Tan spot",
+  "label": "Natural infection",
+  "article": "Zou J (2017)",
+  "pdf_page": "p. 3–4",
+  "why": "The authors refer to Perez-Lara et al. (2017) for assessment details.",
+  "source_id": "P086",
+  "atlas_source_keys": [
+   "K8_103201707461",
+   "V_Zou2017"
+  ],
+  "doi": "10.1007/s11032-017-0746-1"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Natural infection",
+  "article": "Iqbal M (2022)",
+  "pdf_page": "p. 15",
+  "why": "The tan spot isolates both represent race 1. The rust mixtures require independent review.",
+  "source_id": "P087",
+  "atlas_source_keys": [
+   "Iqbal2022Plants"
+  ],
+  "doi": "10.3390/plants11212905"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "Natural infection",
+  "article": "Iqbal M (2022)",
+  "pdf_page": "p. 15",
+  "why": "The tan spot isolates both represent race 1. The rust mixtures require independent review.",
+  "source_id": "P087",
+  "atlas_source_keys": [
+   "Iqbal2022Plants"
+  ],
+  "doi": "10.3390/plants11212905"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Large numbres of races",
+  "article": "Yadav S (2026)",
+  "pdf_page": "p. 3",
+  "why": "See Supplementary Table S1 for trial-specific information. Distinguish recovered races from those used in the experiments.",
+  "source_id": "P095",
+  "atlas_source_keys": [
+   "Y26_jxberag073"
+  ],
+  "doi": "10.1093/jxb/erag073"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "Large numbres of races",
+  "article": "Yadav S (2026)",
+  "pdf_page": "p. 3",
+  "why": "See Supplementary Table S1 for trial-specific information. Distinguish recovered races from those used in the experiments.",
+  "source_id": "P095",
+  "atlas_source_keys": [
+   "Y26_jxberag073"
+  ],
+  "doi": "10.1093/jxb/erag073"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "Local races",
+  "article": "Zeng Z (2007)",
+  "pdf_page": "p. 2",
+  "why": "The authors report mixed powdery mildew races.",
+  "source_id": "P097",
+  "atlas_source_keys": [
+   "P94_s1068100793550"
+  ],
+  "doi": "10.1007/s10681-007-9355-0"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Local races",
+  "article": "Rosewarne GM (2008)",
+  "pdf_page": "p. 2",
+  "why": "Methods describe the two strains together. No individual code has been assigned here.",
+  "source_id": "P098",
+  "atlas_source_keys": [
+   "P94_s0012200807360"
+  ],
+  "doi": "10.1007/s00122-008-0736-0"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "Local races",
+  "article": "Rosewarne GM (2008)",
+  "pdf_page": "p. 2",
+  "why": "Methods describe the two strains together. No individual code has been assigned here.",
+  "source_id": "P098",
+  "atlas_source_keys": [
+   "P94_s0012200807360"
+  ],
+  "doi": "10.1007/s00122-008-0736-0"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "Isolates No. 9 and No. 15",
+  "article": "Ren T (2020)",
+  "pdf_page": "p. 3",
+  "why": "The paper describes the mildew and head blight assessments separately.",
+  "source_id": "P102",
+  "atlas_source_keys": [
+   "P95_phyto02200061r"
+  ],
+  "doi": "10.1094/phyto-02-20-0061-r"
+ },
+ {
+  "disease": "Fusarium head blight",
+  "label": "Natural infection",
+  "article": "Ren T (2020)",
+  "pdf_page": "p. 3",
+  "why": "The paper describes the mildew and head blight assessments separately.",
+  "source_id": "P102",
+  "atlas_source_keys": [
+   "P95_phyto02200061r"
+  ],
+  "doi": "10.1094/phyto-02-20-0061-r"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "A composite inoculum of Kansas leaf rust isolates",
+  "article": "Liu N (2025)",
+  "pdf_page": "p. 3",
+  "why": "The authors describe 11 pooled field isolates.",
+  "source_id": "P103",
+  "atlas_source_keys": [
+   "P95_jjia202512048"
+  ],
+  "doi": "10.1016/j.jia.2025.12.048"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "Mixture of 11 field Pt isolates",
+  "article": "Liu N (2025)",
+  "pdf_page": "p. 4",
+  "why": "The authors describe four field isolates.",
+  "source_id": "P103",
+  "atlas_source_keys": [
+   "P95_jjia202512048"
+  ],
+  "doi": "10.1016/j.jia.2025.12.048"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "Local isplates",
+  "article": "Singh AK (2012)",
+  "pdf_page": "p. 3",
+  "why": "The authors specify a stem rust group. No individual member can be inferred from the group name.",
+  "source_id": "P106",
+  "atlas_source_keys": [
+   "P95_s1103201297984"
+  ],
+  "doi": "10.1007/s11032-012-9798-4"
+ },
+ {
+  "disease": "Barley yellow dwarf",
+  "label": "Natural infection",
+  "article": "Lawrence Tidakbi (2025)",
+  "pdf_page": "p. 4",
+  "why": "The paper treats the two viral diseases separately.",
+  "source_id": "P109",
+  "atlas_source_keys": [
+   "EX_10_1002_CSC2_70016"
+  ],
+  "doi": "10.1002/csc2.70016"
+ },
+ {
+  "disease": "Soil-borne wheat mosaic",
+  "label": "Natural infection",
+  "article": "Lawrence Tidakbi (2025)",
+  "pdf_page": "p. 4",
+  "why": "The paper treats the two viral diseases separately.",
+  "source_id": "P109",
+  "atlas_source_keys": [
+   "EX_10_1002_CSC2_70016"
+  ],
+  "doi": "10.1002/csc2.70016"
+ },
+ {
+  "disease": "Fusarium crown rot",
+  "label": "Turkey's isolate",
+  "article": "Sohail (2022)",
+  "pdf_page": "p. 11",
+  "why": "The text describes an F. culmorum isolate. A collecting locality is insufficient for a code.",
+  "source_id": "P110",
+  "atlas_source_keys": [
+   "EX_10_3390_LIFE12030372",
+   "Z_1401"
+  ],
+  "doi": "10.3390/life12030372"
+ },
+ {
+  "disease": "Root-lesion nematodes",
+  "label": "Local isolates",
+  "article": "Sohail (2022)",
+  "pdf_page": "p. 11",
+  "why": "The assessment distinguishes P. thornei and P. neglectus.",
+  "source_id": "P110",
+  "atlas_source_keys": [
+   "EX_10_3390_LIFE12030372",
+   "Z_1401"
+  ],
+  "doi": "10.3390/life12030372"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "natural occurrence ",
+  "article": "Miedaner T (2024)",
+  "pdf_page": "p. 3",
+  "why": "The authors scored naturally occurring disease.",
+  "source_id": "P115",
+  "atlas_source_keys": [
+   "V_Miedaner2024"
+  ],
+  "doi": "10.1007/s10681-024-03296-4"
+ },
+ {
+  "disease": "Septoria tritici blotch",
+  "label": "natural occurrence ",
+  "article": "Miedaner T (2024)",
+  "pdf_page": "p. 3",
+  "why": "The authors scored naturally occurring disease.",
+  "source_id": "P115",
+  "atlas_source_keys": [
+   "V_Miedaner2024"
+  ],
+  "doi": "10.1007/s10681-024-03296-4"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "natural occurrence ",
+  "article": "Miedaner T (2024)",
+  "pdf_page": "p. 3",
+  "why": "German surveys mention Warrior(–), Triticale2015, Warrior, Kalmar, Amboise and Benchmark. The trials used natural infection.",
+  "source_id": "P115",
+  "atlas_source_keys": [
+   "V_Miedaner2024"
+  ],
+  "doi": "10.1007/s10681-024-03296-4"
+ },
+ {
+  "disease": "Fusarium head blight",
+  "label": "natural occurrence ",
+  "article": "Fedak G (2021)",
+  "pdf_page": "p. 2–3",
+  "why": "The authors report three F. graminearum isolates.",
+  "source_id": "P116",
+  "atlas_source_keys": [
+   "V_Fedak2021"
+  ],
+  "doi": "10.3390/biology10070631"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Local pathotypes",
+  "article": "Hiebert CW (2010)",
+  "pdf_page": "p. 3",
+  "why": "The leaf rust trials include natural infection at two sites.",
+  "source_id": "P126",
+  "atlas_source_keys": [
+   "CGS_10675"
+  ],
+  "doi": "10.1007/s00122-010-1373-y"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "Natural infection",
+  "article": "Alemu A (2021)",
+  "pdf_page": "p. 3",
+  "why": "Both diseases were assessed in field trials.",
+  "source_id": "P137",
+  "atlas_source_keys": [
+   "Alemu2021FG"
+  ],
+  "doi": "10.3389/fgene.2021.661742"
+ },
+ {
+  "disease": "Septoria tritici blotch",
+  "label": "Natural infection",
+  "article": "Alemu A (2021)",
+  "pdf_page": "p. 3",
+  "why": "Both diseases were assessed in field trials.",
+  "source_id": "P137",
+  "atlas_source_keys": [
+   "Alemu2021FG"
+  ],
+  "doi": "10.3389/fgene.2021.661742"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "local pathotype",
+  "article": "Buerstmayr M (2014)",
+  "pdf_page": "p. 3–4",
+  "why": "Field assessments cover both rusts. Check each location separately.",
+  "source_id": "P138",
+  "atlas_source_keys": [
+   "K8_012201423570"
+  ],
+  "doi": "10.1007/s00122-014-2357-0"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "mixture of isolates 104 E137 A+\n104 E9 A+\n104 E137 A−, Yr17+\n104 E169 A−\n106 E139 A−, Sk+\n108 E141 A−\n108 E205 A+\n110 E143 A+\n111 E143 A−\n111 E143 A−, Sk+\n134 E16 A+\n238 E143 A+\n239 E141 A−",
+  "article": "Buerstmayr M (2014)",
+  "pdf_page": "p. 3–4",
+  "why": "Field assessments cover both rusts. Check each location separately.",
+  "source_id": "P138",
+  "atlas_source_keys": [
+   "K8_012201423570"
+  ],
+  "doi": "10.1007/s00122-014-2357-0"
+ },
+ {
+  "disease": "Stem rust",
+  "label": "KTSC",
+  "article": "Elbasyoni I (2017)",
+  "pdf_page": "p. 4",
+  "why": "The source prints KTSC. Verify this spelling before import.",
+  "source_id": "P147",
+  "atlas_source_keys": [
+   "P2_job201738120"
+  ],
+  "doi": "10.9734/ajob/2017/38120"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": " local Bgt isolates ",
+  "article": "Gong B (2021)",
+  "pdf_page": "p. 2",
+  "why": "The authors describe a local mildew mixture.",
+  "source_id": "P153",
+  "atlas_source_keys": [
+   "P95_pdis08211599re"
+  ],
+  "doi": "10.1094/pdis-08-21-1599-re"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "a mixtureof B. graminis f. sp. tritici isolates preva-lent in northern China",
+  "article": "Wang C (2009)",
+  "pdf_page": "p. 2",
+  "why": "Initial mixture only. Table 2 contains a separate stripe rust panel.",
+  "source_id": "P162",
+  "atlas_source_keys": [
+   "P95_pdis9320124"
+  ],
+  "doi": "10.1094/pdis-93-2-0124"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Fiel infection",
+  "article": "Y. Genievskaya (2019)",
+  "pdf_page": "p. 3",
+  "why": "The authors assessed natural infection for both rusts.",
+  "source_id": "P171",
+  "atlas_source_keys": [
+   "EX_10_18699_VJ19_563"
+  ],
+  "doi": "10.18699/vj19.563"
+ },
+ {
+  "disease": "Stem rust",
+  "label": "Fiel infection",
+  "article": "Y. Genievskaya (2019)",
+  "pdf_page": "p. 3",
+  "why": "The authors assessed natural infection for both rusts.",
+  "source_id": "P171",
+  "atlas_source_keys": [
+   "EX_10_18699_VJ19_563"
+  ],
+  "doi": "10.18699/vj19.563"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "nan",
+  "article": "Sandra (2026)",
+  "pdf_page": "p. 5",
+  "why": "The field trials scored each rust separately.",
+  "source_id": "P189",
+  "atlas_source_keys": [
+   "SX_004"
+  ],
+  "doi": "10.1007/s00122-026-05247-0"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "nan",
+  "article": "Sandra (2026)",
+  "pdf_page": "p. 5",
+  "why": "The field trials scored each rust separately.",
+  "source_id": "P189",
+  "atlas_source_keys": [
+   "SX_004"
+  ],
+  "doi": "10.1007/s00122-026-05247-0"
+ },
+ {
+  "disease": "Fusarium head blight",
+  "label": "Local isolates",
+  "article": "He X (2014)",
+  "pdf_page": "p. 3",
+  "why": "The authors describe five F. graminearum strains.",
+  "source_id": "P207",
+  "atlas_source_keys": [
+   "He2014Euph"
+  ],
+  "doi": "10.1007/s10681-013-1002-3"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "Natural inoculum",
+  "article": "Lillemo M (2008)",
+  "pdf_page": "p. 3",
+  "why": "Natural mildew infection and separate trials for the two rusts.",
+  "source_id": "P211",
+  "atlas_source_keys": [
+   "PM_012200807431"
+  ],
+  "doi": "10.1007/s00122-008-0743-1"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Natural inoculum",
+  "article": "Lillemo M (2008)",
+  "pdf_page": "p. 3",
+  "why": "Natural mildew infection and separate trials for the two rusts.",
+  "source_id": "P211",
+  "atlas_source_keys": [
+   "PM_012200807431"
+  ],
+  "doi": "10.1007/s00122-008-0743-1"
+ },
+ {
+  "disease": "Stripe rust",
+  "label": "nan",
+  "article": "Lillemo M (2008)",
+  "pdf_page": "p. 3",
+  "why": "Natural mildew infection and separate trials for the two rusts.",
+  "source_id": "P211",
+  "atlas_source_keys": [
+   "PM_012200807431"
+  ],
+  "doi": "10.1007/s00122-008-0743-1"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "Local pathotypes",
+  "article": "Lunde C (2025)",
+  "pdf_page": "p. 18",
+  "why": "The paper describes field isolates in the mildew assessment.",
+  "source_id": "P212",
+  "atlas_source_keys": [
+   "V_Lunde2025"
+  ],
+  "doi": "10.1007/s11032-025-01576-y"
+ },
+ {
+  "disease": "Common bunt",
+  "label": "Natural inoculum",
+  "article": "Muellner AE (2020)",
+  "pdf_page": "p. 4",
+  "why": "Both bunt diseases were assessed by spike incidence.",
+  "source_id": "P217",
+  "atlas_source_keys": [
+   "PX_01f40606e9"
+  ],
+  "doi": "10.1007/s10681-020-02614-w"
+ },
+ {
+  "disease": "Dwarf bunt",
+  "label": "L-18, D-18, and D-19 ",
+  "article": "Muellner AE (2020)",
+  "pdf_page": "p. 4",
+  "why": "Both bunt diseases were assessed by spike incidence.",
+  "source_id": "P217",
+  "atlas_source_keys": [
+   "PX_01f40606e9"
+  ],
+  "doi": "10.1007/s10681-020-02614-w"
+ },
+ {
+  "disease": "Fusarium head blight",
+  "label": "Natural inoculum",
+  "article": "Tessmann EW (2018)",
+  "pdf_page": "p. 3",
+  "why": "The field experiment used a pool of 27 isolates.",
+  "source_id": "P224",
+  "atlas_source_keys": [
+   "Tessmann2018Agron"
+  ],
+  "doi": "10.3390/agronomy8050068"
+ },
+ {
+  "disease": "Septoria tritici blotch",
+  "label": "Natural inoculum",
+  "article": "Tessmann EW (2018)",
+  "pdf_page": "p. 4",
+  "why": "The authors also scored three other diseases in the field.",
+  "source_id": "P224",
+  "atlas_source_keys": [
+   "Tessmann2018Agron"
+  ],
+  "doi": "10.3390/agronomy8050068"
+ },
+ {
+  "disease": "Powdery mildew",
+  "label": "Natural inoculum",
+  "article": "Tessmann EW (2018)",
+  "pdf_page": "p. 4",
+  "why": "The authors also scored three other diseases in the field.",
+  "source_id": "P224",
+  "atlas_source_keys": [
+   "Tessmann2018Agron"
+  ],
+  "doi": "10.3390/agronomy8050068"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Natural inoculum",
+  "article": "Tessmann EW (2018)",
+  "pdf_page": "p. 4",
+  "why": "The authors also scored three other diseases in the field.",
+  "source_id": "P224",
+  "atlas_source_keys": [
+   "Tessmann2018Agron"
+  ],
+  "doi": "10.3390/agronomy8050068"
+ },
+ {
+  "disease": "Leaf rust",
+  "label": "Natural inoculum",
+  "article": "Bhatta M (2019)",
+  "pdf_page": "p. 9",
+  "why": "Natural infection was assessed in Turkey.",
+  "source_id": "P231",
+  "atlas_source_keys": [
+   "Z_992"
+  ],
+  "doi": "10.3390/ijms20153667"
+ },
+ {
+  "disease": "Septoria tritici blotch",
+  "label": "Natural inoculum",
+  "article": "Kaori Ando (2018)",
+  "pdf_page": "p. 5–6",
+  "why": "Check the separate Septoria assessment.",
+  "source_id": "P233",
+  "atlas_source_keys": [
+   "EX_10_1371_JOURNAL_PONE_0191305",
+   "V_Ando2018"
+  ],
+  "doi": "10.1371/journal.pone.0191305"
+ }
+]
