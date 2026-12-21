@@ -61,4 +61,32 @@ components of between 4 and 30 measured traits, and the sources present them as 
 Calling such a record by any one trait name would be false. The class says what it is, and every
 record's note repeats it.
 
-Atlas after this work: **159,850 records, 185 trait classes**.
+Atlas after this work, before the correction below: **159,850 records, 185 trait classes**.
+
+## Correction, same day: P02 was already in the atlas
+
+The DOI-overlap check that decided which of the 53 papers were new ran on the workbook's own DOI
+strings. P02's was written `10.1093/aob_mcz041`, with an underscore where the slash belongs, so it
+did not match the atlas's correctly spelled `10.1093/aob/mcz041` and the paper was treated as new.
+The DOI was corrected later in the same session, when the citations were checked against Crossref,
+but by then the overlap check had already run and 963 duplicate records had been written.
+
+The duplication was caught by the atlas itself: the Mega locus viewer showed that none of the new
+records reached Meta-GWAS, and tracing that back found `studyOf()` resolving both `WB25_P02` and the
+existing `EX_10_1093_AOB_MCZ041` to the same DOI, so the meta-analysis was correctly treating them as
+one study and keeping only one record per study.
+
+The atlas's own 966 records for Li et al. (2019) are the better set: they already carry the trait
+names, 963 are anchored on RefSeq v2.1, and they hold the p-values and intervals that the workbook
+rows lack. So the 963 imported records, the `WB25_P02` source and its paper entry were deleted and
+the originals left untouched. **What remains from this import is 140 records from 22 papers.**
+
+Re-checked against the corrected DOIs, those 22 are all genuinely absent from the atlas. 48 of the
+140 carry an SSR marker (Xgwm154, Xgwm537 and the like) that other papers in the atlas also use;
+those are different references reporting at the same marker, which the atlas keeps as separate
+records by standing rule.
+
+The lesson for future imports: run the DOI-overlap check **after** the citations have been verified
+against Crossref, not before, because a single wrong character in a supplied DOI defeats it.
+
+Atlas after the correction: **158,887 records, 185 trait classes**.
