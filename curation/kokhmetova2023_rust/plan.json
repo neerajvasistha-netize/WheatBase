@@ -1,0 +1,100 @@
+{
+"OA0010": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 998,585 and 1,054,130",
+"note": "From TABLE 4 QTLs identified for yellow and leaf rust resistance in Almaly \u00d7 Anza RIL population location. Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Adult plant resistance, scored in the field over three years under natural infection, so no single race is assigned to this QTL. The races used for the seedling tests in this population were stripe rust 108E187 (Pst_1); 101E191 (Pst_3); leaf rust THTTQ; TCTTR; TCPTQ; THTTR. Mapped in the Almaly \u00d7 Anza recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 230.5-233.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Natural field infection (adult plant resistance, races not assigned per QTL)",
+"trait": "Adult plant resistance to leaf rust, field infection"
+},
+"OA0011": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 100,091,105 and 1,151,033",
+"note": "From TABLE 4 QTLs identified for yellow and leaf rust resistance in Almaly \u00d7 Anza RIL population location. Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Adult plant resistance, scored in the field over three years under natural infection, so no single race is assigned to this QTL. The races used for the seedling tests in this population were stripe rust 108E187 (Pst_1); 101E191 (Pst_3); leaf rust THTTQ; TCTTR; TCPTQ; THTTR. Mapped in the Almaly \u00d7 Anza recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 94.5-98.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Natural field infection (adult plant resistance, races not assigned per QTL)",
+"trait": "Adult plant resistance to leaf rust, field infection"
+},
+"OA0012": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 3,064,426 and 1,125,988",
+"note": "From TABLE 4 QTLs identified for yellow and leaf rust resistance in Almaly \u00d7 Anza RIL population location. Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Adult plant resistance, scored in the field over three years under natural infection, so no single race is assigned to this QTL. The races used for the seedling tests in this population were stripe rust 108E187 (Pst_1); 101E191 (Pst_3); leaf rust THTTQ; TCTTR; TCPTQ; THTTR. Mapped in the Almaly \u00d7 Anza recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 305.5-322.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Natural field infection (adult plant resistance, races not assigned per QTL)",
+"trait": "Adult plant resistance to leaf rust, field infection"
+},
+"OA0013": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 2,260,254 and 3,064,488",
+"note": "From TABLE 4 QTLs identified for yellow and leaf rust resistance in Almaly \u00d7 Anza RIL population location. Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Adult plant resistance, scored in the field over three years under natural infection, so no single race is assigned to this QTL. The races used for the seedling tests in this population were stripe rust 108E187 (Pst_1); 101E191 (Pst_3); leaf rust THTTQ; TCTTR; TCPTQ; THTTR. Mapped in the Almaly \u00d7 Anza recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 96.5-106.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Natural field infection (adult plant resistance, races not assigned per QTL)",
+"trait": "Adult plant resistance to stripe rust, field infection"
+},
+"OA0014": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 100,080,358 and 1,045,110",
+"note": "From TABLE 4 QTLs identified for yellow and leaf rust resistance in Almaly \u00d7 Anza RIL population location. Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Adult plant resistance, scored in the field over three years under natural infection, so no single race is assigned to this QTL. The races used for the seedling tests in this population were stripe rust 108E187 (Pst_1); 101E191 (Pst_3); leaf rust THTTQ; TCTTR; TCPTQ; THTTR. Mapped in the Almaly \u00d7 Anza recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 178.5-179.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Natural field infection (adult plant resistance, races not assigned per QTL)",
+"trait": "Adult plant resistance to stripe rust, field infection"
+},
+"OA0015": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 1,111,941 and 1,125,395",
+"note": "From TABLE 4 QTLs identified for yellow and leaf rust resistance in Almaly \u00d7 Anza RIL population location. Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Seedling resistance: the RILs and their parents were inoculated with Puccinia triticina race THTTR, so this QTL is race-specific. Mapped in the Almaly \u00d7 Anza recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 137.5-144.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Pt: THTTR",
+"trait": "Seedling (all-stage) resistance to leaf rust, race THTTR"
+},
+"OA0016": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 1,230,145 and 1,273,377",
+"note": "From TABLE 4 QTLs identified for yellow and leaf rust resistance in Almaly \u00d7 Anza RIL population location. Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Seedling resistance: the RILs and their parents were inoculated with Puccinia striiformis race 101E191 (Pst_3), so this QTL is race-specific. Mapped in the Almaly \u00d7 Anza recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 71.5-82.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Pst: 101E191 (Pst_3)",
+"trait": "Seedling (all-stage) resistance to stripe rust, race 101E191 (Pst_3)"
+},
+"OA0017": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 1,128,503 and 2,262,017",
+"note": "From TABLE 5 QTLs identified yellow and leaf rust resistance in Almaly \u00d7 Avocet RIL population locations . Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Adult plant resistance, scored in the field over three years under natural infection, so no single race is assigned to this QTL. The races used for the seedling tests in this population were stripe rust 108E187 (Pst_1); 110E191 (Pst_2); leaf rust MLTTH; TLTTR. Mapped in the Almaly \u00d7 Avocet S recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 201.5-202.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Natural field infection (adult plant resistance, races not assigned per QTL)",
+"trait": "Adult plant resistance to leaf rust, field infection"
+},
+"OA0018": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 3,064,895 and 3,958,580",
+"note": "From TABLE 5 QTLs identified yellow and leaf rust resistance in Almaly \u00d7 Avocet RIL population locations . Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Adult plant resistance, scored in the field over three years under natural infection, so no single race is assigned to this QTL. The races used for the seedling tests in this population were stripe rust 108E187 (Pst_1); 110E191 (Pst_2); leaf rust MLTTH; TLTTR. Mapped in the Almaly \u00d7 Avocet S recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 284.5-312.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Natural field infection (adult plant resistance, races not assigned per QTL)",
+"trait": "Adult plant resistance to leaf rust, field infection"
+},
+"OA0019": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 1,106,494 and 100,058,689",
+"note": "From TABLE 5 QTLs identified yellow and leaf rust resistance in Almaly \u00d7 Avocet RIL population locations . No listed marker could be placed. Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Adult plant resistance, scored in the field over three years under natural infection, so no single race is assigned to this QTL. The races used for the seedling tests in this population were stripe rust 108E187 (Pst_1); 110E191 (Pst_2); leaf rust MLTTH; TLTTR. Mapped in the Almaly \u00d7 Avocet S recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 197.5-203.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Natural field infection (adult plant resistance, races not assigned per QTL)",
+"trait": "Adult plant resistance to stripe rust, field infection"
+},
+"OA0020": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 991,036 and 3,934,878",
+"note": "From TABLE 5 QTLs identified yellow and leaf rust resistance in Almaly \u00d7 Avocet RIL population locations . Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Adult plant resistance, scored in the field over three years under natural infection, so no single race is assigned to this QTL. The races used for the seedling tests in this population were stripe rust 108E187 (Pst_1); 110E191 (Pst_2); leaf rust MLTTH; TLTTR. Mapped in the Almaly \u00d7 Avocet S recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 129.5-135.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Natural field infection (adult plant resistance, races not assigned per QTL)",
+"trait": "Adult plant resistance to stripe rust, field infection"
+},
+"OA0021": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 1,230,145 and 4,005,225",
+"note": "From TABLE 5 QTLs identified yellow and leaf rust resistance in Almaly \u00d7 Avocet RIL population locations . Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Adult plant resistance, scored in the field over three years under natural infection, so no single race is assigned to this QTL. The races used for the seedling tests in this population were stripe rust 108E187 (Pst_1); 110E191 (Pst_2); leaf rust MLTTH; TLTTR. Mapped in the Almaly \u00d7 Avocet S recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 46.5-47.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Natural field infection (adult plant resistance, races not assigned per QTL)",
+"trait": "Adult plant resistance to stripe rust, field infection"
+},
+"OA0022": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 1,230,056 and 2,259,439",
+"note": "From TABLE 5 QTLs identified yellow and leaf rust resistance in Almaly \u00d7 Avocet RIL population locations . Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Seedling resistance: the RILs and their parents were inoculated with Puccinia triticina race MLTTH, so this QTL is race-specific. Mapped in the Almaly \u00d7 Avocet S recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 299.5-312.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Pt: MLTTH",
+"trait": "Seedling (all-stage) resistance to leaf rust, race MLTTH"
+},
+"OA0023": {
+"curation": "auto-extracted, then race, stage and population corrected from the paper, Dec 2026",
+"marker": "flanking markers 4,988,975 and 2,257,915",
+"note": "From TABLE 5 QTLs identified yellow and leaf rust resistance in Almaly \u00d7 Avocet RIL population locations . Physical position as printed (RefSeq v2.1). Auto-extracted from the open-access full text (Europe PMC), Nov 2026 (ad62); verify against the paper. Seedling resistance: the RILs and their parents were inoculated with Puccinia striiformis race 110E191 (Pst_2), so this QTL is race-specific. Mapped in the Almaly \u00d7 Avocet S recombinant inbred line population, with its parents, in Kazakhstan. Genetic interval 139.5-141.5 cM. Population and races from the paper\u2019s Materials and Methods, supplied by the atlas owner.",
+"race": "Pst: 110E191 (Pst_2)",
+"trait": "Seedling (all-stage) resistance to stripe rust, race 110E191 (Pst_2)"
+}
+}
