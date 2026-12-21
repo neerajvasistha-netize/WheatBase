@@ -56,3 +56,44 @@ rename. The 100 papers behind the records that could not be resolved from their 
 `unresolved_sources.json`, largest first.
 
 Classes 161 -> 171. Records 158,745, unchanged. No page errors.
+
+## Second pass: the five "not stated" classes (21 Dec 2026)
+
+The owner said the same objection applies to the classes that name no trait. One is now gone entirely and
+1,395 further records were resolved; the rest cannot be settled from the records themselves.
+
+**Grain micronutrients (several elements) — removed.** Its 2 records are one multi-trait MTA reported for
+grain iron and grain zinc together. Each is now two records, one under Grain iron (Fe) and one under Grain
+zinc (Zn), with both notes saying they come from the same joint test and are therefore not independent
+observations. The class is deleted from DIS.
+
+**1,391 records moved out of the other four**, each decided from its own evidence and the reason written
+into its note:
+
+* from the **stored trait**: 256 to a new **Leaf senescence** class (onset of senescence, senescence rate,
+  MidS), 36 to Days to maturity and 38 to Days to heading - including 59 records whose trait is written in
+  Russian, "Всходы—созревание" (emergence to maturity) and "Всходы—колошение" (emergence to heading).
+* from the **QTL name code**, where the expansion is standard and maps to one class: 328 to Plant height
+  (QPh, QPht, QHt), 143 to Leaf morphology (QFll, QFlw, QFla), 90 to Grain protein content, 81 to Grain
+  number per spike (QKnps, QGps, QGne), 55 to Pre-harvest sprouting, and smaller groups to Test weight,
+  Peduncle length (QUIL), Vegetation indices, Tiller number, Grain yield, Grain iron, Grain zinc, Days to
+  heading, Days to anthesis and Thousand grain weight.
+
+Four classes were added for traits that had none: **Leaf senescence** (Agronomic), **Late maturity
+alpha-amylase** (Quality, 18 QLMA records), **Earliness per se** (Phenology, 15 QEps records) and
+**Grain filling rate** (Phenology, 46 QGfr records).
+
+### What is left, and why
+
+3,754 records still sit in four classes that name no trait: Yield components 2,199, Spike and grain traits
+1,334, Phenology 189, Grain number (unit not stated) 32. They divide into two kinds:
+
+* **2,826 have no QTL name code at all** - the extraction captured a marker, a chromosome and a paper, and
+  nothing that says what was measured.
+* **about 930 carry a code whose expansion is not certain**, so mapping it would be a guess. `QGw` and `QKw`
+  (92 and 65) could be grain weight or thousand-grain weight; `QSn`/`QSN` (52) could be spikelet number or
+  spike number; `QKrd`, `QKp`, `QFfd`, `QSd`, `QSsd`, `QTp`, `QBy`, `QSEL`, `QPhen` and `QQ` each need their
+  own paper to settle.
+
+Both kinds need the source papers. The ambiguous codes cluster by paper, so about twenty papers would settle
+most of the 930; the 2,826 without a code are spread over roughly 190 papers.
