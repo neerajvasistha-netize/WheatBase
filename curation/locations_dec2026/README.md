@@ -164,3 +164,12 @@ Source: `batch05_raw.tsv` (2,804 rows, 2,000 papers; file named "draft"). Tag `l
 - Eleven printed coordinates that lie 60 to 660 km from the named place withheld (list above); 4 rows printed one coordinate only.
 - Existing stated country kept over "Not stated (affiliation)" in 20 copies (SX_015, SX_031, SX_017).
 - Coverage: 153,841 of 158,887 records with a location (138,104 before); rust records 6,541 of 8,449.
+
+## Batch 6 (papers 2676 to 3866, draft file), loaded 22 Dec 2026
+
+Source: `batch06_raw.tsv` (1,402 rows). Tag `loc-2026-12-22f`. Loaded with `python3 -I load_batch.py batch06_raw.tsv loc-2026-12-22f --apply` (no coordinates withheld).
+
+- 284 rows `pdf_not_found` skipped. 907 papers matched; 1,005 records (1,177 seed copies) received `locx`.
+- Attachment (records): single-site 839; all sites listed 166.
+- Only 74 rows carry coordinates; all lie inside their country and agree within each named place (the 1,100 km spread under Sichuan Agricultural University is its three real sites: Chongzhou, Wenjiang, Xishuangbanna).
+- Coverage: 154,514 of 158,578 records with a location (153,532 before); rust records 6,901 of 8,449.
