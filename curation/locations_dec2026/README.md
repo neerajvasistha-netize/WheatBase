@@ -152,3 +152,15 @@ Source: `batch04_raw.tsv` (1,049 rows, 500 papers). Tag `loc-2026-12-22d`. Loade
 - Coordinates not stored: one coordinate only (Khartoum x2, Qionglai, Chengdu, Yuanyang x2, Mount Vernon); three printed positions that do not fit the named place withheld (Rathan 2022 and EX_10_1038_S41598_021_87182_2 "New Delhi", 115 and 62 km off; Linfen 80 km off).
 - Cross-batch check found no other errors; Tel Hadya here (36.0 N 36.9 E) is correct and replaces the earlier swapped-looking value noted before.
 - Coverage: 138,104 of 158,887 records with a location (113,909 before); rust records 4,647 of 8,449.
+
+## Batch 5 (papers 676 to 2675, draft file), loaded 22 Dec 2026
+
+Source: `batch05_raw.tsv` (2,804 rows, 2,000 papers; file named "draft"). Tag `loc-2026-12-22e`. Loaded with
+`WITHHOLD="DX_WB_B39_1903:Linfen,DX_WB_B11_0546:Lind,DX_WB_B4_0161:Xinxiang,TH_W1858:Luoyang,V_Liu2016:Qingshui,V_Liu2016:Anyang,EX_10_3389_FPLS_2018_01136:Anyang,DX_WB_B12_0585:Foggia,EX_10_3389_FPLS_2020_549743:New Delhi,Fv2022:Shangqiu,A_FHB_049:Shangqiu" python3 -I load_batch.py batch05_raw.tsv loc-2026-12-22e --apply`.
+
+- Status: 2,509 ok, 3 supplementary_missing, 292 pdf_not_found (skipped). Confidence: 1,949 stated, 853 not stated, 2 partial. About 800 rows give only the first author's affiliation country.
+- 1,708 papers matched; 16,094 records (18,367 seed copies) received `locx`.
+- Attachment (records): single-site 10,796; split by environment code 15; all sites listed 5,283.
+- Eleven printed coordinates that lie 60 to 660 km from the named place withheld (list above); 4 rows printed one coordinate only.
+- Existing stated country kept over "Not stated (affiliation)" in 20 copies (SX_015, SX_031, SX_017).
+- Coverage: 153,841 of 158,887 records with a location (138,104 before); rust records 6,541 of 8,449.
