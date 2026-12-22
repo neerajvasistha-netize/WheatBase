@@ -1,0 +1,13 @@
+# Trait correction from the re-extraction master v2 (22 Dec 2026)
+
+Script `trait_fix_dec2026_apply.py` reads `WheatBase_Unclear_Traits_Master_Records_v2.xlsx` (sheet Significant_Loci_35col) and corrects a record
+in one of the ten unclear classes only when (study DOI, locus name or peak marker, chromosome) matches and the master gives one unambiguous trait.
+
+Result of the run on 13,283 records in the ten classes:
+- 510 records corrected (597 seed copies): trait wording set from the paper's own name; 79 also moved to a single-trait class
+  (Tiller number 27, Biomass and straw yield 14, Harvest index 14, Grain yield 10, Spikelet number per spike 7, Thousand grain weight 3, Spike length 3, Grain number per spike 3, Plant height 2).
+- 500 already correct.
+- 8,476 not matched: paper or locus not in the master yet (about 400 papers still to extract).
+- 5,621 master trait not informative (trait_full_name is "Agronomic / complex trait" or an abbreviation such as LW, SA, DH).
+- 1,039 master lists several traits for the same locus.
+Each changed record keeps its old class in `_disease_was` and a note in `curation`.
