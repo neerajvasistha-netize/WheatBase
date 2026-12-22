@@ -123,7 +123,8 @@ td select,td input{background:var(--bg);border:1px solid var(--line);border-radi
 td.mk{max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 td.ref a{white-space:nowrap}
 td.loc{min-width:12rem;max-width:24rem}td.loc b{white-space:normal;overflow-wrap:anywhere}
-#tbl td:nth-child(2),#tbl td:nth-child(4),#tbl td:nth-child(9){white-space:nowrap}
+#tbl td:nth-child(2),#tbl td:nth-child(4),#tbl td.lod{white-space:nowrap}
+#tbl td.mk{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;min-width:9rem;max-width:15rem}
 /* ---- Refreshed look ---- */
 .qs{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .qs li{display:flex;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:13.5px;color:var(--muted)}
@@ -1186,7 +1187,7 @@ function renderTable(){LODAVG=null;const list=filtered();renderIdeo(list);const 
     const hq=qHit(r);return `<tr data-id="${r.id}"${hq?' class="qhit"':''}><td class="loc"${locName(r.name)!==String(r.name)?` title="${esc(r.name)}"`:""}><b>${hq?markQ(locName(r.name)):esc(locName(r.name))}</b></td><td>${esc(r.cls)}</td>
     <td><span class="dchip"><span class="sw" style="background:${DCOL[r.disease]||"#888"}"></span>${esc(r.disease)}</span>${traitSub(r)?`<div class="small muted">${esc(traitSub(r))}</div>`:""}</td>
     <td>${esc(c.chr||r.chr)}</td>${na?`<td class="num muted" colspan="3" title="No physical position in the paper; shown in the table only">${r.arm?esc(r.arm)+" arm only":"chromosome only"}</td>`:`<td class="num">${fmt(c.start)}</td><td class="num">${fmt(c.end)}</td><td class="num">${fmt(c.peak!=null&&c.peak!==""?c.peak:(c.start!=null&&c.end!=null&&c.start!==""?(+c.start + +c.end)/2:""))}${fl?` <span class="muted" title="${esc(FLAGTXT[fl]||fl)}">⚑</span>`:""}</td>`}
-    <td class="small mono mk" title="${esc(r.marker)}">${esc(r.marker)}</td><td class="num">${lodCell(r)}</td><td><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></td><td class="small c-don">${isAP(donorOf(r))?'<span class="muted" title="Association study: the resistance comes from many panel members, not one genotype">'+esc(donorOf(r))+'</span>':esc(donorOf(r))}</td><td class="small c-cty">${esc(countryOf(r))}</td><td class="small c-loc">${esc(locShort(r))||'<span class="muted">–</span>'}</td><td class="small c-race">${(v=>raceMuted(v)?`<span class="muted">${esc(v)}</span>`:esc(v))(raceOf(r))}</td><td class="small ref">${srcLink(r.source)}</td></tr>`;}).join("")
+    <td class="small mono mk" title="${esc(r.marker)}">${esc(r.marker)}</td><td class="num lod">${lodCell(r)}</td><td><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></td><td class="small c-don">${isAP(donorOf(r))?'<span class="muted" title="Association study: the resistance comes from many panel members, not one genotype">'+esc(donorOf(r))+'</span>':esc(donorOf(r))}</td><td class="small c-cty">${esc(countryOf(r))}</td><td class="small c-loc">${esc(locShort(r))||'<span class="muted">–</span>'}</td><td class="small c-race">${(v=>raceMuted(v)?`<span class="muted">${esc(v)}</span>`:esc(v))(raceOf(r))}</td><td class="small ref">${srcLink(r.source)}</td></tr>`;}).join("")
     :`<tr><td colspan="15" class="empty">No reports match these filters.</td></tr>`;
   document.querySelectorAll("#tbl th").forEach(th=>{th.classList.toggle("asc",th.dataset.sort===st.sort.k&&st.sort.dir===1);th.classList.toggle("desc",th.dataset.sort===st.sort.k&&st.sort.dir===-1);});}
 function renderDrawer(id){if(window.__FAST)ensureRecord(id);const r=st.reports[id];const d=$("#drawer");if(!r){d.classList.remove("on");return;}st.sel=id;
