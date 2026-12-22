@@ -135,3 +135,48 @@ resolved by the map position anyway.
 
 The 28 markers are the tractable set, and a table of marker positions settles them directly:
 `wheatbase_markers_needing_positions.csv` lists every one with its record, source, chromosome and trait.
+
+### Ten more placed from the owner's marker files (22 Dec 2026)
+
+The owner pointed at `~/Downloads/map`. Four files were staged: `Wheat_Marker_Catalogue.xlsx`,
+`Wheat_SSR_RefMap_110101.csv`, `SSR_marker_sequences.xlsx` and `WuMa_071219.csv`.
+
+Ten further records were placed, from the atlas's own marker tables rather than from those files:
+`XwPt-1294` and `XwPt-8554` and `XtPt-3136` from the DArT tag alignment table
+(`curation/dart_positions_nov25`), and `Xgwm610` (three records), `Xgwm513`, `Xbarc136` (two records)
+and `XwPt-1888` from the anchored consensus maps (`curation/consensus_maps_nov25`). Each match is on the
+chromosome the source gives and at one position only; grade C, because the position is the marker's and
+not the paper's.
+
+The catalogue's three physical-position sheets hold 50,647 usable rows (907 SSR, 76 MAS, 52,709 DArT,
+on Chinese Spring and DArT GBS GFFs, chromosomes written `chr1A`). None of them matches any of the 66
+records still unplaced: those name old RFLP probes (`Xpsr370`, `XksuG44`, `XksuP16`, `XksuP23`,
+`Xrsq805`, `Xe423204`) or nothing but a locus (`Q`, `btr1`, `Br1`, `Tg-B1`, `sog`, `sog2`, `Br-A2`,
+`Br-A3`, `Qbr.sau-2D1`, `TaLAX1`), and 19 F29 records name neither marker nor locus.
+
+**Atlas state: 140 new records, 74 with a physical position (40 grade B from gene IDs, 34 grade C from
+markers), 66 chromosome-level.**
+
+### What the owner's own in-silico PCR run already showed
+
+`SSR_marker_sequences.xlsx` carries a sheet, "Atlas markers needing position", from an earlier curation
+round: 154 markers wanted for other atlas records, with primers where public and a column recording an
+in-silico PCR product on RefSeq v1.0. It answers whether ePCR is worth repeating, and the answer depends
+entirely on the marker family.
+
+| Family | Listed | No public primer | No product | Product, chromosome agrees | Product, chromosome **disagrees** |
+|---|---|---|---|---|---|
+| GWM | 59 | 30 | 22 | **7** | 0 |
+| BARC | 28 | 10 | 9 | 1 | **8** |
+| WMC | 33 | 33 | 0 | 0 | 0 |
+| CFD | 17 | 17 | 0 | 0 | 0 |
+| CFA | 12 | 12 | 0 | 0 | 0 |
+| GDM | 5 | 5 | 0 | 0 | 0 |
+
+47 markers had primers and were run. 8 gave a position agreeing with the atlas chromosome: 17% of those
+run, 5% of the 154 listed. Every GWM product agreed (7 of 7); 8 of 9 BARC products landed on a different
+chromosome from the record, which is what a GC-clamped primer pair amplifying a homoeologue looks like.
+
+So ePCR is usable for GWM primers and should not be trusted for BARC. It is not a general route either
+way: 107 of the 154 markers have no public primer sequence at all, and the earlier round recorded that
+GrainGenes refuses automated access, so those sequences have to be fetched by hand.
