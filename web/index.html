@@ -426,7 +426,7 @@ body{padding-bottom:72px}
 <header class="top hero">
   <div class="hero-in">
     <div class="brand">
-      <h1>Wheat<span>Base</span></h1>
+      <h1><a href="#browse" id="brandHome" aria-label="WheatBase home">Wheat<span>Base</span></a></h1>
       <span class="eyebrow">A Trait Discovery Atlas for Wheat · release v1.0</span>
     </div>
     <div class="inst"><div class="inst-txt"><b>Plant Informatics</b><br><span>Dept. of Genetics and Plant Breeding, Rajiv Gandhi University, Itanagar</span></div></div>
@@ -2944,7 +2944,13 @@ function init(){CHRS.forEach(c=>{$("#fChr").insertAdjacentHTML("beforeend",`<opt
   $("#dlCsv").onclick=async()=>{const ok=await saveText("WheatBase_Atlas_selection.csv",csv());if(!ok)$("#countLine").textContent+=" Download is not available here; the CSV was copied to the clipboard.";};
   $("#modal").addEventListener("click",e=>{if(e.target.id==="modal")$("#modal").classList.remove("on");});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#modal").classList.remove("on");$("#drawer").classList.remove("on");}});
-  window.addEventListener("hashchange",route);route();renderAll();connect();try{gvInit();}catch(e){console.error(e);}}
+  window.addEventListener("hashchange",route);route();renderAll();connect();
+  (function(){const b=document.getElementById("brandHome");if(!b)return;
+    b.addEventListener("click",function(){
+      const d=document.getElementById("drawer");if(d)d.classList.remove("on");
+      if(location.hash==="#browse"||location.hash===""){route();window.scrollTo({top:0,behavior:"smooth"});}
+    });})();
+try{gvInit();}catch(e){console.error(e);}}
 function alertMsg(t){$("#papNote").textContent=t;$("#papNote").style.color="var(--bad)";}
 function setStatus(kind,text){$("#dot").className="dot "+kind;$("#statusText").textContent=text;}
 /* ---------- db ---------- */
@@ -3723,6 +3729,13 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
 })();
 
 </script>
+<style id="brand-link-css">
+/* The title is a link to the home view. It must look exactly as the heading did, so it
+   inherits colour and drops the underline; the focus ring stays for keyboard users. */
+.brand h1 a{color:inherit;text-decoration:none;display:inline-block}
+.brand h1 a:hover span{text-decoration:underline;text-underline-offset:3px}
+.brand h1 a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:3px}
+</style>
 <style id="figpdf-css">
 .figbar{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:8px 0 0}
 .figbar .btn{min-height:32px;padding:5px 12px;font-size:13px}
