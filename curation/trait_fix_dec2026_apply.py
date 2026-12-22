@@ -6,7 +6,7 @@ import pandas as pd,json,glob,re,collections,sys,os
 f=sys.argv[1];apply='--apply' in sys.argv
 WEB=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','web')
 s=pd.read_excel(f,sheet_name='Significant_Loci_35col',dtype=str).fillna('')
-inv=pd.read_excel(f,sheet_name='Paper_Inventory_Mac',dtype=str).fillna('')
+inv=pd.read_excel(f,sheet_name='Paper_Inventory_Mac',dtype=str).fillna('') if 'Paper_Inventory_Mac' in pd.ExcelFile(f).sheet_names else pd.DataFrame(columns=['source_id','doi_normalized'])
 src=json.load(open(WEB+'/fast/sources.json'));doire=re.compile(r'10\.\d{4,9}/[^\s"<>]+')
 def doi(sid):
     v=src.get(sid);u=(v.get('url') or v.get('citation') or '') if isinstance(v,dict) else str(v or '')
@@ -17,7 +17,7 @@ GENERIC={'agronomic / complex trait','drought tolerance','grain yield & componen
 CAT={'Disease: Leaf rust':'Leaf rust','Disease: Stem rust':'Stem rust','Disease: Stripe rust':'Stripe rust','Disease: Fusarium head blight':'Fusarium head blight','Disease: BYDV':'Barley yellow dwarf virus','Insect/pest: Wheat pest':'Wheat insect pests','Plant height':'Plant height'}
 EXACT=[(r'^harvest index$','Harvest index'),(r'^(grain yield|yield)$','Grain yield'),(r'^(straw yield|aboveground biomass|biomass)$','Biomass and straw yield'),
  (r'^thousand[- ]grain weight$','Thousand grain weight'),(r'tiller number','Tiller number'),(r'^(spike length|length of earhead / spike length)$','Spike length'),
- (r'^spikelets?/spike$','Spikelet number per spike'),(r'^number of grains per (ear|spike)$','Grain number per spike'),(r'^plant height$','Plant height')]
+ (r'^spikelets?/spike$','Spikelet number per spike'),(r'^number of grains per (ear|spike)$','Grain number per spike'),(r'^plant height$','Plant height'),(r'^spike internode length$','Spike internode length'),(r'^spike weight$','Spike weight'),(r'^coleoptile length$','Coleoptile length'),(r'^hardness index$','Grain hardness'),(r'^grain number per spike$','Grain number per spike')]
 def spec(a,b):
     for x in (b,a):
         x=x.strip()
@@ -29,7 +29,9 @@ def spec(a,b):
     return None
 s['d']=s.study_doi.str.lower().str.strip();idx=collections.defaultdict(list)
 for i,r in s.iterrows():
-    for k in {r.locus_name.lower(),r.peak_marker.lower()}:
+    ks={r.locus_name.lower(),r.peak_marker.lower(),r.left_flanking_marker.lower(),r.right_flanking_marker.lower()}
+    ks|={x.lower() for x in re.split(r'[.\s]',r.locus_name) if len(x)>3 and re.match(r'X?[A-Za-z]+\d',x)}
+    for k in {k for k in ks if k and k not in('nr','na')}:
         if k: idx[(r.d,k)].append(i)
 norm=lambda x:re.sub(r'[^a-z0-9]','',x.lower())
 files={};recs=collections.defaultdict(list)
