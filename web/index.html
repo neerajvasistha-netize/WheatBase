@@ -3732,8 +3732,12 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
 <style id="brand-link-css">
 /* The title is a link to the home view. It must look exactly as the heading did, so it
    inherits colour and drops the underline; the focus ring stays for keyboard users. */
-.brand h1 a{color:inherit;text-decoration:none;display:inline-block}
-.brand h1 a:hover span{text-decoration:underline;text-underline-offset:3px}
+.brand h1 a{color:inherit;text-decoration:none;display:inline-block;-webkit-tap-highlight-color:transparent}
+/* The underline is a mouse affordance only. On a touchscreen :hover sticks after a tap and the
+   title stays underlined until something else is tapped, so it is scoped to devices that hover. */
+@media (hover:hover) and (pointer:fine){
+  .brand h1 a:hover span{text-decoration:underline;text-underline-offset:3px}
+}
 .brand h1 a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:3px}
 </style>
 <style id="figpdf-css">
