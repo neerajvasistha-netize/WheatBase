@@ -126,3 +126,17 @@ altitude but no place name, which is recorded as `partial`.
 **95,016 of 158,887 records carry a location, 59.8%**, of which 49,816 have one exact site. 81,100
 records name a country. China 33,624, Iran 9,992, Kazakhstan 7,536, France and Germany together 5,168,
 India 4,860, Azerbaijan 4,376, Canada 2,626, United States 2,013, Mexico 1,476, South Korea 1,199.
+
+## Batch 3 (papers 76 to 175), loaded 22 Dec 2026
+
+Source: `batch03_raw.tsv` (227 rows, 100 papers, from ChatGPT; columns as batches 1 and 2). Loaded by `load_batch.py`
+(`WITHHOLD="SX_023:Shijiazhuang" python3 -I load_batch.py batch03_raw.tsv loc-2026-12-22c --apply`), tag `loc-2026-12-22c`.
+
+- Rows loaded 226 of 227. Skipped: `EX_10_1371_JOURNAL` (incomplete DOI, `pdf_not_found`, no site); that source is not in the atlas.
+- 99 papers matched; 18,904 records (19,220 seed copies, every copy updated) received `locx`.
+- How sites were attached (records): single-site paper 9,321; several sites split by the record's own environment code (codes of 3+ characters only) 585; several sites listed without a split 8,998.
+- Confidence: 203 rows stated, 12 partial, 12 not stated. Status: 170 ok, 55 supplementary_missing, 1 no_methods_section, 1 pdf_not_found.
+- Coordinates not stored (a `coord_note` explains why): only one coordinate printed or valid (Al-Matana, Bushland, Uvalde, Luoyang, Dayangdian, Lincoln NZ, Xinjiang Wheat Breeder Base); SX_023 Shijiazhuang printed 37.45 N 113.5 E, about 112 km from the city, withheld. Whole-degree pairs (e.g. Yangzhou 32, 119) are kept with a note that they are approximate.
+- Cross-batch check (same locality and country, coordinates more than 30 km apart): Luoyang 48 km, Bushland 34 km, Beijing 34 km, Yangzhou 59 km; all coarse or different stations, kept as printed.
+- Country: where a record already held a stated country that differs from the new list, the existing value was kept (278 copies: SX_048 Iran, SX_036 New Zealand; Canada).
+- Coverage after the batch: 113,909 of 158,887 records carry a location (95,016 before); rust records with a location 3,396 of 8,449 (match on disease name).
