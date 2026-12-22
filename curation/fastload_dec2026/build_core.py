@@ -52,12 +52,20 @@ def enc(a):
     if extra: e.append(extra)
     return e
 C=collections.defaultdict(list); det={}; rare={}; asmc=collections.defaultdict(dict)
+LX=[];LXI={}
+def lxi(v):
+    """one index into a table of whole location bundles: a paper's sites repeat across its records"""
+    if not isinstance(v,dict): return -1
+    k=json.dumps(v,sort_keys=True,separators=(',',':'))
+    if k not in LXI: LXI[k]=len(LX);LX.append(v)
+    return LXI[k]
 for r in rows:
     C['id'].append(r['id']); C['name'].append(r.get('name') or '')
     for col,key in (('cls','cls'),('dis','disease'),('chr','chr'),('ref','ref'),('grade','grade'),
                     ('src','source'),('cur','curation'),('don','donor'),('cty','country'),('rt','trait')):
         C[col].append(chi(r.get(key)) if key=='chr' else cols[key][1].get(r.get(key),-1))
     C['start'].append(num(r.get('start'))); C['end'].append(num(r.get('end'))); C['peak'].append(num(r.get('peak')))
+    C['lx'].append(lxi(r.get('locx')))
     C['marker'].append(r.get('marker') or ''); C['pve'].append('' if r.get('pve') in (None,'') else r['pve'])
     C['stat'].append(r.get('stat') or ''); C['effect'].append(r.get('effect') or '')
     a=r.get('asm'); A=a or {}
@@ -88,7 +96,7 @@ def parts(items,prefix,limit=3_400_000):
 LIST=list(C); step=20000; corefiles=[]
 for i in range(0,len(rows),step):
     part={k:C[k][i:i+step] for k in LIST};part['from']=i
-    if i==0: part.update({'tab':dict({k:cols[k][0] for k in TKEYS},chr=CH),'asmflag':FLAG,'asmnote':ANOTE,'n':len(rows)})
+    if i==0: part.update({'tab':dict({k:cols[k][0] for k in TKEYS},chr=CH),'asmflag':FLAG,'asmnote':ANOTE,'n':len(rows),'locs':LX})
     fn=f'core{len(corefiles)+1:02d}.json';json.dump(part,open(OUT+'/'+fn,'w'),ensure_ascii=False,separators=(',',':'))
     corefiles.append(fn)
 json.dump(pa,open(OUT+'/pa.json','w'),ensure_ascii=False,separators=(',',':'))

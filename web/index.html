@@ -867,8 +867,8 @@ const FGET=u=>{const x=new XMLHttpRequest();x.open("GET",u,false);x.send();if(x.
 try{
   let man=null;try{man=FGET("fast/manifest.json");}catch(e){man=null;}
   if(man){
-    const reports=[];let tab=null,FL=null,AN=null;
-    man.core.forEach(f=>{const c=FGET("fast/"+f);if(c.tab){tab=c.tab;FL=c.asmflag;AN=c.asmnote;}
+    const reports=[];let tab=null,FL=null,AN=null,LOCS=null;
+    man.core.forEach(f=>{const c=FGET("fast/"+f);if(c.tab){tab=c.tab;FL=c.asmflag;AN=c.asmnote;LOCS=c.locs||[];}
       const T=(t,i)=>i>=0?tab[t][i]:undefined;
       const de=e=>{if(!e)return null;const o={};const ch=T("chr",e[0]);if(ch)o.chr=ch;if(e[1]>=0)o.flag=FL[e[1]];
         if(e[2]!=null)o.start=e[2];if(e[3]!=null)o.end=e[3];if(e[4]!=null)o.peak=e[4];
@@ -884,6 +884,7 @@ try{
         if(c.peak[i]!=null)r.peak=c.peak[i];
         const dn=T("donor",c.don[i]);if(dn)r.donor=dn;
         const cy=T("country",c.cty[i]);if(cy)r.country=cy;
+        if(c.lx&&c.lx[i]>=0&&LOCS[c.lx[i]])r.locx=LOCS[c.lx[i]];
         const fl=c.fl[i]|0;
         if(c.rt){const ti=c.rt[i];if(ti>=0){r.trait=T("trait",ti);if(fl&4)r.trait_kind="code";}}
         if(fl&2){const a={};if(fl&1&&c.an[i]>=0)a._note=AN[c.an[i]];
@@ -908,6 +909,26 @@ const inl=document.getElementById("seed").textContent.trim();
 try{const x=new XMLHttpRequest();x.open("GET","seed_fields.json",false);x.send();if(x.status===200){const F=JSON.parse(x.responseText);const FR=F.records||{};SEED.reports.forEach(r=>{const f=FR[r.id];if(!f)return;if(f.donor&&!r.donor)r.donor=f.donor;if(f.country&&!r.country)r.country=f.country;});Object.entries(F.sources||{}).forEach(([k,v])=>{if(SEED.sources[k]&&v.country&&!SEED.sources[k].country)SEED.sources[k].country=v.country;if(SEED.sources[k]&&v.race&&!SEED.sources[k].race)SEED.sources[k].race=v.race;if(SEED.sources[k]&&v.donor&&!SEED.sources[k].donor)SEED.sources[k].donor=v.donor;});}}catch(e){}
 }  /* end of the seed-file fallback */
 const donorOf=r=>r.donor||((typeof st!=="undefined"&&st.sources&&st.sources[r.source])||{}).donor||"";const isAP=d=>/^Association panel/.test(d||"");const countryOf=r=>r.country||((st.sources[r.source]||{}).country)||"";
+/* Experiment location (Dec 2026). r.locx holds the sites where the plants were actually grown, read
+   from each paper's own methods: never the author affiliation, which is kept apart in locx.aff so
+   that the two can never be confused. exact:false means the paper used several sites and the records
+   cannot be split between them, so every site is listed. */
+function locHTML(r){const L=r.locx;if(!L||!Array.isArray(L.sites)||!L.sites.length)return "";
+  const one=s=>{const bits=[s.site,s.locality,s.admin].filter(Boolean).join(", ");
+    const co=[];if(s.lat!=null&&s.lon!=null)co.push(`${s.lat}, ${s.lon}`);
+    if(s.alt_m!=null)co.push(`${s.alt_m} m`);
+    const meta=[s.years,s.season,s.trial,s.env?"env "+s.env:""].filter(Boolean).join(" · ");
+    return `<div style="margin:0 0 6px">${bits?`<b>${esc(bits)}</b>`:'<span class="muted">site not named</span>'}`
+      +(s.country?` <span class="small">(${esc(s.country)})</span>`:"")
+      +(co.length?`<div class="small mono">${esc(co.join(" · "))}</div>`:"")
+      +(meta?`<div class="small muted">${esc(meta)}</div>`:"")
+      +(s.coord_note?`<div class="small muted">${esc(s.coord_note)}</div>`:"")
+      +(s.quote?`<div class="small" style="margin-top:2px">“${esc(s.quote)}”${s.where?` <span class="muted">— ${esc(s.where)}</span>`:""}</div>`:"")
+      +`</div>`;};
+  const head=L.exact?"Experiment site":`Experiment sites (${L.sites.length})`;
+  const caveat=L.exact?"":'<div class="small muted" style="margin-bottom:4px">The paper used these sites and does not say which produced this record, so all are listed.</div>';
+  const aff=L.aff?`<dt>Author affiliation</dt><dd class="small muted">${esc(L.aff)} <span>— where the authors work, not where the plants were grown</span></dd>`:"";
+  return `<dt>${head}</dt><dd>${caveat}${L.sites.map(one).join("")}</dd>${aff}`;}
 /* Trait display. r.disease is the atlas trait class; r.trait is the trait exactly as the source paper
    reports it - a full name where the paper or the record defines it, otherwise the paper's own
    abbreviation (r.trait_kind==="code"). Umbrella classes must never stand alone in the interface:
@@ -1176,7 +1197,7 @@ function renderDrawer(id){if(window.__FAST)ensureRecord(id);const r=st.reports[i
   LODAVG=null;const la=lod?null:lodAvg(r);
   return `<dt>LOD</dt><dd><b>${lod?esc(lod):"–"}</b>${la?`<div class="small muted">Not given by the paper. Default LOD for meta-QTL analysis: <b>${la.v}</b></div>`:""}</dd><dt>PVE (%)</dt><dd><b>${r.pve!=null&&String(r.pve).trim()!==""?esc(String(r.pve).replace(/%/g,""))+" %":"–"}</b></dd>${lp?`<dt>−log10(p)</dt><dd>${esc(lp)}</dd>`:""}<dt>Effect</dt><dd>${r.effect!=null&&String(r.effect).trim()!==""?`<b>${esc(r.effect)}</b>${r.effect_unit?` <span class="small muted">${esc(r.effect_unit)}</span>`:` <span class="small muted">(additive / allele effect as reported)</span>`}`:"–"}</dd>${other?`<dt>Other statistic</dt><dd>${esc(other)}</dd>`:""}`;})()}
   <dt>Grade</dt><dd><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></dd><dt>Curation</dt><dd>${esc(r.curation||"atlas v1.2")}</dd>${r.evidence?`<dt>Text in paper</dt><dd class="small mono">${esc(r.evidence)}</dd>`:""}<dt>Note</dt><dd>${esc(r.note)||"–"}</dd>
-  <dt>Resistance source</dt><dd>${isAP(donorOf(r))?'<span class="muted">'+esc(donorOf(r))+' (resistant alleles are distributed across the accessions; no single source genotype)</span>':(esc(donorOf(r))||'<span class="muted">not yet recorded</span>')}</dd><dt>Country of study</dt><dd>${esc(countryOf(r))||'<span class="muted">not yet recorded</span>'}</dd><dt>Race / pathotype / isolate</dt><dd>${(v=>raceMuted(v)?'<span class="muted">'+esc(v)+'</span>':esc(v))(raceOf(r))}</dd><dt>Reference</dt><dd>${s?.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(srcShort(r.source))}</a>`:esc(srcShort(r.source))}<div class="small muted">${esc(s?.citation||"")}</div></dd>
+  <dt>Resistance source</dt><dd>${isAP(donorOf(r))?'<span class="muted">'+esc(donorOf(r))+' (resistant alleles are distributed across the accessions; no single source genotype)</span>':(esc(donorOf(r))||'<span class="muted">not yet recorded</span>')}</dd><dt>Country of study</dt><dd>${esc(countryOf(r))||'<span class="muted">not yet recorded</span>'}</dd>${locHTML(r)}<dt>Race / pathotype / isolate</dt><dd>${(v=>raceMuted(v)?'<span class="muted">'+esc(v)+'</span>':esc(v))(raceOf(r))}</dd><dt>Reference</dt><dd>${s?.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(srcShort(r.source))}</a>`:esc(srcShort(r.source))}<div class="small muted">${esc(s?.citation||"")}</div></dd>
   <dt>Record ID</dt><dd class="mono">${esc(r.id)}${r.updated_at?` · edited ${esc(r.updated_at.slice(0,10))}`:""}</dd></dl>
   ${Array.isArray(r.snpseq)&&r.snpseq.length?`<h3 style="font-size:15px">SNP flanking sequence <span class="small muted">(90K array; use for KASP/CAPS design)</span></h3>${r.snpseq.map(x=>`<div class="small"><b class="mono">${esc(x.m)}</b></div><div class="mono seqc small" style="word-break:break-all;user-select:all;background:rgba(0,0,0,.035);padding:6px;border-radius:6px;margin:2px 0 8px">${esc(x.s)}</div>`).join("")}`:""}
   ${toolBlock(r)}
