@@ -371,7 +371,7 @@ td.num{font-size:13px}
 .trsel{position:relative;display:inline-block;margin-left:10px;vertical-align:middle}
 .trw .trsel{display:block;margin:0}
 #tbl .c-don{width:160px;min-width:110px;max-width:170px;white-space:normal;overflow-wrap:anywhere;padding-right:6px}
-#tbl .c-cty{width:90px;max-width:120px;white-space:normal;padding-left:6px} #tbl .c-race{width:150px;min-width:110px;max-width:190px;white-space:normal;overflow-wrap:anywhere}
+#tbl .c-loc{min-width:11rem;max-width:22rem;white-space:normal;overflow-wrap:anywhere}#tbl .c-cty{width:90px;max-width:120px;white-space:normal;padding-left:6px} #tbl .c-race{width:150px;min-width:110px;max-width:190px;white-space:normal;overflow-wrap:anywhere}
 .mselb.partial{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
 .trbtn{display:inline-flex!important;align-items:center;gap:8px;min-height:34px!important;padding:4px 8px 4px 12px!important;font:600 13.5px var(--body)!important;background:var(--brand)!important;border-color:var(--brand)!important;color:#fff!important;border-radius:999px!important;box-shadow:0 2px 8px rgba(31,90,58,.25)!important;transition:transform .12s,box-shadow .12s}
 .trbtn:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(31,90,58,.32)!important}
@@ -526,7 +526,7 @@ body{padding-bottom:72px}
   <div class="tbl-wrap" id="recWrap" hidden><table id="tbl"><thead><tr>
     <th data-sort="name">Locus / gene</th><th data-sort="cls">Class</th><th data-sort="disease">Disease</th><th data-sort="chr">Chr</th>
     <th data-sort="start" class="r">Start</th><th data-sort="end" class="r">End</th><th data-sort="peak" class="r">Peak</th>
-    <th data-sort="marker">Marker</th><th data-sort="lod" class="r" title="LOD reported by the original source; blank when not given">LOD</th><th data-sort="grade">Grade</th><th data-sort="donor" class="c-don" title="Genotype that carries the resistance or desirable allele or gene (for abiotic stress and other traits, the genotype or panel given for the study); not applicable to association (GWAS) panels">Resistance source</th><th data-sort="country" class="c-cty" title="Country where the study (phenotyping) was conducted">Country</th><th data-sort="race" class="c-race" title="Pathogen race, pathotype or isolate used in the study (pathogen and pest traits only)">Race / pathotype / isolate</th><th data-sort="source">Reference</th></tr></thead><tbody></tbody></table></div>
+    <th data-sort="marker">Marker</th><th data-sort="lod" class="r" title="LOD reported by the original source; blank when not given">LOD</th><th data-sort="grade">Grade</th><th data-sort="donor" class="c-don" title="Genotype that carries the resistance or desirable allele or gene (for abiotic stress and other traits, the genotype or panel given for the study); not applicable to association (GWAS) panels">Resistance source</th><th data-sort="country" class="c-cty" title="Country where the study (phenotyping) was conducted">Country</th><th class="c-loc" title="Site(s) where the experiment was run, as stated in the paper (see the record for coordinates and the quoted text)">Experiment location</th><th data-sort="race" class="c-race" title="Pathogen race, pathotype or isolate used in the study (pathogen and pest traits only)">Race / pathotype / isolate</th><th data-sort="source">Reference</th></tr></thead><tbody></tbody></table></div>
 </section>
 
 <section class="view" id="v-region">
@@ -923,6 +923,10 @@ const donorOf=r=>r.donor||((typeof st!=="undefined"&&st.sources&&st.sources[r.so
    from each paper's own methods: never the author affiliation, which is kept apart in locx.aff so
    that the two can never be confused. exact:false means the paper used several sites and the records
    cannot be split between them, so every site is listed. */
+function locCoords(r){const L=r&&r.locx;return L&&Array.isArray(L.sites)?L.sites.filter(x=>x.lat!=null&&x.lon!=null).map(x=>x.lat+","+x.lon).join("; "):"";}
+function locShort(r){const L=r&&r.locx;if(!L||!Array.isArray(L.sites)||!L.sites.length)return "";
+  const nm=s=>[s.site,s.admin,s.country].filter(Boolean).join(", ")||"site not named";
+  return L.exact||L.sites.length===1?nm(L.sites[0]):`${L.sites.length} sites: `+L.sites.slice(0,3).map(nm).join("; ")+(L.sites.length>3?`; +${L.sites.length-3} more`:"");}
 function locHTML(r){const L=r.locx;if(!L||!Array.isArray(L.sites)||!L.sites.length)return "";
   const one=s=>{const bits=[s.site,s.locality,s.admin].filter(Boolean).join(", ");
     const co=[];if(s.lat!=null&&s.lon!=null)co.push(`${s.lat}, ${s.lon}`);
@@ -1182,8 +1186,8 @@ function renderTable(){LODAVG=null;const list=filtered();renderIdeo(list);const 
     const hq=qHit(r);return `<tr data-id="${r.id}"${hq?' class="qhit"':''}><td class="loc"${locName(r.name)!==String(r.name)?` title="${esc(r.name)}"`:""}><b>${hq?markQ(locName(r.name)):esc(locName(r.name))}</b></td><td>${esc(r.cls)}</td>
     <td><span class="dchip"><span class="sw" style="background:${DCOL[r.disease]||"#888"}"></span>${esc(r.disease)}</span>${traitSub(r)?`<div class="small muted">${esc(traitSub(r))}</div>`:""}</td>
     <td>${esc(c.chr||r.chr)}</td>${na?`<td class="num muted" colspan="3" title="No physical position in the paper; shown in the table only">${r.arm?esc(r.arm)+" arm only":"chromosome only"}</td>`:`<td class="num">${fmt(c.start)}</td><td class="num">${fmt(c.end)}</td><td class="num">${fmt(c.peak!=null&&c.peak!==""?c.peak:(c.start!=null&&c.end!=null&&c.start!==""?(+c.start + +c.end)/2:""))}${fl?` <span class="muted" title="${esc(FLAGTXT[fl]||fl)}">⚑</span>`:""}</td>`}
-    <td class="small mono mk" title="${esc(r.marker)}">${esc(r.marker)}</td><td class="num">${lodCell(r)}</td><td><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></td><td class="small c-don">${isAP(donorOf(r))?'<span class="muted" title="Association study: the resistance comes from many panel members, not one genotype">'+esc(donorOf(r))+'</span>':esc(donorOf(r))}</td><td class="small c-cty">${esc(countryOf(r))}</td><td class="small c-race">${(v=>raceMuted(v)?`<span class="muted">${esc(v)}</span>`:esc(v))(raceOf(r))}</td><td class="small ref">${srcLink(r.source)}</td></tr>`;}).join("")
-    :`<tr><td colspan="14" class="empty">No reports match these filters.</td></tr>`;
+    <td class="small mono mk" title="${esc(r.marker)}">${esc(r.marker)}</td><td class="num">${lodCell(r)}</td><td><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></td><td class="small c-don">${isAP(donorOf(r))?'<span class="muted" title="Association study: the resistance comes from many panel members, not one genotype">'+esc(donorOf(r))+'</span>':esc(donorOf(r))}</td><td class="small c-cty">${esc(countryOf(r))}</td><td class="small c-loc">${esc(locShort(r))||'<span class="muted">–</span>'}</td><td class="small c-race">${(v=>raceMuted(v)?`<span class="muted">${esc(v)}</span>`:esc(v))(raceOf(r))}</td><td class="small ref">${srcLink(r.source)}</td></tr>`;}).join("")
+    :`<tr><td colspan="15" class="empty">No reports match these filters.</td></tr>`;
   document.querySelectorAll("#tbl th").forEach(th=>{th.classList.toggle("asc",th.dataset.sort===st.sort.k&&st.sort.dir===1);th.classList.toggle("desc",th.dataset.sort===st.sort.k&&st.sort.dir===-1);});}
 function renderDrawer(id){if(window.__FAST)ensureRecord(id);const r=st.reports[id];const d=$("#drawer");if(!r){d.classList.remove("on");return;}st.sel=id;
   const A0=st.asm;const loci=computeLoci(Object.values(st.reports),A0);const L=loci.find(l=>l.reps.includes(r));const p=pos(r,A0);const rc=(co(r,A0)||{}).chr;
@@ -1319,7 +1323,7 @@ async function logChange(action,summary,target){if(!st.db)return;try{await st.db
 function csv(){const cols=["id","name","cls","disease","trait_as_reported","chr","start","end","peak","ref","marker","pve","stat","effect","grade","note","source"];
   const q=v=>{v=v==null?"":String(v);return /[",\n]/.test(v)?`"${v.replace(/"/g,'""')}"`:v;};
   const A=asms();const ac=A.flatMap(a=>[a+" chr",a+" start",a+" end",a+" peak",a+" quality"]);
-  return [cols.concat(["resistance_source","country_of_study","race_pathotype_isolate","citation","url"],ac).map(q).join(",")].concat(sorted(filtered().filter(trOk)).map(r=>cols.map(c=>q(c==="trait_as_reported"?traitSub(r):r[c])).concat([q(donorOf(r)),q(countryOf(r)),q(raceOf(r)),q(st.sources[r.source]?.citation),q(st.sources[r.source]?.url)],
+  return [cols.concat(["resistance_source","country_of_study","experiment_location","experiment_coordinates","race_pathotype_isolate","citation","url"],ac).map(q).join(",")].concat(sorted(filtered().filter(trOk)).map(r=>cols.map(c=>q(c==="trait_as_reported"?traitSub(r):r[c])).concat([q(donorOf(r)),q(countryOf(r)),q(locShort(r)),q(locCoords(r)),q(raceOf(r)),q(st.sources[r.source]?.citation),q(st.sources[r.source]?.url)],
     A.flatMap(a=>{const c=co(r,a)||{};return [q(c.chr),q(c.start),q(c.end),q(c.peak),q(a===BASE?(/^RefSeq v2/.test(r.ref||"")?"converted":"as reported"):(c.flag||""))];})).join(","))).join("\n");}
 /* ---------- events ---------- */
 function route(){const v0=(location.hash||"#browse").slice(1);let v=v0;if(v0==="genetic"||v0==="genomic"){TG.grp=v0;v="tools";}const ok=["browse","region","finemap","sequence","tools","papers","downloads","about"].includes(v)?v:"browse";
@@ -1333,7 +1337,7 @@ function dlSel(noDis){const d=noDis?"":$("#dlDis").value,c=$("#dlChr").value,k=$
   return dlAll().filter(r=>(!d||r.disease===d)&&(!c||r.chr===c)&&(!k||r.cls===k)&&(!g||r.grade===g)).sort((a,b)=>CHRS.indexOf(a.chr)-CHRS.indexOf(b.chr)||(pos(a,BASE)??1e9)-(pos(b,BASE)??1e9));}
 function dlTag(){const p=[$("#dlDis").value,$("#dlChr").value,$("#dlCls").value,$("#dlGr").value?"grade"+$("#dlGr").value:""].filter(Boolean).map(s=>s.replace(/[^A-Za-z0-9]+/g,"-"));return p.length?"_"+p.join("_"):"_all";}
 function dlRecRows(list){const cols=["id","name","cls","disease","trait_as_reported","chr","start","end","peak","ref","marker","pve","stat","effect","grade","curation","evidence","note","source"];const A=asms();
-  return [cols.concat(["resistance_source","country_of_study","reference","citation","url"],A.flatMap(a=>[a+" chr",a+" start",a+" end",a+" peak"]))].concat(list.map(r=>cols.map(c=>c==="trait_as_reported"?traitSub(r):(r[c]??"")).concat([donorOf(r),countryOf(r),srcShort(r.source),st.sources[r.source]?.citation||"",st.sources[r.source]?.url||""],A.flatMap(a=>{const c=co(r,a)||{};return [c.chr??"",c.start??"",c.end??"",c.peak??""];}))));}
+  return [cols.concat(["resistance_source","country_of_study","experiment_location","experiment_coordinates","reference","citation","url"],A.flatMap(a=>[a+" chr",a+" start",a+" end",a+" peak"]))].concat(list.map(r=>cols.map(c=>c==="trait_as_reported"?traitSub(r):(r[c]??"")).concat([donorOf(r),countryOf(r),locShort(r),locCoords(r),srcShort(r.source),st.sources[r.source]?.citation||"",st.sources[r.source]?.url||""],A.flatMap(a=>{const c=co(r,a)||{};return [c.chr??"",c.start??"",c.end??"",c.peak??""];}))));}
 function dlSrcRows(list){const by={};list.forEach(r=>{(by[r.source]??=[]).push(r);});
   return [["key","reference","citation","url","records","diseases"]].concat(Object.keys(by).sort((a,b)=>srcShort(a).localeCompare(srcShort(b))).map(k=>[k,srcShort(k),st.sources[k]?.citation||"",st.sources[k]?.url||"",by[k].length,[...new Set(by[k].map(r=>r.disease))].join("; ")]));}
 function dlIv(r,a){const c=co(r,a);if(!c||!CHR[c.chr])return null;const s=num(c.start),e=num(c.end),p=num(c.peak);const lo=s!=null?s:p,hi=e!=null?e:(s!=null?s:p);if(lo==null)return null;return {c:c.chr,lo:Math.min(lo,hi),hi:Math.max(lo,hi)};}
