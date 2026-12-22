@@ -3637,22 +3637,37 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
     const labs=()=>[].slice.call(b.querySelectorAll("label"));
     if(!labs().length) return;                       /* not built yet: a later pass wires it */
     b.dataset.ts="1";
+    /* 165 labels is too much to leave on screen, so the list lives behind a button that
+       reports the current selection while closed. */
+    const btn=document.createElement("button");
+    btn.type="button"; btn.className="btn"; btn.setAttribute("aria-expanded","false");
+    btn.style.cssText="margin:0 4px";
+    const wrap=document.createElement("div");
+    wrap.style.cssText="display:none;margin:6px 0;padding:6px 8px;border:1px solid #d6d9de;border-radius:6px";
     const bar=document.createElement("div");
-    bar.className="small"; bar.style.cssText="margin:4px 0";
+    bar.className="small"; bar.style.cssText="margin:0 0 6px";
     bar.innerHTML='<input type="search" class="tsq" placeholder="filter traits" aria-label="Filter traits" style="width:170px">'
       +' <button type="button" class="btn tsa">tick all shown</button>'
       +' <button type="button" class="btn tsn">clear</button> <span class="tsc"></span>';
-    b.parentNode.insertBefore(bar,b);
+    b.parentNode.insertBefore(btn,b);
+    b.parentNode.insertBefore(wrap,b);
+    wrap.appendChild(bar); wrap.appendChild(b);      /* the checkbox list moves inside the panel */
+    b.style.cssText="display:block;max-height:230px;overflow:auto";
     const inp=bar.querySelector(".tsq"), cnt=bar.querySelector(".tsc");
-    const upd=()=>{const L=labs(), t=L.filter(x=>x.querySelector("input").checked).length;
+    const open=()=>wrap.style.display!=="none";
+    const face=()=>{const L=labs(), t=L.filter(x=>x.querySelector("input").checked).length;
+      btn.textContent=(t?(t+" of "+L.length+" traits selected"):("all "+L.length+" traits"))+(open()?" \u25BE":" \u25B8");
       cnt.textContent=t?(t+" of "+L.length+" ticked"):(L.length+" traits, none ticked (all are used)");};
+    btn.addEventListener("click",()=>{const was=open();
+      wrap.style.display=was?"none":"block"; btn.setAttribute("aria-expanded",String(!was)); face();
+      if(!was)inp.focus();});
     inp.addEventListener("input",()=>{const s=inp.value.trim().toLowerCase();
       labs().forEach(l=>{l.style.display=(!s||l.textContent.toLowerCase().indexOf(s)>=0)?"":"none";});});
     bar.querySelector(".tsa").addEventListener("click",()=>{
-      labs().forEach(l=>{if(l.style.display!=="none")l.querySelector("input").checked=true;}); upd();});
+      labs().forEach(l=>{if(l.style.display!=="none")l.querySelector("input").checked=true;}); face();});
     bar.querySelector(".tsn").addEventListener("click",()=>{
-      labs().forEach(l=>{l.querySelector("input").checked=false;}); upd();});
-    b.addEventListener("change",upd); upd();
+      labs().forEach(l=>{l.querySelector("input").checked=false;}); face();});
+    b.addEventListener("change",face); face();
   }
   function sel(id){
     const s=q1("#"+id); if(!s||s.dataset.ts||s.options.length<10) return;

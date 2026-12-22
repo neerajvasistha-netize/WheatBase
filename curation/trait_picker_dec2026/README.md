@@ -45,3 +45,22 @@ list as it was. No page errors.
   search round-trip rather than 119.
 * The same filter lists both `Aluminium toxicity` and `Aluminum Tolerance`, which are one trait under
   two spellings in the paper entries. Worth merging when the paper list is next tidied.
+
+## Second pass, same day: the list goes behind a button
+
+The owner pasted the whole 165-label wall back and asked for it to be hidden behind a button. The
+filter made the list searchable but left it filling the pane, which is the complaint underneath the
+original report.
+
+Each of the three trait walls is now a closed panel with a button in front of it. The button carries
+the state, so the current choice is readable without opening anything: it reads "all 165 traits" when
+nothing is ticked, and "5 of 165 traits selected" once traits are chosen, with a caret showing open or
+shut. The panel holds the filter field, the tick-all-shown and clear buttons, the count, and the list
+itself, capped at 230 px with its own scrollbar so it can never flood the pane again. `aria-expanded`
+tracks the button.
+
+Checked end to end on the live page: the panel starts closed on all three tools, opening it focuses
+the filter, typing `rust` leaves 5 labels, tick-all-shown selects exactly those 5, closing the panel
+keeps the label reading "5 of 165 traits selected", and clear returns it to "all 165 traits". The
+selection reaches the analysis unchanged: a Meta-GWAS run with those 5 ticked passed all 5 to the
+tool's own filter and returned 428 loci confined to the rusts. No page errors.
