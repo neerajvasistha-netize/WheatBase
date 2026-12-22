@@ -62,3 +62,67 @@ are honest "Not stated" values with the affiliation beside them. China 28,973, I
 atlas shows 158,887 records from 161,880 ids across the seed files, and the figures above are counted
 from the bundle the page serves rather than from the files on disk. The location write updated every
 copy of a record, so the files stay consistent, but this duplication is worth clearing up on its own.
+
+# Batch 2: papers 26 to 75 (22 Dec 2026)
+
+136 rows for 50 papers, kept as `batch02_raw.tsv`. One paper, `WU2025NG`, came back `pdf_not_found`
+with an empty row and was skipped, leaving 135 site rows for 49 papers.
+
+**134 of 136 rows passed.** All source ids exist, country and ISO agree throughout, every "stated" row
+carries a quotation and its page, and the four papers that state no growing site say so with their
+affiliation in its own column.
+
+The one row that tripped the affiliation check is a false positive worth recording: the Polish
+HYBRE paper's fifth site is the national COBORU post-registration trial network, where the paper does
+state Poland but names no station. Country stated at national level with the site unknown is exactly
+what `partial` confidence means, so the row was kept.
+
+## The cross-batch coordinate check, added for this batch
+
+Several localities now appear in more than one paper, so their coordinates can be compared. Ten
+localities had two or more values; two disagreed.
+
+* **Gimenells, Spain: 300 km apart.** Maccaferri et al. 2016, reusing the 2011 trial table, prints
+  38.933 N 0.483 E; the 2021 Spanish paper prints 41.633 N 0.367 E. Gimenells is in Lleida, so the
+  reused table is wrong. The coordinates are not stored; the locality and country are.
+* **Bushland, Texas: 34 km apart.** Not an error. The Agronomy paper reports a south-pivot and a
+  dryland site near the same town, and SX_046 a third; three real plots, correctly distinct.
+
+Yangling came within 21.6 km across four papers, which is three different institutes in one town, and
+Cadriano, Cappelle-en-Pévèle, Hisar, Karnal, Lucknow, Meerut and Melfa all agreed to within 2 km.
+
+## Coordinates deliberately not stored (7 sites)
+
+Five because the paper prints a coordinate whose minutes exceed 59, so only one of the pair can be
+read: Clermont-Ferrand and Walla Walla (Touzy et al.), Cerignola (Maccaferri), Shangqiu and Kaifeng
+(the nickel paper, which prints `115°65′ E` and `34°80′ N`). Two because the source value is wrong
+rather than unreadable: Gimenells above, and Granada, where Maccaferri's table prints the longitude as
+east for a locality that lies west. Each site keeps its names and carries a note saying why it has no
+coordinates.
+
+## Two further coordinates I did not alter, and would not trust
+
+Maccaferri et al. 2011's trial table, reused by the 2016 paper, also gives **Tel Hadya, Syria** as
+36.93 N 36.07 E, where ICARDA's station is 36.02 N 36.93 E: latitude and longitude read as though
+swapped. **Sidi Elaydi, Morocco** is given as 31.25 N, about 200 km south of the station's usual
+position. Both fall inside their countries, so no automatic check rejects them, and both are stored as
+printed. They are listed here because a reader plotting that paper's sites should check them against
+the original.
+
+## How the sites were attached
+
+| | Records |
+|---|---|
+| Paper used one site, so every record gets it | 9,381 |
+| Split by the record's own environment code | 2,036 |
+| Several sites, records cannot be split, all listed | 13,027 |
+
+24,444 records in all. `SX_011` (Abdi et al.) is among them, so the 507 records whose traits were named
+last week now also carry their growing location, such as it is: the paper gives coordinates and an
+altitude but no place name, which is recorded as `partial`.
+
+## Coverage after two batches
+
+**95,016 of 158,887 records carry a location, 59.8%**, of which 49,816 have one exact site. 81,100
+records name a country. China 33,624, Iran 9,992, Kazakhstan 7,536, France and Germany together 5,168,
+India 4,860, Azerbaijan 4,376, Canada 2,626, United States 2,013, Mexico 1,476, South Korea 1,199.
