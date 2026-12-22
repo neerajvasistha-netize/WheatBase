@@ -90,3 +90,48 @@ The lesson for future imports: run the DOI-overlap check **after** the citations
 against Crossref, not before, because a single wrong character in a supplied DOI defeats it.
 
 Atlas after the correction: **158,887 records, 185 trait classes**.
+
+## Positions for the new records (22 Dec 2026)
+
+The 140 imported records all arrived chromosome-level, grade D, because their papers map on genetic
+maps. 64 of them now carry a physical position, from evidence already in the atlas rather than from
+any new measurement.
+
+**40 from candidate gene IDs (grade B).** The 40 glume-hardness records of F28 name IWGSC genes such as
+`TraesCS2A02G263500.1`. The atlas gene cache gives each one its RefSeq v1.0 coordinate, so chromosome
+and position are the gene's own.
+
+**24 from markers the atlas has already placed (grade C).** Their SSR markers (Xgwm154, Xgwm537,
+Xgwm371 and others) sit at exactly one position on the record's own chromosome under other references
+in the atlas. The position is the marker's, not this paper's, which is what grade C records.
+
+All 64 were lifted to RefSeq v2.1 and the 13 cultivar assemblies, and all 64 now appear on the map and
+in the genomic interval search.
+
+### A chromosome defect of this import, found and fixed
+
+50 of the 140 records carried an invalid chromosome: 49 read "A" and one read "2". The cause was in the
+import itself, not the workbook. The chromosome normaliser ran `re.sub(r'[^0-9ABD]', '', str(value))`
+over an empty cell, which pandas renders as the string `nan`, and the "A" of `nan` survived the filter.
+Every F28 row and nine other rows have no chromosome in the workbook, so all of them became "A".
+
+The 40 F28 records take their chromosome from the gene ID, which is authoritative. The other ten name
+only a locus (`Q`, `Q / q`, `Q region`, `5AQ, 5Bq, 5Dq`, `sog`, `sog2`, `Tg-B1`, `btr1`, `Br1`,
+`TaLAX1 and Q`); the atlas holds no position for any of them under any reference, and their source rows
+give no chromosome, so the chromosome was removed and nothing is asserted in its place. Each says so in
+its note. Assigning Q to 5A from general knowledge would have been inventing a value the source lacks.
+
+The normaliser should test for a missing value before stripping characters. Any future import using the
+same helper needs the same check.
+
+### What is left, and why in-silico PCR will not do it
+
+76 records still have no position: 28 carry a marker name, 48 name only a locus or gene, and 10 have no
+chromosome either. In-silico PCR cannot close this gap here. None of the 140 records carries a primer
+sequence, so there is nothing to amplify from; the container holds no wheat genome to amplify against,
+only the gene-coordinate cache and the pangenome anchors; and even with primers, an SSR amplifies at the
+homoeologous locus on all three genomes, so ePCR in hexaploid wheat returns several hits that have to be
+resolved by the map position anyway.
+
+The 28 markers are the tractable set, and a table of marker positions settles them directly:
+`wheatbase_markers_needing_positions.csv` lists every one with its record, source, chromosome and trait.
