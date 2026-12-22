@@ -3626,6 +3626,65 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
   run("exLookEx",async()=>{$("#exGenes").value=["TraesCS2D02G226000","TraesCS2B02G414800","TraesCS2B02G079500","TraesCS2A02G067300","TraesCS5B02G322900","TraesCS2D02G065600","TraesCS2B02G459100","TraesCS5A02G212800"].join("\n");$("#exLookDis").value="";await exLook();});
   run("exRegEx",async()=>{$("#exChr").value="2B";$("#exFrom").value="700";$("#exTo").value="720";$("#exRegDis").value="";$("#exDef").checked=false;await exReg();});
   const _tTab=tTab;tTab=function(k){_tTab(k);if(k==="expr")exInit();};})();
+/* Searchable trait pickers (Dec 2026). Every tool keeps the trait scope its own data supports:
+   this only makes that scope findable. A checkbox wall gets a filter field, a count and
+   all-shown/clear buttons; a long select gets a type-to-search field that rebuilds its options
+   from a cached full list, so every existing read of .value keeps working. Idempotent. */
+(function(){
+  const q1=s=>document.querySelector(s);
+  function box(id){
+    const b=q1("#"+id); if(!b||b.dataset.ts) return;
+    const labs=()=>[].slice.call(b.querySelectorAll("label"));
+    if(!labs().length) return;                       /* not built yet: a later pass wires it */
+    b.dataset.ts="1";
+    const bar=document.createElement("div");
+    bar.className="small"; bar.style.cssText="margin:4px 0";
+    bar.innerHTML='<input type="search" class="tsq" placeholder="filter traits" aria-label="Filter traits" style="width:170px">'
+      +' <button type="button" class="btn tsa">tick all shown</button>'
+      +' <button type="button" class="btn tsn">clear</button> <span class="tsc"></span>';
+    b.parentNode.insertBefore(bar,b);
+    const inp=bar.querySelector(".tsq"), cnt=bar.querySelector(".tsc");
+    const upd=()=>{const L=labs(), t=L.filter(x=>x.querySelector("input").checked).length;
+      cnt.textContent=t?(t+" of "+L.length+" ticked"):(L.length+" traits, none ticked (all are used)");};
+    inp.addEventListener("input",()=>{const s=inp.value.trim().toLowerCase();
+      labs().forEach(l=>{l.style.display=(!s||l.textContent.toLowerCase().indexOf(s)>=0)?"":"none";});});
+    bar.querySelector(".tsa").addEventListener("click",()=>{
+      labs().forEach(l=>{if(l.style.display!=="none")l.querySelector("input").checked=true;}); upd();});
+    bar.querySelector(".tsn").addEventListener("click",()=>{
+      labs().forEach(l=>{l.querySelector("input").checked=false;}); upd();});
+    b.addEventListener("change",upd); upd();
+  }
+  function sel(id){
+    const s=q1("#"+id); if(!s||s.dataset.ts||s.options.length<10) return;
+    s.dataset.ts="1";
+    const all=[].slice.call(s.options).map(o=>({v:o.value,t:o.textContent}));
+    const head=(all.length&&all[0].v==="")?all[0]:null;
+    const rest=all.filter(o=>o!==head&&o.t.trim());
+    const inp=document.createElement("input");
+    inp.type="search"; inp.className="tsq"; inp.placeholder="search "+rest.length;
+    inp.setAttribute("aria-label","Search traits"); inp.style.cssText="width:140px;margin-left:6px";
+    s.parentNode.insertBefore(inp,s.nextSibling);
+    inp.addEventListener("input",()=>{
+      const t=inp.value.trim().toLowerCase(), keep=s.value;
+      s.innerHTML="";
+      if(head)s.add(new Option(head.t,head.v));
+      rest.filter(o=>!t||o.t.toLowerCase().indexOf(t)>=0).forEach(o=>s.add(new Option(o.t,o.v)));
+      if([].slice.call(s.options).some(o=>o.value===keep))s.value=keep;
+      else s.dispatchEvent(new Event("change",{bubbles:true}));
+    });
+  }
+  function wire(){
+    ["pmqDisBox","pmgDisBox","pmiDisBox"].forEach(box);
+    ["mgDis","rgDis","exRegDis","exCandDis","exLookDis","pDis","dlDis"].forEach(sel);
+  }
+  /* A pane's options can arrive after its tab opens (the expression tools fetch their
+     dataset first), so each trigger schedules several passes rather than one. A select with
+     too few options yet is left unwired, so a later pass still picks it up. */
+  const soon=()=>[120,900,2600,6000].forEach(ms=>setTimeout(wire,ms));
+  if(typeof tTab==="function"){const prev=tTab;tTab=function(k){prev(k);soon();};}
+  addEventListener("hashchange",soon);
+  soon();
+})();
 
 </script>
 <style id="figpdf-css">
