@@ -11,3 +11,6 @@ Result of the run on 13,283 records in the ten classes:
 - 5,621 master trait not informative (trait_full_name is "Agronomic / complex trait" or an abbreviation such as LW, SA, DH).
 - 1,039 master lists several traits for the same locus.
 Each changed record keeps its old class in `_disease_was` and a note in `curation`.
+
+## Book21 (22 Dec 2026): phenology and nutrient studies
+`trait_fix_dec2026_book21.py` set trait names from the source tables: Kiseleva 2023 (16 records, Days to maturity), Sukumaran 2016 (21 records: heading/anthesis/maturity, plant height, Eps locus), Han 2023 (78 records: N/P/K concentration, accumulation and use efficiency in grain and straw; GPC there is grain P concentration, not protein, so six records moved from Grain protein content to Grain phosphorus (P)). Five DIS classes added (Straw phosphorus (P), Straw potassium (K), Nitrogen/Phosphorus/Potassium accumulation).
