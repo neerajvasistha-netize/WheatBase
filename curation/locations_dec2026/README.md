@@ -140,3 +140,15 @@ Source: `batch03_raw.tsv` (227 rows, 100 papers, from ChatGPT; columns as batche
 - Cross-batch check (same locality and country, coordinates more than 30 km apart): Luoyang 48 km, Bushland 34 km, Beijing 34 km, Yangzhou 59 km; all coarse or different stations, kept as printed.
 - Country: where a record already held a stated country that differs from the new list, the existing value was kept (278 copies: SX_048 Iran, SX_036 New Zealand; Canada).
 - Coverage after the batch: 113,909 of 158,887 records carry a location (95,016 before); rust records with a location 3,396 of 8,449 (match on disease name).
+
+## Batch 4 (papers 176 to 675), loaded 22 Dec 2026
+
+Source: `batch04_raw.tsv` (1,049 rows, 500 papers). Tag `loc-2026-12-22d`. Loaded with
+`WITHHOLD="GM_Rathan2022:New Delhi,EX_10_3389_FPLS_2021_806295:Linfen,EX_10_1038_S41598_021_87182_2:New Delhi" python3 -I load_batch.py batch04_raw.tsv loc-2026-12-22d --apply`.
+
+- Rows: 1,024 loaded; 25 skipped (`pdf_not_found`). Status: 1,017 ok, 4 supplementary_missing, 3 no_methods_section, 25 pdf_not_found. Confidence: 926 stated, 36 partial, 87 not stated.
+- 475 papers matched; 24,266 records (25,631 seed copies) received `locx`.
+- Attachment (records): single-site paper 11,131; split by environment code 169; all sites listed 12,966.
+- Coordinates not stored: one coordinate only (Khartoum x2, Qionglai, Chengdu, Yuanyang x2, Mount Vernon); three printed positions that do not fit the named place withheld (Rathan 2022 and EX_10_1038_S41598_021_87182_2 "New Delhi", 115 and 62 km off; Linfen 80 km off).
+- Cross-batch check found no other errors; Tel Hadya here (36.0 N 36.9 E) is correct and replaces the earlier swapped-looking value noted before.
+- Coverage: 138,104 of 158,887 records with a location (113,909 before); rust records 4,647 of 8,449.
