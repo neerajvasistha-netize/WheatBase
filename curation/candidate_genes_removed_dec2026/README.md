@@ -1,0 +1,1 @@
+22 Dec 2026: the 318 candidate-gene entries (ids DX-C*, class MTA) were removed from web/seed_*.json at the owner's request: candidate genes must not appear in the records section. The full records are kept in candidate_gene_records.json.gz.
