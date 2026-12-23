@@ -23,3 +23,6 @@ After collapsing occurrences within 1 Mb: 29,669 markers carry a position, 19,89
 Still unplaced and needing other sources: records naming TraesCS gene models (2,043 - these could be placed
 from the gene annotation), Affymetrix `AFFX`/`AX-` probes not in the table, and numeric or `chr...` SNP names
 from GBS tables.
+
+## Gene-model placement (23 Dec 2026)
+`curation/gene_model_positions_dec2026.py`: 2,738 chromosome-only records whose marker or locus field names an IWGSC gene model (..02G, or ..03G mapped back to ..02G) were placed at the gene's RefSeq v1.0 position (v2.1 and the 13 cultivars lifted from it), only where the gene lies on the chromosome the source stated (150 left alone). Records with a v2.1 position: 104,990 of 158,578 (was 102,252). Still without a position (53,588): Axiom AX- probes 9.2k, no marker given 15.4k, QTL named by flanking markers or by name only, DArT/GBS tags, Kukri/Excalibur/BobWhite/wsnp names missing from the marker table, ..01G gene IDs.
