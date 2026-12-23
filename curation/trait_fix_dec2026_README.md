@@ -17,3 +17,6 @@ Each changed record keeps its old class in `_disease_was` and a note in `curatio
 
 ## Species field (23 Dec 2026)
 Every record now carries `species`, the species of the mapped germplasm, set by `curation/species_dec2026.py` from the paper's citation (and the record's resistance-source text for tetraploid wheat). Bread wheat is the default where the paper names no other species. Counts: bread wheat 146,516; durum 11,229; emmer 395; Aegilops tauschii 146; einkorn 77; triticale 70; bread wheat + durum 56; spelt 29; T. urartu 37; wild emmer 23. Shown in the records table, record drawer and CSV downloads.
+
+## Trait evidence workbook (23 Dec 2026)
+`WheatBase_trait_evidence.xlsx` (owner). Rows marked "Archive match" were joined to atlas records through `Archive IDs`; 3,638 atlas ids, 3,008 updated (trait description set as `trait`; class set where the description names one trait, 2,988 records), 630 left unchanged because one marker carries several different traits (list in `trait_evidence_conflicts_dec2026.json`). "Paper only" rows (25,738) are not in the atlas and were not imported. Script `trait_evidence_dec2026.py`; new classes: Carbon isotope discrimination, Photosynthetic rate, Days to booting, Anther extrusion, Flour yield, Hybrid seed set.
