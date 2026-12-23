@@ -173,3 +173,18 @@ Source: `batch06_raw.tsv` (1,402 rows). Tag `loc-2026-12-22f`. Loaded with `pyth
 - Attachment (records): single-site 839; all sites listed 166.
 - Only 74 rows carry coordinates; all lie inside their country and agree within each named place (the 1,100 km spread under Sichuan Agricultural University is its three real sites: Chongzhou, Wenjiang, Xishuangbanna).
 - Coverage: 154,514 of 158,578 records with a location (153,532 before); rust records 6,901 of 8,449.
+
+## Workbook `WheatBase_experiment_locations.xlsx`, loaded 23 Dec 2026
+
+Source: `WheatBase_experiment_locations_dec23.xlsx` (owner's workbook, 603 studies, 4,064 records). Tag `loc-2026-12-23b`. Loaded with `python3 -I load_xlsx_dec23.py <workbook> --apply`; site strings are read by `xlsx_sites.py` (a general rule plus an explicit list for rows it cannot read), first-author address countries by `xlsx_aff.py`.
+
+- 131 studies with an identified experiment site (Reported site 122, Supplement 1, Abstract 8; 1,974 records) received sites. No coordinates, because the workbook gives none. Evidence page or section goes to `where` and is shown as "Source: ...".
+  Confidence: `stated` for Reported site and Supplement; `partial` for the 8 Abstract studies (methods not verified) and for the three whose site is not named (PM_23200200679x, OS_PonceMolina2018, CGS_10973 for Washington).
+- Sites are taken literally from the workbook text; an admin area is not copied from the last segment to earlier ones (for example "Tai'an; Jining, Shandong").
+- Studies with a per-disease site list are split by the record's disease: OA_Khan2024genome (19 sites with disease codes; the 4 stripe rust records get the 10 stripe rust sites), K8_yto05190159r (leaf rust 3 Canadian sites; stripe rust Creston, Lethbridge, Lincoln, Njoro), OA_Li2024mappin (powdery mildew Beijing and Changping; stripe rust Qingshui). WU2025NG lists its 5 sites with trial codes and seasons from Table S5 (stripe rust trials only; the 20YL leaf rust trial is not used); its 437 records cannot be assigned to one site.
+- Attachment (records): single site 688; all sites listed 1,323.
+- 311 studies with first-author address only (Affiliation: limited access 217, text searched 94; 1,321 records) keep "Not stated (affiliation: <country>)"; the country comes from the address string (`locx.aff`) and is never treated as a site. Each carries a note: "Only the bibliographic record or a preview could be read ..." (limited access) or "No experiment site was found in the searchable text." (text searched).
+- 159 Unresolved and 2 Candidate studies (769 records) were not touched.
+- Every seed copy of a record id was updated (3,690 copies; 3,367 ids, 72 of them older copies of ids the page supersedes plus 2 records added the same day). Three records that already had a stated country were left as they were.
+- Coverage after the load: 3,294 records carry this batch (1,958 stated, 16 partial, 1,320 not stated); 769 records have none.
+- Page change: the drawer now shows "Source: <page or section>" when a site has no quote, and the list view names a site by its locality when `site` is empty.

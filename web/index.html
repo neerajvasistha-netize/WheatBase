@@ -927,7 +927,7 @@ const donorOf=r=>r.donor||((typeof st!=="undefined"&&st.sources&&st.sources[r.so
    cannot be split between them, so every site is listed. */
 function locCoords(r){const L=r&&r.locx;return L&&Array.isArray(L.sites)?L.sites.filter(x=>x.lat!=null&&x.lon!=null).map(x=>x.lat+","+x.lon).join("; "):"";}
 function locShort(r){const L=r&&r.locx;if(!L||!Array.isArray(L.sites)||!L.sites.length)return "";
-  const nm=s=>[s.site,s.admin,s.country].filter(Boolean).join(", ")||"site not named";
+  const nm=s=>[s.site||s.locality,s.admin,s.country].filter(Boolean).join(", ")||"site not named";
   return L.exact||L.sites.length===1?nm(L.sites[0]):`${L.sites.length} sites: `+L.sites.slice(0,3).map(nm).join("; ")+(L.sites.length>3?`; +${L.sites.length-3} more`:"");}
 function locHTML(r){const L=r.locx;if(!L||!Array.isArray(L.sites)||!L.sites.length)return "";
   const one=s=>{const bits=[s.site,s.locality,s.admin].filter(Boolean).join(", ");
@@ -939,7 +939,7 @@ function locHTML(r){const L=r.locx;if(!L||!Array.isArray(L.sites)||!L.sites.leng
       +(co.length?`<div class="small mono">${esc(co.join(" · "))}</div>`:"")
       +(meta?`<div class="small muted">${esc(meta)}</div>`:"")
       +(s.coord_note?`<div class="small muted">${esc(s.coord_note)}</div>`:"")
-      +(s.quote?`<div class="small" style="margin-top:2px">“${esc(s.quote)}”${s.where?` <span class="muted">— ${esc(s.where)}</span>`:""}</div>`:"")
+      +(s.quote?`<div class="small" style="margin-top:2px">“${esc(s.quote)}”${s.where?` <span class="muted">— ${esc(s.where)}</span>`:""}</div>`:(s.where?`<div class="small muted">Source: ${esc(s.where)}</div>`:""))
       +`</div>`;};
   const head=L.exact?"Experiment site":`Experiment sites (${L.sites.length})`;
   const caveat=L.exact?"":'<div class="small muted" style="margin-bottom:4px">The paper used these sites and does not say which produced this record, so all are listed.</div>';
