@@ -1,0 +1,274 @@
+Workbook trait wording,Atlas class,Class status,Section (new classes),Records
+Amylose–lipid complex gelatinization conclusion temperature,Amylose–lipid complex gelatinization conclusion temperature,new,Quality,1
+Amylose–lipid complex gelatinization enthalpy,Amylose–lipid complex gelatinization enthalpy,new,Quality,14
+Amylose–lipid complex gelatinization onset temperature,Amylose–lipid complex gelatinization onset temperature,new,Quality,4
+Amylose–lipid complex gelatinization peak temperature,Amylose–lipid complex gelatinization peak temperature,new,Quality,1
+Amylose–lipid complex gelatinization temperature range,Amylose–lipid complex gelatinization temperature range,new,Quality,1
+Ash content,Ash content,new,Quality,4
+Bake mixing time,Bake mixing time,new,Quality,7
+Bake water absorption,Dough water absorption,existing,,6
+Baking proof height,Baking proof height,new,Quality,3
+Bran friability,Bran friability,new,Quality,2
+Bran water retention capacity,Bran water retention capacity,new,Quality,2
+Bread loaf volume,Bread loaf volume,new,Quality,6
+Bread volume,Bread loaf volume,new,Quality,3
+Break flour yield,Break flour yield,new,Quality,4
+Breakdown viscosity,Breakdown viscosity,new,Quality,6
+Change in yellow alkaline noodle lightness (L*),Change in yellow alkaline noodle lightness (L*),new,Quality,1
+Change in yellow alkaline noodle yellowness (b*),Change in yellow alkaline noodle yellowness (b*),new,Quality,2
+Cookie diameter,Cookie diameter,new,Quality,3
+Cookie top grain,Cookie top grain,new,Quality,1
+Days to flowering,Days to flowering,existing,,4
+Days to heading,Days to heading,existing,,3
+Days to maturity,Days to maturity,existing,,5
+Dough breakdown time,Dough breakdown time,new,Quality,1
+Dough development time,Dough development time,existing,,32
+Dough extensibility,Dough extensibility,new,Quality,8
+Dough mixing development time,Dough development time,existing,,2
+Dough mixing tolerance,Mixing tolerance index,new,Quality,2
+Dough stability,Dough stability time,existing,,1
+Dough stability time,Dough stability time,existing,,35
+Dough strength,Dough strength,new,Quality,5
+Dough tenacity,Dough tenacity,new,Quality,6
+Dough tenacity to extensibility ratio,Dough tenacity to extensibility ratio,new,Quality,1
+Dough time to breakdown,Dough breakdown time,new,Quality,1
+Dough water absorption,Dough water absorption,existing,,2
+Early growth habit,Plant growth habit,existing,,4
+Extensograph surface area,Extensograph surface area,new,Quality,3
+Falling number,Falling number,existing,,58
+Farinograph absorption,Dough water absorption,existing,,4
+Farinograph dough development time,Dough development time,existing,,1
+Farinograph mixing tolerance index,Mixing tolerance index,new,Quality,1
+Farinograph stability,Dough stability time,existing,,2
+Farinograph time to breakdown,Dough breakdown time,new,Quality,1
+Farinograph water absorption,Dough water absorption,existing,,8
+Ferulic acid content,Ferulic acid content,new,Quality,5
+Final paste viscosity,Final viscosity,new,Quality,10
+Flour ash content,Flour ash content,new,Quality,2
+Flour color,Flour colour,existing,,6
+Flour colour,Flour colour,existing,,6
+Flour colour index,Flour colour,existing,,2
+Flour fineness,Flour fineness,new,Quality,1
+Flour lightness (L*),Flour lightness (L*),new,Quality,24
+Flour protein content,Flour protein content,new,Quality,12
+Flour redness (a*),Flour redness (a*),new,Quality,48
+Flour sedimentation,Sedimentation value,existing,,10
+Flour swelling volume,Flour swelling volume,new,Quality,2
+Flour water absorption,Dough water absorption,existing,,2
+Flour whiteness,Flour whiteness,new,Quality,40
+Flour yellowness (b*),Flour yellowness (b*),new,Quality,41
+Flour yellowness index (YID),Flour yellowness index (YID),new,Quality,2
+Flour yield,Flour yield,existing,,7
+Flour yield (type 550),Flour yield,existing,,3
+Flowering time,Days to flowering,existing,,1
+Germination index,Germination index,new,Phenology,4
+Gluten index,Gluten index,new,Quality,2
+Glutenin to gliadin quantity ratio,Glutenin to gliadin quantity ratio,new,Quality,5
+Grain anthocyanin content,Grain anthocyanin content,new,Pigmentation,13
+Grain arabinoxylan content,Grain arabinoxylan content,new,Quality,23
+Grain cadmium content,Grain cadmium (Cd),existing,,25
+Grain calcium concentration,Grain calcium (Ca),existing,,21
+Grain calcium content,Grain calcium (Ca),existing,,5
+Grain calcium use efficiency,Grain calcium use efficiency,new,Use efficiency,1
+Grain colour,Grain colour,existing,,18
+Grain copper concentration,Grain copper (Cu),existing,,5
+Grain copper content,Grain copper (Cu),existing,,133
+Grain feruloyl arabinoxylan content,Grain feruloyl arabinoxylan content,new,Quality,25
+Grain gluten content,Grain gluten content,new,Quality,34
+Grain hardness,Grain hardness,existing,,63
+Grain hardness index,Grain hardness,existing,,13
+Grain iron concentration,Grain iron (Fe),existing,,96
+Grain iron content,Grain iron (Fe),existing,,26
+Grain lead content,Grain lead content,new,Micronutrient,28
+Grain length,Grain length,existing,,8
+Grain lightness (L*),Grain lightness (L*),new,Pigmentation,5
+Grain lutein content,Grain lutein content,new,Pigmentation,6
+Grain magnesium concentration,Grain magnesium (Mg),existing,,46
+Grain manganese concentration,Grain manganese (Mn),existing,,4
+Grain manganese content,Grain manganese (Mn),existing,,13
+Grain peroxidase activity,Grain peroxidase activity,new,Quality,22
+Grain phosphorus concentration,Grain phosphorus (P),existing,,6
+Grain phytic acid content,Grain phytic acid content,new,Quality,2
+Grain potassium amount per grain,Grain potassium amount per grain,new,Macronutrient,1
+Grain potassium concentration,Grain potassium (K),existing,,8
+Grain protein concentration,Grain protein content,existing,,3
+Grain protein content,Grain protein content,existing,,323
+Grain protein content stability,Grain protein content stability,new,Quality,2
+Grain protein deviation,Grain protein deviation,new,Quality,10
+Grain protein weight per plant,Grain protein weight per plant,new,Quality,1
+Grain roundness,Grain roundness,existing,,1
+Grain selenium concentration,Grain selenium (Se),existing,,7
+Grain selenium content,Grain selenium (Se),existing,,5
+Grain selenium content per plant,Grain selenium content per plant,new,Micronutrient,2
+Grain starch concentration,Starch content,existing,,8
+Grain starch content,Starch content,existing,,7
+Grain sulphur concentration,Grain sulphur (S),existing,,8
+Grain vitreousness,Grain vitreousness,new,Quality,1
+Grain water-extractable arabinoxylan content,Grain water-extractable arabinoxylan content,new,Quality,52
+Grain width,Grain width,existing,,20
+Grain yield,Grain yield,existing,,12
+Grain zinc amount per grain,Grain zinc amount per grain,new,Micronutrient,1
+Grain zinc concentration,Grain zinc (Zn),existing,,63
+Grain zinc content,Grain zinc (Zn),existing,,27
+Grains per spike,Grain number per spike,existing,,1
+Hagberg falling number,Falling number,existing,,14
+Heading date,Days to heading,existing,,9
+Hectolitre weight,Test weight,existing,,8
+Juvenile growth habit,Plant growth habit,existing,,6
+Kent-Jones colour grade,Kent-Jones colour grade,new,Quality,3
+Kernel diameter,Kernel diameter,new,Grain,5
+Kernel hardness,Grain hardness,existing,,37
+Kernel hardness index,Grain hardness,existing,,8
+Kernel weight,Single grain weight,existing,,5
+Lactic acid solvent retention capacity,Lactic acid solvent retention capacity,new,Quality,2
+Loaf volume,Bread loaf volume,new,Quality,1
+Lodging resistance,Lodging resistance,existing,,5
+Lycopene content,Lycopene content,new,Quality,40
+Mature stem solidness,Stem solidness,existing,,1
+Maximum resistance to extension,Maximum resistance to extension,new,Quality,2
+Milling score,Milling score,new,Quality,3
+Milling yield,Flour yield,existing,,1
+Mixing tolerance,Mixing tolerance,new,Quality,6
+Mixing tolerance index,Mixing tolerance index,new,Quality,1
+Mixograph bandwidth energy,Mixograph bandwidth energy,new,Quality,6
+Mixograph development time,Mixograph development time,new,Quality,2
+Mixograph energy to peak,Mixograph energy to peak,new,Quality,2
+Mixograph envelope peak energy,Mixograph envelope peak energy,new,Quality,5
+Mixograph envelope peak time,Mixograph envelope peak time,new,Quality,5
+Mixograph envelope peak width,Mixograph envelope peak width,new,Quality,1
+Mixograph first-minute slope,Mixograph first-minute slope,new,Quality,4
+Mixograph midline curve tail value,Mixograph midline curve tail value,new,Quality,3
+Mixograph midline left-of-peak value,Mixograph midline left-of-peak value,new,Quality,8
+Mixograph midline left-of-peak width,Mixograph midline left-of-peak width,new,Quality,11
+Mixograph midline peak energy,Mixograph midline peak energy,new,Quality,4
+Mixograph midline peak height,Mixograph midline peak height,new,Quality,3
+Mixograph midline peak integral,Mixograph midline peak integral,new,Quality,16
+Mixograph midline peak time,Mixograph midline peak time,new,Quality,30
+Mixograph midline peak value,Mixograph midline peak value,new,Quality,23
+Mixograph midline peak width,Mixograph midline peak width,new,Quality,22
+Mixograph midline right integral,Mixograph midline right integral,new,Quality,1
+Mixograph midline right-of-peak value,Mixograph midline right-of-peak value,new,Quality,9
+Mixograph midline right-of-peak width,Mixograph midline right-of-peak width,new,Quality,19
+Mixograph midline tail width,Mixograph midline tail width,new,Quality,3
+Mixograph midline total energy,Mixograph midline total energy,new,Quality,1
+Mixograph midline value at eight minutes,Mixograph midline value at eight minutes,new,Quality,12
+Mixograph midline width at eight minutes,Mixograph midline width at eight minutes,new,Quality,12
+Mixograph pattern,Mixograph pattern,new,Quality,4
+Mixograph peak band width,Mixograph peak band width,new,Quality,3
+Mixograph peak height,Mixograph peak height,new,Quality,1
+Mixograph peak width,Mixograph peak width,new,Quality,1
+Mixograph slope after peak,Mixograph slope after peak,new,Quality,2
+Mixograph total energy,Mixograph total energy,new,Quality,4
+Mixograph weakening slope,Mixograph weakening slope,new,Quality,11
+Mixograph width at eight minutes,Mixograph width at eight minutes,new,Quality,2
+Moisture content,Moisture content,new,Quality,4
+Near-infrared hardness index,Grain hardness,existing,,1
+Noodle lightness (L*),Noodle lightness (L*),new,Quality,2
+Noodle redness (a*),Noodle redness (a*),new,Quality,1
+Noodle yellowness (b*),Noodle yellowness (b*),new,Quality,2
+Particle size index,Grain hardness,existing,,1
+Pasting peak time,Pasting peak time,new,Quality,3
+Pasting temperature,Pasting temperature,new,Quality,1
+Peak viscosity,Peak viscosity,new,Quality,4
+Plant height,Plant height,existing,,27
+Polyphenol oxidase activity,Polyphenol oxidase activity,new,Quality,4
+Pre-harvest sprouting resistance,Pre-harvest sprouting,existing,,8
+Productive tiller number,Productive tiller number,new,Agronomic,2
+Protein content,Grain protein content,existing,,7
+Quantity of Glu-A1 glutenin subunits,Quantity of Glu-A1 glutenin subunits,new,Quality,5
+Quantity of Glu-A3 glutenin subunits,Quantity of Glu-A3 glutenin subunits,new,Quality,7
+Quantity of Glu-B1 glutenin subunits,Quantity of Glu-B1 glutenin subunits,new,Quality,8
+Quantity of Glu-B3 glutenin subunits,Quantity of Glu-B3 glutenin subunits,new,Quality,10
+Quantity of Glu-D1 glutenin subunits,Quantity of Glu-D1 glutenin subunits,new,Quality,10
+RVA breakdown viscosity,Breakdown viscosity,new,Quality,1
+RVA final minus peak viscosity,RVA final minus peak viscosity,new,Quality,2
+RVA final viscosity,Final viscosity,new,Quality,9
+RVA peak time,Pasting peak time,new,Quality,2
+RVA peak viscosity,Peak viscosity,new,Quality,4
+RVA setback viscosity,Setback viscosity,new,Quality,6
+Resistant starch content,Resistant starch content,new,Quality,2
+Root magnesium content,Root magnesium content,new,Macronutrient,1
+Root magnesium utilization efficiency,Root magnesium utilization efficiency,new,Use efficiency,1
+Root manganese content,Root manganese content,new,Micronutrient,2
+Root manganese utilization efficiency,Root manganese utilization efficiency,new,Use efficiency,1
+Root selenium concentration,Root selenium concentration,new,Micronutrient,1
+Root selenium content per plant,Root selenium content per plant,new,Micronutrient,1
+Root to shoot copper content ratio,Root to shoot copper content ratio,new,Micronutrient,1
+Root to shoot dry weight ratio,Root to shoot dry weight ratio,new,Agronomic,1
+Root to shoot phosphorus content ratio,Root to shoot phosphorus content ratio,new,Macronutrient,1
+SDS sedimentation volume,Sedimentation value,existing,,64
+SDS-extractable polymeric proteins (absorbance area),SDS-extractable polymeric proteins (absorbance area),new,Quality,5
+SDS-extractable polymeric proteins (area percentage),SDS-extractable polymeric proteins (area percentage),new,Quality,3
+SDS-unextractable polymeric proteins (absorbance area),SDS-unextractable polymeric proteins (absorbance area),new,Quality,5
+SDS-unextractable polymeric proteins (area percentage),SDS-unextractable polymeric proteins (area percentage),new,Quality,2
+SDS-unextractable very high molecular weight polymeric proteins (absorbance area),SDS-unextractable very high molecular weight polymeric proteins (absorbance area),new,Quality,4
+SDS-unextractable very high molecular weight polymeric proteins (area percentage),SDS-unextractable very high molecular weight polymeric proteins (area percentage),new,Quality,4
+Sedimentation value,Sedimentation value,existing,,4
+Sedimentation volume,Sedimentation value,existing,,25
+Seeds per spike,Grain number per spike,existing,,1
+Setback viscosity,Setback viscosity,new,Quality,11
+Shoot dry weight,Shoot dry weight,new,Agronomic,1
+Shoot iron utilization efficiency,Shoot iron utilization efficiency,new,Use efficiency,1
+Shoot phosphorus utilization efficiency,Shoot phosphorus utilization efficiency,new,Use efficiency,1
+Shoot potassium utilization efficiency,Shoot potassium utilization efficiency,new,Use efficiency,1
+Shoot selenium concentration,Shoot selenium concentration,new,Micronutrient,3
+Shoot selenium content per plant,Shoot selenium content per plant,new,Micronutrient,1
+Sinapic acid content,Sinapic acid content,new,Quality,2
+Single kernel weight,Single grain weight,existing,,13
+Single-kernel hardness (SKCS),Grain hardness,existing,,13
+Single-kernel hardness index (SKCS),Grain hardness,existing,,1
+Sodium carbonate solvent retention capacity,Sodium carbonate solvent retention capacity,new,Quality,4
+Softness equivalence,Softness equivalence,new,Quality,3
+Spike length,Spike length,existing,,11
+Spikelets per spike,Spikelet number per spike,existing,,2
+Sprouting index,Pre-harvest sprouting,existing,,10
+Starch gelatinization conclusion temperature,Starch gelatinization conclusion temperature,new,Quality,1
+Starch gelatinization enthalpy,Starch gelatinization enthalpy,new,Quality,6
+Starch gelatinization peak temperature,Starch gelatinization peak temperature,new,Quality,7
+Starch granule A-to-B volume ratio,Starch granule A-to-B volume ratio,new,Quality,10
+Stensby flour whiteness index,Stensby flour whiteness index,new,Quality,3
+Sucrose solvent retention capacity,Sucrose solvent retention capacity,new,Quality,8
+Swelling index of glutenin,Swelling index of glutenin,new,Quality,3
+Test weight,Test weight,existing,,43
+Thousand-grain weight,Thousand grain weight,existing,,5
+Thousand-kernel alkylresorcinol content,Thousand-kernel alkylresorcinol content,new,Quality,28
+Thousand-kernel weight,Thousand grain weight,existing,,30
+Tiller number,Tiller number,existing,,2
+Tillers per plant,Tiller number,existing,,1
+Total alkylresorcinol content,Total alkylresorcinol content,new,Quality,23
+Total anthocyanin content,Total anthocyanin content,new,Pigmentation,5
+Total arabinoxylan in refined wheat flour,Total arabinoxylan in refined wheat flour,new,Quality,3
+Total arabinoxylan in whole wheat flour,Total arabinoxylan in whole wheat flour,new,Quality,5
+Total dry weight,Total dry weight,new,Agronomic,1
+Total glutenin quantity,Total glutenin quantity,new,Quality,9
+Total grain arabinoxylan content,Total grain arabinoxylan content,new,Quality,6
+Total iron content,Total iron content,new,Micronutrient,1
+Total magnesium content,Total magnesium content,new,Macronutrient,1
+Total magnesium utilization efficiency,Total magnesium utilization efficiency,new,Use efficiency,1
+Total potassium utilization efficiency,Total potassium utilization efficiency,new,Use efficiency,1
+Total quantity of high-molecular-weight glutenin subunits,Total quantity of high-molecular-weight glutenin subunits,new,Quality,7
+Total quantity of low-molecular-weight glutenin subunits,Total quantity of low-molecular-weight glutenin subunits,new,Quality,10
+Total soluble phenolic acid content,Total soluble phenolic acid content,new,Quality,5
+Total tiller number,Tiller number,existing,,17
+Trough viscosity,Trough viscosity,new,Quality,6
+Water absorption,Dough water absorption,existing,,30
+Water solvent retention capacity,Water solvent retention capacity,new,Quality,2
+Water-extractable arabinoxylan in refined wheat flour,Water-extractable arabinoxylan in refined wheat flour,new,Quality,7
+Water-extractable arabinoxylan in whole wheat flour,Water-extractable arabinoxylan in whole wheat flour,new,Quality,1
+Water-extractable grain arabinoxylan content,Water-extractable grain arabinoxylan content,new,Quality,2
+Water-unextractable arabinoxylan in refined wheat flour,Water-unextractable arabinoxylan in refined wheat flour,new,Quality,7
+Water-unextractable arabinoxylan in whole wheat flour,Water-unextractable arabinoxylan in whole wheat flour,new,Quality,4
+Wet gluten concentration,Wet gluten content,existing,,6
+Wet gluten content,Wet gluten content,existing,,43
+Wholegrain flour esterase activity,Wholegrain flour esterase activity,new,Quality,8
+Wholegrain flour lipase activity,Wholegrain flour lipase activity,new,Quality,4
+Wholemeal ferulic acid content,Wholemeal ferulic acid content,new,Quality,3
+Yellow alkaline noodle lightness at 24 h (L*),Yellow alkaline noodle lightness at 24 h (L*),new,Quality,1
+Yellow alkaline noodle redness at 0 h (a*),Yellow alkaline noodle redness at 0 h (a*),new,Quality,2
+Yellow alkaline noodle yellowness at 0 h (b*),Yellow alkaline noodle yellowness at 0 h (b*),new,Quality,3
+Yellow alkaline noodle yellowness at 24 h (b*),Yellow alkaline noodle yellowness at 24 h (b*),new,Quality,2
+Yellow index,Yellow index,new,Pigmentation,24
+Yellow pigment content,Yellow pigment content,existing,,45
+Zeleny sedimentation value,Sedimentation value,existing,,13
+Zeleny sedimentation volume,Sedimentation value,existing,,4
+p-Coumaric acid content,p-Coumaric acid content,new,Quality,9

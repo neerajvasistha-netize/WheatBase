@@ -1,0 +1,546 @@
+Atlas id,Locus,Source,Atlas class (unchanged),Workbook trait,Assignment basis,Why not changed
+DX-08659,TraesCS4A02G165200,DX_WB_B15_0724,Grain quality,Starch gelatinization onset temperature / Starch gelatinization enthalpy / Starch gelatinization peak temperature,Candidate region only,Candidate region only (several traits)
+DX-08660,TraesCS5B02G167900,DX_WB_B15_0724,Grain quality,Starch gelatinization conclusion temperature / Starch gelatinization temperature range,Candidate region only,Candidate region only (several traits)
+DX-08662,TraesCS7A02G343800,DX_WB_B15_0724,Grain quality,Starch gelatinization peak temperature / Starch gelatinization onset temperature,Candidate region only,Candidate region only (several traits)
+DX-08663,TraesCS7A02G398700,DX_WB_B15_0724,Grain quality,Starch gelatinization onset temperature / Starch gelatinization peak temperature / Starch gelatinization conclusion temperature / Amylose–lipid complex gelatinization enthalpy,Candidate region only,Candidate region only (several traits)
+DX-08670,TraesCS6A02G196600,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization onset temperature / Amylose–lipid complex gelatinization peak temperature / Amylose–lipid complex gelatinization conclusion temperature,Candidate region only,Candidate region only (several traits)
+DX-08671,TraesCS7B02G170900,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization peak temperature / Amylose–lipid complex gelatinization conclusion temperature,Candidate region only,Candidate region only (several traits)
+DX-08674,TraesCS2A02G323000,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization peak temperature / Amylose–lipid complex gelatinization conclusion temperature,Candidate region only,Candidate region only (several traits)
+DX-08676,TraesCS2B02G257400,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization peak temperature / Amylose–lipid complex gelatinization conclusion temperature,Candidate region only,Candidate region only (several traits)
+DX-08680,TraesCS2B02G374900,DX_WB_B15_0724,Grain quality,Starch gelatinization peak temperature / Amylose–lipid complex gelatinization peak temperature / Amylose–lipid complex gelatinization conclusion temperature,Candidate region only,Candidate region only (several traits)
+DX-08681,TraesCS2B02G467900,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization peak temperature / Amylose–lipid complex gelatinization conclusion temperature,Candidate region only,Candidate region only (several traits)
+DX-08684,TraesCS3A02G271000,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization peak temperature / Amylose–lipid complex gelatinization conclusion temperature,Candidate region only,Candidate region only (several traits)
+DX-08685,TraesCS3B02G280900,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization onset temperature / Amylose–lipid complex gelatinization temperature range,Candidate region only,Candidate region only (several traits)
+DX-08688,TraesCS5B02G154700,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization onset temperature / Amylose–lipid complex gelatinization peak temperature / Amylose–lipid complex gelatinization conclusion temperature,Candidate region only,Candidate region only (several traits)
+DX-08693,TraesCS7A02G406800,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization peak temperature / Amylose–lipid complex gelatinization conclusion temperature,Candidate region only,Candidate region only (several traits)
+DX-08695,TraesCS7B02G417900,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization conclusion temperature / Amylose–lipid complex gelatinization onset temperature,Candidate region only,Candidate region only (several traits)
+DX-08697,TraesCS7D02G075700,DX_WB_B15_0724,Grain quality,Amylose–lipid complex gelatinization onset temperature / Amylose–lipid complex gelatinization temperature range,Candidate region only,Candidate region only (several traits)
+DX-08698,IWB75252,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08699,IWB71648,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08700,IWB69831,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08701,IWB35441,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08702,IWB30485,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08703,IWB72476,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08704,IWB35259,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08705,IWB58408,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08706,IWB14529,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08707,IWB8050,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08708,IWB22035,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08709,IWB48748,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08710,IWB60249,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08711,IWB59637,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08712,IWA3831,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08713,IWB1800,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08714,IWB45006,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08715,IWB10645,DX_WB_B16_0755,Grain quality,Volume percentage of A- or B-type starch granules,Table scope only,"trait is a panel or table label, not a trait"
+DX-08726,Ra_c34214_1320,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08727,Excalibur_c34913_743,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08728,wsnp_Ex_rep_c105551_89940311,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08729,Excalibur_c114791_328,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08730,RAC875_c47463_231,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08731,RAC875_c47137_112,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08732,IWB65774,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08733,wsnp_BE445113A_Ta_2_2,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08734,RFL_Contig3919_1348,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08735,BobWhite_c43135_397,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08736,BobWhite_c43135_397,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08737,tplb0021f23_738,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08738,tplb0021f23_305,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08739,RFL_Contig3495_534,DX_WB_B16_0756,Grain quality,Hydroxycinnamic acid metabolism,Pathway only,"trait is a panel or table label, not a trait"
+DX-08793,wsnp_Ex_c6209_10838456,DX_WB_B16_0764,Grain quality,Unresolved,Unresolved,Unresolved
+DX-11874,QNhi.hwwgr-1BL,DX_WB_B17_0829,Nutrient use efficiency,Near-infrared hardness index,QTL name and study terminology,"atlas already has a specific, different trait; workbook trait inferred from the locus name"
+DX-08856,BS00022137_51,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08857,BobWhite_c4483_603,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08858,CAP7_c12398_110,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08859,BS00010747_51,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08860,BS00084631_51,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08861,BobWhite_c339_247,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08862,RAC875_c51670_117,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08863,Excalibur_c2922_3416,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08864,Excalibur_c30273_138,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08865,IWB42850,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08866,IWB33289,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08867,IWB33287,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08868,Excalibur_c3948_1315,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08869,IWB33288,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08870,BS00077855_51,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08871,BobWhite_c3609_361,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08872,Tdurum_contig11560_383,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08873,IWB36188,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08874,Ra_c72128_236,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08875,CAP11_c754_335,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08876,IWB37604,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08877,IWB42817,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08878,RFL_Contig3540_283,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08879,Ra_c5594_569,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08880,IWB16076,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08881,IWB35115,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08882,Excalibur_c9273_1271,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08883,wsnp_Ex_c48136_53140385,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08884,RAC875_c2375_132,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08885,Excalibur_c34554_312,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08886,IWB16739,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08887,IWB42160,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08888,BobWhite_c34273_67,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08889,Tdurum_contig5114_319,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08890,RFL_Contig329_957,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08891,RFL_Contig329_877,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08892,Tdurum_contig12547_293,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08893,wsnp_JD_c7795_8868122,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08894,wsnp_BF291974A_Ta_2_1,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08895,Tdurum_contig569_263,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08896,CAP11_c816_470,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08897,IWB33711,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08898,BobWhite_c12032_371,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08899,IWB49532,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08900,Excalibur_c29401_543,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08901,wsnp_Ex_c6209_10838456,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08902,CAP11_c2357_97,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08903,IWB65889,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08904,BobWhite_rep_c53718_103,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08905,RAC875_c856_92,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08906,CAP7_c4349_243,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08907,IWB18346,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08908,wsnp_Ex_c11728_18862431,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08909,wsnp_Ex_rep_c69465_68405569,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08910,wsnp_Ex_c39862_47046812,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08911,wsnp_Ex_c9805_16183499,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08912,IWB46254,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08913,wsnp_RFL_Contig4424_5193532,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08914,CAP11_c4654_171,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08915,CAP11_c5699_107,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08916,CAP7_c6372_329,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08917,Tdurum_contig13608_72,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08918,RFL_Contig4520_749,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08919,Tdurum_contig13608_195,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08920,RAC875_c64451_465,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08921,IWB46699,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08922,Ku_c5789_1180,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08923,Excalibur_rep_c112889_341,DX_WB_B22_1047,Grain quality,Carotenoid biosynthesis or catabolism marker panel,Table scope only,"trait is a panel or table label, not a trait"
+DX-08924,IWB6923,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08925,IWB2660,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08926,IWB58766,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08927,IWB24947,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08928,IWB2683,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08929,IWB64290,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08930,IWB72540,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08931,IWB13062,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08932,IWA1533,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08933,IWB64707,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08934,IWB59875,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-08935,IWB39660,DX_WB_B22_1047,Grain quality,Yellow index / Yellow pigment content,Table scope only,Table scope only (several traits)
+DX-07703,TraesCS1A02G212900,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07704,TraesCS1B02G226400,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07705,TraesCS2A02G525500,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07706,TraesCS2B02G333600,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07707,TraesCS2B02G555400,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07708,TraesCS2D02G528400,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07709,TraesCS2D02G528500,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07710,TraesCS3B02G602500,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07711,TraesCS3B02G605700,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07712,TraesCS4A02G009400,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07713,TraesCS4A02G275900,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07714,TraesCS4B02G037700,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07715,TraesCS4B02G037800,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07716,TraesCS4B02G037900,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07717,TraesCS4B02G295200,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07718,TraesCS4D02G035100,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07719,TraesCS4D02G294100,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07720,TraesCS5A02G007900,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07721,TraesCS5A02G378900,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07722,TraesCS5B02G382300,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07723,TraesCS5B02G382400,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07724,TraesCS5B02G382600,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07725,TraesCS5B02G006500,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07726,TraesCS5D02G041100,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07727,TraesCS5D02G388700,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07728,TraesCS5D02G513100,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07729,TraesCS6B02G160400,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07730,TraesCS7A02G246200,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+DX-07731,TraesCS7D02G244800,DX_WB_B25_1185,Grain quality,Flour lipoxygenase activity,Gene family only,Gene family only
+SX-F0001,QGy.cib-2A.1,DX_WB_B25_1206,Grain yield,,,workbook has no row for this locus
+SX-F0002,QGy.cib-2B.1,DX_WB_B25_1206,Grain yield,,,workbook has no row for this locus
+SX-F0003,QGy.cib-2B.2,DX_WB_B25_1206,Grain yield,,,workbook has no row for this locus
+SX-F0005,QGy.cib-6D1,DX_WB_B25_1206,Grain yield,,,workbook has no row for this locus
+SX-F0006,QGy.cib-6D3,DX_WB_B25_1206,Grain yield,,,workbook has no row for this locus
+SX-F0007,QGy.cib-7D.1,DX_WB_B25_1206,Grain yield,,,workbook has no row for this locus
+SX-F0008,QGpw.cib-1A,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0009,QGpw.cib-2B.1,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0010,QGpw.cib-2B.2,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0011,QGpw.cib-3B,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0012,QGpw.cib-3D,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0013,QGpw.cib-4B.1,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0014,QGpw.cib-4D,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0015,QGpw.cib-7A,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0016,QGsw.cib-2A,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0017,QGsw.cib-2B.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0018,QGsw.cib-2B.2,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0019,QGsw.cib-4D,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0020,QGsw.cib-6D1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0021,QGsw.cib-6D3,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0022,QGsw.cib-7D,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0023,QGww.cib-1A,DX_WB_B25_1206,Spike and grain traits (trait not stated),,,workbook has no row for this locus
+SX-F0024,QGww.cib-2A,DX_WB_B25_1206,Spike and grain traits (trait not stated),,,workbook has no row for this locus
+SX-F0025,QGww.cib-2B,DX_WB_B25_1206,Spike and grain traits (trait not stated),,,workbook has no row for this locus
+SX-F0026,QGww.cib-2D,DX_WB_B25_1206,Spike and grain traits (trait not stated),,,workbook has no row for this locus
+SX-F0027,QGww.cib-4D.1,DX_WB_B25_1206,Spike and grain traits (trait not stated),,,workbook has no row for this locus
+SX-F0028,QGww.cib-5B,DX_WB_B25_1206,Spike and grain traits (trait not stated),,,workbook has no row for this locus
+SX-F0029,QGww.cib-5D.1,DX_WB_B25_1206,Spike and grain traits (trait not stated),,,workbook has no row for this locus
+SX-F0030,QGww.cib-6D1,DX_WB_B25_1206,Spike and grain traits (trait not stated),,,workbook has no row for this locus
+SX-F0031,QGww.cib-7D,DX_WB_B25_1206,Spike and grain traits (trait not stated),,,workbook has no row for this locus
+SX-F0032,QPc.cib-2D,DX_WB_B25_1206,Grain protein content,,,workbook has no row for this locus
+SX-F0033,QPc.cib-3B,DX_WB_B25_1206,Grain protein content,,,workbook has no row for this locus
+SX-F0034,QPc.cib-3D,DX_WB_B25_1206,Grain protein content,,,workbook has no row for this locus
+SX-F0035,QPc.cib-4D,DX_WB_B25_1206,Grain protein content,,,workbook has no row for this locus
+SX-F0036,QSc.cib-2D,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0037,QSc.cib-3D,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0038,QSc.cib-4D.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0039,QSc.cib-5D,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0040,QSc.cib-6A,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0041,QMc.cib-4D*,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0042,QMc.cib-5B*,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0043,QMc.cib-5D.1*,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0044,QMc.cib-5D.2,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0045,QMc.cib-6A*,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0047,QMc.cib-7B,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0048,QGh.cib-4D.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0049,QGh.cib-5A.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0050,QGh.cib-5D.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0051,QGh.cib-5D.2,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0052,QAbs.cib-2B.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0054,QAbs.cib-5D.1*,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0055,QAbs.cib-5D.2,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0056,QTw.cib-2A,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0057,QTw.cib-3A2,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0058,QTw.cib-4D,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0059,QTw.cib-5A,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0060,QTw.cib-5D.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0061,QTw.cib-6D2,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0062,QTw.cib-7D,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0063,QGy.cib-3B.1,DX_WB_B25_1206,Grain yield,,,workbook has no row for this locus
+SX-F0065,QGpw.cib-3B,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0066,QGpw.cib-4B.1,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0067,QGpw.cib-4B.2,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0068,QGpw.cib-4D,DX_WB_B25_1206,Yield components (trait not stated),,,workbook has no row for this locus
+SX-F0069,QGsw.cib-4D,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0070,QGww.cib-3B,DX_WB_B25_1206,Spike and grain traits (trait not stated),,,workbook has no row for this locus
+SX-F0071,QSc.cib-2D,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0072,QMc.cib-2A,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0073,QMc.cib-4D*,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0074,QMc.cib-5D.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0076,QGh.cib-5D.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0077,QGh.cib-5D.3,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0078,QGh.cib-7B.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0079,QAbs.cib-5D.1*,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0080,QTw.cib-6D2,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0081,QTw.cib-7D,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+SX-F0082,QGww.cib-4D.1,DX_WB_B25_1206,Grain quality,,,workbook has no row for this locus
+THV-04244,Kukri_c9507_142,DX_WB_B27_1321,Spike length,,,workbook has no row for this locus
+SX-JG0001,Tdurum_contig10608_1081,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0002,wsnp_Ku_c4389_7970859,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0003,wsnp_Ex_c2171_4072995,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0004,wsnp_Ku_c99567_87349060,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0005,BS00087190_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0006,BS00021719_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0007,Excalibur_rep_c106124_239,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0008,BS00021992_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0009,Ra_c1897_2401,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0010,BS00067328_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0011,IAAV9050,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0012,Tdurum_contig93508_295,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0013,wsnp_Ra_rep_c106727_90434958,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0014,wsnp_Ex_c25311_34578436,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0015,BS00070455_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0016,Tdurum_contig10300_400,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0017,Kukri_c29969_543,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0018,BS00074487_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0019,Tdurum_contig15235_951,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0020,IAAV8933,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0021,wsnp_Ex_c24711_33964543,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0022,D_GB5Y7FA02I44NU_340,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0023,BobWhite_c8266_227,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0024,Tdurum_contig63161_121,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0025,RAC875_c16839_188,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0026,Tdurum_contig51105_510,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0027,BobWhite_c8266_227,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0028,Ra_c27043_437,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0029,Tdurum_contig34049_172,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0030,Kukri_rep_c92967_369,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0031,RFL_Contig5709_3005,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0032,TA006348-0950,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0033,CAP11_c896_202,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0034,Ex_c5445_981,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0035,Kukri_c40388_844,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0036,wsnp_Ex_c4180_7550457,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0037,RAC875_c16839_188,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0038,BS00064032_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0039,Excalibur_c49496_705,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0040,RAC875_c4602_445,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0041,BS00022211_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0042,RAC875_c6865_349,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0043,wsnp_Ex_c14812_22928900,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0044,Kukri_c31479_147,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0045,BobWhite_c2053_182,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0046,RAC875_c7110_2706,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0047,wsnp_Ra_c12148_19539667,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0048,wsnp_Ex_c5915_10379277,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0049,IACX219,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0050,BobWhite_c2605_632,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0051,wsnp_Ex_c12117_19381492,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0052,BS00094553_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0053,RAC875_c826_839,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0054,wsnp_Ex_rep_c70117_69067356,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0055,BobWhite_c8266_227,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0056,RAC875_c9528_2045,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0057,Excalibur_rep_c98042_438,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0058,CAP8_c818_370,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0059,BobWhite_c4303_524,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0060,Excalibur_c94962_57,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0061,BS00086717_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0062,BS00022652_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0063,wsnp_Ra_c20970_30293078,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0064,BS00048316_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0065,BS00009782_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0066,RAC875_c36670_72,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0067,BS00064761_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0068,Excalibur_c14806_1091,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0069,Tdurum_contig46389_2038,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0070,CAP11_c3226_221,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0071,TA006348-0950,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0072,wsnp_BQ169669B_Ta_2_2,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0073,BS00075532_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0074,BS00082565_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0075,RAC875_c32077_284,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0076,BobWhite_c4303_524,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0077,BS00104279_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0078,TA001188-1298,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0079,RAC875_c36670_72,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0080,IAAV5588,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0081,BS00010392_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0082,RAC875_c60758_585,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0083,RAC875_c63209_154,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0084,Ku_c12886_1250,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0085,RAC875_rep_c117259_207,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0086,BS00022504_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0087,BS00064349_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0088,Excalibur_c49496_705,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0089,CAP7_c1527_136,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0090,TA001322-1176,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0091,RAC875_rep_c77148_311,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0092,Ra_c58335_189,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0093,BS00068257_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0094,IAAV8967,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0095,wsnp_Ra_c8297_14095831,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0096,wsnp_Ku_c38543_47157828,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0097,wsnp_be500615A_Ta_1_1,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0098,BS00022504_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0099,TA006348-0950,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0100,Excalibur_c7044_243,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0101,IAAV5782,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0102,Ku_c20478_390,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0103,BS00009594_51,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0104,Excalibur_c50559_622,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+SX-JG0105,Excalibur_c17447_635,DX_WB_B28_1365,Grain quality,,,workbook has no row for this locus
+DX-07769,Excalibur_c4709_576,DX_WB_B28_1368,Grain quality,Flour whiteness / Flour lightness (L*) / Flour redness (a*) / Flour yellowness (b*),Study scope only,Study scope only (several traits)
+DX-07770,BS00000020_51,DX_WB_B28_1368,Grain quality,Flour whiteness / Flour lightness (L*) / Flour redness (a*) / Flour yellowness (b*),Study scope only,Study scope only (several traits)
+DX-07771,BS00000020_51,DX_WB_B28_1368,Grain quality,Flour whiteness / Flour lightness (L*) / Flour redness (a*) / Flour yellowness (b*),Study scope only,Study scope only (several traits)
+DX-07772,TraesCS5D01G004300,DX_WB_B28_1368,Grain quality,Flour whiteness / Flour lightness (L*) / Flour redness (a*) / Flour yellowness (b*),Study scope only,Study scope only (several traits)
+DX-07773,Excalibur_c4709_576,DX_WB_B28_1368,Grain quality,Flour whiteness / Flour lightness (L*) / Flour redness (a*) / Flour yellowness (b*),Study scope only,Study scope only (several traits)
+DX-07774,BS00027770_51,DX_WB_B28_1368,Grain quality,Flour whiteness / Flour lightness (L*) / Flour redness (a*) / Flour yellowness (b*),Study scope only,Study scope only (several traits)
+DX-07775,TraesCS5A01G003800,DX_WB_B28_1368,Grain quality,Flour whiteness / Flour lightness (L*) / Flour redness (a*) / Flour yellowness (b*),Study scope only,Study scope only (several traits)
+DX-07776,TraesCS6A01G241200,DX_WB_B28_1368,Grain quality,Flour whiteness / Flour lightness (L*) / Flour redness (a*) / Flour yellowness (b*),Study scope only,Study scope only (several traits)
+DX-12668,QTn.mst-5B,DX_WB_B29_1400,Tiller number,Productive tiller number,QTL name and study terminology,"atlas already has a specific, different trait; workbook trait inferred from the locus name"
+DX-12675,QTn.mst-5B,DX_WB_B29_1400,Tiller number,Productive tiller number,QTL name and study terminology,"atlas already has a specific, different trait; workbook trait inferred from the locus name"
+DX-12762,QGI.sau-1A,DX_WB_B31_1480,Pre-harvest sprouting,Gluten index,QTL name and study terminology,"atlas already has a specific, different trait; workbook trait inferred from the locus name"
+DX-08158,AX-109,DX_WB_B31_1483,Grain quality,Unresolved,Unresolved,Unresolved
+DX-08162,AX-111,DX_WB_B31_1483,Grain quality,Unresolved,Unresolved,Unresolved
+DX-08164,AX-109,DX_WB_B31_1483,Grain quality,Unresolved,Unresolved,Unresolved
+DX-08167,AX-109,DX_WB_B31_1483,Grain quality,Unresolved,Unresolved,Unresolved
+DX-08169,AX-110,DX_WB_B31_1483,Grain quality,Unresolved,Unresolved,Unresolved
+DX-08181,AX-111,DX_WB_B31_1483,Grain quality,Unresolved,Unresolved,Unresolved
+DX-08195,AX-111,DX_WB_B31_1483,Grain quality,Unresolved,Unresolved,Unresolved
+DX-08201,AX-110,DX_WB_B31_1483,Grain quality,Unresolved,Unresolved,Unresolved
+DX-08202,AX-109,DX_WB_B31_1483,Grain quality,Unresolved,Unresolved,Unresolved
+SX-L0001,RAC875_c16352_326,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0002,Kukri_c2464_592,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0003,wsnp_JD_c4904_6034093,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0004,RAC875_c2654_1817,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0005,Excalibur_c55959_651,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0006,BS00010039_51,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0010,Excalibur_c3108_5476,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0011,Kukri_rep_c83485_398,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0012,IACX1098,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0013,BS00083998_51,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0014,RAC875_c7699_292,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0015,Kukri_c7914_99,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0016,BS00090178_51,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0017,RAC875_c4828_268,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0018,wsnp_BE443291A_Ta_2_1,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0019,RAC875_rep_c69612_1061,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0020,BS00010234_51,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0021,RAC875_c48885_142,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0022,BS00011722_51,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0023,TA005992-0641,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0024,Excalibur_c38601_335,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0025,IACX5640,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0026,BS00110673_51,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0027,Kukri_c1214_474,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0028,IAAV8607,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0029,BobWhite_c14092_485,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0030,wsnp_Ex_c2571_4784380,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0031,tplb0057b23_1134,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0032,Excalibur_c13901_98,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0033,Excalibur_rep_c104791_231,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0034,RAC875_rep_c115433_378,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0035,BS00022554_51,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0036,Excalibur_c28854_1580,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0046,RAC875_c48570_361,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0047,RAC875_c64099_90,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0048,GENE-0334_11,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0049,IAAV2601,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0050,Jagger_c3773_108,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0051,BS00060187_51,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0052,Ex_c6861_649,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0053,Excalibur_c29124_598,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0054,RAC875_c21537_368,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0055,Kukri_c22652_165,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0056,BS00029789_51,DX_WB_B31_1496,Plant height,,,workbook has no row for this locus
+SX-L0057,Tdurum_contig51833_439,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0058,Excalibur_c23515_1177,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0059,Tdurum_contig15967_90,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0060,wsnp_Ex_c15611_23929128,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0061,wsnp_Ex_c5101_9052671,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0062,Tdurum_contig31008_367,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0063,Tdurum_contig12952_114,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0064,RAC875_rep_c88665_52,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0065,CAP7_c4827_53,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0066,CAP7_c4827_78,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0067,wsnp_RFL_Contig4402_5154408,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0068,RAC875_rep_c118791_119,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0069,Kukri_c2289_635,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0070,Tdurum_contig45142_240,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0071,Tdurum_contig75183_685,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0072,TA005643-0627,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0073,RAC875_c81616_116,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0074,GENE-4933_1085,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0075,Tdurum_contig12043_341,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0076,BobWhite_c6685_1922,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0077,wsnp_JD_c8978_9893945,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0078,wsnp_Ex_c5245_9283053,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0079,BS00003730_51,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0080,GENE-1245_664,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0081,Tdurum_contig74815_1592,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0082,RAC875_c8890_244,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0083,tplb0040b02_1458,DX_WB_B31_1496,Grain protein content,,,workbook has no row for this locus
+SX-L0084,Tdurum_contig56538_337,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0085,Kukri_rep_c68139_172,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0086,Excalibur_c9525_105,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0087,IAAV3757,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0088,GENE-0872_343,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0089,BobWhite_c1275_359,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0090,Kukri_c18754_67,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0091,TA002948-0488,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0092,Kukri_c13329_800,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0093,BS00062122_51,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0094,wsnp_Ku_rep_c76865_75281903,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0095,BS00022090_51,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0096,BS00058659_51,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0097,Ex_c57212_719,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0098,wsnp_Ex_c42895_49355806,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0099,BS00023064_51,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0100,Tdurum_contig10412_650,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0101,TA004831-0260,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0102,GENE-4598_467,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0103,wsnp_Ex_c2268_4251636,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0104,Tdurum_contig37154_190,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0105,GENE-4862_1104,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0106,BS00009043_51,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0107,Kukri_c48418_149,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0108,Kukri_rep_c79716_287,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0109,Kukri_rep_c79716_389,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0110,BS00022810_51,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0111,GENE-4862_674,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0112,BS00075615_51,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0113,RAC875_c10672_440,DX_WB_B31_1496,Thousand grain weight,,,workbook has no row for this locus
+SX-L0114,RFL_Contig5706_1294,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0115,BS00065844_51,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0116,wsnp_JD_c940_1381248,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0117,Excalibur_c65341_321,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0118,Kukri_s112614_205,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0119,RAC875_rep_c77173_208,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0120,Excalibur_rep_c108858_479,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0121,GENE-1840_122,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0122,BS00033733_51,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0123,RAC875_c32057_138,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0124,BS00062708_51,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0125,Excalibur_c10470_887,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0126,Excalibur_c7742_2189,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0127,RFL_Contig3841_1696,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0128,Excalibur_c24593_1217,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0129,Kukri_c8200_2456,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0130,Ex_c56313_332,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0131,RAC875_c19999_341,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0132,RFL_Contig2911_406,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0133,Tdurum_contig29319_256,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0134,BS00096755_51,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0135,Excalibur_rep_c115852_82,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0136,wsnp_Ex_rep_c70120_69069789,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0137,Excalibur_rep_c67323_1056,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0138,Excalibur_c80150_221,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0139,wsnp_Ku_c46363_53116979,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0140,Excalibur_rep_c69170_602,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0141,Tdurum_contig4946_1564,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0142,Tdurum_contig43954_2291,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0143,Ra_c26852_560,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0144,Ra_c26852_957,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0145,BobWhite_c14812_828,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0146,Kukri_c74599_455,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+SX-L0147,Tdurum_contig604_71,DX_WB_B31_1496,Grain quality,,,workbook has no row for this locus
+THV-05830,QTil.dms-1A,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05831,QTil.dms-1B.1,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05832,QTil.dms-1B.2,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05833,QTil.dms-3A,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05834,QTil.dms-4A,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05835,QTil.dms-4B,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05836,QTil.dms-5B,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05837,QTil.dms-6A,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05838,QTil.dms-7D,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05839,QTil.dms-1A,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05840,QTil.dms-1A,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05841,QTil.dms-1B.1,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05842,QTil.dms-1B.2,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05843,QTil.dms-3A,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05844,QTil.dms-4A,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05845,QTil.dms-4B,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05846,QTil.dms-4B,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05847,QTil.dms-5B,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05848,QTil.dms-6A,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05849,QTil.dms-7D,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05850,Tiller number,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+THV-05851,Tiller number,DX_WB_B35_1705,Tiller number,,,workbook has no row for this locus
+DX-10951,QFlt.dms-5A,DX_WB_B3_0105,Leaf morphology,Flowering time,QTL name and study terminology,"atlas already has a specific, different trait; workbook trait inferred from the locus name"
+DX-11017,wsnp_Ex_c31799_405454782022,DX_WB_B3_0142,Other agronomic traits,Unresolved,Unresolved,Unresolved
+DX-11020,tplb0038h19_13942022,DX_WB_B3_0142,Other agronomic traits,Unresolved,Unresolved,Unresolved
+DX-11022,wsnp_Ex_rep_c66689_650109882022,DX_WB_B3_0142,Other agronomic traits,Unresolved,Unresolved,Unresolved
+DX-11023,BS00022071_512022,DX_WB_B3_0142,Other agronomic traits,Unresolved,Unresolved,Unresolved
+DX-11024,wsnp_BF293620A_Ta_2_12022,DX_WB_B3_0142,Other agronomic traits,Unresolved,Unresolved,Unresolved
+DX-11060,RAC875_c48456_444,DX_WB_B3_0142,Other agronomic traits,Unresolved,Unresolved,Unresolved
+DX-11061,Excalibur_rep_c92855_977,DX_WB_B3_0142,Other agronomic traits,Unresolved,Unresolved,Unresolved
+DX-11062,AX-94505099,DX_WB_B3_0142,Other agronomic traits,Unresolved,Unresolved,Unresolved
+DX-11063,Excalibur_c4325_1150,DX_WB_B3_0142,Other agronomic traits,Unresolved,Unresolved,Unresolved
+DX-07098,AX-109,DX_WB_B5_0222,Grain quality,Unresolved,Unresolved,Unresolved
+DX-07099,AX-109,DX_WB_B5_0222,Grain quality,Unresolved,Unresolved,Unresolved
+DX-07100,AX-108,DX_WB_B5_0222,Grain quality,Unresolved,Unresolved,Unresolved
+DX-09186,TraesCS4A02G341600,DX_WB_B6_0259,Grain quality,Unresolved,Unresolved,Unresolved
+DX-09187,TraesCS4A02G341600,DX_WB_B6_0259,Grain quality,Unresolved,Unresolved,Unresolved
+DX-11190,QFv-1A,DX_WB_B7_0308,Vegetation indices,Final paste viscosity,QTL name and study terminology,"atlas already has a specific, different trait; workbook trait inferred from the locus name"
+DX-11210,QFv-4B,DX_WB_B7_0308,Vegetation indices,Final paste viscosity,QTL name and study terminology,"atlas already has a specific, different trait; workbook trait inferred from the locus name"
+DX-11214,QFv-6D,DX_WB_B7_0308,Vegetation indices,Final paste viscosity,QTL name and study terminology,"atlas already has a specific, different trait; workbook trait inferred from the locus name"
+DX-08637,TraesCS2A02G409400,DX_WB_B8_0351,Grain quality,Total anthocyanin content / Grain colour,Candidate region only,Candidate region only (several traits)
+DX-08638,TraesCS2A02G409600,DX_WB_B8_0351,Grain quality,Total anthocyanin content / Grain colour,Candidate region only,Candidate region only (several traits)
+DX-08639,TraesCS7A02G165700,DX_WB_B8_0351,Grain quality,Total anthocyanin content / Grain colour,Candidate region only,Candidate region only (several traits)
+DX-08640,TraesCS7B02G070400,DX_WB_B8_0351,Grain quality,Total anthocyanin content / Grain colour,Candidate region only,Candidate region only (several traits)
+DX-08641,TraesCS7D02G166500,DX_WB_B8_0351,Grain quality,Total anthocyanin content / Grain colour,Candidate region only,Candidate region only (several traits)
+DX-08642,QGc.mgb-3A,DX_WB_B8_0351,Grain quality,Total anthocyanin content / Grain colour,Candidate region only,Candidate region only (several traits)
+DX-08643,QGc.mgb-3B,DX_WB_B8_0351,Grain quality,Total anthocyanin content / Grain colour,Candidate region only,Candidate region only (several traits)
+DX-08646,QTAC.mgb-2A,DX_WB_B8_0351,Grain quality,Total anthocyanin content / Grain colour,Candidate region only,Candidate region only (several traits)
