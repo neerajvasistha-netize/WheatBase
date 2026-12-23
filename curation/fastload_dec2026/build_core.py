@@ -24,7 +24,7 @@ def table(key):
     c=collections.Counter(r.get(key) for r in rows)
     vals=[v for v,_ in c.most_common() if v not in (None,'')]
     return vals,{v:i for i,v in enumerate(vals)}
-TKEYS=('cls','disease','chr','ref','grade','source','curation','donor','country','trait')
+TKEYS=('cls','disease','chr','ref','grade','source','curation','donor','country','trait','species')
 cols={k:table(k) for k in TKEYS}
 CH=list(cols['chr'][0]);CHI=dict(cols['chr'][1])
 def chi(v):
@@ -62,7 +62,7 @@ def lxi(v):
 for r in rows:
     C['id'].append(r['id']); C['name'].append(r.get('name') or '')
     for col,key in (('cls','cls'),('dis','disease'),('chr','chr'),('ref','ref'),('grade','grade'),
-                    ('src','source'),('cur','curation'),('don','donor'),('cty','country'),('rt','trait')):
+                    ('src','source'),('cur','curation'),('don','donor'),('cty','country'),('rt','trait'),('sp','species')):
         C[col].append(chi(r.get(key)) if key=='chr' else cols[key][1].get(r.get(key),-1))
     C['start'].append(num(r.get('start'))); C['end'].append(num(r.get('end'))); C['peak'].append(num(r.get('peak')))
     C['lx'].append(lxi(r.get('locx')))

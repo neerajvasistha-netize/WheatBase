@@ -14,3 +14,6 @@ Each changed record keeps its old class in `_disease_was` and a note in `curatio
 
 ## Book21 (22 Dec 2026): phenology and nutrient studies
 `trait_fix_dec2026_book21.py` set trait names from the source tables: Kiseleva 2023 (16 records, Days to maturity), Sukumaran 2016 (21 records: heading/anthesis/maturity, plant height, Eps locus), Han 2023 (78 records: N/P/K concentration, accumulation and use efficiency in grain and straw; GPC there is grain P concentration, not protein, so six records moved from Grain protein content to Grain phosphorus (P)). Five DIS classes added (Straw phosphorus (P), Straw potassium (K), Nitrogen/Phosphorus/Potassium accumulation).
+
+## Species field (23 Dec 2026)
+Every record now carries `species`, the species of the mapped germplasm, set by `curation/species_dec2026.py` from the paper's citation (and the record's resistance-source text for tetraploid wheat). Bread wheat is the default where the paper names no other species. Counts: bread wheat 146,516; durum 11,229; emmer 395; Aegilops tauschii 146; einkorn 77; triticale 70; bread wheat + durum 56; spelt 29; T. urartu 37; wild emmer 23. Shown in the records table, record drawer and CSV downloads.
