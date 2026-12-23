@@ -25,7 +25,7 @@ for ch in sys.argv[1:]:
     if buf: flush(buf,base)
     del buf;os.remove(fn);gc.collect();H={}
     for cf,b in chunks:
-        A=mappy.Aligner(cf,preset='sr',best_n=5,k=11,w=4)
+        A=mappy.Aligner(cf,preset='sr',best_n=5,**({'k':11,'w':4} if os.environ.get('RELAX') else {}))
         for h,s in qs:
             for x in A.map(s): H.setdefault(h,[]).append((x.r_st+b,x.r_en+b,x.strand,x.mlen,x.blen,x.NM,x.q_st,x.q_en,len(s)))
         del A;gc.collect();os.remove(cf)
