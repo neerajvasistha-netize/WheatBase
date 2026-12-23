@@ -1038,10 +1038,9 @@ html body header.top.hero .inst .inst-txt span{color:color-mix(in srgb,var(--ac3
 html body header.top.hero .navbar{position:sticky!important}
 html body header.top.hero .navbar::after{
   content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none;
-  background:linear-gradient(90deg,var(--ac3),var(--ac1),var(--ac2),var(--ac3),var(--ac1));
-  background-size:200% 100%;animation:wbFlow 9s linear infinite;opacity:.9;
+  background:linear-gradient(90deg,var(--ac3),var(--ac1) 33%,var(--ac2) 66%,var(--ac3));
+  animation:none;opacity:.9;
 }
-@keyframes wbFlow{to{background-position:-200% 0}}
 html body nav.tabs a[data-view="browse"]{--tc:#10b981}
 html body nav.tabs a[data-view="genetic"]{--tc:#3b82f6}
 html body nav.tabs a[data-view="genomic"]{--tc:#8b5cf6}
