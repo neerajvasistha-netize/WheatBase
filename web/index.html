@@ -663,31 +663,31 @@ body{padding-bottom:72px}
       <label class="small">Genes in network <select id="nmMax"><option>100</option><option selected>150</option><option>250</option><option>400</option></select></label><label class="small"><input type="checkbox" id="nmIso"> show genes with no link</label>
       <button class="btn primary" id="nmGo" type="button">Build map and network</button></div><div id="nmOut"></div></div>
     <div class="tpane" id="tp-expr" style="display:none"><h3 style="font-size:15px;margin:14px 0 4px">In-silico expression of DEGs</h3>
-      <p class="small muted">Differentially expressed wheat genes (DEGs) after infection, compiled from published RNA-seq studies of biotic stress. Each value is the log2 fold change reported by the study for a contrast (usually infected vs mock, or resistant vs susceptible), with the study's own significance cut-off. Gene IDs are shown as IWGSC RefSeq v2.1 (TraesCS…03G…) with the v1.1 ID used by the studies below it; positions are on RefSeq v2.1.</p>
+      <p class="small muted">Differentially expressed wheat genes (DEGs) compiled from published RNA-seq studies of the atlas traits: biotic stress (diseases, with infected vs mock or resistant vs susceptible contrasts), abiotic stress, nutrients, phenology, grain and quality, spike, root and other traits. Each value is the log2 fold change reported by the study for a contrast (treated vs control, mutant vs wild type, tissue or stage comparisons), with the study's own significance cut-off. Gene IDs are shown as IWGSC RefSeq v2.1 (TraesCS…03G…) with the v1.1 ID used by the studies below it; positions are on RefSeq v2.1.</p>
       <p class="small" id="exSum">Loading the expression data…</p>
       <div class="extabs" role="tablist" aria-label="Expression analyses" id="exModes">
         <button class="extab on" type="button" data-ex="look">Gene lookup</button>
         <button class="extab" type="button" data-ex="reg">Region scan</button>
         <button class="extab" type="button" data-ex="cand">Candidate ranking</button>
-        <button class="extab" type="button" data-ex="multi">Multi-disease responders</button>
+        <button class="extab" type="button" data-ex="multi">Multi-trait responders</button>
         <button class="extab" type="button" data-ex="stud">Studies</button>
       </div>
       <div class="expane" data-exp="look">
         <div class="row tform"><label style="flex:1;min-width:260px">Gene IDs (v1.1 or v2.1; one per line, or separated by spaces or commas)<br><textarea id="exGenes" rows="3" style="width:100%" placeholder="TraesCS5B02G059000&#10;TraesCS3B02G086000"></textarea></label>
-        <label>Disease<br><select id="exLookDis"><option value="">All diseases</option></select></label>
+        <label>Trait<br><select id="exLookDis"><option value="">All traits</option></select></label>
         <button class="btn primary" id="exLookGo" type="button">Show expression</button><button class="btn" id="exLookEx" type="button">Load an example</button></div>
         <div id="exLookOut"></div></div>
       <div class="expane" data-exp="reg" hidden>
         <div class="row tform"><label>Chromosome<br><select id="exChr"></select></label><label>From (Mb, v2.1)<br><input id="exFrom" type="number" step="0.001" value="20"></label><label>To (Mb, v2.1)<br><input id="exTo" type="number" step="0.001" value="30"></label>
-        <label>Disease<br><select id="exRegDis"><option value="">All diseases</option></select></label><label class="small"><input type="checkbox" id="exDef"> defence-related genes only</label><button class="btn primary" id="exRegGo" type="button">Scan region</button><button class="btn" id="exRegEx" type="button">Load an example</button></div>
+        <label>Trait<br><select id="exRegDis"><option value="">All traits</option></select></label><label class="small"><input type="checkbox" id="exDef"> defence-related genes only</label><button class="btn primary" id="exRegGo" type="button">Scan region</button><button class="btn" id="exRegEx" type="button">Load an example</button></div>
         <div id="exRegOut"></div></div>
       <div class="expane" data-exp="cand" hidden>
-        <p class="small muted">Ranks genes that carry three kinds of evidence: (1) differentially expressed after infection, (2) inside or within the window of an atlas resistance locus, best of all a locus for the same disease, and (3) a defence-related gene family (NLR, WAK, receptor kinases, PR proteins, ABC transporters).</p>
-        <div class="row tform"><label>Disease<br><select id="exCandDis"></select></label><label>Chromosome<br><select id="exCandChr"><option value="">All 21</option></select></label><label>Locus window ± (Mb)<br><input id="exWin" type="number" step="0.5" value="1" style="width:80px"></label><label>Show top<br><input id="exTop" type="number" value="100" style="width:80px"></label><button class="btn primary" id="exCandGo" type="button">Rank candidates</button></div>
+        <p class="small muted">Ranks genes that carry up to three kinds of evidence: (1) differentially expressed in studies of the chosen trait, (2) inside or within the window of an atlas locus, best of all a locus for the same trait, and (3) for biotic stress traits, a defence-related gene family (NLR, WAK, receptor kinases, PR proteins, ABC transporters).</p>
+        <div class="row tform"><label>Trait<br><select id="exCandDis"></select></label><label>Chromosome<br><select id="exCandChr"><option value="">All 21</option></select></label><label>Locus window ± (Mb)<br><input id="exWin" type="number" step="0.5" value="1" style="width:80px"></label><label>Show top<br><input id="exTop" type="number" value="100" style="width:80px"></label><button class="btn primary" id="exCandGo" type="button">Rank candidates</button></div>
         <div id="exCandOut"></div></div>
       <div class="expane" data-exp="multi" hidden>
-        <div class="row tform"><label>Differentially expressed in at least<br><select id="exMinD"><option>2</option><option selected>3</option><option>4</option><option>5</option></select> diseases</label>
-        <label>Direction<br><select id="exDir"><option value="any">Any</option><option value="up">Up-regulated in every disease</option><option value="down">Down-regulated in every disease</option></select></label><label class="small"><input type="checkbox" id="exMultiDef"> defence-related genes only</label><button class="btn primary" id="exMultiGo" type="button">Find genes</button></div>
+        <div class="row tform"><label>Differentially expressed in at least<br><select id="exMinD"><option>3</option><option>5</option><option>8</option><option selected>10</option><option>15</option><option>20</option></select> traits</label>
+        <label>Direction<br><select id="exDir"><option value="any">Any</option><option value="up">Up-regulated in every trait</option><option value="down">Down-regulated in every trait</option></select></label><label class="small"><input type="checkbox" id="exMultiDef"> defence-related genes only</label><button class="btn primary" id="exMultiGo" type="button">Find genes</button></div>
         <div id="exMultiOut"></div></div>
       <div class="expane" data-exp="stud" hidden><div id="exStudOut"></div></div>
     </div>
@@ -3565,8 +3565,12 @@ function exRows(){if(EX.rows)return EX.rows;const G=genesAll(),M=new Map();for(c
 function exGene(k){const x=exRows().get(k);if(!x){const [c,n]=k.split(":");return {k,c,id:gidOf(c,n),pos:null,cls:"",desc:"",def:false};}
   const [c,r]=x,G=genesAll(),cl=G.cl[r[2]]||"";return {k,c,id:gidOf(c,r[1]),v21:gid21(c,r),pos:r[0],cls:cl,desc:G.d[r[3]]||"",def:!!cl&&cl!=="other"&&cl!=="other kinase"};}
 async function exLoad(){if(EX.data)return EX.data;if(!EX.loading)EX.loading=(async()=>{const r=await fetch("expr_degs.json");if(!r.ok)throw new Error("expression data HTTP "+r.status);
-    const d=await r.json();d.cDis=d.C.map(c=>d.S[c[0]].disease);EX.data=d;return d;})().catch(e=>{EX.loading=null;throw e;});return EX.loading;}
-const exDisList=d=>[...new Set(d.S.map(s=>s.disease))].sort();
+    const d=await r.json();d.cDis=d.C.map(c=>c[5]||d.S[c[0]].disease);EX.data=d;return d;})().catch(e=>{EX.loading=null;throw e;});return EX.loading;}
+const exDisList=d=>[...new Set(d.C.map((c,i)=>d.cDis[i]))].sort();
+const EX_SEC={Necrotroph:"Diseases: necrotrophic fungi",Hemibiotroph:"Diseases: hemibiotrophic fungi",Biotroph:"Diseases: biotrophic fungi",Virus:"Diseases: viruses",Bacterium:"Diseases: bacteria",Nematode:"Nematodes",Insect:"Insect pests"};
+function exGroups(dl){const sec=new Map(DIS.map(x=>[x[0],x[2]])),g=new Map();dl.forEach(x=>{const k=sec.get(x)||"Other";(g.get(k)||g.set(k,[]).get(k)).push(x);});
+  const bio=["Necrotroph","Hemibiotroph","Biotroph","Virus","Bacterium","Nematode","Insect"];return [...g.entries()].sort((a,b)=>{const ia=bio.indexOf(a[0]),ib=bio.indexOf(b[0]);return (ia<0?99:ia)-(ib<0?99:ib)||a[0].localeCompare(b[0]);}).map(([k,v])=>[EX_SEC[k]||k,v]);}
+function exFillSel(sel,dl){exGroups(dl).forEach(([k,v])=>{const og=document.createElement("optgroup");og.label=k;v.forEach(x=>og.appendChild(new Option(x,x)));sel.appendChild(og);});}
 function exHits(d,k,dis){const a=d.G[k];if(!a)return [];const out=[];for(let i=0;i<a.length;i+=2){const ci=a[i];if(dis&&d.cDis[ci]!==dis)continue;out.push({ci,fc:a[i+1]/10,dir:d.C[ci][3]===1});}return out;}
 function exSummary(h,d){const st=new Set(h.map(x=>d.C[x.ci][0])),dis=new Set(h.map(x=>d.cDis[x.ci]));const up=h.filter(x=>x.fc>0).length,dn=h.filter(x=>x.fc<0).length;
   const q=h.filter(x=>!x.dir);const mx=q.length?q.reduce((a,x)=>Math.abs(x.fc)>Math.abs(a)?x.fc:a,0):null;return {nS:st.size,nD:dis.size,dis:[...dis].sort(),up,dn,mx};}
@@ -3591,18 +3595,18 @@ function exHeat(d,genes,dis){const cols=new Map();genes.forEach(g=>exHits(d,g.k,
   for(let k=0;k<=20;k++){const v=-5+k*.5;s+=`<rect x="${LW+90+k*9}" y="${ly}" width="9" height="10" fill="${exFcCol(v)}"/>`;}
   s+=`<text x="${LW+90}" y="${ly+21}" font-size="8" fill="#374151">≤ −5</text><text x="${LW+90+94}" y="${ly+21}" font-size="8" text-anchor="middle" fill="#374151">0</text><text x="${LW+90+189}" y="${ly+21}" font-size="8" text-anchor="end" fill="#374151">≥ +5</text>`;
   s+=`<rect x="${LW+300}" y="${ly}" width="10" height="10" fill="#f3f4f6"/><text x="${LW+314}" y="${ly+9}" font-size="9" fill="#374151">not a DEG in that study</text><circle cx="${LW+440}" cy="${ly+5}" r="2" fill="#111827"/><text x="${LW+446}" y="${ly+9}" font-size="9" fill="#374151">direction only</text>`;
-  {const ds=[...new Set(C.map(ci=>d.cDis[ci]))];let x=LW,y=ly+40;s+=`<text x="${LW-6}" y="${y}" font-size="9" text-anchor="end" fill="#374151">Disease</text>`;ds.forEach(di=>{const w=di.length*5.3+22;if(x+w>W-6){x=LW;y+=14;}s+=`<rect x="${x}" y="${y-8}" width="10" height="9" fill="${DCOL[di]||"#888"}"/><text x="${x+14}" y="${y}" font-size="9" fill="#374151">${esc(di)}</text>`;x+=w;});
+  {const ds=[...new Set(C.map(ci=>d.cDis[ci]))];let x=LW,y=ly+40;s+=`<text x="${LW-6}" y="${y}" font-size="9" text-anchor="end" fill="#374151">Trait</text>`;ds.forEach(di=>{const w=di.length*5.3+22;if(x+w>W-6){x=LW;y+=14;}s+=`<rect x="${x}" y="${y-8}" width="10" height="9" fill="${DCOL[di]||"#888"}"/><text x="${x+14}" y="${y}" font-size="9" fill="#374151">${esc(di)}</text>`;x+=w;});
    s=s.replace(/viewBox="0 0 (\d+) (\d+)"/,(m,a)=>`viewBox="0 0 ${a} ${y+12}"`);}
   s+=`</svg>`;
-  return s+(more?`<p class="small muted">${more} further contrasts are not drawn; narrow by disease to see them all.</p>`:"");}
+  return s+(more?`<p class="small muted">${more} further contrasts are not drawn; narrow by trait to see them all.</p>`:"");}
 function exTable(rows,head,cols,csvName){const id="ex"+Math.random().toString(36).slice(2,8);
   return {html:`<div class="row" style="justify-content:space-between;align-items:center;margin:8px 0"><span class="small muted">${rows.length.toLocaleString()} gene${rows.length===1?"":"s"}</span><button class="btn" type="button" id="${id}">Save table (CSV)</button></div><div class="tscroll"><table class="tbl"><thead><tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.slice(0,1000).map(cols).join("")}</tbody></table></div>${rows.length>1000?`<p class="small muted">First 1,000 shown; the CSV has all ${rows.length.toLocaleString()}.</p>`:""}`,
     bind:csvRows=>{const b=document.getElementById(id);if(b)b.onclick=()=>saveText(csvName,toCSV(csvRows));}};}
 const exDisChips=ds=>ds.map(x=>`<span class="dchip small" title="${esc(x)}"><span class="sw" style="background:${DCOL[x]||"#888"}"></span>${esc(x)}</span>`).join(" ");
 function exGeneRow(d,g,sm){return `<tr><td>${exGeneCell(g)}</td><td class="num">${g.pos!=null?g.pos.toFixed(3):""}</td><td>${esc(g.cls&&g.cls!=="other"?g.cls:"")}</td><td class="small">${esc(g.desc)}</td><td class="num">${sm.nS}</td><td class="num">${sm.up}</td><td class="num">${sm.dn}</td><td class="num">${sm.mx!=null?sm.mx.toFixed(2):""}</td><td>${exDisChips(sm.dis)}</td></tr>`;}
-const EX_HEAD=["Gene (v2.1; v1.1 below)","v2.1 Mb","Family","Description","Studies","Up","Down","Max log2FC","Diseases"];
+const EX_HEAD=["Gene (v2.1; v1.1 below)","v2.1 Mb","Family","Description","Studies","Up","Down","Max log2FC","Traits"];
 const exCsvRow=(g,sm,extra=[])=>[exV21(g),g.id,g.c,g.pos!=null?g.pos.toFixed(4):"",g.cls,g.desc,sm.nS,sm.up,sm.dn,sm.mx!=null?sm.mx.toFixed(3):"",sm.dis.join("; ")].concat(extra);
-const EX_CSVH=["gene_v2.1","gene_v1.1","chr","pos_v2.1_Mb","family","description","n_studies","n_up","n_down","max_log2FC","diseases"];
+const EX_CSVH=["gene_v2.1","gene_v1.1","chr","pos_v2.1_Mb","family","description","n_studies","n_up","n_down","max_log2FC","traits"];
 function exBindGenes(el){el.querySelectorAll("a[data-gv]").forEach(a=>a.onclick=e=>{e.preventDefault();if(typeof gvOpen==="function")gvOpen(a.dataset.gv);});}
 /* ---- analyses ---- */
 async function exLook(){const o=$("#exLookOut"),d=await exLoad();const ids=($("#exGenes").value||"").split(/[\s,;]+/).filter(Boolean),dis=$("#exLookDis").value;
@@ -3612,7 +3616,7 @@ async function exLook(){const o=$("#exLookOut"),d=await exLoad();const ids=($("#
   o.innerHTML=`${bad.length?`<p class="msg err small">Not recognised: ${esc(bad.join(", "))}</p>`:""}${ids.length>60?`<p class="small muted">The first 60 genes are shown.</p>`:""}<div class="panel" style="margin-top:8px"><h3 style="margin:0 0 6px;font-size:15px">Expression heatmap${dis?" · "+esc(dis):""}</h3>${exHeat(d,genes,dis)}</div>${t.html}`;
   t.bind([EX_CSVH].concat(rows.map(([g,sm])=>exCsvRow(g,sm))));exBindGenes(o);exTis(o,genes.map(g=>g.k),"the genes looked up");}
 function exTis(o,keys,what){if(!keys.length)return;o.insertAdjacentHTML("beforeend",TB);const R=keys.length>1?[{id:"all",nm:"All "+what,opt:`All ${keys.length} ${what}`,g:keys}]:[];R.push(...tisGeneRows(keys,16));
-  tisWidget(o.querySelector(".tisBox"),R,{fig:"Organ expression",heading:"Genes by organ (healthy plant)",rowWord:"gene (first 16) or all of them together",lead:`Where ${what} are expressed in a healthy plant, beside their response to infection above.`,title:"Organ expression of "+what});}
+  tisWidget(o.querySelector(".tisBox"),R,{fig:"Organ expression",heading:"Genes by organ (healthy plant)",rowWord:"gene (first 16) or all of them together",lead:`Where ${what} are expressed in a healthy plant, beside their response to the studies above.`,title:"Organ expression of "+what});}
 async function exReg(){const o=$("#exRegOut"),d=await exLoad();const c=$("#exChr").value,f=num($("#exFrom").value),t=num($("#exTo").value),dis=$("#exRegDis").value,def=$("#exDef").checked;
   if(f==null||t==null||t<=f){o.innerHTML=`<p class="msg err">Enter a start and end in Mb (RefSeq v2.1).</p>`;return;}
   const G=genesAll(),rows=[];for(const r of (G.g[c]||[])){if(r[0]<f||r[0]>t)continue;const k=c+":"+r[1];const h=exHits(d,k,dis);if(!h.length)continue;const g=exGene(k);if(def&&!g.def)continue;rows.push([g,exSummary(h,d)]);}
@@ -3622,40 +3626,40 @@ async function exReg(){const o=$("#exRegOut"),d=await exLoad();const c=$("#exChr
   setTimeout(()=>exTis(o,rows.map(x=>x[0].k),`DEGs of ${c} ${f}–${t} Mb`),0);
   o.innerHTML=`<p class="small">${rows.length.toLocaleString()} DEG${rows.length===1?"":"s"} on ${esc(c)} ${f}–${t} Mb${dis?" for "+esc(dis):""}${def?" (defence-related only)":""}; ${nLoci} atlas locus report${nLoci===1?"":"s"} overlap this interval.</p>${rows.length?`<div class="panel" style="margin-top:8px"><h3 style="margin:0 0 6px;font-size:15px">Top ${Math.min(40,rows.length)} DEGs of ${esc(c)} ${f}–${t} Mb${dis?" · "+esc(dis):""}</h3>${exHeat(d,rows.slice(0,40).map(x=>x[0]),dis)}</div>`:""}${t2.html}`;
   t2.bind([EX_CSVH].concat(rows.map(([g,sm])=>exCsvRow(g,sm))));exBindGenes(o);}
-function exLociIdx(){const n=Object.keys(st.reports).length;if(EX.li&&EX.li.n===n)return EX.li.m;const m={};
+function exLociIdx(){const now=Date.now();if(EX.li&&now-EX.li.t<20000)return EX.li.m;const n=Object.keys(st.reports).length;if(EX.li&&EX.li.n===n){EX.li.t=now;return EX.li.m;}const m={};
   for(const r of Object.values(st.reports)){const x=co(r,MAIN);if(!x||!x.chr)continue;let lo=x.start!=null&&x.start!==""?+x.start:(x.peak!=null&&x.peak!==""?+x.peak:null),hi=x.end!=null&&x.end!==""?+x.end:lo;if(lo==null||isNaN(lo))continue;if(hi<lo)[lo,hi]=[hi,lo];(m[x.chr]=m[x.chr]||[]).push([lo,hi,r]);}
-  EX.li={n,m};return m;}
+  EX.li={n,m,t:Date.now()};return m;}
 const exNear=(c,p,w)=>(exLociIdx()[c]||[]).filter(([lo,hi])=>p>=lo-w&&p<=hi+w).map(x=>x[2]);
-async function exCand(){const o=$("#exCandOut"),d=await exLoad();const dis=$("#exCandDis").value,cc=$("#exCandChr").value,w=num($("#exWin").value)??1,top=num($("#exTop").value)??100;
+async function exCand(){const o=$("#exCandOut"),d=await exLoad();const dis=$("#exCandDis").value,cc=$("#exCandChr").value,w=num($("#exWin").value)??1,top=num($("#exTop").value)??100;const bio=BIOTIC.has(dis);
   o.innerHTML=`<p class="small muted">Ranking…</p>`;await new Promise(r=>setTimeout(r,10));
   const rows=[];for(const k of Object.keys(d.G)){const h=exHits(d,k,dis);if(!h.length)continue;const g=exGene(k);if(g.pos==null||(cc&&g.c!==cc))continue;
-    const near=exNear(g.c,g.pos,w);const same=near.filter(r=>r.disease===dis);const sm=exSummary(h,d);
-    const score=(same.length?3:near.length?1:0)+(g.def?2:0)+Math.min(3,sm.nS)+Math.min(2,Math.abs(sm.mx||1)/3);
-    if(!near.length&&!g.def)continue;rows.push([g,sm,same,near,+score.toFixed(2)]);}
+    const near=exNear(g.c,g.pos,w);const same=near.filter(r=>r.disease===dis);const sm=exSummary(h,d);const dfn=bio&&g.def;
+    const score=(same.length?3:near.length?1:0)+(dfn?2:0)+Math.min(3,sm.nS)+Math.min(2,Math.abs(sm.mx||1)/3);
+    if(!near.length&&!dfn)continue;rows.push([g,sm,same,near,+score.toFixed(2)]);}
   rows.sort((a,b)=>b[4]-a[4]);const R=rows.slice(0,top);
   const head=["Score","Gene (v2.1; v1.1 below)","v2.1 Mb","Family","Description",`Studies (${esc(dis)})`,"Max log2FC",`${esc(dis)} loci ±${w} Mb`,"Other loci"];
   const t=exTable(R,head,([g,sm,same,near,sc])=>`<tr><td class="num"><b>${sc}</b></td><td>${exGeneCell(g)}</td><td class="num">${g.pos.toFixed(3)}</td><td>${esc(g.cls&&g.cls!=="other"?g.cls:"")}</td><td class="small">${esc(g.desc)}</td><td class="num">${sm.nS}</td><td class="num">${sm.mx!=null?sm.mx.toFixed(2):""}</td><td class="small">${same.slice(0,4).map(r=>`<a href="#" data-rid="${esc(r.id)}">${esc(r.name)}</a>`).join(", ")}${same.length>4?` +${same.length-4}`:""}</td><td class="num">${near.length-same.length}</td></tr>`,`WheatBase_candidates_${dis.replace(/\W+/g,"_")}.csv`);
-  o.innerHTML=`<p class="small">${rows.length.toLocaleString()} genes are differentially expressed in ${esc(dis)} studies and lie in an atlas locus or belong to a defence-related family; the top ${R.length} are listed. Score = same-disease locus 3 (other locus 1) + defence family 2 + studies (up to 3) + fold-change size (up to 2).</p>${t.html}`;
-  t.bind([["score"].concat(EX_CSVH,["same_disease_loci","other_loci"])].concat(rows.map(([g,sm,same,near,sc])=>[sc].concat(exCsvRow(g,sm,[same.map(r=>r.name).join("; "),near.length-same.length])))));
+  o.innerHTML=`<p class="small">${rows.length.toLocaleString()} genes are differentially expressed in ${esc(dis)} studies and lie in an atlas locus${bio?" or belong to a defence-related family":""}; the top ${R.length} are listed. Score = same-trait locus 3 (other locus 1)${bio?" + defence family 2":""} + studies (up to 3) + fold-change size (up to 2).</p>${t.html}`;
+  t.bind([["score"].concat(EX_CSVH,["same_trait_loci","other_loci"])].concat(rows.map(([g,sm,same,near,sc])=>[sc].concat(exCsvRow(g,sm,[same.map(r=>r.name).join("; "),near.length-same.length])))));
   exBindGenes(o);o.querySelectorAll("a[data-rid]").forEach(a=>a.onclick=e=>{e.preventDefault();renderDrawer(a.dataset.rid);});exTis(o,R.map(x=>x[0].k),"top-ranked candidate genes");}
 async function exMulti(){const o=$("#exMultiOut"),d=await exLoad();const min=+$("#exMinD").value,dir=$("#exDir").value,def=$("#exMultiDef").checked;const rows=[];
   for(const k of Object.keys(d.G)){const h=exHits(d,k,"");const per={};h.forEach(x=>{(per[d.cDis[x.ci]]=per[d.cDis[x.ci]]||[]).push(x.fc);});
     const ds=Object.keys(per).filter(di=>dir==="any"||(dir==="up"?per[di].every(v=>v>0):per[di].every(v=>v<0)));if(ds.length<min)continue;
     const g=exGene(k);if(def&&!g.def)continue;const sm=exSummary(h.filter(x=>ds.includes(d.cDis[x.ci])),d);rows.push([g,sm]);}
   rows.sort((a,b)=>b[1].nD-a[1].nD||b[1].nS-a[1].nS);
-  const t=exTable(rows,EX_HEAD,([g,sm])=>exGeneRow(d,g,sm),`WheatBase_multi_disease_DEGs.csv`);
-  setTimeout(()=>exTis(o,rows.map(x=>x[0].k),"multi-disease responders"),0);
-  o.innerHTML=`<p class="small">${rows.length.toLocaleString()} genes are differentially expressed in at least ${min} diseases${dir!=="any"?` (${dir}-regulated in each)`:""}${def?", defence-related only":""}.</p>${rows.length?`<div class="panel" style="margin-top:8px"><h3 style="margin:0 0 6px;font-size:15px">Top ${Math.min(40,rows.length)} multi-disease responders</h3>${exHeat(d,rows.slice(0,40).map(x=>x[0]),"")}</div>`:""}${t.html}`;
+  const t=exTable(rows,EX_HEAD,([g,sm])=>exGeneRow(d,g,sm),`WheatBase_multi_trait_DEGs.csv`);
+  setTimeout(()=>exTis(o,rows.map(x=>x[0].k),"multi-trait responders"),0);
+  o.innerHTML=`<p class="small">${rows.length.toLocaleString()} genes are differentially expressed in at least ${min} traits${dir!=="any"?` (${dir}-regulated in each)`:""}${def?", defence-related only":""}.</p>${rows.length?`<div class="panel" style="margin-top:8px"><h3 style="margin:0 0 6px;font-size:15px">Top ${Math.min(40,rows.length)} multi-trait responders</h3>${exHeat(d,rows.slice(0,40).map(x=>x[0]),"")}</div>`:""}${t.html}`;
   t.bind([EX_CSVH].concat(rows.map(([g,sm])=>exCsvRow(g,sm))));exBindGenes(o);}
 async function exStud(){const o=$("#exStudOut"),d=await exLoad();const per=d.S.map(()=>({c:0,g:new Set()}));d.C.forEach((c,i)=>{per[c[0]].c++;});
   for(const k in d.G){const a=d.G[k];for(let i=0;i<a.length;i+=2)per[d.C[a[i]][0]].g.add(k);}
   const order=d.S.map((s,i)=>i).sort((a,b)=>d.S[a].disease.localeCompare(d.S[b].disease)||d.S[b].year-d.S[a].year);
-  const id="exStudCsv";o.innerHTML=`<div class="row" style="justify-content:space-between;align-items:center;margin:8px 0"><span class="small muted">${d.S.length} studies · ${d.C.length} contrasts</span><button class="btn" type="button" id="${id}">Save list (CSV)</button></div><div class="tscroll"><table class="tbl"><thead><tr><th>Disease</th><th>Study</th><th>Title</th><th>Journal</th><th class="r">Contrasts</th><th class="r">DEGs</th></tr></thead><tbody>${order.map(i=>{const s=d.S[i];return `<tr><td>${exDisChips([s.disease])}</td><td>${exCite(d,i)}</td><td class="small">${esc(s.title)}</td><td class="small">${esc(s.journal)}</td><td class="num">${per[i].c}</td><td class="num">${per[i].g.size.toLocaleString()}</td></tr>`;}).join("")}</tbody></table></div>`;
-  $("#"+id).onclick=()=>saveText("WheatBase_expression_studies.csv",toCSV([["disease","citation","title","journal","year","doi","pmcid","contrasts","DEGs"]].concat(order.map(i=>{const s=d.S[i];return [s.disease,s.cite,s.title,s.journal,s.year,s.doi,s.pmcid,per[i].c,per[i].g.size];}))));}
+  const id="exStudCsv";o.innerHTML=`<div class="row" style="justify-content:space-between;align-items:center;margin:8px 0"><span class="small muted">${d.S.length} studies · ${d.C.length} contrasts</span><button class="btn" type="button" id="${id}">Save list (CSV)</button></div><div class="tscroll"><table class="tbl"><thead><tr><th>Trait</th><th>Study</th><th>Title</th><th>Journal</th><th class="r">Contrasts</th><th class="r">DEGs</th></tr></thead><tbody>${order.map(i=>{const s=d.S[i];return `<tr><td>${exDisChips([s.disease])}</td><td>${exCite(d,i)}</td><td class="small">${esc(s.title)}</td><td class="small">${esc(s.journal)}</td><td class="num">${per[i].c}</td><td class="num">${per[i].g.size.toLocaleString()}</td></tr>`;}).join("")}</tbody></table></div>`;
+  $("#"+id).onclick=()=>saveText("WheatBase_expression_studies.csv",toCSV([["trait","citation","title","journal","year","doi","pmcid","contrasts","DEGs"]].concat(order.map(i=>{const s=d.S[i];return [s.disease,s.cite,s.title,s.journal,s.year,s.doi,s.pmcid,per[i].c,per[i].g.size];}))));}
 async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
   try{const d=await exLoad();s.dataset.ok="1";const dl=exDisList(d);
-    s.innerHTML=`<b>${d.S.length}</b> studies · <b>${d.C.length}</b> contrasts · <b>${Object.keys(d.G).length.toLocaleString()}</b> genes reported as DEGs · <b>${dl.length}</b> diseases (${esc(dl.join(", "))}). Compiled ${esc(d.built||"")}.`;
-    ["exLookDis","exRegDis"].forEach(i=>dl.forEach(x=>$("#"+i).add(new Option(x,x))));dl.forEach(x=>$("#exCandDis").add(new Option(x,x)));
+    s.innerHTML=`<b>${d.S.length}</b> studies · <b>${d.C.length}</b> contrasts · <b>${Object.keys(d.G).length.toLocaleString()}</b> genes reported as DEGs · <b>${dl.length}</b> traits in ${exGroups(dl).length} groups (${exGroups(dl).map(([k,v])=>esc(k)+" "+v.length).join(" · ")}). Compiled ${esc(d.built||"")}.`;
+    ["exLookDis","exRegDis","exCandDis"].forEach(i=>exFillSel($("#"+i),dl));
     if(dl.includes("Fusarium head blight"))$("#exCandDis").value="Fusarium head blight";
     CHRS.forEach(c=>{$("#exChr").add(new Option(c,c));$("#exCandChr").add(new Option(c,c));});$("#exChr").value="5B";
   }catch(e){s.innerHTML=`<span class="msg err">The expression data could not be loaded (${esc(String(e.message||e))}).</span>`;}}

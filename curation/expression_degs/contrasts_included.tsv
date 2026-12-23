@@ -1,4 +1,4 @@
-study_id	citation	disease	pmcid	doi	contrast	n_DEGs	direction_only	significance_column
+study_id	citation	trait	pmcid	doi	contrast	n_DEGs	direction_only	significance_column
 E001	Sharaf et al. (2023)	Wheat dwarf virus	PMC10054045	10.3390/v15030689	Table S4 · Table S4. Differentially expressed transcripts in the three genotypes under the WDV infection	17947	no	
 E002	Chen et al. (2023)	Fusarium crown rot	PMC10077658	10.1186/s12864-023-09268-7	Table S3 · Log₂ fold change	3521	no	
 E003	Child et al. (2023)	Septoria tritici blotch	PMC10502814	10.1111/mpp.13365	bck1_6to9_DEG	5296	no	adj.P.Val
@@ -95,3 +95,460 @@ E028	Zhao et al. (2022)	Fusarium head blight	PMC9280303	10.3389/fpls.2022.926621
 E029	Xie et al. (2022)	Wheat streak mosaic virus	PMC9285007	10.3389/fpls.2022.928949	Table S11	5110	no	
 E030	Yang et al. (2022)	Fusarium head blight	PMC9316857	10.3390/ijms23147982	Table S4 · Shaw 4dpi	17	no	FDR
 E031	Pang et al. (2022)	Stripe rust	PMC9456275	10.3390/ijms23179662	Table S4 · Supplementary Table S4 The DEGs within the region of QYr.sdau-1BL · log2Fold	54	no	qvalue
+E032	Xu et al. (2023)	Plant height	PMC10017974	10.3389/fpls.2023.1147019	Coleptile tip · Table S3 The differentially expressed genes in coleoptile tip between Rht-B1b overexpression lines (Rht-	2173	no	padj
+E032	Xu et al. (2023)	Plant height	PMC10017974	10.3389/fpls.2023.1147019	Whole coleoptile · Table S2 The differentially expressed genes in whole coleoptile between Rht-B1b overexpression lines 	657	no	padj
+E033	Niaz et al. (2023)	Grain length	PMC10106860	10.1111/pbi.14009	Table S7 · Table S7. Differentially expressed genes (DEGs) by RNA-seq in TaPAP6-OE and wild type. · WT, OE-TaPAP	83	no	FDR
+E034	Li et al. (2023)	Cold and frost stress	PMC10137996	10.3390/genes14040844	CK-D30 · CK, D	10318	no	FDR
+E034	Li et al. (2023)	Cold and frost stress	PMC10137996	10.3390/genes14040844	CK-D20 · CK, D	3533	no	FDR
+E034	Li et al. (2023)	Cold and frost stress	PMC10137996	10.3390/genes14040844	CK-D10 · Table S6 Analysis DEGs between samples treated with cold stress at different times · CK, D	2574	no	FDR
+E035	Bhattarai et al. (2023)	Herbicide resistance	PMC10161546	10.1186/s12870-023-04166-2	NIL_3R vs 3S on chr4A (C) · Table S1.3 Differentially expressed genes (DEGs) on chromosome 4A in NIL pair 3 under contro	330	no	pvalue
+E035	Bhattarai et al. (2023)	Herbicide resistance	PMC10161546	10.1186/s12870-023-04166-2	DEG in all chromosomes · Table 6 Differentially expressed genes (DEGs) common to two NILs from wheat chromosomes.	244	no	pvalue
+E035	Bhattarai et al. (2023)	Herbicide resistance	PMC10161546	10.1186/s12870-023-04166-2	DEG of NIL_3 on chr4A (T) · Table S1.2 Differentially expressed genes (DEGs) on chromsome 4A in NIL pair 3 under metribu	237	no	pvalue
+E035	Bhattarai et al. (2023)	Herbicide resistance	PMC10161546	10.1186/s12870-023-04166-2	NIL_17R vs 17S on ch4A (T) · Table S1.5 Differentially expressed genes (DEGs) on chromosome 4A in NIL pair 17 under metr	202	no	pvalue
+E035	Bhattarai et al. (2023)	Herbicide resistance	PMC10161546	10.1186/s12870-023-04166-2	NIL_17R vs 17S on chr4A (C) · Table S1.6 Differentially expressed genes (DEGs) on chromosome 4A in NIL pair 17 under con	71	no	pvalue
+E036	Rose et al. (2022)	Heat stress	PMC10168084	10.1002/pei3.10096	Table S3a.Full DEG list · Table S3a. Full list of DEGs, annotated	2273	no	padj
+E037	Zhang et al. (2023)	Cold and frost stress	PMC10171821	10.1126/sciadv.adg1012	Table S5 · Table S5. Differentially expressed genes between cold-tolerant pools (CTPs) and cold-sensitive pools (CSPs) b	4386	no	padj
+E038	Wang et al. (2023)	Transformation response	PMC10179373	10.3390/ijms24098449	S3 · Table S3. Differentially expressed genes between CK1 and T1 · T, CK	1528	no	qval
+E038	Wang et al. (2023)	Transformation response	PMC10179373	10.3390/ijms24098449	S4 · Table S4. Differentially expressed genes between CK2 and T2 · T, CK	1135	no	qval
+E039	Lv et al. (2023)	Wheat insect pests	PMC10204651	10.3389/fpls.2023.1147145	Table S4 · TableS4 The DEG with annotations identified from CK1 vs IR1 · CK, IR	6824	no	padj
+E039	Lv et al. (2023)	Wheat insect pests	PMC10204651	10.3389/fpls.2023.1147145	Table S8 · TableS4 The DEG with annotations identified from CK5 vs IR5 · CK, IR	5368	no	padj
+E039	Lv et al. (2023)	Wheat insect pests	PMC10204651	10.3389/fpls.2023.1147145	Table S7 · TableS4 The DEG with annotations identified from CK4 vs IR4 · CK, IR	3710	no	padj
+E039	Lv et al. (2023)	Wheat insect pests	PMC10204651	10.3389/fpls.2023.1147145	Table S5 · TableS4 The DEG with annotations identified from CK2 vs IR2 · CK, IR	2985	no	padj
+E039	Lv et al. (2023)	Wheat insect pests	PMC10204651	10.3389/fpls.2023.1147145	Table S6 · TableS4 The DEG with annotations identified from CK3 vs IR3 · CK, IR	2940	no	padj
+E040	Ji et al. (2023)	Salinity stress	PMC10206238	10.3389/fpls.2023.1109077	DataSheet_7	15985	no	Padjust
+E040	Ji et al. (2023)	Salinity stress	PMC10206238	10.3389/fpls.2023.1109077	DataSheet_6	187	no	Padjust
+E041	Liu et al. (2023)	Plant height	PMC10219903	10.1007/s00122-023-04372-4	Table S8 · Table S8 DEGs between 'Westonia' and 'Kauz' in candidate region.	38	no	P-value (Westonia / Kauz)
+E041	Liu et al. (2023)	Plant height	PMC10219903	10.1007/s00122-023-04372-4	Table S9 · Table S9 DEGs between 'Sbulk' and 'Hbulk' in candidate region.	20	no	P-value (Sbulks / Hbulks)
+E042	Barratt et al. (2023)	Drought stress	PMC10326901	10.3389/fpls.2023.1212559	DataSheet_4	15260	no	padj
+E043	Deng et al. (2023)	Nitrogen use efficiency	PMC10327373	10.1186/s12870-023-04333-5	12870_2023_4333_MOESM4_ESM · Additional file 4. The raw data of transcriptome in root under nitrogen deficiency conditio	2865	no	padj
+E043	Deng et al. (2023)	Nitrogen use efficiency	PMC10327373	10.1186/s12870-023-04333-5	12870_2023_4333_MOESM5_ESM · Additional file 5. The raw data of transcriptome in shoot under nitrogen deficiency conditi	920	no	padj
+E044	Zhang et al. (2023)	Grain protein content	PMC10487551	10.3390/ijms241713475	Table S10 · DWG_vs_DMG.diff.annot	5777	no	padj
+E045	Xie et al. (2023)	Grain protein content	PMC10502752	10.1111/pbi.14103	Dataset 7 · Dataset 7 Differentially expressed genes in developing grains between TaB3-2A1 overexpression lines (OE) and	6372	no	P value
+E046	Wu et al. (2023)	Male sterility and cytoplasmic male sterility	PMC10698923	10.1186/s12870-023-04611-2	Supplementary Table S1 · MSu vs MRu · MSu, MFu, MRu	33907	no	padj
+E047	Li et al. (2023)	Waterlogging stress	PMC10706670	10.3390/ijms242316785	Table S2 · FS/CK	24487	no	padj
+E047	Li et al. (2023)	Waterlogging stress	PMC10706670	10.3390/ijms242316785	Table S2 · HS/CK	10429	no	padj
+E047	Li et al. (2023)	Waterlogging stress	PMC10706670	10.3390/ijms242316785	Table S2 · WL/CK	9778	no	padj
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	WC vs. WH · WC, WH	142	no	
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	WC vs. WH · WC, WH	57	no	
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	PC vs. PH · PC, PH	54	no	
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	PCH vs. PHH · PCH, PHH	39	no	
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	PH vs. PHH · PH, PHH	29	no	
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	WC vs. PC · WC, PC	24	no	
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	WC vs. WH · WC, WH	22	no	
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	PC vs. PH · PC, PH	20	no	
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	WH vs. WHH · WH, WHH	19	no	
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	PH vs. PHH · PH, PHH	19	no	
+E048	Li et al. (2023)	Heat stress	PMC10706844	10.3390/ijms242316583	WH vs. WHH · WH, WHH	11	no	
+E049	Barratt et al. (2023)	Heat stress	PMC10791870	10.3389/fpls.2023.1252885	Response DEA	14166	no	padj
+E049	Barratt et al. (2023)	Heat stress	PMC10791870	10.3389/fpls.2023.1252885	Tolerance DEA	113	no	padj
+E050	Chen et al. (2024)	Salinity stress	PMC10818790	10.3390/plants13020274	Table S4 · 0h vs. 48h	247	no	FDR
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	DOWNsiRNA1B DH · siRNA/WT	442	no	Adj pVAL
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	DOWNsiRNA1B WW · siRNA/WT	290	no	Adj pVAL
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	DOWN1BOEX DH · OEX/WT	276	no	Adj pVAL
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	cluster 2 (DOWN OEX CTRL) (direction only)	254	yes	
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	UP1BOEX WW · OEX/WT	120	no	Adj pVAL
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	UP1BOEX DH · OEX/WT	118	no	Adj pVAL
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	UPsiRNA1B DH · siRNA/WT	105	no	Adj pVAL
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	DOWN1BOEX WW · OEX/WT	104	no	Adj pVAL
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	cluster 1 (UP OEX CTRL) (direction only)	102	yes	
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	cluster 4 (DOWN siRNA CTRL) (direction only)	86	yes	
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	cluster 3 (UP siRNA CTRL) (direction only)	75	yes	
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	cluster 8 (DOWN siRNA DRGT) (direction only)	69	yes	
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	cluster 6 (DOWN OEX DRGT) (direction only)	63	yes	
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	UPsiRNA1B WW · siRNA/WT	60	no	Adj pVAL
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	Ucluster 7 (UP siRNA DRGT) (direction only)	31	yes	
+E051	Bouard et al. (2024)	Drought stress	PMC10853348	10.1007/s11103-023-01403-y	cluster 5 (UP OEX DRGT) (direction only)	14	yes	
+E052	Wang et al. (2024)	Nitrogen use efficiency	PMC10856819	10.3390/plants13030371	root_TF · Differentially expressed TFs in roots.	330	no	Pvalue
+E052	Wang et al. (2024)	Nitrogen use efficiency	PMC10856819	10.3390/plants13030371	shoot_TF · Differentially expressed TFs in shoots.	239	no	Pvalue
+E052	Wang et al. (2024)	Nitrogen use efficiency	PMC10856819	10.3390/plants13030371	shoot_PK · Differentially expressed PKs in shoots.	189	no	Pvalue
+E052	Wang et al. (2024)	Nitrogen use efficiency	PMC10856819	10.3390/plants13030371	root_PK · Differentially expressed PKs in roots.	185	no	Pvalue
+E052	Wang et al. (2024)	Nitrogen use efficiency	PMC10856819	10.3390/plants13030371	Sheet2 · Root	20	no	Pvalue
+E053	Zeng et al. (2024)	Root system architecture	PMC10889798	10.3390/ijms25042069	Sheet1 · Supplemental Table 2. The shared 1180 DEGs of W106/W90,W136/W90,W106/W100 and W136/W100 · log2FoldChange(90 vs 	525	no	padj
+E054	Luo et al. (2024)	Vernalization response	PMC10893938	10.1111/pbi.14211	Dataset S5 · Dataset S5 Differentially expressed genes between TaVRN1 overexpression lines and their transgenic negative	297	no	P-value
+E054	Luo et al. (2024)	Vernalization response	PMC10893938	10.1111/pbi.14211	Dataset S4 · Dataset S4 Differentially expressed genes between TaSOC1 overexpression lines and their transgenic negative	216	no	P-value
+E055	Wang et al. (2024)	Germination and seedling vigour	PMC11015659	10.1186/s12863-024-01221-1	Sheet1 · Table S4： Comparison of different expression genes (DEGs) between CK and treatment at germination and seedling 	28701	no	padj
+E056	Ahmadi-Ochtapeh et al. (2024)	Gluten strength and content	PMC11091171	10.1038/s41598-024-61528-y	UpRegulated in O-64.1.10 KEEG (direction only)	46	yes	
+E057	Su et al. (2024)	Days to flowering	PMC11092142	10.1186/s12864-024-10383-2	Sheet1 · Table S9. Detailed information for all detected DEGs · CK, TaCTR	11802	no	padj
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S3-1 · Upregulated differentially expressed genes (DEGs)	2929	no	Padjust
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S9-1 · Table S9-1 Expression and functional annotation of differentially expressed TFs under LP stress in wheat (t	227	no	
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S9-1 · Table S9-1 Expression and functional annotation of differentially expressed TFs under LP stress in wheat (t	203	no	
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S9-1 · Table S9-1 Expression and functional annotation of differentially expressed TFs under LP stress in wheat (t	139	no	
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S6 · Table S6. DEGs involved in plant hormone signal transduction under LP stress	28	no	
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S7 · Table S7. DEGs involved in secondary metabolism under LP stress in wheat	21	no	
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S7 · Table S7. DEGs involved in secondary metabolism under LP stress in wheat	17	no	
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S6 · Table S6. DEGs involved in plant hormone signal transduction under LP stress	16	no	
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S6 · Table S6. DEGs involved in plant hormone signal transduction under LP stress	15	no	
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S7 · DEGs related to starch and sucrose metabolism	15	no	
+E058	Luo et al. (2024)	Phosphorus use efficiency	PMC11094128	10.1038/s41598-024-61767-z	Table S7 · DEGs related to starch and sucrose metabolism	10	no	
+E059	Li et al. (2024)	Vernalization response	PMC11119517	10.1016/j.pld.2024.02.005	Table S10. · Table S10. Table list of TPM values for differentially expressed genes between V28 and V28N7 samples · AK58	13442	no	padj
+E059	Li et al. (2024)	Vernalization response	PMC11119517	10.1016/j.pld.2024.02.005	Table S8. · Table S8. Table list of TPM values for differentially expressed genes between V0 and V28 samples	13065	no	padj
+E059	Li et al. (2024)	Vernalization response	PMC11119517	10.1016/j.pld.2024.02.005	Table S9. · Table S9. Table list of TPM values for differentially expressed genes between V0 and V28N7 samples · AK58V28	6644	no	padj
+E060	Ai et al. (2024)	Spike morphology	PMC11121755	10.1016/j.xplc.2024.100879	Supplemental Table 7 · DRS_mean, FPS_mean	3773	no	qval
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_2wREA_Lak_upreg	3388	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_2wREA_Lak_downreg	3259	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_24hREA_Fer_upreg	3015	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_24hREA_Lak_upreg	2504	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_1wDEA_Lak_upreg	1790	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_1wDEA_Lak_downreg	1656	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_2wREA_Fer_upreg	1569	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_24hREA_Lak_downreg	1387	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_1wDEA_Fer_upreg	1045	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_1wDEA_Fer_downreg	792	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_24hREA_Fer_downreg	620	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_24hDEA_Lak_upreg	508	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_24hDEA_Lak_downreg	495	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_24hDEA_Fer_downreg	428	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_1wDEA_Fer_upreg	416	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_24hREA_Fer_upreg	393	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_2wREA_Fer_downreg	367	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_2wREA_Lak_downreg	361	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_2wREA_Fer_downreg	331	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_24hREA_Lak_upreg	318	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_24hREA_Fer_downreg	271	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	leaf_24hDEA_Fer_upreg	224	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_24hREA_Lak_downreg	195	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_1wDEA_Fer_downreg	186	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_2wREA_Fer_upreg	182	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_24hDEA_Lak_downreg	156	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_24hDEA_Fer_downreg	141	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_1wDEA_Lak_upreg	111	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_2wREA_Lak_upreg	109	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_24hDEA_Lak_upreg	88	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_24hDEA_Fer_upreg	74	no	padj
+E061	Vaitkevičiūtė et al. (2024)	Cold and frost stress	PMC11130478	10.3389/fpls.2024.1395830	crown_1wDEA_Lak_downreg	69	no	padj
+E062	Gauley et al. (2024)	Photoperiod response	PMC11149547	10.1016/j.cub.2024.04.029	Data S5H · Summary of DETs in the ppd-1 null NIL, relative to wild-type, at the TS stage. List of differentially express	2504	no	
+E062	Gauley et al. (2024)	Photoperiod response	PMC11149547	10.1016/j.cub.2024.04.029	Data S5D · Summary of DETs in the ppd-1 null NIL, relative to wild-type, at the DR stage. List of differentially express	1274	no	
+E062	Gauley et al. (2024)	Photoperiod response	PMC11149547	10.1016/j.cub.2024.04.029	Data S5B · Summary of DETs in the ppd-1 null NIL, relative to wild-type, at the VG stage. List of differentially express	507	no	
+E062	Gauley et al. (2024)	Photoperiod response	PMC11149547	10.1016/j.cub.2024.04.029	Data S5F · Summary of DETs in the ppd-1 null NIL, relative to wild-type, at the LP stage. List of differentially express	459	no	
+E062	Gauley et al. (2024)	Photoperiod response	PMC11149547	10.1016/j.cub.2024.04.029	Data S5A · Summary of DETs in the photoperiod insensitive NIL, relative to wild-type, at the VG stage. List of different	178	no	
+E062	Gauley et al. (2024)	Photoperiod response	PMC11149547	10.1016/j.cub.2024.04.029	Data S5G · Summary of DETs in the photoperiod insensitive NIL, relative to wild-type, at the TS stage. List of different	131	no	
+E062	Gauley et al. (2024)	Photoperiod response	PMC11149547	10.1016/j.cub.2024.04.029	Data S5C · Summary of DETs in the photoperiod insensitive NIL, relative to wild-type, at the DR stage. List of different	38	no	
+E062	Gauley et al. (2024)	Photoperiod response	PMC11149547	10.1016/j.cub.2024.04.029	Data S5E · Summary of DETs in the photoperiod insensitive NIL, relative to wild-type, at the LP stage. List of different	35	no	
+E063	Niu et al. (2024)	Male sterility and cytoplasmic male sterility	PMC11290183	10.1186/s12864-024-10627-1	Sheet1 · Table S5 Differentially expressed genes (DEGs) in BS138-0 vs BS138-15 · log2FC(BS138-15/BS138-0)	11984	no	padj
+E063	Niu et al. (2024)	Male sterility and cytoplasmic male sterility	PMC11290183	10.1186/s12864-024-10627-1	Sheet1 · Table S6 Differentially expressed genes (DEGs) in BS366-0 vs BS366-15 · log2FC(BS366-15/BS366-0)	7759	no	padj
+E063	Niu et al. (2024)	Male sterility and cytoplasmic male sterility	PMC11290183	10.1186/s12864-024-10627-1	Sheet1 · Table S4 Differentially expressed genes (DEGs) in BS108-0 vs BS108-15 · log2FC(BS108-15/BS108-0)	5647	no	padj
+E064	Luo et al. (2024)	Aluminium toxicity	PMC11395158	10.3390/ijms25179273	Table S3-3 · Table S3-3. Expression and functional annotation of DEGs in Fielder_Al vs. LP	792	no	Padjust
+E064	Luo et al. (2024)	Aluminium toxicity	PMC11395158	10.3390/ijms25179273	Table S5-7 · Table S5-7. Expression and functional annotation of TFs in Al_Fielder vs. Ardito.	245	no	
+E064	Luo et al. (2024)	Aluminium toxicity	PMC11395158	10.3390/ijms25179273	Table S5-4 · Table S5-4. Expression and functional annotation of TFs in Ardito_Al vs. CK.	235	no	
+E064	Luo et al. (2024)	Aluminium toxicity	PMC11395158	10.3390/ijms25179273	Table S5-8 · Table S5-8. Expression and functional annotation of TFs in LP_Fielder vs. Ardito.	202	no	
+E064	Luo et al. (2024)	Aluminium toxicity	PMC11395158	10.3390/ijms25179273	Table S5-2 · Table S5-2. Expression and functional annotation of TFs in Fielder_LP vs. CK.	174	no	
+E064	Luo et al. (2024)	Aluminium toxicity	PMC11395158	10.3390/ijms25179273	Table S5-1 · Table S5-1. Expression and functional annotation of TFs in Fielder_Al vs. CK.	143	no	
+E064	Luo et al. (2024)	Aluminium toxicity	PMC11395158	10.3390/ijms25179273	Table S5-5 · Table S5-5. Expression and functional annotation of TFs in Ardito_LP vs. CK.	63	no	
+E064	Luo et al. (2024)	Aluminium toxicity	PMC11395158	10.3390/ijms25179273	Table S5-9 · Table S5-9. Expression and functional annotation of DEGs of TFs were expressed in both Fielder and Ardito u	42	no	
+E064	Luo et al. (2024)	Aluminium toxicity	PMC11395158	10.3390/ijms25179273	Table S5-6 · Table S5-6. Expression and functional annotation of TFs in Ardito_Al vs. LP.	29	no	
+E065	Zhao et al. (2024)	Starch content	PMC11434112	10.1002/advs.202401383	Table S6 · Type2：Structure TFs	283	no	p value
+E066	Hu et al. (2024)	Drought stress	PMC11476764	10.3390/ijms251910430	sheet1 · Table S3. Different expressed genes · log2FoldChange(JM_48_CK_vs_JM_48_P)	15064	no	FDR(JM_48_CK_vs_JM_48_P)
+E066	Hu et al. (2024)	Drought stress	PMC11476764	10.3390/ijms251910430	sheet1 · Table S3. Different expressed genes · log2FoldChange(YN_48_CK_vs_YN_48_P)	12966	no	FDR(YN_48_CK_vs_YN_48_P)
+E066	Hu et al. (2024)	Drought stress	PMC11476764	10.3390/ijms251910430	sheet1 · Table S3. Different expressed genes · log2FoldChange(YN_6_CK_vs_YN_6_P)	9678	no	FDR(YN_6_CK_vs_YN_6_P)
+E066	Hu et al. (2024)	Drought stress	PMC11476764	10.3390/ijms251910430	sheet1 · Table S3. Different expressed genes · log2FoldChange(JM_6_CK_vs_JM_6_P)	9431	no	FDR(JM_6_CK_vs_JM_6_P)
+E067	Wu et al. (2025)	Salinity stress	PMC11720974	10.3390/ijms26010331	Neixiang 188-6 h · N-CK-R, N-T1-R	11094	no	FDR
+E067	Wu et al. (2025)	Salinity stress	PMC11720974	10.3390/ijms26010331	Barra-6 h · B-CK-R, B-T1-R	11042	no	FDR
+E067	Wu et al. (2025)	Salinity stress	PMC11720974	10.3390/ijms26010331	Neixiang 188-24 h · N-CK-R, N-T2-R	9564	no	FDR
+E067	Wu et al. (2025)	Salinity stress	PMC11720974	10.3390/ijms26010331	Barra-24 h · B-CK-R, B-T2-R	7659	no	FDR
+E068	Landau et al. (2025)	Herbicide resistance	PMC11835315	10.1371/journal.pone.0319151	Sheet1 · All differentially expressed genes (DEGs) with Functional Annotations and Expression Data Sorted by Highest Fol	18	no	FDR
+E069	Zang et al. (2024)	Grain number per spike	PMC11839669	10.3389/fpls.2024.1501029	Sheet1 · Table S1 Detailed information for all detected DEGs. · CK, TaPRX-2A-OE	853	no	padj
+E070	Hager et al. (2025)	Wheat stem sawfly	PMC11880032	10.3389/fpls.2025.1497732	S6. SW_transcr_complete_stage	2147	no	padj
+E070	Hager et al. (2025)	Wheat stem sawfly	PMC11880032	10.3389/fpls.2025.1497732	S4. SW_transc_complete_allele	745	no	padj
+E071	Goldberg-Cavalleri et al. (2025)	Herbicide resistance	PMC11966285	10.1021/acsomega.4c11069	All_data · Cloq_22hr_vs_DMSO_22hr	1557	no	FDR
+E071	Goldberg-Cavalleri et al. (2025)	Herbicide resistance	PMC11966285	10.1021/acsomega.4c11069	All_data · Cloq_6hr_vs_DMSO_6hr	1301	no	FDR
+E071	Goldberg-Cavalleri et al. (2025)	Herbicide resistance	PMC11966285	10.1021/acsomega.4c11069	All data · Cloq 6hr vs DMSO 6hr	1265	no	FDR
+E071	Goldberg-Cavalleri et al. (2025)	Herbicide resistance	PMC11966285	10.1021/acsomega.4c11069	All_data · Cloq_3hr_vs_DMSO_3hr	1097	no	FDR
+E071	Goldberg-Cavalleri et al. (2025)	Herbicide resistance	PMC11966285	10.1021/acsomega.4c11069	All data · Cloq 1 hr vs DMSO 1hr	787	no	FDR
+E072	Guo et al. (2025)	Drought stress	PMC12044896	10.1186/s12870-025-06603-w	Table S2 · TableS2 The DEGs with annotations identified from CK vs T2 · CK, T	2662	no	padj
+E073	Guo et al. (2025)	Drought stress	PMC12063613	10.1021/acs.jafc.4c12749	Table S5 · Table S5. The DEGs with annotation identified from different cell types.	632	no	FDR
+E073	Guo et al. (2025)	Drought stress	PMC12063613	10.1021/acs.jafc.4c12749	Table S4 · Table S4. The top 10 DEGs and their annotation from each cell type.	50	no	FDR
+E074	Zhang et al. (2025)	Thousand grain weight	PMC12120878	10.1111/pbi.70032	Table S2 · Table S2 Differentially expressed genes (DEGs) identified in grain of taft-d1 and WT.	2836	no	padj
+E075	Hao et al. (2025)	Plant height	PMC12158073	10.3390/plants14111611	S4 · Table S4 Differential expression of auxin-related genes	74	no	Padjust
+E075	Hao et al. (2025)	Plant height	PMC12158073	10.3390/plants14111611	S5 · Table S5 Differential expression of gibberellins-related genes	42	no	Padjust
+E076	Tan et al. (2025)	Days to heading	PMC12252408	10.3390/plants14132077	C-S1 vs. D-S1 · Table S4 Expression analysis of DEGs at different comparison groups · C-S, A-S, B-S	3418	no	Q-value
+E076	Tan et al. (2025)	Days to heading	PMC12252408	10.3390/plants14132077	C-S4 vs. D-S4 · Table S4 Expression analysis of DEGs at different comparison groups · C-S, A-S, B-S	2335	no	Q-value
+E076	Tan et al. (2025)	Days to heading	PMC12252408	10.3390/plants14132077	C-S3 vs. D-S3 · Table S4 Expression analysis of DEGs at different comparison groups · C-S, A-S, B-S	2098	no	Q-value
+E076	Tan et al. (2025)	Days to heading	PMC12252408	10.3390/plants14132077	C-S2 vs. D-S2 · Table S4 Expression analysis of DEGs at different comparison groups · C-S, A-S, B-S	1703	no	Q-value
+E077	Liu et al. (2025)	Cold and frost stress	PMC12358470	10.3389/fpls.2025.1594676	Supplementary Table 8 · Supplementary Table 8 The differentially expressed genes associated with transcription factors i	251	no	FDR
+E077	Liu et al. (2025)	Cold and frost stress	PMC12358470	10.3389/fpls.2025.1594676	Supplementary Table 9 · Supplementary Table 9 The differentially expressed genes associated with late embryogenesis abun	91	no	FDR
+E077	Liu et al. (2025)	Cold and frost stress	PMC12358470	10.3389/fpls.2025.1594676	Supplementary Table 11 · Supplementary Table 11 Detailed information of proteins identified in Chuanmai 104 under cold s	50	no	Pvalue
+E078	Zhu et al. (2025)	Grain zinc (Zn)	PMC12383756	10.3390/biology14080985	Aboveground · Table S3. Differentially expressed gene classification in aboveground parts	339	no	padj
+E078	Zhu et al. (2025)	Grain zinc (Zn)	PMC12383756	10.3390/biology14080985	Roots · Table S2. Differentially expressed gene classification in roots	257	no	padj
+E079	Li et al. (2025)	Heat stress	PMC12402749	10.1111/jipb.13963	1. Heat responsive genes in WT · (log2(foldchange)>1 and P adj<0.05). KO, TabZIP60-RNAi; WT, wild type KN199; CK, normal	2944	no	WT_HS vs WT_CK_padj
+E079	Li et al. (2025)	Heat stress	PMC12402749	10.1111/jipb.13963	2. TabZIP60 dependent HR genes · (log2(foldchange)>1 and P adj<0.05). KO, TabZIP60-RNAi; WT, wild type KN199; CK, normal	1457	no	KO_HSvsWT_HS_padj
+E080	Sun et al. (2025)	Salinity stress	PMC12429589	10.3390/ijms26178659	Supplemental Table S3. A total (direction only)	1582	yes	
+E080	Sun et al. (2025)	Salinity stress	PMC12429589	10.3390/ijms26178659	ijms-26-08659-s001	524	yes	
+E081	Sehar et al. (2025)	Drought stress	PMC12430781	10.3390/plants14172633	VGvsUS_up&downreg. · DEGs_VG vs US_downregulated2fold	3265	no	padj
+E081	Sehar et al. (2025)	Drought stress	PMC12430781	10.3390/plants14172633	WWvsUS_up&downreg. · DEGs_WW vs US_upregulated2fold	618	no	padj
+E081	Sehar et al. (2025)	Drought stress	PMC12430781	10.3390/plants14172633	ABAvsUS_up&downreg. · DEGs_ABA vs US_downregulated2fold	618	no	padj
+E082	Cui et al. (2025)	Phosphorus use efficiency	PMC12650226	10.3390/biology14111525	Total DEGs · Supplementary Table S4 Transcriptome sequencing data of total DEGs · PS, PD	281	no	padj
+E083	Wang et al. (2025)	Nitrogen use efficiency	PMC12781352	10.1186/s12870-025-07835-6	Table S7 · Table S6. DEmRNAs	14356	no	q_value
+E084	Xie et al. (2025)	Spike length	PMC12872863	10.3389/fpls.2025.1744596	Sheet1 · NIL-DM, NIL-Shi	5013	no	padj
+E085	Esposito et al. (2026)	Plant height	PMC12902257	10.1016/j.xplc.2025.101588	Foglio1	8338	no	FDR
+E085	Esposito et al. (2026)	Plant height	PMC12902257	10.1016/j.xplc.2025.101588	Foglio1	6602	no	FDR
+E086	Du et al. (2026)	Salinity stress	PMC12946467	10.1111/pbi.70422	Table S6 · DEGs across salt stress conditions [(0h vs (3h, 8h)] in all cell types · average Log2(FC)	1751	no	P val_adj
+E086	Du et al. (2026)	Salinity stress	PMC12946467	10.1111/pbi.70422	Table S2 · DEGs of wheat across 24 identical clusters · average Log2(FC)	1133	no	P val_adj
+E087	Yu et al. (2026)	Heat stress	PMC12946515	10.1111/pbi.70397	Table S7 · Table S7. TaFAD8-regulated gene list and their expression profiles in the leaf of wild type and Tafad8-1 unde	1057	no	FDR Tafad8-1-24h vs. WT-24h
+E087	Yu et al. (2026)	Heat stress	PMC12946515	10.1111/pbi.70397	Table S7 · Table S7. TaFAD8-regulated gene list and their expression profiles in the leaf of wild type and Tafad8-1 unde	888	no	FDR WT-24h vs. 0h
+E087	Yu et al. (2026)	Heat stress	PMC12946515	10.1111/pbi.70397	Table S7 · Table S7. TaFAD8-regulated gene list and their expression profiles in the leaf of wild type and Tafad8-1 unde	781	no	FDR Tafad8-1-4h vs. 0h
+E087	Yu et al. (2026)	Heat stress	PMC12946515	10.1111/pbi.70397	Table S7 · Table S7. TaFAD8-regulated gene list and their expression profiles in the leaf of wild type and Tafad8-1 unde	768	no	FDR WT-4h vs. 0h
+E087	Yu et al. (2026)	Heat stress	PMC12946515	10.1111/pbi.70397	Table S7 · Table S7. TaFAD8-regulated gene list and their expression profiles in the leaf of wild type and Tafad8-1 unde	686	no	FDR Tafad8-1-4h vs. WT-4h
+E087	Yu et al. (2026)	Heat stress	PMC12946515	10.1111/pbi.70397	Table S7 · Table S7. TaFAD8-regulated gene list and their expression profiles in the leaf of wild type and Tafad8-1 unde	537	no	FDR Tafad8-1-24h vs. 0h
+E087	Yu et al. (2026)	Heat stress	PMC12946515	10.1111/pbi.70397	Table S7 · Table S7. TaFAD8-regulated gene list and their expression profiles in the leaf of wild type and Tafad8-1 unde	57	no	FDR Tafad8-1-0h vs. WT-0h
+E088	Yue et al. (2026)	Male sterility and cytoplasmic male sterility	PMC13024202	10.3390/biom16030368	S6 · Table S6. Unique DEGs in BS1453-H vs. BS166-H. · BS1453-H, BS166-H	7771	no	Padj
+E088	Yue et al. (2026)	Male sterility and cytoplasmic male sterility	PMC13024202	10.3390/biom16030368	S7 · Table S7. Unique DEGs in BS1453-H vs. BS192-H. · BS1453-H, BS192-H	4360	no	Padj
+E088	Yue et al. (2026)	Male sterility and cytoplasmic male sterility	PMC13024202	10.3390/biom16030368	S5 · Table S5. Unique DEGs in BS294-H vs. BS192-H. · BS294-H, BS192-H	3344	no	Padj
+E088	Yue et al. (2026)	Male sterility and cytoplasmic male sterility	PMC13024202	10.3390/biom16030368	S4 · Table S4. Unique DEGs in BS294-H vs. BS166-H. · BS294-H, BS166-H	3151	no	Padj
+E089	Zhou et al. (2026)	Gluten strength and content	PMC13073276	10.3390/ijms27073013	Transcriptomics · SvsCK_log2FoldChange · S, CK	573	no	SvsCK_padj
+E090	Whitford et al. (2026)	Male sterility and cytoplasmic male sterility	PMC13083934	10.1038/s41598-026-41612-1	A. 904 gene cluster · log2FC_pis_W9_10_ms	5604	no	
+E090	Whitford et al. (2026)	Male sterility and cytoplasmic male sterility	PMC13083934	10.1038/s41598-026-41612-1	A. 904 gene cluster · log2FC_stig_3_10_ms	4409	no	
+E090	Whitford et al. (2026)	Male sterility and cytoplasmic male sterility	PMC13083934	10.1038/s41598-026-41612-1	A. 904 gene cluster · log2FC_pis_W9_7_ms	4296	no	
+E090	Whitford et al. (2026)	Male sterility and cytoplasmic male sterility	PMC13083934	10.1038/s41598-026-41612-1	A. 904 gene cluster · log2FC_pis_W9_3_ms	2842	no	
+E090	Whitford et al. (2026)	Male sterility and cytoplasmic male sterility	PMC13083934	10.1038/s41598-026-41612-1	B. ms1d vs Ms1 emasc DEGs 3 dpg	382	no	adj.P.Val
+E091	Bian et al. (2026)	Plant height	PMC13131445	10.1016/j.jare.2025.08.025	Table S17 · Table S17 Differentially expressed genes in stem internodes between TaGA2ox8-B1-2 overexpression (TaGA2ox8-B	130	no	padj
+E092	Han et al. (2026)	Male sterility and cytoplasmic male sterility	PMC13140645	10.1111/pbi.70512	Table S2 · Table S2. Differentially expressed genes related to lipid metabolism	33	no	padj
+E093	Zhang et al. (2026)	Root system architecture	PMC13210950	10.3390/plants15101443	Table S6 · Table S6 Differentially expressed genes and metabolites in the TCA cycle under Act12 treatment.	19	no	
+E094	Qu et al. (2026)	Spike morphology	PMC13274600	10.1126/sciadv.aed1407	Downregulated at DR (direction only)	558	yes	
+E094	Qu et al. (2026)	Spike morphology	PMC13274600	10.1126/sciadv.aed1407	Upregulated at TS (direction only)	496	yes	
+E094	Qu et al. (2026)	Spike morphology	PMC13274600	10.1126/sciadv.aed1407	Downregulated at TS (direction only)	239	yes	
+E094	Qu et al. (2026)	Spike morphology	PMC13274600	10.1126/sciadv.aed1407	Downregulated at LP (direction only)	169	yes	
+E094	Qu et al. (2026)	Spike morphology	PMC13274600	10.1126/sciadv.aed1407	Upregulated at LP (direction only)	112	yes	
+E094	Qu et al. (2026)	Spike morphology	PMC13274600	10.1126/sciadv.aed1407	Upregulated at DR (direction only)	66	yes	
+E095	Zhang et al. (2026)	Nitrogen use efficiency	PMC13299444	10.3390/genes17060688	Wheat	87	no	FDR
+E096	Chen et al. (2026)	Chlorophyll content (SPAD)	PMC13500323	10.3389/fpls.2026.1857726	root	17560	no	q-value
+E096	Chen et al. (2026)	Chlorophyll content (SPAD)	PMC13500323	10.3389/fpls.2026.1857726	leaf	1947	no	q-value
+E097	Che et al. (2026)	Spike morphology	PMC13516082	10.3390/plants15162470	Sheet1 · WT, ds	24	no	FDR
+E098	Liu et al. (2026)	Heat stress	PMC13586177	10.1038/s41467-026-76951-0	Supplementary Data 10 · comparison information	8216	no	FDR
+E098	Liu et al. (2026)	Heat stress	PMC13586177	10.1038/s41467-026-76951-0	Supplementary Data 9 · comparison information	5589	no	FDR
+E098	Liu et al. (2026)	Heat stress	PMC13586177	10.1038/s41467-026-76951-0	Supplementary Data 3 · Supplementary Data 3. 2,582 DEGs generated from WT vs Tahag1-ko1 plants under HS. · Fielder, hag1	1472	no	p value
+E098	Liu et al. (2026)	Heat stress	PMC13586177	10.1038/s41467-026-76951-0	Supplementary Data 11 · Supplementary Data 11. 2,634 DEGs generated from WT vs Tansun2-ko1 plants under HS. · nsun2-ko, 	733	no	FDR
+E099	Ni et al. (2026)	Plant height	PMC13705633	10.3390/life16101632	Sheet1 · Table S2. Differentially expressed genes between Rht-D1a tall and Rht-D1b dwarf near-isogenic lines under 0 h N	9116	no	padj
+E099	Ni et al. (2026)	Plant height	PMC13705633	10.3390/life16101632	Sheet1 · Table S4. Differentially expressed genes between Rht-D1a tall and Rht-D1b dwarf near-isogenic lines under 24 h 	9022	no	padj
+E099	Ni et al. (2026)	Plant height	PMC13705633	10.3390/life16101632	Sheet1 · Table S3. Differentially expressed genes between Rht-D1a tall and Rht-D1b dwarf near-isogenic lines under 6 h N	6068	no	padj
+E100	Wang et al. (2026)	Stem strength	PMC13721698	10.1186/s12870-026-09755-5	Transcriptome_all · CP_vs_SP_log2FoldChange · SP, CP, CP+L	2934	no	CP_vs_SP_padj
+E100	Wang et al. (2026)	Stem strength	PMC13721698	10.1186/s12870-026-09755-5	Transcriptome_all · CP+L_vs_CP_log2FoldChange · SP, CP, CP+L	2019	no	CP+L_vs_CP_padj
+E101	Felici et al. (2026)	Fusarium head blight	PMC13796523	10.3389/fpls.2026.1906532	ROS UP.DOWN	6786	no	padj
+E101	Felici et al. (2026)	Fusarium head blight	PMC13796523	10.3389/fpls.2026.1906532	SUM UP.DOWN	4311	no	padj
+E101	Felici et al. (2026)	Fusarium head blight	PMC13796523	10.3389/fpls.2026.1906532	REB UP.DOWN	2364	no	padj
+E101	Felici et al. (2026)	Fusarium head blight	PMC13796523	10.3389/fpls.2026.1906532	sum-reb raw data · genotype_SUM.treatment_FG_log2FC	148	no	I:genotype_SUM.treatment_FG_adjPval
+E101	Felici et al. (2026)	Fusarium head blight	PMC13796523	10.3389/fpls.2026.1906532	van-ros raw data · genotype_VAN.treatment_FG_log2FC	125	no	I:genotype_VAN.treatment_FG_adjPval
+E102	Cui et al. (2026)	Nitrogen use efficiency	PMC13810868	10.1186/s12870-026-09883-y	Table S9 · Table S9. Differentially expressed genes (DEGs) identified between low nitrogen-tolerant and low nitrogen-sen	8459	no	padjg
+E102	Cui et al. (2026)	Nitrogen use efficiency	PMC13810868	10.1186/s12870-026-09883-y	Table S8 · Table S8. Differentially expressed genes (DEGs) identified between low nitrogen-tolerant and low nitrogen-sen	4669	no	padjg
+E103	Li et al. (2026)	Grain filling rate	PMC13876581	10.1126/sciadv.aei8333	Sheet4 · Supplementary Table 5. List of differentially expressed genes of 9 DAP embryo. · Fielder-9DAP, amiR-BBM-9DAP	2623	no	FDR
+E103	Li et al. (2026)	Grain filling rate	PMC13876581	10.1126/sciadv.aei8333	Sheet3 · List of differentially expressed genes of 6 DAP embryo. · Fielder-6DAP, amiR-BBM-6DAP	266	no	FDR
+E103	Li et al. (2026)	Grain filling rate	PMC13876581	10.1126/sciadv.aei8333	Sheet2 · List of differentially expressed genes of 4 DAP embryo. · Fielder-4DAP, amiR-BBM-4DAP	127	no	FDR
+E103	Li et al. (2026)	Grain filling rate	PMC13876581	10.1126/sciadv.aei8333	Sheet1 · List of differentially expressed genes of 2 DAP embryo. · Fielder-2DAP, amiR-BBM-2DAP	84	no	FDR
+E104	Mo et al. (2018)	Plant height	PMC6196432	10.1186/s12870-018-1465-4	Table S4	4223	no	
+E105	Guérin et al. (2019)	Drought stress	PMC6402696	10.1371/journal.pone.0213390	S6_Table	49	no	
+E106	Braun et al. (2019)	Plant height	PMC6616298	10.3389/fpls.2019.00857	Expression data stem · Gene Expression Profiling and Fine Mapping Identifies a Gibberellin 2-Oxidase Gene Co-segregating	34	no	stem_padj
+E107	Wen et al. (2019)	Grain filling rate	PMC6642493	10.1186/s12870-019-1925-5	docx table 1	25	no	
+E107	Wen et al. (2019)	Grain filling rate	PMC6642493	10.1186/s12870-019-1925-5	docx table 1	20	no	
+E108	Zhou et al. (2019)	Salinity stress	PMC6888956	10.3390/ijms20225712	Supplementary Table 1 · NaCl-Leaf, Control-Leaf	2806	no	padj
+E109	Zhang et al. (2019)	Wheat insect pests	PMC6902339	10.1186/s12870-019-2148-5	APx · S. graminum feeding vs Control	12	no	padj
+E110	Huang et al. (2020)	Awn traits	PMC6916588	10.1111/nph.16154	Table S1(b) · Table S1(b). Differential expressed genes between awnletted and awn RNA pools in BSR-seq	3916	no	padj
+E110	Huang et al. (2020)	Awn traits	PMC6916588	10.1111/nph.16154	Table S3(b) · Table S3(b). Differentially expressed genes between B1 overexpression T0 awnletted lines 8080 / 8175 and n	1253	no	padj
+E110	Huang et al. (2020)	Awn traits	PMC6916588	10.1111/nph.16154	Table S3(c) · Table S3(c). Differentially expressed genes between B1 overexpression T1 (7933-1,-3,-4) and T0 (8059, 8060	946	no	padj
+E110	Huang et al. (2020)	Awn traits	PMC6916588	10.1111/nph.16154	Table S3(a) · Table S3(a). Differentially expressed genes between B1 overexpression T1 awned and awnletted of 7988 line 	626	no	padj
+E111	Li et al. (2019)	Male sterility and cytoplasmic male sterility	PMC6940770	10.3390/ijms20246252	S2-NWMS1 vs WT · Table S1 The significant DEGs between the mutant NWMS1 and WT at Stage S2	1779	no	FDR
+E111	Li et al. (2019)	Male sterility and cytoplasmic male sterility	PMC6940770	10.3390/ijms20246252	S1-NWMS1 vs WT · Table S1 The significant DEGs between the mutant NWMS1 and WT at Stage S1	91	no	FDR
+E112	Liu et al. (2020)	Male sterility and cytoplasmic male sterility	PMC6947873	10.1186/s12870-019-2196-x	Table S3 · Table S3. Annotation and FPKM of 1281 core genes · log2FoldChange(C706A/B706)	1087	no	
+E113	Campos et al. (2019)	Plant-microbe interaction (PGPR)	PMC6956056	10.3390/biology8040093	5 Weeks Und vs Dis	1865	no	FDR
+E113	Campos et al. (2019)	Plant-microbe interaction (PGPR)	PMC6956056	10.3390/biology8040093	5 Weeks only Undisturbed	1637	no	FDR
+E113	Campos et al. (2019)	Plant-microbe interaction (PGPR)	PMC6956056	10.3390/biology8040093	1Week only Undisturbed	1245	no	FDR
+E114	Xiong et al. (2020)	Plant height	PMC6976738	10.1093/jrr/rrz075	Sheet1 · Table S4. Differentially expressed genes between dm3 and WT. · WT, dm	962	no	FDR
+E114	Xiong et al. (2020)	Plant height	PMC6976738	10.1093/jrr/rrz075	Sheet1 · Table S5. Differentially expressed genes between dm4 and WT. · WT, dm	665	no	FDR
+E114	Xiong et al. (2020)	Plant height	PMC6976738	10.1093/jrr/rrz075	Sheet1 · Table S2. Differentially expressed genes between dm1 and WT. · WT, dm	162	no	FDR
+E114	Xiong et al. (2020)	Plant height	PMC6976738	10.1093/jrr/rrz075	Sheet1 · Table S3. Differentially expressed genes between dm2 and WT. · WT, dm	161	no	FDR
+E115	Mao et al. (2020)	Drought stress	PMC7061879	10.1111/pbi.13277	Up and Down-regulated genes · TaSNAC8-6A transgenic wheat grown under drought conditions. Genes with an average FC > 2.0	2233	no	P-value
+E115	Mao et al. (2020)	Drought stress	PMC7061879	10.1111/pbi.13277	Up and Down-regulated genes · TaSNAC8-6A transgenic wheat grown under well-watered conditions. Genes with an average FC 	1956	no	P-value
+E116	Zhang et al. (2020)	Wheat insect pests	PMC7199342	10.1186/s12864-020-6743-5	Sg_24hvsControl	26452	no	padj
+E116	Zhang et al. (2020)	Wheat insect pests	PMC7199342	10.1186/s12864-020-6743-5	Sg_48hvsControl	25012	no	padj
+E116	Zhang et al. (2020)	Wheat insect pests	PMC7199342	10.1186/s12864-020-6743-5	Sg_12hvsControl	24512	no	padj
+E116	Zhang et al. (2020)	Wheat insect pests	PMC7199342	10.1186/s12864-020-6743-5	Sg_6hvsControl	18845	no	padj
+E116	Zhang et al. (2020)	Wheat insect pests	PMC7199342	10.1186/s12864-020-6743-5	Sg_2hvsControl	8739	no	padj
+E117	Bhanbhro et al. (2020)	Salinity stress	PMC7216640	10.1186/s12870-020-02423-2	Sheet1 · Root	130	no	
+E117	Bhanbhro et al. (2020)	Salinity stress	PMC7216640	10.1186/s12870-020-02423-2	Sheet1 · Leaf	108	no	
+E117	Bhanbhro et al. (2020)	Salinity stress	PMC7216640	10.1186/s12870-020-02423-2	Sheet1 · D-homeolog · Fold Change SL/CL	57	no	
+E117	Bhanbhro et al. (2020)	Salinity stress	PMC7216640	10.1186/s12870-020-02423-2	Sheet1 · A-homeolog · Fold Change SL/CL	50	no	
+E117	Bhanbhro et al. (2020)	Salinity stress	PMC7216640	10.1186/s12870-020-02423-2	Sheet1 · B-homeolog · Fold Change SL/CL	44	no	
+E117	Bhanbhro et al. (2020)	Salinity stress	PMC7216640	10.1186/s12870-020-02423-2	Sheet1 · B-homeolog · Fold Change SR/CR	43	no	
+E117	Bhanbhro et al. (2020)	Salinity stress	PMC7216640	10.1186/s12870-020-02423-2	Sheet1 · A-homeolog · Fold Change SR/CR	41	no	
+E117	Bhanbhro et al. (2020)	Salinity stress	PMC7216640	10.1186/s12870-020-02423-2	Sheet1 · D-homeolog · Fold Change SR/CR	40	no	
+E118	Kaushik et al. (2020)	Grain filling rate	PMC7290843	10.3390/genes11050509	Common down regulated (direction only)	235	yes	
+E119	Kippes et al. (2020)	Photoperiod response	PMC7325275	10.1186/s12870-020-02506-0	LD_PHYB+PHYC-regulated · Same direction · WT-phyBnull_LD_exp1_fold_change	108	no	WT-phyBnull_LD_exp1_DESeq_adjP
+E120	Li et al. (2020)	Vernalization response	PMC7359472	10.1186/s12870-020-02539-5	up(B1_vs_B2) · Up-regulated DEGs in B1.vs.B1	5359	no	FDR
+E120	Li et al. (2020)	Vernalization response	PMC7359472	10.1186/s12870-020-02539-5	up(P1.vs.P2) · Up-regulated DEGs in P1.vs.P2	4660	no	FDR
+E120	Li et al. (2020)	Vernalization response	PMC7359472	10.1186/s12870-020-02539-5	down(B1_vs_B2) · Down-regulated DEGs in B1.vs.B2	2486	no	FDR
+E120	Li et al. (2020)	Vernalization response	PMC7359472	10.1186/s12870-020-02539-5	down(P1.vs.P2) · Down-regulated DEGs in P1.vs.P2	2327	no	FDR
+E121	Liu et al. (2020)	Nitrogen use efficiency	PMC7528333	10.1186/s12870-020-02662-3	R_0-vs-R_1-diff-pval-0.05-FC-2.gene	1742	no	padj
+E121	Liu et al. (2020)	Nitrogen use efficiency	PMC7528333	10.1186/s12870-020-02662-3	L_0-vs-L_1-diff-pval-0.05-FC-2.gene	1011	no	padj
+E122	Wang et al. (2020)	Grain iron (Fe)	PMC7550799	10.1016/j.csbj.2020.09.009	Sheet1 · Module 90 · Fold change-flag leaves	68	no	
+E123	Sultana et al. (2020)	Nitrogen use efficiency	PMC7554635	10.3389/fgene.2020.583785	Supplementary Table 4 · log2 fold change between 0N and 100N at 10 DPA	380	no	
+E124	Zhao et al. (2020)	Potassium use efficiency	PMC7573229	10.3389/fpls.2020.588994	S11 · Table S11. Transcription factors (TFs) that satisfied the screening criteria. · Log2 fold change of BN207	316	no	
+E124	Zhao et al. (2020)	Potassium use efficiency	PMC7573229	10.3389/fpls.2020.588994	S8 · Table S8. Genes encoding peroxidases that were differentially expressed between genotypes under low-K stress condit	173	no	
+E124	Zhao et al. (2020)	Potassium use efficiency	PMC7573229	10.3389/fpls.2020.588994	S11 · Table S11. Transcription factors (TFs) that satisfied the screening criteria. · Log2 fold change of KN9204	84	no	
+E124	Zhao et al. (2020)	Potassium use efficiency	PMC7573229	10.3389/fpls.2020.588994	S7 · Table S7. Genes encoding transporters and CIPKs that were differentially expressed between genotypes under low-K st	27	no	
+E124	Zhao et al. (2020)	Potassium use efficiency	PMC7573229	10.3389/fpls.2020.588994	S7 · Table S7. Genes encoding transporters and CIPKs that were differentially expressed between genotypes under low-K st	26	no	
+E124	Zhao et al. (2020)	Potassium use efficiency	PMC7573229	10.3389/fpls.2020.588994	S9 · Table S9. Genes encoding glutathione S-transferase that were differentially expressed between genotypes under low-K	10	no	
+E125	Cao et al. (2021)	Plant architecture	PMC7822796	10.1007/s00425-020-03531-x	Differentially expressed genes · Suppl. Table S4. Differentially Expressed genes between TaSPL14 knock-out line (taspl14	1076	no	padj
+E126	Xu et al. (2021)	Plant height	PMC7900560	10.3389/fgene.2021.623861	DEG	2641	no	FDR
+E126	Xu et al. (2021)	Plant height	PMC7900560	10.3389/fgene.2021.623861	DEU	466	no	FDR
+E127	Hao et al. (2021)	Salinity stress	PMC7906807	10.1155/2021/6289174	Table S5 · 300mM/CK	185	no	pvalue
+E127	Hao et al. (2021)	Salinity stress	PMC7906807	10.1155/2021/6289174	Table S5 · 300mM/100mM	178	no	pvalue
+E127	Hao et al. (2021)	Salinity stress	PMC7906807	10.1155/2021/6289174	Table S5 · 300mM/200mM	158	no	pvalue
+E127	Hao et al. (2021)	Salinity stress	PMC7906807	10.1155/2021/6289174	Table S5 · 200mM/CK	133	no	pvalue
+E127	Hao et al. (2021)	Salinity stress	PMC7906807	10.1155/2021/6289174	Table S5 · 100mM/CK	78	no	pvalue
+E127	Hao et al. (2021)	Salinity stress	PMC7906807	10.1155/2021/6289174	Table S5 · 200mM/100mM	53	no	pvalue
+E128	Guérin et al. (2021)	Drought stress	PMC8002965	10.3390/ijms22063111	Feuil1 · Combined Stress_6h vs Control	245	no	
+E129	Konstantinov et al. (2021)	Drought stress	PMC8123233	10.7717/peerj.11428	S3 - fold change · YP_24h / control	878	no	
+E129	Konstantinov et al. (2021)	Drought stress	PMC8123233	10.7717/peerj.11428	S3 - fold change · YP_6h / control	488	no	
+E129	Konstantinov et al. (2021)	Drought stress	PMC8123233	10.7717/peerj.11428	S3 - fold change · S29_24h / control	396	no	
+E129	Konstantinov et al. (2021)	Drought stress	PMC8123233	10.7717/peerj.11428	S3 - fold change · S29 water deficit / control	171	no	
+E129	Konstantinov et al. (2021)	Drought stress	PMC8123233	10.7717/peerj.11428	S3 - fold change · S29_6h / control	170	no	
+E129	Konstantinov et al. (2021)	Drought stress	PMC8123233	10.7717/peerj.11428	S3 - fold change · YP water deficit / control	85	no	
+E130	Yang et al. (2021)	Days to heading	PMC8220847	10.1186/s12864-021-07797-7	WHd-A2.0 vs MHd-A2.0 · Table - S2 Expression analysis and gene fucnction annotation of differential expression genes bet	12743	no	FDR
+E130	Yang et al. (2021)	Days to heading	PMC8220847	10.1186/s12864-021-07797-7	WHd-L2.0 vs MHd-L2.0 · Table - S2 Expression analysis and gene fucnction annotation of differential expression genes bet	6312	no	FDR
+E130	Yang et al. (2021)	Days to heading	PMC8220847	10.1186/s12864-021-07797-7	WHd-A3.5 vs MHd-A3.5 · Table - S2 Expression analysis and gene fucnction annotation of differential expression genes bet	1529	no	FDR
+E130	Yang et al. (2021)	Days to heading	PMC8220847	10.1186/s12864-021-07797-7	WHd-L3.5 vs MHd-L3.5 · Table - S2 Expression analysis and gene fucnction annotation of differential expression genes bet	984	no	FDR
+E131	Cui et al. (2021)	Tissue culture response and totipotency	PMC8358837	10.3389/fpls.2021.664933	mRNA.combine+拟南芥+水稻注释 · T3/T1	1800	no	P Value
+E131	Cui et al. (2021)	Tissue culture response and totipotency	PMC8358837	10.3389/fpls.2021.664933	mRNA.combine+拟南芥+水稻注释 · T3/T0	1574	no	P Value
+E131	Cui et al. (2021)	Tissue culture response and totipotency	PMC8358837	10.3389/fpls.2021.664933	mRNA.combine+拟南芥+水稻注释 · T2/T1	1306	no	P Value
+E131	Cui et al. (2021)	Tissue culture response and totipotency	PMC8358837	10.3389/fpls.2021.664933	mRNA.combine+拟南芥+水稻注释 · T2/T0	1195	no	P Value
+E131	Cui et al. (2021)	Tissue culture response and totipotency	PMC8358837	10.3389/fpls.2021.664933	mRNA.combine+拟南芥+水稻注释 · T3/T2	1113	no	P Value
+E131	Cui et al. (2021)	Tissue culture response and totipotency	PMC8358837	10.3389/fpls.2021.664933	mRNA.combine+拟南芥+水稻注释 · T1/T0	776	no	P Value
+E132	He et al. (2021)	Salinity stress	PMC8385717	10.3389/fgene.2021.724527	8 · Supplemental Table 8. The differentially expressed genes in response to salt stress in QM6 · Control, NaCl	9282	no	FDR
+E133	Zhang et al. (2021)	Nitrogen use efficiency	PMC8389668	10.3390/biology10080787	Upregulated (direction only)	4651	yes	
+E133	Zhang et al. (2021)	Nitrogen use efficiency	PMC8389668	10.3390/biology10080787	Downregulated	2252	no	padj
+E133	Zhang et al. (2021)	Nitrogen use efficiency	PMC8389668	10.3390/biology10080787	汇总	292	no	padj
+E134	Liu et al. (2021)	Male sterility and cytoplasmic male sterility	PMC8573241	10.3389/fpls.2021.727966	BINGO-down-regulated (direction only)	55	yes	
+E134	Liu et al. (2021)	Male sterility and cytoplasmic male sterility	PMC8573241	10.3389/fpls.2021.727966	BINGO-up-regulated (direction only)	48	yes	
+E135	Yue et al. (2021)	Salinity stress	PMC8647401	10.1186/s12870-021-03351-5	docx table 1 · TMYvsTY_log2FoldChange	218	no	
+E135	Yue et al. (2021)	Salinity stress	PMC8647401	10.1186/s12870-021-03351-5	docx table 1 · TMGvsTG_log2FoldChange	118	no	
+E136	Feng et al. (2021)	Grain selenium (Se)	PMC8656055	10.1186/s12870-021-03368-w	Se12hRvsSe0hR_deg_all	8632	no	padj
+E136	Feng et al. (2021)	Grain selenium (Se)	PMC8656055	10.1186/s12870-021-03368-w	Se3hRvsSe0hR_deg_all	5992	no	padj
+E136	Feng et al. (2021)	Grain selenium (Se)	PMC8656055	10.1186/s12870-021-03368-w	noDEP_DEG between Se0h and Se3h · Tran(log2fc)	583	no	
+E136	Feng et al. (2021)	Grain selenium (Se)	PMC8656055	10.1186/s12870-021-03368-w	DEP_noDEG between Se0h andSe12h · Tran(log2fc)	77	no	
+E136	Feng et al. (2021)	Grain selenium (Se)	PMC8656055	10.1186/s12870-021-03368-w	DEP_noDEG between Se3h andSe12h · Tran(log2fc)	50	no	
+E136	Feng et al. (2021)	Grain selenium (Se)	PMC8656055	10.1186/s12870-021-03368-w	DEP_noDEG between Se0h and Se3h · Tran(log2fc)	46	no	
+E136	Feng et al. (2021)	Grain selenium (Se)	PMC8656055	10.1186/s12870-021-03368-w	DEPDEG between Se0h and Se3h · Tran(log2fc)	41	no	
+E136	Feng et al. (2021)	Grain selenium (Se)	PMC8656055	10.1186/s12870-021-03368-w	all_diff_prot_sig · Se12hP.vs.Se0hP.log2FC	16	no	
+E137	Luo et al. (2021)	Heat stress	PMC8707964	10.3390/plants10122644	Table. S3 · Table S3.Trehalose responsive DEGs. · Yangmai log2FoldChange	194	no	
+E138	Guo et al. (2022)	Thousand grain weight	PMC8710830	10.1111/pbi.13704	WT-VS-TaCYP78A5 · Supplement Table S3-1 The differentially expressed genes between wild type wheat (WT) and transgenic l	2997	no	FDR
+E139	Hao et al. (2021)	Male sterility and cytoplasmic male sterility	PMC8718765	10.3389/fgene.2021.762332	Sheet1 · Table S20 Log2FC value of DEPs in A2 VS B2 in protein interaction network · log2FC (A2 VS B2)	151	no	
+E140	Arenas-M et al. (2021)	Heat stress	PMC8747107	10.3390/plants11010059	down	453	no	qval
+E140	Arenas-M et al. (2021)	Heat stress	PMC8747107	10.3390/plants11010059	down network (direction only)	136	yes	
+E140	Arenas-M et al. (2021)	Heat stress	PMC8747107	10.3390/plants11010059	up	118	no	qval
+E140	Arenas-M et al. (2021)	Heat stress	PMC8747107	10.3390/plants11010059	up network (direction only)	62	yes	
+E141	Yang et al. (2021)	Nitrogen use efficiency	PMC8792948	10.3389/fpls.2021.797260	Na vs Nn · Na, Nn	11164	no	qval
+E141	Yang et al. (2021)	Nitrogen use efficiency	PMC8792948	10.3389/fpls.2021.797260	Nr1 vs Nn · Nr, Nn	9342	no	qval
+E141	Yang et al. (2021)	Nitrogen use efficiency	PMC8792948	10.3389/fpls.2021.797260	Nr2 vs Nn · Nr, Nn	7353	no	qval
+E141	Yang et al. (2021)	Nitrogen use efficiency	PMC8792948	10.3389/fpls.2021.797260	Nr3 vs Nn · Nr, Nn	2378	no	qval
+E142	Guan et al. (2022)	Grain filling rate	PMC8869726	10.3390/biology11020281	Table S4 · DEGs between 2 DAP and 0 DAP	26683	no	P value
+E143	Ma et al. (2022)	Anthocyanin pigmentation of coleoptile, culm and auricle	PMC8888538	10.3389/fnut.2022.844337	Sheet1 · Table S6 Differentially expressed genes potentially involved in phenolic biosynthesis in HPm512 wheat grains co	297	no	pval
+E144	Yu et al. (2022)	Drought stress	PMC8950334	10.3390/ijms23063272	Supplemental Table S1 · Supplemental Table S1. Differentially expressed genes in RNA-seq data	2017	no	FDR
+E145	Kaur et al. (2022)	Nitrogen use efficiency	PMC9009086	10.3389/fgene.2022.853910	677_root_up · LOGFC2	738	no	p_value
+E145	Kaur et al. (2022)	Nitrogen use efficiency	PMC9009086	10.3389/fgene.2022.853910	677_shoot_up	657	no	p_value
+E145	Kaur et al. (2022)	Nitrogen use efficiency	PMC9009086	10.3389/fgene.2022.853910	703_shoot_upregulated	502	no	p_value
+E145	Kaur et al. (2022)	Nitrogen use efficiency	PMC9009086	10.3389/fgene.2022.853910	677_root_down	150	no	p_value
+E145	Kaur et al. (2022)	Nitrogen use efficiency	PMC9009086	10.3389/fgene.2022.853910	703_Shoot_downregulated	142	no	p_value
+E145	Kaur et al. (2022)	Nitrogen use efficiency	PMC9009086	10.3389/fgene.2022.853910	703_root_upregulated	91	no	p_value
+E145	Kaur et al. (2022)	Nitrogen use efficiency	PMC9009086	10.3389/fgene.2022.853910	677_shoot_down	76	no	p_value
+E146	Li et al. (2022)	Salinity stress	PMC9102796	10.3389/fpls.2022.856163	Supplementary Table S12 · Supplementary Table S12. Differential expressed TF genes in transgenic wheats upon NaCl stress	141	no	padj
+E146	Li et al. (2022)	Salinity stress	PMC9102796	10.3389/fpls.2022.856163	Supplementary Table S8 · Supplementary Table S8. EsMYB90 promotes expression of genes involved in antioxidant and cell w	89	no	padj
+E147	Tian et al. (2022)	Cold and frost stress	PMC9169401	10.1186/s12870-022-03654-1	-10℃vs5℃ · Tn_M, Tn	14176	no	qval
+E147	Tian et al. (2022)	Cold and frost stress	PMC9169401	10.1186/s12870-022-03654-1	-20℃vs5℃ · Tn_M, Tn	11954	no	qval
+E147	Tian et al. (2022)	Cold and frost stress	PMC9169401	10.1186/s12870-022-03654-1	-15℃vs5℃ · Tn_M, Tn	11625	no	qval
+E147	Tian et al. (2022)	Cold and frost stress	PMC9169401	10.1186/s12870-022-03654-1	-25℃vs5℃ · Tn_M, Tn	10988	no	qval
+E147	Tian et al. (2022)	Cold and frost stress	PMC9169401	10.1186/s12870-022-03654-1	0℃vs5℃	8441	no	qval
+E147	Tian et al. (2022)	Cold and frost stress	PMC9169401	10.1186/s12870-022-03654-1	-25℃vs5℃ · Tn_M, Tn	6954	no	
+E147	Tian et al. (2022)	Cold and frost stress	PMC9169401	10.1186/s12870-022-03654-1	0℃vs5℃	5976	no	
+E147	Tian et al. (2022)	Cold and frost stress	PMC9169401	10.1186/s12870-022-03654-1	-5℃vs5℃ · Tn_M, Tn	5533	no	qval
+E147	Tian et al. (2022)	Cold and frost stress	PMC9169401	10.1186/s12870-022-03654-1	-5℃vs5℃ · Tn_M, Tn	4585	no	
+E148	Ptošková et al. (2022)	Drought stress	PMC9178827	10.1186/s12870-022-03667-w	12870_2022_3667_MOESM4_ESM	3366	no	padj
+E148	Ptošková et al. (2022)	Drought stress	PMC9178827	10.1186/s12870-022-03667-w	12870_2022_3667_MOESM6_ESM	1204	no	padj
+E148	Ptošková et al. (2022)	Drought stress	PMC9178827	10.1186/s12870-022-03667-w	12870_2022_3667_MOESM5_ESM	366	no	padj
+E148	Ptošková et al. (2022)	Drought stress	PMC9178827	10.1186/s12870-022-03667-w	12870_2022_3667_MOESM3_ESM	104	no	padj
+E149	Backhaus et al. (2022)	Spike morphology	PMC9237664	10.1093/plphys/kiac156	Backhaus_et_al_2021_Supplemental_data_set_S1 · Summary of normalized gene expression, statistical analyses and k-means c	1330	no	padj
+E149	Backhaus et al. (2022)	Spike morphology	PMC9237664	10.1093/plphys/kiac156	Backhaus_et_al_2021_Supplemental_data_set_S1 · Summary of normalized gene expression, statistical analyses and k-means c	963	no	padj
+E149	Backhaus et al. (2022)	Spike morphology	PMC9237664	10.1093/plphys/kiac156	Backhaus_et_al_2021_Supplemental_data_set_S1 · Summary of normalized gene expression, statistical analyses and k-means c	886	no	padj
+E149	Backhaus et al. (2022)	Spike morphology	PMC9237664	10.1093/plphys/kiac156	Backhaus_et_al_2021_Supplemental_data_set_S1 · Summary of normalized gene expression, statistical analyses and k-means c	762	no	padj
+E149	Backhaus et al. (2022)	Spike morphology	PMC9237664	10.1093/plphys/kiac156	Backhaus_et_al_2021_Supplemental_data_set_S1 · Summary of normalized gene expression, statistical analyses and k-means c	623	no	padj
+E149	Backhaus et al. (2022)	Spike morphology	PMC9237664	10.1093/plphys/kiac156	Backhaus_et_al_2021_Supplemental_data_set_S1 · Summary of normalized gene expression, statistical analyses and k-means c	574	no	padj
+E149	Backhaus et al. (2022)	Spike morphology	PMC9237664	10.1093/plphys/kiac156	Backhaus_et_al_2021_Supplemental_data_set_S1 · Summary of normalized gene expression, statistical analyses and k-means c	560	no	padj
+E149	Backhaus et al. (2022)	Spike morphology	PMC9237664	10.1093/plphys/kiac156	Backhaus_et_al_2021_Supplemental_data_set_S1 · Summary of normalized gene expression, statistical analyses and k-means c	221	no	padj
+E149	Backhaus et al. (2022)	Spike morphology	PMC9237664	10.1093/plphys/kiac156	Backhaus_et_al_2021_Supplemental_data_set_S1 · Summary of normalized gene expression, statistical analyses and k-means c	149	no	padj
+E150	Tomás et al. (2022)	Heat stress	PMC9248373	10.3389/fpls.2022.842599	downreg cvsHT (direction only)	37	yes	
+E150	Tomás et al. (2022)	Heat stress	PMC9248373	10.3389/fpls.2022.842599	antequ up and down (direction only)	10	yes	
+E151	Lv et al. (2022)	Cold and frost stress	PMC9275158	10.1186/s12870-022-03718-2	Sheet1 · Supplementary Table 6 Significant differences in transcription factors between CK and MU	180	no	
+E152	Tian et al. (2022)	Heat stress	PMC9300156	10.1111/nph.17865	Table S6 · NA, not available · MutHS_Polysome vs WTHS_Polysome_log2FoldChange	4564	no	MutHS_Polysome vs WTHS_Polysome_padj
+E152	Tian et al. (2022)	Heat stress	PMC9300156	10.1111/nph.17865	Table S6 · NA, not available · MutHS_Total vs WTHS_Total_log2FoldChange	4097	no	MutHS_Total vs WTHS_Total_padj
+E152	Tian et al. (2022)	Heat stress	PMC9300156	10.1111/nph.17865	Table S6 · NA, not available · MutRE_Polysome vs WTRE_Polysome_log2FoldChange	3611	no	MutRE_Polysome vs WTRE_Polysome_padj
+E152	Tian et al. (2022)	Heat stress	PMC9300156	10.1111/nph.17865	Table S6 · NA, not available · MutCK_Total vs WTCK_Total_log2FoldChange	2210	no	MutCK_Total vs WTCK_Total_padj
+E152	Tian et al. (2022)	Heat stress	PMC9300156	10.1111/nph.17865	Table S6 · NA, not available · MutRE_Total vs WTRE_Total_log2FoldChange	1636	no	MutRE_Total vs WTRE_Total_padj
+E152	Tian et al. (2022)	Heat stress	PMC9300156	10.1111/nph.17865	Table S6 · NA, not available · MutCK_Polysome vs WTCK_Polysome_log2FoldChange	1005	no	MutCK_Polysome vs WTCK_Polysome_padj
+E153	Guo et al. (2022)	Gluten strength and content	PMC9323144	10.3390/ijms23147581	Table S3 · WT, R-Cp5	289	no	FDR
+E153	Guo et al. (2022)	Gluten strength and content	PMC9323144	10.3390/ijms23147581	Table S4 · WT, R-Cp5	150	no	FDR
+E154	Wielkopolan et al. (2022)	Wheat insect pests	PMC9367625	10.3390/cells11152342	a) local response	687	no	p-Value
+E154	Wielkopolan et al. (2022)	Wheat insect pests	PMC9367625	10.3390/cells11152342	a) local response	209	no	p-Value
+E154	Wielkopolan et al. (2022)	Wheat insect pests	PMC9367625	10.3390/cells11152342	a) local response · Starch and sucrose metabolism	165	no	P-Value
+E154	Wielkopolan et al. (2022)	Wheat insect pests	PMC9367625	10.3390/cells11152342	b) systemic response	142	no	p-Value
+E154	Wielkopolan et al. (2022)	Wheat insect pests	PMC9367625	10.3390/cells11152342	b) systemic response	64	no	p-Value
+E154	Wielkopolan et al. (2022)	Wheat insect pests	PMC9367625	10.3390/cells11152342	b) systemic response · Starch and sucrose metabolism	30	no	P-Value
+E154	Wielkopolan et al. (2022)	Wheat insect pests	PMC9367625	10.3390/cells11152342	Arkusz1 · larvae + bacteria (logFC)	23	no	
+E155	Zhang et al. (2022)	Drought stress	PMC9434867	10.1186/s12870-022-03799-z	upreguated DE genes · Additional file 7 Up-regulated differentially expressed (DE) genes underlying modulation of TaPYL4	1554	no	padjust
+E155	Zhang et al. (2022)	Drought stress	PMC9434867	10.1186/s12870-022-03799-z	downregulated DE genes · Additional file 8 Down-regulated differentially expressed (DE) genes underlying modulation of T	683	no	padjust
+E156	Liu et al. (2022)	Grain protein content	PMC9523790	10.3389/fpls.2022.935516	TABLE S6 · TABLE S6｜ Detailed information of 101 common DEGs in all three comparison groups · TH8vsTL8_log2FoldChange · 	96	no	TH8vsTL8_padj
+E157	Vaughan et al. (2022)	Anthocyanin pigmentation of coleoptile, culm and auricle	PMC9554643	10.1002/pld3.453	IP_DESeq2	145	no	P-value
+E157	Vaughan et al. (2022)	Anthocyanin pigmentation of coleoptile, culm and auricle	PMC9554643	10.1002/pld3.453	E_DESeq2	145	no	P-value
+E157	Vaughan et al. (2022)	Anthocyanin pigmentation of coleoptile, culm and auricle	PMC9554643	10.1002/pld3.453	OP_DESeq2	109	no	P-value
+E158	VanGessel et al. (2022)	Spike morphology	PMC9568521	10.1038/s41598-022-21571-z	S5 - Differential Expression · Supplementary Data 5 – Differential expression statistics for 82,019 genes expressed duri	10337	no	edger_padj_W1_W3.5
+E158	VanGessel et al. (2022)	Spike morphology	PMC9568521	10.1038/s41598-022-21571-z	S5 - Differential Expression · Supplementary Data 5 – Differential expression statistics for 82,019 genes expressed duri	10074	no	edger_padj_W1_W3.25
+E158	VanGessel et al. (2022)	Spike morphology	PMC9568521	10.1038/s41598-022-21571-z	S5 - Differential Expression · Supplementary Data 5 – Differential expression statistics for 82,019 genes expressed duri	9876	no	edger_padj_W1_W3.0
+E158	VanGessel et al. (2022)	Spike morphology	PMC9568521	10.1038/s41598-022-21571-z	S5 - Differential Expression · Supplementary Data 5 – Differential expression statistics for 82,019 genes expressed duri	5590	no	edger_padj_W2_W3.5
+E158	VanGessel et al. (2022)	Spike morphology	PMC9568521	10.1038/s41598-022-21571-z	S5 - Differential Expression · Supplementary Data 5 – Differential expression statistics for 82,019 genes expressed duri	5211	no	edger_padj_W2_W3.25
+E158	VanGessel et al. (2022)	Spike morphology	PMC9568521	10.1038/s41598-022-21571-z	S5 - Differential Expression · Supplementary Data 5 – Differential expression statistics for 82,019 genes expressed duri	5036	no	edger_padj_W2_W3.0
+E158	VanGessel et al. (2022)	Spike morphology	PMC9568521	10.1038/s41598-022-21571-z	S5 - Differential Expression · Supplementary Data 5 – Differential expression statistics for 82,019 genes expressed duri	4806	no	edger_padj_W1_W2
+E158	VanGessel et al. (2022)	Spike morphology	PMC9568521	10.1038/s41598-022-21571-z	S5 - Differential Expression · Supplementary Data 5 – Differential expression statistics for 82,019 genes expressed duri	1773	no	edger_padj_W3.0_W3.5
+E158	VanGessel et al. (2022)	Spike morphology	PMC9568521	10.1038/s41598-022-21571-z	S5 - Differential Expression · Supplementary Data 5 – Differential expression statistics for 82,019 genes expressed duri	629	no	edger_padj_W3.0_W3.25
+E158	VanGessel et al. (2022)	Spike morphology	PMC9568521	10.1038/s41598-022-21571-z	S5 - Differential Expression · Supplementary Data 5 – Differential expression statistics for 82,019 genes expressed duri	523	no	edger_padj_W3.25_W3.5
+E159	Li et al. (2022)	Drought stress	PMC9592863	10.3389/fpls.2022.1011064	Sheet1 · Supplementary Table S3 Expression and functional annotation of drought resistance-related DEGs · DTCK1_DTCK2_DT	877	no	
+E160	Pan et al. (2022)	Cold and frost stress	PMC9632429	10.3389/fgene.2022.1015673	DEGs	9301	no	
+E160	Pan et al. (2022)	Cold and frost stress	PMC9632429	10.3389/fgene.2022.1015673	DEGs	7862	no	
+E160	Pan et al. (2022)	Cold and frost stress	PMC9632429	10.3389/fgene.2022.1015673	DEGs	4501	no	
+E160	Pan et al. (2022)	Cold and frost stress	PMC9632429	10.3389/fgene.2022.1015673	DEGs	4357	no	
+E160	Pan et al. (2022)	Cold and frost stress	PMC9632429	10.3389/fgene.2022.1015673	DEGs	3857	no	padj_M
+E161	Liu et al. (2022)	Male sterility and cytoplasmic male sterility	PMC9693999	10.3390/ijms232214354	Supplementary Table S1 · Supplementary Table S1 252 differentially expressed genes in BFA99 VS DFA99 · D-FA99-TE, B-FA99	235	no	padj
+E162	Liu et al. (2022)	Nitrogen use efficiency	PMC9706392	10.3389/fpls.2022.1062575	Table S14 · Table S14 DEGs specially expressed in the A-NIL in response to N deficiency · Log2FC (LN_NILKN9204/NN_NILKN9	4218	no	p-value
+E162	Liu et al. (2022)	Root system architecture	PMC9706392	10.3389/fpls.2022.1062575	Table S5 · Table S5 DEGs between The A-NIL and the B-NIL under NN condition · Log2FC (NN_NILKN9204/NN_NILJ411)	3469	no	p-value
+E162	Liu et al. (2022)	Root system architecture	PMC9706392	10.3389/fpls.2022.1062575	Table S8 · Table S8 DEGs between The A-NIL and the B-NIL under LN condition · Log2FC (LN_NILKN9204/LN_NILJ411)	2640	no	p-value
+E162	Liu et al. (2022)	Nitrogen use efficiency	PMC9706392	10.3389/fpls.2022.1062575	Table S17 · Table S17 DEGs specially expressed in the B-NIL in response to N deficiency · Log2FC (LN_NILJ411/NN_NILJ411)	2411	no	p-value
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Na vs Nn · Na, Nn	11164	no	qval
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Nr1 vs Nn · Nr, Nn	9546	no	qval
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Na vs Nr3 · Na, Nr	8435	no	qval
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Nr2 vs Nn · Nr, Nn	7360	no	qval
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Nr1 vs Nr3	7111	no	qval
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Nr2 vs Nr3	4705	no	qval
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Na vs Nr2 · Na, Nr	2942	no	qval
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Nr3 vs Nn · Nr, Nn	2378	no	qval
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Nr1 vs Nr2	1456	no	qval
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Nr1 vs Nr2	995	no	
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Na vs Nr1 · Na, Nr	432	no	
+E163	Li et al. (2022)	Nitrogen use efficiency	PMC9713819	10.3389/fpls.2022.1012966	Na vs Nr1 · Na, Nr	305	no	qval
+E164	Li et al. (2022)	Plant-microbe interaction (PGPR)	PMC9774571	10.3390/antiox11122390	DEGs in Cd10 vs CK · logFC(Cd10 vs CK)	2902	no	PValue
+E164	Li et al. (2022)	Plant-microbe interaction (PGPR)	PMC9774571	10.3390/antiox11122390	DEGs in GM vs CK	1789	no	PValue
+E164	Li et al. (2022)	Plant-microbe interaction (PGPR)	PMC9774571	10.3390/antiox11122390	DEGs in GM+Cd10 vs Cd10 · logFC(GM+Cd10 vs Cd10)	636	no	PValue
+E165	Puccio et al. (2023)	Plant-microbe interaction (PGPR)	PMC9810663	10.1038/s41598-022-26903-7	Table_S1	512	no	
+E166	Zhao et al. (2023)	Tiller number	PMC9829390	10.1111/pbi.13930	Table S6 · Table S6 Significantly differentially expressed genes between the transgenic and WT plants	5442	no	padj
+E167	Benaouda et al. (2023)	Days to heading	PMC9835304	10.1186/s12870-022-03986-y	SAM_up_207vs152_tp3	3542	no	FDR
+E167	Benaouda et al. (2023)	Days to heading	PMC9835304	10.1186/s12870-022-03986-y	SAM_up_207vs152_tp1	1539	no	FDR
+E167	Benaouda et al. (2023)	Days to heading	PMC9835304	10.1186/s12870-022-03986-y	SAM_up_207vs152_tp2	1337	no	FDR
+E167	Benaouda et al. (2023)	Days to heading	PMC9835304	10.1186/s12870-022-03986-y	Tabelle1	813	no	FDR
+E167	Benaouda et al. (2023)	Days to heading	PMC9835304	10.1186/s12870-022-03986-y	Tabelle1	427	no	FDR
+E168	Zhao et al. (2023)	Gluten strength and content	PMC9857648	10.3390/foods12020361	Table S10 · Table S10 Transcription factors identified in transcriptome and proteome at different stages	21	no	Q value
+E169	Yao et al. (2022)	Cold and frost stress	PMC9878610	10.3389/fpls.2022.1099677	Supplemental table S2 · Supplemental table S2. Differentially expressed hormone and signal transduction-related genes co	115	no	J2vsJ1_padj
+E169	Yao et al. (2022)	Cold and frost stress	PMC9878610	10.3389/fpls.2022.1099677	Supplemental table S3 · Supplemental table S3. Differentially expressed transcription factors shared by all time points 	110	no	J2vsJ1_padj
+E170	Gabay et al. (2023)	Root system architecture	PMC9892559	10.1038/s41467-023-36248-y	Fig 6-5 · 6 DAG (Figure 6A, 6C and 6E)	2116	no	padj
+E170	Gabay et al. (2023)	Root system architecture	PMC9892559	10.1038/s41467-023-36248-y	Fig 6-5 · 16 DAG (Figure 6B, 6D and 6E)	1705	no	padj
+E170	Gabay et al. (2023)	Root system architecture	PMC9892559	10.1038/s41467-023-36248-y	Fig 6-11 · 20 DAG	1432	no	padj
+E170	Gabay et al. (2023)	Root system architecture	PMC9892559	10.1038/s41467-023-36248-y	Fig 6-4 · 16 DAG (Figure 6B)	1338	no	padj
+E170	Gabay et al. (2023)	Root system architecture	PMC9892559	10.1038/s41467-023-36248-y	Fig 6-4 · 6 DAG (Figure 6A)	711	no	padj
+E170	Gabay et al. (2023)	Root system architecture	PMC9892559	10.1038/s41467-023-36248-y	Fig 6-11 · 6 DAG	597	no	padj
+E171	Andleeb et al. (2023)	Nitrogen use efficiency	PMC9911049	10.1093/g3journal/jkac275	jkac275_supplementary_table_s6	5520	no	padj
+E172	Kalaipandian et al. (2023)	Heat stress	PMC9967677	10.3390/ijms24043099	WT (control v heat)_up · Supplementary Table S2. Differential expression of genes in response to heat in wild-type (WT; 	1625	no	
+E172	Kalaipandian et al. (2023)	Heat stress	PMC9967677	10.3390/ijms24043099	TaHsfC2a (control v heat)_up · Differential expression of genes in response to heat in TaHsfC2a (upregulated genes; ≥2 l	1484	no	
+E173	Sun et al. (2023)	Tiller number	PMC9989183	10.3389/fpls.2023.1142779	Mutant-vs-Fielder-diff-q-val-0. · Table S4 Differentially expressed genes	7471	no	q-value
