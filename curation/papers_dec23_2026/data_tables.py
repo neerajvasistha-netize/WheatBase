@@ -1,0 +1,111 @@
+"""Hand-transcribed tables from the twelve papers supplied on 23 Dec 2026 (the owner's PDFs).
+Every value is as printed in the paper; nothing is invented. Positions: Mb unless stated."""
+
+# ---------------------------------------------------------------- Abdolmalaki et al. 2026 (BMC Plant Biol), Tables 2-5
+# (trait key, treatment mg Cd/kg, marker system, marker, chr, bp (RefSeq v1.0), P, MAF)
+CD = [
+ ('straw',10,'SNP','989965-20-T/C','5A',693604856,'2.47E-06','0.06508876'),
+ ('straw',10,'SNP','1214953-27-T/C','6A',478107129,'8.58E-06','0.10059172'),
+ ('straw',10,'SNP','1685035-5-C/T','7D',56249021,'2.48E-05','0.10059172'),
+ ('straw',5,'Silico','2,356,896','2A',591605993,'2.08E-05','0.2366864'),
+ ('straw',5,'Silico','4,410,806','4B',639234956,'2.75E-06','0.2662722'),
+ ('straw',5,'Silico','1,089,229','7A',49875930,'4.49E-06','0.2573964'),
+ ('straw',10,'Silico','1,043,684','4A',673115862,'8.01E-06','0.1597633'),
+ ('straw',10,'Silico','3,384,727','6B',43594701,'3.11E-05','0.1745562'),
+ ('grain',5,'SNP','3957169-43-A/C','4D',381888916,'2.07E-06','0.118343195'),
+ ('grain',5,'SNP','2276397-44-G/C','7A',538746581,'1.40E-05','0.073964497'),
+ ('grain',5,'Silico','1,286,183','4B',182099089,'6.63E-05','0.352071'),
+ ('grain',10,'SNP','1010866-35-A/G','2D',435071770,'1.45E-07','0.05621302'),
+ ('grain',10,'SNP','1119379-46-C/T','4B',10579590,'2.63E-09','0.14201183'),
+ ('grain',10,'SNP','1054888-59-T/G','4B',654440058,'3.04E-05','0.49408284'),
+ ('grain',10,'SNP','1003887-25-A/T','5A',438408501,'2.22E-05','0.20118343'),
+ ('grain',10,'SNP','1235052-61-G/C','6A',16702375,'2.53E-05','0.36686391'),
+ ('grain',10,'Silico','1,164,339','2A',136971263,'4.69E-05','0.3550296'),
+ ('grain',10,'Silico','2,291,751','7B',741207142,'4.40E-05','0.3136095'),
+ ('AFgs',5,'SNP','3957169-43-A/C','4D',381888916,'1.79E-06','0.1183432'),
+ ('AFgs',5,'SNP','2276397-44-G/C','7A',538746581,'1.37E-05','0.0739645'),
+ ('AFgs',10,'SNP','1023469-11-C/T','2B',639518720,'1.69E-07','0.22189349'),
+ ('AFgs',10,'SNP','1124765-16-G/A','4A',740455092,'1.10E-05','0.09467456'),
+ ('AFgs',10,'SNP','4988945-14-C/A','4D',461785699,'1.71E-05','0.09467456'),
+ ('AFgs',10,'SNP','3533035-10-T/C','6B',217469027,'9.54E-06','0.19526627'),
+ ('AFgs',10,'SNP','3030698-14-G/A','6D',23693461,'2.89E-07','0.07988166'),
+ ('AFgs',5,'Silico','2,288,897','4A',67172236,'7.43E-05','0.1863905'),
+ ('AFgs',5,'Silico','3,959,140','5B',447626896,'6.39E-05','0.1005917'),
+ ('AFgs',5,'Silico','1,096,866','5B',687223781,'1.87E-05','0.352071'),
+ ('AFgs',10,'Silico','984,548','1B',38189875,'1.43E-07','0.295858'),
+ ('AFgs',10,'Silico','1,057,661','4A',581472372,'4.44E-06','0.2278107'),
+ ('TFgs',5,'SNP','1092414-27-G/A','2A',723577101,'3.16E-06','0.12721893'),
+ ('TFgs',5,'SNP','1009474-23-G/A','5D',376800716,'4.66E-06','0.26035503'),
+ ('TFgs',5,'SNP','3021829-24-C/T','6A',184371714,'8.04E-06','0.07988166'),
+ ('TFgs',10,'SNP','4260609-17-A/G','1B',612921198,'2.82E-05','0.15680473'),
+ ('TFgs',10,'SNP','3941715-8-C/G','1D',390665355,'5.60E-05','0.06804734'),
+ ('TFgs',10,'SNP','985800-25-G/A','3D',546713870,'4.06E-05','0.13017751'),
+ ('TFgs',10,'SNP','1000564-23-G/A','5B',655017023,'2.43E-07','0.32840237'),
+ ('TFgs',10,'SNP','1093621-44-T/A','7D',627525794,'1.21E-06','0.07988166'),
+ ('TFgs',5,'Silico','3,534,445','3B',326408872,'2.17E-06','0.1745562'),
+ ('TFgs',5,'Silico','1,242,522','7A',700776613,'1.80E-06','0.147929'),
+ ('TFgs',5,'Silico','3,960,499','2B',754568889,'4.16E-09','0.2544379'),
+ ('TFgs',10,'Silico','1,126,923','7B',707675813,'6.57E-06','0.4171598'),
+]
+
+# ---------------------------------------------------------------- Sidhu et al. 2026 (BMC Plant Biol), Tables 5-7, RefSeq v2.1 (Mbp)
+# (trait, QTL, genetic chr, lead genetic cM, [(marker, physical chr, Mbp, P, R2 %)], environments, models, previously reported)
+SIDHU = [
+ ('Int2L','QTLint2l-umb-4B.1','4B',55.55,[('BobWhite_rep_c49034_167','4B',40.77,'2.0651E-5',4.3),('BobWhite_rep_c49034_132','4D',26.30,'2.88E-05',4.4),('BobWhite_s64797_152','4D',26.30,'3.53E-05',4.3),('BS00021984_51','4B',38.23,'1.89E-04',3.4)],'GH22','T-GLM, T-MLM, G-GLM, G-MLM, G-MLMM, G-FarmCPU',True),
+ ('Int2L','QTLint2l-umb-4B.2','4B',47.28,[('RAC875_c65971_317','4B',28.56,'1.34E-04',3.5)],'GH22, WPG24','T-GLM, T-MLM, G-GLM, G-MLM, G-MLMM',True),
+ ('Int2L','QTLint2l-umb-4B.3','4B',60.39,[('wsnp_Ex_c14026_21924297','4B',40.76,'2.12E-05',4.4)],'GH22','T-GLM, T-MLM, G-GLM, G-MLM, G-MLMM, G-FarmCPU',True),
+ ('Int2L','QTLint2l-umb5A','5A',15.61,[('GENE-3138_69','5D',201.84,'1.8851E-5',3.3)],'not detected in individual environments','T-GLM, G-MLMM',False),
+ ('Int2L','QTLint2l-umb7D','7D',108.10,[('D_GA8KE-S401ANMPM_140','7D',96.24,'1.8851E-6',3.2)],'not detected in individual environments','T-GLM, G-MLMM',False),
+ ('Int1DM','QTLint1dm-umb-3B','3B',67.45,[('TA004038-0552','3B',158.30,'2.74E-04',5.5)],'not detected in individual environments','T-GLM, G-GLM',False),
+ ('Int1DM','QTLint1dm-umb-4A','4A',121.56,[('BS00022395_51','Un',240.30,'5.18E-05',6.4)],'WPG24','T-MLM, G-GLM, G-MLM, G-MLMM, G-FarmCPU',False),
+ ('Int1DM','QTLint1dm-umb-5A','5A',89.56,[('Excalibur_c7729_144','5A',587.26,'6.46E-05',6.6)],'GH22','T-GLM, G-GLM',True),
+ ('Int2DM','QTLint2dm-umb-1B','1B',109.70,[('BobWhite_c2844_569','1B',643.99,'1.61E-05',7.1),('BS00039135_51','1B',643.99,'2.10E-05',7.1),('JD_c3082_514','1B',639.06,'2.38E-05',6.8),('BobWhite_c20621_541','1B',637.89,'2.14E-05',5.1)],'GH22','T-MLM, G-GLM, G-MLM, G-MLMM, G-FarmCPU',False),
+ ('Int2DM','QTLint2dm-umb-3A','3A',173.15,[('BS00022419_51','3A',732.92,'1.52E-04',5.9)],'GH22','T-GLM, G-GLM',False),
+ ('Int2DM','QTLint2dm-umb-3B.1','3B',67.45,[('TA004038-0552','3B',158.30,'1.12E-04',6.1)],'WPG24','T-GLM, G-GLM, G-FarmCPU',False),
+ ('Int2DM','QTLint2dm-umb-3B.2','3B',107.15,[('RFL_Contig4186_914','3B',788.06,'9.58E-05',6.4),('Tdurum_contig59953_220','3B',788.06,'3.02E-04',5.5)],'GH22','T-MLM, G-GLM, G-MLM, G-MLMM, G-FarmCPU',False),
+ ('Int2DM','QTLint2dm-umb-4A','4A',121.56,[('BS00022395_51','Un',240.30,'6.51E-05',6.1)],'WPG24','T-MLM, G-GLM, G-MLM, G-MLMM, G-FarmCPU',False),
+ ('Int2DM','QTLint2dm-umb-6B','6B',66.56,[('BobWhite_c22638_135','6B',505.25,'1.18E-04',5.7)],'WPG22','T-GLM, G-GLM',True),
+ ('Int2DM','QTLint2dm-umb-7A','7A',228.37,[('RAC875_c38483_151','7D',641.70,'1.99E-04',5.8)],'not detected in individual environments','T-GLM, G-GLM, G-FarmCPU',False),
+ ('Int1FW','QTLint1fw-umb-1B','1B',109.70,[('BobWhite_c2844_569','1B',643.99,'1.51E-05',9.6),('BS00039135_51','1B',643.99,'1.75E-05',9.6),('JD_c3082_514','1B',639.06,'3.46E-05',8.8)],'GH22','T-MLM, G-GLM, G-MLM, G-MLMM, G-FarmCPU',False),
+ ('Int1FW','QTLint1fw-umb2B.1','2B',19.16,[('wsnp_Ra_c1501_2991585','2B',7.35,'9.63E-05',8.0)],'not detected in individual environments','T-GLM, G-GLM',False),
+ ('Int1FW','QTLint1fw-umb2B.2','2B',99.16,[('RAC875_s119681_325','2B',391.24,'1.09E-04',7.7),('wsnp_Ex_c9133_15199135','2B',398.09,'1.96E-04',7.3)],'not detected in individual environments','T-MLM, G-GLM',False),
+ ('Int1FW','QTLint1fw-umb4A','4A',114.46,[('Kukri_c17962_447','4A',687.56,'1.25E-04',7.8),('TA004912-0408','4A',689.80,'1.55E-04',7.5),('Ra_c16330_1197','7D',36.76,'2.21E-04',7.1),('Kukri_c17962_570','4A',689.73,'2.61E-04',7.1)],'GH22','T-GLM, G-GLM, G-MLMM',False),
+ ('Int1FW','QTLint1fw-umb5B','5B',38.50,[('BobWhite_c18554_76','5B',65.77,'6.56E-05',8.3)],'not detected in individual environments','T-MLM, G-GLM',True),
+ ('Int2FW','QTLint2fw-umb1B','1B',108.36,[('JD_c3082_514','1B',639.06,'3.7631E-6',9.9),('BobWhite_c2844_569','1B',643.99,'3.8865E-6',9.9),('BS00039135_51','1B',643.99,'4.846E-6',9.9)],'GH22, WPG22, WPG23','T-MLM, G-GLM, G-MLM, G-MLMM, G-FarmCPU',False),
+ ('Int2FW','QTLint2fw-umb1A.1','1A',92.00,[('wsnp_Ex_c9722_16062937','1A',521.21,'5.8321E-6',9.5),('BS00065430_51','1A',525.81,'6.9987E-5',7.9)],'GH22','T-MLM, G-GLM, G-MLM, G-MLMM, G-FarmCPU',False),
+ ('Int2FW','QTLint2fw-umb1A.2','1A',102.32,[('wsnp_CAP7_c3472_1623955','1A',535.99,'4.7986E-5',8.3)],'GH22','T-GLM, G-GLM',False),
+ ('Int2FW','QTLint2fw-umb2A.1','2A',177.44,[('Ra_c1757_256','2A',777.09,'2.4841E-5',8.8),('BS00012942_51','2A',777.08,'7.8296E-5',7.5)],'GH22','T-GLM, G-GLM, G-FarmCPU',False),
+ ('Int2FW','QTLint2fw-umb2A.2','2A',103.62,[('Kukri_c57491_156','2B',449.34,'1.3038E-4',7.2),('wsnp_Ex_rep_c66809_65185323','2A',506.71,'9.3394E-5',7.5)],'WPG24','T-MLM, G-GLM, G-MLM, G-MLMM',False),
+ ('Int2FW','QTLint2fw-umb4A','4A',126.26,[('Kukri_c46302_194','2B',630.80,'3.0969E-5',8.3)],'not detected in individual environments','T-GLM, G-GLM, G-FarmCPU',False),
+ ('Int2FW','QTLint2fw-umb4B','4B',40.25,[('wsnp_Ex_c6739_11646407','4B',18.98,'1.1347E-4',7.2),('RAC875_c12959_869','4B',19.19,'1.2382E-4',7.0)],'GH22','T-GLM, G-GLM',False),
+ ('Int2FW','QTLint2fw-umb5B','5B',38.50,[('BobWhite_c18554_76','5B',65.77,'3.3865E-5',8.2)],'not detected in individual environments','T-GLM, G-GLM, G-FarmCPU',True),
+ ('Int2FW','QTLint2fw-umb6B','6B',66.56,[('BobWhite_c22638_135','6B',505.25,'2.1311E-4',6.5)],'WPG22','T-GLM, G-GLM',True),
+ ('Int2FW','QTLint2fw-umb7A.1','7A',125.83,[('BS00047691_51','7A',121.98,'2.0672E-5',8.5)],'GH22','T-GLM, G-GLM, G-FarmCPU',False),
+ ('Int2FW','QTLint2fw-umb7A.2','7A',193.77,[('BS00087915_51','7A',675.36,'6.967E-5',7.5)],'not detected in individual environments','T-GLM, G-GLM, G-FarmCPU',False),
+]
+
+# ---------------------------------------------------------------- Cao et al. 2026 (Agriculture 16:2734), Table 5 (RefSeq v1.0, bp)
+CAO = [
+ ('SL, GI, GR, GP','2A',29262070,'1.15E-18',5.87),
+ ('GI, GR, GP','6B',520245910,'2.09E-08',2.10),
+ ('GI, GP','3A',516732720,'3.78E-08',1.66),
+ ('SDW, SFW','5A',405014899,'4.94E-05',3.05),
+ ('SDW, SFW','5A',510555057,'9.20E-05',4.38),
+ ('SDW, SFW','5A',510555224,'9.20E-05',4.38),
+ ('SDW, SFW','5A',510555664,'9.20E-05',4.38),
+ ('SDW, SFW','5A',510555938,'9.20E-05',4.38),
+ ('SDW, SFW','5A',510912197,'9.20E-05',4.38),
+ ('SDW, SFW','5A',511871332,'1.28E-05',5.2),
+ ('SDW, SFW','5A',511879083,'1.28E-05',5.2),
+ ('GI, RFW','5A',703406425,'9.07E-06',4.95),
+ ('GI, GR','5B',699391143,'5.82E-06',1.08),
+]
+
+# ---------------------------------------------------------------- Lv et al. 2026 (Plant Biotechnol J 24:5911-5926): loci named with Mb intervals in the main text only
+# (trait key, chr, start Mb, end Mb, co-mapped metabolite as stated in the text)
+LV = [
+ ('roundness','4A',621.84,624.69,'gibberellin A4 (GA4); the Figure 4 legend gives the interval as 621.84-624.97 Mb'),
+ ('roundness','1A',20.99,21.19,'salicylic acid (SA)'),
+ ('dst','1D',408.07,416.22,'metabolite n03958'),
+ ('length','2B',773.35,773.71,'the lipid-metabolism metabolite 2-amino-1,3,4-octadecanetriol (S18-0043)'),
+]
