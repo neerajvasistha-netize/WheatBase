@@ -4904,13 +4904,100 @@ function asTools(){return [
   execute:i=>{const P={major_genes:"sgene",meta_qtl:"pmq",meta_gwas:"pmg",mega_loci:"pmi",primer_design:"pcr",kasp:"kasp",caps:"caps",genes:"genes",enrichment:"enrich",expression:"expr",mirna_finder:"mirfind",mirna_targets:"mirtgt",promoter_finder:"promo"};const V={home:"#browse",region_search:"#region",candidate_gene_mapping:"#finemap",genome_browser:"#sequence",downloads:"#downloads"};
    if(i.tool==="tour"){startTour();return {opened:"tour"};}if(i.tool==="contribute"){window.WTM_contribute&&WTM_contribute("new");return {opened:i.tool};}if(i.tool==="join_group"){window.WTM_contribute&&WTM_contribute("join");return {opened:i.tool};}
    if(V[i.tool]){location.hash=V[i.tool];return {opened:i.tool};}const pn=P[i.tool];if(!pn)return {error:"unknown tool"};const g=tgGroupOf(pn);TG.grp=g;TG.pane=pn;location.hash="#"+g;setTimeout(()=>tTab(pn),80);return {opened:i.tool};}}];}
+/* ---------- Search that works without Claude (website, and fallback on the Claude page) ---------- */
+const NORM=s=>String(s==null?"":s).toLowerCase().replace(/[“”"'`’]/g,"").replace(/[–—−]/g,"-").replace(/\s+/g," ").trim();
+const AS_TOOLS=[
+ ["meta_qtl","Meta-QTL analysis",/meta[\s-]*qtl|\bmqtl\b/],
+ ["meta_gwas","Meta-GWAS analysis",/meta[\s-]*gwas/],
+ ["mega_loci","Mega locus viewer",/mega[\s-]*loc/],
+ ["major_genes","Major genes explorer",/major[\s-]*gene|gene catalog/],
+ ["region_search","Genomic interval search",/(region|interval)[\s-]*search|genomic interval/],
+ ["candidate_gene_mapping","Candidate gene mapping",/candidate[\s-]*gene/],
+ ["genome_browser","Genome browser and BLAST",/genome[\s-]*browser|\bblast\b/,1],
+ ["primer_design","Primer design",/primer|\bpcr\b/],
+ ["kasp","KASP marker design",/\bkasp\b/],
+ ["caps","CAPS marker design",/\bd?caps\b/,1],
+ ["genes","Gene lists",/gene[\s-]*lists?|genes in (a |the )?region/,1],
+ ["enrichment","Enrichment analysis",/enrichment|go[\s-]*terms?/],
+ ["mirna_targets","miRNA targets",/mirna[\s-]*target|micro[\s-]*rna[\s-]*target/],
+ ["mirna_finder","miRNA finder",/mirna|micro[\s-]*rna/],
+ ["promoter_finder","Promoter finder",/promoter/],
+ ["expression","In-silico expression",/expression|\bdegs?\b|rna[\s-]*seq/,1],
+ ["downloads","Downloads",/download|\bcsv\b|\bbed\b|\bgff3?\b|\bfasta\b/,1],
+ ["contribute","Contribute a record",/contribute|submit (a )?record|add (a )?record/],
+ ["join_group","Join the WheatBase group",/\bjoin\b/,1],
+ ["tour","Guided tour",/\btour\b|\bguide\b|\bhelp\b/],
+ ["home","Home map and records",/^(home|map|browse|records?)$/]];
+const AS_ALIAS=[[/yellow[\s-]*rust/,"Stripe rust"],[/brown[\s-]*rust/,"Leaf rust"],[/black[\s-]*rust/,"Stem rust"],[/\bfhb\b|\bscab\b/,"Fusarium head blight"],[/\bstb\b/,"Septoria tritici blotch"],[/\bsnb\b/,"Septoria nodorum blotch"],[/\bpm\b/,"Powdery mildew"]];
+const AS_STOP=new Set("show me find list give open the a an of for on in at to and or with by from that are is which what where how many much all any about between please display see search look up qtl qtls gene genes locus loci record records marker markers mapped mapping region regions chromosome chr mb analysis tool tools cloned designated named susceptibility gwas mta mtas qtn qtns bsa who has have there can you i my want need do does tell summary summarise summarize overview".split(" "));
+const AS_CLS_NAME={CG:"cloned gene",SG:"susceptibility gene",DG:"designated gene",QTL:"QTL",MTA:"marker-trait association",QTN:"QTN",BSA:"BSA region",MQTL:"meta-QTL"};
+const fmtN=n=>Number(n).toLocaleString("en-US");
+function asRich(lines,btns){const d=document.createElement("div");d.className="as-m as-a";(lines||[]).forEach((t,i)=>{const p=document.createElement("div");if(i)p.style.marginTop="5px";p.textContent=t;d.appendChild(p);});
+  if(btns&&btns.length){const row=document.createElement("div");row.style.cssText="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap";btns.forEach(([t,f])=>{const b=document.createElement("button");b.type="button";b.className="btn";b.textContent=t;b.onclick=f;row.appendChild(b);});d.appendChild(row);}
+  $("#asLog").appendChild(d);$("#asLog").scrollTop=1e9;return d;}
+function asTraitsIn(ql){const names=DISN(),low=names.map(n=>n.toLowerCase()),hit=new Set();let rest=" "+ql+" ";
+  AS_ALIAS.forEach(([re,n])=>{if(re.test(rest)&&names.includes(n)){hit.add(n);rest=rest.replace(re," ");}});
+  names.map((n,i)=>[n,low[i]]).filter(x=>x[1].length>=4).sort((a,b)=>b[1].length-a[1].length).forEach(([n,l])=>{const k=rest.indexOf(l);if(k>=0){hit.add(n);rest=rest.replace(l," ");}});
+  return {hit:[...hit],rest};}
+function asParse(q){const ql=NORM(q);let rest=" "+ql+" ";const P={ql,chr:null,from:null,to:null,cls:new Set(),traits:[],tokens:[],fromTokens:false,section:null};
+  const mc=rest.match(/(?:^|[\s(])(?:chr(?:omosome)?\s*)?([1-7][abd])(?=[\s,.;:)?!]|$)/);
+  if(mc){P.chr=mc[1].toUpperCase();rest=rest.replace(mc[0]," ");const mr=rest.match(/(\d+(?:\.\d+)?)\s*(?:mb)?\s*(?:-|to|and|until)\s*(\d+(?:\.\d+)?)\s*(?:mb)?/);if(mr){P.from=Math.min(+mr[1],+mr[2]);P.to=Math.max(+mr[1],+mr[2]);rest=rest.replace(mr[0]," ");}}
+  const gene=/\bgenes?\b/.test(rest);
+  [[/\bcloned\b/,"CG"],[/\bdesignated\b|\bnamed gene/,"DG"],[/\bsusceptib\w*|\bsensitivity/,"SG"],[/\bqtls?\b/,"QTL"],[/\bmtas?\b|\bgwas\b|marker[\s-]*trait/,"MTA"],[/\bqtns?\b/,"QTN"],[/\bbsa\b|\bbsr[\s-]*seq|\bqtl[\s-]*seq/,"BSA"]].forEach(([re,c])=>{if(re.test(rest)){P.cls.add(c);rest=rest.replace(re," ");}});
+  if(!P.cls.size&&gene)["CG","DG","SG"].forEach(c=>P.cls.add(c));
+  const T=asTraitsIn(rest);P.traits=T.hit;rest=T.rest;
+  const toks=rest.split(/[^a-z0-9._-]+/).map(t=>t.replace(/^[._-]+|[._-]+$/g,"")).filter(t=>t&&!AS_STOP.has(t)&&!/^\d+(\.\d+)?$/.test(t));
+  if(!P.traits.length&&toks.length){
+    const secs=[...new Set(DIS.map(d=>d[2]))],joined=toks.join(" "),sec=secs.find(s=>s.toLowerCase()===joined||s.toLowerCase()===joined.replace(/s$/,""));
+    if(sec){P.traits=DIS.filter(d=>d[2]===sec).map(d=>d[0]);P.section=sec;}
+    else{const c=DISN().filter(n=>{const l=n.toLowerCase();return toks.every(t=>t.length>=3&&l.includes(t));});if(c.length){P.traits=c;P.fromTokens=true;}}}
+  P.tokens=(P.traits.length&&(P.fromTokens||P.section))?[]:toks;return P;}
+let ASX=null;
+function asText(r){const k=r.source;ASX=ASX||{};const ss=ASX[k]!==undefined?ASX[k]:(ASX[k]=(typeof srcShort==="function"?srcShort(k):"")||"");return NORM([r.name,r.marker,k,ss,donorOf(r),r.disease,r.species,r.country,r.note].join(" "));}
+function asShow(o){asTools().find(t=>t.name==="show_on_map").execute({diseases:o.diseases,chr:o.chr,from_mb:o.from,to_mb:o.to,query:o.query});const S=window.WTM_clsSel;if(S){S.clear();(o.cls||[]).forEach(c=>S.add(c));window.WTM_clsSync&&window.WTM_clsSync();}setTimeout(()=>{try{renderLegend();renderTable();}catch(e){}},120);}
+function asToolReply(t){const open=()=>asTools().find(x=>x.name==="open_tool").execute({tool:t[0]});open();
+  asRich([t[0]==="tour"?"Starting the guided tour.":"Opened "+t[1]+"."],[["Open again",open]]);}
+function asLocalReply(q){try{asLocalCore(q);}catch(e){asAdd("as-a","Sorry, that search did not work ("+(e&&e.message||"error")+"). Try a trait, a gene or marker name, or a region such as “2B 600-700 Mb”.");}}
+function asLocalCore(q){
+  const ql=NORM(q);const P=asParse(q);
+  const hasPlace=!!(P.chr||P.traits.length);
+  const exact=P.traits.length&&!P.fromTokens&&!P.section;
+  const tool=AS_TOOLS.find(t=>t[2].test(ql)&&!(t[3]&&exact));
+  if(tool&&!(P.chr&&P.from!=null)){asToolReply(tool);return;}
+  if(/how many|summary|overview|statistics|\bstats?\b/.test(ql)&&!hasPlace&&!P.tokens.length&&!P.cls.size){
+    const S=asTools().find(t=>t.name==="atlas_summary").execute({});const top=Object.entries(S.by_disease).sort((a,b)=>b[1]-a[1]).slice(0,8).map(([k,v])=>k+" "+fmtN(v)).join(", ");
+    asRich([fmtN(S.records)+" records in the atlas: "+Object.entries(S.by_class).sort((a,b)=>b[1]-a[1]).map(([k,v])=>k+" "+fmtN(v)).join(", ")+".","Largest traits: "+top+"."],[["Open the map and table",()=>{location.hash="#browse";}]]);return;}
+  if(!hasPlace&&!P.tokens.length&&!P.cls.size){asRich(["I could not match that to a trait, a region, a record or a tool. Try a trait (“stripe rust”, “grain colour”), a gene, marker or study name (“Lr34”, “Fhb1”), a region (“2B 600-700 Mb”), or a tool (“Meta-QTL”, “primer design”, “KASP”)."],[["Guided tour",()=>asTools().find(x=>x.name==="open_tool").execute({tool:"tour"})]]);return;}
+  const dset=P.traits.length?new Set(P.traits):null;let L=Object.values(st.reports);
+  L=L.filter(r=>(!dset||dset.has(r.disease))&&(!P.chr||r.chr===P.chr)&&(!P.cls.size||P.cls.has(r.cls)));
+  if(P.from!=null)L=L.filter(r=>{const p=pos(r,MAIN);return p!=null&&p>=P.from&&p<=P.to;});
+  if(P.tokens.length)L=L.filter(r=>{const t=asText(r);return P.tokens.every(k=>t.includes(k));});
+  const what=[];if(P.section)what.push(P.section.toLowerCase()+" traits");else if(P.traits.length&&P.traits.length<=3)what.push(P.traits.join(", "));else if(P.traits.length)what.push(P.traits.length+" matching traits");
+  if(P.cls.size)what.push([...P.cls].map(c=>AS_CLS_NAME[c]||c).join(" or ")+" records");if(P.tokens.length)what.push("“"+P.tokens.join(" ")+"”");
+  if(P.chr)what.push("on "+P.chr+(P.from!=null?" "+P.from+"–"+P.to+" Mb":""));
+  const desc=what.join(" · ");
+  if(!L.length){asRich(["No record matched "+desc+". Check the spelling, use fewer words, or search a trait, a gene or marker name, or a region such as “2B 600-700 Mb”."]);return;}
+  const cnt=(f)=>{const o={};L.forEach(r=>{const k=f(r);o[k]=(o[k]||0)+1;});return Object.entries(o).sort((a,b)=>b[1]-a[1]);};
+  const lines=[fmtN(L.length)+" record"+(L.length===1?"":"s")+" for "+desc+"."];
+  const byC=cnt(r=>r.cls);lines.push("By class: "+byC.map(([k,v])=>(AS_CLS_NAME[k]||k)+" "+fmtN(v)).join(", ")+".");
+  const byD=cnt(r=>r.disease);if(byD.length>1)lines.push("By trait: "+byD.slice(0,8).map(([k,v])=>k+" "+fmtN(v)).join(", ")+(byD.length>8?", and "+(byD.length-8)+" more":"")+".");
+  if(!P.chr){const byX=cnt(r=>r.chr).slice(0,5);lines.push("Most loci on: "+byX.map(([k,v])=>k+" "+fmtN(v)).join(", ")+".");}
+  const geneOnly=[...new Set(L.map(r=>r.cls))].every(c=>c==="CG"||c==="DG"||c==="SG");
+  const gr={A:0,B:1,C:2,D:3};const srt=L.slice().sort((a,b)=>(gr[a.grade]??4)-(gr[b.grade]??4)||String(a.name).localeCompare(String(b.name)));
+  const one=r=>{const p=pos(r,MAIN);return (r.name||r.marker||r.id)+(geneOnly?" ("+r.disease+", ":" ("+r.cls+", ")+r.chr+(p!=null?":"+p.toFixed(1)+" Mb":"")+")";};
+  if(geneOnly){const seen=new Set(),nm=[];for(const r of srt){const k=(r.name||r.id)+"|"+r.disease;if(seen.has(k))continue;seen.add(k);nm.push(one(r));if(nm.length>=20)break;}lines.push((seen.size<L.length||nm.length<20?"Genes: ":"First 20 genes: ")+nm.join("; ")+".");}
+  else{const m=new Map();for(const r of srt){const p=pos(r,MAIN),k=[r.name||r.marker||r.id,r.cls,r.chr,p!=null?p.toFixed(1):""].join("|");const e=m.get(k);if(e)e.n++;else m.set(k,{r,n:1});}
+   const U=[...m.values()];lines.push("Top "+Math.min(8,U.length)+" by grade: "+U.slice(0,8).map(e=>one(e.r)+(e.n>1?" ×"+e.n:"")).join("; ")+(U.length>8?"; … (open the table for all)":"")+".");}
+  if(P.chr&&P.from!=null&&!P.tokens.length){try{const kg=knownGenesIn(P.chr,P.from,P.to).map(g=>g.name);if(kg.length)lines.push("Catalogued genes in this region: "+kg.slice(0,15).join(", ")+(kg.length>15?", …":"")+".");}catch(e){}}
+  const dis=P.traits.length?P.traits:[...new Set(L.map(r=>r.disease))];const tk=P.tokens.length?P.tokens.slice().sort((a,b)=>b.length-a.length)[0]:"";
+  asRich(lines,[["Show on map and table",()=>asShow({diseases:dis,chr:P.chr,from:P.from,to:P.to,query:tk,cls:[...P.cls]})]]);}
 function asOpen(){let p=$("#asPanel");if(p){p.hidden=!p.hidden;if(!p.hidden)$("#asIn").focus();return;}
   p=document.createElement("div");p.id="asPanel";p.className="as-panel";p.setAttribute("role","dialog");p.setAttribute("aria-label","Search WheatBase");
-  p.innerHTML=`<div class="as-head"><b>Search WheatBase</b><span><button type="button" class="btn" id="asTour">Guided tour</button> <button type="button" class="btn" id="asX" aria-label="Close">✕</button></span></div><div class="as-log" id="asLog"><div class="as-m as-a">Hello! I can find loci, summarise a region, open any tool or give you a guided tour. Try: “Show stripe rust QTL on 2B between 600 and 700 Mb”, “Which genes for Fusarium head blight are cloned?”, or “Open the meta-QTL analysis”.</div></div><form class="as-f" id="asF"><input id="asIn" autocomplete="off" placeholder="Search the atlas…" aria-label="Your question"><button class="btn primary" type="submit">Search</button></form>`;
+  p.innerHTML=`<div class="as-head"><b>Search WheatBase</b><span><button type="button" class="btn" id="asTour">Guided tour</button> <button type="button" class="btn" id="asX" aria-label="Close">✕</button></span></div><div class="as-log" id="asLog"><div class="as-m as-a">Hello! Search by trait, locus, gene, marker or study (“stripe rust”, “Lr34”, “grain colour”), by region (“2B 600-700 Mb”), or open a tool (“Meta-QTL”, “primer design”). Try: “Show stripe rust QTL on 2B between 600 and 700 Mb”, “Which genes for Fusarium head blight are cloned?”, or “Open the meta-QTL analysis”.</div></div><form class="as-f" id="asF"><input id="asIn" autocomplete="off" placeholder="Search the atlas…" aria-label="Your question"><button class="btn primary" type="submit">Search</button></form>`;
   document.body.appendChild(p);$("#asX").onclick=()=>p.hidden=true;$("#asTour").onclick=()=>{p.hidden=true;startTour();};$("#asF").onsubmit=e=>{e.preventDefault();asSend();};$("#asIn").focus();}
 function asAdd(cls,t){const d=document.createElement("div");d.className="as-m "+cls;d.textContent=t;$("#asLog").appendChild(d);$("#asLog").scrollTop=1e9;return d;}
 function asNoClaude(hasC){
-  const d=asAdd("as-a",hasC?"Claude has not switched the assistant on for this view. If you were asked to allow Claude on this page and said no, or the permission is off, allow it with the button below and search again.":"The assistant answers on the WheatBase page in Claude. Here you can still take the guided tour.");
+  const d=asAdd("as-a",hasC?"The answer above comes from the atlas search. For open-ended questions Claude has to be allowed on this page. If you were asked and said no, or the permission is off, allow it with the button below and search again.":"The assistant answers on the WheatBase page in Claude. Here you can still take the guided tour.");
   if(!hasC)return;
   const row=document.createElement("div");row.style.cssText="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap";
   const mk=(t,f)=>{const b=document.createElement("button");b.type="button";b.className="btn";b.textContent=t;b.onclick=f;row.appendChild(b);return b;};
@@ -4919,14 +5006,16 @@ function asNoClaude(hasC){
   mk("Open page permissions",async()=>{try{const P=await claudeNs("permissions");if(P&&P.manage)await P.manage();}catch(e){}await retry();});
   d.appendChild(row);$("#asLog").scrollTop=1e9;}
 async function asSend(){const inp=$("#asIn"),q=inp.value.trim();if(!q||AS.busy)return;inp.value="";asAdd("as-u",q);
-  const hasC=!!(window.claude&&window.claude.use);const wait=hasC&&!CL?asAdd("as-a","Connecting to Claude…"):null;
+  const hasC=!!(window.claude&&window.claude.use);
+  if(!hasC){asLocalReply(q);return;}
+  const wait=!CL?asAdd("as-a","Connecting to Claude…"):null;
   const sm=await sampleNs();if(wait)wait.remove();
-  if(!sm){asNoClaude(hasC);return;}
+  if(!sm){asLocalReply(q);asNoClaude(true);return;}
   AS.busy=true;AS.msgs.push({role:"user",content:q});const box=asAdd("as-a","Thinking…");
   const sys=`You are the assistant built into WheatBase, a physical atlas (IWGSC RefSeq v2.1) of ${Object.keys(st.reports).length.toLocaleString()} published wheat trait loci (resistance QTL, MTAs, QTNs, designated, cloned and susceptibility genes) for ${DISN().length} diseases, with tools for meta-QTL, meta-GWAS, mega loci, candidate genes, primers, expression, miRNA, and promoters. Use the tools to answer from the atlas data, never from memory; give numbers the tools return. When the user wants to see something, use show_on_map or open_tool. Keep answers short (a few sentences or a short list), plain text, no markdown tables, no em dashes.`;
   const conv=[{role:"user",content:sys+"\n\nConversation so far:\n"+AS.msgs.slice(-8,-1).map(m=>(m.role==="user"?"User: ":"Assistant: ")+m.content).join("\n")+"\n\nUser: "+q}];
   try{const r=await sm(conv,{tools:asTools(),cache:false,onText:({text})=>{box.textContent=text||"Thinking…";$("#asLog").scrollTop=1e9;}});box.textContent=r.text||box.textContent;AS.msgs.push({role:"assistant",content:r.text||""});}
-  catch(e){box.textContent=e&&e.code==="not_granted"?"Permission to ask Claude was not given on this page.":e&&e.code==="rate_limited"?"Too many questions in a short time; try again in a minute.":"Sorry, that did not work ("+((e&&e.code)||"error")+").";}
+  catch(e){box.textContent=e&&e.code==="not_granted"?"Permission to ask Claude was not given on this page.":e&&e.code==="rate_limited"?"Too many questions in a short time; try again in a minute.":"Sorry, that did not work ("+((e&&e.code)||"error")+").";asLocalReply(q);}
   AS.busy=false;}
 /* ---------- Guided tour ---------- */
 const TOUR=[
