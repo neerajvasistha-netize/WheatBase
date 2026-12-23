@@ -1,0 +1,117 @@
+Li et al.                                                                                                    Dissection of Superior Alleles and Their Distribution
+
+
+
+TABLE 1 | Comparison of important SNP loci between this study and previous studies.
+
+Trait         Marker                  Chr            Physical       Loci or genes and the position (Mb) previously reported          Literature
+                                                   position (Mb)    on the same chromosome
+
+TKW           AX-111600193            4A              642.4         Xgwm160 (719.3)                                                  Reif et al. (2011)
+                                                                    Xgwm494 ~ Xgwm162 (129.3)                                        McCartney et al. (2005)
+                                                                    TaCWI(607.9)                                                     Jiang et al. (2015)
+              AX-109860828            5B              422.0         Kukri_c37442_662 (353.0) ~ wsnp_Ex_c5632_9904112                 Ma et al. (2018)
+                                                                    (357.6)
+                                                                    Xbarc59 (670.7) ~ Xbarc243 (685.0)                               Wang et al. (2011)
+                                                                    Excalibur_c23801_115 (700.2) ~ BS00060460_51 (701.3)             Sun et al. (2017)
+                                                                    Xgwm408 (577.1)                                                  Reif et al. (2011)
+                                                                    Xgwm371 (447.2)                                                  Ramya et al. (2010)
+                                                                    wsnp_Ex_rep_c66651_64962429 (403.8) ~ IAAV4074                   Ain et al. (2015)
+                                                                    (430.5)
+                                                                    Xgwm544 (77.8)                                                   Huang et al. (2003)
+              AX-108838800            7D              524.7         orw6                                                             Reif et al. (2011)
+                                                                    QTkw-7D.1, QTkw-7D.2                                             Cui et al. (2014)
+KNS           AX-110982403            2D              525.9         Xcfd44 (608.6) ~ Xgwm349 (629.6)                                 Wang et al. (2011)
+                                                                    QKnps-2D.2                                                       Cui et al. (2014)
+                                                                    Ra_c72517_981                                                    Sun et al. (2017)
+GWS           AX-110142073            3B              661.3         Xwmc527 (540.2), Xwmc326 (778.7)                                 Mason et al. (2010)
+              AX-111600193            4A              642.4         Xpsp3028 (17.5)                                                  Heidari et al. (2011)
+              AX-110630537            4A              648.1         QKwpp-4A.1                                                       Cui et al. (2014)
+                                                                    Xbarc170 (607.9)                                                 Mason et al. (2010)
+              AX-110033504            5A              21.4          Xgwm291 (698.2), Xbarc151 (558.3)                                Mason et al. (2010)
+              AX-110913131            5A              702.2         Xgwm154 (21.0) ~ Xbarc180 (350.3)                                Sun et al. (2010)
+              AX-110586945            5B              584.7         Xwmc28 (649.5) ~ Xgwm790a                                        Heidari et al. (2011)
+                                                                    Xgwm408 (577.1)                                                  Golabadi et al. (2010)
+              AX-95152512             5D              14.4          QKwpp-5D                                                         Cui et al. (2014)
+              AX-109084084            6B              567.7
+              AX-95009966             6D              68.1          Xgwm325 (80.0)                                                   Mason et al. (2010)
+              AX-109306202            7B              568.7
+              AX-89703681             7B              639.8
+              AX-110913995            7D              428.1
+              AX-110967909            7D              449.1
+              AX-110446329            7D              554.8
+TSNS          AX-108928321            1B              541.0
+              AX-110627624            1D              40.0
+              AX-109508682            2D              247.4
+              AX-110589268            3A              730.0
+              AX-169337600            4D                            Xwmc622 (14.9) ~ Xcfd54 (503.5)                                  Wang et al. (2011)
+              AX-108844453            5A              453.9         Xgwm126 (671.4) ~ Xgwm291 (698.2)                                Wang et al. (2011)
+              AX-111541781            5B              377.3         Xbarc74 (402.8) ~ Xbarc340 (42.0)                                Wang et al. (2011)
+              AX-111082615            7B              43.5          Xbarc278 (595.1) ~ Xbarc1181 (550.1)                             Wang et al. (2011)
+                                                                    Xwmc517 (651.5) ~ Xwmc311 (690.9)                                Wang et al. (2011)
+              AX-110967909            7D              449.1         Xcfd68 (174.8) ~ Xbarc252 (191.1)                                Wang et al. (2011)
+PH            AX-111531574            1B              554.5         Xgwm456 (464.9) ~ Xgwm124 (638.9)                                Grifﬁths et al. (2012)
+                                                                    Tdurum_contig27385_131                                           Sun et al. (2017)
+              AX-111132985            2D                8.7         RAC875_c48703_148                                                Sun et al. (2017)
+                                                                    Rht8                                                             Pestsova and Roder (2002)
+                                                                    Xcfd53 (23.0)                                                    Chai et al. (2018)
+                                                                    Xgwm320 (644.3) ~ 529tc                                          Grifﬁths et al. (2012)
+                                                                    BE497718-260                                                     McCartney et al. (2005)
+              AX-109272207            4A              133.1         Xwmc24 (27.3) ~ Xksm130                                          Liu et al. (2011)
+              AX-111600193            4A              642.4         Kukri_c77040_87 (625.9)                                          Ain et al. (2015)
+              AX-108745433            4A              703.6
+              AX-109860828            5B              422.0         Xwmc289 (556.2) ~ Xbarc140 (598.0)                               Grifﬁths et al. (2012)
+                                                                    BS00009311_51                                                    Ain et al. (2015)
+                                                                    Xwmc640 (666.8)                                                  McCartney et al. (2005)
+              AX-95152512             5D              14.4          Xgwm190 (8.7) ~ Xbarc28.2                                        Cui et al. (2011)
+              AX-111568844            7B              505.4         Xgwm46 (158.1)                                                   Huang et al. (2003)
+                                                                    Xgdm36 ~ Xbarc50 (172.4), Xcau130 ~ Xgwm537 (26.8)               Liu et al. (2011)
+                                                                    Xgwm333 (475.6)                                                  McCartney et al. (2005)
+              AX-109526545            7D              397.6
+SNPP          AX-110142073            3B              661.3         Xgwm264b (145.7)                                                 Huang et al. (2003)
+
+                                                                                                                                                      (Continued)
+
+
+
+
+Frontiers in Plant Science | www.frontiersin.org                               6                                         March 2020 | Volume 11 | Article 175
+Li et al.                                                                                                             Dissection of Superior Alleles and Their Distribution
+
+
+
+TABLE 1 | Continued
+
+Trait          Marker                   Chr            Physical              Loci or genes and the position (Mb) previously reported          Literature
+                                                     position (Mb)           on the same chromosome
+
+                                                                             Xbarc344 (710.4) ~ Xwmc291 (790.3)                               Wang et al. (2011)
+               AX-111600193             4A               642.4               QSnpp-4A.1                                                       Cui et al. (2014)
+               AX-110033504             5A               21.4                tplb0049a09_1302 (698.0)                                         Ain et al. (2015)
+               AX-110586945             5B               584.7
+               AX-109084084             6B               567.7
+               AX-109306202             7B               568.7               Xbarc243 ~ Xbarc59                                               Wang et al. (2011)
+               AX-89703681              7B               639.8
+               AX-110913995             7D               428.1
+               AX-110967909             7D               449.1
+
+
+
+
+  FIGURE 3 | The percentage of cultivars with superior alleles at different signiﬁcant loci for six traits.
+
+
+
+association panel. The favorable alleles in 74.5% of all                                    varying number of favorable alleles at thirty-one loci (Figure
+cultivars varied from 13 to 25 (Figure 5). The cultivar                                     5). The accessions that contained only two favorable alleles
+Zhengzhou683 had the largest number of favorable alleles                                    had a mean yield of 805.96 g, whereas those accessions
+(30) followed by Suzhou7829 (29). Each of four cultivars                                    containing more than 27 favorable alleles had an average of
+(Longchun7, Ningmai6, Yunmai35, and Zhen7630) had 28                                        1,120.63 g. A signiﬁcant association between the number of
+favorable alleles. The cultivars with more than 20 favorable                                favorable alleles and yield was observed (r = 0.799, p < 0.0001),
+alleles and their traits were showed in Table S8. Moreover,                                 suggesting that pyramiding multiple QTL with marker-
+mean yields of accessions were gradually increased with a                                   assisted selection may effectively increase yield of wheat.
+
+
+
+Frontiers in Plant Science | www.frontiersin.org                                        7                                         March 2020 | Volume 11 | Article 175
+

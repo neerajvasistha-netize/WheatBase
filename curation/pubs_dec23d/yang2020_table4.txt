@@ -1,0 +1,80 @@
+Yang et al.                                                                                                                                       GWAS of Wheat Quality Traits
+
+
+
+TABLE 4 | Details of 40 core QTN regions associated with 9 quality traits via single-locus and multi-locus GWAS in wheat.
+
+Regiona Chr.b           SNPc         Pos. (bp)d    No.e     r2     LOD      Positions (Mb)            Methodg                           Trait–environmenth
+                                                           (%)f
+
+q1A-1         1A    AX-95630408       24247379       1     11.17    9.39          24.25                2, 4, 5          TSC_E1, DDT_E1, DDT_E3, DDT_E4
+q1A-2         1A    AX-94694208       32088842       5     18.69    9.92          32.09             1, 2, 3, 4, 5       TSC_E1, TSC_E3, SV_E1, SV_E3, SV_E4, WGC_E3,
+                                                                                                                        DDT_E3, DDT_E4, DST_E2, DST_E3, DST_E4
+q1A-5         1A    AX-94385896      540656564       3     6.18     8.39    540.66–544.61             1, 2, 4, 5        GPC_E1, TSC_E1, WGC_E1, SV_E2, DDT_E4
+q1A-7         1A    AX-94592638      584683041       2     5.76     3.67    584.68–586.51                2, 5           DDT_E2, GPC_E1, TSC_E1, TSC_E4
+q1D-2         1D    AX-94685030       7347635        6     5.63     4.78      6.77–11.62                 5, 6           SV_E1, SV_E2, SV_E4, TSC_E4, WGC_E4, GTW_E2,
+                                                                                                                        GTW_E4, GPC_E4, FY_E4
+q1D-4         1D    AX-94926263      34945066        2     5.35 7.84         34.95–38.66            1, 2, 3, 4, 5       DWA_E1, DWA_E4, SV_E3
+q2A-1         2A    AX-94564840      710194426       3     17.38 7.77       710.19–716.49              1, 2, 5          SV_E1, FY_E3, FY_E4
+q2A-2         2A    AX-94732478      728028914       3     9.85 11.22       723.10–729.20              2, 5, 6          TSC_E1, WGC_E1, WGC_E2, DDT_E1, DDT_E4, SV_E1,
+                                                                                                                        GPC_E2
+q2B-1         2B    AX-95024633       6210320        3     6.00     6.77         5.67–9.89             1, 2, 5          WGC_E2, WGC_E4, GPC_E2, SV_E3, GPC_E4,
+                                                                                                                        DWA_E2, TSC_E4
+q2D-2         2D    AX-94882684      16344549        5     8.07     6.91     16.34–17.63          1, 2, 3, 4, 5, 6, 7   WGC_E3, WGC_E4, SV_E3, GPC_E3, TSC_E3, FY_E2
+q2D-4         2D    AX-94752964      152008074       2     7.17     3.27    152.01–156.83             2, 3, 4, 5        DWA_E1, DWA_E3, DWA_E4, FY_E2
+q2D-6         2D    AX-95217872      591022287       6     16.75    3.16    591.02–596.91          1, 2, 3, 4, 5, 6     GPC_E1, GPC_E4, WGC_E1, WGC_E4, FY_E1,
+                                                                                                                        DDT_E1, SV_E3, TSC_E3, DST_E3
+q2D-7         2D    AX-94945383      605327679       3     11.62    6.86    600.03–605.33             1, 2, 4, 5        GPC_E2, GPC_E3, GPC_E4, WGC_E2, WGC_E4,
+                                                                                                                        TSC_E2, TSC_E3, GTW_E2
+q2D-9         2D    AX-94429731      615471428       2     10.55    4.15    615.47–618.90                1, 5           SV_E1, SV_E3, TSC_E2, WGC_E2, GPC_E2
+q2D-10        2D    AX-95169570      646594590       5     8.40     5.37    641.11–647.28              1, 2, 5          SV_E4, FY_E1, DDT_E2, DST_E4
+q3A-1         3A    AX-94739609      15691226        5     11.68    5.77     10.30–15.69              1, 2, 3, 5        SV_E4, SV_E3, GPC_E1, WGC_E1, DDT_E1, GTW_E3
+q3A-3         3A    AX-95075882      86369509        1     15.50    7.13        86.37              1, 2, 3, 4, 5, 6     GTW_E1, GTW_E2, GTW_E4, DWA_E2, DWA_E4
+q3A-4         3A    AX-94710748      326464823       1     8.82     9.13       326.46                  2, 4, 5          GPC_E2, GPC_E4, TSC_E2, WGC_E2, WGC_E4,
+                                                                                                                        DDT_E2, DDT_E3
+q3B-2         3B    AX-94656528      18247590        4     7.31     7.61     18.25–23.60             2, 3, 4, 5         DWA_E1, DWA_E3, DWA_E4, GTW_E4
+q3B-8         3B    AX-94562553      728919189       5     12.15    3.82    728.92–730.76               1, 6            TSC_E4, WGC_E4, GTW_E4, DWA_E2, DST_E1
+q3D-5         3D    AX-94382102      342521649       2     6.71     6.03    342.52–344.34           2, 3, 4, 5, 6       SV_E2, SV_E4, GTW_E2, DWA_E2, DWA_E4, DDT_E3,
+                                                                                                                        DST_E3
+q4B-2         4B    AX-95120436      651799357       6     7.57    10.37    650.27–653.40             1, 2, 4, 5        FY_E1, FY_E4, SV_E1, DDT_E3, GTW_E2, GTW_E4
+q4B-3         4B    AX-94694411      660719506       3     9.51    7.26     657.47–660.72          1, 2, 3, 4, 5, 6     GPC_E1, GPC_E4, TSC_E4, WGC_E4, SV_E4, DST_E3
+q4D-1         4D    AX-95202302      665814724       2     6.81    5.55     504.51–506.72           2, 3, 4, 5, 6       GTW_E2, GTW_E4, GPC_E1, TSC_E1, WGC_E1
+q5A-1         5A    AX-94452354      481670094       3     6.38    3.87     481.67–482.35              3, 4, 5          GTW_E1, GTW_E2, GTW_E4, DWA_E1, DDT_E1, FY_E2
+q5A-2         5A    AX-94399903      561173979       3     9.57    7.23     556.01–562.48           2, 3, 4, 5, 6       GPC_E2, GPC_E3, WGC_E2, WGC_E3, TSC_E2,
+                                                                                                                        TSC_E3, TSC_E4, SV_E2, DST_E4
+q5D-1         5D    AX-94991433       3609894        1     17.96 12.90           3.61             1, 2, 3, 4, 5, 6, 7   DWA_E1, DWA_E2, DWA_E3, DWA_E4, FY_E2, FY_E4
+q6A-3         6A    AX-94643554      602915841       2     12.25 6.11       599.24–602.92               1, 4, 5         GTW_E2, GTW_E4, DWA_E2, GPC_E3, TSC_E3,
+                                                                                                                        WGC_E3
+q6B-1         6B    AX-94439435      11298582        1     6.99     9.23         11.3                 2, 3, 4, 5        DWA_E1, DWA_E4
+q6B-2         6B    AX-94587213      27999566        3     17.73    3.62     26.59–32.20              1, 2, 4, 5        GTW_E1, GTW_E3, GTW_E4, FY_E3, GPC_E3, DST_E3
+q6B-3         6B    AX-94497531      643251027       2     5.81     5.03    643.25–645.53                2, 5           DWA_E1, DWA_E4, TSC_E3, WGC_E3
+q6B-5         6B    AX-94661897      688297021       2     6.68     4.73    687.55–688.30             1, 2, 4, 5        DWA_E3, DWA_E4, FY_E1, GPC_E1, TSC_E1
+q6D-2         6D    AX-94472993      467833307       7     10.33    5.39    465.96–470.63             1, 2, 4, 5        DDT_E1, DDT_E2, DWA_E4, GTW_E2, FY_E1, TSC_E1,
+                                                                                                                        GPC_E2, WGC_E2
+q7A-2         7A    AX-94601136      69901493        2     5.08     3.95     69.36–69.90               2, 4, 5          DWA_E1, DWA_E3, DWA_E4
+q7A-7         7A    AX-94821471      636230293       4     4.38     3.49    634.91–638.71              2, 4, 5          GTW_E1, GTW_E3, GTW_E4, SV_E1, DDT_E1
+q7B-1         7B    AX-95203056      38626693        2     9.41     7.06     33.90–38.63            1, 2, 3, 4, 5       TSC_E2, TSC_E4, WGC_E2, WGC_E4, GPC_E2, FY_E3
+q7B-2         7B    AX-94497402      607330964       2     8.74     6.32    607.33–611.72           2, 3, 4, 5, 6       FY_E1, FY_E2, FY_E3, FY_E4
+q7D-1         7D    AX-94482935      398719475       1     7.88     7.41       398.72               1, 2, 3, 4, 5       DWA_E1, SV_E2, SV_E4
+q7D-4         7D    AX-94956586      626051127       4     15.91    5.54    626.05–629.87          1, 2, 3, 4, 5, 6     TSC_E1, TSC_E4, SV_E1, SV_E3, SV_E4, GPC_E1,
+                                                                                                                        GPC_E4, WGC_E1, WGC_E4, DDT_E1, DDT_E4
+q7D-5         7D    AX-94613317      634138826       3     6.53     3.83    634.14–635.56          1, 2, 3, 4, 5, 6     FY_E2, FY_E3, WGC_E1, TSC_E1, DDT_E1, GTW_E2
+a
+ Core QTN regions which was detected at least in three environments ﬁve times. Chromosome. QTNs that were most signiﬁcantly associated with the trait. dQTN position (bp) on wheat
+                                                                             b                c
+
+genome assembly IWGSC refseq v1.1. eThe number of signiﬁcant QTNs identiﬁed in the region. fThe proportion of phenotypic variance explained by the most signiﬁcant QTN in each
+region. gThe mrMLM, FASTmrMLM, FASTmrEMMA, pLARmEB, pKWmEB, GLM and MLM methods were marked from 1 to 7, respectively. hThe trait–environment combination of QTN.
+Traits are deﬁned in Tables 1 and 2, and E1 to E4 denote 2016, 2017, 2018 and BLUP, respectively.
+
+
+differences in all four environments (q1A-2, AX-94412818; q2D-7,                              great inﬂuence on phenotypic variation (Figure 4). Among the 15
+AX-94945383; q5A-2, AX-94399903; q3A-3, AX-95075882; q5A-                                     core regions, q1A-2 and q3A-4 had effects on both grain quality
+1, AX-94530985; q7B-2, AX-94497402; q1A-1, AX-95630408;                                       traits and dough rheological properties (q1A-2, SV&DST&DDT;
+q3B-2, AX-94791594), which indicated that these QTNs had a                                    q3A-4, GPC&DDT), and q2D-7 and q5A-2 had effects on WGC
+
+
+
+
+Frontiers in Plant Science | www.frontiersin.org                                          9                                              July 2020 | Volume 11 | Article 1091
+
