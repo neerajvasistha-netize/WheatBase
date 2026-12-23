@@ -1510,7 +1510,7 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
   <div class="grid2">
   <div class="panel prose">
     <h2>What is in the database</h2>
-    <p>Each record is one report of a resistance or susceptibility locus: a cloned gene (CG), susceptibility or effector-sensitivity gene (SG), designated gene (DG), QTL, GWAS marker-trait association (MTA), QTN, bulked-segregant region (BSA) or meta-QTL (MQTL). Positions are stored in megabases exactly as the source reports them, with the reference assembly it used.</p>
+    <p>Each record is one report of a trait locus (disease and pest resistance or susceptibility, abiotic stress, yield, grain quality, plant architecture and other traits): a cloned gene (CG), susceptibility or effector-sensitivity gene (SG), designated gene (DG), QTL, GWAS marker-trait association (MTA), QTN, bulked-segregant region (BSA) or meta-QTL (MQTL). Positions are stored in megabases exactly as the source reports them, with the reference assembly it used.</p>
     <h2>Coordinates</h2>
     <p><b>Reference frame.</b> The atlas is shown on IWGSC RefSeq v2.1 by default; RefSeq v1.0 (and v1.1, which shares its coordinates) and 13 chromosome-level pangenome assemblies can be selected with “Show positions on”. Every record keeps the position and assembly given in its source paper (column “Published on”). Positions published on RefSeq v1.0/v1.1 (or with no stated version, treated as v1.0) were converted to v2.1 and the cultivars; positions published on v2.0/v2.1 were converted back to v1.0. Merged loci, shared regions and region search are calculated on the assembly being shown.</p>
 <p><b>Conversion.</b> IWGSC v1.1 high-confidence genes within ±5 Mb of a locus are used as anchors: through the IWGSC v1.1 → v2.1 gene mapping for RefSeq v2.1, and by matching gene sequences (minimap2; identity ≥ 95%, coverage ≥ 60%) for the pangenome cultivars. Anchors off the local collinear trend are discarded and each locus end moves with its nearest anchor. A leave-one-out test on 2,000 genes per assembly gave median errors of 0.3–1.2 kb, with 97.5–99.8% of positions within 0.5 Mb. Each conversion carries a quality note.</p>
@@ -1531,9 +1531,16 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
   </div>
   <div class="panel">
     <h2>Recent changes</h2>
+    <h3 style="margin:.2rem 0 .3rem;font-size:1rem">Release notes</h3>
+    <ul class="small" id="relNotes" style="margin:0 0 .8rem 1.1rem;padding:0">
+      <li><b>23 Dec 2026, audit of all sections.</b> 3,457 records whose name read "undefined" and 127 with no name were named; 319 p-values that had been stored as physical positions were removed (those records are now grade D, awaiting placement); PVE reported as a fraction (0.0649) is shown as a percentage with a note, and downloads gain a <code>pve_percent</code> column; numbers carrying floating-point noise are tidied on screen. Meta-QTL and Meta-GWAS were re-run: 1,027 meta-QTL and 1,635 meta-GWAS regions.</li>
+      <li><b>23 Dec 2026, experiment location.</b> Where a paper does not name the trial site, the place of the first author's affiliation is shown and labelled "(first author's affiliation)" (23,712 records); it is not the trial site.</li>
+    </ul>
+    <h3 style="margin:.2rem 0 .3rem;font-size:1rem">Edits made through this page</h3>
     <div id="changes" class="small"><p class="muted">No edits yet. Edits made through this page are listed here with who made them and when.</p></div>
   </div>
   </div>
+  <div class="panel" id="dqPanel" style="margin-top:14px"><h2>Data at a glance</h2><div id="dqBody" class="small"><p class="muted">Counting records…</p></div></div>
   <div class="panel prose" style="margin-top:14px"><h2>Deployment (RGU server)</h2>
     <p>The atlas is one self-contained page (index.html) plus one data folder for the genome sequence. Copy both to the web server; no database software is needed for browsing.</p>
     <p><b>Genome sequence for the sequence viewer and primer design.</b> Put the Chinese Spring IWGSC RefSeq v2.1 chromosomes in <code>genome/v2.1/</code> next to index.html, one file per chromosome named <code>1A.seq … 7D.seq</code>, each holding only the sequence on a single line (no header, no line breaks). The page then reads any region directly with HTTP range requests (supported by Apache and nginx by default). Prepare the files once with: <code>awk '/^&gt;/{if(f)close(f);c=$1;sub(/^&gt;(Chr|chr)?/,"",c);f="genome/v2.1/"c".seq";next}{printf "%s",$0 &gt; f}' iwgsc_refseqv2.1_assembly.fa</code> (about 14.6 GB in total; the unanchored chrUn is not needed).</p>
@@ -1996,6 +2003,24 @@ function renderPapers(){const q=$("#pq").value.trim().toLowerCase(),d=$("#pDis")
    <td><input data-f="assignee" id="pa-${p.id}" aria-label="Assigned to" value="${esc(p.assignee)}" size="10"${dis}></td>
    <td><select data-f="where" id="pw-${p.id}" aria-label="Where"${dis}>${["","Main-text table","Supplementary table","Figure only","Not given"].map(s=>`<option${(p.where||"")===s?" selected":""} value="${s}">${s||"–"}</option>`).join("")}</select></td>
    <td><input data-f="notes" id="pn-${p.id}" aria-label="Notes" value="${esc(p.notes)}" size="18"${dis}></td></tr>`).join(""):`<tr><td colspan="7" class="empty">No papers match.</td></tr>`;}
+function renderDQ(){const el=$("#dqBody");if(!el)return;const all=Object.values(st.reports),N=all.length;if(!N)return;
+  const pc=(n,m)=>(m?(100*n/m).toFixed(1):"0.0")+"%",f=n=>n.toLocaleString();
+  const cnt=(fn)=>{const m=new Map();all.forEach(r=>{const k=fn(r);m.set(k,(m.get(k)||0)+1);});return m;};
+  const gr=cnt(r=>r.grade||"–"),cl=cnt(r=>r.cls||"–"),tr=cnt(r=>r.disease||"–");
+  const lab={A:"A: position from sequence-anchored markers or genes",B:"B: rounded, flanking-marker, approximate or second-hand",C:"C: pre-RefSeq pseudomolecule",D:"D: chromosome arm or bin only, or unplaced (not drawn)"};
+  const grRows=["A","B","C","D"].filter(g=>gr.has(g)).map(g=>`<tr><td>${esc(lab[g])}</td><td class="num">${f(gr.get(g))}</td><td class="num">${pc(gr.get(g),N)}</td></tr>`).join("");
+  const anch=all.filter(r=>anchored(r,st.asm)).length,pve=all.filter(r=>pveRaw(r.pve)!=null).length,lod=all.filter(r=>lodOf(r)!=null).length;
+  let stated=0,aff=0;all.forEach(r=>{const S=(r.locx&&Array.isArray(r.locx.sites))?r.locx.sites:[];if(!S.length)return;if(locIsAff(r))aff++;else if(S.some(x=>x.conf==="stated"||x.conf==="partial"))stated++;});
+  const srcs=new Set(all.map(r=>r.source)),withUrl=[...srcs].filter(s=>st.sources[s]&&(st.sources[s].url||st.sources[s].u)).length;
+  const cov=[["Physical position on the assembly shown",anch],["PVE reported",pve],["LOD reported",lod],["Trial site named by the paper",stated],["Place of the first author's affiliation shown instead",aff]].map(([k,n])=>`<tr><td>${esc(k)}</td><td class="num">${f(n)}</td><td class="num">${pc(n,N)}</td></tr>`).join("");
+  const top=[...tr.entries()].sort((a,b)=>b[1]-a[1]).slice(0,10).map(([k,n])=>`<tr><td>${esc(k)}</td><td class="num">${f(n)}</td></tr>`).join("");
+  const cls=[...cl.entries()].sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<tr><td>${esc(k)}</td><td class="num">${f(n)}</td></tr>`).join("");
+  el.innerHTML=`<p class="muted">Counted live from the ${f(N)} records in the atlas, from ${f(srcs.size)} sources (${f(withUrl)} with a link to the paper). Percentages are shares of all records.</p>
+  <div class="grid2" style="gap:14px"><div><h3 style="font-size:1rem;margin:.2rem 0">Positional grade</h3><table class="tbl"><thead><tr><th>Grade</th><th>Records</th><th>Share</th></tr></thead><tbody>${grRows}</tbody></table>
+  <h3 style="font-size:1rem;margin:.8rem 0 .2rem">What the records carry</h3><table class="tbl"><thead><tr><th>Field</th><th>Records</th><th>Share</th></tr></thead><tbody>${cov}</tbody></table></div>
+  <div><h3 style="font-size:1rem;margin:.2rem 0">Record classes</h3><table class="tbl"><thead><tr><th>Class</th><th>Records</th></tr></thead><tbody>${cls}</tbody></table>
+  <h3 style="font-size:1rem;margin:.8rem 0 .2rem">Ten largest trait classes</h3><table class="tbl"><thead><tr><th>Trait/Character</th><th>Records</th></tr></thead><tbody>${top}</tbody></table></div></div>
+  <p class="muted" style="margin-top:.6rem">Lists of values flagged in the last audit and not yet decided are kept with the curation files in the GitHub repository (curation/audit_dec2026).</p>`;}
 async function renderChanges(){const ch=st.changes.slice(0,40);if(!ch.length)return;let names={};
   try{if(st.user&&st.user.profiles){const ids=[...new Set(ch.map(c=>c.by).filter(Boolean))];names=await st.user.profiles(ids)||{};}}catch(e){}
   $("#changes").innerHTML=`<ul style="padding-left:18px;margin:0">${ch.map(c=>`<li><span class="mono">${esc((c.at||"").slice(0,16).replace("T"," "))}</span> · ${esc(names[c.by]?.name||"Someone")} ${esc(c.action)} <b>${esc(c.summary)}</b></li>`).join("")}</ul>`;}
@@ -2066,7 +2091,7 @@ function csv(){const cols=["id","name","cls","disease","species","trait_as_repor
 function route(){const v0=(location.hash||"#browse").slice(1);let v=v0;if(v0==="genetic"||v0==="genomic"){TG.grp=v0;v="tools";}const ok=["browse","region","finemap","sequence","tools","papers","downloads","about"].includes(v)?v:"browse";
   document.querySelectorAll(".view").forEach(s=>s.classList.toggle("on",s.id==="v-"+ok));
   const navKey=ok==="region"||ok==="finemap"?"genetic":ok==="sequence"?"genomic":ok==="tools"?(TG.grp||"genetic"):ok;document.querySelectorAll("nav.tabs a").forEach(a=>{if(a.dataset.view===navKey||a.dataset.view===ok)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
-  if(ok==="region")renderRegion();if(ok==="tools"){toolsHook();tgEnsurePane();}tgRender(ok);if(ok==="finemap")fineMap();if(ok==="papers")renderPapers();if(ok==="about")renderChanges();if(ok==="downloads")renderDownloads();}
+  if(ok==="region")renderRegion();if(ok==="tools"){toolsHook();tgEnsurePane();}tgRender(ok);if(ok==="finemap")fineMap();if(ok==="papers")renderPapers();if(ok==="about"){renderChanges();renderDQ();}if(ok==="downloads")renderDownloads();}
 /* ---- Downloads ---- */
 const toTSV=rows=>rows.map(r=>r.map(v=>String(v??"").replace(/[\t\r\n]+/g," ")).join("\t")).join("\n");
 function dlAll(){return Object.values(st.reports).filter(r=>r&&!r.deleted);}
