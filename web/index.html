@@ -1650,14 +1650,21 @@ try{const x=new XMLHttpRequest();x.open("GET","seed_fields.json",false);x.send()
 }  /* end of the seed-file fallback */
 const donorOf=r=>r.donor||((typeof st!=="undefined"&&st.sources&&st.sources[r.source])||{}).donor||"";const isAP=d=>/^Association panel/.test(d||"");const countryOf=r=>r.country||((st.sources[r.source]||{}).country)||"";
 /* Experiment location (Dec 2026). r.locx holds the sites where the plants were actually grown, read
-   from each paper's own methods: never the author affiliation, which is kept apart in locx.aff so
-   that the two can never be confused. exact:false means the paper used several sites and the records
-   cannot be split between them, so every site is listed. */
+   from each paper's own methods. Where a paper does not name its site (conf "not stated" in the earlier
+   data), the owner asked on 23 Dec 2026 for the place of the FIRST AUTHOR'S AFFILIATION to be shown
+   instead: such a site carries conf "affiliation" and is always labelled "first author's affiliation",
+   in the table (muted text), the record drawer and the downloads, so it can never be read as the place
+   where the plants were grown. exact:false means the paper used several sites and the records cannot be
+   split between them, so every site is listed. */
+const locIsAff=r=>{const L=r&&r.locx;return !!(L&&Array.isArray(L.sites)&&L.sites.length&&L.sites.every(s=>s.conf==="affiliation"));};
 function locCoords(r){const L=r&&r.locx;return L&&Array.isArray(L.sites)?L.sites.filter(x=>x.lat!=null&&x.lon!=null).map(x=>x.lat+","+x.lon).join("; "):"";}
 function locShort(r){const L=r&&r.locx;if(!L||!Array.isArray(L.sites)||!L.sites.length)return "";
-  const nm=s=>[s.site||s.locality,s.admin,s.country].filter(Boolean).join(", ")||"site not named";
+  const nm=s=>[s.site||s.locality,s.admin,s.country].filter((v,i,a)=>v&&a.indexOf(v)===i).join(", ")||"site not named";
+  if(locIsAff(r))return nm(L.sites[0])+" (first author's affiliation)";
   return L.exact||L.sites.length===1?nm(L.sites[0]):`${L.sites.length} sites: `+L.sites.slice(0,3).map(nm).join("; ")+(L.sites.length>3?`; +${L.sites.length-3} more`:"");}
 function locHTML(r){const L=r.locx;if(!L||!Array.isArray(L.sites)||!L.sites.length)return "";
+  if(locIsAff(r)){const s=L.sites[0];const bits=[s.site||s.locality,s.admin].filter((v,i,a)=>v&&a.indexOf(v)===i&&v!==s.country).join(", ");
+    return `<dt>Location (first author's affiliation)</dt><dd><div style="margin:0 0 6px">${bits?`<b>${esc(bits)}</b>`:'<span class="muted">city not stated in the address</span>'}${s.country?` <span class="small">(${esc(s.country)})</span>`:""}${s.inst?`<div class="small">${esc(s.inst)}</div>`:""}<div class="small muted">The paper does not say where the plants were grown. This is where the first author works, shown only because no experiment site is stated; it is not the trial site.</div></div></dd>`;}
   const one=s=>{const bits=[s.site,s.locality,s.admin].filter(Boolean).join(", ");
     const co=[];if(s.lat!=null&&s.lon!=null)co.push(`${s.lat}, ${s.lon}`);
     if(s.alt_m!=null)co.push(`${s.alt_m} m`);
@@ -1916,7 +1923,7 @@ function renderTable(){LODAVG=null;const list=filtered();renderIdeo(list);const 
     const hq=qHit(r);return `<tr data-id="${r.id}"${hq?' class="qhit"':''}><td class="loc"${locName(r.name)!==String(r.name)?` title="${esc(r.name)}"`:""}><b>${hq?markQ(locName(r.name)):esc(locName(r.name))}</b></td><td>${esc(r.cls)}</td>
     <td><span class="dchip"><span class="sw" style="background:${DCOL[r.disease]||"#888"}"></span>${esc(r.disease)}</span>${traitSub(r)?`<div class="small muted">${esc(traitSub(r))}</div>`:""}</td>
     <td>${esc(c.chr||r.chr)}</td>${na?`<td class="num muted" colspan="3" title="No physical position in the paper; shown in the table only">${r.arm?esc(r.arm)+" arm only":"chromosome only"}</td>`:`<td class="num">${fmt(c.start)}</td><td class="num">${fmt(c.end)}</td><td class="num">${fmt(c.peak!=null&&c.peak!==""?c.peak:(c.start!=null&&c.end!=null&&c.start!==""?(+c.start + +c.end)/2:""))}${fl?` <span class="muted" title="${esc(FLAGTXT[fl]||fl)}">⚑</span>`:""}</td>`}
-    <td class="small mono mk" title="${esc(r.marker)}">${esc(r.marker)}</td><td class="num lod">${lodCell(r)}</td><td><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></td><td class="small c-don">${isAP(donorOf(r))?'<span class="muted" title="Association study: the resistance comes from many panel members, not one genotype">'+esc(donorOf(r))+'</span>':esc(donorOf(r))}</td><td class="small c-cty">${esc(countryOf(r))}</td><td class="small c-sp">${esc(r.species||"")}</td><td class="small c-loc">${esc(locShort(r))||'<span class="muted">–</span>'}</td><td class="small c-race">${(v=>raceMuted(v)?`<span class="muted">${esc(v)}</span>`:esc(v))(raceOf(r))}</td><td class="small ref">${srcLink(r.source)}</td></tr>`;}).join("")
+    <td class="small mono mk" title="${esc(r.marker)}">${esc(r.marker)}</td><td class="num lod">${lodCell(r)}</td><td><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></td><td class="small c-don">${isAP(donorOf(r))?'<span class="muted" title="Association study: the resistance comes from many panel members, not one genotype">'+esc(donorOf(r))+'</span>':esc(donorOf(r))}</td><td class="small c-cty">${esc(countryOf(r))}</td><td class="small c-sp">${esc(r.species||"")}</td><td class="small c-loc${locIsAff(r)?" muted":""}"${locIsAff(r)?' title="The paper does not state the experiment site; this is the place of the first author\'s affiliation"':""}>${esc(locShort(r))||'<span class="muted">–</span>'}</td><td class="small c-race">${(v=>raceMuted(v)?`<span class="muted">${esc(v)}</span>`:esc(v))(raceOf(r))}</td><td class="small ref">${srcLink(r.source)}</td></tr>`;}).join("")
     :`<tr><td colspan="16" class="empty">No reports match these filters.</td></tr>`;
   document.querySelectorAll("#tbl th").forEach(th=>{th.classList.toggle("asc",th.dataset.sort===st.sort.k&&st.sort.dir===1);th.classList.toggle("desc",th.dataset.sort===st.sort.k&&st.sort.dir===-1);});}
 function renderDrawer(id){if(window.__FAST)ensureRecord(id);const r=st.reports[id];const d=$("#drawer");if(!r){d.classList.remove("on");return;}st.sel=id;

@@ -188,3 +188,29 @@ Source: `WheatBase_experiment_locations_dec23.xlsx` (owner's workbook, 603 studi
 - Every seed copy of a record id was updated (3,690 copies; 3,367 ids, 72 of them older copies of ids the page supersedes plus 2 records added the same day). Three records that already had a stated country were left as they were.
 - Coverage after the load: 3,294 records carry this batch (1,958 stated, 16 partial, 1,320 not stated); 769 records have none.
 - Page change: the drawer now shows "Source: <page or section>" when a site has no quote, and the list view names a site by its locality when `site` is empty.
+
+## 23 Dec 2026 (evening): first-author affiliation where no experiment site is stated (owner request)
+
+"Anywhere experimental location is not given please put the name of the location of the affiliation of first author."
+This deliberately relaxes the earlier rule of never showing the affiliation as a site. The two are kept apart by
+**marking**: such a site has `conf: "affiliation"`, the table shows it in muted text with "(first author's affiliation)",
+the drawer says "Location (first author's affiliation)" and that it is not the trial site, and the CSV columns carry the same
+suffix. `country` stays `Not stated (affiliation: <country>)`, so "country of study" is never claimed.
+
+Files, all in `affiliation_dec2026/` and `load_affiliation_sites.py`:
+
+| step | file |
+|---|---|
+| sources without a usable site (1,647 sources, 27,441 records) | `missing_sources.tsv` |
+| first-author affiliation from OpenAlex (by DOI; by title + year + first-author name for sources without a DOI) | `fetch_openalex.py` -> `openalex_works.json`, `openalex_inst.json` |
+| place from the **printed address** (city = a part that is exactly a GeoNames city of that country; US state used to choose between namesakes; region names and ward names ignored; several affiliations in one string cut at the first) | `parse_affiliation.py` |
+| write into every seed copy of each record, formatting round-tripped | `load_affiliation_sites.py` (`--apply`), tag `loc-2026-12-23c` |
+| one row per source with the place, how it was found, and the printed text | `affiliation_places.tsv` |
+
+OpenAlex's own institution city is used only when it is also printed in the address (it gives the head-office city of
+CIMMYT, CAAS, AAFC, CSIRO, USDA-ARS), or for a university whose OpenAlex name appears in the address and no city is printed.
+Sources with no OpenAlex work (203), no first-author affiliation (70), a first author that disagrees with the atlas citation
+(`WangH2025NG`), a wrong DOI (`P95_j14390523200100561x`) or no first author (`V_P2025`) are left as they were.
+Result: 1,371 sources, 23,712 distinct records now show a first-author place (76 of them country only); 1,442 records stay
+"Not stated". Records that already have a real site (stated or partial), and any country a paper stated, are never touched.
+Bundles rebuilt per `curation/fastload_dec2026/README.md` (record count 159,013 unchanged).
