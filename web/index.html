@@ -4910,8 +4910,19 @@ function asOpen(){let p=$("#asPanel");if(p){p.hidden=!p.hidden;if(!p.hidden)$("#
   p.innerHTML=`<div class="as-head"><b>Ask WheatBase</b><span><button type="button" class="btn" id="asTour">Guided tour</button> <button type="button" class="btn" id="asX" aria-label="Close">✕</button></span></div><div class="as-log" id="asLog"><div class="as-m as-a">Hello! I can find loci, summarise a region, open any tool or give you a guided tour. Try: “Show stripe rust QTL on 2B between 600 and 700 Mb”, “Which genes for Fusarium head blight are cloned?”, or “Open the meta-QTL analysis”.</div></div><form class="as-f" id="asF"><input id="asIn" autocomplete="off" placeholder="Ask about the atlas…" aria-label="Your question"><button class="btn primary" type="submit">Ask</button></form>`;
   document.body.appendChild(p);$("#asX").onclick=()=>p.hidden=true;$("#asTour").onclick=()=>{p.hidden=true;startTour();};$("#asF").onsubmit=e=>{e.preventDefault();asSend();};$("#asIn").focus();}
 function asAdd(cls,t){const d=document.createElement("div");d.className="as-m "+cls;d.textContent=t;$("#asLog").appendChild(d);$("#asLog").scrollTop=1e9;return d;}
-async function asSend(){const inp=$("#asIn"),q=inp.value.trim();if(!q||AS.busy)return;inp.value="";asAdd("as-u",q);const sm=await sampleNs();
-  if(!sm){asAdd("as-a","The assistant answers on the WheatBase page in Claude. Here you can still take the guided tour.");return;}
+function asNoClaude(hasC){
+  const d=asAdd("as-a",hasC?"Claude has not switched the assistant on for this view. If you were asked to allow Claude on this page and said no, or the permission is off, allow it with the button below and ask again.":"The assistant answers on the WheatBase page in Claude. Here you can still take the guided tour.");
+  if(!hasC)return;
+  const row=document.createElement("div");row.style.cssText="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap";
+  const mk=(t,f)=>{const b=document.createElement("button");b.type="button";b.className="btn";b.textContent=t;b.onclick=f;row.appendChild(b);return b;};
+  const retry=async()=>{CL=null;const v=await sampleNs();asAdd("as-a",v?"Claude is now allowed on this page. Ask your question again.":"Still not available in this view. Reload the page and try once more. If it stays off, it is Claude's setting for this view, not the atlas (reason: sample not offered).");};
+  mk("Allow Claude on this page",async()=>{try{const P=await claudeNs("permissions");if(P&&P.request){try{await P.request(["sample"]);}catch(e){try{await P.request();}catch(e2){}}}}catch(e){}await retry();});
+  mk("Open page permissions",async()=>{try{const P=await claudeNs("permissions");if(P&&P.manage)await P.manage();}catch(e){}await retry();});
+  d.appendChild(row);$("#asLog").scrollTop=1e9;}
+async function asSend(){const inp=$("#asIn"),q=inp.value.trim();if(!q||AS.busy)return;inp.value="";asAdd("as-u",q);
+  const hasC=!!(window.claude&&window.claude.use);const wait=hasC&&!CL?asAdd("as-a","Connecting to Claude…"):null;
+  const sm=await sampleNs();if(wait)wait.remove();
+  if(!sm){asNoClaude(hasC);return;}
   AS.busy=true;AS.msgs.push({role:"user",content:q});const box=asAdd("as-a","Thinking…");
   const sys=`You are the assistant built into WheatBase, a physical atlas (IWGSC RefSeq v2.1) of ${Object.keys(st.reports).length.toLocaleString()} published wheat trait loci (resistance QTL, MTAs, QTNs, designated, cloned and susceptibility genes) for ${DISN().length} diseases, with tools for meta-QTL, meta-GWAS, mega loci, candidate genes, primers, expression, miRNA, and promoters. Use the tools to answer from the atlas data, never from memory; give numbers the tools return. When the user wants to see something, use show_on_map or open_tool. Keep answers short (a few sentences or a short list), plain text, no markdown tables, no em dashes.`;
   const conv=[{role:"user",content:sys+"\n\nConversation so far:\n"+AS.msgs.slice(-8,-1).map(m=>(m.role==="user"?"User: ":"Assistant: ")+m.content).join("\n")+"\n\nUser: "+q}];
