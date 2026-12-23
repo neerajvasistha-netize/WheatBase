@@ -1,0 +1,279 @@
+id,seed_file,source,chr,name,marker,trait_class,trait_as_reported
+SH-0010,seed_ad98.json,Arraiano2007TAG,7A,Partial,Xgwm369,Septoria tritici blotch,
+SH-0243,seed_ad98.json,Faris1999TAG,3B,Pal,,Leaf rust,
+SH-0526,seed_ad98.json,P94_ppj2005813,7D,Tiritea,,Stripe rust,
+EXB072925,seed_ex01.json,EX_0566_HIGH_DENSITY_PHYSICAL_MAPS_REVEAL_THAT_THE,5A,loci,loci,Other agronomic traits,
+EXB072926,seed_ex01.json,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,5A,to,to,Grain quality,MYBC1a myb protein c1 Maize Xmybc1 T. Musket
+EXB072927,seed_ex01.json,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,5A,respectively,respectively,Grain quality,MYBC1a myb protein c1 Maize Xmybc1 T. Musket
+EXB072928,seed_ex01.json,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,5A,somes,somes,Grain quality,MYBC1a myb protein c1 Maize Xmybc1 T. Musket
+EXB072931,seed_ex01.json,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,5A,on,on,Grain quality,MYBC1a myb protein c1 Maize Xmybc1 T. Musket
+EXB072933,seed_ex01.json,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,5A,Probe,Probe,Grain quality,
+EXB072929,seed_ex01.json,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,5B,total,total,Grain quality,MYBC1a myb protein c1 Maize Xmybc1 T. Musket
+EXB072930,seed_ex01.json,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,5D,to,to,Grain quality,MYBC1a myb protein c1 Maize Xmybc1 T. Musket
+EXB083441,seed_ex01.json,EX_0812_IDENTIFICATION_OF_QTLS_FOR_BYDV_TOLERANCE_I,2B,Dwarfism,Dwarfism,Other agronomic traits,CMa to tolerance
+EXB083443,seed_ex01.json,EX_0812_IDENTIFICATION_OF_QTLS_FOR_BYDV_TOLERANCE_I,2B,Biomass,Biomass,Other agronomic traits,CMa to tolerance
+EXB083427,seed_ex01.json,EX_0812_IDENTIFICATION_OF_QTLS_FOR_BYDV_TOLERANCE_I,2D,Biomass,Biomass,Other agronomic traits,CMa to tolerance
+EXB083430,seed_ex01.json,EX_0812_IDENTIFICATION_OF_QTLS_FOR_BYDV_TOLERANCE_I,2D,Yield,Yield,Other agronomic traits,CMa to tolerance
+EXB083437,seed_ex01.json,EX_0812_IDENTIFICATION_OF_QTLS_FOR_BYDV_TOLERANCE_I,2D,Yellowing,Yellowing,Other agronomic traits,CMa to tolerance
+EXB083444,seed_ex01.json,EX_0812_IDENTIFICATION_OF_QTLS_FOR_BYDV_TOLERANCE_I,3B,reduction,reduction,Other agronomic traits,CMa to tolerance
+EXB083446,seed_ex01.json,EX_0812_IDENTIFICATION_OF_QTLS_FOR_BYDV_TOLERANCE_I,4B,Height,Height,Other agronomic traits,CMa to tolerance
+EXB083425,seed_ex01.json,EX_0812_IDENTIFICATION_OF_QTLS_FOR_BYDV_TOLERANCE_I,4D,Height,Height,Other agronomic traits,CMa to tolerance
+EXB083424,seed_ex01.json,EX_0812_IDENTIFICATION_OF_QTLS_FOR_BYDV_TOLERANCE_I,5D,No.,No.,Other agronomic traits,CMa to tolerance
+EXB083449,seed_ex01.json,EX_0812_IDENTIFICATION_OF_QTLS_FOR_BYDV_TOLERANCE_I,7D,Yellowing,Yellowing,Grain yield,
+EXB076611,seed_ex01.json,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,4A,Field,Field,Grain quality,
+EXB076613,seed_ex01.json,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,4A,Glasshouse,Glasshouse,Grain quality,
+EXB076616,seed_ex01.json,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,4A,Growth,Growth,Grain quality,
+EXB038086,seed_ex01.json,EX_10_1002_TPG2_20105,6B,Novel,Novel,Other agronomic traits,
+EXB034957,seed_ex01.json,EX_10_1007_S00122_001_0788_X,4B,Field,Field,Other agronomic traits,
+EXB077545,seed_ex01.json,EX_10_1007_S00122_002_1044_8,1A,Hard.,Hard.,Grain quality,
+EXB077561,seed_ex01.json,EX_10_1007_S00122_002_1044_8,1A,Sl,Sl,Grain quality,
+EXB077569,seed_ex01.json,EX_10_1007_S00122_002_1044_8,1A,Cp,Cp,Grain quality,
+EXB077543,seed_ex01.json,EX_10_1007_S00122_002_1044_8,1B,Prot.,Prot.,Grain quality,
+EXB077566,seed_ex01.json,EX_10_1007_S00122_002_1044_8,2A,Ns,Ns,Grain quality,
+EXB080011,seed_ex01.json,EX_10_1007_S00122_003_1411_0,2D,precisely,precisely,Grain quality,ADP/ATP translocase and amp273 to an unknown protein
+EXB084485,seed_ex01.json,EX_10_1007_S00122_003_1432_8,1B,Combined,Combined,Other agronomic traits,Spike
+EXB084473,seed_ex01.json,EX_10_1007_S00122_003_1432_8,2D,Combined,Combined,Other agronomic traits,
+EXB084492,seed_ex01.json,EX_10_1007_S00122_003_1432_8,4A,Combined,Combined,Other agronomic traits,Spike
+EXB076565,seed_ex01.json,EX_10_1007_S00122_003_1440_8,1A,gwm,gwm,Drought stress,
+EXB076566,seed_ex01.json,EX_10_1007_S00122_003_1440_8,4A,gwm,gwm,Drought stress,
+EXB076563,seed_ex01.json,EX_10_1007_S00122_003_1440_8,5B,gwm,gwm,Drought stress,
+EXB076564,seed_ex01.json,EX_10_1007_S00122_003_1440_8,6A,gwm,gwm,Drought stress,
+EXB076562,seed_ex01.json,EX_10_1007_S00122_003_1440_8,7A,gwm,gwm,Drought stress,
+EXB078744,seed_ex01.json,EX_10_1007_S00122_007_0509_1,4B,Coleoptile,Coleoptile,Pre-harvest sprouting,Pre-harvest sprouting resistance
+EXB084034,seed_ex01.json,EX_10_1007_S00122_007_0540_2,6A,Leaf,Leaf,Plant height,
+EXB084036,seed_ex01.json,EX_10_1007_S00122_007_0540_2,6A,Tray,Tray,Plant height,
+EXB084038,seed_ex01.json,EX_10_1007_S00122_007_0540_2,6A,Field,Field,Plant height,
+EXB084039,seed_ex01.json,EX_10_1007_S00122_007_0540_2,6A,Coleoptile,Coleoptile,Plant height,
+EXB084041,seed_ex01.json,EX_10_1007_S00122_007_0540_2,6A,Tray,Tray,Plant height,
+EXB084043,seed_ex01.json,EX_10_1007_S00122_007_0540_2,6A,Plant,Plant,Plant height,
+EXB084045,seed_ex01.json,EX_10_1007_S00122_007_0540_2,6A,Gundi,Gundi,Plant height,
+EXB083411,seed_ex01.json,EX_10_1007_S00122_008_0751_1,3B,Marker,Marker,Grain quality,
+EXB074268,seed_ex01.json,EX_10_1007_S00122_010_1316_7,7D,tested,tested,Leaf rust,
+EXB084441,seed_ex01.json,EX_10_1007_S00122_011_1583_Y,7A,Quarrie,barc108,Days to maturity,
+EXB084442,seed_ex01.json,EX_10_1007_S00122_011_1583_Y,7A,Quarrie,wmc009,Days to maturity,
+EXB083035,seed_ex02.json,EX_10_1007_S00122_015_2492_2,2D,at,at,Stripe rust,
+EXB083077,seed_ex02.json,EX_10_1007_S00122_015_2492_2,2D,at,at,Other agronomic traits,
+EXB083076,seed_ex02.json,EX_10_1007_S00122_015_2492_2,4A,chromosome,chromosome,Stripe rust,
+EXB080023,seed_ex02.json,EX_10_1007_S00122_016_2812_1,6A,ranged,ranged,Other agronomic traits,wide length of 3675 cM. The coverage was approximately
+EXB074266,seed_ex02.json,EX_10_1007_S00122_021_03851_W,5D,genes,genes,Stripe rust,
+EXB030792,seed_ex02.json,EX_10_1007_S00122_021_03940_W,3B,Mean,Mean,Other agronomic traits,
+EXB030796,seed_ex02.json,EX_10_1007_S00122_021_03940_W,7A,Mean,Mean,Other agronomic traits,
+EXB078750,seed_ex05.json,EX_10_1007_S00122_026_05454_9,3A,are,are,Stripe rust,
+EXB083456,seed_ex05.json,EX_10_1007_S00438_015_1053_3,1A,of,of,Other agronomic traits,"under WD conditions, the MDA content in the resistant"
+EXB020435,seed_ex05.json,EX_10_1007_S00438_023_01996_5,3B,Blink,Blink,Other agronomic traits,
+EXB077580,seed_ex06.json,EX_10_1007_S10142_002_0063_5,2A,only,only,Other agronomic traits,
+EXB074278,seed_ex06.json,EX_10_1007_S10142_023_01084_2,2D,between,between,Grain yield,
+EXB074279,seed_ex06.json,EX_10_1007_S10142_023_01084_2,2D,peak,peak,Grain yield,
+EXB083520,seed_ex06.json,EX_10_1007_S10681_005_9062_7,1A,Extensibility,Extensibility,Stripe rust,
+EXB083528,seed_ex06.json,EX_10_1007_S10681_005_9062_7,1A,Strength,Strength,Stripe rust,
+EXB083535,seed_ex06.json,EX_10_1007_S10681_005_9062_7,1A,Viscosity,Viscosity,Stripe rust,
+EXB083526,seed_ex06.json,EX_10_1007_S10681_005_9062_7,2A,Protein,Protein,Stripe rust,
+EXB083522,seed_ex06.json,EX_10_1007_S10681_005_9062_7,4A,Kernel,Kernel,Stripe rust,
+EXB079979,seed_ex06.json,EX_10_1007_S10681_011_0550_7,1A,from,from,Spike density,"Spike density, SPN Spikelet number per spike"
+EXB079978,seed_ex06.json,EX_10_1007_S10681_011_0550_7,4A,ranged,ranged,Spike density,"Spike density, SPN Spikelet number per spike"
+EXB079961,seed_ex06.json,EX_10_1007_S10681_012_0694_0,1B,on,on,Grain number per spike,
+EXB075288,seed_ex06.json,EX_10_1007_S10681_012_0807_9,2A,had,had,Grain quality,
+EXB037935,seed_ex06.json,EX_10_1007_S10681_015_1594_X,7A,mosomes,mosomes,Spike length,
+EXB063714,seed_ex06.json,EX_10_1007_S10709_009_9351_5,5A,tromeric,tromeric,Grain quality,
+EXB063713,seed_ex06.json,EX_10_1007_S11032_010_9411_7,2B,between,between,Other agronomic traits,
+EXB063343,seed_ex06.json,EX_10_1007_S11032_013_0004_0,5A,Psy,Psy,Days to maturity,
+EXB038848,seed_ex06.json,EX_10_1007_S11032_017_0704_Y,1A,Sed,Sed,Stripe rust,
+EXB038849,seed_ex06.json,EX_10_1007_S11032_017_0704_Y,1A,Sed,Sed,Stripe rust,
+EXB038851,seed_ex06.json,EX_10_1007_S11032_017_0704_Y,1D,Sed,Sed,Stripe rust,
+EXB038852,seed_ex06.json,EX_10_1007_S11032_017_0704_Y,1D,Sed,Sed,Stripe rust,
+EXB038838,seed_ex06.json,EX_10_1007_S11032_017_0704_Y,4B,Leaf,Leaf,Stripe rust,
+EXB038843,seed_ex06.json,EX_10_1007_S11032_017_0704_Y,4B,Plant,Plant,Stripe rust,
+EXB038844,seed_ex06.json,EX_10_1007_S11032_017_0704_Y,4B,Plant,Plant,Stripe rust,
+EXB070627,seed_ex06.json,EX_10_1007_S11032_020_01136_6,1A,on,on,Days to maturity,
+EXB083588,seed_ex06.json,EX_10_1007_S11032_021_01201_8,4B,Flag,Flag,Other agronomic traits,
+EXB075281,seed_ex06.json,EX_10_1007_S11033_013_2561_Z,4D,some,some,Salinity stress,
+EXB038867,seed_ex06.json,EX_10_1007_S11033_022_08036_2,1B,quality,quality,Grain quality,Grain protein contents 90 K Infinium iSelect array
+EXB038865,seed_ex06.json,EX_10_1007_S11033_022_08036_2,3A,Platinum,Platinum,Other agronomic traits,Grain micronutrients and
+EXB083514,seed_ex06.json,EX_10_1007_S11104_007_9483_2,1A,Zn,Zn,Grain quality,
+EXB036652,seed_ex07.json,EX_10_1007_S11105_014_0726_0,7A,mosomes,mosomes,Spike length,
+EXB071832,seed_ex07.json,EX_10_1007_S12892_021_00084_7,2B,Wadmadani,Wadmadani,Drought stress,
+EXB078829,seed_ex07.json,EX_10_1007_S13313_022_00873_W,2A,on,on,Leaf spot complex,
+EXB078832,seed_ex07.json,EX_10_1007_S13313_022_00873_W,5A,some,some,Leaf spot complex,
+EXB076814,seed_ex07.json,EX_10_1007_S40003_026_01049_4,1B,locus,,Drought stress,
+EXB076819,seed_ex07.json,EX_10_1007_S40003_026_01049_4,1B,locus,,Drought stress,
+EXB076826,seed_ex07.json,EX_10_1007_S40003_026_01049_4,2B,locus,,Drought stress,
+EXB076829,seed_ex07.json,EX_10_1007_S40003_026_01049_4,3A,locus,,Drought stress,
+EXB076835,seed_ex07.json,EX_10_1007_S40003_026_01049_4,4A,locus,,Drought stress,
+EXB076844,seed_ex07.json,EX_10_1007_S40003_026_01049_4,5A,locus,,Drought stress,
+EXB076855,seed_ex07.json,EX_10_1007_S40003_026_01049_4,7A,locus,,Drought stress,
+EXB076856,seed_ex07.json,EX_10_1007_S40003_026_01049_4,7A,locus,,Drought stress,
+EXB076860,seed_ex07.json,EX_10_1007_S40003_026_01049_4,7B,locus,,Drought stress,
+EXB076863,seed_ex07.json,EX_10_1007_S40003_026_01049_4,7D,locus,,Drought stress,
+EXB076864,seed_ex07.json,EX_10_1007_S40003_026_01049_4,7D,locus,,Drought stress,
+EXB076866,seed_ex07.json,EX_10_1007_S40003_026_01049_4,7D,locus,,Drought stress,
+EXB081014,seed_ex07.json,EX_10_1007_S42976_026_00826_9,7B,and,and,Other agronomic traits,
+EXB080921,seed_ex07.json,EX_10_1016_J_CJ_2013_07_003,1D,somes,somes,Grain quality,Three QTL for content of A-type starch granules were detecte
+EXB081477,seed_ex07.json,EX_10_1016_J_CPB_2025_100483,7B,on,on,Grain quality,"From literature, YP content is primarily influenced by genes"
+EXB074240,seed_ex08.json,EX_10_1016_J_GENE_2024_148277,7D,physical,physical,Grain quality,
+EXB074241,seed_ex08.json,EX_10_1016_J_GENE_2024_148277,7D,Their,Their,Grain quality,
+EXB080961,seed_ex10.json,EX_10_1016_S1875_2780_09,1B,from,from,Days to maturity,
+EXB056315,seed_ex10.json,EX_10_1016_S2095_3119_13,4D,Mn,Mn,Other agronomic traits,
+EXB084594,seed_ex12.json,EX_10_1071_AR01042,2D,Spike,Spike,Other agronomic traits,
+EXB084570,seed_ex12.json,EX_10_1071_AR01042,4B,Coleoptile,Coleoptile,Other agronomic traits,
+EXB084573,seed_ex12.json,EX_10_1071_AR01042,4B,Coleoptile,Coleoptile,Other agronomic traits,
+EXB084576,seed_ex12.json,EX_10_1071_AR01042,4B,Coleoptile,Coleoptile,Other agronomic traits,
+EXB084579,seed_ex12.json,EX_10_1071_AR01042,4B,Coleoptile,Coleoptile,Other agronomic traits,
+EXB084582,seed_ex12.json,EX_10_1071_AR01042,4B,Seedling,Seedling,Other agronomic traits,
+EXB084583,seed_ex12.json,EX_10_1071_AR01042,4B,length,length,Other agronomic traits,
+EXB084585,seed_ex12.json,EX_10_1071_AR01042,4B,Leaf,Leaf,Other agronomic traits,
+EXB084589,seed_ex12.json,EX_10_1071_AR01042,5B,Leaf,Leaf,Other agronomic traits,
+EXB056041,seed_ex12.json,EX_10_1071_AR01055,2B,Tillno,Tillno,Other agronomic traits,
+EXB056013,seed_ex12.json,EX_10_1071_AR01055,2D,Anthesis,Anthesis,Other agronomic traits,
+EXB056046,seed_ex12.json,EX_10_1071_AR01055,2D,Ears,Ears,Other agronomic traits,
+EXB056042,seed_ex12.json,EX_10_1071_AR01055,3A,Yield,Yield,Other agronomic traits,
+EXB056089,seed_ex12.json,EX_10_1071_CP19511,1D,Al,Al,Other agronomic traits,
+EXB056835,seed_ex12.json,EX_10_1080_13102818_2022_2054728,3A,Blup,Blup,Other agronomic traits,
+EXB056839,seed_ex12.json,EX_10_1080_13102818_2022_2054728,3A,Blup,Blup,Other agronomic traits,
+EXB079823,seed_ex13.json,EX_10_1101_2020_02_14_947846,3A,alleles,alleles,Days to maturity,
+EXB079824,seed_ex13.json,EX_10_1101_2020_02_14_947846,6A,Red,Red,Days to maturity,
+EXB036771,seed_ex13.json,EX_10_1111_J_1744_7909_2010_00967_X,4A,on,on,Grain yield,
+EXB079870,seed_ex13.json,EX_10_1111_NPH_14624,5A,Overall,Overall,Spike and grain traits (trait not stated),
+EXB079872,seed_ex13.json,EX_10_1111_NPH_14624,5A,found,found,Spike and grain traits (trait not stated),"per spikelet, the statistical significance is driven by a si"
+EXB079873,seed_ex13.json,EX_10_1111_NPH_14624,5A,Fig.,Fig.,Grain length,
+EXB079874,seed_ex13.json,EX_10_1111_NPH_14624,5A,Fig.,Fig.,Spike and grain traits (trait not stated),transcripts per million) in at least one grain RNA-seq sampl
+EXB081790,seed_ex14.json,EX_10_1111_TPJ_14009,2B,ure,ure,Other agronomic traits,
+EXB031140,seed_ex14.json,EX_10_1134_S1021443716060029,6D,Number,Number,Other agronomic traits,
+EXB083836,seed_ex14.json,EX_10_1139_G04_092,1A,Greenhouse,Greenhouse,Spike number per plant,
+EXB080796,seed_ex14.json,EX_10_1139_G2012_028,5A,mosome,mosome,Grain quality,Et al. 2004
+EXB080871,seed_ex14.json,EX_10_1155_2011_302543,7D,from,from,Wheat insect pests,
+EXB077525,seed_ex14.json,EX_10_1186_1471_2164_11_727,2B,Region,Region,Grain quality,
+EXB077526,seed_ex14.json,EX_10_1186_1471_2164_11_727,5A,Region,Region,Grain quality,
+EXB077527,seed_ex14.json,EX_10_1186_1471_2164_11_727,5A,Region,Region,Grain quality,
+EXB077528,seed_ex14.json,EX_10_1186_1471_2164_11_727,6B,Region,Region,Grain quality,
+EXB031122,seed_ex14.json,EX_10_1186_S12864_020_06835_0,5A,chromosome,chromosome,Other agronomic traits,
+EXB084304,seed_ex14.json,EX_10_1186_S12870_016_0849_6,1B,Avalon,Avalon,Days to maturity,
+EXB084315,seed_ex14.json,EX_10_1186_S12870_016_0849_6,1B,Cadenza,Cadenza,Days to maturity,
+EXB081782,seed_ex14.json,EX_10_1186_S12870_019_1754_6,5A,an,an,Plant height,
+EXB076878,seed_ex16.json,EX_10_1186_S12870_024_05005_8,4B,mosomes,mosomes,Grain quality,And 15185.63 cM in length. The high error rate resulted in
+EXB031109,seed_ex17.json,EX_10_1270_JSBBS_19111,1B,barc,barc,Other agronomic traits,
+EXB031102,seed_ex17.json,EX_10_1270_JSBBS_19111,4A,barc,barc,Other agronomic traits,
+EXB031103,seed_ex17.json,EX_10_1270_JSBBS_19111,5D,wmc,wmc,Other agronomic traits,
+EXB031104,seed_ex17.json,EX_10_1270_JSBBS_19111,5D,wmc,wmc,Other agronomic traits,
+EXB031110,seed_ex17.json,EX_10_1270_JSBBS_19111,5D,wmc,wmc,Other agronomic traits,
+EXB031111,seed_ex17.json,EX_10_1270_JSBBS_19111,5D,gwm,gwm,Other agronomic traits,
+EXB031112,seed_ex17.json,EX_10_1270_JSBBS_19111,5D,wmc,wmc,Other agronomic traits,
+EXB031106,seed_ex17.json,EX_10_1270_JSBBS_19111,6B,barc,barc,Other agronomic traits,
+EXB031108,seed_ex17.json,EX_10_1270_JSBBS_19111,6B,wmc,wmc,Other agronomic traits,
+EXB031304,seed_ex17.json,EX_10_1270_JSBBS_57_39,1A,Dormancy,Dormancy,Other agronomic traits,
+EXB031307,seed_ex17.json,EX_10_1270_JSBBS_57_39,1A,Dormancy,Dormancy,Other agronomic traits,
+EXB031285,seed_ex17.json,EX_10_1270_JSBBS_57_39,2A,Culm,Culm,Other agronomic traits,
+EXB031296,seed_ex17.json,EX_10_1270_JSBBS_57_39,2A,Awn,Awn,Other agronomic traits,
+EXB031288,seed_ex17.json,EX_10_1270_JSBBS_57_39,3A,Ear,Ear,Other agronomic traits,
+EXB031290,seed_ex17.json,EX_10_1270_JSBBS_57_39,3A,Number,Number,Other agronomic traits,
+EXB031299,seed_ex17.json,EX_10_1270_JSBBS_57_39,3A,Glume,Glume,Other agronomic traits,
+EXB031303,seed_ex17.json,EX_10_1270_JSBBS_57_39,3A,Heading,Heading,Other agronomic traits,
+EXB020365,seed_ex17.json,EX_10_1371_JOURNAL_PONE_0095211,3D,yes,rPt5853,Days to maturity,
+EXB081539,seed_ex17.json,EX_10_1371_JOURNAL_PONE_0166577,6B,on,on,Grain quality,
+EXB081591,seed_ex17.json,EX_10_1371_JOURNAL_PONE_0166577,6B,on,on,Other agronomic traits,
+EXB019063,seed_ex17.json,EX_10_1371_JOURNAL_PONE_0170941,2A,Pasta,Pasta,Other agronomic traits,
+EXB019067,seed_ex17.json,EX_10_1371_JOURNAL_PONE_0170941,2A,Pasta,Pasta,Other agronomic traits,
+EXB019073,seed_ex17.json,EX_10_1371_JOURNAL_PONE_0170941,2A,Pigment,Pigment,Other agronomic traits,
+EXB019079,seed_ex17.json,EX_10_1371_JOURNAL_PONE_0170941,2A,Semolina,Semolina,Other agronomic traits,
+EXB019082,seed_ex17.json,EX_10_1371_JOURNAL_PONE_0170941,2A,Semolina,Semolina,Other agronomic traits,
+EXB083816,seed_ex17.json,EX_10_1371_JOURNAL_PONE_0175285,3B,located,located,Other agronomic traits,
+EXB019699,seed_ex17.json,EX_10_20900_CBGG20200013,1B,Thousand,Thousand,Grain yield,
+EXB019709,seed_ex17.json,EX_10_20900_CBGG20200013,3B,Days,Days,Grain yield,
+EXB083212,seed_ex17.json,EX_10_21203_RS_3_RS_1600193_V1,4B,Qp,chr4B_32-chr4B_33,Plant height,
+EXB083213,seed_ex17.json,EX_10_21203_RS_3_RS_1600193_V1,4B,Qp,chr4B_32-chr4B_33,Plant height,
+EXB083214,seed_ex17.json,EX_10_21203_RS_3_RS_1600193_V1,7A,Qp,chr7A_1-chr7A_5,Plant height,
+EXB083215,seed_ex17.json,EX_10_21203_RS_3_RS_1600193_V1,7A,Qp,chr7A_1-chr7A_5,Plant height,
+EXB074256,seed_ex17.json,EX_10_21203_RS_3_RS_2903564_V1,2A,smaller,smaller,Stripe rust,
+EXB074254,seed_ex17.json,EX_10_21203_RS_3_RS_2903564_V1,7D,chromosome,chromosome,Stripe rust,
+EXB084911,seed_ex17.json,EX_10_21203_RS_3_RS_4494648_V1,1A,Qtkw,,Drought stress,
+EXB074215,seed_ex17.json,EX_10_21203_RS_3_RS_663227_V1,2B,chromosome,chromosome,Powdery mildew,
+EXB071041,seed_ex17.json,EX_10_21203_RS_3_RS_7577963_V1,1B,Pollen,Pollen,Heat stress,
+EXB056712,seed_ex17.json,EX_10_2135_CROPSCI2001_1750,2B,Genotype,Genotype,Other agronomic traits,
+EXB056710,seed_ex17.json,EX_10_2135_CROPSCI2001_1750,2D,Genotype,Genotype,Other agronomic traits,
+EXB056709,seed_ex17.json,EX_10_2135_CROPSCI2001_1750,7D,Year,Year,Other agronomic traits,
+EXB030779,seed_ex17.json,EX_10_2135_CROPSCI2001_4141275X,1A,Flour,Flour,Grain yield,
+EXB030784,seed_ex17.json,EX_10_2135_CROPSCI2001_4141275X,1A,Mixograph,Mixograph,Dough rheology,"Mixograph peak height 1AL-1 GluAx1 2.9 15 16,11,8,7"
+EXB030783,seed_ex17.json,EX_10_2135_CROPSCI2001_4141275X,1B,Bread,Bread,Grain yield,
+EXB030786,seed_ex17.json,EX_10_2135_CROPSCI2001_4141275X,2B,Loaf,Loaf,Dough rheology,"Mixograph peak height 1AL-1 GluAx1 2.9 15 16,11,8,7"
+EXB030788,seed_ex17.json,EX_10_2135_CROPSCI2001_4141275X,2B,type,type,Grain quality,"Higher protein than NY18 in all environments, the NY18"
+EXB030785,seed_ex17.json,EX_10_2135_CROPSCI2001_4141275X,3B,Cookie,Cookie,Dough rheology,"Mixograph peak height 1AL-1 GluAx1 2.9 15 16,11,8,7"
+EXB072924,seed_ex17.json,EX_10_2135_CROPSCI2003_6600,1B,somes,somes,Stripe rust,
+EXB072923,seed_ex17.json,EX_10_2135_CROPSCI2003_6600,5B,and,and,Stripe rust,
+EXB084853,seed_ex17.json,EX_10_29252_JABR_05_03_02,2D,Quality,Xwmc453 - Xbarc86,Grain quality,
+EXB079907,seed_ex19.json,EX_10_3389_FPLS_2016_01617,1A,Region,Region,Plant height,
+EXB079908,seed_ex19.json,EX_10_3389_FPLS_2016_01617,2D,Region,Region,Plant height,
+EXB079909,seed_ex19.json,EX_10_3389_FPLS_2016_01617,3A,Region,Region,Plant height,
+EXB079910,seed_ex19.json,EX_10_3389_FPLS_2016_01617,5A,Region,Region,Plant height,
+EXB079911,seed_ex19.json,EX_10_3389_FPLS_2016_01617,7B,Region,Region,Plant height,
+EXB063070,seed_ex19.json,EX_10_3389_FPLS_2017_00886,1D,Grain,Grain,Grain quality,
+EXB063075,seed_ex19.json,EX_10_3389_FPLS_2017_00886,1D,Grain,Grain,Grain quality,
+EXB063083,seed_ex19.json,EX_10_3389_FPLS_2017_00886,1D,Grain,Grain,Grain quality,
+EXB060182,seed_ex19.json,EX_10_3389_FPLS_2019_00054,2D,Zn,Zn,Grain quality,
+EXB060177,seed_ex19.json,EX_10_3389_FPLS_2019_00054,4D,Fe,Fe,Grain quality,
+EXB060186,seed_ex19.json,EX_10_3389_FPLS_2019_00054,5D,Cu,Cu,Grain quality,
+EXB060189,seed_ex19.json,EX_10_3389_FPLS_2019_00054,6D,Mn,Mn,Grain quality,
+EXB076354,seed_ex19.json,EX_10_3389_FPLS_2019_01347,7A,gene,Psy1-A1,Yellow pigment content,"YPC, YI"
+EXB076355,seed_ex19.json,EX_10_3389_FPLS_2019_01347,7A,gene,Psy1-A1,Grain quality,YI
+EXB076357,seed_ex19.json,EX_10_3389_FPLS_2019_01347,7A,gene,Psy1-A1,Yellow pigment content,"YPC,YI"
+EXB076377,seed_ex19.json,EX_10_3389_FPLS_2019_01347,7B,gene,Psy1-B1,Grain quality,YI
+EXB076378,seed_ex19.json,EX_10_3389_FPLS_2019_01347,7B,gene,Psy1-B1,Yellow pigment content,"YPC, YI"
+EXB012843,seed_ex20.json,EX_10_3389_FPLS_2023_1189887,3A,involving,involving,Grain quality,"Were 39 candidate genes related to GMP content and GPC, main"
+EXB030501,seed_ex21.json,EX_10_3389_FPLS_2023_1270925,6A,functions,functions,Other agronomic traits,
+EXB019370,seed_ex21.json,EX_10_3389_FPLS_2024_1460353,1A,Days,Days,Other agronomic traits,
+EXB019410,seed_ex21.json,EX_10_3389_FPLS_2024_1460353,1B,Grain,Grain,Grain quality,Protein content
+EXB019374,seed_ex21.json,EX_10_3389_FPLS_2024_1460353,1D,Test,Test,Other agronomic traits,
+EXB019367,seed_ex21.json,EX_10_3389_FPLS_2024_1460353,4B,Plant,Plant,Other agronomic traits,
+EXB088778,seed_ex21.json,EX_10_3389_FPLS_2026_1847734,2A,locus,,Salinity stress,
+EXB088779,seed_ex21.json,EX_10_3389_FPLS_2026_1847734,2A,locus,,Salinity stress,
+EXB088780,seed_ex21.json,EX_10_3389_FPLS_2026_1847734,2B,locus,,Salinity stress,
+EXB088781,seed_ex21.json,EX_10_3389_FPLS_2026_1847734,2B,locus,,Salinity stress,
+EXB088782,seed_ex21.json,EX_10_3389_FPLS_2026_1847734,6A,locus,,Salinity stress,
+EXB088783,seed_ex21.json,EX_10_3389_FPLS_2026_1847734,6A,locus,,Salinity stress,
+EXB083366,seed_ex21.json,EX_10_3390_AGRICULTURE13040850,7B,linkage,linkage,Other agronomic traits,3.2.2. Weighted Regression
+EXB081512,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,1A,Flour,Flour,Grain quality,
+EXB081513,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,1B,Cookie,Cookie,Grain quality,
+EXB081514,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,1B,Sucrose,Sucrose,Grain quality,
+EXB081516,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,1D,Lactic,Lactic,Grain quality,
+EXB081517,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,2D,Water,Water,Grain quality,
+EXB081518,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,3A,Cookie,Cookie,Grain quality,
+EXB081519,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,3A,Lactic,Lactic,Grain quality,
+EXB081520,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,4A,Lactic,Lactic,Grain quality,
+EXB081521,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,4A,Lactic,Lactic,Grain quality,
+EXB081522,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,5A,Equivalence,Equivalence,Grain quality,
+EXB081523,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,5A,Equivalence,Equivalence,Grain quality,
+EXB081524,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,5A,Equivalence,Equivalence,Grain quality,
+EXB081525,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,5A,Water,Water,Grain quality,
+EXB081527,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,6B,Water,Water,Grain quality,
+EXB081528,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,6B,Water,Water,Grain quality,
+EXB081529,seed_ex21.json,EX_10_3390_AGRICULTURE14122317,7B,Sucrose,Sucrose,Grain quality,
+EXB083786,seed_ex21.json,EX_10_3390_AGRONOMY8050060,1A,were,were,Plant height,
+EXB083806,seed_ex21.json,EX_10_3390_AGRONOMY8050060,7D,on,on,Plant height,
+EXB083134,seed_ex21.json,EX_10_3390_GENES16101172,2A,In,In,Grain yield,
+EXB019439,seed_ex21.json,EX_10_3390_IJMS22094348,4D,Dandaragan,Dandaragan,Plant height,Plant Height
+EXB019441,seed_ex21.json,EX_10_3390_IJMS22094348,4D,Roseworthy,Roseworthy,Plant height,Plant Height
+EXB084252,seed_ex21.json,EX_10_3390_IJMS222111934,1B,and,and,Spike and grain traits (trait not stated),
+EXB037960,seed_ex22.json,EX_10_3390_PLANTS11060729,4D,on,on,Heat stress,
+EXB081203,seed_ex22.json,EX_10_3390_PLANTS11202705,2B,chromosome,chromosome,Drought stress,
+EXB081081,seed_ex22.json,EX_10_3390_PLANTS11202705,2D,Biomass,Biomass,Drought stress,
+EXB081205,seed_ex22.json,EX_10_3390_PLANTS11202705,2D,Biomass,Biomass,Grain yield,
+EXB081091,seed_ex22.json,EX_10_3390_PLANTS11202705,3A,Biomass,Biomass,Drought stress,
+EXB081215,seed_ex22.json,EX_10_3390_PLANTS11202705,3A,Biomass,Biomass,Grain yield,
+EXB081202,seed_ex22.json,EX_10_3390_PLANTS11202705,5B,recorded,recorded,Drought stress,
+EXB081326,seed_ex22.json,EX_10_3390_PLANTS11202705,5B,recorded,recorded,Spike and grain traits (trait not stated),
+EXB083322,seed_ex22.json,EX_10_3390_PLANTS13030347,6D,Both,Both,Heat stress,
+EXB084523,seed_ex22.json,EX_10_3390_PLANTS15162470,2B,proximately,proximately,Spike length,
+EXB080850,seed_ex22.json,EX_10_4141_CJPS09076_TXT,1B,Total,Total,Stripe rust,
+EXB084514,seed_ex23.json,EX_AYALA_ET_AL_2002_10_1023_A_1020883414410,2B,Dwarfism,Dwarfism,Other agronomic traits,CMa to tolerance
+EXB084516,seed_ex23.json,EX_AYALA_ET_AL_2002_10_1023_A_1020883414410,2B,Biomass,Biomass,Other agronomic traits,CMa to tolerance
+EXB084500,seed_ex23.json,EX_AYALA_ET_AL_2002_10_1023_A_1020883414410,2D,Biomass,Biomass,Other agronomic traits,CMa to tolerance
+EXB084503,seed_ex23.json,EX_AYALA_ET_AL_2002_10_1023_A_1020883414410,2D,Yield,Yield,Other agronomic traits,CMa to tolerance
+EXB084510,seed_ex23.json,EX_AYALA_ET_AL_2002_10_1023_A_1020883414410,2D,Yellowing,Yellowing,Other agronomic traits,CMa to tolerance
+EXB084517,seed_ex23.json,EX_AYALA_ET_AL_2002_10_1023_A_1020883414410,3B,reduction,reduction,Other agronomic traits,CMa to tolerance
+EXB084519,seed_ex23.json,EX_AYALA_ET_AL_2002_10_1023_A_1020883414410,4B,Height,Height,Other agronomic traits,CMa to tolerance
+EXB084498,seed_ex23.json,EX_AYALA_ET_AL_2002_10_1023_A_1020883414410,4D,Height,Height,Other agronomic traits,CMa to tolerance
+EXB084497,seed_ex23.json,EX_AYALA_ET_AL_2002_10_1023_A_1020883414410,5D,No.,No.,Other agronomic traits,CMa to tolerance
+EXB084522,seed_ex23.json,EX_AYALA_ET_AL_2002_10_1023_A_1020883414410,7D,Yellowing,Yellowing,Grain yield,
+EXB080043,seed_ex23.json,EX_KATO_ET_AL_2001_10_1007_S001220000494,4A,Field,Field,Grain quality,
+EXB080045,seed_ex23.json,EX_KATO_ET_AL_2001_10_1007_S001220000494,4A,Glasshouse,Glasshouse,Grain quality,
+EXB080048,seed_ex23.json,EX_KATO_ET_AL_2001_10_1007_S001220000494,4A,Growth,Growth,Grain quality,
+EXB080513,seed_ex23.json,EX_QI_ET_AL_2001_10_1007_S001220100699,5A,loci,loci,Other agronomic traits,
+WB25-01003,seed_wb25.json,WB25_F12,2A,Br,,Rachis fragility,Brittle rachis
