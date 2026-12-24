@@ -62,6 +62,23 @@ def resolve(r):
     """-> (list of (class, label, how), reason_if_empty)"""
     sid = r['source']; c = ctx(sid); rule = c['rule']
     if rule.get('skip'): return [], rule['skip']
+    # 0a. rules that give the trait by record id (id order follows the paper's table sections, checked against the marker names) or by record name
+    rid = r.get('id') or ''
+    if rid in rule.get('byid', {}):
+        d = rule['byid'][rid]; return [(d[0], d[1] if len(d) > 1 else d[0], 'table section of the paper')], ''
+    for lo, hi, *v in rule.get('idrange', []):
+        if rid[:3] == lo[:3] and lo <= rid <= hi:
+            return [(v[0], v[1] if len(v) > 1 else v[0], 'table section of the paper')], ''
+    mm = rule.get('markermap', {})
+    if (r.get('name') or '') in mm:
+        d = mm[r['name']]
+        if isinstance(d, list): return [(x[0], x[1] if len(x) > 1 else x[0], 'trait code used as the QTL name in the paper') for x in d], ''
+        return [(d[0], d[1] if len(d) > 1 else d[0], 'trait code used as the QTL name in the paper')], ''
+    for rx, lst in rule.get('notemulti', []):
+        if re.search(rx, r.get('note') or ''):
+            return [(x[0], x[1] if len(x) > 1 else x[0], 'record note (several traits named by the paper)') for x in lst], ''
+    if rule.get('multi'):
+        return [(x[0], x[1] if len(x) > 1 else x[0], 'record note (several traits named by the paper)') for x in rule['multi']], ''
     # 0. the record's wording is a code defined in this paper
     w0 = (lib.cand(r) or '').strip()
     if w0 and w0 in c['lex'] and not rule.get('ignore_wording'):

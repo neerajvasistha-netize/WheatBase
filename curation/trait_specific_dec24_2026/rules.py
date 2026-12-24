@@ -57,3 +57,9 @@ RULES['DX_WB_B28_1365'] = {'codes': {
     'MPW2': ('Mixograph width at 2 minutes', 'Mixograph width 2 mins (MPW2)'), 'CODI': ('Cookie diameter', 'Cookie diameter (CODI)')}}
 
 RULES['EX_10_1371_JOURNAL_PONE_0166577'] = {'lead': True}
+
+try:
+    from rules_gq import RULES_GQ
+    RULES.update(RULES_GQ)
+except ImportError:
+    pass

@@ -1,0 +1,2996 @@
+[
+{
+"source": "DX_WB_B22_1047",
+"n": 80,
+"doi": "10.1186/s12864-016-3395-6",
+"citation": "Pasqualina Colasuonno, Maria Luisa Lozito, Ilaria Marcotuli, Domenica Nigro, Angelica Giancaspro, Giacomo Mangini et al. (2017) The carotenoid biosynthetic and catabolic genes in wheat and their association with yellow pigments. BMC Genomics 18:122",
+"short": "Colasuonno et al. (2017)",
+"ids": [
+"DX-08856",
+"DX-08857",
+"DX-08858",
+"DX-08859",
+"DX-08860",
+"DX-08861",
+"DX-08862",
+"DX-08863",
+"DX-08864",
+"DX-08865",
+"DX-08866",
+"DX-08867",
+"DX-08868",
+"DX-08869",
+"DX-08870",
+"DX-08871",
+"DX-08872",
+"DX-08873",
+"DX-08874",
+"DX-08875",
+"DX-08876",
+"DX-08877",
+"DX-08878",
+"DX-08879",
+"DX-08880",
+"DX-08881",
+"DX-08882",
+"DX-08883",
+"DX-08884",
+"DX-08885",
+"DX-08886",
+"DX-08887",
+"DX-08888",
+"DX-08889",
+"DX-08890",
+"DX-08891",
+"DX-08892",
+"DX-08893",
+"DX-08894",
+"DX-08895",
+"DX-08896",
+"DX-08897",
+"DX-08898",
+"DX-08899",
+"DX-08900",
+"DX-08901",
+"DX-08902",
+"DX-08903",
+"DX-08904",
+"DX-08905",
+"DX-08906",
+"DX-08907",
+"DX-08908",
+"DX-08909",
+"DX-08910",
+"DX-08911",
+"DX-08912",
+"DX-08913",
+"DX-08914",
+"DX-08915",
+"DX-08916",
+"DX-08917",
+"DX-08918",
+"DX-08919",
+"DX-08920",
+"DX-08921",
+"DX-08922",
+"DX-08923",
+"DX-08924",
+"DX-08925",
+"DX-08926",
+"DX-08927",
+"DX-08928",
+"DX-08929",
+"DX-08930",
+"DX-08931",
+"DX-08932",
+"DX-08933",
+"DX-08934",
+"DX-08935"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2016_01032",
+"n": 71,
+"doi": "10.3389/fpls.2016.01032",
+"citation": "Hui Jin (2016) Genome-Wide QTL Mapping for Wheat Processing Quality Parameters in a Gaocheng 8901/Zhoumai 16 Recombinant Inbred Line Population. Frontiers in Plant Science https://doi.org/10.3389/fpls.2016.01032",
+"short": "Jin et al. (2016)",
+"ids": [
+"EXB076395",
+"EXB076402",
+"EXB076403",
+"EXB076407",
+"EXB076408",
+"EXB076422",
+"EXB076423",
+"EXB076457",
+"EXB076458",
+"EXB076459",
+"EXB076396",
+"EXB076397",
+"EXB076398",
+"EXB076404",
+"EXB076411",
+"EXB076412",
+"EXB076413",
+"EXB076414",
+"EXB076415",
+"EXB076416",
+"EXB076448",
+"EXB076449",
+"EXB076450",
+"EXB076451",
+"EXB076452",
+"EXB076453",
+"EXB076461",
+"EXB076462",
+"EXB076445",
+"EXB076446",
+"EXB076447",
+"EXB076454",
+"EXB076455",
+"EXB076463",
+"EXB076405",
+"EXB076406",
+"EXB076456",
+"EXB076424",
+"EXB076425",
+"EXB076426",
+"EXB076427",
+"EXB076428",
+"EXB076429",
+"EXB076430",
+"EXB076438",
+"EXB076439",
+"EXB076440",
+"EXB076441",
+"EXB076442",
+"EXB076443",
+"EXB076444",
+"EXB076464",
+"EXB076393",
+"EXB076394",
+"EXB076399",
+"EXB076400",
+"EXB076401",
+"EXB076409",
+"EXB076410",
+"EXB076417",
+"EXB076418",
+"EXB076419",
+"EXB076420",
+"EXB076421",
+"EXB076431",
+"EXB076432",
+"EXB076433",
+"EXB076434",
+"EXB076435",
+"EXB076436",
+"EXB076437"
+]
+},
+{
+"source": "EX_10_3390_AGRONOMY11081646",
+"n": 64,
+"doi": "10.3390/agronomy11081646",
+"citation": "Hafiz Ghulam Muhu-Din Ahmed (2021) Genome-Wide Association Mapping for Stomata and Yield Indices in Bread Wheat under Water Limited Conditions. Agronomy https://doi.org/10.3390/agronomy11081646",
+"short": "Ahmed et al. (2021)",
+"ids": [
+"EXB071862",
+"EXB071842",
+"EXB071854",
+"EXB071855",
+"EXB071861",
+"EXB071873",
+"EXB071876",
+"EXB071878",
+"EXB071893",
+"EXB071845",
+"EXB071886",
+"EXB071851",
+"EXB071863",
+"EXB071849",
+"EXB071868",
+"EXB071834",
+"EXB071848",
+"EXB071856",
+"EXB071864",
+"EXB071877",
+"EXB071880",
+"EXB071885",
+"EXB071838",
+"EXB071839",
+"EXB071840",
+"EXB071841",
+"EXB071859",
+"EXB071869",
+"EXB071870",
+"EXB071871",
+"EXB071872",
+"EXB071894",
+"EXB071833",
+"EXB071850",
+"EXB071888",
+"EXB071837",
+"EXB071843",
+"EXB071844",
+"EXB071860",
+"EXB071865",
+"EXB071866",
+"EXB071867",
+"EXB071879",
+"EXB071884",
+"EXB071889",
+"EXB071890",
+"EXB071891",
+"EXB071892",
+"EXB071896",
+"EXB071836",
+"EXB071874",
+"EXB071835",
+"EXB071847",
+"EXB071853",
+"EXB071857",
+"EXB071858",
+"EXB071881",
+"EXB071883",
+"EXB071887",
+"EXB071895",
+"EXB071846",
+"EXB071875",
+"EXB071882",
+"EXB071852"
+]
+},
+{
+"source": "SX_043",
+"n": 58,
+"doi": "10.3389/fpls.2026.1739489",
+"citation": "Love B, Bansept-Basler P, Barber T, Bedford JA, Berry S, Bird N, Borum F, Brown J, Bryant R, Chia T, Connell J, Fenwick P, Feuerhelm D, Flatman E, Gosman N, Hayes C, Henriksson T, Jack P, Kerton M, Lage J, McMillan V, Nielsen LK, Percival-Alwyn L, Schondelmaier J, Sharma R, Smith S, Tailby P, Vallenback P, Wallace M, Warner D, Wright TIC, Yang CJ, Zanella CM, Gardner KA, Mackay IJ, O’Sullivan DM a",
+"short": "Love et al. (2026)",
+"ids": [
+"SX-03957",
+"SX-03958",
+"SX-03959",
+"SX-03960",
+"SX-03961",
+"SX-03962",
+"SX-03963",
+"SX-03964",
+"SX-03965",
+"SX-03966",
+"SX-03967",
+"SX-03968",
+"SX-03969",
+"SX-03970",
+"SX-03971",
+"SX-03972",
+"SX-03973",
+"SX-03974",
+"SX-03975",
+"SX-03976",
+"SX-03977",
+"SX-03978",
+"SX-03979",
+"SX-03980",
+"SX-03981",
+"SX-03982",
+"SX-03983",
+"SX-03984",
+"SX-03985",
+"SX-03986",
+"SX-03987",
+"SX-03988",
+"SX-03989",
+"SX-03990",
+"SX-03991",
+"SX-03992",
+"SX-03993",
+"SX-03994",
+"SX-03995",
+"SX-03996",
+"SX-03997",
+"SX-03998",
+"SX-03999",
+"SX-04000",
+"SX-04001",
+"SX-04002",
+"SX-04003",
+"SX-04004",
+"SX-04005",
+"SX-04006",
+"SX-04007",
+"SX-04008",
+"SX-04009",
+"SX-04010",
+"SX-04011",
+"SX-04012",
+"SX-04013",
+"SX-04014"
+]
+},
+{
+"source": "EX_10_2135_CROPSCI2013_09_0601",
+"n": 58,
+"doi": "10.2135/cropsci2013.09.0601",
+"citation": "Antonio Cabrera (2014) Genetic Diversity, Linkage Disequilibrium, and Genome Evolution in Soft Winter Wheat. Crop Science https://doi.org/10.2135/cropsci2013.09.0601",
+"short": "Cabrera et al. (2014)",
+"ids": [
+"EXB077435",
+"EXB077436",
+"EXB077437",
+"EXB077438",
+"EXB077439",
+"EXB077440",
+"EXB077441",
+"EXB077442",
+"EXB077443",
+"EXB077444",
+"EXB077445",
+"EXB077446",
+"EXB077447",
+"EXB077448",
+"EXB077449",
+"EXB077450",
+"EXB077451",
+"EXB077452",
+"EXB077453",
+"EXB077454",
+"EXB077455",
+"EXB077456",
+"EXB077457",
+"EXB077458",
+"EXB077459",
+"EXB077460",
+"EXB077461",
+"EXB077462",
+"EXB077463",
+"EXB077464",
+"EXB077465",
+"EXB077466",
+"EXB077467",
+"EXB077468",
+"EXB077469",
+"EXB077470",
+"EXB077471",
+"EXB077472",
+"EXB077473",
+"EXB077474",
+"EXB077475",
+"EXB077476",
+"EXB077477",
+"EXB077478",
+"EXB077479",
+"EXB077480",
+"EXB077481",
+"EXB077482",
+"EXB077483",
+"EXB077484",
+"EXB077485",
+"EXB077486",
+"EXB077487",
+"EXB077488",
+"EXB077489",
+"EXB077490",
+"EXB077491",
+"EXB077492"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2020_611605",
+"n": 51,
+"doi": "10.3389/fpls.2020.611605",
+"citation": "Zhengfu Zhou (2021) Genetic Basis of Gluten Aggregation Properties in Wheat (Triticum aestivum L.) Dissected by QTL Mapping of GlutoPeak Parameters. Frontiers in Plant Science https://doi.org/10.3389/fpls.2020.611605",
+"short": "Zhou et al. (2021)",
+"ids": [
+"EXB075879",
+"EXB075880",
+"EXB075882",
+"EXB075883",
+"EXB075884",
+"EXB075885",
+"EXB075886",
+"EXB075887",
+"EXB075888",
+"EXB075889",
+"EXB075890",
+"EXB075891",
+"EXB075892",
+"EXB075893",
+"EXB075894",
+"EXB075895",
+"EXB075896",
+"EXB075897",
+"EXB075898",
+"EXB075899",
+"EXB075900",
+"EXB075901",
+"EXB075902",
+"EXB075903",
+"EXB075904",
+"EXB075905",
+"EXB075906",
+"EXB075907",
+"EXB075908",
+"EXB075909",
+"EXB075910",
+"EXB075911",
+"EXB075912",
+"EXB075913",
+"EXB075914",
+"EXB075915",
+"EXB075916",
+"EXB075917",
+"EXB075918",
+"EXB075919",
+"EXB075920",
+"EXB075921",
+"EXB075922",
+"EXB075923",
+"EXB075924",
+"EXB075925",
+"EXB075926",
+"EXB075927",
+"EXB075928",
+"EXB075929",
+"EXB075930"
+]
+},
+{
+"source": "EX_10_1186_1471_2164_15_873",
+"n": 50,
+"doi": "10.1186/1471-2164-15-873",
+"citation": "Marco Maccaferri (2014) A consensus framework map of durum wheat (Triticum durum Desf.) suitable for linkage disequilibrium analysis and genome-wide association mapping. BMC Genomics https://doi.org/10.1186/1471-2164-15-873",
+"short": "Maccaferri et al. (2014)",
+"ids": [
+"EXB063189",
+"EXB063190",
+"EXB063191",
+"EXB063192",
+"EXB063193",
+"EXB063194",
+"EXB063195",
+"EXB063196",
+"EXB063197",
+"EXB063198",
+"EXB063199",
+"EXB063200",
+"EXB063201",
+"EXB063202",
+"EXB063203",
+"EXB063204",
+"EXB063205",
+"EXB063206",
+"EXB063207",
+"EXB063208",
+"EXB063209",
+"EXB063210",
+"EXB063211",
+"EXB063212",
+"EXB063213",
+"EXB063214",
+"EXB063215",
+"EXB063216",
+"EXB063217",
+"EXB063218",
+"EXB063219",
+"EXB063220",
+"EXB063221",
+"EXB063222",
+"EXB063223",
+"EXB063224",
+"EXB063225",
+"EXB063226",
+"EXB063227",
+"EXB063228",
+"EXB063229",
+"EXB063230",
+"EXB063231",
+"EXB063232",
+"EXB063233",
+"EXB063234",
+"EXB063235",
+"EXB063236",
+"EXB063237",
+"EXB063238"
+]
+},
+{
+"source": "EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT",
+"n": 40,
+"doi": null,
+"citation": "Conditional QTL ma (NR)",
+"short": "Conditional QTL ma (NR)",
+"ids": [
+"EXB084397",
+"EXB084398",
+"EXB084399",
+"EXB084429",
+"EXB084400",
+"EXB084401",
+"EXB084402",
+"EXB084430",
+"EXB084403",
+"EXB084404",
+"EXB084405",
+"EXB084431",
+"EXB084406",
+"EXB084407",
+"EXB084408",
+"EXB084409",
+"EXB084410",
+"EXB084432",
+"EXB084411",
+"EXB084412",
+"EXB084413",
+"EXB084414",
+"EXB084433",
+"EXB084415",
+"EXB084416",
+"EXB084417",
+"EXB084434",
+"EXB084418",
+"EXB084419",
+"EXB084420",
+"EXB084421",
+"EXB084435",
+"EXB084422",
+"EXB084423",
+"EXB084424",
+"EXB084425",
+"EXB084426",
+"EXB084427",
+"EXB084428",
+"EXB084436"
+]
+},
+{
+"source": "EX_10_1371_JOURNAL",
+"n": 39,
+"doi": "10.1371/journal",
+"citation": "https://doi.org/10.1371/journal",
+"short": "DOI 10.1371/journal",
+"ids": [
+"EXB009576",
+"EXB009577",
+"EXB009579",
+"EXB009580",
+"EXB009612",
+"EXB009588",
+"EXB009589",
+"EXB009603",
+"EXB009613",
+"EXB009590",
+"EXB009584",
+"EXB009585",
+"EXB009608",
+"EXB009591",
+"EXB009582",
+"EXB009592",
+"EXB009593",
+"EXB009594",
+"EXB009595",
+"EXB009609",
+"EXB009610",
+"EXB009583",
+"EXB009605",
+"EXB009611",
+"EXB009614",
+"EXB009586",
+"EXB009581",
+"EXB009596",
+"EXB009597",
+"EXB009598",
+"EXB009599",
+"EXB009587",
+"EXB009578",
+"EXB009600",
+"EXB009601",
+"EXB009602",
+"EXB009604",
+"EXB009606",
+"EXB009607"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2023_1189887",
+"n": 39,
+"doi": "10.3389/fpls.2023.1189887",
+"citation": "Yingxin Guo (2023) Genetic dissection of protein and starch during wheat grain development using QTL mapping and GWAS. Frontiers in Plant Science https://doi.org/10.3389/fpls.2023.1189887",
+"short": "Guo et al. (2023)",
+"ids": [
+"EXB012780",
+"EXB012843",
+"EXB012820",
+"EXB012821",
+"EXB012822",
+"EXB012823",
+"EXB012824",
+"EXB012825",
+"EXB012789",
+"EXB012791",
+"EXB012793",
+"EXB012795",
+"EXB012796",
+"EXB012808",
+"EXB012828",
+"EXB012748",
+"EXB012749",
+"EXB012758",
+"EXB012759",
+"EXB012809",
+"EXB012812",
+"EXB012813",
+"EXB012814",
+"EXB012815",
+"EXB012817",
+"EXB012818",
+"EXB012757",
+"EXB012797",
+"EXB012819",
+"EXB012798",
+"EXB012799",
+"EXB012800",
+"EXB012801",
+"EXB012802",
+"EXB012803",
+"EXB012804",
+"EXB012805",
+"EXB012806",
+"EXB012807"
+]
+},
+{
+"source": "EX_10_4141_CJPS0820_TXT",
+"n": 34,
+"doi": null,
+"citation": "10.4141_CJPS0820.txt (2008)",
+"short": "10.4141_CJPS0820.txt (2008)",
+"ids": [
+"EXB080832",
+"EXB080841",
+"EXB080843",
+"EXB080844",
+"EXB080816",
+"EXB080831",
+"EXB080833",
+"EXB080834",
+"EXB080835",
+"EXB080817",
+"EXB080819",
+"EXB080824",
+"EXB080827",
+"EXB080837",
+"EXB080838",
+"EXB080846",
+"EXB080836",
+"EXB080842",
+"EXB080845",
+"EXB080847",
+"EXB080820",
+"EXB080822",
+"EXB080825",
+"EXB080828",
+"EXB080848",
+"EXB080839",
+"EXB080840",
+"EXB080818",
+"EXB080821",
+"EXB080826",
+"EXB080829",
+"EXB080823",
+"EXB080849",
+"EXB080830"
+]
+},
+{
+"source": "DX_WB_B25_1185",
+"n": 29,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"DX-07703",
+"DX-07704",
+"DX-07705",
+"DX-07706",
+"DX-07707",
+"DX-07708",
+"DX-07709",
+"DX-07710",
+"DX-07711",
+"DX-07712",
+"DX-07713",
+"DX-07714",
+"DX-07715",
+"DX-07716",
+"DX-07717",
+"DX-07718",
+"DX-07719",
+"DX-07720",
+"DX-07721",
+"DX-07722",
+"DX-07723",
+"DX-07724",
+"DX-07725",
+"DX-07726",
+"DX-07727",
+"DX-07728",
+"DX-07729",
+"DX-07730",
+"DX-07731"
+]
+},
+{
+"source": "EX_10_2135_CROPSCI2014_02_0162",
+"n": 29,
+"doi": "10.2135/cropsci2014.02.0162",
+"citation": "Zaifeng Li (2014) Overview and Application of QTL for Adult Plant Resistance to Leaf Rust and Powdery Mildew in Wheat. Crop Science https://doi.org/10.2135/cropsci2014.02.0162",
+"short": "Li et al. (2014)",
+"ids": [
+"EXB056777",
+"EXB056778",
+"EXB056779",
+"EXB056780",
+"EXB056781",
+"EXB056782",
+"EXB056783",
+"EXB056784",
+"EXB056785",
+"EXB056786",
+"EXB056787",
+"EXB056788",
+"EXB056789",
+"EXB056790",
+"EXB056791",
+"EXB056792",
+"EXB056793",
+"EXB056794",
+"EXB056795",
+"EXB056796",
+"EXB056797",
+"EXB056798",
+"EXB056775",
+"EXB056776",
+"EXB056799",
+"EXB056800",
+"EXB056801",
+"EXB056802",
+"EXB056803"
+]
+},
+{
+"source": "EX_10_1007_S00122_015_2580_3",
+"n": 28,
+"doi": "10.1007/s00122-015-2580-3",
+"citation": "Antonio Cabrera (2015) Identification of milling and baking quality QTL in multiple soft wheat mapping populations. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-015-2580-3",
+"short": "Cabrera et al. (2015)",
+"ids": [
+"EXB076466",
+"EXB076485",
+"EXB076467",
+"EXB076475",
+"EXB076480",
+"EXB076468",
+"EXB076481",
+"EXB076486",
+"EXB076469",
+"EXB076476",
+"EXB076487",
+"EXB076488",
+"EXB076489",
+"EXB076470",
+"EXB076490",
+"EXB076477",
+"EXB076478",
+"EXB076471",
+"EXB076479",
+"EXB076482",
+"EXB076491",
+"EXB076472",
+"EXB076483",
+"EXB076473",
+"EXB076484",
+"EXB076492",
+"EXB076493",
+"EXB076474"
+]
+},
+{
+"source": "EX_10_3390_AGRONOMY14030410",
+"n": 28,
+"doi": "10.3390/agronomy14030410",
+"citation": "Qinxuan Wu (2024) Genome-Wide Association Analysis of Seed Vigor-Related Traits in Wheat. Agronomy https://doi.org/10.3390/agronomy14030410",
+"short": "Wu et al. (2024)",
+"ids": [
+"EXB061816",
+"EXB061818",
+"EXB061822",
+"EXB061828",
+"EXB061829",
+"EXB061817",
+"EXB061823",
+"EXB061824",
+"EXB061837",
+"EXB061843",
+"EXB061819",
+"EXB061830",
+"EXB061840",
+"EXB061825",
+"EXB061831",
+"EXB061832",
+"EXB061833",
+"EXB061841",
+"EXB061820",
+"EXB061834",
+"EXB061838",
+"EXB061821",
+"EXB061826",
+"EXB061827",
+"EXB061835",
+"EXB061836",
+"EXB061839",
+"EXB061842"
+]
+},
+{
+"source": "AB_Pu2026",
+"n": 26,
+"doi": "10.21203/rs.3.rs-10652140/v1",
+"citation": "Pu, Y., Li, R., Cui, D., Fang, X., Guo, X., Jing, X., Hao, Y., Cao, X., Tian, R., Hou, S., Liu, S., Wang, S., Li, N., Gong, Y., Jiao, C., & Wang, L. (2026). QTL Mapping and KASP Marker Development for Nutritional Quality Traits in Colored Wheat Based on Genome-Wide Association Study. Research Square [preprint]. https://doi.org/10.21203/rs.3.rs-10652140/v1",
+"short": "Pu et al. (2026)",
+"ids": [
+"AB-00556",
+"AB-00557",
+"AB-00558",
+"AB-00559",
+"AB-00560",
+"AB-00561",
+"AB-00562",
+"AB-00563",
+"AB-00564",
+"AB-00565",
+"AB-00566",
+"AB-00567",
+"AB-00568",
+"AB-00569",
+"AB-00570",
+"AB-00571",
+"AB-00572",
+"AB-00573",
+"AB-00574",
+"AB-00575",
+"AB-00576",
+"AB-00577",
+"AB-00578",
+"AB-00579",
+"AB-00580",
+"AB-00581"
+]
+},
+{
+"source": "EX_10_1002_JSF2_192",
+"n": 26,
+"doi": "10.1002/jsf2.192",
+"citation": "Livinus Emebiri (2024) Differential QTL underlie wheat grain physical quality when measured using image‐based versus traditional laboratory methods. JSFA reports https://doi.org/10.1002/jsf2.192",
+"short": "Emebiri et al. (2024)",
+"ids": [
+"EXB084629",
+"EXB084633",
+"EXB084647",
+"EXB084634",
+"EXB084641",
+"EXB084648",
+"EXB084651",
+"EXB084635",
+"EXB084636",
+"EXB084642",
+"EXB084645",
+"EXB084649",
+"EXB084652",
+"EXB084637",
+"EXB084643",
+"EXB084646",
+"EXB084650",
+"EXB084653",
+"EXB084630",
+"EXB084638",
+"EXB084631",
+"EXB084639",
+"EXB084644",
+"EXB084654",
+"EXB084632",
+"EXB084640"
+]
+},
+{
+"source": "EX_10_1371_JOURNAL_PONE_0166577",
+"n": 26,
+"doi": "10.1371/journal.pone.0166577",
+"citation": "Patricia Giraldo (2016) Genetic Diversity and Association Mapping for Agromorphological and Grain Quality Traits of a Structured Collection of Durum Wheat Landraces Including subsp. durum, turgidum and diccocon. PLOS ONE https://doi.org/10.1371/journal.pone.0166577",
+"short": "Giraldo et al. (2016)",
+"ids": [
+"EXB081536",
+"EXB081538",
+"EXB081540",
+"EXB081552",
+"EXB081533",
+"EXB081553",
+"EXB081563",
+"EXB081534",
+"EXB081554",
+"EXB081571",
+"EXB081572",
+"EXB081573",
+"EXB081574",
+"EXB081575",
+"EXB081576",
+"EXB081543",
+"EXB081555",
+"EXB081577",
+"EXB081539",
+"EXB081544",
+"EXB081578",
+"EXB081579",
+"EXB081580",
+"EXB081545",
+"EXB081560",
+"EXB081581"
+]
+},
+{
+"source": "EX_10_1007_S11738_011_0818_5",
+"n": 25,
+"doi": "10.1007/s11738-011-0818-5",
+"citation": "Dunwei Ci (2011) Identification of quantitative trait loci for cadmium tolerance and accumulation in wheat. Acta Physiologiae Plantarum https://doi.org/10.1007/s11738-011-0818-5",
+"short": "Ci et al. (2011)",
+"ids": [
+"EXB030080",
+"EXB030092",
+"EXB030078",
+"EXB030083",
+"EXB030090",
+"EXB030079",
+"EXB030093",
+"EXB030089",
+"EXB030094",
+"EXB030098",
+"EXB030081",
+"EXB030082",
+"EXB030099",
+"EXB030087",
+"EXB030091",
+"EXB030097",
+"EXB030084",
+"EXB030100",
+"EXB030101",
+"EXB030088",
+"EXB030085",
+"EXB030096",
+"EXB030102",
+"EXB030086",
+"EXB030095"
+]
+},
+{
+"source": "EX_10_1007_S00122_002_1044_8",
+"n": 24,
+"doi": "10.1007/s00122-002-1044-8",
+"citation": "P. Sourdille (2003) An update of the Courtot × Chinese Spring intervarietal molecular marker linkage map for the QTL detection of agronomic traits in wheat. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-002-1044-8",
+"short": "Sourdille et al. (2003)",
+"ids": [
+"EXB077548",
+"EXB077554",
+"EXB077556",
+"EXB077562",
+"EXB077571",
+"EXB077572",
+"EXB077577",
+"EXB077549",
+"EXB077536",
+"EXB077555",
+"EXB077537",
+"EXB077551",
+"EXB077540",
+"EXB077541",
+"EXB077546",
+"EXB077550",
+"EXB077552",
+"EXB077575",
+"EXB077544",
+"EXB077547",
+"EXB077538",
+"EXB077542",
+"EXB077539",
+"EXB077553"
+]
+},
+{
+"source": "EX_10_2135_CROPSCI2010_04_0193",
+"n": 24,
+"doi": "10.2135/cropsci2010.04.0193",
+"citation": "Nathan Smith (2011) Identification and Validation of QTL for Grain Quality Traits in a Cross of Soft Wheat Cultivars Pioneer Brand 25R26 and Foster. Crop Science https://doi.org/10.2135/cropsci2010.04.0193",
+"short": "Smith et al. (2011)",
+"ids": [
+"EXB083476",
+"EXB083477",
+"EXB083478",
+"EXB083479",
+"EXB083480",
+"EXB083481",
+"EXB083482",
+"EXB083483",
+"EXB083484",
+"EXB083485",
+"EXB083486",
+"EXB083487",
+"EXB083488",
+"EXB083489",
+"EXB083490",
+"EXB083491",
+"EXB083492",
+"EXB083493",
+"EXB083494",
+"EXB083495",
+"EXB083496",
+"EXB083497",
+"EXB083498",
+"EXB083499"
+]
+},
+{
+"source": "EX_10_4238_2015_JULY_31_19",
+"n": 22,
+"doi": "10.4238/2015.july.31.19",
+"citation": "H.M. Li (2015) Dynamic QTL analysis of protein content and glutamine synthetase activity in recombinant inbred wheat lines. Genetics and Molecular Research https://doi.org/10.4238/2015.july.31.19",
+"short": "Li et al. (2015)",
+"ids": [
+"EXB056253",
+"EXB056258",
+"EXB056259",
+"EXB056266",
+"EXB056267",
+"EXB056270",
+"EXB056273",
+"EXB056257",
+"EXB056271",
+"EXB056261",
+"EXB056262",
+"EXB056254",
+"EXB056268",
+"EXB056252",
+"EXB056272",
+"EXB056255",
+"EXB056260",
+"EXB056269",
+"EXB056256",
+"EXB056264",
+"EXB056265",
+"EXB056263"
+]
+},
+{
+"source": "EX_10_3390_GENES15091150",
+"n": 21,
+"doi": "10.3390/genes15091150",
+"citation": "Bin Yang (2024) Quantitative Trait Loci Mapping of Heading Date in Wheat under Phosphorus Stress Conditions. Genes https://doi.org/10.3390/genes15091150",
+"short": "Yang et al. (2024)",
+"ids": [
+"EXB083963",
+"EXB083964",
+"EXB083965",
+"EXB083966",
+"EXB083967",
+"EXB083968",
+"EXB083969",
+"EXB083970",
+"EXB083971",
+"EXB083972",
+"EXB083973",
+"EXB083974",
+"EXB083975",
+"EXB083976",
+"EXB083977",
+"EXB083978",
+"EXB083979",
+"EXB083980",
+"EXB083981",
+"EXB083982",
+"EXB083986"
+]
+},
+{
+"source": "EX_10_1007_S00122_009_1232_X",
+"n": 20,
+"doi": "10.1007/s00122-009-1232-x",
+"citation": "Xiaochun Sun (2009) Mapping quantitative trait loci for quality factors in an inter-class cross of US and Chinese wheat. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-009-1232-x",
+"short": "Sun et al. (2009)",
+"ids": [
+"EXB076542",
+"EXB076543",
+"EXB076534",
+"EXB076535",
+"EXB076536",
+"EXB076549",
+"EXB076537",
+"EXB076544",
+"EXB076538",
+"EXB076539",
+"EXB076545",
+"EXB076550",
+"EXB076551",
+"EXB076540",
+"EXB076541",
+"EXB076546",
+"EXB076547",
+"EXB076552",
+"EXB076553",
+"EXB076548"
+]
+},
+{
+"source": "EX_10_1007_S00122_015_2467_3",
+"n": 20,
+"doi": "10.1007/s00122-015-2467-3",
+"citation": "Koichiro Tsunewaki (2015) Fine mapping of the first multi-fertility-restoring gene, Rf multi , of wheat for three Aegilops plasmons, using 1BS-1RS recombinant lines. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-015-2467-3",
+"short": "Tsunewaki et al. (2015)",
+"ids": [
+"EXB072863",
+"EXB072864",
+"EXB072865",
+"EXB072866",
+"EXB072867",
+"EXB072868",
+"EXB072869",
+"EXB072870",
+"EXB072871",
+"EXB072872",
+"EXB072873",
+"EXB072874",
+"EXB072875",
+"EXB072876",
+"EXB072877",
+"EXB072878",
+"EXB072879",
+"EXB072880",
+"EXB072881",
+"EXB072882"
+]
+},
+{
+"source": "GM_Gaurav2026",
+"n": 19,
+"doi": null,
+"citation": "Gaurav A, Singh R, Singh VK, Kumar S, Yadav RR, Ahmed S, Nayak JK, Verma A, et al. (2026) Multi-locus GWAS to unravel the... (title and journal truncated in source)",
+"short": "Gaurav et al. (2026)",
+"ids": [
+"GM-00696",
+"GM-00699",
+"GM-00700",
+"GM-00701",
+"GM-00702",
+"GM-00703",
+"GM-00704",
+"GM-00705",
+"GM-00706",
+"GM-00707",
+"GM-00708",
+"GM-00709",
+"GM-00710",
+"GM-00711",
+"GM-00712",
+"GM-00713",
+"GM-00714",
+"GM-00715",
+"GM-00716"
+]
+},
+{
+"source": "DX_WB_B16_0755",
+"n": 18,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"DX-08698",
+"DX-08699",
+"DX-08700",
+"DX-08701",
+"DX-08702",
+"DX-08703",
+"DX-08704",
+"DX-08705",
+"DX-08706",
+"DX-08707",
+"DX-08708",
+"DX-08709",
+"DX-08710",
+"DX-08711",
+"DX-08712",
+"DX-08713",
+"DX-08714",
+"DX-08715"
+]
+},
+{
+"source": "EX_10_1007_S00122_019_03419_9",
+"n": 18,
+"doi": "10.1007/s00122-019-03419-9",
+"citation": "Zhiming Hao (2019) Screening for differential expression of genes for resistance to Sitodiplosis mosellana in bread wheat via BSR-seq analysis. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-019-03419-9",
+"short": "Hao et al. (2019)",
+"ids": [
+"EXB073005",
+"EXB073006",
+"EXB073007",
+"EXB073008",
+"EXB073009",
+"EXB072996",
+"EXB072997",
+"EXB072992",
+"EXB072993",
+"EXB072994",
+"EXB072995",
+"EXB072998",
+"EXB072999",
+"EXB073000",
+"EXB073001",
+"EXB073002",
+"EXB073003",
+"EXB073004"
+]
+},
+{
+"source": "DX_WB_B15_0724",
+"n": 16,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"DX-08659",
+"DX-08660",
+"DX-08662",
+"DX-08663",
+"DX-08670",
+"DX-08671",
+"DX-08674",
+"DX-08676",
+"DX-08680",
+"DX-08681",
+"DX-08684",
+"DX-08685",
+"DX-08688",
+"DX-08693",
+"DX-08695",
+"DX-08697"
+]
+},
+{
+"source": "EX_10_1007_S10681_013_0885_3",
+"n": 16,
+"doi": "10.1007/s10681-013-0885-3",
+"citation": "G. P. Fox (2013) QTLs for water absorption and flour yield identified in the doubled haploid wheat population Lang/QT8766. Euphytica https://doi.org/10.1007/s10681-013-0885-3",
+"short": "Fox et al. (2013)",
+"ids": [
+"EXB084390",
+"EXB084381",
+"EXB084391",
+"EXB084382",
+"EXB084383",
+"EXB084384",
+"EXB084392",
+"EXB084385",
+"EXB084393",
+"EXB084386",
+"EXB084387",
+"EXB084394",
+"EXB084388",
+"EXB084395",
+"EXB084389",
+"EXB084396"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2019_00054",
+"n": 15,
+"doi": "10.3389/fpls.2019.00054",
+"citation": "Sanu Arora (2019) Genome-Wide Association Mapping of Grain Micronutrients Concentration in Aegilops tauschii. Frontiers in Plant Science https://doi.org/10.3389/fpls.2019.00054",
+"short": "Arora et al. (2019)",
+"ids": [
+"EXB060179",
+"EXB060187",
+"EXB060178",
+"EXB060195",
+"EXB060181",
+"EXB060183",
+"EXB060190",
+"EXB060191",
+"EXB060192",
+"EXB060184",
+"EXB060188",
+"EXB060180",
+"EXB060185",
+"EXB060193",
+"EXB060194"
+]
+},
+{
+"source": "DX_WB_B16_0756",
+"n": 14,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"DX-08726",
+"DX-08727",
+"DX-08728",
+"DX-08729",
+"DX-08730",
+"DX-08731",
+"DX-08732",
+"DX-08733",
+"DX-08734",
+"DX-08735",
+"DX-08736",
+"DX-08737",
+"DX-08738",
+"DX-08739"
+]
+},
+{
+"source": "EX_10_1007_S00438_025_02306_X",
+"n": 14,
+"doi": "10.1007/s00438-025-02306-x",
+"citation": "Singh; Bhati; Vishwakarma et al. (2025) Genome wide dissection and haplotype analysis to identify candidate loci for harvest index under spot blotch in bread wheat. Molecular Genetics and Genomics https://doi.org/10.1007/s00438-025-02306-x",
+"short": "Singh et al. (2025)",
+"ids": [
+"EXB084130",
+"EXB084131",
+"EXB084132",
+"EXB084133",
+"EXB084134",
+"EXB084135",
+"EXB084136",
+"EXB084137",
+"EXB084138",
+"EXB084139",
+"EXB084140",
+"EXB084142",
+"EXB084144",
+"EXB084155"
+]
+},
+{
+"source": "EX_10_1186_S12870_026_08475_0",
+"n": 14,
+"doi": "10.1186/s12870-026-08475-0",
+"citation": "Abebe; Gebreselassie; Menamo et al. (2026) Multi-locus genome-wide association studies of aluminum stress indices in shoot and root traits at seedling stage in Ethiopian durum wheat (Triticum turgidum ssp. durum) genotypes. BMC Plant Biology https://doi.org/10.1186/s12870-026-08475-0",
+"short": "Abebe et al. (2026)",
+"ids": [
+"EXB058974",
+"EXB058975",
+"EXB058976",
+"EXB058977",
+"EXB058978",
+"EXB058979",
+"EXB058980",
+"EXB058981",
+"EXB058982",
+"EXB058983",
+"EXB058984",
+"EXB058985",
+"EXB058986",
+"EXB058987"
+]
+},
+{
+"source": "EX_10_1017_S1479262120000192",
+"n": 13,
+"doi": "10.1017/s1479262120000192",
+"citation": "Harun Bektas (2020) Dissection of quantitative trait loci for root characters and day length sensitivity in SynOpDH wheat (Triticum aestivum L.) bi-parental mapping population. Plant Genetic Resources: Characterization and Utilization https://doi.org/10.1017/s1479262120000192",
+"short": "Bektas et al. (2020)",
+"ids": [
+"EXB084058",
+"EXB084060",
+"EXB084062",
+"EXB084068",
+"EXB084057",
+"EXB084059",
+"EXB084061",
+"EXB084063",
+"EXB084065",
+"EXB084067",
+"EXB084069",
+"EXB084070",
+"EXB084066"
+]
+},
+{
+"source": "EX_10_1007_S11032_014_0147_7",
+"n": 11,
+"doi": "10.1007/s11032-014-0147-7",
+"citation": "Yuanfeng Hao (2014) Genetic loci associated with high grain zinc concentration and pleiotropic effect on kernel weight in wheat (Triticum aestivum L.). Molecular Breeding https://doi.org/10.1007/s11032-014-0147-7",
+"short": "Hao et al. (2014)",
+"ids": [
+"EXB079925",
+"EXB079931",
+"EXB079932",
+"EXB079933",
+"EXB079934",
+"EXB079926",
+"EXB079929",
+"EXB079935",
+"EXB079927",
+"EXB079928",
+"EXB079930"
+]
+},
+{
+"source": "EX_10_1016_S1002_0160_21",
+"n": 11,
+"doi": "10.1016/s1002-0160(21",
+"citation": "https://doi.org/10.1016/s1002-0160(21",
+"short": "DOI 10.1016/s1002-0160(21",
+"ids": [
+"EXB084544",
+"EXB084548",
+"EXB084541",
+"EXB084542",
+"EXB084545",
+"EXB084546",
+"EXB084549",
+"EXB084550",
+"EXB084543",
+"EXB084547",
+"EXB084551"
+]
+},
+{
+"source": "EX_10_1023_A_1014864230933",
+"n": 11,
+"doi": "10.1023/a:1014864230933",
+"citation": "A. Blanco (2002) Detection of grain protein content QTLs across environments in tetraploid wheats. Plant Molecular Biology https://doi.org/10.1023/a:1014864230933",
+"short": "Blanco et al. (2002)",
+"ids": [
+"EXB079990",
+"EXB079991",
+"EXB079994",
+"EXB079997",
+"EXB079992",
+"EXB079995",
+"EXB079998",
+"EXB079993",
+"EXB079996",
+"EXB080000",
+"EXB079999"
+]
+},
+{
+"source": "EX_10_3390_PLANTS12010184",
+"n": 11,
+"doi": "10.3390/plants12010184",
+"citation": "Myoung Hui Lee (2023) Genome-Wide Association Study of Arabinoxylan Content from a 562 Hexaploid Wheat Collection. Plants https://doi.org/10.3390/plants12010184",
+"short": "Lee et al. (2023)",
+"ids": [
+"EXB062203",
+"EXB062206",
+"EXB062204",
+"EXB062205",
+"EXB062208",
+"EXB062207",
+"EXB062209",
+"EXB062210",
+"EXB062211",
+"EXB062213",
+"EXB062212"
+]
+},
+{
+"source": "EX_10_1007_S10681_020_02688_6",
+"n": 10,
+"doi": "10.1007/s10681-020-02688-6",
+"citation": "Mohammed Saba Rahim (2020) Marker-trait association identified candidate starch biosynthesis pathway genes for starch and amylose–lipid complex gelatinization in wheat (Triticum aestivum L.). Euphytica https://doi.org/10.1007/s10681-020-02688-6",
+"short": "Rahim et al. (2020)",
+"ids": [
+"EXB019051",
+"EXB019044",
+"EXB019048",
+"EXB019049",
+"EXB019052",
+"EXB019046",
+"EXB019047",
+"EXB019043",
+"EXB019045",
+"EXB019050"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2015_00743",
+"n": 10,
+"doi": "10.3389/fpls.2015.00743",
+"citation": "Ain; Rasheed; Anwar et al. (2015) Genome-wide association for grain yield under rainfed conditions in historical wheat cultivars from Pakistan. Frontiers in Plant Science https://doi.org/10.3389/fpls.2015.00743",
+"short": "Ain et al. (2015)",
+"ids": [
+"EXB083189",
+"EXB083190",
+"EXB083192",
+"EXB083193",
+"EXB083194",
+"EXB083206",
+"EXB083208",
+"EXB083209",
+"EXB083210",
+"EXB083211"
+]
+},
+{
+"source": "EX_10_3390_IJMS272310696",
+"n": 10,
+"doi": "10.3390/ijms272310696",
+"citation": "Leonova; Kiseleva; Mal’chikov et al. (2026) Assessing Diversity of Russian Durum Wheat Cultivars and Breeding Germplasm for Grain Heavy Metal Content Using GWAS. International Journal of Molecular Sciences https://doi.org/10.3390/ijms272310696",
+"short": "Leonova et al. (2026)",
+"ids": [
+"EXB061106",
+"EXB061107",
+"EXB061108",
+"EXB061109",
+"EXB061110",
+"EXB061111",
+"EXB061112",
+"EXB061113",
+"EXB061114",
+"EXB061115"
+]
+},
+{
+"source": "DX_WB_B31_1483",
+"n": 9,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"DX-08158",
+"DX-08162",
+"DX-08164",
+"DX-08167",
+"DX-08169",
+"DX-08181",
+"DX-08195",
+"DX-08201",
+"DX-08202"
+]
+},
+{
+"source": "EX_10_1007_S10535_016_0691_6",
+"n": 9,
+"doi": "10.1007/s10535-016-0691-6",
+"citation": "N. Tikhenko (2017) Embryo lethality in wheat-rye hybrids: dosage effect and deletion bin mapping of the responsible wheat locus. Biologia plantarum https://doi.org/10.1007/s10535-016-0691-6",
+"short": "Tikhenko et al. (2017)",
+"ids": [
+"EXB072853",
+"EXB072854",
+"EXB072855",
+"EXB072856",
+"EXB072857",
+"EXB072858",
+"EXB072859",
+"EXB072860",
+"EXB072861"
+]
+},
+{
+"source": "EX_10_1007_S11104_008_9704_3",
+"n": 9,
+"doi": "10.1007/s11104-008-9704-3",
+"citation": "Y. Genc (2008) Quantitative trait loci analysis of zinc efficiency and grain zinc concentration in wheat using whole genome average interval mapping. Plant and Soil https://doi.org/10.1007/s11104-008-9704-3",
+"short": "Genc et al. (2008)",
+"ids": [
+"EXB030770",
+"EXB030766",
+"EXB030771",
+"EXB030772",
+"EXB030768",
+"EXB030767",
+"EXB030769",
+"EXB030773",
+"EXB030765"
+]
+},
+{
+"source": "DX_WB_B28_1368",
+"n": 8,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"DX-07769",
+"DX-07770",
+"DX-07771",
+"DX-07772",
+"DX-07773",
+"DX-07774",
+"DX-07775",
+"DX-07776"
+]
+},
+{
+"source": "EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA",
+"n": 8,
+"doi": null,
+"citation": "Saturation Mapping (2000)",
+"short": "Saturation Mapping (2000)",
+"ids": [
+"EXB072926",
+"EXB072927",
+"EXB072928",
+"EXB072931",
+"EXB072933",
+"EXB072929",
+"EXB072932",
+"EXB072930"
+]
+},
+{
+"source": "EX_10_1007_S10681_014_1248_4",
+"n": 8,
+"doi": "10.1007/s10681-014-1248-4",
+"citation": "Hong Zhang (2014) QTL mapping for traits related to P-deficient tolerance using three related RIL populations in wheat. Euphytica https://doi.org/10.1007/s10681-014-1248-4",
+"short": "Zhang et al. (2014)",
+"ids": [
+"EXB075272",
+"EXB075274",
+"EXB075278",
+"EXB075275",
+"EXB075273",
+"EXB075276",
+"EXB075277",
+"EXB075279"
+]
+},
+{
+"source": "EX_10_1007_S10681_014_1346_3",
+"n": 8,
+"doi": "10.1007/s10681-014-1346-3",
+"citation": "C. M. Moore (2015) Phenotypic variation and QTL analysis for oil content and protein concentration in bread wheat (Triticum aestivum L.). Euphytica https://doi.org/10.1007/s10681-014-1346-3",
+"short": "Moore et al. (2015)",
+"ids": [
+"EXB083468",
+"EXB083469",
+"EXB083470",
+"EXB083471",
+"EXB083472",
+"EXB083473",
+"EXB083474",
+"EXB083475"
+]
+},
+{
+"source": "DX_WB_B8_0351",
+"n": 7,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"DX-08637",
+"DX-08638",
+"DX-08639",
+"DX-08640",
+"DX-08641",
+"DX-08642",
+"DX-08643"
+]
+},
+{
+"source": "EX_10_1016_J_JCS_2004_03_001",
+"n": 7,
+"doi": "10.1016/j.jcs.2004.03.001",
+"citation": "Turner; Bradburne; Fish et al. (2004) New quantitative trait loci influencing grain texture and protein content in bread wheat. Journal of Cereal Science https://doi.org/10.1016/j.jcs.2004.03.001",
+"short": "Turner et al. (2004)",
+"ids": [
+"EXB080947",
+"EXB080943",
+"EXB080944",
+"EXB080948",
+"EXB080949",
+"EXB080945",
+"EXB080946"
+]
+},
+{
+"source": "EX_10_1186_GB_2013_14_6_R64",
+"n": 7,
+"doi": "10.1186/gb-2013-14-6-r64",
+"citation": "Romain Philippe (2013) A high density physical map of chromosome 1BL supports evolutionary studies, map-based cloning and sequencing in wheat. Genome Biology https://doi.org/10.1186/gb-2013-14-6-r64",
+"short": "Philippe et al. (2013)",
+"ids": [
+"EXB072883",
+"EXB072884",
+"EXB072885",
+"EXB072886",
+"EXB072887",
+"EXB072888",
+"EXB072889"
+]
+},
+{
+"source": "EX_10_21203_RS_3_RS_365411_V1",
+"n": 7,
+"doi": "10.21203/rs.3.rs-365411/v1",
+"citation": "https://doi.org/10.21203/rs.3.rs-365411/v1",
+"short": "DOI 10.21203/rs.3.rs-365411/v1",
+"ids": [
+"EXB060118",
+"EXB060114",
+"EXB060115",
+"EXB060116",
+"EXB060119",
+"EXB060120",
+"EXB060117"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2017_01800",
+"n": 7,
+"doi": "10.3389/fpls.2017.01800",
+"citation": "Leonardo A. Crespo-Herrera (2017) QTL Mapping of Grain Zn and Fe Concentrations in Two Hexaploid Wheat RIL Populations with Ample Transgressive Segregation. Frontiers in Plant Science https://doi.org/10.3389/fpls.2017.01800",
+"short": "Crespo-Herrera et al. (2017)",
+"ids": [
+"EXB076386",
+"EXB076387",
+"EXB076391",
+"EXB076392",
+"EXB076388",
+"EXB076389",
+"EXB076390"
+]
+},
+{
+"source": "EX_10_3390_IJMS22094348",
+"n": 7,
+"doi": "10.3390/ijms22094348",
+"citation": "Chidzanga; Fleury; Baumann et al. (2021) Development of an Australian Bread Wheat Nested Association Mapping Population, a New Genetic Diversity Resource for Breeding under Dry and Hot Climates. International Journal of Molecular Sciences https://doi.org/10.3390/ijms22094348",
+"short": "Chidzanga et al. (2021)",
+"ids": [
+"EXB019432",
+"EXB019433",
+"EXB019435",
+"EXB019437",
+"EXB019431",
+"EXB019434",
+"EXB019436"
+]
+},
+{
+"source": "EX_10_6084_M9_FIGSHARE",
+"n": 7,
+"doi": "10.6084/m9.figshare",
+"citation": "https://doi.org/10.6084/m9.figshare",
+"short": "DOI 10.6084/m9.figshare",
+"ids": [
+"EXB077493",
+"EXB077502",
+"EXB077503",
+"EXB077494",
+"EXB077504",
+"EXB077495",
+"EXB077505"
+]
+},
+{
+"source": "EX_285_A_BLANCO_2002_D_TXT",
+"n": 7,
+"doi": null,
+"citation": "A et al., 2002",
+"short": "A et al., 2002",
+"ids": [
+"EXB084655",
+"EXB084656",
+"EXB084657",
+"EXB084658",
+"EXB084659",
+"EXB084660",
+"EXB084661"
+]
+},
+{
+"source": "SX_029",
+"n": 6,
+"doi": "10.3389/fpls.2020.01091",
+"citation": "Yang Y, Chai Y, Zhang X, Lu S, Zhao Z, Wei D, Chen L and Hu Y-G (2020) Multi-Locus GWAS of Quality Traits in Bread Wheat: Mining More Candidate Genes and Possible Regulatory Network. Front. Plant Sci. 11:1091. https://doi.org/10.3389/fpls.2020.01091",
+"short": "Yang et al. (2020)",
+"ids": [
+"SX-11459",
+"SX-11467",
+"SX-11478",
+"SX-11506",
+"SX-11512",
+"SX-11528"
+]
+},
+{
+"source": "EX_10_1007_S00122_005_0073_5",
+"n": 6,
+"doi": "10.1007/s00122-005-0073-5",
+"citation": "Sebastien Crepieux (2005) Application of a new IBD-based QTL mapping method to common wheat breeding population: analysis of kernel hardness and dough strength. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-005-0073-5",
+"short": "Crepieux et al. (2005)",
+"ids": [
+"EXB080001",
+"EXB080002",
+"EXB080003",
+"EXB080004",
+"EXB080005",
+"EXB080006"
+]
+},
+{
+"source": "EX_10_1007_S00122_005_0190_1",
+"n": 6,
+"doi": "10.1007/s00122-005-0190-1",
+"citation": "M. Arbelbide (2006) Mixed-model QTL mapping for kernel hardness and dough strength in bread wheat. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-005-0190-1",
+"short": "Arbelbide et al. (2006)",
+"ids": [
+"EXB036786",
+"EXB036788",
+"EXB036789",
+"EXB036790",
+"EXB036791",
+"EXB036787"
+]
+},
+{
+"source": "EX_10_1007_S00122_010_1502_7",
+"n": 6,
+"doi": "10.1007/s00122-010-1502-7",
+"citation": "Jochen C. Reif (2010) Association mapping for quality traits in soft winter wheat. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-010-1502-7",
+"short": "Reif et al. (2010)",
+"ids": [
+"EXB060397",
+"EXB060395",
+"EXB060398",
+"EXB060396",
+"EXB060399",
+"EXB060400"
+]
+},
+{
+"source": "EX_10_1016_J_CPB_2025_100483",
+"n": 6,
+"doi": "10.1016/j.cpb.2025.100483",
+"citation": "Marcotuli; Cabas-Lühmann; Caranfa et al. (2025) Genome-wide association study for protein and color content in a tetraploid wheat collection. Current Plant Biology https://doi.org/10.1016/j.cpb.2025.100483",
+"short": "Marcotuli et al. (2025)",
+"ids": [
+"EXB081463",
+"EXB081467",
+"EXB081472",
+"EXB081476",
+"EXB081474",
+"EXB081477"
+]
+},
+{
+"source": "EX_10_1016_J_JIA_2026_0_TXT",
+"n": 6,
+"doi": null,
+"citation": "10.1016_j.jia.2026.0.txt (NR)",
+"short": "10.1016_j.jia.2026.0.txt (NR)",
+"ids": [
+"EXB080763",
+"EXB080762",
+"EXB080759",
+"EXB080760",
+"EXB080764",
+"EXB080761"
+]
+},
+{
+"source": "EX_10_1186_S12864_021_07425_4",
+"n": 6,
+"doi": "10.1186/s12864-021-07425-4",
+"citation": "Mengjiao Yang (2021) QTL mapping of root traits in wheat under different phosphorus levels using hydroponic culture. BMC Genomics https://doi.org/10.1186/s12864-021-07425-4",
+"short": "Yang et al. (2021)",
+"ids": [
+"EXB080521",
+"EXB080523",
+"EXB080524",
+"EXB080525",
+"EXB080520",
+"EXB080522"
+]
+},
+{
+"source": "EX_10_1186_S12870_024_05367_Z",
+"n": 6,
+"doi": "10.1186/s12870-024-05367-z",
+"citation": "Qu; Wang; Cheng et al. (2024) Identification of quantitative trait loci and candidate genes for grain superoxide dismutase activity in wheat. BMC Plant Biology https://doi.org/10.1186/s12870-024-05367-z",
+"short": "Qu et al. (2024)",
+"ids": [
+"EXB077648",
+"EXB077649",
+"EXB077650",
+"EXB077651",
+"EXB077646",
+"EXB077647"
+]
+},
+{
+"source": "EX_10_2135_CROPSCI2003_6440",
+"n": 6,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"EXB080875",
+"EXB080876",
+"EXB080877",
+"EXB080874",
+"EXB080878",
+"EXB080879"
+]
+},
+{
+"source": "EX_10_3390_GENES10080607",
+"n": 6,
+"doi": "10.3390/genes10080607",
+"citation": "Xing Shen (2019) The Hot QTL Locations for Potassium, Calcium, and Magnesium Nutrition and Agronomic Traits at Seedling and Maturity Stages of Wheat under Different Potassium Treatments. Genes https://doi.org/10.3390/genes10080607",
+"short": "Shen et al. (2019)",
+"ids": [
+"EXB084008",
+"EXB084009",
+"EXB084010",
+"EXB084011",
+"EXB084019",
+"EXB084020"
+]
+},
+{
+"source": "EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY",
+"n": 5,
+"doi": null,
+"citation": "Detection of loci  (2001)",
+"short": "Detection of loci  (2001)",
+"ids": [
+"EXB076614",
+"EXB076617",
+"EXB076612",
+"EXB076615",
+"EXB076618"
+]
+},
+{
+"source": "EX_10_1007_S00122_008_0751_1",
+"n": 5,
+"doi": "10.1007/s00122-008-0751-1",
+"citation": "Shibin Cai (2008) Quantitative trait loci for aluminum resistance in Chinese wheat landrace FSW. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-008-0751-1",
+"short": "Cai et al. (2008)",
+"ids": [
+"EXB083410",
+"EXB083409",
+"EXB083411",
+"EXB083412",
+"EXB083408"
+]
+},
+{
+"source": "EX_10_1007_S11104_007_9483_2",
+"n": 5,
+"doi": "10.1007/s11104-007-9483-2",
+"citation": "Rongli Shi (2007) Identification of quantitative trait locus of zinc and phosphorus density in wheat (Triticum aestivum L.) grain. Plant and Soil https://doi.org/10.1007/s11104-007-9483-2",
+"short": "Shi et al. (2007)",
+"ids": [
+"EXB083515",
+"EXB083512",
+"EXB083516",
+"EXB083513",
+"EXB083517"
+]
+},
+{
+"source": "EX_10_1186_1471_2164_11_727",
+"n": 5,
+"doi": "10.1186/1471-2164-11-727",
+"citation": "Shiaoman Chao (2010) Population- and genome-specific patterns of linkage disequilibrium and SNP variation in spring and winter wheat (Triticum aestivum L.). BMC Genomics https://doi.org/10.1186/1471-2164-11-727",
+"short": "Chao et al. (2010)",
+"ids": [
+"EXB077525",
+"EXB077526",
+"EXB077527",
+"EXB077528",
+"EXB077529"
+]
+},
+{
+"source": "EX_KATO_ET_AL_2001_10_1007_S001220000494",
+"n": 5,
+"doi": null,
+"citation": "Kato et al., 2001",
+"short": "Kato et al., 2001",
+"ids": [
+"EXB080046",
+"EXB080049",
+"EXB080044",
+"EXB080047",
+"EXB080050"
+]
+},
+{
+"source": "EX_0299_MARKER_TRAIT_ASSOCIATION_ANALYSIS_FOR_HEADI",
+"n": 4,
+"doi": null,
+"citation": "Marker-trait assoc (2011)",
+"short": "Marker-trait assoc (2011)",
+"ids": [
+"EXB064627",
+"EXB064625",
+"EXB064626",
+"EXB064628"
+]
+},
+{
+"source": "EX_10_1007_S10681_006_9231_3",
+"n": 4,
+"doi": "10.1007/s10681-006-9231-3",
+"citation": "N. S. Kottearachchi (2006) Increased grain dormancy in white-grained wheat by introgression of preharvest sprouting tolerance QTLs. Euphytica https://doi.org/10.1007/s10681-006-9231-3",
+"short": "Kottearachchi et al. (2006)",
+"ids": [
+"EXB080052",
+"EXB080053",
+"EXB080051",
+"EXB080054"
+]
+},
+{
+"source": "EX_10_1007_S11032_011_9600_Z",
+"n": 4,
+"doi": "10.1007/s11032-011-9600-z",
+"citation": "A. Blanco (2011) Relationships between grain protein content and grain yield components through quantitative trait locus analyses in a recombinant inbred line population derived from two elite durum wheat cultivars. Molecular Breeding https://doi.org/10.1007/s11032-011-9600-z",
+"short": "Blanco et al. (2011)",
+"ids": [
+"EXB084976",
+"EXB084975",
+"EXB084974",
+"EXB084977"
+]
+},
+{
+"source": "EX_10_1007_S11032_012_9817_5",
+"n": 4,
+"doi": "10.1007/s11032-012-9817-5",
+"citation": "Matthieu Bogard (2012) Identifying wheat genomic regions for improving grain protein concentration independently of grain yield using multiple inter-related populations. Molecular Breeding https://doi.org/10.1007/s11032-012-9817-5",
+"short": "Bogard et al. (2012)",
+"ids": [
+"EXB036666",
+"EXB036667",
+"EXB036668",
+"EXB036669"
+]
+},
+{
+"source": "EX_10_1007_S11105_018_1093_Z",
+"n": 4,
+"doi": "10.1007/s11105-018-1093-z",
+"citation": "Habtamu Ayalew (2018) Identification of Early Vigor QTLs and QTL by Environment Interactions in Wheat (Triticum eastivum L.). Plant Molecular Biology Reporter https://doi.org/10.1007/s11105-018-1093-z",
+"short": "Ayalew et al. (2018)",
+"ids": [
+"EXB077401",
+"EXB077402",
+"EXB077400",
+"EXB077403"
+]
+},
+{
+"source": "EX_10_1007_S13353_017_0422_5",
+"n": 4,
+"doi": "10.1007/s13353-017-0422-5",
+"citation": "Börner; Nagel; Agacka-Mołdoch et al. (2017) QTL analysis of falling number and seed longevity in wheat (Triticum aestivum L.). Journal of Applied Genetics https://doi.org/10.1007/s13353-017-0422-5",
+"short": "Börner et al. (2017)",
+"ids": [
+"EXB031135",
+"EXB031136",
+"EXB031137",
+"EXB031138"
+]
+},
+{
+"source": "EX_10_1111_PBR_12985",
+"n": 4,
+"doi": "10.1111/pbr.12985",
+"citation": "Uğur Sesiz (2021) A new genetic linkage map in einkorn wheat (Triticum monococcum) detects two major QTLs for heading date in chromosome 2A and 5A, probably corresponding to the photoperiod and vernalization genes. Plant Breeding https://doi.org/10.1111/pbr.12985",
+"short": "Sesiz et al. (2021)",
+"ids": [
+"EXB078611",
+"EXB078612",
+"EXB078613",
+"EXB078614"
+]
+},
+{
+"source": "EX_10_1270_JSBBS_63_423",
+"n": 4,
+"doi": "10.1270/jsbbs.63.423",
+"citation": "Yuki Okamoto (2013) Identification of quantitative trait loci controlling grain size and shape in the D genome of synthetic hexaploid wheat lines. Breeding Science https://doi.org/10.1270/jsbbs.63.423",
+"short": "Okamoto et al. (2013)",
+"ids": [
+"EXB079947",
+"EXB079949",
+"EXB079945",
+"EXB079952"
+]
+},
+{
+"source": "EX_10_29252_JABR_05_03_02",
+"n": 4,
+"doi": "10.29252/jabr.05.03.02",
+"citation": "Reza Mir Drikvand (2018) Mapping Some Seed Quality Traits in Bread Wheat (Triticum aestivum L.) by Association Mapping Using SSR Markers. Journal of Applied Biotechnology Reports https://doi.org/10.29252/jabr.05.03.02",
+"short": "Drikvand et al. (2018)",
+"ids": [
+"EXB084852",
+"EXB084851",
+"EXB084853",
+"EXB084850"
+]
+},
+{
+"source": "EX_10_3389_FNUT_2023_1105207",
+"n": 4,
+"doi": "10.3389/fnut.2023.1105207",
+"citation": "Manjunath; Krishna; Devate et al. (2023) Mapping of the QTLs governing grain micronutrients and thousand kernel weight in wheat (Triticum aestivum L.) using high density SNP markers. Frontiers in Nutrition https://doi.org/10.3389/fnut.2023.1105207",
+"short": "Manjunath et al. (2023)",
+"ids": [
+"EXB079436",
+"EXB079437",
+"EXB079439",
+"EXB079441"
+]
+},
+{
+"source": "EX_TRKULJA_ET_AL_2011_10_5937_RATPOV1101113T",
+"n": 4,
+"doi": null,
+"citation": "Trkulja et al., 2011",
+"short": "Trkulja et al., 2011",
+"ids": [
+"EXB080516",
+"EXB080514",
+"EXB080515",
+"EXB080517"
+]
+},
+{
+"source": "SX_021",
+"n": 3,
+"doi": "10.3389/fgene.2022.982418",
+"citation": "Marcotuli I, Soriano JM and Gadaleta A (2022) , A consensus map for quality traits in durum wheat based on genome-wide association studies and detection of ortho-meta QTL across cereal species. Front. Genet. 13:982418. https://doi.org/10.3389/fgene.2022.982418",
+"short": "Marcotuli et al. (2022)",
+"ids": [
+"SX-03429",
+"SX-03446",
+"SX-03513"
+]
+},
+{
+"source": "EX_0476_USE_OF_RECOMBINANT_SUBSTITUTION_LINES_FOR_G",
+"n": 3,
+"doi": null,
+"citation": "Use of recombinant (2001)",
+"short": "Use of recombinant (2001)",
+"ids": [
+"EXB072843",
+"EXB072841",
+"EXB072842"
+]
+},
+{
+"source": "EX_10_1007_S00122_003_1411_0",
+"n": 3,
+"doi": "10.1007/s00122-003-1411-0",
+"citation": "N. Amiour (2003) Chromosome mapping and identification of amphiphilic proteins of hexaploid wheat kernels. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-003-1411-0",
+"short": "Amiour et al. (2003)",
+"ids": [
+"EXB080009",
+"EXB080010",
+"EXB080011"
+]
+},
+{
+"source": "EX_10_1007_S00122_025_04852_9",
+"n": 3,
+"doi": "10.1007/s00122-025-04852-9",
+"citation": "Ding; Li; Ou et al. (2025) Characterization of a stable QTL for quality-related traits and its effects on yields in wheat (Triticum aestivum L.). Theoretical and Applied Genetics https://doi.org/10.1007/s00122-025-04852-9",
+"short": "Ding et al. (2025)",
+"ids": [
+"EXB078845",
+"EXB078843",
+"EXB078844"
+]
+},
+{
+"source": "EX_10_1007_S10681_012_0807_9",
+"n": 3,
+"doi": "10.1007/s10681-012-0807-9",
+"citation": "Jian Dai (2012) Validation of quantitative trait loci for aluminum tolerance in Chinese wheat landrace FSW. Euphytica https://doi.org/10.1007/s10681-012-0807-9",
+"short": "Dai et al. (2012)",
+"ids": [
+"EXB075288",
+"EXB075287",
+"EXB075289"
+]
+},
+{
+"source": "EX_10_1007_S10722_024_01973_W",
+"n": 3,
+"doi": "10.1007/s10722-024-01973-w",
+"citation": "Rohit Kumar (2024) Validation of quantitative trait loci for biofortification traits and variability research on agro-morphological, physiological, and quality traits in dicoccum wheat (Triticum dicoccum Schrank.). Genetic Resources and Crop Evolution https://doi.org/10.1007/s10722-024-01973-w",
+"short": "Kumar et al. (2024)",
+"ids": [
+"EXB083466",
+"EXB083465",
+"EXB083464"
+]
+},
+{
+"source": "EX_10_1007_S11032_014_0028_0",
+"n": 3,
+"doi": "10.1007/s11032-014-0028-0",
+"citation": "Guomei Wang (2014) Marker–trait association analysis of kernel hardness and related agronomic traits in a core collection of wheat lines. Molecular Breeding https://doi.org/10.1007/s11032-014-0028-0",
+"short": "Wang et al. (2014)",
+"ids": [
+"EXB028984",
+"EXB028986",
+"EXB028985"
+]
+},
+{
+"source": "EX_10_1007_S11033_020_05638_6",
+"n": 3,
+"doi": "10.1007/s11033-020-05638-6",
+"citation": "Mohamed Barakat (2020) QTL analysis of farinograph and mixograph related traits in spring wheat under heat stress conditions. Molecular Biology Reports https://doi.org/10.1007/s11033-020-05638-6",
+"short": "Barakat et al. (2020)",
+"ids": [
+"EXB083374",
+"EXB083375",
+"EXB083376"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2017_01913",
+"n": 3,
+"doi": "10.3389/fpls.2017.01913",
+"citation": "Simerjeet Kaur (2017) Genome-Wide Association Study Reveals Novel Genes Associated with Culm Cellulose Content in Bread Wheat (Triticum aestivum, L.). Frontiers in Plant Science https://doi.org/10.3389/fpls.2017.01913",
+"short": "Kaur et al. (2017)",
+"ids": [
+"EXB063068",
+"EXB063069",
+"EXB063067"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2026_1755182",
+"n": 3,
+"doi": "10.3389/fpls.2026.1755182",
+"citation": "Quanhao Song (2026) Uncover the genetic basis of processing quality related traits in common wheat (Triticum aestivum L.) using genome-wide association mapping. Frontiers in Plant Science https://doi.org/10.3389/fpls.2026.1755182",
+"short": "Song et al. (2026)",
+"ids": [
+"EXB060094",
+"EXB060095",
+"EXB060096"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2026_1892742",
+"n": 3,
+"doi": "10.3389/fpls.2026.1892742",
+"citation": "Hong Chen (2026) Identification of novel major quantitative trait loci associated with selenium and zinc accumulation in Aegilops tauschii. Frontiers in Plant Science https://doi.org/10.3389/fpls.2026.1892742",
+"short": "Chen et al. (2026)",
+"ids": [
+"EXB075421",
+"EXB075420",
+"EXB075422"
+]
+},
+{
+"source": "MG_Giroux1998",
+"n": 2,
+"doi": "10.1073/pnas.95.11.6262",
+"citation": "Giroux MJ, Morris CF (1998) Wheat grain hardness results from highly conserved mutations in the friabilin components puroindoline a and b. Proceedings of the National Academy of Sciences USA 95:6262-6266 https://doi.org/10.1073/pnas.95.11.6262",
+"short": "Giroux and Morris (1998)",
+"ids": [
+"MG-0011",
+"MG-0012"
+]
+},
+{
+"source": "MG_Payne1987",
+"n": 2,
+"doi": "10.1146/annurev.pp.38.060187.001041",
+"citation": "Payne PI (1987) Genetics of wheat storage proteins and the effect of allelic variation on bread-making quality. Annual Review of Plant Physiology 38:141-153 https://doi.org/10.1146/annurev.pp.38.060187.001041",
+"short": "Payne (1987)",
+"ids": [
+"MG-0020",
+"MG-0022"
+]
+},
+{
+"source": "DX_WB_B6_0259",
+"n": 2,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"DX-09186",
+"DX-09187"
+]
+},
+{
+"source": "EX_0975_QTL_ANALYSIS_OF_BREAD_MAKING_QUALITY_IN_WHE",
+"n": 2,
+"doi": null,
+"citation": "QTL analysis of br (2000)",
+"short": "QTL analysis of br (2000)",
+"ids": [
+"EXB083540",
+"EXB083541"
+]
+},
+{
+"source": "EX_10_1002_STAR_201600077",
+"n": 2,
+"doi": "10.1002/star.201600077",
+"citation": "Fang‐fang Wang (2016) QTL mapping of the pasting properties of wheat flour treated by papain digestion. Starch - Stärke https://doi.org/10.1002/star.201600077",
+"short": "Wang et al. (2016)",
+"ids": [
+"EXB056454",
+"EXB056455"
+]
+},
+{
+"source": "EX_10_1007_S00122_005_0101_5",
+"n": 2,
+"doi": "10.1007/s00122-005-0101-5",
+"citation": "H.-X. Ma (2005) Molecular mapping of a quantitative trait locus for aluminum tolerance in wheat cultivar Atlas 66. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-005-0101-5",
+"short": "Ma et al. (2005)",
+"ids": [
+"EXB084936",
+"EXB084937"
+]
+},
+{
+"source": "EX_10_1007_S00344_025_11917_Y",
+"n": 2,
+"doi": "10.1007/s00344-025-11917-y",
+"citation": "Rajamanickam; Saripalli; Sevanthi et al. (2025) Genetic Architecture of Photosynthesis and Yield Related Traits in Response To Low Phosphorus Stress in Wheat Using GWAS. Journal of Plant Growth Regulation https://doi.org/10.1007/s00344-025-11917-y",
+"short": "Rajamanickam et al. (2025)",
+"ids": [
+"EXB071099",
+"EXB071106"
+]
+},
+{
+"source": "EX_10_1007_S11033_022_08036_2",
+"n": 2,
+"doi": "10.1007/s11033-022-08036-2",
+"citation": "Muhammad Abu Bakar Zia (2022) An overview of genome-wide association mapping studies in Poaceae species (model crops: wheat and rice). Molecular Biology Reports https://doi.org/10.1007/s11033-022-08036-2",
+"short": "Zia et al. (2022)",
+"ids": [
+"EXB038864",
+"EXB038867"
+]
+},
+{
+"source": "EX_10_1007_S11104_006_0008_1",
+"n": 2,
+"doi": "10.1007/s11104-006-0008-1",
+"citation": "Hong-Xiang Ma (2006) Quantitative Trait Loci for Aluminum Resistance in Wheat Cultivar Chinese Spring. Plant and Soil https://doi.org/10.1007/s11104-006-0008-1",
+"short": "Ma et al. (2006)",
+"ids": [
+"EXB083414",
+"EXB083413"
+]
+},
+{
+"source": "EX_10_1007_S11816_014_0337_0",
+"n": 2,
+"doi": "10.1007/s11816-014-0337-0",
+"citation": "Han Sol Lee (2014) Mapping of QTL for yield and its related traits in a doubled haploid population of Korean wheat. Plant Biotechnology Reports https://doi.org/10.1007/s11816-014-0337-0",
+"short": "Lee et al. (2014)",
+"ids": [
+"EXB084917",
+"EXB084918"
+]
+},
+{
+"source": "EX_10_1016_J_GENE_2024_148277",
+"n": 2,
+"doi": "10.1016/j.gene.2024.148277",
+"citation": "Zhang; Wang; Yao et al. (2024) Fine mapping of leaf delayed virescence gene dv4 in Triticum aestivum. Gene https://doi.org/10.1016/j.gene.2024.148277",
+"short": "Zhang et al. (2024)",
+"ids": [
+"EXB074240",
+"EXB074242"
+]
+},
+{
+"source": "EX_10_1017_S1479262116000265",
+"n": 2,
+"doi": "10.1017/s1479262116000265",
+"citation": "Yasir S. A. Gorafi (2016) Genetic variation and association mapping of grain iron and zinc contents in synthetic hexaploid wheat germplasm. Plant Genetic Resources: Characterization and Utilization https://doi.org/10.1017/s1479262116000265",
+"short": "Gorafi et al. (2016)",
+"ids": [
+"EXB085274",
+"EXB085275"
+]
+},
+{
+"source": "EX_10_1556_0806_45_2017_068",
+"n": 2,
+"doi": "10.1556/0806.45.2017.068",
+"citation": "Y. Zhao (2018) Quantitative trait loci for the diurnal flag leaf starch content during the early grain-filling stage in wheat (Triticum aestivum L.). Cereal Research Communications https://doi.org/10.1556/0806.45.2017.068",
+"short": "Zhao et al. (2018)",
+"ids": [
+"EXB076385",
+"EXB076384"
+]
+},
+{
+"source": "EX_10_24180_IJAWS_1284491",
+"n": 2,
+"doi": "10.24180/ijaws.1284491",
+"citation": "Ahmad ALSALEH (2023) Durum Wheat Breeding for Enhanced Safety and Nutritional Value: A GWAS Approach to Tackling Aluminum Uptake. Uluslararası Tarım ve Yaban Hayatı Bilimleri Dergisi https://doi.org/10.24180/ijaws.1284491",
+"short": "ALSALEH et al. (2023)",
+"ids": [
+"EXB059365",
+"EXB059366"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2019_00523",
+"n": 2,
+"doi": "10.3389/fpls.2019.00523",
+"citation": "Hongwei Geng (2019) Physical Mapping of Peroxidase Genes and Development of Functional Markers for TaPod-D1 on Bread Wheat Chromosome 7D. Frontiers in Plant Science https://doi.org/10.3389/fpls.2019.00523",
+"short": "Geng et al. (2019)",
+"ids": [
+"EXB077386",
+"EXB077387"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2021_738710",
+"n": 2,
+"doi": "10.3389/fpls.2021.738710",
+"citation": "Nitika Sandhu (2021) Genetic Dissection Uncovers Genome-Wide Marker-Trait Associations for Plant Growth, Yield, and Yield-Related Traits Under Varying Nitrogen Levels in Nested Synthetic Wheat Introgression Libraries. Frontiers in Plant Science https://doi.org/10.3389/fpls.2021.738710",
+"short": "Sandhu et al. (2021)",
+"ids": [
+"EXB028697",
+"EXB028699"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2022_1072904",
+"n": 2,
+"doi": "10.3389/fpls.2022.1072904",
+"citation": "Haitao Yu (2022) Genetic architecture and candidate gene identification for grain size in bread wheat by GWAS. Frontiers in Plant Science https://doi.org/10.3389/fpls.2022.1072904",
+"short": "Yu et al. (2022)",
+"ids": [
+"EXB071785",
+"EXB071784"
+]
+},
+{
+"source": "EX_10_3390_AGRICULTURE14122317",
+"n": 2,
+"doi": "10.3390/agriculture14122317",
+"citation": "Bryan W. Penning (2024) Mean Normalization Improved Genome-Wide Association Detection Power of Wheat (Triticum aestivum) Grain and Flour Quality Traits with Year-to-Year Variation. Agriculture https://doi.org/10.3390/agriculture14122317",
+"short": "Penning et al. (2024)",
+"ids": [
+"EXB081515",
+"EXB081526"
+]
+},
+{
+"source": "MG_Uauy2006",
+"n": 1,
+"doi": "10.1126/science.1133649",
+"citation": "Uauy C, Distelfeld A, Fahima T, Blechl A, Dubcovsky J (2006) A NAC gene regulating senescence improves grain protein, zinc, and iron content in wheat. Science 314:1298-1301 https://doi.org/10.1126/science.1133649",
+"short": "Uauy et al. (2006)",
+"ids": [
+"MG-0031"
+]
+},
+{
+"source": "DX_WB_B5_0222",
+"n": 1,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"DX-07100"
+]
+},
+{
+"source": "DX_WB_B16_0764",
+"n": 1,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"DX-08793"
+]
+},
+{
+"source": "EX_0548_GENETIC_MAPPING_OF_THE_GENE_AFFECTING_POLYP",
+"n": 1,
+"doi": null,
+"citation": "Genetic mapping of (2006)",
+"short": "Genetic mapping of (2006)",
+"ids": [
+"EXB084952"
+]
+},
+{
+"source": "EX_0958_QTL_ANALYSES_FOR_THREE_GRAIN_QUALITY_TRAITS",
+"n": 1,
+"doi": null,
+"citation": "QTL analyses for t (2005)",
+"short": "QTL analyses for t (2005)",
+"ids": [
+"EXB084885"
+]
+},
+{
+"source": "EX_10_1002_AGG2_70299",
+"n": 1,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"EXB084826"
+]
+},
+{
+"source": "EX_10_1002_TPG2_20492",
+"n": 1,
+"doi": "10.1002/tpg2.20492",
+"citation": "Changgang Yang (2024) Integrated meta‐QTL and in silico transcriptome assessment pinpoint major genomic regions responsible for spike length in wheat ( Triticum aestivum L.). The Plant Genome https://doi.org/10.1002/tpg2.20492",
+"short": "Yang et al. (2024)",
+"ids": [
+"EXB087035"
+]
+},
+{
+"source": "EX_10_1002_TPG2_20514",
+"n": 1,
+"doi": "10.1002/tpg2.20514",
+"citation": "Yousheng Tian (2024) Genome‐wide association study and KASP marker development for starch quality traits in wheat. The Plant Genome https://doi.org/10.1002/tpg2.20514",
+"short": "Tian et al. (2024)",
+"ids": [
+"EXB081511"
+]
+},
+{
+"source": "EX_10_1007_S00122_006_0431_Y",
+"n": 1,
+"doi": "10.1007/s00122-006-0431-y",
+"citation": "Vasu Kuraparthy (2006) Identification and mapping of a tiller inhibition gene (tin3) in wheat. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-006-0431-y",
+"short": "Kuraparthy et al. (2006)",
+"ids": [
+"EXB084962"
+]
+},
+{
+"source": "EX_10_1007_S00122_010_1396_4",
+"n": 1,
+"doi": "10.1007/s00122-010-1396-4",
+"citation": "Shubing Liu (2010) Dissection and fine mapping of a major QTL for preharvest sprouting resistance in white wheat Rio Blanco. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-010-1396-4",
+"short": "Liu et al. (2010)",
+"ids": [
+"EXB072840"
+]
+},
+{
+"source": "EX_10_1007_S00122_015_2534_9",
+"n": 1,
+"doi": "10.1007/s00122-015-2534-9",
+"citation": "Ping Lu (2015) Comparative fine mapping of the Wax 1 (W1) locus in hexaploid wheat. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-015-2534-9",
+"short": "Lu et al. (2015)",
+"ids": [
+"EXB084949"
+]
+},
+{
+"source": "EX_10_1007_S00122_016_2720_4",
+"n": 1,
+"doi": "10.1007/s00122-016-2720-4",
+"citation": "Mulualem T. Kassa (2016) A saturated SNP linkage map for the orange wheat blossom midge resistance gene Sm1. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-016-2720-4",
+"short": "Kassa et al. (2016)",
+"ids": [
+"EXB084941"
+]
+},
+{
+"source": "EX_10_1007_S00122_018_3107_5",
+"n": 1,
+"doi": "10.1007/s00122-018-3107-5",
+"citation": "Mingqin Shao (2018) QTL mapping of pre-harvest sprouting resistance in a white wheat cultivar Danby. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-018-3107-5",
+"short": "Shao et al. (2018)",
+"ids": [
+"EXB084882"
+]
+},
+{
+"source": "EX_10_1007_S00122_023_04488_7",
+"n": 1,
+"doi": "10.1007/s00122-023-04488-7",
+"citation": "Si; Tian; Niu et al. (2023) Dissection and validation of a promising QTL controlling spikelet number on 5B in bread wheat. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-023-04488-7",
+"short": "Si et al. (2023)",
+"ids": [
+"EXB079430"
+]
+},
+{
+"source": "EX_10_1007_S00122_024_04769_9",
+"n": 1,
+"doi": "10.1007/s00122-024-04769-9",
+"citation": "Zhao; Zeng; Jin et al. (2024) Fine mapping of QGPC.caas-7AL for grain protein content in bread wheat. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-024-04769-9",
+"short": "Zhao et al. (2024)",
+"ids": [
+"EXB072839"
+]
+},
+{
+"source": "EX_10_1007_S00122_025_04929_5",
+"n": 1,
+"doi": "10.1007/s00122-025-04929-5",
+"citation": "Ren; Lu; Li et al. (2025) Novel QTLs/genes affecting single stem elasticity, stem strength, and three lodging indices in bread wheat (Triticum aestivum L.) identified by genome-wide association analysis. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-025-04929-5",
+"short": "Ren et al. (2025)",
+"ids": [
+"EXB064698"
+]
+},
+{
+"source": "EX_10_1007_S00122_025_04943_7",
+"n": 1,
+"doi": "10.1007/s00122-025-04943-7",
+"citation": "Ruud; Begum; Uhlen et al. (2025) Quantitative trait loci mapping of resistance to pre-harvest sprouting in the Norwegian spring wheat breeding line T7347. Theoretical and Applied Genetics https://doi.org/10.1007/s00122-025-04943-7",
+"short": "Ruud et al. (2025)",
+"ids": [
+"EXB077596"
+]
+},
+{
+"source": "EX_10_1007_S00438_011_0618_Z",
+"n": 1,
+"doi": "10.1007/s00438-011-0618-z",
+"citation": "Lu; Friesen; Faris (2011) Molecular characterization and genomic mapping of the pathogenesis-related protein 1 (PR-1) gene family in hexaploid wheat (Triticum aestivum L.). Molecular Genetics and Genomics https://doi.org/10.1007/s00438-011-0618-z",
+"short": "Lu et al. (2011)",
+"ids": [
+"EXB084862"
+]
+},
+{
+"source": "EX_10_1007_S10142_021_00825_5",
+"n": 1,
+"doi": "10.1007/s10142-021-00825-5",
+"citation": "Shan Duan (2022) Fine mapping and candidate gene analysis of dwarf gene Rht14 in durum wheat (Triticum durum). Functional & Integrative Genomics https://doi.org/10.1007/s10142-021-00825-5",
+"short": "Duan et al. (2022)",
+"ids": [
+"EXB084865"
+]
+},
+{
+"source": "EX_10_1007_S10681_011_0532_9",
+"n": 1,
+"doi": "10.1007/s10681-011-0532-9",
+"citation": "Mohd. Javed Ansari (2011) Characterization and molecular mapping of EMS-induced brittle culm mutants of diploid wheat (Triticum monococcum L.). Euphytica https://doi.org/10.1007/s10681-011-0532-9",
+"short": "Ansari et al. (2011)",
+"ids": [
+"EXB084895"
+]
+},
+{
+"source": "EX_10_1007_S10681_017_1894_4",
+"n": 1,
+"doi": "10.1007/s10681-017-1894-4",
+"citation": "Lingli Zhang (2017) Identification and genetic mapping of a novel incompletely dominant yellow leaf color gene, Y1718, on chromosome 2BS in wheat. Euphytica https://doi.org/10.1007/s10681-017-1894-4",
+"short": "Zhang et al. (2017)",
+"ids": [
+"EXB084939"
+]
+},
+{
+"source": "EX_10_1007_S10681_020_02669_9",
+"n": 1,
+"doi": "10.1007/s10681-020-02669-9",
+"citation": "L. C. Emebiri (2020) Synthetic hexaploid wheat as a source of novel genetic loci for aluminium tolerance. Euphytica https://doi.org/10.1007/s10681-020-02669-9",
+"short": "Emebiri et al. (2020)",
+"ids": [
+"EXB084856"
+]
+},
+{
+"source": "EX_10_1007_S10681_025_03559_8",
+"n": 1,
+"doi": "10.1007/s10681-025-03559-8",
+"citation": "Xinjian Zhou (2025) Identification, validation, and candidate gene analysis of major QTL for cadmium tolerance in common wheat. Euphytica https://doi.org/10.1007/s10681-025-03559-8",
+"short": "Zhou et al. (2025)",
+"ids": [
+"EXB074336"
+]
+},
+{
+"source": "EX_10_1007_S12041_016_0731_1",
+"n": 1,
+"doi": "10.1007/s12041-016-0731-1",
+"citation": "CHEN; WU; LI et al. (2017) Genomewide association study for seeding emergence and tiller number using SNP markers in an elite winter wheat population. Journal of Genetics https://doi.org/10.1007/s12041-016-0731-1",
+"short": "CHEN et al. (2017)",
+"ids": [
+"EXB085508"
+]
+},
+{
+"source": "EX_10_1016_J_CJ_2013_07_003",
+"n": 1,
+"doi": "10.1016/j.cj.2013.07.003",
+"citation": "Feng; He; Zhang et al. (2013) QTL mapping of starch granule size in common wheat using recombinant inbred lines derived from a PH82-2/Neixiang 188 cross. The Crop Journal https://doi.org/10.1016/j.cj.2013.07.003",
+"short": "Feng et al. (2013)",
+"ids": [
+"EXB080921"
+]
+},
+{
+"source": "EX_10_1016_J_ENVEXPBOT_2008_11_004",
+"n": 1,
+"doi": "10.1016/j.envexpbot.2008.11.004",
+"citation": "Bálint; Szira; Röder et al. (2009) Mapping of loci affecting copper tolerance in wheat—The possible impact of the vernalization gene Vrn-A1. Environmental and Experimental Botany https://doi.org/10.1016/j.envexpbot.2008.11.004",
+"short": "Bálint et al. (2009)",
+"ids": [
+"EXB080880"
+]
+},
+{
+"source": "EX_10_1016_J_JCS_2024_103956",
+"n": 1,
+"doi": null,
+"citation": "",
+"short": null,
+"ids": [
+"EXB043690"
+]
+},
+{
+"source": "EX_10_1038_S41598_022_22607_0",
+"n": 1,
+"doi": "10.1038/s41598-022-22607-0",
+"citation": "Ehsan Rabieyan (2022) Genome-wide association mapping for wheat morphometric seed traits in Iranian landraces and cultivars under rain-fed and well-watered conditions. Scientific Reports https://doi.org/10.1038/s41598-022-22607-0",
+"short": "Rabieyan et al. (2022)",
+"ids": [
+"EXB081642"
+]
+},
+{
+"source": "EX_10_1038_S41598_024_66903_3",
+"n": 1,
+"doi": "10.1038/s41598-024-66903-3",
+"citation": "Amit Kumar Mazumder (2024) Discovering novel genomic regions explaining adaptation of bread wheat to conservation agriculture through GWAS. Scientific Reports https://doi.org/10.1038/s41598-024-66903-3",
+"short": "Mazumder et al. (2024)",
+"ids": [
+"EXB061805"
+]
+},
+{
+"source": "EX_10_1080_13102818_2020_1857661",
+"n": 1,
+"doi": "10.1080/13102818.2020.1857661",
+"citation": "Dongxia Wang (2020) Bulked QTL-Seq identified a major QTL for the awnless trait in spring wheat cultivars in Qinghai, China. Biotechnology & Biotechnological Equipment https://doi.org/10.1080/13102818.2020.1857661",
+"short": "Wang et al. (2020)",
+"ids": [
+"EXB085512"
+]
+},
+{
+"source": "EX_10_1111_AAB_12276",
+"n": 1,
+"doi": "10.1111/aab.12276",
+"citation": "L.A. Crespo‐Herrera (2016) Quantitative trait loci mapping reveals pleiotropic effect for grain iron and zinc concentrations in wheat. Annals of Applied Biology https://doi.org/10.1111/aab.12276",
+"short": "Crespo‐Herrera et al. (2016)",
+"ids": [
+"EXB076465"
+]
+},
+{
+"source": "EX_10_1111_J_1601_5223_1994_00131_X",
+"n": 1,
+"doi": "10.1111/j.1601-5223.1994.00131.x",
+"citation": "R. Redaelli (2004) Two-Dimensional Mapping of Gliadins Using Biotypes and Null Mutants of Common Wheat Cultivar Saratovskaya 29. Hereditas https://doi.org/10.1111/j.1601-5223.1994.00131.x",
+"short": "Redaelli et al. (2004)",
+"ids": [
+"EXB080962"
+]
+},
+{
+"source": "EX_10_1111_PBI_13335",
+"n": 1,
+"doi": "10.1111/pbi.13335",
+"citation": "Jie Chen (2020) Metabolite‐based genome‐wide association study enables dissection of the flavonoid decoration pathway of wheat kernels. Plant Biotechnology Journal https://doi.org/10.1111/pbi.13335",
+"short": "Chen et al. (2020)",
+"ids": [
+"EXB085505"
+]
+},
+{
+"source": "EX_10_1139_G2012_028",
+"n": 1,
+"doi": "10.1139/g2012-028",
+"citation": "A. Gadaleta (2012) Development of a deletion and genetic linkage map for the 5A and 5B chromosomes of wheat (Triticum aestivum). Genome https://doi.org/10.1139/g2012-028",
+"short": "Gadaleta et al. (2012)",
+"ids": [
+"EXB080796"
+]
+},
+{
+"source": "EX_10_1146_ANNUREV_ARPLANT_56_032604_144301",
+"n": 1,
+"doi": "10.1146/annurev.arplant.56.032604.144301",
+"citation": "https://doi.org/10.1146/annurev.arplant.56.032604.144301",
+"short": "DOI 10.1146/annurev.arplant.56.032604.144301",
+"ids": [
+"EXB077519"
+]
+},
+{
+"source": "EX_10_1371_JOURNAL_PONE_0103869",
+"n": 1,
+"doi": "10.1371/journal.pone.0103869",
+"citation": "Domenica Nigro (2014) Characterization of Ferredoxin-Dependent Glutamine-Oxoglutarate Amidotransferase (Fd-GOGAT) Genes and Their Relationship with Grain Protein Content QTL in Wheat. PLoS ONE https://doi.org/10.1371/journal.pone.0103869",
+"short": "Nigro et al. (2014)",
+"ids": [
+"EXB084967"
+]
+},
+{
+"source": "EX_10_1534_G3_120_401234",
+"n": 1,
+"doi": "10.1534/g3.120.401234",
+"citation": "Greg Mellers (2020) Genetic Characterization of a Wheat Association Mapping Panel Relevant to Brazilian Breeding Using a High-Density Single Nucleotide Polymorphism Array. G3 Genes|Genomes|Genetics https://doi.org/10.1534/g3.120.401234",
+"short": "Mellers et al. (2020)",
+"ids": [
+"EXB087037"
+]
+},
+{
+"source": "EX_10_1590_1984",
+"n": 1,
+"doi": "10.1590/1984-",
+"citation": "https://doi.org/10.1590/1984-",
+"short": "Zhang et al., 2025",
+"ids": [
+"EXB085499"
+]
+},
+{
+"source": "EX_10_2135_CROPSCI2001_4141275X",
+"n": 1,
+"doi": "10.2135/cropsci2001.4141275x",
+"citation": "Kimberly Garland Campbell (2001) Quantitative Trait Loci Associated with Milling and Baking Quality in a Soft × Hard Wheat Cross. Crop Science https://doi.org/10.2135/cropsci2001.4141275x",
+"short": "Campbell et al. (2001)",
+"ids": [
+"EXB030788"
+]
+},
+{
+"source": "EX_10_24925_TURJAF_V11I6_1148_1160_6088",
+"n": 1,
+"doi": "10.24925/turjaf.v11i6.1148-1160.6088",
+"citation": "Ahmad Alsaleh (2023) From Grain to Genome: Investigating Arsenic Levels in Triticum turgidum ssp durum Desf. Using GWAS Arsenic Levels in Durum Wheat from Türkiye. Turkish Journal of Agriculture - Food Science and Technology https://doi.org/10.24925/turjaf.v11i6.1148-1160.6088",
+"short": "Alsaleh et al. (2023)",
+"ids": [
+"EXB061899"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2018_01136",
+"n": 1,
+"doi": "10.3389/fpls.2018.01136",
+"citation": "Shengnan Zhai (2018) A Genome-Wide Association Study Reveals a Rich Genetic Architecture of Flour Color-Related Traits in Bread Wheat. Frontiers in Plant Science https://doi.org/10.3389/fpls.2018.01136",
+"short": "Zhai et al. (2018)",
+"ids": [
+"EXB081531"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2022_1019012",
+"n": 1,
+"doi": "10.3389/fpls.2022.1019012",
+"citation": "Bin Yang (2022) Identification and validation of quantitative trait loci for chlorophyll content of flag leaf in wheat under different phosphorus treatments. Frontiers in Plant Science https://doi.org/10.3389/fpls.2022.1019012",
+"short": "Yang et al. (2022)",
+"ids": [
+"EXB078657"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2022_1034406",
+"n": 1,
+"doi": "10.3389/fpls.2022.1034406",
+"citation": "William T. Hay (2022) Fhb1 disease resistance QTL does not exacerbate wheat grain protein loss at elevated CO2. Frontiers in Plant Science https://doi.org/10.3389/fpls.2022.1034406",
+"short": "Hay et al. (2022)",
+"ids": [
+"EXB085510"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2022_994973",
+"n": 1,
+"doi": "10.3389/fpls.2022.994973",
+"citation": "Zhankui Zeng (2022) QTL mapping and KASP marker development for seed vigor related traits in common wheat. Frontiers in Plant Science https://doi.org/10.3389/fpls.2022.994973",
+"short": "Zeng et al. (2022)",
+"ids": [
+"EXB077363"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2023_1133024",
+"n": 1,
+"doi": "10.3389/fpls.2023.1133024",
+"citation": "Qingguo Wang (2023) Genetic analysis and mapping of dwarf gene without yield penalty in a γ-ray-induced wheat mutant. Frontiers in Plant Science https://doi.org/10.3389/fpls.2023.1133024",
+"short": "Wang et al. (2023)",
+"ids": [
+"EXB084873"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2023_1173861",
+"n": 1,
+"doi": "10.3389/fpls.2023.1173861",
+"citation": "Hao Tang (2023) Identification of candidate gene for the defective kernel phenotype using bulked segregant RNA and exome capture sequencing methods in wheat. Frontiers in Plant Science https://doi.org/10.3389/fpls.2023.1173861",
+"short": "Tang et al. (2023)",
+"ids": [
+"EXB074280"
+]
+},
+{
+"source": "EX_10_3389_FPLS_2023_1253385",
+"n": 1,
+"doi": "10.3389/fpls.2023.1253385",
+"citation": "Ana Paola Valladares García (2023) QTL mapping for kernel-related traits in a durum wheat x T. dicoccum segregating population. Frontiers in Plant Science https://doi.org/10.3389/fpls.2023.1253385",
+"short": "García et al. (2023)",
+"ids": [
+"EXB079549"
+]
+},
+{
+"source": "EX_10_3390_AGRONOMY13030689",
+"n": 1,
+"doi": "10.3390/agronomy13030689",
+"citation": "Mehmet Dogan (2023) QTL Analysis of Yield and End-Use Quality Traits in Texas Hard Red Winter Wheat. Agronomy https://doi.org/10.3390/agronomy13030689",
+"short": "Dogan et al. (2023)",
+"ids": [
+"EXB035470"
+]
+},
+{
+"source": "EX_10_4238_2013_SEPTEMBER_12_2",
+"n": 1,
+"doi": "10.4238/2013.september.12.2",
+"citation": "X.J. Jin (2013) Characterization and molecular mapping of a dwarf mutant in wheat. Genetics and Molecular Research https://doi.org/10.4238/2013.september.12.2",
+"short": "Jin et al. (2013)",
+"ids": [
+"EXB084929"
+]
+},
+{
+"source": "EX_10_5376_MPB_2011_02_0010",
+"n": 1,
+"doi": "10.5376/mpb.2011.02.0010",
+"citation": "Xiyang Fu (2011) QTL Detection for Water-soluble Oligosaccharide Content of Grain in Common Wheat. Molecular Plant Breeding https://doi.org/10.5376/mpb.2011.02.0010",
+"short": "Fu et al. (2011)",
+"ids": [
+"EXB080960"
+]
+},
+{
+"source": "EX_10_7717_PEERJ_4498",
+"n": 1,
+"doi": "10.7717/peerj.4498",
+"citation": "Gioconda Garcia-Santamaria (2018) Quantitative trait loci associated with soft wheat quality in a cross of good by moderate quality parents. PeerJ https://doi.org/10.7717/peerj.4498",
+"short": "Garcia-Santamaria et al. (2018)",
+"ids": [
+"EXB083467"
+]
+}
+]

@@ -43,3 +43,10 @@ Put the papers and supplementary tables from `download_list.csv` on the Mac, ext
 
 ## Checks run (page on the rebuilt bundles)
 159,757 records load; the bundle reproduces the seed-file dump for every record (disease and trait); Meta-QTL gives 998 clusters (same as before; 18,844 loci used instead of 18,826 because of the new split records) and Meta-GWAS 1,634 regions (same as before); no page errors.
+
+## Second round (24 Dec 2026, evening): Grain quality read online
+`../grain_quality_online_dec24_2026/` reads the open full texts and supplements of the 163 source papers of the "Grain quality" class. 720 of the 1,527 records
+(plus 45 paper entries) now carry a specific trait, 36 records were split into 40 new ones, and 58 new trait classes were added. 807 records stay in "Grain quality"
+(reasons per paper in `../grain_quality_online_dec24_2026/unresolved_by_source.csv`). After the change the page loads 159,797 records, Meta-QTL gives 998 clusters and
+Meta-GWAS 1,634 regions, and the bundles match the seed files on every record (disease and trait). Totals in `numbers.json` (all three classes): 6,353 records, 5,311 specified, 1,288 still generic
+(Grain quality 809, Spike and grain traits (trait not stated) 479).

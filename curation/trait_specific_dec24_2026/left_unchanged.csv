@@ -1,30 +1,4 @@
 Atlas id,Locus,Source,Atlas class (unchanged),Why not specified
-AB-00556,ANs.pkuias.1A.1,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00557,ANs.pkuias.1A.2,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00558,ANs.pkuias.1B,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00559,ANs.pkuias.2B,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00560,ANs.pkuias.2D,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00561,ANs.pkuias.3A,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00562,ANs.pkuias.3B.1,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00563,ANs.pkuias.3B.2,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00564,ANs.pkuias.4B.1,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00565,ANs.pkuias.4B.2,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00566,ANs.pkuias.5B.1,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00567,ANs.pkuias.5B.2,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00568,ANs.pkuias.5B.3,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00569,ANs.pkuias.5B.4,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00570,ANs.pkuias.5D.1,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00571,ANs.pkuias.5D.2,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00572,ANs.pkuias.6A.1,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00573,ANs.pkuias.6A.2,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00574,ANs.pkuias.6B.1,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00575,ANs.pkuias.6B.2,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00576,ANs.pkuias.7A,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00577,ANs.pkuias.7B.1,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00578,ANs.pkuias.7B.2,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00579,ANs.pkuias.7B.3,AB_Pu2026,Grain quality,"several traits in table rows: Grain crude fat content, Grain total nitrogen content"
-AB-00580,ANs.pkuias.7B.4,AB_Pu2026,Grain quality,no trait found in paper text
-AB-00581,ANs.pkuias.7D,AB_Pu2026,Grain quality,no trait found in paper text
 DX-01083,QC10.ahau-3A,DX_WB_B12_0554,Spike and grain traits (trait not stated),no trait found in paper text
 DX-01084,QC15.ahau-3A,DX_WB_B12_0554,Spike and grain traits (trait not stated),no trait found in paper text
 DX-05655,AX-110731478,DX_WB_B12_0584,Spike and grain traits (trait not stated),no trait found in paper text
@@ -95,24 +69,6 @@ DX-08688,TraesCS5B02G154700,DX_WB_B15_0724,Grain quality,no trait found in paper
 DX-08693,TraesCS7A02G406800,DX_WB_B15_0724,Grain quality,no trait found in paper text
 DX-08695,TraesCS7B02G417900,DX_WB_B15_0724,Grain quality,no trait found in paper text
 DX-08697,TraesCS7D02G075700,DX_WB_B15_0724,Grain quality,no trait found in paper text
-DX-08698,IWB75252,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08699,IWB71648,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08700,IWB69831,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08701,IWB35441,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08702,IWB30485,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08703,IWB72476,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08704,IWB35259,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08705,IWB58408,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08706,IWB14529,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08707,IWB8050,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08708,IWB22035,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08709,IWB48748,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08710,IWB60249,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08711,IWB59637,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08712,IWA3831,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08713,IWB1800,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08714,IWB45006,DX_WB_B16_0755,Grain quality,no trait found in paper text
-DX-08715,IWB10645,DX_WB_B16_0755,Grain quality,no trait found in paper text
 DX-08726,Ra_c34214_1320,DX_WB_B16_0756,Grain quality,no trait found in paper text
 DX-08727,Excalibur_c34913_743,DX_WB_B16_0756,Grain quality,no trait found in paper text
 DX-08728,wsnp_Ex_rep_c105551_89940311,DX_WB_B16_0756,Grain quality,no trait found in paper text
@@ -413,8 +369,6 @@ DX-00984,wsnp_Ex_c4480_8056013,DX_WB_B5_0239,Spike and grain traits (trait not s
 DX-00985,TraesCS6A01G405500,DX_WB_B5_0239,Spike and grain traits (trait not stated),no trait found in paper text
 DX-00986,wsnp_Ex_c4480_8056354,DX_WB_B5_0239,Spike and grain traits (trait not stated),no trait found in paper text
 DX-00987,AX-158600736,DX_WB_B5_0239,Spike and grain traits (trait not stated),no trait found in paper text
-DX-09186,TraesCS4A02G341600,DX_WB_B6_0259,Grain quality,no trait found in paper text
-DX-09187,TraesCS4A02G341600,DX_WB_B6_0259,Grain quality,no trait found in paper text
 DX-00988,AX-9469986,DX_WB_B6_0269,Spike and grain traits (trait not stated),no trait found in paper text
 DX-00992,Tdurum_contig50954_1393,DX_WB_B7_0325,Spike and grain traits (trait not stated),no trait found in paper text
 DX-00993,tplb0029j24_2118,DX_WB_B7_0325,Spike and grain traits (trait not stated),no trait found in paper text
@@ -427,13 +381,6 @@ DX-00999,QPer.crc-4D,DX_WB_B7_0325,Spike and grain traits (trait not stated),no 
 DX-01000,QPer.crc-5D,DX_WB_B7_0325,Spike and grain traits (trait not stated),no trait found in paper text
 DX-01001,QPer.crc-6D,DX_WB_B7_0325,Spike and grain traits (trait not stated),no trait found in paper text
 DX-01002,QPer.crc-7A,DX_WB_B7_0325,Spike and grain traits (trait not stated),no trait found in paper text
-DX-08637,TraesCS2A02G409400,DX_WB_B8_0351,Grain quality,no trait found in paper text
-DX-08638,TraesCS2A02G409600,DX_WB_B8_0351,Grain quality,no trait found in paper text
-DX-08639,TraesCS7A02G165700,DX_WB_B8_0351,Grain quality,no trait found in paper text
-DX-08640,TraesCS7B02G070400,DX_WB_B8_0351,Grain quality,no trait found in paper text
-DX-08641,TraesCS7D02G166500,DX_WB_B8_0351,Grain quality,no trait found in paper text
-DX-08642,QGc.mgb-3A,DX_WB_B8_0351,Grain quality,no trait found in paper text
-DX-08643,QGc.mgb-3B,DX_WB_B8_0351,Grain quality,no trait found in paper text
 DX-01019,TraesCS4A03G1100100,DX_WB_B8_0353,Spike and grain traits (trait not stated),no trait found in paper text
 DX-01020,TraesCS2B03G0313000,DX_WB_B8_0353,Spike and grain traits (trait not stated),no trait found in paper text
 DX-01021,TraesCS3B03G1115600,DX_WB_B8_0353,Spike and grain traits (trait not stated),no trait found in paper text
@@ -459,7 +406,6 @@ EXB072930,to,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,Grain quality,n
 EXB072931,on,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,Grain quality,no trait found in paper text
 EXB072932,"Previously,",EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,Grain quality,no trait found in paper text
 EXB072933,Probe,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,Grain quality,no trait found in paper text
-EXB084885,QPhs.ccsu-3A.1,EX_0958_QTL_ANALYSES_FOR_THREE_GRAIN_QUALITY_TRAITS,Grain quality,no trait found in paper text
 EXB076612,4DL,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,Grain quality,no trait found in paper text
 EXB076614,4BL,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,Grain quality,no trait found in paper text
 EXB076615,4DL,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,Grain quality,no trait found in paper text
@@ -468,30 +414,10 @@ EXB076618,4DL,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,Grain quality,
 EXB083540,3B,EX_0975_QTL_ANALYSIS_OF_BREAD_MAKING_QUALITY_IN_WHE,Grain quality,no trait found in paper text
 EXB083541,6A,EX_0975_QTL_ANALYSIS_OF_BREAD_MAKING_QUALITY_IN_WHE,Grain quality,no trait found in paper text
 EXB084826,S7B_693925926,EX_10_1002_AGG2_70299,Grain quality,no trait found in paper text
-EXB084629,wsnp_Ku_c18227_27490539,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084630,wsnp_Ex_rep_c101757_87064771,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084631,wsnp_JD_rep_c51547_35074931,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084632,wsnp_BM137835D_Ta_2_1,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084633,wsnp_Ku_c30494_40319867,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084634,wsnp_Ku_c24414_34372822,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084635,wsnp_Ex_c24474_33721784,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
 EXB084636,4B,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
 EXB084637,4D,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084638,wsnp_Ra_c13_24911,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084639,wsnp_JD_rep_c51547_35074931,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084640,wsnp_BM137835D_Ta_2_1,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084641,wsnp_Ku_c29429_39332178,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084642,wsnp_Ex_c18433_27269748,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084643,wsnp_Ex_rep_c107564_91144523,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084644,wsnp_Ex_rep_c68915_67808523,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084645,wsnp_Ex_c18433_27269748,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
 EXB084646,4D,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084647,wsnp_Ex_rep_c108004_91402649,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084648,wsnp_Ex_c9594_15882022,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084649,wsnp_CAP7_c1723_854530,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
 EXB084650,4D,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084651,wsnp_Ex_c2820_5214711,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
-EXB084652,wsnp_RFL_Contig4151_4728831,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
 EXB084653,4D,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
 EXB084654,QTLs,EX_10_1002_JSF2_192,Grain quality,no trait found in paper text
 EXB056454,QPT,EX_10_1002_STAR_201600077,Grain quality,no trait found in paper text
@@ -501,30 +427,11 @@ EXB081511,7D_625368658,EX_10_1002_TPG2_20514,Grain quality,no trait found in pap
 THV-00817,TaTB1-4A | TraesCS4A02G271300,EX_10_1002_TPG2_70075,Spike and grain traits (trait not stated),no trait found in paper text
 THV-00818,TaTB1-4B | TraesCS4B02G042700,EX_10_1002_TPG2_70075,Spike and grain traits (trait not stated),no trait found in paper text
 THV-00819,TaTB1-4D | TraesCS4D02G040100,EX_10_1002_TPG2_70075,Spike and grain traits (trait not stated),no trait found in paper text
-EXB077536,H,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077537,Xfba211,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077538,XksuA5,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
 EXB077539,XksuD2,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077540,K,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077541,Xwg583,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077542,Xtam51,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077544,E38M60200,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077546,Xmta10,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077547,Xgwm55,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077548,W,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077549,XksuE3,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077550,Xmta10,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077551,LD,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077552,Xgwm174,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077553,XksuD18,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077554,DLS,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
 EXB077555,Xglk556,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077556,HT,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
 EXB077562,Xfbb121,EX_10_1007_S00122_002_1044_8,Grain quality,"several traits in table rows: Spike length, Days to heading"
 EXB077571,Xfbb121,EX_10_1007_S00122_002_1044_8,Grain quality,"several traits in table rows: Spike length, Days to heading"
 EXB077572,Xgwm261*,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077575,Xcfd26*,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
-EXB077577,Xgwm249*,EX_10_1007_S00122_002_1044_8,Grain quality,no trait found in paper text
 EXB080009,amp45,EX_10_1007_S00122_003_1411_0,Grain quality,no trait found in paper text
 EXB080010,Q9ZS41,EX_10_1007_S00122_003_1411_0,Grain quality,no trait found in paper text
 EXB080011,precisely,EX_10_1007_S00122_003_1411_0,Grain quality,no trait found in paper text
@@ -534,8 +441,6 @@ EXB080003,1D,EX_10_1007_S00122_005_0073_5,Grain quality,no trait found in paper 
 EXB080004,5A,EX_10_1007_S00122_005_0073_5,Grain quality,no trait found in paper text
 EXB080005,5B,EX_10_1007_S00122_005_0073_5,Grain quality,no trait found in paper text
 EXB080006,5D,EX_10_1007_S00122_005_0073_5,Grain quality,no trait found in paper text
-EXB084936,Xgdm125,EX_10_1007_S00122_005_0101_5,Grain quality,no trait found in paper text
-EXB084937,Xwmc331,EX_10_1007_S00122_005_0101_5,Grain quality,no trait found in paper text
 EXB036786,Xcfa2153,EX_10_1007_S00122_005_0190_1,Grain quality,no trait found in paper text
 EXB036787,Xgwm190,EX_10_1007_S00122_005_0190_1,Grain quality,no trait found in paper text
 EXB036788,GluA1,EX_10_1007_S00122_005_0190_1,Grain quality,no trait found in paper text
@@ -543,32 +448,12 @@ EXB036789,Xbarc061,EX_10_1007_S00122_005_0190_1,Grain quality,no trait found in 
 EXB036790,Xgwm642,EX_10_1007_S00122_005_0190_1,Grain quality,no trait found in paper text
 EXB036791,Xgwm234,EX_10_1007_S00122_005_0190_1,Grain quality,no trait found in paper text
 EXB084962,Xcfa2076,EX_10_1007_S00122_006_0431_Y,Grain quality,no trait found in paper text
-EXB083408,4DL,EX_10_1007_S00122_008_0751_1,Grain quality,no trait found in paper text
-EXB083409,Xbarc164–Xbarc344,EX_10_1007_S00122_008_0751_1,Grain quality,no trait found in paper text
-EXB083410,Xgwm515–Xgwm296,EX_10_1007_S00122_008_0751_1,Grain quality,no trait found in paper text
-EXB083411,Marker,EX_10_1007_S00122_008_0751_1,Grain quality,no trait found in paper text
-EXB083412,b,EX_10_1007_S00122_008_0751_1,Grain quality,no trait found in paper text
-EXB076534,Xgwm191–Xcfd19,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076535,Xwmc168–Xgwm382,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076536,Xbarc206–Xbarc138,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
 EXB076537,Xgwm368–Xwmc617,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076538,Xgwm154–Xgwm156,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
 EXB076539,Xwmc524–Xcfa2149,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076540,Xgwm68–Xbarc216,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076541,Xgwm132–Xwmc807,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076542,Xgwm403–Xbarc61,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076543,Xcfd20–Xgwm131,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
 EXB076544,Xgwm368–Xwmc617,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076545,Xgwm154–Xbarc180,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076546,Xwmc398–Xgwm132,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076547,Xbarc1055–Xwmc807,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
 EXB076548,7AL,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076549,Xwmc313–Xwmc307,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
 EXB076550,5AS,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076551,Xgwm154–Xgwm415,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
 EXB076552,6AS,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB076553,Xwmc398–Xgwm132,EX_10_1007_S00122_009_1232_X,Grain quality,no trait found in paper text
-EXB072840,QPhs.pseru-3A,EX_10_1007_S00122_010_1396_4,Grain quality,no trait found in paper text
 EXB036779,1B,EX_10_1007_S00122_010_1406_6,Spike and grain traits (trait not stated),no trait found in paper text
 EXB036780,gwm268,EX_10_1007_S00122_010_1406_6,Spike and grain traits (trait not stated),no trait found in paper text
 EXB036781,4A,EX_10_1007_S00122_010_1406_6,Spike and grain traits (trait not stated),no trait found in paper text
@@ -583,26 +468,6 @@ EXB060398,wmc285,EX_10_1007_S00122_010_1502_7,Grain quality,no trait found in pa
 EXB060399,orw6,EX_10_1007_S00122_010_1502_7,Grain quality,no trait found in paper text
 EXB060400,orw1,EX_10_1007_S00122_010_1502_7,Grain quality,no trait found in paper text
 EXB077520,QTdes2.ndsu-3B,EX_10_1007_S00122_013_2111_Z,Spike and grain traits (trait not stated),no trait found in paper text
-EXB072863,1BS″,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072864,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072865,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072866,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072867,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072868,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072869,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072870,T-12,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072871,1BS″(Pavon),EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072872,1BS″,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072873,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072874,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072875,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072876,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072877,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072878,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072879,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072880,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072881,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
-EXB072882,1B,EX_10_1007_S00122_015_2467_3,Grain quality,no trait found in paper text
 EXB084949,Xbarc35,EX_10_1007_S00122_015_2534_9,Grain quality,no trait found in paper text
 EXB076466,4,EX_10_1007_S00122_015_2580_3,Grain quality,no trait found in paper text
 EXB076467,7,EX_10_1007_S00122_015_2580_3,Grain quality,no trait found in paper text
@@ -633,55 +498,16 @@ EXB076491,4,EX_10_1007_S00122_015_2580_3,Grain quality,no trait found in paper t
 EXB076492,3,EX_10_1007_S00122_015_2580_3,Grain quality,no trait found in paper text
 EXB076493,9,EX_10_1007_S00122_015_2580_3,Grain quality,no trait found in paper text
 EXB084941,Xgwm614,EX_10_1007_S00122_016_2720_4,Grain quality,no trait found in paper text
-EXB084882,Qphs.hwwg-3B.1,EX_10_1007_S00122_018_3107_5,Grain quality,no trait found in paper text
 EXB079828,BC2F3,EX_10_1007_S00122_019_03390_5,Spike and grain traits (trait not stated),no trait found in paper text
 EXB079829,BC2F3,EX_10_1007_S00122_019_03390_5,Spike and grain traits (trait not stated),no trait found in paper text
-EXB072992,TraesCS4A01G437300,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB072993,TraesCS4A01G437800,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB072994,TraesCS4A01G436100,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB072995,TraesCS4A01G436500,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB072996,TraesCS3A01G005200,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB072997,TraesCS3A01G005400,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB072998,TraesCS4A01G286800,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB072999,TraesCS4A01G441600,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB073000,TraesCS4A01G442300,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB073001,TraesCS4A01G444600,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB073002,TraesCS4A01G437400,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB073003,TraesCS4A01G436200,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB073004,TraesCS4A01G436400,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB073005,TraesCS2D01G019600,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB073006,TraesCS2D01G024500,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB073007,TraesCS2D01G024600,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB073008,TraesCS2D01G026500,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
-EXB073009,TraesCS2D01G026900,EX_10_1007_S00122_019_03419_9,Grain quality,no trait found in paper text
 EXB028847,TGW,EX_10_1007_S00122_020_03687_W,Spike and grain traits (trait not stated),no trait found in paper text
 EXB028850,RFL_Contig1091_1538,EX_10_1007_S00122_020_03687_W,Spike and grain traits (trait not stated),trait column wording not in alias: SSI | TGWLS
 EXB028860,RFL_Contig1091_1538,EX_10_1007_S00122_020_03687_W,Spike and grain traits (trait not stated),trait column wording not in alias: SSI | TGWLS
-EXB079430,QTsn,EX_10_1007_S00122_023_04488_7,Grain quality,no trait found in paper text
 EXB072839,QLGPC.cau-1B,EX_10_1007_S00122_024_04769_9,Grain quality,no trait found in paper text
-EXB078843,qDt-KJ,EX_10_1007_S00122_025_04852_9,Grain quality,no trait found in paper text
-EXB078844,qDt-KJ-4B,EX_10_1007_S00122_025_04852_9,Grain quality,no trait found in paper text
-EXB078845,qDt-KJ-4A,EX_10_1007_S00122_025_04852_9,Grain quality,no trait found in paper text
 EXB064698,Vrn-B1,EX_10_1007_S00122_025_04929_5,Grain quality,no trait found in paper text
-EXB077596,QPHS.nmbu.SxT.1A.1,EX_10_1007_S00122_025_04943_7,Grain quality,no trait found in paper text
 EXB071099,"AX-94,675,945",EX_10_1007_S00344_025_11917_Y,Grain quality,no trait found in paper text
 EXB071106,"AX-94,454,053",EX_10_1007_S00344_025_11917_Y,Grain quality,no trait found in paper text
 EXB084862,TaPr-1-13,EX_10_1007_S00438_011_0618_Z,Grain quality,no trait found in paper text
-EXB084130,1A_494392059#,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084131,1A_494393037#,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084132,1A_495192503#,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084133,1A_495448699#,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084134,1A_495668940#,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084135,1B_354232567,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084136,1D_472374782,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084137,2A_32931719#,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084138,2A_32942761#,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084139,2A_473414132,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084140,2B_73321328,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084142,3A_224116952,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084144,3B_10249157#,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084155,7A_49592941#,EX_10_1007_S00438_025_02306_X,Grain quality,no trait found in paper text
-EXB084865,Rht18,EX_10_1007_S10142_021_00825_5,Grain quality,no trait found in paper text
 EXB021140,AX-94726902,EX_10_1007_S10142_026_01925_W,Spike and grain traits (trait not stated),no trait found in paper text
 EXB021143,AX-94800178,EX_10_1007_S10142_026_01925_W,Spike and grain traits (trait not stated),no trait found in paper text
 EXB021145,AX-94800178,EX_10_1007_S10142_026_01925_W,Spike and grain traits (trait not stated),no trait found in paper text
@@ -713,55 +539,7 @@ EXB021194,AX-94461481,EX_10_1007_S10142_026_01925_W,Spike and grain traits (trai
 EXB021195,AX-94525717,EX_10_1007_S10142_026_01925_W,Spike and grain traits (trait not stated),no trait found in paper text
 EXB021196,AX-94696367,EX_10_1007_S10142_026_01925_W,Spike and grain traits (trait not stated),no trait found in paper text
 EXB021197,AX-94696367,EX_10_1007_S10142_026_01925_W,Spike and grain traits (trait not stated),no trait found in paper text
-EXB072853,6AS,EX_10_1007_S10535_016_0691_6,Grain quality,no trait found in paper text
-EXB072854,2,EX_10_1007_S10535_016_0691_6,Grain quality,no trait found in paper text
-EXB072855,3,EX_10_1007_S10535_016_0691_6,Grain quality,no trait found in paper text
-EXB072856,4,EX_10_1007_S10535_016_0691_6,Grain quality,no trait found in paper text
-EXB072857,6AL,EX_10_1007_S10535_016_0691_6,Grain quality,no trait found in paper text
-EXB072858,6,EX_10_1007_S10535_016_0691_6,Grain quality,no trait found in paper text
-EXB072859,7,EX_10_1007_S10535_016_0691_6,Grain quality,no trait found in paper text
-EXB072860,8,EX_10_1007_S10535_016_0691_6,Grain quality,no trait found in paper text
-EXB072861,9,EX_10_1007_S10535_016_0691_6,Grain quality,no trait found in paper text
-EXB080051,QPhs-4AL,EX_10_1007_S10681_006_9231_3,Grain quality,no trait found in paper text
-EXB080052,QPhs-3AS,EX_10_1007_S10681_006_9231_3,Grain quality,no trait found in paper text
-EXB080053,QPhs-4AL,EX_10_1007_S10681_006_9231_3,Grain quality,no trait found in paper text
-EXB080054,QPhs.ocs-4A.1,EX_10_1007_S10681_006_9231_3,Grain quality,no trait found in paper text
 EXB084895,Xgwm135,EX_10_1007_S10681_011_0532_9,Grain quality,no trait found in paper text
-EXB075287,41.8,EX_10_1007_S10681_012_0807_9,Grain quality,no trait found in paper text
-EXB075288,had,EX_10_1007_S10681_012_0807_9,Grain quality,no trait found in paper text
-EXB075289,Xbarc344–Xbarc164,EX_10_1007_S10681_012_0807_9,Grain quality,no trait found in paper text
-EXB084381,1DL,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084382,wmc198,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084383,gwm515,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084384,cfd77,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084385,gwm383,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084386,4BL,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084387,4DS,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084388,gwm186,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084389,gwm469,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084390,barc181,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084391,1DL,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084392,gwm247,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084393,gwm383,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084394,4DS,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084395,gwm604,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB084396,7DL,EX_10_1007_S10681_013_0885_3,Grain quality,no trait found in paper text
-EXB075272,QSDWT|SDWC-1D,EX_10_1007_S10681_014_1248_4,Grain quality,no trait found in paper text
-EXB075273,QSDWT|SDWC-7B,EX_10_1007_S10681_014_1248_4,Grain quality,no trait found in paper text
-EXB075274,QSLDWT|SLDWC-1D,EX_10_1007_S10681_014_1248_4,Grain quality,no trait found in paper text
-EXB075275,QRNT|RNC-6B,EX_10_1007_S10681_014_1248_4,Grain quality,no trait found in paper text
-EXB075276,QSLDWT|SLDWC-7B,EX_10_1007_S10681_014_1248_4,Grain quality,no trait found in paper text
-EXB075277,QSLPCT|SLPCC-7B,EX_10_1007_S10681_014_1248_4,Grain quality,no trait found in paper text
-EXB075278,QSPCT|SPCC-3D,EX_10_1007_S10681_014_1248_4,Grain quality,no trait found in paper text
-EXB075279,QSPCT|SPCC-7B,EX_10_1007_S10681_014_1248_4,Grain quality,no trait found in paper text
-EXB083468,wmc429,EX_10_1007_S10681_014_1346_3,Grain quality,no trait found in paper text
-EXB083469,2DS,EX_10_1007_S10681_014_1346_3,Grain quality,no trait found in paper text
-EXB083470,barc270,EX_10_1007_S10681_014_1346_3,Grain quality,no trait found in paper text
-EXB083471,wmc159,EX_10_1007_S10681_014_1346_3,Grain quality,no trait found in paper text
-EXB083472,gwm595,EX_10_1007_S10681_014_1346_3,Grain quality,no trait found in paper text
-EXB083473,5DS,EX_10_1007_S10681_014_1346_3,Grain quality,no trait found in paper text
-EXB083474,barc178,EX_10_1007_S10681_014_1346_3,Grain quality,no trait found in paper text
-EXB083475,wmc17,EX_10_1007_S10681_014_1346_3,Grain quality,no trait found in paper text
 EXB084939,Xgwm257,EX_10_1007_S10681_017_1894_4,Grain quality,no trait found in paper text
 EXB029270,wsnp_Ex_c1278_2449191,EX_10_1007_S10681_020_02627_5,Spike and grain traits (trait not stated),no trait found in paper text
 EXB029271,wsnp_Ku_c1318_2624758,EX_10_1007_S10681_020_02627_5,Spike and grain traits (trait not stated),no trait found in paper text
@@ -822,17 +600,6 @@ EXB036669,wPt-3727,EX_10_1007_S11032_012_9817_5,Grain quality,no trait found in 
 EXB028984,KHA,EX_10_1007_S11032_014_0028_0,Grain quality,no trait found in paper text
 EXB028985,pinB,EX_10_1007_S11032_014_0028_0,Grain quality,no trait found in paper text
 EXB028986,TWT,EX_10_1007_S11032_014_0028_0,Grain quality,no trait found in paper text
-EXB079925,QGzncpk.cimmyt-1BS,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
-EXB079926,QGzncpk.cimmyt-3AL,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
-EXB079927,QGzncpk.cimmyt-4AS,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
-EXB079928,QGzncpk.cimmyt-5BL,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
-EXB079929,QGzncpk.cimmyt-3AL,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
-EXB079930,QGzncpk.cimmyt-6AL,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
-EXB079931,QGzncpk.cimmyt-1BS,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
-EXB079932,QTkwpk.cimmyt-1BL,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
-EXB079933,QTkwpk.cimmyt-1BL,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
-EXB079934,QTkwpk.cimmyt-1BL,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
-EXB079935,QTkwpk.cimmyt-3A,EX_10_1007_S11032_014_0147_7,Grain quality,no trait found in paper text
 EXB029314,5A,EX_10_1007_S11032_019_0938_Y,Spike and grain traits (trait not stated),no trait found in paper text
 EXB029315,5D,EX_10_1007_S11032_019_0938_Y,Spike and grain traits (trait not stated),no trait found in paper text
 EXB084160,4A_30317187,EX_10_1007_S11032_026_01713_1,Spike and grain traits (trait not stated),no trait found in paper text
@@ -854,8 +621,6 @@ EXB083375,RAC875_c60010_259,EX_10_1007_S11033_020_05638_6,Grain quality,trait co
 EXB083376,Kukri_c35968_545-Kukri_c38460_366,EX_10_1007_S11033_020_05638_6,Grain quality,no trait found in paper text
 EXB038864,QTLs,EX_10_1007_S11033_022_08036_2,Grain quality,no trait found in paper text
 EXB038867,quality,EX_10_1007_S11033_022_08036_2,Grain quality,no trait found in paper text
-EXB083413,Xcfd23/Xwmc331,EX_10_1007_S11104_006_0008_1,Grain quality,no trait found in paper text
-EXB083414,2D,EX_10_1007_S11104_006_0008_1,Grain quality,no trait found in paper text
 EXB083512,Xgwm192—WMC331,EX_10_1007_S11104_007_9483_2,Grain quality,no trait found in paper text
 EXB083513,WMC488—P2071-180,EX_10_1007_S11104_007_9483_2,Grain quality,no trait found in paper text
 EXB083515,2D,EX_10_1007_S11104_007_9483_2,Grain quality,no trait found in paper text
@@ -870,38 +635,9 @@ EXB030770,barc124-P40.M48.4,EX_10_1007_S11104_008_9704_3,Grain quality,no trait 
 EXB030771,3A,EX_10_1007_S11104_008_9704_3,Grain quality,no trait found in paper text
 EXB030772,3A,EX_10_1007_S11104_008_9704_3,Grain quality,no trait found in paper text
 EXB030773,6D,EX_10_1007_S11104_008_9704_3,Grain quality,no trait found in paper text
-EXB077400,qNev.uwa.4AL,EX_10_1007_S11105_018_1093_Z,Grain quality,no trait found in paper text
-EXB077401,qSev.uwa.3BL,EX_10_1007_S11105_018_1093_Z,Grain quality,no trait found in paper text
-EXB077402,qQEIev.uwa.3BL,EX_10_1007_S11105_018_1093_Z,Grain quality,no trait found in paper text
-EXB077403,qQEIev.uwa.6BL,EX_10_1007_S11105_018_1093_Z,Grain quality,no trait found in paper text
 EXB078645,qLEL-1B,EX_10_1007_S11105_023_01396_4,Spike and grain traits (trait not stated),no trait found in paper text
 EXB078653,qGWS-7D,EX_10_1007_S11105_023_01396_4,Spike and grain traits (trait not stated),no trait found in paper text
 EXB078656,qLEL-6A,EX_10_1007_S11105_023_01396_4,Spike and grain traits (trait not stated),no trait found in paper text
-EXB030078,Qsrn-1B.1.CK,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030079,QSrn-1D.2.CK,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030080,QTn-1A.CK,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030081,QRdw-2D.1.CK,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030082,QRdw-2D.2.CK,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030083,QMda-1B.1.CK,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030084,QMda-4A.2.CK,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030085,QMda-5D.3.CK,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030086,QMda-6A.4.CK,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030087,qN,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030088,QSrn-4B.Cd,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030089,QTn-2A.Cd,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030090,QSdw-1B.Cd,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030091,QRdw-3D.Cd,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030092,QMda-1A.Cd,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030093,QRsh-1D.1,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030094,QRsh-2A.2,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030095,QRsh-7D.3,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030096,QRsrn-5D,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030097,QRmda-3D,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030098,QRcat-2A.1,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030099,QRcat-2D.2,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030100,QRcat-4A.3,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030101,QRca-4A.1,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
-EXB030102,QRca-5D.2,EX_10_1007_S11738_011_0818_5,Grain quality,no trait found in paper text
 EXB084917,Xwmc179,EX_10_1007_S11816_014_0337_0,Grain quality,no trait found in paper text
 EXB084918,Xwmc505,EX_10_1007_S11816_014_0337_0,Grain quality,no trait found in paper text
 EXB085508,Kukri_c47259_416,EX_10_1007_S12041_016_0731_1,Grain quality,no trait found in paper text
@@ -930,12 +666,6 @@ EXB080947,2001,EX_10_1016_J_JCS_2004_03_001,Grain quality,no trait found in pape
 EXB080948,2001,EX_10_1016_J_JCS_2004_03_001,Grain quality,no trait found in paper text
 EXB080949,2002,EX_10_1016_J_JCS_2004_03_001,Grain quality,no trait found in paper text
 EXB043690,1128213|F|0-15:A>G-15:A>G,EX_10_1016_J_JCS_2024_103956,Grain quality,no trait found in paper text
-EXB080759,QGCu.haust-AC-5B.2,EX_10_1016_J_JIA_2026_0_TXT,Grain quality,no trait found in paper text
-EXB080760,QGCu.haust-AH-5B.1,EX_10_1016_J_JIA_2026_0_TXT,Grain quality,no trait found in paper text
-EXB080761,QGCu.haust-AH-7D,EX_10_1016_J_JIA_2026_0_TXT,Grain quality,no trait found in paper text
-EXB080762,QGrCuConc-2A,EX_10_1016_J_JIA_2026_0_TXT,Grain quality,no trait found in paper text
-EXB080763,QGCu.haust-AH-1B,EX_10_1016_J_JIA_2026_0_TXT,Grain quality,no trait found in paper text
-EXB080764,QGCu.haust-5B,EX_10_1016_J_JIA_2026_0_TXT,Grain quality,no trait found in paper text
 EXB084541,qGPC4D,EX_10_1016_S1002_0160_21,Grain quality,no trait found in paper text
 EXB084542,qGPC4D,EX_10_1016_S1002_0160_21,Grain quality,no trait found in paper text
 EXB084543,qGPC6D,EX_10_1016_S1002_0160_21,Grain quality,no trait found in paper text
@@ -952,30 +682,11 @@ EXB055888,GA,EX_10_1016_S2095_3119_15,Spike and grain traits (trait not stated),
 EXB055889,GP,EX_10_1016_S2095_3119_15,Spike and grain traits (trait not stated),no trait found in paper text
 EXB085274,Xgwm157,EX_10_1017_S1479262116000265,Grain quality,no trait found in paper text
 EXB085275,Xgwm102,EX_10_1017_S1479262116000265,Grain quality,no trait found in paper text
-EXB084057,GY,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
-EXB084058,SM,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
 EXB084059,2D,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
-EXB084060,RM,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
 EXB084061,2D,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
-EXB084062,SRW,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
 EXB084063,2D,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
 EXB084065,2D,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
-EXB084066,FT,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
-EXB084067,RL,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
-EXB084068,DTA,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
 EXB084069,2D,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
-EXB084070,FLW,EX_10_1017_S1479262120000192,Grain quality,no trait found in paper text
-EXB079990,2BS,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
-EXB079991,4B,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
-EXB079992,5AL,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
-EXB079993,6BL,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
-EXB079994,4B,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
-EXB079995,5AS,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
-EXB079996,6DL,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
-EXB079997,4DS,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
-EXB079998,5DS,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
-EXB079999,7AS,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
-EXB080000,QTL,EX_10_1023_A_1014864230933,Grain quality,no trait found in paper text
 EXB081642,rs52301,EX_10_1038_S41598_022_22607_0,Grain quality,no trait found in paper text
 EXB061805,QCTTS.iari-,EX_10_1038_S41598_024_66903_3,Grain quality,no trait found in paper text
 EXB085512,B1,EX_10_1080_13102818_2020_1857661,Grain quality,no trait found in paper text
@@ -996,10 +707,6 @@ EXB079871,5A+,EX_10_1111_NPH_14624,Spike and grain traits (trait not stated),no 
 EXB079872,found,EX_10_1111_NPH_14624,Spike and grain traits (trait not stated),no trait found in paper text
 EXB079874,Fig.,EX_10_1111_NPH_14624,Spike and grain traits (trait not stated),no trait found in paper text
 EXB085505,Excalibur_rep_c92684_578,EX_10_1111_PBI_13335,Grain quality,no trait found in paper text
-EXB078611,QThd-2A.2,EX_10_1111_PBR_12985,Grain quality,no trait found in paper text
-EXB078612,QThd,EX_10_1111_PBR_12985,Grain quality,no trait found in paper text
-EXB078613,Vrn-A1,EX_10_1111_PBR_12985,Grain quality,no trait found in paper text
-EXB078614,Vrn-B1,EX_10_1111_PBR_12985,Grain quality,no trait found in paper text
 EXB080796,mosome,EX_10_1139_G2012_028,Grain quality,no trait found in paper text
 EXB077519,0.01,EX_10_1146_ANNUREV_ARPLANT_56_032604_144301,Grain quality,no trait found in paper text
 EXB077525,Region,EX_10_1186_1471_2164_11_727,Grain quality,no trait found in paper text
@@ -1007,56 +714,6 @@ EXB077526,Region,EX_10_1186_1471_2164_11_727,Grain quality,no trait found in pap
 EXB077527,Region,EX_10_1186_1471_2164_11_727,Grain quality,no trait found in paper text
 EXB077528,Region,EX_10_1186_1471_2164_11_727,Grain quality,no trait found in paper text
 EXB077529,QTL,EX_10_1186_1471_2164_11_727,Grain quality,no trait found in paper text
-EXB063189,1,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063190,2,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063191,3,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063192,4,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063193,5,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063194,6,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063195,7,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063196,8,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063197,9,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063198,10,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063199,11,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063200,12,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063201,13,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063202,14,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063203,15,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063204,16,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063205,17,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063206,18,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063207,19,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063208,20,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063209,21,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063210,22,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063211,23,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063212,24,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063213,25,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063214,26,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063215,27,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063216,28,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063217,29,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063218,30,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063219,31,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063220,32,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063221,33,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063222,34,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063223,35,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063224,36,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063225,37,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063226,38,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063227,39,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063228,40,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063229,41,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063230,42,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063231,43,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063232,44,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063233,45,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063234,46,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063235,47,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063236,48,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063237,49,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
-EXB063238,50,EX_10_1186_1471_2164_15_873,Grain quality,no trait found in paper text
 EXB072883,1BL11-0.23-0.32,EX_10_1186_GB_2013_14_6_R64,Grain quality,no trait found in paper text
 EXB072884,1BL6-0.32-0.47,EX_10_1186_GB_2013_14_6_R64,Grain quality,no trait found in paper text
 EXB072885,1BL14-0.61-0.69,EX_10_1186_GB_2013_14_6_R64,Grain quality,no trait found in paper text
@@ -1064,20 +721,8 @@ EXB072886,1BL2-0.69-0.74,EX_10_1186_GB_2013_14_6_R64,Grain quality,no trait foun
 EXB072887,1BL8-0.74-0.85,EX_10_1186_GB_2013_14_6_R64,Grain quality,no trait found in paper text
 EXB072888,1BL3-0.85-0.89,EX_10_1186_GB_2013_14_6_R64,Grain quality,no trait found in paper text
 EXB072889,1BL4-0.89-1.00,EX_10_1186_GB_2013_14_6_R64,Grain quality,no trait found in paper text
-EXB080520,QRV.caas-6DS,EX_10_1186_S12864_021_07425_4,Grain quality,no trait found in paper text
-EXB080521,QRV.caas-4BS,EX_10_1186_S12864_021_07425_4,Grain quality,no trait found in paper text
-EXB080522,QRV.caas-7AS,EX_10_1186_S12864_021_07425_4,Grain quality,no trait found in paper text
-EXB080523,QRRS.caas-4BS.1,EX_10_1186_S12864_021_07425_4,Grain quality,no trait found in paper text
-EXB080524,QRRS.caas-4BS.1,EX_10_1186_S12864_021_07425_4,Grain quality,no trait found in paper text
-EXB080525,QRRS.caas-4BS.2,EX_10_1186_S12864_021_07425_4,Grain quality,no trait found in paper text
 EXB019771,TA,EX_10_1186_S12870_017_1058_7,Spike and grain traits (trait not stated),no trait found in paper text
 EXB076878,mosomes,EX_10_1186_S12870_024_05005_8,Grain quality,no trait found in paper text
-EXB077646,QSOD.xjau-5,EX_10_1186_S12870_024_05367_Z,Grain quality,no trait found in paper text
-EXB077647,QSOD.xjau-5DL.2,EX_10_1186_S12870_024_05367_Z,Grain quality,no trait found in paper text
-EXB077648,QSOD.xjau-5AL.1,EX_10_1186_S12870_024_05367_Z,Grain quality,no trait found in paper text
-EXB077649,QSOD.xjau-5DL.1,EX_10_1186_S12870_024_05367_Z,Grain quality,no trait found in paper text
-EXB077650,QSOD.xjau-5DL.2,EX_10_1186_S12870_024_05367_Z,Grain quality,no trait found in paper text
-EXB077651,QSOD.xjau-5AL.2,EX_10_1186_S12870_024_05367_Z,Grain quality,no trait found in paper text
 EXB058974,"35,725",EX_10_1186_S12870_026_08475_0,Grain quality,no trait found in paper text
 EXB058975,"41,050",EX_10_1186_S12870_026_08475_0,Grain quality,no trait found in paper text
 EXB058976,"36,450",EX_10_1186_S12870_026_08475_0,Grain quality,no trait found in paper text
@@ -1092,10 +737,6 @@ EXB058984,"31,400",EX_10_1186_S12870_026_08475_0,Grain quality,no trait found in
 EXB058985,"37,000",EX_10_1186_S12870_026_08475_0,Grain quality,no trait found in paper text
 EXB058986,"41,700",EX_10_1186_S12870_026_08475_0,Grain quality,no trait found in paper text
 EXB058987,"30,950",EX_10_1186_S12870_026_08475_0,Grain quality,no trait found in paper text
-EXB079945,AS,EX_10_1270_JSBBS_63_423,Grain quality,no trait found in paper text
-EXB079947,PL,EX_10_1270_JSBBS_63_423,Grain quality,no trait found in paper text
-EXB079949,GL,EX_10_1270_JSBBS_63_423,Grain quality,no trait found in paper text
-EXB079952,HGW,EX_10_1270_JSBBS_63_423,Grain quality,no trait found in paper text
 EXB009509,AX-95165363,EX_10_1371_JOURNAL,Spike and grain traits (trait not stated),no trait found in paper text
 EXB009510,AX-94786575,EX_10_1371_JOURNAL,Spike and grain traits (trait not stated),no trait found in paper text
 EXB009511,AX-95165363,EX_10_1371_JOURNAL,Spike and grain traits (trait not stated),no trait found in paper text
@@ -1171,32 +812,7 @@ EXB009612,wPt3177,EX_10_1371_JOURNAL,Grain quality,no trait found in paper text
 EXB009613,wPt733835,EX_10_1371_JOURNAL,Grain quality,no trait found in paper text
 EXB009614,wPt1482,EX_10_1371_JOURNAL,Grain quality,no trait found in paper text
 EXB084967,Xgwm372c,EX_10_1371_JOURNAL_PONE_0103869,Grain quality,no trait found in paper text
-EXB081533,wPt-6509,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081534,wPt-1151,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081536,wPt-2395,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081538,wPt-2395,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
 EXB081539,on,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081540,tPt-2163,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081543,wPt-7572,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081544,wPt-7426,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081545,wPt-1330,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081552,tPt-2163,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081553,wPt-6509,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081554,wPt-1151,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081555,wPt-7572,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081560,wPt-1330,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081563,wPt-2202,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081571,wPt-0990,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081572,wPt-4412,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081573,wPt-6000,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081574,wPt-3449,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081575,wPt-3506,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081576,wPt-1733,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081577,wPt-8124,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081578,wPt-7343,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081579,rPt-7987,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081580,wPt-7763,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
-EXB081581,wPt-3058,EX_10_1371_JOURNAL_PONE_0166577,Grain quality,no trait found in paper text
 EXB087037,B1,EX_10_1534_G3_120_401234,Grain quality,no trait found in paper text
 EXB028988,Xcfd56,EX_10_1534_GENETICS_105_044586,Spike and grain traits (trait not stated),no trait found in paper text
 EXB028989,Xcfa2250,EX_10_1534_GENETICS_105_044586,Spike and grain traits (trait not stated),no trait found in paper text
@@ -1223,30 +839,9 @@ EXB084461,Xbarc192-Xbarc121,EX_10_2135_CROPSCI2008_06_0329,Spike and grain trait
 EXB084462,Xbarc23-Xbarc195,EX_10_2135_CROPSCI2008_06_0329,Spike and grain traits (trait not stated),no trait found in paper text
 EXB084463,Xgwm282-Xwmc633,EX_10_2135_CROPSCI2008_06_0329,Spike and grain traits (trait not stated),no trait found in paper text
 EXB084464,Xbarc23-Xbarc49,EX_10_2135_CROPSCI2008_06_0329,Spike and grain traits (trait not stated),no trait found in paper text
-EXB083476,"wmc611,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083477,"wmc611,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083478,"wmc611,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083479,"wmc611,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083480,"barc8,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083481,"barc8,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083482,"barc8,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083483,"barc8,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083484,"wmc602,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083485,"gwm334,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
 EXB083486,wmc25,EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083487,wmc770,EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083488,wmc770,EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083489,wmc770,EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083490,"wmc770,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083491,wmc770,EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083492,wmc770,EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083493,"wmc317,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083494,"cfd30,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083495,"cfd36,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
 EXB083496,gwm566,EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
 EXB083497,gwm566,EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083498,"cfd71,",EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
-EXB083499,wmc506,EX_10_2135_CROPSCI2010_04_0193,Grain quality,no trait found in paper text
 EXB056503,QSpsm.unl.3A.1,EX_10_2135_CROPSCI2010_06_0359,Spike and grain traits (trait not stated),no trait found in paper text
 EXB056505,QSpsm.unl.3A.4,EX_10_2135_CROPSCI2010_06_0359,Spike and grain traits (trait not stated),no trait found in paper text
 EXB056506,QSpsm.unl.3A.1,EX_10_2135_CROPSCI2010_06_0359,Spike and grain traits (trait not stated),no trait found in paper text
@@ -1316,35 +911,6 @@ EXB077489,2,EX_10_2135_CROPSCI2013_09_0601,Grain quality,no trait found in paper
 EXB077490,1+,EX_10_2135_CROPSCI2013_09_0601,Grain quality,no trait found in paper text
 EXB077491,1,EX_10_2135_CROPSCI2013_09_0601,Grain quality,no trait found in paper text
 EXB077492,1+,EX_10_2135_CROPSCI2013_09_0601,Grain quality,no trait found in paper text
-EXB056775,QLr.sfrs-7B.1,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056776,QLr.sfrs-7B.3,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056777,QPm.osu-4A,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056778,QPm.tut-4A,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056779,QPm.sfr-4B,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056780,QPm.sfr-4D,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056781,qApr4D,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056782,QPm.sfr-5A.1,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056783,QPm.sfr-5A.2,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056784,QPm.sfr-5A.3,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056785,Qaprpm.cgb-5A,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056786,QPm.tut-5A,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056787,QPm.nuls-5B,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056788,QPm.sfr-5B,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056789,QPm.inra-5B.2,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056790,Qaprpm.cgb-5B,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056791,QPm.inra-5D,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056792,QpmVpn.inra-5D,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056793,QPm.caas-5D,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056794,QPm.sfr-6B,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056795,Qaprpm.cgb-6B,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056796,QPm.osu-6D,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056797,Qaprpm.cgb-7A,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056798,QPm.tut-7A,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056799,QPm.sfr-7B.1,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056800,Qaprpm.cgb-7B,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056801,QPm.inra-7D.1,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056802,Qaprpm.cgb-7D,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
-EXB056803,QPm.,EX_10_2135_CROPSCI2014_02_0162,Grain quality,no trait found in paper text
 EXB059365,wmc522bp238,EX_10_24180_IJAWS_1284491,Grain quality,no trait found in paper text
 EXB059366,gwm369bp320,EX_10_24180_IJAWS_1284491,Grain quality,no trait found in paper text
 EXB061899,wmc262-bp236,EX_10_24925_TURJAF_V11I6_1148_1160_6088,Grain quality,no trait found in paper text
@@ -1352,10 +918,6 @@ EXB084850,Xgwm577,EX_10_29252_JABR_05_03_02,Grain quality,no trait found in pape
 EXB084851,Xbarc200,EX_10_29252_JABR_05_03_02,Grain quality,no trait found in paper text
 EXB084852,Xbarc80,EX_10_29252_JABR_05_03_02,Grain quality,no trait found in paper text
 EXB084853,Quality,EX_10_29252_JABR_05_03_02,Grain quality,no trait found in paper text
-EXB079436,QGZn.iari-3B,EX_10_3389_FNUT_2023_1105207,Grain quality,no trait found in paper text
-EXB079437,QGZnC.iari-4B.2,EX_10_3389_FNUT_2023_1105207,Grain quality,no trait found in paper text
-EXB079439,QGFeC.iari-4B,EX_10_3389_FNUT_2023_1105207,Grain quality,no trait found in paper text
-EXB079441,QGZn.iari-5A,EX_10_3389_FNUT_2023_1105207,Grain quality,no trait found in paper text
 EXB083189,IAAV1930,EX_10_3389_FPLS_2015_00743,Grain quality,no trait found in paper text
 EXB083190,1BS,EX_10_3389_FPLS_2015_00743,Grain quality,no trait found in paper text
 EXB083192,2AL,EX_10_3389_FPLS_2015_00743,Grain quality,no trait found in paper text
@@ -1437,36 +999,9 @@ EXB076461,QPTI.caas.2AL,EX_10_3389_FPLS_2016_01032,Grain quality,no trait found 
 EXB076462,QPTI.caas.4AS,EX_10_3389_FPLS_2016_01032,Grain quality,no trait found in paper text
 EXB076463,QC3.caas.3AS.2,EX_10_3389_FPLS_2016_01032,Grain quality,no trait found in paper text
 EXB076464,QFV.caas.5AS,EX_10_3389_FPLS_2016_01032,Grain quality,no trait found in paper text
-EXB076386,QGZn.cimmyt-3B_1P2,EX_10_3389_FPLS_2017_01800,Grain quality,no trait found in paper text
-EXB076387,QGZn.cimmyt-3B_2P2,EX_10_3389_FPLS_2017_01800,Grain quality,no trait found in paper text
-EXB076388,QGZn.cimmyt-7B_1P2,EX_10_3389_FPLS_2017_01800,Grain quality,no trait found in paper text
-EXB076389,QGZn.cimmyt-7B_2P2,EX_10_3389_FPLS_2017_01800,Grain quality,no trait found in paper text
-EXB076390,QGZn.cimmyt-7B_3P2,EX_10_3389_FPLS_2017_01800,Grain quality,no trait found in paper text
-EXB076391,QGFe.cimmyt-3B_1P2,EX_10_3389_FPLS_2017_01800,Grain quality,no trait found in paper text
-EXB076392,QGFe.cimmyt-3B_2P2,EX_10_3389_FPLS_2017_01800,Grain quality,no trait found in paper text
-EXB063067,1096787|F|040,EX_10_3389_FPLS_2017_01913,Grain quality,no trait found in paper text
-EXB063068,1018641|F|062,EX_10_3389_FPLS_2017_01913,Grain quality,no trait found in paper text
-EXB063069,100315676|F|050,EX_10_3389_FPLS_2017_01913,Grain quality,no trait found in paper text
 EXB081531,D1a,EX_10_3389_FPLS_2018_01136,Grain quality,no trait found in paper text
 EXB079855,qKDR-2D.1,EX_10_3389_FPLS_2018_01484,Spike and grain traits (trait not stated),"several traits in table rows: Grain width, Grain length, Thousand grain weight"
 EXB079858,KW,EX_10_3389_FPLS_2018_01484,Spike and grain traits (trait not stated),no trait found in paper text
-EXB060178,AT76904,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060179,AT45556,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060180,AT2276,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060181,AT88633,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060183,AT65894,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060184,AT77346,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060185,AT92754,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060187,AT62347,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060188,AT37896,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060190,AT102954,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060191,AT33443,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060192,AT359,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060193,AT78733,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060194,AT4038,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB060195,AT102015,EX_10_3389_FPLS_2019_00054,Grain quality,no trait found in paper text
-EXB077386,QPod.caas-4BS,EX_10_3389_FPLS_2019_00523,Grain quality,no trait found in paper text
-EXB077387,QPod.caas-5AS,EX_10_3389_FPLS_2019_00523,Grain quality,no trait found in paper text
 EXB075879,TraesCS1D02G009500,EX_10_3389_FPLS_2020_611605,Grain quality,no trait found in paper text
 EXB075880,TraesCS1D02G009800,EX_10_3389_FPLS_2020_611605,Grain quality,no trait found in paper text
 EXB075882,TraesCS1D02G010000,EX_10_3389_FPLS_2020_611605,Grain quality,no trait found in paper text
@@ -1521,58 +1056,11 @@ EXB075930,1DS,EX_10_3389_FPLS_2020_611605,Grain quality,no trait found in paper 
 EXB028697,AX-94474729,EX_10_3389_FPLS_2021_738710,Grain quality,no trait found in paper text
 EXB028699,AX-94829391,EX_10_3389_FPLS_2021_738710,Grain quality,no trait found in paper text
 EXB078657,QSg.sau-6A.2,EX_10_3389_FPLS_2022_1019012,Grain quality,no trait found in paper text
-EXB085510,Fhb1,EX_10_3389_FPLS_2022_1034406,Grain quality,no trait found in paper text
-EXB071784,qTGW-6D,EX_10_3389_FPLS_2022_1072904,Grain quality,no trait found in paper text
-EXB071785,qTGW-5A.2,EX_10_3389_FPLS_2022_1072904,Grain quality,no trait found in paper text
-EXB077363,QDRW.haust-3D,EX_10_3389_FPLS_2022_994973,Grain quality,no trait found in paper text
 EXB084873,Rht4,EX_10_3389_FPLS_2023_1133024,Grain quality,no trait found in paper text
 EXB074280,QDek.Caas-4AL,EX_10_3389_FPLS_2023_1173861,Grain quality,no trait found in paper text
-EXB012748,BS00074289_51,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012749,BS00109878_51,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012757,Kukri_rep_c101179_404,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012758,GMP,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012759,E2,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012780,GApC,EX_10_3389_FPLS_2023_1189887,Grain quality,"several traits in table rows: Amylopectin content, Glutenin macropolymer content, Grain protein content, Amylose content"
-EXB012789,tplb0027f13_452,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012791,IACX9261,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012793,Tdurum_contig25513_123,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012795,tplb0027f13_1493,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012796,wsnp_Ex_c18639_27511306,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012797,Excalibur_c76268_300,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012798,BS00022550_51,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012799,Tdurum_contig84962_266,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012800,BS00079017_51,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012801,BS00079019_51,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012802,CAP7_c10566_170,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012803,IAAV3391,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012804,IAAV7544,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012805,BobWhite_rep_c64768_264,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012806,BS00022841_51,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012807,Tdurum_contig84962_256,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012808,S2,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012809,E2,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012812,Kukri_c60966_261,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012813,Tdurum_contig10729_734,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012814,Tdurum_contig10729_986,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012815,RAC875_c17011_717,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012817,Tdurum_contig10729_989,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012818,Tdurum_contig18681_411,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012819,Kukri_rep_c101179_404,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012820,wsnp_CAP7_c254_138937,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012821,wsnp_CAP7_c254_139077,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012822,IAAV2823,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012823,RAC875_c17185_666,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012824,RFL_Contig3424_931,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
-EXB012825,BS00021030_51,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
 EXB012828,6A,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
 EXB012843,involving,EX_10_3389_FPLS_2023_1189887,Grain quality,no trait found in paper text
 EXB079549,﻿BE404912_6_B_Y_488,EX_10_3389_FPLS_2023_1253385,Grain quality,no trait found in paper text
-EXB060094,QWAR.zaas-1AL,EX_10_3389_FPLS_2026_1755182,Grain quality,no trait found in paper text
-EXB060095,QWAR.zaas-4DS.1,EX_10_3389_FPLS_2026_1755182,Grain quality,no trait found in paper text
-EXB060096,QWAR.zaas-4DS.2,EX_10_3389_FPLS_2026_1755182,Grain quality,no trait found in paper text
-EXB075420,QZn-2D,EX_10_3389_FPLS_2026_1892742,Grain quality,no trait found in paper text
-EXB075421,QSe-1D,EX_10_3389_FPLS_2026_1892742,Grain quality,no trait found in paper text
-EXB075422,QZn-3D,EX_10_3389_FPLS_2026_1892742,Grain quality,no trait found in paper text
 EXB081515,SRC,EX_10_3390_AGRICULTURE14122317,Grain quality,no trait found in paper text
 EXB081526,SRC,EX_10_3390_AGRICULTURE14122317,Grain quality,no trait found in paper text
 EXB071833,wsnp_JD_c1549_2185341,EX_10_3390_AGRONOMY11081646,Grain quality,no trait found in paper text
@@ -1639,10 +1127,6 @@ EXB071893,wsnp_Ex_c5412_9564046,EX_10_3390_AGRONOMY11081646,Grain quality,no tra
 EXB071894,wsnp_Ex_c5412_9564046,EX_10_3390_AGRONOMY11081646,Grain quality,no trait found in paper text
 EXB071895,wsnp_Ex_c24167_33416760,EX_10_3390_AGRONOMY11081646,Grain quality,no trait found in paper text
 EXB071896,wsnp_Ex_c24766_34017588,EX_10_3390_AGRONOMY11081646,Grain quality,no trait found in paper text
-EXB035470,Qdiam.tamu.1B.6871B,EX_10_3390_AGRONOMY13030689,Grain quality,no trait found in paper text
-EXB061816,AGE,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
-EXB061817,AGP,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
-EXB061818,AVI,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061819,3D,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061820,6A,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061821,7B,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
@@ -1651,70 +1135,20 @@ EXB061823,2B,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper t
 EXB061824,2B,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061825,5A,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061826,7B,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
-EXB061827,"AVI,",EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061828,1B,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061829,1B,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061830,4A,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061831,5A,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061832,5A,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061833,5B,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
-EXB061834,GE,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061835,7B,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
-EXB061836,GI,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061837,3A,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061838,7A,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061839,7B,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
-EXB061840,SVI,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
 EXB061841,5B,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
-EXB061842,AVI,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
-EXB061843,GP,EX_10_3390_AGRONOMY14030410,Grain quality,no trait found in paper text
-EXB084008,QSDW.1-4B,EX_10_3390_GENES10080607,Grain quality,no trait found in paper text
-EXB084009,QTCaCE.1-4B,EX_10_3390_GENES10080607,Grain quality,no trait found in paper text
-EXB084010,QSMgUE.1-4B,EX_10_3390_GENES10080607,Grain quality,no trait found in paper text
-EXB084011,QSKUE.2-4B,EX_10_3390_GENES10080607,Grain quality,no trait found in paper text
-EXB084019,QSDW.1-4B,EX_10_3390_GENES10080607,Grain quality,no trait found in paper text
-EXB084020,QTCaCE.1-4B,EX_10_3390_GENES10080607,Grain quality,no trait found in paper text
-EXB083963,wPt-4669,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083964,wPt-3041,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083965,IWB41929,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083966,IWB8499,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083967,IWB64668,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083968,IWA2738,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083969,gwm247,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083970,IWA7159,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083971,gwm133,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083972,wPt-9369,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083973,wmc264,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083974,wmc532-wmc50,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083975,barc1158,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083976,BS00040647_51,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083977,Kukri_c74409_199,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083978,4A,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083979,IWA8209,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083980,AX-89555314,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083981,AX-95239105,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083982,wPt-0941,EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB083986,"QTLs,",EX_10_3390_GENES15091150,Grain quality,no trait found in paper text
-EXB019431,LDB_3A_624535417,EX_10_3390_IJMS22094348,Grain quality,no trait found in paper text
-EXB019432,LDB_2B_58324935,EX_10_3390_IJMS22094348,Grain quality,no trait found in paper text
-EXB019433,2018_Dandarangan,EX_10_3390_IJMS22094348,Grain quality,no trait found in paper text
-EXB019434,LDB_3A_510690367,EX_10_3390_IJMS22094348,Grain quality,no trait found in paper text
-EXB019435,2018,EX_10_3390_IJMS22094348,Grain quality,no trait found in paper text
-EXB019436,LDB_5A_1,EX_10_3390_IJMS22094348,Grain quality,no trait found in paper text
-EXB019437,2019_Roseworthy,EX_10_3390_IJMS22094348,Grain quality,no trait found in paper text
 EXB084249,QTL,EX_10_3390_IJMS222111934,Spike and grain traits (trait not stated),no trait found in paper text
 EXB084250,QTL,EX_10_3390_IJMS222111934,Spike and grain traits (trait not stated),no trait found in paper text
 EXB084252,and,EX_10_3390_IJMS222111934,Spike and grain traits (trait not stated),no trait found in paper text
-EXB061106,Ra_c22730_460,EX_10_3390_IJMS272310696,Grain quality,trait column wording not in alias: Cd_Bez
-EXB061107,wsnp_Ex_c210_411604,EX_10_3390_IJMS272310696,Grain quality,trait column wording not in alias: Cd_Bez
-EXB061108,wsnp_Ex_c210_411604,EX_10_3390_IJMS272310696,Grain quality,trait column wording not in alias: Cd_Bez
-EXB061109,Tdurum_contig32812_325,EX_10_3390_IJMS272310696,Grain quality,trait column wording not in alias: Cd_Nsk
-EXB061110,Tdurum_contig32812_325,EX_10_3390_IJMS272310696,Grain quality,trait column wording not in alias: Cd_Nsk
-EXB061111,Kukri_c12910_908,EX_10_3390_IJMS272310696,Grain quality,trait column wording not in alias: Cd_Nsk
-EXB061112,Kukri_c12910_908,EX_10_3390_IJMS272310696,Grain quality,trait column wording not in alias: Cd_Nsk
-EXB061113,Kukri_c12910_908,EX_10_3390_IJMS272310696,Grain quality,trait column wording not in alias: Cd_Nsk
-EXB061114,Kukri_c12910_908,EX_10_3390_IJMS272310696,Grain quality,trait column wording not in alias: Cd_Nsk
-EXB061115,Kukri_c12910_908,EX_10_3390_IJMS272310696,Grain quality,trait column wording not in alias: Cd_Nsk
 EXB081296,NTP,EX_10_3390_PLANTS11202705,Spike and grain traits (trait not stated),no trait found in paper text
 EXB081298,PLH,EX_10_3390_PLANTS11202705,Spike and grain traits (trait not stated),no trait found in paper text
 EXB081320,DMA,EX_10_3390_PLANTS11202705,Spike and grain traits (trait not stated),no trait found in paper text
@@ -1809,28 +1243,6 @@ EXB080847,QPt-3A,EX_10_4141_CJPS0820_TXT,Grain quality,no trait found in paper t
 EXB080848,QPt-5B,EX_10_4141_CJPS0820_TXT,Grain quality,no trait found in paper text
 EXB080849,QPt-7A,EX_10_4141_CJPS0820_TXT,Grain quality,no trait found in paper text
 EXB084929,Rht-B2,EX_10_4238_2013_SEPTEMBER_12_2,Grain quality,no trait found in paper text
-EXB056252,Q.GPC-3B,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056253,Q.GPC-1B.1,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056254,Q.GPC-2D,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056255,Q.GPC-4B.1,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056256,Q.GPC-7B,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056257,Q.GPC-2A,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056258,Q.GPC-1B.2,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056259,Q.GPC-1B.3,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056260,Q.GPC-4B.2,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056261,Q.LPC-2B.1,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056262,Q.LPC-2B.2,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056263,Q.LPC-7D,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056264,Q.LPC-7B.1,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056265,Q.LPC-7B.2,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056266,Q.LPC-1B.1,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056267,Q.LPC-1B.2,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056268,Q.LPC-2D,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056269,Q.LPC-5B,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056270,Q.LPC-1B.3,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056271,Q.LPC-2A,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056272,Q.LPC-3B,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
-EXB056273,Q.LPC-1B.4,EX_10_4238_2015_JULY_31_19,Grain quality,no trait found in paper text
 EXB080960,qMac-2D-1,EX_10_5376_MPB_2011_02_0010,Grain quality,no trait found in paper text
 EXB077493,Qbr.sau-2D2,EX_10_6084_M9_FIGSHARE,Grain quality,no trait found in paper text
 EXB077494,Qbr.sau-3D,EX_10_6084_M9_FIGSHARE,Grain quality,no trait found in paper text
@@ -1839,84 +1251,10 @@ EXB077502,Qbr.sau-2D1,EX_10_6084_M9_FIGSHARE,Grain quality,no trait found in pap
 EXB077503,Qbr.sau-2D2,EX_10_6084_M9_FIGSHARE,Grain quality,no trait found in paper text
 EXB077504,Qbr.sau-3D,EX_10_6084_M9_FIGSHARE,Grain quality,no trait found in paper text
 EXB077505,Qbr.sau-5A,EX_10_6084_M9_FIGSHARE,Grain quality,no trait found in paper text
-EXB083467,Barc120–Barc148,EX_10_7717_PEERJ_4498,Grain quality,no trait found in paper text
-EXB084397,QGpc|tgw.WL-1De,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084398,QGpc.WL-2A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084399,QGpc|gwps.WL-2A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084400,QGpc|gwps.WL-2B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084401,QGpc|tgw.WL-2B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084402,QGpc|yld.WL-2B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084403,QGpc.WL-3B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084404,QGpc|tgw.WL-3B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084405,QGpc|snpr.WL-3B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084406,QGpc.WL-4A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084407,QGpc|gwps.WL-4A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084408,QGpc|tgw.WL-4A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084409,QGpc|gnps.WL-4A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084410,QGpc|yld.WL-4A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084411,QGpc.WL-5B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084412,QGpc|tgw.WL-5B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084413,QGpc|yld.WL-5B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084414,QGpc|snpr.WL-5B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084415,QGpc.WL-5D,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084416,QGpc|gnps.WL-5D,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084417,QGpc|snpr.WL-5D,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084418,QGpc.WL-6B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084419,QGpc|gwps.WL-6B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084420,QGpc|gnps.WL-6B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084421,QGpc|snpr.WL-6B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084422,QGpc.WL-7A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084423,QGpc|gwps.WL-7A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084424,QGpc|tgw.WL-7A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084425,QGpc|yld.WL-7A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084426,QGpc|gnps.WL-7A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084427,QGpc|snpr.WL-7A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084428,QGpc|tgw.WL-7A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084429,QGpc.WL-2A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084430,QGpc|yld.WL-2B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084431,QGpc.WL-3B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084432,QGpc.WL-4A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084433,QGpc.WL-5B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084434,QGpc.WL-5D,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084435,QGpc.WL-6B,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084436,QGpc.WL-7A,EX_1604_CONDITIONAL_QTL_MAPPING_OF_PROTEIN_CONTENT,Grain quality,no trait found in paper text
-EXB084655,QPro.mgb-4B,EX_285_A_BLANCO_2002_D_TXT,Grain quality,no trait found in paper text
-EXB084656,QPro.mgb-5A,EX_285_A_BLANCO_2002_D_TXT,Grain quality,no trait found in paper text
-EXB084657,QPro.mgb-6A.1,EX_285_A_BLANCO_2002_D_TXT,Grain quality,no trait found in paper text
-EXB084658,QPro.mgb.6A.2,EX_285_A_BLANCO_2002_D_TXT,Grain quality,no trait found in paper text
-EXB084659,QPro.mgb.6B,EX_285_A_BLANCO_2002_D_TXT,Grain quality,no trait found in paper text
-EXB084660,QPro.mgb-7A,EX_285_A_BLANCO_2002_D_TXT,Grain quality,no trait found in paper text
-EXB084661,QPro.mgb-7B,EX_285_A_BLANCO_2002_D_TXT,Grain quality,no trait found in paper text
-EXB080044,4DL,EX_KATO_ET_AL_2001_10_1007_S001220000494,Grain quality,no trait found in paper text
-EXB080046,4BL,EX_KATO_ET_AL_2001_10_1007_S001220000494,Grain quality,no trait found in paper text
-EXB080047,4DL,EX_KATO_ET_AL_2001_10_1007_S001220000494,Grain quality,no trait found in paper text
-EXB080049,4BL,EX_KATO_ET_AL_2001_10_1007_S001220000494,Grain quality,no trait found in paper text
-EXB080050,4DL,EX_KATO_ET_AL_2001_10_1007_S001220000494,Grain quality,no trait found in paper text
 EXB080514,6A,EX_TRKULJA_ET_AL_2011_10_5937_RATPOV1101113T,Grain quality,no trait found in paper text
 EXB080515,6A,EX_TRKULJA_ET_AL_2011_10_5937_RATPOV1101113T,Grain quality,no trait found in paper text
 EXB080516,Xgwm194,EX_TRKULJA_ET_AL_2011_10_5937_RATPOV1101113T,Grain quality,no trait found in paper text
 EXB080517,6A,EX_TRKULJA_ET_AL_2011_10_5937_RATPOV1101113T,Grain quality,no trait found in paper text
-GM-00696,BobWhite_c2071_489,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00699,Kukri_c79135_136,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00700,RAC875_c61016_110,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00701,wsnp_Ra_c37745_45806931,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00702,BS00063174_51,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00703,BS00106937_51,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00704,CAP11_c6654_98,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00705,CAP12_c3016_91,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00706,Excalibur_c14459_598,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00707,Excalibur_c23961_206,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00708,Excalibur_c32219_491,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00709,Excalibur_rep_c101817_130,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00710,Excalibur_rep_c109798_389,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00711,Kukri_c19560_78,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00712,Kukri_c25040_183,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00713,Kukri_c42612_81,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00714,Kukri_c49677_666,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00715,RAC875_c43790_109,GM_Gaurav2026,Grain quality,no trait found in paper text
-GM-00716,Tdurum_contig13031_1463,GM_Gaurav2026,Grain quality,no trait found in paper text
-MG-0011,Pina-D1,MG_Giroux1998,Grain quality,no trait found in paper text
-MG-0012,Pinb-D1,MG_Giroux1998,Grain quality,no trait found in paper text
 MG-0035,TaGS5-3A,MG_Ma2016,Spike and grain traits (trait not stated),no trait found in paper text
 MG-0020,Glu-A1 (HMW glutenin 1A),MG_Payne1987,Grain quality,no trait found in paper text
 MG-0022,Glu-D1 (HMW glutenin 1D),MG_Payne1987,Grain quality,no trait found in paper text
@@ -1940,64 +1278,6 @@ SX-11478,q3D-4,SX_029,Grain quality,no trait found in paper text
 SX-11506,q5B-4,SX_029,Grain quality,no trait found in paper text
 SX-11512,q5D-2,SX_029,Grain quality,no trait found in paper text
 SX-11528,q6B-6,SX_029,Grain quality,no trait found in paper text
-SX-03957,P51_1A002,SX_043,Grain quality,no trait found in paper text
-SX-03958,P14_1B010,SX_043,Grain quality,no trait found in paper text
-SX-03959,P16_1B010,SX_043,Grain quality,no trait found in paper text
-SX-03960,P17_1B010,SX_043,Grain quality,no trait found in paper text
-SX-03961,P16_1B536,SX_043,Grain quality,no trait found in paper text
-SX-03962,P14_1B631,SX_043,Grain quality,no trait found in paper text
-SX-03963,P16_1B631,SX_043,Grain quality,no trait found in paper text
-SX-03964,P15_1B636,SX_043,Grain quality,no trait found in paper text
-SX-03965,P58_2A036,SX_043,Grain quality,no trait found in paper text
-SX-03966,P79_2A712,SX_043,Grain quality,no trait found in paper text
-SX-03967,P15_2B005,SX_043,Grain quality,no trait found in paper text
-SX-03968,P17_2B005,SX_043,Grain quality,no trait found in paper text
-SX-03969,P16_2B011,SX_043,Grain quality,no trait found in paper text
-SX-03970,P14_2B012,SX_043,Grain quality,no trait found in paper text
-SX-03971,P46_2B554,SX_043,Grain quality,no trait found in paper text
-SX-03972,P17_2D009,SX_043,Grain quality,no trait found in paper text
-SX-03973,P79_2D574,SX_043,Grain quality,no trait found in paper text
-SX-03974,P80_2D618,SX_043,Grain quality,no trait found in paper text
-SX-03975,P100_3A081,SX_043,Grain quality,no trait found in paper text
-SX-03976,P80_3A081,SX_043,Grain quality,no trait found in paper text
-SX-03977,P100_3A712,SX_043,Grain quality,no trait found in paper text
-SX-03978,P80_3A712,SX_043,Grain quality,no trait found in paper text
-SX-03979,P45_3A718,SX_043,Grain quality,no trait found in paper text
-SX-03980,P28_3B744,SX_043,Grain quality,no trait found in paper text
-SX-03981,P31_3B821,SX_043,Grain quality,no trait found in paper text
-SX-03982,P22_3B821,SX_043,Grain quality,no trait found in paper text
-SX-03983,P6_3B008,SX_043,Grain quality,no trait found in paper text
-SX-03984,P14_3D605,SX_043,Grain quality,no trait found in paper text
-SX-03985,P22_3D610,SX_043,Grain quality,no trait found in paper text
-SX-03986,P100_4A017,SX_043,Grain quality,no trait found in paper text
-SX-03987,P80_4A017,SX_043,Grain quality,no trait found in paper text
-SX-03988,P26_4A038,SX_043,Grain quality,no trait found in paper text
-SX-03989,P100_4B002,SX_043,Grain quality,no trait found in paper text
-SX-03990,P80_4B002,SX_043,Grain quality,no trait found in paper text
-SX-03991,P100_4B656,SX_043,Grain quality,no trait found in paper text
-SX-03992,P80_4B656,SX_043,Grain quality,no trait found in paper text
-SX-03993,P26_4B661,SX_043,Grain quality,no trait found in paper text
-SX-03994,P51_5A110,SX_043,Grain quality,no trait found in paper text
-SX-03995,P100_5A587,SX_043,Grain quality,no trait found in paper text
-SX-03996,P80_5A587,SX_043,Grain quality,no trait found in paper text
-SX-03997,P15_5B540,SX_043,Grain quality,no trait found in paper text
-SX-03998,P100_5B551,SX_043,Grain quality,no trait found in paper text
-SX-03999,P80_5B551,SX_043,Grain quality,no trait found in paper text
-SX-04000,P58_5B585,SX_043,Grain quality,no trait found in paper text
-SX-04001,P100_6A034,SX_043,Grain quality,no trait found in paper text
-SX-04002,P80_6A034,SX_043,Grain quality,no trait found in paper text
-SX-04003,P100_6A581,SX_043,Grain quality,no trait found in paper text
-SX-04004,P80_6A581,SX_043,Grain quality,no trait found in paper text
-SX-04005,P21_6B691,SX_043,Grain quality,no trait found in paper text
-SX-04006,P22_6B707,SX_043,Grain quality,no trait found in paper text
-SX-04007,P80_6B708,SX_043,Grain quality,no trait found in paper text
-SX-04008,P100_6B717,SX_043,Grain quality,no trait found in paper text
-SX-04009,P16_6D005,SX_043,Grain quality,no trait found in paper text
-SX-04010,P100_6D406,SX_043,Grain quality,no trait found in paper text
-SX-04011,P1_7A120,SX_043,Grain quality,no trait found in paper text
-SX-04012,P58_7A667,SX_043,Grain quality,no trait found in paper text
-SX-04013,P100_7B034,SX_043,Grain quality,no trait found in paper text
-SX-04014,P80_7B034,SX_043,Grain quality,no trait found in paper text
 SX-G0006,TraesCS4B02G044600,SX_GUAN2020,Spike and grain traits (trait not stated),"trait column wording not in alias: grain number, grain shape"
 SX-G0007,TraesCS4B02G152700,SX_GUAN2020,Spike and grain traits (trait not stated),"trait column wording not in alias: plant height, grain thickness"
 SX-G0008,TraesCS4B02G181700,SX_GUAN2020,Spike and grain traits (trait not stated),"trait column wording not in alias: plant height, grain shape"

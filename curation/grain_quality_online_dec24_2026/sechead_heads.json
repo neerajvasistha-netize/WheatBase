@@ -1,0 +1,71 @@
+{
+"EX_10_1007_S00122_009_1232_X": {
+"Test weight": [
+"Test weight",
+"Test weight"
+],
+"Kernel weight": [
+"Single grain weight",
+"Kernel weight (mg)"
+],
+"Kernel diameter": [
+"Kernel diameter",
+"Kernel diameter"
+],
+"Grain protein content": [
+"Grain protein content",
+"Grain protein content"
+]
+},
+"EX_10_1007_S00122_002_1044_8": {
+"_inline": true,
+"H": [
+"Plant height",
+"Plant height (H)"
+],
+"K": [
+"Crossability",
+"Crossability (K)"
+],
+"Prot.": [
+"Grain protein content",
+"Protein content (Prot.)"
+],
+"Hard.": [
+"Grain hardness",
+"Grain hardness (Hard.)"
+],
+"W": [
+"Dough strength",
+"Strength of the dough (W)"
+],
+"LD": [
+"Days to heading",
+"Heading time under long-day conditions (LD)"
+],
+"DLS": [
+"Photoperiod response",
+"Difference between long- and short-day heading time (DLS)"
+],
+"HT": [
+"Days to heading",
+"Heading time (HT)"
+],
+"Sl": [
+"Spike length",
+"Spike length (Sl)"
+],
+"Ns": [
+"Spikelet number per spike",
+"Number of spikelets (Ns)"
+],
+"Cp": [
+"Spike compactness",
+"Ear compactness (Cp)"
+],
+"Awn": [
+"Awning",
+"Awning (Awn)"
+]
+}
+}

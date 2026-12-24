@@ -51,7 +51,11 @@ DX_WB_B4_0187,QKw.cas-1A.2,Grain width,,,DX-00862 DX-00874,kernel width
 DX_WB_B4_0187,QKw.cas-6A,Grain width,,,DX-00861 DX-00875,kernel width
 DX_WB_B4_0193,QKW.sicau-2D,Grain width,,,DX-00902 DX-00907,kernel width
 DX_WB_B5_0222,AX-109,Dough stability time,,,DX-07098 DX-07099,dough stability time
+DX_WB_B6_0259,TraesCS4A02G341600,Grain protein content,,,DX-09186 DX-09187,Grain protein content (GPC)
+DX_WB_B8_0351,QGc.mgb-3A,Grain colour,,,DX-08636 DX-08642,Grain colour
+DX_WB_B8_0351,QGc.mgb-3B,Grain colour,,,DX-08633 DX-08643,Grain colour
 EX_10_1007_S00344_025_11917_Y,AX-94936079,Instantaneous water use efficiency,31.9822,,EXB071062 EXB071084,Instantaneous water use efficiency (WUE)
+EX_10_1007_S10681_006_9231_3,QPhs-4AL,Pre-harvest sprouting,,,EXB080051 EXB080053,Pre-harvest sprouting tolerance
 EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.1B(SW),Seed longevity,,,EXB087040 EXB087041 EXB087042 EXB087043 EXB087044 EXB087045 EXB087046 EXB087047 EXB087048 EXB087049,"Seed longevity (RAA, RCD)"
 EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.2A.1(WW),Seed longevity,,,EXB087050 EXB087051 EXB087052,"Seed longevity (RAA, RCD)"
 EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.2A.2(WW),Seed longevity,,,EXB087053 EXB087054 EXB087055 EXB087056 EXB087057 EXB087058 EXB087059,"Seed longevity (RAA, RCD)"
@@ -73,11 +77,14 @@ EX_10_1038_S41598_026_68046_Z,TraesCS7A02G001812 | Gene1812-7A,Glaucousness,,P_v
 EX_10_1038_S41598_026_68046_Z,TraesCS7B02G001913 | Gene1913-7B,Glaucousness,,P_value = 2.2751E-4,THV-00485 THV-00487,Glaucousness / leaf waxiness
 EX_10_1038_S41598_026_68046_Z,TraesCS7B02G001950 | Gene1950-7B,Glaucousness,,P_value = 2.2751E-4,THV-00489 THV-00490 THV-00491 THV-00492 THV-00493 THV-00494,Glaucousness / leaf waxiness
 EX_10_1038_S41598_026_68046_Z,TraesCS7B02G001995 | Gene1995-7B,Glaucousness,,P_value = 2.2751E-4,THV-00486 THV-00488,Glaucousness / leaf waxiness
+EX_10_1186_S12870_024_05367_Z,QSOD.xjau-5DL.2,Grain superoxide dismutase activity,,,EXB077647 EXB077650,Grain superoxide dismutase (SOD) activity
 EX_10_3389_FGENE_2022_1021180,MQTL1B.2,Grain protein content,7.65,LOD 4.15,EXB030510 EXB030565,Grain protein content (consensus regions)
 EX_10_3389_FGENE_2022_1021180,MQTL3A.1,Grain protein content,11.5,LOD 3.9,EXB030524 EXB030579,Grain protein content (consensus regions)
 EX_10_3389_FGENE_2022_1021180,MQTL3B.3,Grain protein content,3.8,LOD 4.3,EXB030529 EXB030584,Grain protein content (consensus regions)
 EX_10_3389_FPLS_2019_01347,GWAS-QTL,Yellow index,5,,EXB076263 EXB076266 EXB076309 EXB076321 EXB076323,yellow index
 EX_10_3389_FPLS_2019_01347,GWAS-QTL,Yellow index,6,,EXB076217 EXB076270 EXB076322 EXB076361 EXB076374,yellow index
 EX_10_3389_FPLS_2019_01347,hap-GWAS-QTL,Yellow index,3.8,,EXB076215 EXB076218,yellow index
+EX_10_3390_GENES10080607,QSDW.1-4B,Shoot dry weight,3.0,,EXB084008 EXB084019,Shoot dry weight (SDW)
+EX_10_3390_GENES10080607,QTCaCE.1-4B,Total calcium concentration,4.0,,EXB084009 EXB084020,Concentration of total Ca (TCaCE)
 EX_10_3390_PLANTS14111728,QGpc-PA×P.ipbb-4A,Grain protein content,0.24,LOD 6.0,EXB030400 EXB030477,"Grain protein content | Grain protein content (GPC, %)"
 EX_10_3390_PLANTS14111728,QGpc-PA×P.ipbb-7B,Grain protein content,0.12,LOD 4.0,EXB030408 EXB030479,"Grain protein content | Grain protein content (GPC, %)"
