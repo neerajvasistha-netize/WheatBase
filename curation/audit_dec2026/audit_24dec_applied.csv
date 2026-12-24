@@ -1,0 +1,121 @@
+id,group,action,field,old,new
+AB-00634,B,Correct assembly,ref,RefSeq v2.1,CS-IAAS
+AB-00719,B,Correct assembly,ref,RefSeq v2.1,CS-IAAS
+AB-10175,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10185,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10241,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10242,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10258,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10261,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10331,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10338,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10585,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10586,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10595,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10740,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10921,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10959,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10984,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-10985,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11128,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11151,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11152,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11184,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11400,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11401,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11410,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11470,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11502,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11540,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11751,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11760,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11815,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-11899,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12034,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12042,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12043,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12052,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12072,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12338,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12339,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12358,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12392,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12460,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12511,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12743,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12744,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12761,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12819,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12844,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-12889,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13145,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13146,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13165,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13217,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13240,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13278,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13496,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13497,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13506,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13545,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13547,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13577,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13847,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13855,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13856,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13919,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-13938,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-14231,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-14247,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-14248,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-14273,B,Relabel RefSeq v1.0 to v2.1,ref,RefSeq v1.0,RefSeq v2.1
+AB-14479,C,Separate R2 from PVE,pve,-0.2,
+AB-14499,C,Separate R2 from PVE,pve,-0.05,
+AB-14515,C,Separate R2 from PVE,pve,-0.03,
+AB-14516,C,Separate R2 from PVE,pve,-0.09,
+AB-14517,C,Separate R2 from PVE,pve,-0.03,
+AB-14533,C,Separate R2 from PVE,pve,-0.18,
+AB-14535,C,Separate R2 from PVE,pve,-0.09,
+AB-14570,C,Separate R2 from PVE,pve,-0.08,
+AB-14620,C,Separate R2 from PVE,pve,-0.06,
+GM-00794,B,Correct marker position,peak,770.22084,83.776793
+GM-00802,B,Correct marker position,peak,614.700608,120.094414
+GM-00809,B,Correct marker position,peak,777.297032,589.287461
+GM-00832,B,Correct marker position,peak,683.874492,11.934211
+GM-00844,B,Correct marker position,peak,614.700608,34.011022
+SX-01072,B,Correct interval,"start,end",650.55-704.72,660.551164-694.722974
+SX-04904,B,Correct assembly,ref,RefSeq v2.1,RefSeq v2.0
+SX-04992,B,Correct assembly,ref,RefSeq v2.1,RefSeq v2.0
+EXB084441,A,Restore marker,name/class,Quarrie / Days to maturity,barc108 / Grain yield
+EXB084442,A,Restore marker,name/class,Quarrie / Days to maturity,wmc009 / Grain yield
+EXB031109,A,Restore interval,name/class,barc / Other agronomic traits,barc 240 – wmc 419 / Plant survival after speckled snow mold exposure
+EXB031102,A,Restore interval,name/class,barc / Other agronomic traits,barc 59.2 – gwm 637 / Plant survival after speckled snow mold exposure
+EXB031103,A,Restore interval,name/class,wmc / Other agronomic traits,wmc 215 – cfd 29 / Plant survival after speckled snow mold exposure
+EXB031104,A,Restore interval,name/class,wmc / Other agronomic traits,wmc 215 – cfd 29 / Plant survival after speckled snow mold exposure
+EXB031110,A,Restore interval,name/class,wmc / Other agronomic traits,wmc 215 – cfd 29 / Plant survival after speckled snow mold exposure
+EXB031111,A,Restore interval,name/class,gwm / Other agronomic traits,gwm 583 – barc 286 / Plant survival after speckled snow mold exposure
+EXB031112,A,Restore interval,name/class,wmc / Other agronomic traits,wmc 215 – cfd 29 / Plant survival after speckled snow mold exposure
+EXB031106,A,Restore interval,name/class,barc / Other agronomic traits,barc 79 – barc 178 / Plant survival after speckled snow mold exposure
+EXB031108,A,Restore interval,name/class,wmc / Other agronomic traits,wmc 104 – ac 22 / Plant survival after speckled snow mold exposure
+EXB076354,A,Restore gene,name/class,gene / Yellow pigment content,Psy1-A1 / Yellow pigment content
+EXB076355,A,Restore gene,name/class,gene / Grain quality,Psy1-A1 / Yellow index
+EXB076357,A,Restore gene,name/class,gene / Yellow pigment content,Psy1-A1 / Yellow pigment content
+EXB076377,A,Restore gene,name/class,gene / Grain quality,Psy1-B1 / Yellow index
+EXB076378,A,Restore gene,name/class,gene / Yellow pigment content,Psy1-B1 / Yellow pigment content
+EXB081512,A,Recover phenotype,name/class,Flour / Grain quality,Flour protein content locus 1A / Flour protein content
+EXB081513,A,Recover phenotype,name/class,Cookie / Grain quality,Cookie top grade locus 1B / Cookie top grade
+EXB081514,A,Recover phenotype,name/class,Sucrose / Grain quality,Sucrose solvent retention capacity locus 1B / Sucrose solvent retention capacity
+EXB081516,A,Recover phenotype,name/class,Lactic / Grain quality,Lactic acid solvent retention capacity locus 1D / Lactic acid solvent retention capacity
+EXB081517,A,Recover phenotype,name/class,Water / Grain quality,Water solvent retention capacity locus 2D / Water solvent retention capacity
+EXB081518,A,Recover phenotype,name/class,Cookie / Grain quality,Cookie diameter locus 3A / Cookie diameter
+EXB081519,A,Recover phenotype,name/class,Lactic / Grain quality,Lactic acid solvent retention capacity locus 3A / Lactic acid solvent retention capacity
+EXB081520,A,Recover phenotype,name/class,Lactic / Grain quality,Lactic acid solvent retention capacity locus 4A / Lactic acid solvent retention capacity
+EXB081521,A,Recover phenotype,name/class,Lactic / Grain quality,Lactic acid solvent retention capacity locus 4A / Lactic acid solvent retention capacity
+EXB081522,A,Recover phenotype,name/class,Equivalence / Grain quality,Softness equivalence locus 5A / Softness equivalence
+EXB081523,A,Recover phenotype,name/class,Equivalence / Grain quality,Softness equivalence locus 5A / Softness equivalence
+EXB081524,A,Recover phenotype,name/class,Equivalence / Grain quality,Softness equivalence locus 5A / Softness equivalence
+EXB081525,A,Recover phenotype,name/class,Water / Grain quality,Water solvent retention capacity locus 5A / Water solvent retention capacity
+EXB081527,A,Recover phenotype,name/class,Water / Grain quality,Water solvent retention capacity locus 6B / Water solvent retention capacity
+EXB081528,A,Recover phenotype,name/class,Water / Grain quality,Water solvent retention capacity locus 6B / Water solvent retention capacity
+EXB081529,A,Recover phenotype,name/class,Sucrose / Grain quality,Sucrose solvent retention capacity locus 7B / Sucrose solvent retention capacity
+EXB084441,A,Restore marker,name/class,Quarrie / Days to maturity,barc108 / Grain yield

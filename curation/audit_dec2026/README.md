@@ -30,3 +30,39 @@ the length of each record's own assembly, 172 of the 543 are beyond the chromoso
 are RefSeq v2.1 or v2.0 positions that only exceed the v1.0 length. Column L of `B_records` carries this test. The 1-50 kb group is read
 from the page bundles (49 records; the seed files give 48 because one record is overridden by a later seed file).
 
+
+## 24 Dec 2026: owner's audit of the four flagged groups applied
+Two audit workbooks were supplied for the groups above (`WheatBase_Flagged_Audit.xlsx`, 880 decisions, and
+`WheatBase_Flagged_Records_Audited_Corrected.xlsx`). Where they agree and the source paper confirms, the correction was made;
+`apply_audit_24dec.py` makes every edit (re-runnable, `--dry` for a check), `audit_24dec_applied.csv` lists each changed value
+(old and new), and `audit_24dec_held.csv` (built by `build_held_list_24dec.py`) lists what was left unchanged, with the reason.
+Every changed record carries an "Audit, 24 Dec 2026: ..." sentence in its note.
+
+| Applied | Records | Detail |
+|---|---|---|
+| Names recovered, group A | 32 | 16 phenotype names (trait class set, name "<trait> locus <chr>", no position invented), 3 markers (barc108 etc.), 9 flanking-marker intervals, 5 gene names (Psy1-A1/B1) |
+| Marker positions, GM_Abdollahi2022 | 5 | GM-00794, -00802, -00809, -00832, -00844 now carry the closest GBS marker of the QTL from Table 3 (grade B, RefSeq v1.0) |
+| Assembly relabelled to RefSeq v2.1 | 68 | AB_Rustamova2026b records beyond the v1.0 chromosome end; the paper anchors markers to RefSeq v2.1; values unchanged, asm rebuilt |
+| Assembly relabelled to RefSeq v2.0 | 2 | SX-04904, SX-04992 (source map is v2.0; bp values unchanged) |
+| Assembly set to CS-IAAS | 2 | AB-00634, AB-00719 (Table S3 states CS-IAAS); interval kept, no conversion to other assemblies |
+| Interval corrected | 1 | SX-01072 QHld.msu-1B = 1B:660,551,164-694,722,974 (the paper text); the stored interval was this widened by 10 Mb on each side |
+| Negative R2 | 9 | Schierenbeck records: PVE left blank, the additive effect stored in `effect`, note explains the negative R2 |
+
+Two trait classes were added to `DIS` because nothing fitted: "Cookie top grade" (Quality; the source table says "Cookie Top Grade",
+the existing "Cookie top grain" is a near-duplicate to be decided) and "Plant survival after speckled snow mold exposure" (Necrotroph).
+`CS-IAAS` was added to `REFS`.
+
+### Checked against the papers before editing
+- GM-00844: the second audit proposed chr 4A 614.700608 (Qbio-Irr.mah-4A); Table 3 of the paper gives Qbio-Irr.mia-1D = chr1D_34011022, so the first audit was followed.
+  The LOD (3.98) and PVE (10.70) stored for this record belong to a different row of Table 3 (Qbio-Irr.3P-4A). The same row offset was seen for GM-00794 and GM-00802
+  (stored LOD/PVE differ from the paper rows). LOD and PVE were not changed; the GM_Abdollahi2022 batch (82 records) needs re-extraction.
+- SX-01072: see the table above; both start and end were wrong (the second audit caught only the end). Other SX_044 records probably show the same +/-10 Mb pattern (not changed).
+- Rustamova 2026b (bioRxiv 10.64898/2026.01.14.699455): 4,376 records, 68 now v2.1. 147 carry a note that the position came from the atlas marker table and were excluded.
+  The other 4,161 paper-positioned records are probably also v2.1 but were not changed because only the 68 beyond the v1.0 chromosome end were flagged. Owner to decide.
+
+### Not changed (see `audit_24dec_held.csv`, 481 rows)
+246 "Hold name" (single-word names left as they are), 94 "Hold position", 71 relabels from the second audit where a fit to v2.1 is the only evidence, 24 manual checks,
+22 unit checks plus 10 probable divide-by-1000 slips, 7 possible v2.0, 3 rounding checks, SX-X015 (the two audits conflict), the SX-04992 rename (cannot be verified;
+neighbouring SX_001 S8C records are named by SNP counts such as "19", "2", "16", which is a batch-wide naming problem), and V1345 (already deleted by `seed_live.json`).
+Not done either: positions for the 16 recovered-phenotype records (the Table 5 cM/Mb is in the note only), splitting the "Yellow pigment content / Yellow index" two-trait records,
+and the 28 corrected citations or DOIs listed on the second workbook's References sheet.
