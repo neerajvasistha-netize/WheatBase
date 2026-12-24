@@ -44,3 +44,15 @@ The Claude page overlays the live database on the seed files, so 15 live documen
 ## Files
 
 Seeds (about 100 `web/seed_*.json`), `web/index.html` (length table and its comment), `web/fast/core*`, `det*`, `asmc_*` (rebuilt). Website only, not in the Claude artifact: all `seed_*.json` except `seed_base.json`, and `fast/asmc_*`.
+
+
+## Yang et al. 2024 (emmer wheat drought GWAS/eGWAS): positions cleared (24 Dec 2026, owner's go-ahead)
+Source EX_10_1111_NPH_19589 (2,586 records, ids EXB05xxxx). The positions had been read from marker names such as chr1A_183251498 and labelled
+RefSeq v1.0, but the paper works on the wild emmer (Zavitan) assembly: 1,266 of its records name TRIDC (Zavitan) genes and the owner's extraction
+workbook marked rows as "Zavitan V1.0". Five records (positions beyond the Chinese Spring chromosome ends) had been cleared first; the other 2,581
+are now cleared the same way by `clear_zavitan_yang2024.py` (log: `yang2024_zavitan_log.csv`, old position in Mb per record).
+- grade D, `asm` = the one note entry, start/end/peak empty, marker name kept, note and curation tag updated.
+- The paper's Methods text could not be opened (not in PMC; the publisher page was refused), so the assembly rests on the TRIDC gene IDs and the
+  workbook notes. If the Methods show a Chinese Spring reference after all, restore the positions from the log.
+- Awaiting a placement on RefSeq: the Zavitan genes (TRIDC ids) can be lifted over to Chinese Spring with the gene-anchor tools.
+- Live DB: no EXB docs exist in the live `reports` collection, so nothing there overrides this.
