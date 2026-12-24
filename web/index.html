@@ -412,6 +412,11 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
 .ctb-cur{background:var(--field);border-radius:8px;padding:8px 10px;font-size:13px}
 .ctb-done{padding:10px 4px}.ctb-done h3{font:700 18px var(--display);margin:0 0 8px}.ctb-done ol li{margin:8px 0}
 .ctb-fix{margin:6px 0 4px}
+.ctb-g3{grid-template-columns:repeat(3,minmax(0,1fr))}.ctb-grid [hidden],.ctb-ov [hidden]{display:none!important}#ctbAbout h2{margin-top:24px}.ctb-grid details{margin:0}.ctb-grid summary,.ctb-who summary{cursor:pointer}
+.ctb-chg{outline:2px solid var(--accent);outline-offset:1px;background:color-mix(in srgb,var(--accent) 10%,var(--surface))}
+.ctb-diff{margin:8px 0;padding:8px 10px;border:1px dashed var(--line);border-radius:8px}.ctb-diff ul{margin:4px 0 0 18px;padding:0}
+.ctb-res{display:flex;flex-direction:column;gap:6px;margin-top:8px}.ctb-hit{text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:8px 10px;cursor:pointer;font:400 14px var(--body)}.ctb-hit:hover{border-color:var(--brand)}
+@media (max-width:640px){.ctb-g3{grid-template-columns:1fr}}
 .rv-card{margin:10px 0}
 @media (max-width:640px){.ctb-grid{grid-template-columns:1fr}.ctb-btn{margin-left:0}}
 
@@ -1518,15 +1523,14 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
     <h2>Anchoring grades</h2>
     <ul><li><b>A</b> position given by the original study from sequence-anchored markers or genes</li><li><b>B</b> rounded, flanking-marker, approximate or second-hand position</li><li><b>C</b> pre-RefSeq pseudomolecule</li><li><b>D</b> chromosome arm or deletion bin only (not drawn)</li></ul>
     <h2>How to contribute</h2>
-    <p>The atlas is readable by anyone with the link. <b>No reader can change a record.</b> Writing to
-    the database is restricted to the owner, so every correction is reviewed and entered by the
-    maintainer; there is no path by which a visitor, signed in or not, can edit, add or delete a
-    record. This is deliberate: the atlas is a curated resource, and a change has to be checked
-    against the source paper before it goes in.</p>
-    <p>To propose a change, send the record ID, what is wrong, and the table or figure in the source
-    paper that shows the correct value, to
-    <a href="mailto:neeraj.vasistha@rgu.ac.in">neeraj.vasistha@rgu.ac.in</a>. Corrections accepted
-    into the atlas are recorded in the record's note, so the provenance of every change is visible.</p>
+    <p>The atlas is readable by anyone with the link. <b>Nobody changes a record directly.</b> Researchers with an
+    institutional e-mail address can add a record or edit one through <b>Contribute</b> (see the panel below), and
+    every addition and edit must come with proof: the DOI, the table or figure in the paper, and a file that shows the
+    values. The curator checks each submission against its proof and approves it; members cannot delete records.
+    This is deliberate: the atlas is a curated resource, and a change has to be checked against the source paper before it goes in.</p>
+    <p>Approved changes are credited to the contributor: the record shows who added it and, for an edit, who changed
+    which fields, with the DOI and table. A question or a problem that does not fit the form can be sent to
+    <a href="mailto:neeraj.vasistha@rgu.ac.in">neeraj.vasistha@rgu.ac.in</a>.</p>
     <h2>How to cite</h2>
     <p>Vasistha NK et al. WheatBase: A Trait Discovery Atlas for Wheat (manuscript in preparation). Database release v1.0, December 2026.</p>
   </div>
@@ -1656,6 +1660,15 @@ const inl=document.getElementById("seed").textContent.trim();
 /* resistance source (genotype) and country of study: curated fields shipped separately; a record's own value wins */
 try{const x=new XMLHttpRequest();x.open("GET","seed_fields.json",false);x.send();if(x.status===200){const F=JSON.parse(x.responseText);const FR=F.records||{};SEED.reports.forEach(r=>{const f=FR[r.id];if(!f)return;if(f.donor&&!r.donor)r.donor=f.donor;if(f.country&&!r.country)r.country=f.country;});Object.entries(F.sources||{}).forEach(([k,v])=>{if(SEED.sources[k]&&v.country&&!SEED.sources[k].country)SEED.sources[k].country=v.country;if(SEED.sources[k]&&v.race&&!SEED.sources[k].race)SEED.sources[k].race=v.race;if(SEED.sources[k]&&v.donor&&!SEED.sources[k].donor)SEED.sources[k].donor=v.donor;});}}catch(e){}
 }  /* end of the seed-file fallback */
+/* Community overlay (Dec 2026): records the curator approved from consortium members. fast/community.json is written by
+   curation/consortium/apply_approved.py; the page applies it before anything is drawn. On the Claude page the live
+   database holds the same changes and wins over this file. OVL lists the ids whose positions the overlay set. */
+const OVL=Object.create(null);
+try{const x=new XMLHttpRequest();x.open("GET","fast/community.json",false);x.send();if(x.status===200){const C=JSON.parse(x.responseText);
+  Object.entries(C.sources||{}).forEach(([k,v])=>{if(!SEED.sources[k])SEED.sources[k]=v;});
+  const ix=Object.create(null);SEED.reports.forEach((r,i)=>ix[r.id]=i);
+  Object.entries(C.edits||{}).forEach(([id,pt])=>{const i=ix[id];if(i==null)return;Object.assign(SEED.reports[i],pt);OVL[id]=1;});
+  (C.new||[]).forEach(rec=>{if(!rec||!rec.id)return;if(ix[rec.id]!=null)SEED.reports[ix[rec.id]]=rec;else{ix[rec.id]=SEED.reports.length;SEED.reports.push(rec);}OVL[rec.id]=1;});}}catch(e){}
 const donorOf=r=>r.donor||((typeof st!=="undefined"&&st.sources&&st.sources[r.source])||{}).donor||"";const isAP=d=>/^Association panel/.test(d||"");const countryOf=r=>r.country||((st.sources[r.source]||{}).country)||"";
 /* Experiment location (Dec 2026). r.locx holds the sites where the plants were actually grown, read
    from each paper's own methods. Where a paper does not name its site (conf "not stated" in the earlier
@@ -1748,7 +1761,7 @@ function fastShard(list,id){for(let i=0;i<list.length;i++){if(id>=list[i][1]&&id
 function fastSync(u){try{const x=new XMLHttpRequest();x.open("GET",u,false);x.send();return x.status===200?JSON.parse(x.responseText):null;}catch(e){return null;}}
 function fastDet(o){for(const k in o){const r=st.reports[k];if(!r)continue;const v=o[k];if("note" in v&&!r.note)r.note=v.note;if("evidence" in v&&!r.evidence)r.evidence=v.evidence;}}
 function fastAsmMerge(a,o){const CH=FASTB.chr,FL=FASTB.flag;
-  for(const k in o){const r=st.reports[k];if(!r)continue;const e=o[k];const d={};if(CH[e[0]])d.chr=CH[e[0]];if(e[1]>=0)d.flag=FL[e[1]];
+  for(const k in o){const r=st.reports[k];if(!r||OVL[k])continue;const e=o[k];const d={};if(CH[e[0]])d.chr=CH[e[0]];if(e[1]>=0)d.flag=FL[e[1]];
     if(e[2]!=null)d.start=e[2];if(e[3]!=null)d.end=e[3];if(e[4]!=null)d.peak=e[4];if(e[5])Object.assign(d,e[5]);
     (r.asm=r.asm||{})[a]=d;const s=SEED_ASM[k];if(s){s.asm=s.asm||{};s.asm[a]=d;}}}
 function ensureDet(id){if(!FASTB||FASTB.detDone)return;const f=fastShard(FASTB.man.det,id);if(!f||FASTB.loaded[f])return;
@@ -1971,7 +1984,7 @@ function renderDrawer(id){if(window.__FAST)ensureRecord(id);const r=st.reports[i
   return `<dt>LOD</dt><dd><b>${lod?esc(pveClean(lod)):"–"}</b>${la?`<div class="small muted">Not given by the paper. Default LOD for meta-QTL analysis: <b>${la.v}</b></div>`:""}</dd><dt>PVE (%)</dt><dd><b>${r.pve!=null&&String(r.pve).trim()!==""?esc(pveShow(r))+" %":"–"}</b>${pveWasFrac(r)?`<div class="small muted">As reported: ${esc(pveClean(String(r.pve).replace(/%/g,""),true))}, a fraction of the variance; shown here as a percentage.</div>`:""}</dd>${lp?`<dt>−log10(p)</dt><dd>${esc(pveClean(lp))}</dd>`:""}<dt>Effect</dt><dd>${r.effect!=null&&String(r.effect).trim()!==""?`<b>${esc(r.effect)}</b>${r.effect_unit?` <span class="small muted">${esc(r.effect_unit)}</span>`:` <span class="small muted">(additive / allele effect as reported)</span>`}`:"–"}</dd>${other?`<dt>Other statistic</dt><dd>${esc(pveClean(other))}</dd>`:""}`;})()}
   <dt>Grade</dt><dd><span class="pill g-${esc(r.grade)}">${esc(r.grade)}</span></dd><dt>Curation</dt><dd>${esc(r.curation||"atlas v1.2")}</dd>${r.evidence?`<dt>Text in paper</dt><dd class="small mono">${esc(r.evidence)}</dd>`:""}<dt>Note</dt><dd>${esc(r.note)||"–"}</dd>
   <dt>Resistance source</dt><dd>${isAP(donorOf(r))?'<span class="muted">'+esc(donorOf(r))+' (resistant alleles are distributed across the accessions; no single source genotype)</span>':(esc(donorOf(r))||'<span class="muted">not yet recorded</span>')}</dd><dt>Species</dt><dd>${esc(r.species)||'<span class="muted">not yet recorded</span>'}</dd><dt>Country of study</dt><dd>${esc(countryOf(r))||'<span class="muted">not yet recorded</span>'}</dd>${locHTML(r)}<dt>Race / pathotype / isolate</dt><dd>${(v=>raceMuted(v)?'<span class="muted">'+esc(v)+'</span>':esc(v))(raceOf(r))}</dd><dt>Reference</dt><dd>${s?.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(srcShort(r.source))}</a>`:esc(srcShort(r.source))}<div class="small muted">${esc(s?.citation||"")}</div></dd>
-  <dt>Record ID</dt><dd class="mono">${esc(r.id)}${r.updated_at?` · edited ${esc(r.updated_at.slice(0,10))}`:""}</dd></dl>
+  <dt>Record ID</dt><dd class="mono">${esc(r.id)}${r.updated_at?` · edited ${esc(r.updated_at.slice(0,10))}`:""}</dd>${r.contributor?`<dt>Contributed by</dt><dd class="small">${esc(r.contributor)}</dd>`:""}${Array.isArray(r.ce)&&r.ce.length?`<dt>Community edits</dt><dd class="small">${r.ce.map(e=>`${esc(e.at||"")} · ${esc(e.by||"")} · ${esc((e.fields||[]).join(", "))}${e.doi?` · <a href="https://doi.org/${esc(e.doi)}" target="_blank" rel="noopener">${esc(e.doi)}</a>`:""}${e.where?` (${esc(e.where)})`:""}`).join("<br>")}</dd>`:""}</dl>
   ${Array.isArray(r.snpseq)&&r.snpseq.length?`<h3 style="font-size:15px">SNP flanking sequence <span class="small muted">(90K array; use for KASP/CAPS design)</span></h3>${r.snpseq.map(x=>`<div class="small"><b class="mono">${esc(x.m)}</b></div><div class="mono seqc small" style="word-break:break-all;user-select:all;background:rgba(0,0,0,.035);padding:6px;border-radius:6px;margin:2px 0 8px">${esc(x.s)}</div>`).join("")}`:""}
   ${toolBlock(r)}
   <h3 style="font-size:15px">Position on other assemblies</h3>${(()=>{const A=asms();const rows=A.map(a=>{const c=co(r,a);if(!c)return `<tr><td>${esc(a)}</td><td colspan="3" class="muted">not converted yet</td></tr>`;
@@ -1979,10 +1992,10 @@ function renderDrawer(id){if(window.__FAST)ensureRecord(id);const r=st.reports[i
     return A.length?`<table class="small" style="width:100%;margin-bottom:8px"><thead><tr><th>Assembly</th><th>Chr</th><th>Position</th><th>Quality</th></tr></thead><tbody>${rows}</tbody></table><p class="small muted">Converted with conserved genes as anchors (IWGSC v1.1 → v2.1 gene mapping; pangenome by gene sequence matching).</p>`:`<p class="small muted">No conversions yet.</p>`;})()}
   ${L?`<h3 style="font-size:15px">Merged locus</h3><p class="small">${L.reps.length} report(s) from ${L.studies} stud${L.studies>1?"ies":"y"} in ${fmt(L.lo)}–${fmt(L.hi)} Mb on ${esc(A0)} (padded): ${L.reps.map(x=>`<a href="#" data-open="${x.id}">${esc(x.name)}</a>`).join(", ")}</p>`:`<p class="small muted">No physical position, so not merged or drawn.</p>`}
   <h3 style="font-size:15px">Other diseases within ±10 Mb (${esc(A0)})</h3>${near.length?`<ul class="small">${near.slice(0,15).map(x=>`<li><a href="#" data-open="${x.id}">${esc(x.name)}</a> · ${esc(x.disease)} · ${fmt(pos(x,A0))} Mb</li>`).join("")}</ul>`:`<p class="small muted">None recorded.</p>`}
-  ${st.canWrite?`<div class="row" style="margin-top:12px"><button class="btn primary" id="dEdit" type="button">Edit record</button>${st.canEdit?`<button class="btn danger" id="dDel" type="button">Delete</button>`:""}</div>`:""}`;
+  ${st.canWrite?`<div class="row" style="margin-top:12px"><button class="btn primary" id="dEdit" type="button">Edit record</button>${st.canEdit?`<button class="btn danger" id="dDel" type="button">Delete</button>`:""}</div>`:`<div class="row" style="margin-top:12px"><button class="btn" id="dSuggest" type="button">Suggest an edit</button><span class="small muted">needs proof; the curator checks it</span></div>`}`;
   d.classList.add("on");$("#dClose").onclick=()=>d.classList.remove("on");
   d.querySelectorAll("[data-open]").forEach(a=>a.onclick=e=>{e.preventDefault();renderDrawer(a.dataset.open);});
-  if($("#dEdit"))$("#dEdit").onclick=()=>openForm(r);if($("#dDel"))$("#dDel").onclick=()=>confirmDelete(r);
+  if($("#dSuggest"))$("#dSuggest").onclick=()=>{if(window.WTM_contribute)window.WTM_contribute("edit",r);};if($("#dEdit"))$("#dEdit").onclick=()=>openForm(r);if($("#dDel"))$("#dDel").onclick=()=>confirmDelete(r);
   try{const x=co(r,MAIN);if(x&&x.chr){const lo0=x.start!==""&&x.start!=null?+x.start:(x.peak!=null&&x.peak!==""?+x.peak:null);if(lo0!=null&&isFinite(lo0)){const hi0=x.end!==""&&x.end!=null?+x.end:lo0;
     const one=hi0-lo0<0.05,lo=one?lo0-0.25:lo0,hi=one?hi0+0.25:hi0,G=genesAll(),CL=G.cl||[];const all=(G.g[x.chr]||[]).filter(g=>g[0]>=lo&&g[0]<=hi);
     if(all.length){const K=g=>x.chr+":"+g[1],def=all.filter(g=>g[2]>0),wide=hi-lo>30;
@@ -4179,88 +4192,131 @@ const EXTJSON=[['gokegg','gokegg_lite.json'],['markerslite','markers_lite.json']
 set();if(window.ResizeObserver)new ResizeObserver(set).observe(h);window.addEventListener("resize",set);})();
 </script>
 <script id="contribute-js">
-/* ---- Community contributions: submit new records or corrections with proof; curator approves before anything goes live ---- */
+/* ---- Community contributions (Dec 2026). Members add or edit records; every addition or edit needs proof (DOI, table or figure, and a file).
+   The curator approves before anything goes live. Contribution counts per member are computed from the approved records and shown on About. ---- */
 (function(){
 const CURATOR="neeraj.vasistha@rgu.ac.in";
 const FREE=/@(gmail|googlemail|yahoo|ymail|rocketmail|hotmail|outlook|live|msn|icloud|me|mac|aol|proton(mail)?|pm|gmx|zoho|yandex|mail|inbox|qq|163|126|yeah|sina|sohu|foxmail|aliyun|rediffmail|rediff|naver|daum|hanmail|tutanota|fastmail|hushmail|lycos|web|t-online|libero|orange|free|laposte|seznam|wp|o2|interia|onet|bigpond|optusnet|shaw|rogers|sbcglobal|comcast|verizon|att|cox|earthlink|juno|btinternet|sky|virginmedia|talktalk)\.[a-z.]+$/i;
 const EMAIL=/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i, DOI=/^10\.\d{4,9}\/\S+$/i, ORCID=/^(https:\/\/orcid\.org\/)?\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/;
+const MAXF=20*1024*1024, MAXN=3, OKEXT=/\.(pdf|png|jpe?g|csv|txt)$/i;
 const ASMS=["RefSeq v1.0","RefSeq v1.1","RefSeq v2.1","Other assembly (state in notes)","Genetic map only (cM)"];
 const CLS=[["CG","Cloned gene"],["SG","Susceptibility / effector-sensitivity gene"],["DG","Designated (catalogued) gene"],["QTL","QTL"],["MTA","GWAS marker-trait association"],["QTN","QTN"],["BSA","Bulked-segregant (BSA/BSR-seq/QTL-seq) region"]];
-/* the atlas record format: [key, label, required, help] */
-const F=[["name","Locus or gene name",1,"As written in the paper, e.g. QYr.sdau-1BL, Yr34, Tsn1"],["cls","Class",1,"Type of report"],["disease","Trait/Character",1,"Choose from the list, or Other"],["trait_other","Other trait/character",0,"Only if Other was chosen"],
-  ["chr","Chromosome",1,"1A to 7D"],["ref","Reference assembly of the positions",1,"Assembly used by the paper"],["start","Start (Mb)",0,"Interval start, Mb"],["end","End (Mb)",0,"Interval end, Mb"],["peak","Peak / SNP position (Mb)",0,"Peak marker or SNP, Mb"],
-  ["cm","Genetic position (cM) and map",0,"e.g. 45.2 cM, Ning7840 × Clark map"],["marker","Peak or flanking marker(s)",1,"e.g. AX-94529231; Xgwm410 – Xbarc165"],["marker_seq","Marker sequences or primers",0,"Needed to place cM-only loci in silico"],
+/* the atlas record format used by the bulk template: [key, label, required, help] */
+const F=[["name","Locus or gene name",1,"As written in the paper, e.g. QYr.sdau-1BL, Yr34, Tsn1"],["cls","Type",1,"Type of report (see the list below)"],["disease","Trait/Character",1,"Choose from the list, or Other"],["trait_other","Other trait/character",0,"Only if Other was chosen"],
+  ["chr","Chromosome",1,"1A to 7D"],["ref","Assembly of the positions",1,"Assembly used by the paper"],["start","Start (Mb)",0,"Interval start, Mb"],["end","End (Mb)",0,"Interval end, Mb"],["peak","Peak / SNP position (Mb)",0,"Peak marker or SNP, Mb"],
+  ["cm","Genetic position (cM) and map",0,"e.g. 45.2 cM, Ning7840 × Clark map"],["marker","Peak or flanking marker(s)",0,"e.g. AX-94529231; Xgwm410 – Xbarc165. Needed when there is no position in Mb"],["marker_seq","Marker sequences or primers",0,"Needed to place cM-only loci in silico"],
   ["pve","PVE (%)",0,"Phenotypic variance explained"],["stat","LOD or −log10(p)",0,"Test statistic"],["effect","Additive effect / allele",0,"Optional"],["population","Population or panel (type, size)",0,"e.g. 186 RILs; 286 diverse lines"],["env","Environments / years",0,"Optional"],
-  ["citation","Full citation",1,"Authors (year) title. Journal volume: pages"],["doi","DOI",1,"10.xxxx/… (the proof). Unpublished data are not accepted"],["location","Where in the paper",1,"e.g. Table 3; Fig. 2; Supplementary Table S5"],["note","Notes for the curator",0,"Anything that helps checking"]];
+  ["citation","Full citation",0,"Optional: authors (year) title. Journal volume: pages. The curator checks it from the DOI"],["doi","DOI",1,"10.xxxx/… (the proof). Unpublished data are not accepted"],["location","Where in the paper",1,"e.g. Table 3; Fig. 2; Supplementary Table S5"],["note","Notes for the curator",0,"Anything that helps checking"]];
 const TEMPLATE_COLS=F.map(f=>f[0]);
 const EXAMPLE={name:"QYr.example-2B",cls:"QTL",disease:"Stripe rust",trait_other:"",chr:"2B",ref:"RefSeq v1.0",start:"150.20",end:"156.80",peak:"153.40",cm:"",marker:"AX-94509212; AX-95004521",marker_seq:"",pve:"12.4",stat:"LOD 6.8",effect:"",population:"180 RILs (A × B)",env:"3 environments, 2021-2023",citation:"Author A, Author B (2024) Title of the paper. Journal 10: 100-110",doi:"10.1000/example.2024.001",location:"Table 2",note:""};
+/* fields a member may edit in an existing record: [key, label, kind] */
+const EF=[["name","Locus or gene name"],["cls","Type"],["disease","Trait/Character"],["chr","Chromosome"],["ref","Assembly of the positions"],["start","Start (Mb)"],["end","End (Mb)"],["peak","Peak or SNP (Mb)"],["marker","Marker(s)"],["pve","PVE (%)"],["stat","LOD or −log10(p)"],["effect","Additive effect / allele"],["donor","Resistance source (genotype)"]];
+const EFL=Object.fromEntries(EF.map(f=>[f[0],f[1]])), NUMK=["start","end","peak"];
+const FLAGTXT={duplicate:"a duplicate of another record",notreported:"not reported in the cited paper",wrongpaper:"attributed to the wrong paper"};
 const $$=s=>document.querySelector(s), E=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ns=async n=>{try{return window.claude&&window.claude.use?await window.claude.use(n):null;}catch(e){return null;}};
+/* a short anonymous id for a contributor (from the lower-case email), so counts are not split by spelling; the email itself is never published */
+function cidOf(s){s=String(s||"").trim().toLowerCase();let h=0x811c9dc5,k=0x2545f491;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);h^=c;h=Math.imul(h,0x01000193)>>>0;k^=c;k=Math.imul(k,0x85ebca6b)>>>0;k^=k>>>13;}return h.toString(16).padStart(8,"0")+(k>>>0).toString(16).padStart(8,"0");}
 const disList=()=>DIS.map(d=>d[0]).sort().concat(["Other (state below)"]);
+const optWith=(list,v)=>v&&!list.includes(v)?[v].concat(list):list;
 const sel=(id,opts,val)=>`<select id="${id}">${opts.map(o=>{const [v,l]=Array.isArray(o)?o:[o,o];return `<option value="${E(v)}"${v===val?" selected":""}>${E(l)}</option>`;}).join("")}</select>`;
-function fieldInput(k,v){v=v??"";
-  if(k==="cls")return sel("cf_cls",[["","Choose…"]].concat(CLS.map(c=>[c[0],c[0]+" · "+c[1]])),v);
-  if(k==="disease")return sel("cf_disease",[["","Choose…"]].concat(disList()),v);
-  if(k==="chr")return sel("cf_chr",[["","Choose…"]].concat(CHRS),v);
-  if(k==="ref")return sel("cf_ref",[["","Choose…"]].concat(ASMS),v);
-  if(k==="citation"||k==="note"||k==="marker_seq")return `<textarea id="cf_${k}" rows="2">${E(v)}</textarea>`;
-  return `<input id="cf_${k}" type="${["start","end","peak"].includes(k)?"number":"text"}" step="any" value="${E(v)}">`;}
-function recForm(prefill){return `<div class="ctb-grid">${F.map(([k,l,req,h])=>`<label class="${["citation","note","marker_seq","marker"].includes(k)?"w2":""}">${E(l)}${req?' <b class="req">*</b>':""}${fieldInput(k,prefill&&prefill[k])}<span class="hint">${E(h)}</span></label>`).join("")}</div>`;}
+const lab=(txt,req,inner,hint,cls)=>`<label${cls?` class="${cls}"`:""}>${E(txt)}${req?' <b class="req">*</b>':""}${inner}${hint?`<span class="hint">${E(hint)}</span>`:""}</label>`;
+const inp=(id,v,t,ph)=>`<input id="${id}" type="${t||"text"}"${t==="number"?' step="any"':""} value="${E(v)}"${ph?` placeholder="${E(ph)}"`:""}>`;
+const posRow=(p,v)=>`<div class="ctb-grid ctb-g3 w2">${lab("Start (Mb)",0,inp(p+"start",v.start,"number"))}${lab("End (Mb)",0,inp(p+"end",v.end,"number"))}${lab("Peak or SNP (Mb)",0,inp(p+"peak",v.peak,"number"))}</div><p class="hint w2">Interval: give start and end. Single marker or SNP: give the peak only. Positions are in Mb on the assembly chosen above.</p>`;
+const CLSOPT=[["","Choose…"]].concat(CLS.map(c=>[c[0],c[1]]));
+/* ---- the three forms ---- */
+function newForm(v){v=v||{};return `<div class="ctb-grid">
+  ${lab("Locus or gene name",1,inp("cf_name",v.name,"text","e.g. QYr.sdau-1BL, Yr34, Tsn1"))}${lab("Type",1,sel("cf_cls",CLSOPT,v.cls||""))}
+  ${lab("Trait/Character",1,sel("cf_disease",[["","Choose…"]].concat(disList()),v.disease||""))}<label id="cf_otherw" hidden>Name of the trait <b class="req">*</b>${inp("cf_trait_other",v.trait_other)}</label>
+  ${lab("Chromosome",1,sel("cf_chr",[["","Choose…"]].concat(CHRS),v.chr||""))}${lab("Assembly of the positions",1,sel("cf_ref",[["","Choose…"]].concat(ASMS),v.ref||""))}
+  ${posRow("cf_",v)}
+  ${lab("Marker(s)",0,inp("cf_marker",v.marker,"text","e.g. AX-94529231; Xgwm410 – Xbarc165"),"","w2")}
+  ${lab("PVE (%)",0,inp("cf_pve",v.pve))}${lab("LOD or −log10(p)",0,inp("cf_stat",v.stat))}
+  <details class="w2"><summary class="small">More details (optional)</summary><div class="ctb-grid" style="margin-top:8px">
+  ${lab("Genetic position (cM) and map",0,inp("cf_cm",v.cm),"Needed if the paper gives no position in Mb")}${lab("Additive effect / allele",0,inp("cf_effect",v.effect))}
+  ${lab("Population or panel",0,inp("cf_population",v.population,"text","e.g. 186 RILs; 286 diverse lines"))}${lab("Environments / years",0,inp("cf_env",v.env))}
+  <label class="w2">Marker sequences or primers<textarea id="cf_marker_seq" rows="2">${E(v.marker_seq)}</textarea></label>
+  <label class="w2">Notes for the curator<textarea id="cf_note" rows="2">${E(v.note)}</textarea></label></div></details></div>`;}
+function fileBox(){return `<label class="w2">Proof file <b class="req">*</b><input id="cp_files" type="file" multiple accept=".pdf,.png,.jpg,.jpeg,.csv,.txt"><span class="hint">The page of the paper or supplementary table that shows the values (PDF, PNG, JPG, CSV or TXT). Up to ${MAXN} files, 20 MB each. Only the curator can open them.</span></label>`;}
+function proofBox(ev){ev=ev||{};return `<fieldset class="ctb-who"><legend>Proof (required)</legend><div class="ctb-grid">
+  ${lab("DOI of the paper",1,inp("cf_doi",ev.doi,"text","10.xxxx/…"))}${lab("Where in the paper",1,inp("cf_location",ev.location,"text","e.g. Table 3, Fig. 2, Supp. Table S5"))}
+  ${fileBox()}<details class="w2"><summary class="small">Add the full citation (optional)</summary><textarea id="cf_citation" rows="2" style="width:100%;margin-top:6px">${E(ev.citation)}</textarea></details></div></fieldset>`;}
 function who(){return `<fieldset class="ctb-who"><legend>About you</legend><div class="ctb-grid">
-  <label>Full name <b class="req">*</b><input id="cw_name" type="text" autocomplete="name"></label>
-  <label>Institutional email <b class="req">*</b><input id="cw_email" type="email" autocomplete="email" placeholder="name@university.edu"><span class="hint">Personal webmail (Gmail, Yahoo, Outlook…) is not accepted</span></label>
-  <label>Institution / organisation <b class="req">*</b><input id="cw_aff" type="text" autocomplete="organization"></label>
-  <label>Country <b class="req">*</b><input id="cw_country" type="text" autocomplete="country-name"></label>
-  <label>ORCID <input id="cw_orcid" type="text" placeholder="0000-0000-0000-0000"></label>
-  <label>Position <input id="cw_pos" type="text" placeholder="e.g. Assistant Professor, PhD scholar"></label></div>
-  <label class="chk"><input type="checkbox" id="cw_ok1"> The information comes from a published, peer-reviewed or otherwise verifiable source, which I cite with a DOI. <b class="req">*</b></label>
-  <label class="chk"><input type="checkbox" id="cw_ok2"> I agree that approved contributions are released openly with the atlas (CC BY 4.0) and credited to me. <b class="req">*</b></label></fieldset>`;}
-const TABS=[["new","Add a new record"],["fix","Correct a record"],["bulk","Bulk upload (template)"],["join","Join the WheatBase group"]];
+  ${lab("Full name",1,'<input id="cw_name" type="text" autocomplete="name">')}${lab("Institutional email",1,'<input id="cw_email" type="email" autocomplete="email" placeholder="name@university.edu">',"Webmail (Gmail, Yahoo, Outlook…) is not accepted")}
+  ${lab("Institution",1,'<input id="cw_aff" type="text" autocomplete="organization">')}${lab("Country",1,'<input id="cw_country" type="text" autocomplete="country-name">')}</div>
+  <details style="margin-top:6px"><summary class="small">Optional: ORCID and position</summary><div class="ctb-grid" style="margin-top:6px">${lab("ORCID",0,'<input id="cw_orcid" type="text" placeholder="0000-0000-0000-0000">')}${lab("Position",0,'<input id="cw_pos" type="text" placeholder="e.g. Assistant Professor, PhD scholar">')}</div></details>
+  <label class="chk"><input type="checkbox" id="cw_ok1"> The values come from the published paper cited above. I agree that the approved record is released openly with the atlas (CC BY 4.0) and credited to me. <b class="req">*</b></label></fieldset>`;}
+function editPick(){return `<div class="ctb-grid"><label class="w2">Record to edit<input id="cx_q" type="text" placeholder="Type its name or ID, e.g. Yr34 or V3213" autocomplete="off"><span class="hint">Pick it from the list. You can also open a record in the atlas and press “Suggest an edit”.</span></label></div><div id="cx_res" class="ctb-res"></div>`;}
+function editForm(r){return `${curBlock(r)}<div class="ctb-grid" style="margin-top:10px">
+  ${lab("Locus or gene name",0,inp("ef_name",r.name))}${lab("Type",0,sel("ef_cls",CLS.map(c=>[c[0],c[1]]),r.cls||""))}
+  ${lab("Trait/Character",0,sel("ef_disease",optWith(disList(),r.disease),r.disease||""))}<label id="ef_otherw" hidden>Name of the trait <b class="req">*</b>${inp("ef_trait_other","")}</label>
+  ${lab("Chromosome",0,sel("ef_chr",CHRS,r.chr||""))}${lab("Assembly of the positions",0,sel("ef_ref",optWith(["RefSeq v1.0","RefSeq v1.1","RefSeq v2.1"],r.ref),r.ref||""))}
+  ${posRow("ef_",r)}
+  ${lab("Marker(s)",0,inp("ef_marker",r.marker),"","w2")}${lab("PVE (%)",0,inp("ef_pve",r.pve))}${lab("LOD or −log10(p)",0,inp("ef_stat",r.stat))}
+  <details class="w2"><summary class="small">More fields</summary><div class="ctb-grid" style="margin-top:8px">${lab("Additive effect / allele",0,inp("ef_effect",r.effect))}${lab("Resistance source (genotype)",0,inp("ef_donor",r.donor))}</div></details></div>
+  <div id="cx_diff" class="ctb-diff small muted">Nothing changed yet. Edit the fields that are wrong.</div>
+  <div class="ctb-grid" style="margin-top:8px">${lab("No field to edit, but this record is…",0,sel("cx_flag",[["","(not applicable)"],["duplicate",FLAGTXT.duplicate],["notreported",FLAGTXT.notreported],["wrongpaper",FLAGTXT.wrongpaper]],""))}${lab("What is wrong? (optional)",0,inp("cx_why",""))}</div>`;}
+function curBlock(r){return `<div class="ctb-cur"><b>${E(r.name)}</b> · ${E(r.cls)} · ${E(r.disease)} · ${E(r.chr)} ${r.start!=null&&r.start!==""?E(r.start)+"–"+E(r.end):(r.peak!=null&&r.peak!==""?E(r.peak):"no position")} Mb as published (${E(r.ref)}) · marker ${E(r.marker||"–")} · ${E(srcShort(r.source))} · grade ${E(r.grade)} · ID <span class="mono">${E(r.id)}</span></div>`;}
+const evFor=r=>{const s=st.sources[r.source]||{};const d=(s.url||"").replace(/^https?:\/\/(dx\.)?doi\.org\//i,"");return {doi:DOI.test(d)?d:"",citation:s.citation||"",location:""};};
+function findRecs(q){q=String(q||"").trim();if(q.length<2)return[];const R=st.reports,out=[];const ex=R[q]||R[q.toUpperCase()];if(ex)out.push(ex);const lq=q.toLowerCase();
+  for(const id in R){const r=R[id];if(r===ex)continue;if(String(r.name||"").toLowerCase().includes(lq)||id.toLowerCase()===lq){out.push(r);if(out.length>=8)break;}}return out;}
+/* ---- the dialog ---- */
+const TABS=[["new","Add a record"],["edit","Edit a record"],["bulk","Many records (CSV)"],["join","Join the group"]];
 function modal(){let m=$$("#ctbModal");if(m)return m;m=document.createElement("div");m.id="ctbModal";m.className="ctb-ov";m.hidden=true;m.setAttribute("role","dialog");m.setAttribute("aria-modal","true");m.setAttribute("aria-labelledby","ctbTitle");
-  m.innerHTML=`<div class="ctb-box"><div class="ctb-head"><div><h2 id="ctbTitle">Contribute to WheatBase</h2><p class="small muted">Every submission is checked by the curator against its source before it appears in the atlas.</p></div><button type="button" class="btn" id="ctbClose" aria-label="Close">Close</button></div>
+  m.innerHTML=`<div class="ctb-box"><div class="ctb-head"><div><h2 id="ctbTitle">Contribute to WheatBase</h2><p class="small muted">Every addition or edit needs proof and is checked by the curator before it appears.</p></div><button type="button" class="btn" id="ctbClose" aria-label="Close">Close</button></div>
   <div class="ctb-tabs" role="tablist">${TABS.map(([k,l],i)=>`<button type="button" role="tab" class="extab${i===0?" on":""}" data-ct="${k}">${l}</button>`).join("")}</div><div id="ctbBody"></div></div>`;
   document.body.appendChild(m);m.addEventListener("click",e=>{if(e.target===m)close();});$$("#ctbClose").onclick=close;
-  m.querySelector(".ctb-tabs").onclick=e=>{const b=e.target.closest("[data-ct]");if(b)show(b.dataset.ct);};
+  m.querySelector(".ctb-tabs").onclick=e=>{const b=e.target.closest("[data-ct]");if(b){if(b.dataset.ct==="edit")CUR.rec=null;show(b.dataset.ct);}};
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden)close();});return m;}
 function close(){const m=$$("#ctbModal");if(m)m.hidden=true;}
 let CUR={tab:"new",rec:null,bulk:[]};
-function open(tab,rec){const m=modal();m.hidden=false;m.querySelector(".ctb-tabs").hidden=false;$$("#ctbTitle").textContent="Contribute to WheatBase";CUR.rec=rec||null;show(tab||"new");setTimeout(()=>{const f=m.querySelector("input,select,textarea");f&&f.focus();},30);}
+function open(tab,rec){const m=modal();m.hidden=false;m.querySelector(".ctb-tabs").hidden=false;$$("#ctbTitle").textContent="Contribute to WheatBase";if(tab==="fix")tab="edit";CUR.rec=rec||null;
+  if(rec&&window.__FAST){try{ensureRecord(rec.id);}catch(e){}}show(tab||"new");setTimeout(()=>{const f=m.querySelector("#ctbBody input,#ctbBody select,#ctbBody textarea");f&&f.focus();},30);}
+const bindOther=(p)=>{const s=$$("#"+p+"disease"),w=$$("#"+p+"otherw");if(s&&w){const f=()=>{w.hidden=!/^Other/.test(s.value);};s.onchange=f;f();}};
 function show(tab){CUR.tab=tab;document.querySelectorAll("#ctbModal [data-ct]").forEach(b=>b.classList.toggle("on",b.dataset.ct===tab));const B=$$("#ctbBody");
-  if(tab==="new")B.innerHTML=`<p class="small">Add a locus, gene, QTL, MTA or QTN that is not yet in the atlas. Fields marked <b class="req">*</b> are required; give either a start and end, or a peak position (or a cM position with markers). <a href="#" data-guide>See the data format</a>.</p>${recForm(CUR.prefill)}${who()}${submitBar()}`;
-  if(tab==="fix"){const r=CUR.rec;B.innerHTML=`<p class="small">Report a wrong value in an existing record. Give the correct value and the table or figure of the source paper that shows it.</p>
-    <div class="ctb-grid"><label>Record ID <b class="req">*</b><input id="cx_id" type="text" value="${E(r?r.id:"")}" placeholder="e.g. V3213"><span class="hint">Shown in each record's details</span></label>
-    <label>What is wrong <b class="req">*</b>${sel("cx_field",[["","Choose…"],["chr","Chromosome"],["position","Position (start / end / peak)"],["name","Locus name"],["disease","Trait/Character"],["cls","Class"],["marker","Marker"],["source","Reference (wrong paper)"],["pve","PVE / LOD / effect"],["duplicate","Duplicate record"],["notreported","Not reported by the cited paper"],["other","Other"]],"")}</label>
-    <div class="w2" id="cx_cur">${r?curBlock(r):'<span class="hint">Enter a record ID to see its current values.</span>'}</div>
-    <label class="w2">Correct value(s) <b class="req">*</b><textarea id="cx_new" rows="2" placeholder="e.g. chromosome 5B; start 402.10 Mb, end 404.60 Mb (RefSeq v1.0)"></textarea></label>
-    <label class="w2">Explanation <b class="req">*</b><textarea id="cx_why" rows="2"></textarea></label>
-    <label class="w2">Citation of the evidence <b class="req">*</b><textarea id="cf_citation" rows="2">${E(r&&st.sources[r.source]?st.sources[r.source].citation:"")}</textarea></label>
-    <label>DOI <b class="req">*</b><input id="cf_doi" type="text" value="${E(r&&st.sources[r.source]&&(st.sources[r.source].url||"").replace(/^https?:\/\/(dx\.)?doi\.org\//,""))}"></label>
-    <label>Where in the paper <b class="req">*</b><input id="cf_location" type="text" placeholder="e.g. Table 3"></label></div>${who()}${submitBar()}`;
-    const ip=$$("#cx_id");ip.oninput=()=>{const x=st.reports[ip.value.trim()];$$("#cx_cur").innerHTML=x?curBlock(x):'<span class="hint">No record with this ID.</span>';};}
-  if(tab==="bulk")B.innerHTML=`<p class="small">For many records at once: download the template, fill one row per record (keep the column names), save as CSV and upload it here. Each row needs the same required fields as a single record, including its DOI and the table or figure.</p>
+  if(tab==="new"){B.innerHTML=`<p class="small">Add a locus, gene, QTL, MTA or QTN that is not in the atlas yet. Items marked <b class="req">*</b> are required.</p>${newForm(CUR.prefill)}${proofBox()}${who()}${submitBar()}`;bindOther("cf_");}
+  if(tab==="edit"){const r=CUR.rec;
+    if(!r){B.innerHTML=`<p class="small">Find the record you want to edit.</p>${editPick()}`;const q=$$("#cx_q"),res=$$("#cx_res");
+      const run=()=>{const L=findRecs(q.value);res.innerHTML=q.value.trim().length<2?"":L.length?L.map(x=>`<button type="button" class="ctb-hit" data-id="${E(x.id)}"><b>${E(x.name)}</b> · ${E(x.disease)} · ${E(x.chr)} · ${E(srcShort(x.source))} <span class="mono muted">${E(x.id)}</span></button>`).join(""):`<p class="small muted">No record matches “${E(q.value)}”.</p>`;};
+      q.oninput=run;res.onclick=e=>{const b=e.target.closest("[data-id]");if(!b)return;const x=st.reports[b.dataset.id];if(!x)return;CUR.rec=x;if(window.__FAST){try{ensureRecord(x.id);}catch(e2){}}show("edit");};setTimeout(()=>q.focus(),20);}
+    else{B.innerHTML=`<p class="small">Change what is wrong, then give the proof. Only the fields you change are sent. <a href="#" id="cx_other">Choose another record</a></p>${editForm(r)}${proofBox(evFor(r))}${who()}${submitBar()}`;
+      $$("#cx_other").onclick=e=>{e.preventDefault();CUR.rec=null;show("edit");};bindOther("ef_");
+      const upd=()=>showDiff(r);B.querySelectorAll('[id^="ef_"]').forEach(x=>{x.oninput=upd;x.onchange=upd;});upd();}}
+  if(tab==="bulk"){B.innerHTML=`<p class="small">For many records at once: download the template, fill one row per record (keep the column names), save as CSV and upload it here. Each row needs a DOI and the table or figure.</p>
     <div class="row" style="gap:8px;margin:8px 0"><button type="button" class="btn" id="cbTpl">Download template (CSV)</button><button type="button" class="btn" id="cbGuide">Download field guide</button><label class="btn" style="cursor:pointer">Upload filled CSV<input type="file" id="cbFile" accept=".csv,text/csv" hidden></label></div>
-    <div id="cbOut"></div>${who()}${submitBar()}`;
-  if(tab==="join")B.innerHTML=`<p class="small">The WheatBase consortium brings together researchers who curate, check and extend the atlas worldwide. Members are credited on the atlas and in its publications, may be invited to curate a disease or trait module, and are consulted on new releases.</p>
+    <div id="cbOut"></div><fieldset class="ctb-who"><legend>Proof (required)</legend><div class="ctb-grid">${fileBox()}</div></fieldset>${who()}${submitBar()}`;bulkHooks();}
+  if(tab==="join"){B.innerHTML=`<p class="small">The WheatBase group brings together researchers who check and extend the atlas. Members are credited on the atlas and in its publications.</p>
     <div class="ctb-grid"><label class="w2">Areas of expertise<span class="chips2">${["QTL mapping","GWAS","Gene cloning","Plant pathology","Bioinformatics","Pangenomics","Breeding","Abiotic stress","Quality traits"].map(x=>`<label class="chk"><input type="checkbox" class="cj_exp" value="${x}">${x}</label>`).join("")}</span></label>
-    <label class="w2">Diseases or traits you work on<input id="cj_traits" type="text" placeholder="e.g. spot blotch, stripe rust, heat tolerance"></label>
-    <label>Can you curate records for the atlas?${sel("cj_cur",["Yes, regularly","Occasionally","No, but I want updates"],"Occasionally")}</label>
-    <label class="w2">Message<textarea id="cj_msg" rows="2"></textarea></label></div>${who()}${submitBar("Send membership request")}`;
+    <label class="w2">Diseases or traits you work on (optional)<input id="cj_traits" type="text" placeholder="e.g. spot blotch, stripe rust, heat tolerance"></label></div>${who()}${submitBar("Send membership request")}`;}
   B.querySelectorAll("[data-guide]").forEach(a=>a.onclick=e=>{e.preventDefault();guide();});
-  if(tab==="bulk")bulkHooks();$$("#ctbSubmit").onclick=submit;}
-function curBlock(r){const c=co(r,MAIN)||{};return `<div class="ctb-cur"><b>${E(r.name)}</b> · ${E(r.cls)} · ${E(r.disease)} · ${E(c.chr||r.chr)} ${c.start!=null&&c.start!==""?E((+c.start).toFixed(2))+"–"+E((+c.end).toFixed(2)):(c.peak!=null?E((+c.peak).toFixed(2)):"")} Mb (${E(MAIN)}) · marker ${E(r.marker||"–")} · ${E(srcShort(r.source))} · grade ${E(r.grade)}</div>`;}
+  const sb=$$("#ctbSubmit");if(sb)sb.onclick=submit;prefillWho();}
+async function prefillWho(){try{const u=st.user;if(!u||!u.me||!$$("#cw_name")||g("cw_name"))return;const p=await u.me();if(p&&p.name&&!g("cw_name"))$$("#cw_name").value=p.name;}catch(e){}}
+/* changes between the record and the edit form */
+function editChanges(r){const ch={};EF.forEach(([k])=>{const e=$$("#ef_"+k);if(!e)return;let to=String(e.value||"").trim();const from=r[k]==null?"":String(r[k]).trim();
+  if(k==="disease"&&/^Other/.test(to)){to=g("ef_trait_other");if(!to)return;}
+  if(NUMK.includes(k)){const a=num(from),b=num(to);if(a===b||(a==null&&to===""))return;ch[k]=to!==""&&b==null?{from,to,bad:true}:{from,to:b==null?"":String(b)};return;}
+  if(to!==from)ch[k]={from,to};});return ch;}
+function showDiff(r){const ch=editChanges(r),box=$$("#cx_diff");if(!box)return;EF.forEach(([k])=>{const e=$$("#ef_"+k);if(e)e.classList.toggle("ctb-chg",k in ch);});
+  const L=Object.entries(ch);box.innerHTML=L.length?`<b>You are changing</b><ul>${L.map(([k,v])=>`<li>${E(EFL[k])}: <s>${E(v.from)||"empty"}</s> → <b>${E(v.to)||"empty"}</b>${v.bad?' <span class="req">(not a number)</span>':""}</li>`).join("")}</ul>`:"Nothing changed yet. Edit the fields that are wrong.";}
 const submitBar=l=>`<div class="ctb-foot"><p class="msg" id="ctbMsg" role="status"></p><button type="button" class="btn primary" id="ctbSubmit">${l||"Submit for review"}</button></div>`;
 /* ---- validation ---- */
 const g=id=>{const e=$$("#"+id);return e?String(e.value||"").trim():"";};
 function getWho(errs){const w={name:g("cw_name"),email:g("cw_email").toLowerCase(),affiliation:g("cw_aff"),country:g("cw_country"),orcid:g("cw_orcid"),position:g("cw_pos")};
   if(!w.name)errs.push("your name");if(!EMAIL.test(w.email))errs.push("a valid email");else if(FREE.test(w.email))errs.push("an institutional email (personal webmail is not accepted)");
   if(!w.affiliation)errs.push("your institution");if(!w.country)errs.push("your country");if(w.orcid&&!ORCID.test(w.orcid))errs.push("a valid ORCID or leave it empty");
-  if(!$$("#cw_ok1").checked||!$$("#cw_ok2").checked)errs.push("both confirmations");return w;}
+  const ok=$$("#cw_ok1");if(!ok||!ok.checked)errs.push("the confirmation at the end");return w;}
+function getFiles(errs){const el=$$("#cp_files");const fs=el&&el.files?[...el.files]:[];if(!fs.length){errs.push("a proof file (the page or table that shows the values)");return[];}
+  if(fs.length>MAXN)errs.push("at most "+MAXN+" proof files");if(fs.some(f=>!OKEXT.test(f.name)))errs.push("proof files as PDF, PNG, JPG, CSV or TXT");if(fs.some(f=>f.size>MAXF))errs.push("proof files under 20 MB");return fs;}
+function rangeCheck(m,errs,pre){pre=pre||"";const A=/v2\.1/.test(m.ref||"")?"RefSeq v2.1":/^RefSeq v1/.test(m.ref||"")?"RefSeq v1.0":null;const L=A&&ALEN[A]&&ALEN[A][m.chr];if(!L)return;
+  [["start",m.start],["end",m.end],["peak",m.peak]].forEach(([k,v])=>{const x=num(v);if(x!=null&&(x>L+0.01||x<0))errs.push(pre+"a "+k+" inside chromosome "+m.chr+" (0 to "+L.toFixed(1)+" Mb on "+A+")");});}
 function checkRec(r,errs,pre){pre=pre||"";const need=F.filter(f=>f[2]).map(f=>f[0]);need.forEach(k=>{if(!String(r[k]??"").trim())errs.push(pre+F.find(f=>f[0]===k)[1].toLowerCase());});
   if(r.disease&&/^Other/.test(r.disease)&&!r.trait_other)errs.push(pre+"the other disease or trait");
   if(r.chr&&!CHRS.includes(r.chr))errs.push(pre+"a chromosome from 1A to 7D");
   const s=num(r.start),e=num(r.end),p=num(r.peak);const cmOnly=/cM/.test(r.ref||"");
   if(!cmOnly&&p==null&&(s==null||e==null))errs.push(pre+"a start and end, or a peak position (Mb)");
-  if(cmOnly&&!r.cm)errs.push(pre+"the genetic position (cM)");
+  if(cmOnly&&!r.cm)errs.push(pre+"the genetic position (cM)");if(cmOnly&&!r.marker)errs.push(pre+"the markers (needed to place a cM-only locus)");
   if(s!=null&&e!=null&&e<s)errs.push(pre+"an end that is not before the start");
+  if(r.chr&&r.ref&&!cmOnly)rangeCheck(r,errs,pre);
   if(r.doi&&!DOI.test(r.doi.replace(/^https?:\/\/(dx\.)?doi\.org\//i,"")))errs.push(pre+"a DOI of the form 10.xxxx/…");}
 function readRec(){const r={};F.forEach(([k])=>r[k]=g("cf_"+k));r.doi=r.doi.replace(/^https?:\/\/(dx\.)?doi\.org\//i,"");return r;}
 /* ---- bulk ---- */
@@ -4271,72 +4327,119 @@ function bulkHooks(){$$("#cbTpl").onclick=()=>saveText("WheatBase_submission_tem
     const miss=["name","chr","doi"].filter(k=>!h.includes(k));if(miss.length){$$("#cbOut").innerHTML=`<p class="msg err">The file is missing the column(s): ${E(miss.join(", "))}. Use the template.</p>`;return;}
     CUR.bulk=rows.map(r=>{const o={};h.forEach((k,i)=>o[k]=(r[i]||"").trim());o.doi=(o.doi||"").replace(/^https?:\/\/(dx\.)?doi\.org\//i,"");const er=[];checkRec(o,er);o._err=er;return o;}).filter(o=>o.name!==EXAMPLE.name);
     const bad=CUR.bulk.filter(o=>o._err.length).length;
-    $$("#cbOut").innerHTML=`<p class="small">${CUR.bulk.length} record(s) read; ${bad?`<b class="req">${bad} need fixing</b> (see the last column), then upload again.`:"all complete."}</p><div class="tscroll" style="max-height:260px"><table class="tbl"><thead><tr><th>#</th><th>Name</th><th>Class</th><th>Trait/Character</th><th>Chr</th><th>Position</th><th>DOI</th><th>Check</th></tr></thead><tbody>${CUR.bulk.map((o,i)=>`<tr><td>${i+1}</td><td>${E(o.name)}</td><td>${E(o.cls)}</td><td>${E(o.disease)}</td><td>${E(o.chr)}</td><td class="num">${E(o.start||o.peak||o.cm)}${o.end?"–"+E(o.end):""}</td><td>${E(o.doi)}</td><td class="${o._err.length?"req":""}">${o._err.length?E("needs "+o._err.join(", ")):"ok"}</td></tr>`).join("")}</tbody></table></div>`;};}
+    $$("#cbOut").innerHTML=`<p class="small">${CUR.bulk.length} record(s) read; ${bad?`<b class="req">${bad} need fixing</b> (see the last column), then upload again.`:"all complete."}</p><div class="tscroll" style="max-height:260px"><table class="tbl"><thead><tr><th>#</th><th>Name</th><th>Type</th><th>Trait/Character</th><th>Chr</th><th>Position</th><th>DOI</th><th>Check</th></tr></thead><tbody>${CUR.bulk.map((o,i)=>`<tr><td>${i+1}</td><td>${E(o.name)}</td><td>${E(o.cls)}</td><td>${E(o.disease)}</td><td>${E(o.chr)}</td><td class="num">${E(o.start||o.peak||o.cm)}${o.end?"–"+E(o.end):""}</td><td>${E(o.doi)}</td><td class="${o._err.length?"req":""}">${o._err.length?E("needs "+o._err.join(", ")):"ok"}</td></tr>`).join("")}</tbody></table></div>`;};}
 function guide(){close();location.hash="#about";setTimeout(()=>{const a=document.getElementById("ctbFormat");if(a)a.scrollIntoView({behavior:"smooth"});},250);}
 /* ---- submit ---- */
-async function submit(){const msg=$$("#ctbMsg");msg.className="msg";const errs=[];const w=getWho(errs);let sub={type:CUR.tab,contributor:w,submitted:new Date().toISOString(),status:"pending",atlas_release:"v1.0"};
-  if(CUR.tab==="new"){const r=readRec();checkRec(r,errs);sub.records=[r];}
-  if(CUR.tab==="fix"){const id=g("cx_id");if(!st.reports[id])errs.push("an existing record ID");if(!g("cx_field"))errs.push("what is wrong");if(!g("cx_new"))errs.push("the correct value");if(!g("cx_why"))errs.push("an explanation");
-    const ev={citation:g("cf_citation"),doi:g("cf_doi").replace(/^https?:\/\/(dx\.)?doi\.org\//i,""),location:g("cf_location")};if(!ev.citation)errs.push("the citation");if(!DOI.test(ev.doi))errs.push("a DOI");if(!ev.location)errs.push("where in the paper");
-    const r=st.reports[id];sub.correction={record_id:id,record_name:r?r.name:"",field:g("cx_field"),current:r?{chr:r.chr,start:r.start,end:r.end,peak:r.peak,ref:r.ref,marker:r.marker,name:r.name,disease:r.disease,cls:r.cls,source:r.source}:null,proposed:g("cx_new"),reason:g("cx_why")};sub.evidence=ev;}
-  if(CUR.tab==="bulk"){if(!CUR.bulk.length)errs.push("an uploaded CSV with at least one record");else if(CUR.bulk.some(o=>o._err.length))errs.push("all rows complete (fix the rows marked in the table)");sub.records=CUR.bulk.map(o=>{const c={...o};delete c._err;return c;});}
-  if(CUR.tab==="join"){sub.membership={expertise:[...document.querySelectorAll(".cj_exp:checked")].map(x=>x.value),traits:g("cj_traits"),curate:g("cj_cur"),message:g("cj_msg")};}
+async function submit(){const msg=$$("#ctbMsg"),btn=$$("#ctbSubmit");msg.className="msg";msg.textContent="";const errs=[];const w=getWho(errs);const sub={type:CUR.tab,contributor:w,submitted:new Date().toISOString(),status:"pending",atlas_release:"v1.0"};let files=[];
+  if(CUR.tab==="new"){const r=readRec();checkRec(r,errs);sub.records=[r];files=getFiles(errs);}
+  if(CUR.tab==="edit"){const r=CUR.rec;files=getFiles(errs);
+    if(!r)errs.push("the record to edit");else{const all=editChanges(r),ch={};const bad=[];Object.entries(all).forEach(([k,v])=>{if(v.bad)bad.push(EFL[k]);else ch[k]={from:v.from,to:v.to};});
+      if(bad.length)errs.push("numbers in "+bad.join(", "));const flag=g("cx_flag");
+      if(!Object.keys(ch).length&&!flag&&!bad.length)errs.push("a change to the record, or a choice under “No field to edit”");
+      ["name","cls","disease","chr"].forEach(k=>{if(ch[k]&&ch[k].to==="")errs.push("a value for "+EFL[k].toLowerCase());});
+      if(ch.chr&&!CHRS.includes(ch.chr.to))errs.push("a chromosome from 1A to 7D");
+      const m={chr:r.chr,ref:r.ref,start:r.start,end:r.end,peak:r.peak};for(const k in ch)if(k in m)m[k]=ch[k].to;rangeCheck(m,errs);
+      const ev={citation:g("cf_citation"),doi:g("cf_doi").replace(/^https?:\/\/(dx\.)?doi\.org\//i,""),location:g("cf_location")};if(!DOI.test(ev.doi))errs.push("the DOI of the paper");if(!ev.location)errs.push("where in the paper");
+      sub.edit={record_id:r.id,record_name:r.name,changes:ch,flag,reason:g("cx_why")};sub.evidence=ev;}}
+  if(CUR.tab==="bulk"){if(!CUR.bulk.length)errs.push("an uploaded CSV with at least one record");else if(CUR.bulk.some(o=>o._err.length))errs.push("all rows complete (fix the rows marked in the table)");sub.records=CUR.bulk.map(o=>{const c={...o};delete c._err;return c;});files=getFiles(errs);}
+  if(CUR.tab==="join"){sub.membership={expertise:[...document.querySelectorAll(".cj_exp:checked")].map(x=>x.value),traits:g("cj_traits"),message:""};}
   if(errs.length){msg.className="msg err";msg.textContent="Please give "+[...new Set(errs)].join("; ")+".";return;}
   sub.id="SUB-"+sub.submitted.slice(0,10).replace(/-/g,"")+"-"+Math.random().toString(36).slice(2,7).toUpperCase();
-  /* 1. inside the Claude atlas, signed-in contributors write straight to the review queue */
-  if(st.db&&st.uid){try{const ref=st.db.doc("submissions/"+st.uid);const cur=await ref.get();const items=(cur.exists&&Array.isArray(cur.data().items))?cur.data().items.slice():[];items.push(sub);await ref.set({items,updated:sub.submitted});
-      $$("#ctbBody").innerHTML=done(sub,true);return;}catch(e){/* not permitted here: fall back to email */}}
+  btn.disabled=true;
+  /* 1. inside the Claude atlas, signed-in contributors write straight to the review queue; the proof files are uploaded first */
+  if(st.db&&st.uid){const A=files.length?await ns("assets"):true;
+    if(A){try{if(files.length){msg.textContent="Uploading the proof…";sub.proof=[];for(const f of files){const u=await A.upload(f);sub.proof.push({id:u.id,name:f.name,size:f.size,type:u.contentType||f.type||""});}}
+      const ref=st.db.doc("submissions/"+st.uid);const cur=await ref.get();const items=(cur.exists&&Array.isArray(cur.data().items))?cur.data().items.slice():[];items.push(sub);await ref.set({items,updated:sub.submitted});
+      $$("#ctbBody").innerHTML=done(sub,true);return;}catch(e){msg.className="msg err";msg.textContent="Could not send it from here ("+(e&&e.message||e)+"). Use the email route below.";delete sub.proof;}}}
   /* 2. on the public website: send by email from the institutional address, with the proof attached */
+  sub.proof_files=files.map(f=>f.name);
   $$("#ctbBody").innerHTML=done(sub,false);const body=mailBody(sub);
   $$("#ctbMail").href=`mailto:${CURATOR}?subject=${encodeURIComponent("WheatBase submission "+sub.id)}&body=${encodeURIComponent(body.length>1800?body.slice(0,1800)+"\n\n[Full submission in the attached JSON file]":body)}`;
   $$("#ctbJson").onclick=()=>saveText(sub.id+".json",JSON.stringify(sub,null,1));
   $$("#ctbCopy").onclick=async()=>{try{await navigator.clipboard.writeText(body+"\n\n"+JSON.stringify(sub));$$("#ctbCopy").textContent="Copied";}catch(e){}};}
-function mailBody(s){const w=s.contributor;let t=`WheatBase submission ${s.id} (${({new:"new record",fix:"correction",bulk:"bulk upload",join:"consortium membership"})[s.type]})\n\nFrom: ${w.name}, ${w.position||""} ${w.affiliation}, ${w.country}\nEmail: ${w.email}${w.orcid?"\nORCID: "+w.orcid:""}\n\n`;
-  (s.records||[]).forEach((r,i)=>{t+=`Record ${i+1}: ${r.name} | ${r.cls} | ${r.disease}${r.trait_other?" ("+r.trait_other+")":""} | ${r.chr} | ${r.start||""}-${r.end||""} peak ${r.peak||""} Mb (${r.ref}) ${r.cm?"| "+r.cm:""}\n  marker: ${r.marker}\n  source: ${r.citation} doi:${r.doi} (${r.location})\n`;});
-  if(s.correction){t+=`Correction of ${s.correction.record_id} (${s.correction.record_name}): ${s.correction.field}\n  correct value: ${s.correction.proposed}\n  reason: ${s.correction.reason}\n  evidence: ${s.evidence.citation} doi:${s.evidence.doi} (${s.evidence.location})\n`;}
-  if(s.membership){t+=`Expertise: ${s.membership.expertise.join(", ")}\nTraits: ${s.membership.traits}\nCuration: ${s.membership.curate}\n${s.membership.message}\n`;}
-  return t+`\nPlease attach the paper or supplementary file that shows these values.`;}
-function done(s,stored){return stored?`<div class="ctb-done"><h3>Thank you, your submission is in the review queue</h3><p>Reference <b class="mono">${E(s.id)}</b>. The curator checks it against the source and you will be contacted at <b>${E(s.contributor.email)}</b>. Nothing changes in the atlas until it is approved.</p><button type="button" class="btn" onclick="document.getElementById('ctbModal').hidden=true">Close</button></div>`
-  :`<div class="ctb-done"><h3>Last step: send your submission by email</h3><p>Reference <b class="mono">${E(s.id)}</b>. Send it <b>from ${E(s.contributor.email)}</b> (this confirms your institutional address) to <b class="mono">${CURATOR}</b>, and <b>attach the proof</b>: the paper or the supplementary file with the values${s.type==="bulk"?", and your filled CSV":""}.</p>
-   <ol class="small"><li><a class="btn primary" id="ctbMail" href="#">Open email with the submission</a> (if no email app opens, copy the text below).</li><li><button type="button" class="btn" id="ctbJson">Download submission file (.json)</button> and attach it to the email.</li><li><button type="button" class="btn" id="ctbCopy">Copy submission text</button></li></ol>
-   <p class="small muted">The curator checks every submission against its source. Approved records appear in the next atlas update with your name as contributor.</p></div>`;}
-/* ---- curator review (owner and editors of the Claude atlas) ---- */
+const TYPEN={new:"new record",edit:"edit",fix:"correction",bulk:"bulk upload",join:"group membership"};
+function mailBody(s){const w=s.contributor;let t=`WheatBase submission ${s.id} (${TYPEN[s.type]})\n\nFrom: ${w.name}, ${w.position||""} ${w.affiliation}, ${w.country}\nEmail: ${w.email}${w.orcid?"\nORCID: "+w.orcid:""}\n\n`;
+  (s.records||[]).forEach((r,i)=>{t+=`Record ${i+1}: ${r.name} | ${r.cls} | ${r.disease}${r.trait_other?" ("+r.trait_other+")":""} | ${r.chr} | ${r.start||""}-${r.end||""} peak ${r.peak||""} Mb (${r.ref}) ${r.cm?"| "+r.cm:""}\n  marker: ${r.marker||""}\n  source: ${r.citation||""} doi:${r.doi} (${r.location})\n`;});
+  if(s.edit){t+=`Edit of ${s.edit.record_id} (${s.edit.record_name})\n`;Object.entries(s.edit.changes||{}).forEach(([k,v])=>{t+=`  ${EFL[k]||k}: ${v.from||"empty"} -> ${v.to||"empty"}\n`;});if(s.edit.flag)t+=`  reported: ${FLAGTXT[s.edit.flag]}\n`;if(s.edit.reason)t+=`  why: ${s.edit.reason}\n`;t+=`  evidence: ${s.evidence.citation||""} doi:${s.evidence.doi} (${s.evidence.location})\n`;}
+  if(s.membership){t+=`Expertise: ${s.membership.expertise.join(", ")}\nTraits: ${s.membership.traits}\n`;}
+  if(s.proof_files&&s.proof_files.length)t+=`\nProof files to attach: ${s.proof_files.join(", ")}\n`;
+  return t+`\nPlease attach the paper page or supplementary file that shows these values.`;}
+function done(s,stored){return stored?`<div class="ctb-done"><h3>Thank you, your submission is with the curator</h3><p>Reference <b class="mono">${E(s.id)}</b>. The curator checks it against your proof and you will be contacted at <b>${E(s.contributor.email)}</b>. Nothing changes in the atlas until it is approved.</p><button type="button" class="btn" onclick="document.getElementById('ctbModal').hidden=true">Close</button></div>`
+  :`<div class="ctb-done"><h3>Last step: send it by email with the proof</h3><p>Reference <b class="mono">${E(s.id)}</b>. Send it <b>from ${E(s.contributor.email)}</b> (this confirms your institutional address) to <b class="mono">${CURATOR}</b> and <b>attach your proof file${(s.proof_files||[]).length>1?"s":""}</b>${(s.proof_files||[]).length?": "+E(s.proof_files.join(", ")):""}.</p>
+   <ol class="small"><li><a class="btn primary" id="ctbMail" href="#">Open email with the submission</a> (if no email app opens, copy the text below).</li><li><button type="button" class="btn" id="ctbJson">Download submission file (.json)</button> and attach it too.</li><li><button type="button" class="btn" id="ctbCopy">Copy submission text</button></li></ol>
+   <p class="small muted">Approved changes appear at the next automatic update, with your name as contributor.</p></div>`;}
+/* ---- curator review (owner of the Claude atlas) ---- */
 async function loadQueue(){const out=[];if(!st.db)return out;try{const q=await st.db.collection("submissions").get();q.docs.forEach(d=>{const x=d.data()||{};(x.items||[]).forEach((it,i)=>out.push({...it,_doc:d.id,_i:i}));});}catch(e){}return out;}
 async function setStatus(it,status,note){const ref=st.db.doc("submissions/"+it._doc);const cur=await ref.get();const items=(cur.exists&&cur.data().items||[]).slice();const i=items.findIndex(x=>x.id===it.id);const upd={...it,status,reviewed:new Date().toISOString(),review_note:note||""};delete upd._doc;delete upd._i;if(i>=0)items[i]=upd;else items.push(upd);await ref.set({items,updated:upd.reviewed});}
 function sourceFor(r){const doi=(r.doi||"").toLowerCase();const hit=Object.entries(st.sources).find(([k,s])=>doi&&(s.url||"").toLowerCase().includes(doi));return hit?hit[0]:null;}
-async function approve(it,grades){const now=new Date().toISOString();const credit=`${it.contributor.name} (${it.contributor.affiliation})`;
-  if(it.type==="join"){await st.db.doc("members/"+it.id).set({name:it.contributor.name,institution:it.contributor.affiliation,country:it.contributor.country,position:it.contributor.position||"",orcid:it.contributor.orcid||"",expertise:(it.membership.expertise||[]).join(", "),traits:it.membership.traits||"",joined:now.slice(0,10)});logChange("approved consortium member",credit,it.id);return;}
+function dupOf(r){const nm=String(r.name||"").trim().toLowerCase();if(!nm)return null;const sid=sourceFor(r);for(const id in st.reports){const x=st.reports[id];if(String(x.name||"").trim().toLowerCase()===nm&&(!sid||x.source===sid))return x;}return null;}
+async function approve(it,grades){const now=new Date().toISOString();const w=it.contributor||{};const credit=`${w.name} (${w.affiliation})`;const cid=cidOf(w.email);
+  /* every approval also leaves a small record in "approved": the automatic website update reads it (no emails in it) */
+  const queue=(kind,id,data)=>st.db.doc("approved/"+String(it.id).replace(/[^A-Za-z0-9_-]/g,"_")+"_"+String(id).replace(/[^A-Za-z0-9_-]/g,"_")).set({kind,id,sub:it.id,at:now,applied:false,cid,by:credit,...data});
+  if(it.type==="join"){await st.db.doc("members/"+it.id).set({name:w.name,institution:w.affiliation,country:w.country,position:w.position||"",orcid:w.orcid||"",expertise:(it.membership.expertise||[]).join(", "),traits:it.membership.traits||"",joined:now.slice(0,10)});logChange("approved group member",credit,it.id);return;}
+  if(it.type==="edit"){const E0=it.edit||{};const id=E0.record_id;if(window.__FAST){try{ensureRecord(id);}catch(e){}}const r=st.reports[id];if(!r)throw new Error("record not found");
+    const ch=E0.changes||{},keys=Object.keys(ch);if(!keys.length){await queue("flag",id,{flag:E0.flag||"",why:E0.reason||"",doi:(it.evidence||{}).doi||""});logChange("noted report (community)",`${r.name}: ${FLAGTXT[E0.flag]||"flag"} (${it.id})`,id);return "noted, no field changed";}
+    const patch={},base={chr:r.chr,ref:r.ref,start:r.start??null,end:r.end??null,peak:r.peak??null};
+    keys.forEach(k=>{patch[k]=NUMK.includes(k)?(ch[k].to===""?null:num(ch[k].to)):ch[k].to;});
+    if(["chr","ref","start","end","peak"].some(k=>k in patch))patch.asm={_note:"position edited; conversion pending"};
+    const ce=Array.isArray(r.ce)?r.ce.slice():[];ce.push({sub:it.id,at:now.slice(0,10),by:credit,cid,fields:keys,doi:(it.evidence||{}).doi||"",where:(it.evidence||{}).location||"",flag:E0.flag||"",why:E0.reason||""});
+    patch.ce=ce;patch.updated_at=now;patch.updated_by=st.uid;
+    const ref=st.db.doc("reports/"+id);const cur=await ref.get();if(cur.exists)await ref.update(patch);else await ref.set(patch);
+    Object.assign(r,patch);st.reports[id]=r;lnBump();await queue("edit",id,{patch,base});logChange("edited (community)",`${r.name} (${keys.join(", ")}) from ${credit}`,id);return id;}
   if(it.type==="fix"){const r=st.reports[it.correction.record_id];if(!r)throw new Error("record not found");const nr={...stripMeta(r)};nr.note=(nr.note?nr.note+" ":"")+`Correction submitted by ${credit} on ${it.submitted.slice(0,10)} (${it.id}): ${it.correction.field}: ${it.correction.proposed}. Evidence: ${it.evidence.citation}, doi:${it.evidence.doi}, ${it.evidence.location}. Approved ${now.slice(0,10)}; edit the fields below to apply the corrected values.`;
     nr.updated_at=now;nr.updated_by=st.uid;await st.db.doc("reports/"+r.id).set(nr);st.reports[r.id]=nr;lnBump();logChange("noted correction",`${r.name} (${it.id})`,r.id);return r.id;}
-  const ids=[];for(const [i,r] of (it.records||[]).entries()){let src=sourceFor(r);if(!src){src="S"+Date.now().toString(36)+i;await st.db.doc("sources/"+src).set({citation:r.citation,url:"https://doi.org/"+r.doi,created_by:st.uid,created_at:now});st.sources[src]={citation:r.citation,url:"https://doi.org/"+r.doi};}
+  const ids=[];for(const [i,r] of (it.records||[]).entries()){let src=sourceFor(r),srcDoc=null;if(!src){src="S"+Date.now().toString(36)+i;srcDoc={citation:r.citation||("doi:"+r.doi),url:"https://doi.org/"+r.doi,created_by:st.uid,created_at:now};await st.db.doc("sources/"+src).set(srcDoc);st.sources[src]={citation:srcDoc.citation,url:srcDoc.url};}
     const id="CM"+Date.now().toString(36).toUpperCase()+i;const dis=/^Other/.test(r.disease)?(r.trait_other||"Other"):r.disease;const rf=/cM/.test(r.ref)?"RefSeq v1.0":(/^Other/.test(r.ref)?"RefSeq v1.0":r.ref);
-    const rec={id,name:r.name,cls:r.cls,disease:dis,chr:r.chr,start:num(r.start),end:num(r.end),peak:num(r.peak),ref:rf,marker:r.marker,pve:r.pve||"",stat:r.stat||"",effect:r.effect||"",source:src,grade:grades[i]||"B",curation:"community",
+    const rec={id,name:r.name,cls:r.cls,disease:dis,chr:r.chr,start:num(r.start),end:num(r.end),peak:num(r.peak),ref:rf,marker:r.marker||"",pve:r.pve||"",stat:r.stat||"",effect:r.effect||"",source:src,grade:grades[i]||"B",curation:"community",
       evidence:r.location,note:`Community contribution by ${credit}, submitted ${it.submitted.slice(0,10)} (${it.id}); approved by the curator ${now.slice(0,10)}.${r.population?" Population: "+r.population+".":""}${r.cm?" Genetic position: "+r.cm+".":""}${r.env?" Environments: "+r.env+".":""}${r.note?" "+r.note:""}`,
-      contributor:credit,asm:{_note:"position from contributor; conversion pending"},created_at:now,created_by:st.uid};
-    await st.db.doc("reports/"+id).set(rec);st.reports[id]=rec;lnBump();ids.push(id);logChange("added (community)",`${rec.name} (${rec.disease}, ${rec.chr}) from ${credit}`,id);}
+      contributor:credit,contributor_id:cid,asm:{_note:"position from contributor; conversion pending"},created_at:now,created_by:st.uid};
+    await st.db.doc("reports/"+id).set(rec);st.reports[id]=rec;lnBump();await queue("new",id,{record:rec,source:srcDoc?{id:src,...srcDoc}:null,cm:r.cm||"",marker_seq:r.marker_seq||""});ids.push(id);logChange("added (community)",`${rec.name} (${rec.disease}, ${rec.chr}) from ${credit}`,id);}
   return ids.join(", ");}
+function proofLinks(it){const P=(it.proof||[]).map(p=>`<a href="/_blob/${E(p.id)}" target="_blank" rel="noopener">${E(p.name)}</a>`);if(P.length)return P.join(", ");return it.proof_files&&it.proof_files.length?`<span class="muted">attached to the email: ${E(it.proof_files.join(", "))}</span>`:`<span class="req">no proof file</span>`;}
+function card(it,k){const w=it.contributor||{};const inst=EMAIL.test(w.email||"")&&!FREE.test(w.email||"");const known=new Set(DIS.map(d=>d[0]));
+  const recs=(it.records||[]).map((r,i)=>{const d=dupOf(r);return `<tr><td>${E(r.name)}${d?` <span class="pill g-C" title="Same name and paper as record ${E(d.id)}">possible duplicate of ${E(d.id)}</span>`:""}</td><td>${E(r.cls)}</td><td>${E(r.disease)}${r.trait_other?" ("+E(r.trait_other)+")":""}${r.disease&&!/^Other/.test(r.disease)&&!known.has(r.disease)?' <span class="pill g-C">not in the atlas list</span>':""}</td><td>${E(r.chr)}</td><td class="num">${E(r.start)}${r.end?"–"+E(r.end):""}${r.peak?" ("+E(r.peak)+")":""} ${E(r.ref)}${r.cm?" · "+E(r.cm):""}</td><td>${E(r.marker)}</td><td><a href="https://doi.org/${E(r.doi)}" target="_blank" rel="noopener">${E(r.doi)}</a> · ${E(r.location)}</td><td><select class="rv-grade" aria-label="Grade for ${E(r.name)}">${["A","B","C","D"].map(x=>`<option${x==="B"?" selected":""}>${x}</option>`).join("")}</select></td></tr>`;}).join("");
+  const ed=it.edit?`<p class="small"><b>Edit of ${E(it.edit.record_id)}</b> (${E(it.edit.record_name)})</p>${Object.keys(it.edit.changes||{}).length?`<table class="tbl"><thead><tr><th>Field</th><th>Current</th><th>Proposed</th></tr></thead><tbody>${Object.entries(it.edit.changes).map(([f,v])=>`<tr><td>${E(EFL[f]||f)}</td><td>${E(v.from)||"–"}</td><td><b>${E(v.to)||"–"}</b></td></tr>`).join("")}</tbody></table>`:""}${it.edit.flag?`<p class="small"><b>Reported:</b> this record is ${E(FLAGTXT[it.edit.flag]||it.edit.flag)}. Approving only notes the report; you decide what to do with the record.</p>`:""}${it.edit.reason?`<p class="small">Why: ${E(it.edit.reason)}</p>`:""}<p class="small">Evidence: ${E((it.evidence||{}).citation||"")} <a href="https://doi.org/${E((it.evidence||{}).doi)}" target="_blank" rel="noopener">${E((it.evidence||{}).doi)}</a> · ${E((it.evidence||{}).location)}</p>`:"";
+  return `<div class="rv-card panel"><div class="row" style="justify-content:space-between"><b>${E(it.id)}</b><span class="small muted">${E(({new:"New record",edit:"Edit",fix:"Correction",bulk:"Bulk upload",join:"Group membership"})[it.type]||it.type)} · ${E((it.submitted||"").slice(0,10))}</span></div>
+   <p class="small">${E(w.name)} · ${E(w.position||"")} ${E(w.affiliation)}, ${E(w.country)} · <span class="mono">${E(w.email)}</span> <span class="pill ${inst?"g-A":"g-B"}">${inst?"institutional domain":"check email"}</span>${w.orcid?` · <a href="https://orcid.org/${E(w.orcid.replace(/^https:\/\/orcid\.org\//,""))}" target="_blank" rel="noopener">ORCID</a>`:""}</p>
+   ${recs?`<div class="tscroll" style="max-height:240px"><table class="tbl"><thead><tr><th>Name</th><th>Type</th><th>Trait/Character</th><th>Chr</th><th>Position</th><th>Marker</th><th>Proof</th><th>Grade</th></tr></thead><tbody>${recs}</tbody></table></div>`:""}
+   ${ed}
+   ${it.correction?`<p class="small"><b>Correction of ${E(it.correction.record_id)}</b> (${E(it.correction.record_name)}) · ${E(it.correction.field)}<br>Correct value: ${E(it.correction.proposed)}<br>Reason: ${E(it.correction.reason)}<br>Proof: ${E(it.evidence.citation)} · <a href="https://doi.org/${E(it.evidence.doi)}" target="_blank" rel="noopener">${E(it.evidence.doi)}</a> · ${E(it.evidence.location)}</p>`:""}
+   ${it.membership?`<p class="small">Expertise: ${E(it.membership.expertise.join(", "))} · Traits/Characters: ${E(it.membership.traits)}${it.membership.message?"<br>"+E(it.membership.message):""}</p>`:""}
+   ${it.type!=="join"?`<p class="small"><b>Proof files:</b> ${proofLinks(it)}</p>`:""}
+   <div class="row" style="gap:8px;align-items:center;margin-top:6px"><button type="button" class="btn primary" data-rv="ok" data-k="${k}">${it.edit&&!Object.keys(it.edit.changes||{}).length?"Mark as handled":"Approve"}</button><input class="rv-why" type="text" placeholder="Reason, if rejecting" style="flex:1;min-width:160px"><button type="button" class="btn danger" data-rv="no" data-k="${k}">Reject</button></div><p class="rv-msg msg"></p></div>`;}
 async function review(){const m=modal();m.hidden=false;document.querySelectorAll("#ctbModal [data-ct]").forEach(b=>b.classList.remove("on"));$$("#ctbTitle").textContent="Review submissions";m.querySelector(".ctb-tabs").hidden=true;const B=$$("#ctbBody");B.innerHTML=`<p class="small muted">Loading the queue…</p>`;
   const q=await loadQueue();const pend=q.filter(x=>x.status==="pending"),old=q.filter(x=>x.status!=="pending");
-  B.innerHTML=`<p class="small">Submissions sent through the Claude atlas arrive here. Submissions emailed from the public website can be loaded with their .json file. Approving writes the record to the live atlas; check the values against the attached proof first.</p>
-  <div class="row" style="gap:8px;margin:6px 0 12px"><label class="btn" style="cursor:pointer">Load emailed submission (.json)<input type="file" id="rvFile" accept=".json,application/json" hidden></label></div>
+  B.innerHTML=`<p class="small">Submissions sent through the Claude atlas arrive here with their proof files. Check the values against the proof, then approve. Approving changes the Claude atlas at once and queues the change for the website update. Members cannot delete anything.</p>
+  <div class="row" style="gap:8px;margin:6px 0 12px"><button type="button" class="btn" id="rvSum">Contribution summary</button><label class="btn" style="cursor:pointer">Load emailed submission (.json)<input type="file" id="rvFile" accept=".json,application/json" hidden></label></div>
   <h3 style="font-size:15px">Pending (${pend.length})</h3><div id="rvList">${pend.map((it,k)=>card(it,k)).join("")||'<p class="small muted">No pending submissions.</p>'}</div>
   ${old.length?`<details style="margin-top:12px"><summary class="small">Reviewed (${old.length})</summary>${old.map(it=>`<p class="small">${E(it.id)} · ${E(it.type)} · ${E(it.contributor&&it.contributor.name)} · <b>${E(it.status)}</b> ${E(it.review_note||"")}</p>`).join("")}</details>`:""}`;
+  $$("#rvSum").onclick=()=>summary(q);
   const bind=(list)=>B.querySelectorAll("[data-rv]").forEach(b=>b.onclick=async()=>{const it=list[b.dataset.k];const act=b.dataset.rv;const out=b.closest(".rv-card").querySelector(".rv-msg");b.disabled=true;
-    try{if(act==="ok"){const grades=[...b.closest(".rv-card").querySelectorAll(".rv-grade")].map(s=>s.value);const res=await approve(it,grades);if(it._doc)await setStatus(it,"approved",res?"records "+res:"");else await st.db.doc("submissions/_emailed").get().then(async c=>{const items=(c.exists&&c.data().items||[]).slice();items.push({...it,status:"approved",reviewed:new Date().toISOString(),review_note:res||""});await st.db.doc("submissions/_emailed").set({items});});out.className="rv-msg msg ok";out.textContent="Approved"+(res?" · "+res:"")+". Use Export for GitHub to update the public website.";renderAll&&renderAll();}
+    try{if(act==="ok"){const grades=[...b.closest(".rv-card").querySelectorAll(".rv-grade")].map(s=>s.value);const res=await approve(it,grades);if(it._doc)await setStatus(it,"approved",res?"records "+res:"");else await st.db.doc("submissions/_emailed").get().then(async c=>{const items=(c.exists&&c.data().items||[]).slice();items.push({...it,status:"approved",reviewed:new Date().toISOString(),review_note:res||""});await st.db.doc("submissions/_emailed").set({items});});out.className="rv-msg msg ok";out.textContent="Approved"+(res?" · "+res:"")+". The Claude atlas shows it now; the website follows at the next automatic update.";renderAll&&renderAll();}
       else{const why=b.closest(".rv-card").querySelector(".rv-why").value.trim();if(it._doc)await setStatus(it,"rejected",why);out.className="rv-msg msg";out.textContent="Rejected. Tell the contributor at "+it.contributor.email+(why?": "+why:"");}}
-    catch(e){out.className="rv-msg msg err";out.textContent="Could not save: "+(e.message||e)+". Only the owner or editors can approve.";b.disabled=false;}});
+    catch(e){out.className="rv-msg msg err";out.textContent="Could not save: "+(e.message||e)+". Only the owner can approve.";b.disabled=false;}});
   bind(pend);
-  $$("#rvFile").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const it=JSON.parse(await f.text());if(!it.id||!it.contributor)throw new Error("not a WheatBase submission file");$$("#rvList").insertAdjacentHTML("afterbegin",card(it,"e"));const list={e:it};B.querySelectorAll('[data-k="e"]').forEach(b=>b.onclick=null);bind(Object.assign([],pend,{e:it}));}catch(err){alertBox(err.message);}};}
+  $$("#rvFile").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const it=JSON.parse(await f.text());if(!it.id||!it.contributor)throw new Error("not a WheatBase submission file");$$("#rvList").insertAdjacentHTML("afterbegin",card(it,"e"));bind(Object.assign([],pend,{e:it}));}catch(err){alertBox(err.message);}};}
 function alertBox(t){$$("#rvList").insertAdjacentHTML("afterbegin",`<p class="msg err">${E(t)}</p>`);}
-function card(it,k){const w=it.contributor||{};const inst=EMAIL.test(w.email||"")&&!FREE.test(w.email||"");
-  const recs=(it.records||[]).map((r,i)=>`<tr><td>${E(r.name)}</td><td>${E(r.cls)}</td><td>${E(r.disease)}${r.trait_other?" ("+E(r.trait_other)+")":""}</td><td>${E(r.chr)}</td><td class="num">${E(r.start)}${r.end?"–"+E(r.end):""}${r.peak?" ("+E(r.peak)+")":""} ${E(r.ref)}${r.cm?" · "+E(r.cm):""}</td><td>${E(r.marker)}</td><td><a href="https://doi.org/${E(r.doi)}" target="_blank" rel="noopener">${E(r.doi)}</a> · ${E(r.location)}</td><td><select class="rv-grade" aria-label="Grade for ${E(r.name)}">${["A","B","C","D"].map(x=>`<option${x==="B"?" selected":""}>${x}</option>`).join("")}</select></td></tr>`).join("");
-  return `<div class="rv-card panel"><div class="row" style="justify-content:space-between"><b>${E(it.id)}</b><span class="small muted">${E(({new:"New record",fix:"Correction",bulk:"Bulk upload",join:"Consortium membership"})[it.type]||it.type)} · ${E((it.submitted||"").slice(0,10))}</span></div>
-   <p class="small">${E(w.name)} · ${E(w.position||"")} ${E(w.affiliation)}, ${E(w.country)} · <span class="mono">${E(w.email)}</span> <span class="pill ${inst?"g-A":"g-B"}">${inst?"institutional domain":"check email"}</span>${w.orcid?` · <a href="https://orcid.org/${E(w.orcid.replace(/^https:\/\/orcid\.org\//,""))}" target="_blank" rel="noopener">ORCID</a>`:""}</p>
-   ${recs?`<div class="tscroll" style="max-height:240px"><table class="tbl"><thead><tr><th>Name</th><th>Class</th><th>Trait/Character</th><th>Chr</th><th>Position</th><th>Marker</th><th>Proof</th><th>Grade</th></tr></thead><tbody>${recs}</tbody></table></div>`:""}
-   ${it.correction?`<p class="small"><b>Correction of ${E(it.correction.record_id)}</b> (${E(it.correction.record_name)}) · ${E(it.correction.field)}<br>Correct value: ${E(it.correction.proposed)}<br>Reason: ${E(it.correction.reason)}<br>Proof: ${E(it.evidence.citation)} · <a href="https://doi.org/${E(it.evidence.doi)}" target="_blank" rel="noopener">${E(it.evidence.doi)}</a> · ${E(it.evidence.location)}</p>`:""}
-   ${it.membership?`<p class="small">Expertise: ${E(it.membership.expertise.join(", "))} · Traits/Characters: ${E(it.membership.traits)} · Curation: ${E(it.membership.curate)}<br>${E(it.membership.message)}</p>`:""}
-   <div class="row" style="gap:8px;align-items:center;margin-top:6px"><button type="button" class="btn primary" data-rv="ok" data-k="${k}">Approve</button><input class="rv-why" type="text" placeholder="Reason, if rejecting" style="flex:1;min-width:160px"><button type="button" class="btn danger" data-rv="no" data-k="${k}">Reject</button></div><p class="rv-msg msg"></p></div>`;}
-/* ---- consortium members (About) ---- */
+/* ---- who contributed how much (counts come from the approved records, so the website and the Claude atlas agree) ---- */
+function contribStats(){const m=new Map();const get=(k,by)=>{let o=m.get(k);if(!o){o={key:k,by:by||k,added:0,edited:0,fields:0,first:"",last:""};m.set(k,o);}return o;};
+  const day=(o,d)=>{d=String(d||"").slice(0,10);if(!d)return;if(!o.first||d<o.first)o.first=d;if(d>o.last)o.last=d;};
+  for(const id in st.reports){const r=st.reports[id];
+    if(r.contributor&&r.curation==="community"){const o=get(r.contributor_id||r.contributor,r.contributor);o.added++;day(o,r.created_at);}
+    if(Array.isArray(r.ce))r.ce.forEach(e=>{if(!(e.fields&&e.fields.length))return;const o=get(e.cid||e.by,e.by);o.edited++;o.fields+=e.fields.length;day(o,e.at);});}
+  return [...m.values()];}
+function contribRows(w){w=w||{add:1,edit:0.5};return contribStats().map(o=>({...o,pts:o.added*w.add+o.edited*w.edit})).sort((a,b)=>b.pts-a.pts||b.added-a.added||b.edited-a.edited||a.by.localeCompare(b.by));}
+function contribTable(w){const L=contribRows(w);if(!L.length)return `<p class="small muted">No approved contributions yet.</p>`;
+  return `<div class="tscroll" style="max-height:none"><table class="tbl"><thead><tr><th>#</th><th>Contributor</th><th>Records added</th><th>Records edited</th><th>Fields changed</th><th>Points</th><th>First</th><th>Last</th></tr></thead><tbody>${L.map((o,i)=>`<tr><td>${i+1}</td><td>${E(o.by)}</td><td class="num">${o.added}</td><td class="num">${o.edited}</td><td class="num">${o.fields}</td><td class="num"><b>${+o.pts.toFixed(1)}</b></td><td>${E(o.first)}</td><td>${E(o.last)}</td></tr>`).join("")}</tbody></table></div>`;}
+function contribRender(){const el=$$("#ctbContrib");if(el)el.innerHTML=contribTable();}
+function summary(q){const B=$$("#ctbBody");const wts=()=>({add:+($$("#sw_add")||{}).value||0,edit:+($$("#sw_edit")||{}).value||0});
+  const paint=()=>{const w=wts(),L=contribRows(w);const qs={};(q||[]).forEach(it=>{if(!it.contributor||!it.contributor.email)return;const k=cidOf(it.contributor.email);const o=qs[k]||(qs[k]={pending:0,rejected:0,email:it.contributor.email,aff:it.contributor.affiliation,country:it.contributor.country});if(it.status==="pending")o.pending++;if(it.status==="rejected")o.rejected++;});
+    $$("#sumOut").innerHTML=contribTable(w)+`<p class="small muted">Pending and rejected submissions (not counted in the points): ${Object.keys(qs).length?Object.values(qs).filter(o=>o.pending||o.rejected).map(o=>E(o.email)+" "+o.pending+" pending, "+o.rejected+" rejected").join("; ")||"none":"none"}.</p>`;
+    $$("#sumCsv").onclick=()=>{const rows=[["rank","contributor","records_added","records_edited","fields_changed","points","first","last","pending","rejected","email"]];L.forEach((o,i)=>{const x=qs[o.key]||{};rows.push([i+1,o.by,o.added,o.edited,o.fields,+o.pts.toFixed(2),o.first,o.last,x.pending||0,x.rejected||0,x.email||""]);});saveText("WheatBase_contributions.csv",toCSV(rows));};};
+  B.innerHTML=`<p class="small"><button type="button" class="btn" id="sumBack">Back to the queue</button></p><h3 style="font-size:15px">Who added and edited most</h3><p class="small">Counts come from approved submissions only. Points are a guide for deciding the order of authors; the decision is yours. Change the weights to see how the order moves.</p>
+  <div class="row" style="gap:12px;align-items:end;margin:6px 0"><label class="small">Points per record added<input id="sw_add" type="number" step="0.1" min="0" value="1" style="width:90px"></label><label class="small">Points per record edited<input id="sw_edit" type="number" step="0.1" min="0" value="0.5" style="width:90px"></label><button type="button" class="btn" id="sumCsv">Download CSV</button></div><div id="sumOut"></div>`;
+  $$("#sumBack").onclick=review;$$("#sw_add").oninput=paint;$$("#sw_edit").oninput=paint;paint();}
+/* ---- group members (About) ---- */
 async function members(){const el=$$("#ctbMembers");if(!el)return;let list=[];try{const r=await fetch("members.json");if(r.ok)list=(await r.json()).members||[];}catch(e){}
   if(st.db){try{const q=await st.db.collection("members").get();q.docs.forEach(d=>{const x=d.data();if(!list.some(m=>m.name===x.name))list.push(x);});}catch(e){}}
   el.innerHTML=list.length?`<table class="tbl"><thead><tr><th>Name</th><th>Institution</th><th>Country</th><th>Role / expertise</th></tr></thead><tbody>${list.map(m=>`<tr><td>${m.orcid?`<a href="https://orcid.org/${E(String(m.orcid).replace(/^https:\/\/orcid\.org\//,""))}" target="_blank" rel="noopener">${E(m.name)}</a>`:E(m.name)}</td><td>${E(m.institution)}</td><td>${E(m.country)}</td><td class="small">${E(m.role||m.expertise||"")}</td></tr>`).join("")}</tbody></table>`:`<p class="small muted">Members will be listed here once approved.</p>`;}
@@ -4344,19 +4447,21 @@ async function members(){const el=$$("#ctbMembers");if(!el)return;let list=[];tr
 function place(){
   const nav=$$(".navbar .status");if(nav&&!$$("#ctbNav")){nav.insertAdjacentHTML("beforebegin",`<button type="button" class="ctb-btn" id="ctbNav"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M7 2h2v5h5v2H9v5H7V9H2V7h5z" fill="currentColor"/></svg>Contribute</button><button type="button" class="ctb-rev" id="ctbRev" hidden>Review submissions <span id="ctbCount"></span></button>`);
     $$("#ctbNav").onclick=()=>open("new");$$("#ctbRev").onclick=review;}
-  const fl=$$(".foot-links");if(fl&&!$$("#ctbFoot")){fl.insertAdjacentHTML("beforeend",`<a href="#" id="ctbFoot">Contribute data</a><a href="#" id="ctbFoot2">Join the consortium</a>`);$$("#ctbFoot").onclick=e=>{e.preventDefault();open("new");};$$("#ctbFoot2").onclick=e=>{e.preventDefault();open("join");};}
-  const ab=$$("#v-about .grid2");if(ab&&!$$("#ctbAbout")){ab.insertAdjacentHTML("afterend",`<div class="panel prose" id="ctbAbout" style="margin-top:14px;max-width:none"><h2>Contribute and the WheatBase consortium</h2>
-    <p>WheatBase is open to corrections and new results from researchers everywhere. Anyone with an institutional email address can submit a new locus, gene, QTL, MTA or QTN, report an error in a record, or upload many records with the template. Every submission must cite its source with a DOI and the table or figure that shows the values. The curator checks each one against its source, and nothing enters the atlas without approval. Approved records are credited to the contributor.</p>
-    <div class="row" style="gap:8px;margin:10px 0"><button type="button" class="btn primary" data-open="new">Add a new record</button><button type="button" class="btn" data-open="fix">Correct a record</button><button type="button" class="btn" data-open="bulk">Bulk upload</button><button type="button" class="btn" data-open="join">Join the consortium</button></div>
-    <h2 id="ctbFormat">Data format</h2><p class="small">One row per report. Required fields are marked *. Positions are in Mb on the assembly the paper used; loci reported only in cM need their markers (and sequences or primers, if not standard) so they can be placed in silico.</p>
+  const fl=$$(".foot-links");if(fl&&!$$("#ctbFoot")){fl.insertAdjacentHTML("beforeend",`<a href="#" id="ctbFoot">Contribute data</a><a href="#" id="ctbFoot2">Join the group</a>`);$$("#ctbFoot").onclick=e=>{e.preventDefault();open("new");};$$("#ctbFoot2").onclick=e=>{e.preventDefault();open("join");};}
+  const ab=$$("#v-about .grid2");if(ab&&!$$("#ctbAbout")){ab.insertAdjacentHTML("afterend",`<div class="panel prose" id="ctbAbout" style="margin-top:14px;max-width:none"><h2>Contribute to WheatBase</h2>
+    <p>WheatBase is open to new results and corrections from researchers everywhere. Anyone with an institutional email address can add a locus, gene, QTL, MTA or QTN, edit a record, or upload many records with a template. <b>Every addition and every edit needs proof</b>: the DOI of the paper, the table or figure, and a file showing the values. Members cannot delete records. The curator checks each submission against its proof, and nothing enters the atlas without approval. Approved changes are credited to the contributor and appear on the website at the next automatic update.</p>
+    <div class="row" style="gap:8px;margin:10px 0"><button type="button" class="btn primary" data-open="new">Add a record</button><button type="button" class="btn" data-open="edit">Edit a record</button><button type="button" class="btn" data-open="bulk">Many records (CSV)</button><button type="button" class="btn" data-open="join">Join the group</button></div>
+    <h2>Contributions to the atlas</h2><p class="small">Approved additions and edits per contributor. Points = 1 per record added + 0.5 per record edited, a guide for the order of authors in publications.</p><div id="ctbContrib"></div>
+    <h2 id="ctbFormat">Data format for many records</h2><p class="small">One row per report. Required fields are marked *. Positions are in Mb on the assembly the paper used; loci reported only in cM need their markers (and sequences or primers, if not standard) so they can be placed in silico.</p>
     <div class="tscroll" style="max-height:none"><table class="tbl"><thead><tr><th>Column</th><th>Field</th><th>Required</th><th>How to fill</th></tr></thead><tbody>${F.map(f=>`<tr><td class="mono">${f[0]}</td><td>${E(f[1])}</td><td>${f[2]?"*":""}</td><td class="small">${E(f[3])}</td></tr>`).join("")}<tr><td class="mono">cls</td><td colspan="3" class="small">${E(CLS.map(c=>c[0]+" = "+c[1]).join("; "))}</td></tr></tbody></table></div>
-    <h2>How submissions are reviewed</h2><ol class="small"><li>The contributor submits with an institutional email and a DOI, plus the table or figure (and attaches the paper or supplement when emailing).</li><li>The curator checks every value against the source, converts the positions to RefSeq v2.1 and the pangenome assemblies, and assigns the anchoring grade.</li><li>Approved records appear in the next update with the contributor's name; rejected submissions receive a reason.</li></ol>
-    <h2>Consortium members</h2><div id="ctbMembers"></div></div>`);
-    $$("#ctbAbout").querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>open(b.dataset.open));members();}
+    <h2>How submissions are reviewed</h2><ol class="small"><li>The contributor submits with an institutional email, the DOI, the table or figure, and a proof file.</li><li>The curator checks every value against the proof, converts new positions to RefSeq v2.1 and the pangenome assemblies, and assigns the anchoring grade.</li><li>Approved changes are applied to the atlas automatically; rejected submissions receive a reason.</li></ol>
+    <h2>Group members</h2><div id="ctbMembers"></div></div>`);
+    $$("#ctbAbout").querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>open(b.dataset.open));members();contribRender();}
 }
 async function owner(){for(let i=0;i<40&&!st.user;i++)await new Promise(r=>setTimeout(r,500));let ok=false;try{ok=!!(st.user&&(await st.user.isOwner()||st.canEdit));}catch(e){}
   if(!ok||!st.db)return;const b=$$("#ctbRev");if(!b)return;b.hidden=false;const q=await loadQueue();const n=q.filter(x=>x.status==="pending").length;$$("#ctbCount").textContent=n?`(${n})`:"";}
-window.WTM_contribute=open;window.WTM_review=review;
+window.WTM_contribute=open;window.WTM_review=review;window.WTM_contrib=contribTable;
+window.addEventListener("hashchange",()=>{if(location.hash==="#about")contribRender();});
 let qd=false;const go=()=>{place();new MutationObserver(()=>{if(qd)return;qd=true;requestAnimationFrame(()=>{qd=false;place();});}).observe(document.body,{childList:true,subtree:true});owner();};
 document.readyState==="loading"?document.addEventListener("DOMContentLoaded",go):go();
 })();

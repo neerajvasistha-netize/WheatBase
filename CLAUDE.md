@@ -92,3 +92,10 @@ record on RefSeq v2.1/v1.0 with its notes, and the website shows the 13 cultivar
 All atlas-making material (paper lists, screening decisions, download trackers, curation notes) is kept in this
 repository under `curation/` (one subfolder per module, e.g. `curation/biotroph_papers/`). Update the files there
 whenever a list or tracker changes; never commit PDFs of papers.
+
+## Consortium contributions (Dec 2026)
+Members add or edit records through the Contribute form with proof; the owner approves on the Claude page; approved changes reach
+the website through `web/fast/community.json` (an overlay read at start-up, no bundle rebuild). The scheduled sync, the database
+collections (`submissions`, `approved`) and the test are described in `curation/consortium/README.md`. When the owner supplies new
+loci the standing rule above still applies; community records are not seed records, so never merge `community.json` into a seed file
+without removing the same ids from it.
