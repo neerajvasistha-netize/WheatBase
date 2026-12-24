@@ -36,6 +36,7 @@ The page merges seed files by record id (later files replace earlier ones), so e
 - `left_unchanged.csv`, `source_status.csv`, `download_list.csv`, `WheatBase_trait_download_list.xlsx`: what is still generic, per paper, and the papers or supplements to download (with a reason for each).
 - `possible_duplicates_kept.csv`: 82 groups of records of one paper that now share locus, class, PVE and p-value. They were kept; check them (several are repeated rows of one table).
 - `paper_entries_set.csv`, `numbers.json`, `sources_in_scope.csv`.
+- `WheatBase_papers_to_download.bib`: the papers of `download_list.csv` for Zotero (227 entries, 229 of the 235 sources; the two sources that are the same paper share one entry). Built by `make_bib.py` from Crossref records (cached in `bib_crossref_cache.json`). Every item is tagged `WheatBase download` plus `no paper file`, `needs supplementary table` or `trait not beside loci`; `check DOI` marks the 13 sources whose DOI the atlas held only in part and was read from a file name or a title search (`bib_check.csv`). `bib_unresolved.csv` lists the 6 sources (143 loci) with no DOI.
 
 ## To continue
 Put the papers and supplementary tables from `download_list.csv` on the Mac, extract their text into `/home/claude/work/txt/<SOURCE>.txt` (same names as the other sources), add any new wording to `alias_more.py`, and run `fix_traits.py --apply`, `fix_pa.py`, then the rebuild in `curation/fastload_dec2026/README.md`, `verify_page.py`, `meta_check.py` and `finalize.py`. Records already specified are skipped.
