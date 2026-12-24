@@ -1,6 +1,6 @@
-# Polymerase chain reaction (PCR) primer design drop-down (24 Dec 2026)
+# PCR primer design drop-down (24 Dec 2026)
 
-The Genomic tools menu entry is **Polymerase chain reaction (PCR) primer design**. The pane opens with a "Primer design type" drop-down with five options:
+The Genomic tools menu entry and the tab are named **PCR primer design** (short form, at the owner's request; the long form "Polymerase chain reaction (PCR) primer design" was used for a few hours on 24 Dec 2026). The pane opens with a "Primer design type" drop-down with five options:
 
 | Option (drop-down label) | What it is | Code |
 |---|---|---|
@@ -24,7 +24,7 @@ The CAPS enzyme finder stays its own tool.
 - Leaving the pane and coming back keeps the chosen mode.
 
 ## Spelled-out names
-Every abbreviation in the PCR tool is spelled out where it first appears in each section: polymerase chain reaction (PCR), Kompetitive Allele-Specific PCR (KASP), Allele-Specific PCR (AS-PCR), Amplification Refractory Mutation System (ARMS),
+The tool's own name stays short (PCR primer design). Every other abbreviation in the PCR tool is spelled out where it first appears in each section: polymerase chain reaction (PCR), Kompetitive Allele-Specific PCR (KASP), Allele-Specific PCR (AS-PCR), Amplification Refractory Mutation System (ARMS),
 Gel-based Endpoint Allele Recognition (GEAR), Dual-GEAR, single nucleotide polymorphism (SNP), melting temperature (Tm), nucleotides (nt), base pairs (bp), FAM (carboxyfluorescein), HEX (hexachlorofluorescein),
 Tris-borate-EDTA (TBE), Basic Local Alignment Search Tool (BLAST), F2 (second filial generation). `dropdown_test.py` checks each section's text for abbreviations used without their phrase (all empty).
 

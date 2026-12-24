@@ -193,7 +193,9 @@ with sync_playwright() as pw:
         miss=[k for k,ph in PH.items() if _re0.search(r"(?<![A-Za-z-])"+_re0.escape(k)+r"(?![A-Za-z-])",txt) and not _re0.search(ph,txt)]
         spell[sid]=miss
     out["unspelled_abbreviations"]=spell
-    out["pcr_spelled_in_labels"]=E("()=>[...document.querySelectorAll('.ttab')].map(b=>b.textContent).filter(t=>/primer design/.test(t)).concat(TG.G.genomic.items.map(i=>i[0]).filter(x=>/primer design/.test(x)))")
+    # the tool is named "PCR primer design" (short form) in the tab, in the Genomic tools menu and in the CAPS finder's pointer
+    out["tool_name_short"]=E("()=>({tab:document.querySelector('.ttab[data-t=pcr]').textContent,menu:TG.G.genomic.items.filter(i=>i[2]==='pcr').map(i=>i[0])})")
+    out["tool_name_short_ok"]=(out["tool_name_short"]=={"tab":"PCR primer design","menu":["PCR primer design"]}) and ("primers from the PCR primer design tool:" in _t) and ("Polymerase chain reaction (PCR) primer design" not in _t)
     # 7 CAPS finder untouched
     E("(s)=>{tTab('caps');document.querySelector('#tzSeq').value=s;runCAPS();}",EX); out["caps_ok"]="enzymes cut only one allele" in E("()=>document.getElementById('tzOut').innerText")
     # screenshots of the three modes
