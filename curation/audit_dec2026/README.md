@@ -66,3 +66,24 @@ the existing "Cookie top grain" is a near-duplicate to be decided) and "Plant su
 neighbouring SX_001 S8C records are named by SNP counts such as "19", "2", "16", which is a batch-wide naming problem), and V1345 (already deleted by `seed_live.json`).
 Not done either: positions for the 16 recovered-phenotype records (the Table 5 cM/Mb is in the note only), splitting the "Yellow pigment content / Yellow index" two-trait records,
 and the 28 corrected citations or DOIs listed on the second workbook's References sheet.
+
+## Second pass: the 246 "Hold name" records (24 Dec 2026)
+The owner asked for the 278 single-word-name records to be audited against the papers (on the owner's Mac and Drive). The 246 that the workbooks had
+kept as "Hold name" were grouped by paper (103 papers) and each was read against its table. Script: `apply_audit_held_24dec.py`; decisions with the reason
+for every record: `held_decisions/` (`common.DEC` corrected, `common.KEEP` unchanged); logs: `audit_24dec_held_applied.csv` (every field changed, old and new)
+and `audit_24dec_held_unchanged.csv` (reason, and whether removal is recommended).
+
+| Result | Records |
+|---|---|
+| Corrected from the paper's table (name = marker, interval or QTL name; trait; trait class; PVE; LOD or other statistic; effect) | 135 |
+| of which a position was added (paper gives bp on a named assembly: Sharma 2026 SNPs, Singh 2023 CCN SNP, gene dv4) | 14 |
+| Left unchanged because the record is not a locus (sentence fragment, table of clones or NIL means, synteny table), or already correct, or the paper could not be found | 111 (86 recommended for removal) |
+
+Thirteen trait classes were added to `DIS`, each one individual trait: Seedling internode length, Leaf 1 length, Leaf 1 width, Leaf 3 width, Culm length (Agronomic);
+Awn length, Glume length (Spike); Bread mixing time, Mixograph tolerance (Quality); Hessian fly resistance (Insect); Cereal cyst nematode resistance (Nematode);
+Aluminium concentration (Abiotic); Coleoptile spiralling (Agronomic). `DIS` now has 424 classes.
+
+Patterns found: the name is the first word of the trait or a cut word; LOD/PVE/effect columns shifted (cM position, P-value digits, additive effect, FDR or kernel weight
+stored as PVE); two papers loaded under two source keys (Ayala 2002, Kato 2001; both copies corrected); Brinton 2017 (all 15 records of the paper are NIL means, not QTL).
+Positions were not added where the table gives bp without naming the assembly. After the change the page holds 159,013 records and 18,839 with a physical position (8 more
+than before); the Meta-QTL tool (per-chromosome mixture models chosen by BIC) now returns 1,004 meta-QTL from 11,055 loci (was 1,027 from 11,047).

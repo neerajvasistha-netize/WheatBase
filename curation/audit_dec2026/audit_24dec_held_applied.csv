@@ -1,0 +1,793 @@
+id,field,old,new
+SH-0010,name,Partial,Xgwm369
+SH-0526,name,Tiritea,XeAGTmCGA8
+SH-0526,marker,,XeAGTmCGA8
+EXB083441,name,Dwarfism,wg546a – kabaG
+EXB083441,marker,Dwarfism,wg546a – kabaG
+EXB083441,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB083441,trait,CMa to tolerance,BYDV tolerance: Dwarfism
+EXB083441,stat,,LR 12.9
+EXB083443,name,Biomass,kabaG
+EXB083443,marker,Biomass,kabaG
+EXB083443,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB083443,trait,CMa to tolerance,BYDV tolerance: Biomass reduction
+EXB083443,stat,,LR 11.1
+EXB083427,name,Biomass,bcd1970b – bcd18a
+EXB083427,marker,Biomass,bcd1970b – bcd18a
+EXB083427,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB083427,trait,CMa to tolerance,BYDV tolerance: Biomass
+EXB083427,stat,,LR 20.1
+EXB083430,name,Yield,bcd1970b – bcd18a
+EXB083430,marker,Yield,bcd1970b – bcd18a
+EXB083430,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB083430,trait,CMa to tolerance,BYDV tolerance: Yield
+EXB083430,stat,,LR 18.4
+EXB083437,name,Yellowing,bcd611 – bcd102a
+EXB083437,marker,Yellowing,bcd611 – bcd102a
+EXB083437,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB083437,trait,CMa to tolerance,BYDV tolerance: Yellowing
+EXB083437,stat,,LR 18.7
+EXB083444,name,reduction,wg69a – wg818
+EXB083444,marker,reduction,wg69a – wg818
+EXB083444,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB083444,trait,CMa to tolerance,BYDV tolerance: Biomass reduction
+EXB083444,stat,,LR 12.2
+EXB083446,name,Height,pACCmCTA7
+EXB083446,marker,Height,pACCmCTA7
+EXB083446,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB083446,trait,CMa to tolerance,BYDV tolerance: Height
+EXB083446,pve,14.9,4.1
+EXB083446,stat,,LR 14.9
+EXB083425,name,Height,cdo949 – fba177b
+EXB083425,marker,Height,cdo949 – fba177b
+EXB083425,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB083425,trait,CMa to tolerance,BYDV tolerance: Height
+EXB083425,stat,,LR 9.0
+EXB083424,name,No.,bcd1103 – wg90
+EXB083424,marker,No.,bcd1103 – wg90
+EXB083424,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB083424,trait,CMa to tolerance,BYDV tolerance: No. of tillers
+EXB083424,pve,5.3,9.8
+EXB083424,stat,,LR 13.7
+EXB083449,name,Yellowing,Ltn
+EXB083449,marker,Yellowing,Ltn
+EXB083449,trait class,Grain yield,Barley yellow dwarf virus
+EXB083449,trait,,BYDV tolerance: Yellowing
+EXB083449,pve,7.0,7
+EXB083449,stat,,LR 10.6
+EXB076611,name,Field,Xcdo795/Xpsr115
+EXB076611,marker,Field,Xcdo795/Xpsr115
+EXB076611,trait class,Grain quality,Seed dormancy
+EXB076611,trait,,Seed dormancy (Field)
+EXB076611,pve,33.7,77.2
+EXB076611,effect,,33.7
+EXB076613,name,Glasshouse,Xcdo795/Xpsr115
+EXB076613,marker,Glasshouse,Xcdo795/Xpsr115
+EXB076613,trait class,Grain quality,Seed dormancy
+EXB076613,trait,,Seed dormancy (Glasshouse)
+EXB076613,pve,26.2,70.8
+EXB076613,effect,,26.2
+EXB076616,name,Growth,Xcdo795/Xpsr115
+EXB076616,marker,Growth,Xcdo795/Xpsr115
+EXB076616,trait class,Grain quality,Seed dormancy
+EXB076616,trait,,Seed dormancy (Growth chamber)
+EXB076616,pve,17.9,33
+EXB076616,effect,,17.9
+EXB034957,name,Field,Xcdo1401
+EXB034957,marker,Field,Xcdo1401
+EXB034957,trait class,Other agronomic traits,"Anthocyanin pigmentation of coleoptile, culm and auricle"
+EXB034957,trait,,Red coleoptile colour (field data)
+EXB034957,pve,12.06,10.6
+EXB034957,stat,LOD 12.06,LOD 2.10
+EXB077545,name,Hard.,Xfba92
+EXB077545,marker,Hard.,Xfba92
+EXB077545,trait class,Grain quality,Grain hardness
+EXB077545,trait,,Grain hardness (Hard.)
+EXB077545,pve,4.0,3.1
+EXB077545,stat,LOD 7.46,Pr(F) 7.46e-4
+EXB077545,effect,,4.0
+EXB077561,name,Sl,XksuG34
+EXB077561,marker,Sl,XksuG34
+EXB077561,trait class,Grain quality,Spike length
+EXB077561,trait,,Spike length (Sl)
+EXB077561,pve,10.0,11.6
+EXB077561,stat,LOD 11.6,Pr(F) 3.89e-5
+EXB077561,effect,,0.45
+EXB077569,name,Cp,XksuG34
+EXB077569,marker,Cp,XksuG34
+EXB077569,trait class,Grain quality,Spike compactness
+EXB077569,trait,,Ear compactness (Cp)
+EXB077569,pve,10.0,9.3
+EXB077569,stat,LOD 9.3,Pr(F) 2.47e-4
+EXB077569,effect,,-0.10
+EXB077543,name,Prot.,Xcdo1188
+EXB077543,marker,Prot.,Xcdo1188
+EXB077543,trait class,Grain quality,Grain protein content
+EXB077543,trait,,Protein content (Prot.)
+EXB077543,pve,10.0,6.5
+EXB077543,stat,LOD 6.5,Pr(F) 8.70e-5
+EXB077543,effect,,-0.31
+EXB077566,name,Ns,Xfba106
+EXB077566,marker,Ns,Xfba106
+EXB077566,trait class,Grain quality,Spikelet number per spike
+EXB077566,trait,,Number of spikelets (Ns)
+EXB077566,pve,10.0,9.5
+EXB077566,stat,LOD 43.2,Pr(F) 2.47e-4
+EXB077566,effect,,-0.76
+EXB084485,name,Combined,QEl-1BS (Xbcd12)
+EXB084485,marker,Combined,Xbcd12
+EXB084485,trait class,Other agronomic traits,Spike length
+EXB084485,trait,Spike,Spike length (combined environments)
+EXB084485,pve,44.2,18
+EXB084485,stat,,LR 34.2
+EXB084485,effect,,0.42
+EXB084473,name,Combined,QGt-2DS (Xgwm261)
+EXB084473,marker,Combined,Xgwm261
+EXB084473,trait class,Other agronomic traits,Glume tenacity
+EXB084473,trait,,Glume tenacity (combined environments)
+EXB084473,pve,54.5,17
+EXB084473,stat,,LR 26.8
+EXB084473,effect,,0.36
+EXB084492,name,Combined,QSpn-4AL (Xbcd1670)
+EXB084492,marker,Combined,Xbcd1670
+EXB084492,trait class,Other agronomic traits,Spikelet number per spike
+EXB084492,trait,Spike,Spikelet number (combined environments)
+EXB084492,pve,77.1,12
+EXB084492,stat,,LR 21.5
+EXB084492,effect,,0.57
+EXB078744,name,Coleoptile,fba363
+EXB078744,marker,Coleoptile,fba363
+EXB078744,trait class,Pre-harvest sprouting,Coleoptile spiralling
+EXB078744,trait,Pre-harvest sprouting resistance,Coleoptile spiralling
+EXB078744,pve,35.2,17.3
+EXB078744,stat,P 1.000e-02,
+EXB078744,effect,,-0.2
+EXB084034,name,Leaf,NW3106
+EXB084034,marker,Leaf,NW3106
+EXB084034,trait class,Plant height,Leaf 3 width
+EXB084034,trait,,Leaf 3 width (mm) (Tray 2004)
+EXB084034,pve,9.0,9
+EXB084034,stat,,LR 30
+EXB084034,effect,,0.3
+EXB084036,name,Tray,NW3106
+EXB084036,marker,Tray,NW3106
+EXB084036,trait class,Plant height,Leaf 3 width
+EXB084036,trait,,Leaf 3 width (mm) (Tray 2005)
+EXB084036,pve,14.0,14
+EXB084036,stat,,LR 56
+EXB084036,effect,,0.27
+EXB084038,name,Field,NW3106
+EXB084038,marker,Field,NW3106
+EXB084038,trait class,Plant height,Leaf 3 width
+EXB084038,trait,,Leaf 3 width (mm) (Field 2005)
+EXB084038,pve,6.0,6
+EXB084038,stat,,LR 15
+EXB084038,effect,,0.22
+EXB084039,name,Coleoptile,NW3106
+EXB084039,marker,Coleoptile,NW3106
+EXB084039,trait class,Plant height,Coleoptile length
+EXB084039,trait,,Coleoptile length (mm) (Tray 2004)
+EXB084039,pve,3.5,7
+EXB084039,stat,,LR 22
+EXB084039,effect,,3.5
+EXB084041,name,Tray,NW3106
+EXB084041,marker,Tray,NW3106
+EXB084041,trait class,Plant height,Coleoptile length
+EXB084041,trait,,Coleoptile length (mm) (Tray 2005)
+EXB084041,pve,3.9,8
+EXB084041,stat,,LR 35
+EXB084041,effect,,3.9
+EXB084043,name,Plant,NW3106
+EXB084043,marker,Plant,NW3106
+EXB084043,trait,,Plant height (Griffith 2005)
+EXB084043,pve,53.0,16
+EXB084043,stat,,LR 31
+EXB084043,effect,,53
+EXB084045,name,Gundi,NW3106
+EXB084045,marker,Gundi,NW3106
+EXB084045,trait,,Plant height (Gundi 2005)
+EXB084045,pve,72.0,11
+EXB084045,stat,,LR 20
+EXB084045,effect,,72
+EXB030792,name,Mean,QHf.hwwg-3B
+EXB030792,marker,Mean,GBS2765-GBS2645
+EXB030792,trait class,Other agronomic traits,Hessian fly resistance
+EXB030792,trait,,Hessian fly resistance (mean of three greenhouse experiments)
+EXB030792,effect,,18.6
+EXB030796,name,Mean,QHf.hwwg-7A
+EXB030796,marker,Mean,GBS3033-GBS622
+EXB030796,trait class,Other agronomic traits,Hessian fly resistance
+EXB030796,trait,,Hessian fly resistance (mean of three greenhouse experiments)
+EXB030796,effect,,10.4
+EXB020435,name,Blink,AX_94923714
+EXB020435,marker,Blink,AX_94923714
+EXB020435,trait class,Other agronomic traits,Cereal cyst nematode resistance
+EXB020435,trait,,Cereal cyst nematode (Heterodera avenae) resistance
+EXB020435,pve,0.56598,
+EXB020435,stat,P 2.777e-04,P 2.78e-4
+EXB020435,grade,D,C
+EXB020435,peak,,571.811828
+EXB074278,name,between,tin6
+EXB074278,marker,between,
+EXB074278,trait class,Grain yield,Tiller number
+EXB074278,trait,,Tiller number (gene tin6)
+EXB074278,pve,24.0,
+EXB074278,stat,LOD 12.0,
+EXB083520,name,Extensibility,"Xcdo426, XksuD14.1"
+EXB083520,marker,Extensibility,"Xcdo426, XksuD14.1"
+EXB083520,trait class,Stripe rust,Dough extensibility
+EXB083520,trait,,"Alveogram L (France, 1995)"
+EXB083520,pve,18.6,30
+EXB083520,effect,,18.6
+EXB083528,name,Strength,"Xcdo426, XksuD14.1"
+EXB083528,marker,Strength,"Xcdo426, XksuD14.1"
+EXB083528,trait class,Stripe rust,Sedimentation value
+EXB083528,trait,,"Zeleny score (France, 1997)"
+EXB083528,pve,3.3,14
+EXB083528,effect,,3.3
+EXB083535,name,Viscosity,"Xmwg706, Xmwg733"
+EXB083535,marker,Viscosity,"Xmwg706, Xmwg733"
+EXB083535,trait class,Stripe rust,Dough rheology
+EXB083535,trait,,"Mixogram envelope area (France, 1997)"
+EXB083535,pve,6.1,20
+EXB083535,effect,,6.1
+EXB083526,name,Protein,"Xbcd152, Xfbb329"
+EXB083526,marker,Protein,"Xbcd152, Xfbb329"
+EXB083526,trait class,Stripe rust,Grain protein content
+EXB083526,trait,,Grain protein (Mexico)
+EXB083526,pve,4.1,15
+EXB083526,effect,,0.4
+EXB083522,name,Kernel,"XksuD9, Xcdo475"
+EXB083522,marker,Kernel,"XksuD9, Xcdo475"
+EXB083522,trait class,Stripe rust,Flour yield
+EXB083522,trait,,"Flour yield (adjusted) (California, 1995)"
+EXB083522,pve,1.2,17
+EXB083522,effect,,1.2
+EXB038848,name,Sed,Qsed.swust-1A.1
+EXB038848,marker,Sed,Kukri_rep_c102231_265 – TA001286-0611-w
+EXB038848,trait class,Stripe rust,Sedimentation value
+EXB038848,trait,,Sedimentation volume (mm) (All)
+EXB038848,pve,15.4,38.1
+EXB038848,effect,,-6.2
+EXB038849,name,Sed,Qsed.swust-1A.1
+EXB038849,marker,Sed,BS00082567_51 – Excalibur_c35316_154
+EXB038849,trait class,Stripe rust,Sedimentation value
+EXB038849,trait,,Sedimentation volume (mm) (2014)
+EXB038849,pve,19.2,38.7
+EXB038849,effect,,-7.9
+EXB038851,name,Sed,QSed.swust-1D.1
+EXB038851,marker,Sed,RAC875_c29598_336 – Kukri_c44392_88
+EXB038851,trait class,Stripe rust,Sedimentation value
+EXB038851,trait,,Sedimentation volume (mm) (2015)
+EXB038851,pve,3.6,11.2
+EXB038851,stat,LOD 19.0,LOD 4.5
+EXB038851,effect,,3.6
+EXB038852,name,Sed,QSed.swust-1D.1
+EXB038852,marker,Sed,RAC875_c29598_336 – Kukri_c44392_88
+EXB038852,trait class,Stripe rust,Sedimentation value
+EXB038852,trait,,Sedimentation volume (mm) (All)
+EXB038852,pve,3.7,12.3
+EXB038852,stat,LOD 19.0,LOD 6.4
+EXB038852,effect,,3.7
+EXB038838,name,Leaf,QLc.swust-4B.2
+EXB038838,marker,Leaf,Kukri_rep_c104751_388 – BS00040305_51
+EXB038838,trait class,Stripe rust,Leaf colour
+EXB038838,trait,,Leaf color (All)
+EXB038838,pve,2.2,35.3
+EXB038838,stat,LOD 24.0,LOD 14.1
+EXB038838,effect,,2.2
+EXB038843,name,Plant,QHt.swust-4B.2
+EXB038843,marker,Plant,Kukri_rep_c104751_388 – BS00040305_51
+EXB038843,trait class,Stripe rust,Plant height
+EXB038843,trait,,Plant height (cm) (All)
+EXB038843,pve,4.1,28.4
+EXB038843,stat,LOD 22.0,LOD 8.0
+EXB038843,effect,,4.1
+EXB038844,name,Plant,QHt.swust-4B.2
+EXB038844,marker,Plant,Kukri_rep_c104751_388 – BS00040305_51
+EXB038844,trait class,Stripe rust,Plant height
+EXB038844,trait,,Plant height (cm) (2014)
+EXB038844,pve,3.5,20.4
+EXB038844,stat,LOD 23.0,LOD 7.4
+EXB038844,effect,,3.5
+EXB083588,name,Flag,2275360 - 100006146
+EXB083588,marker,Flag,"2275360, 100006146"
+EXB083588,trait,,Trichome length and density (flag leaf)
+EXB083588,pve,69.0,69
+EXB083588,stat,LOD 43.3,LOD 19.7
+EXB083514,name,Zn,P3156.2-WMC59
+EXB083514,marker,Zn,"P3156.2, WMC59"
+EXB083514,trait class,Grain quality,Grain zinc amount per grain
+EXB083514,trait,,Zn content per seed (ug/seed)
+EXB083514,stat,LOD 4.6,LOD 2.04
+EXB083514,effect,,0.05
+EXB071832,name,Wadmadani,790664
+EXB071832,marker,Wadmadani,790664
+EXB071832,trait class,Drought stress,Grain yield
+EXB071832,trait,,"Grain yield (Wadmadani, Sudan)"
+EXB071832,pve,4.93,9
+EXB071832,stat,P 4.000e-02,-log10(p) 4.93
+EXB076814,name,locus,AX-94540417
+EXB076814,marker,,AX-94540417
+EXB076814,trait,,"qSUC.iiwbr.1B.2 (sucrose, E4)"
+EXB076814,pve,,7.45
+EXB076814,stat,,LOD 4.4
+EXB076814,effect,,1.56
+EXB076814,grade,D,B
+EXB076814,peak,,431.456792
+EXB076819,name,locus,AX-94387938
+EXB076819,marker,,AX-94387938
+EXB076819,trait,,"qSUC.iiwbr.1B.2 (sucrose, E4)"
+EXB076819,pve,,7.45
+EXB076819,stat,,LOD 4.4
+EXB076819,effect,,1.56
+EXB076819,grade,D,B
+EXB076819,peak,,342.64793
+EXB076826,name,locus,AX-94505732
+EXB076826,marker,,AX-94505732
+EXB076826,trait,,"q.FRUC.iiwbr.2B (fructose, E5,B_RF)"
+EXB076826,pve,,5
+EXB076826,stat,,LOD 2.74
+EXB076826,effect,,-0.93
+EXB076826,grade,D,B
+EXB076826,peak,,10.02177
+EXB076829,name,locus,AX-94422775
+EXB076829,marker,,AX-94422775
+EXB076829,trait,,"flanking marker of q.FRUC.iiwbr.3A (fructose), qGLU.iiwbr.3A.1 (glucose) and q.FRUCT.iiwbr.3A (fructan)"
+EXB076835,name,locus,AX-94649272
+EXB076835,marker,,AX-94649272
+EXB076835,trait,,"qSUC.iiwbr.4A (sucrose, E5,B_RF)"
+EXB076835,pve,,9
+EXB076835,stat,,LOD 5.19
+EXB076835,effect,,-0.74
+EXB076844,name,locus,AX-94396672
+EXB076844,marker,,AX-94396672
+EXB076844,trait,,"flanking marker of qWSC.iiwbr.5A.1, qWSC.iiwbr.5A.2 (water-soluble carbohydrates) and q.FRUCT.iiwbr.5A (fructan)"
+EXB076855,name,locus,AX-94910468
+EXB076855,marker,,AX-94910468
+EXB076855,trait,,"qGLU.iiwbr.7A (glucose, E4)"
+EXB076855,pve,,5
+EXB076855,stat,,LOD 2.7
+EXB076855,effect,,-1.08
+EXB076855,grade,D,B
+EXB076855,peak,,628.653326
+EXB076856,name,locus,AX-95630164
+EXB076856,marker,,AX-95630164
+EXB076856,trait,,"qGLU.iiwbr.7A (glucose, E4)"
+EXB076856,pve,,5
+EXB076856,stat,,LOD 2.7
+EXB076856,effect,,-1.08
+EXB076856,grade,D,B
+EXB076856,peak,,598.798331
+EXB076860,name,locus,AX-94622061
+EXB076860,marker,,AX-94622061
+EXB076860,trait,,"qGLU.iiwbr.7B.1 (glucose, E4)"
+EXB076860,pve,,6
+EXB076860,stat,,LOD 3.26
+EXB076860,effect,,1.18
+EXB076860,grade,D,B
+EXB076860,peak,,664.725434
+EXB076863,name,locus,AX-94927175
+EXB076863,marker,,AX-94927175
+EXB076863,trait,,"flanking marker of qGLU.iiwbr.7D (glucose) and qFRUC.iiwbr.7D (fructose), cluster C1"
+EXB076863,grade,D,B
+EXB076863,peak,,527.733361
+EXB076864,name,locus,AX-94774504
+EXB076864,marker,,AX-94774504
+EXB076864,trait,,"flanking marker of qSUC.iiwbr.7D (sucrose) and q.FRUCT.iiwbr.7D (fructan), cluster C3"
+EXB076864,grade,D,B
+EXB076864,peak,,58.825708
+EXB076866,name,locus,AX-95685070
+EXB076866,marker,,AX-95685070
+EXB076866,trait,,"flanking marker of qGLU.iiwbr.7D (glucose) and qFRUC.iiwbr.7D (fructose), cluster C1"
+EXB074241,name,Their,dv4
+EXB074241,marker,Their,"Dv-7D-4, TC82712"
+EXB074241,trait class,Grain quality,Leaf colour
+EXB074241,trait,,Leaf colour (gene dv4)
+EXB074241,pve,16.78,
+EXB074241,stat,LOD 15.32,
+EXB074241,grade,D,B
+EXB074241,start,,15.32
+EXB074241,end,,16.78
+EXB084594,name,Spike,P37/M49-2
+EXB084594,marker,Spike,P37/M49-2
+EXB084594,trait class,Other agronomic traits,Spike compactness
+EXB084594,trait,,Spike compactness
+EXB084594,pve,16.0,16
+EXB084594,stat,,LR 27
+EXB084570,name,Coleoptile,XcsME1
+EXB084570,marker,Coleoptile,XcsME1
+EXB084570,trait class,Other agronomic traits,Coleoptile length
+EXB084570,trait,,Coleoptile length (8°C)
+EXB084570,pve,20.0,20
+EXB084570,stat,,LR 26
+EXB084573,name,Coleoptile,XcsME1
+EXB084573,marker,Coleoptile,XcsME1
+EXB084573,trait class,Other agronomic traits,Coleoptile length
+EXB084573,trait,,Coleoptile length (11°C)
+EXB084573,pve,21.0,21
+EXB084573,stat,,LR 27
+EXB084576,name,Coleoptile,XcsME1
+EXB084576,marker,Coleoptile,XcsME1
+EXB084576,trait class,Other agronomic traits,Coleoptile length
+EXB084576,trait,,Coleoptile length (15°C)
+EXB084576,pve,24.0,24
+EXB084576,stat,,LR 38
+EXB084579,name,Coleoptile,XcsME1
+EXB084579,marker,Coleoptile,XcsME1
+EXB084579,trait class,Other agronomic traits,Coleoptile length
+EXB084579,trait,,Coleoptile length (19°C)
+EXB084579,pve,38.0,38
+EXB084579,stat,,LR 67
+EXB084582,name,Seedling,XcsME1
+EXB084582,marker,Seedling,XcsME1
+EXB084582,trait class,Other agronomic traits,Seedling internode length
+EXB084582,trait,,Seedling internode length (+GA)
+EXB084582,pve,61.0,61
+EXB084582,stat,,LR 140
+EXB084583,name,length,XksuC2
+EXB084583,marker,length,XksuC2
+EXB084583,trait class,Other agronomic traits,Seedling internode length
+EXB084583,trait,,Seedling internode length (+GA)
+EXB084583,pve,34.0,34
+EXB084583,stat,,LR 54
+EXB084585,name,Leaf,XcsME1
+EXB084585,marker,Leaf,XcsME1
+EXB084585,trait class,Other agronomic traits,Leaf 1 length
+EXB084585,trait,,Leaf 1 length (+GA)
+EXB084585,pve,49.0,49
+EXB084585,stat,,LR 93
+EXB084589,name,Leaf,P38/M51-1
+EXB084589,marker,Leaf,P38/M51-1
+EXB084589,trait class,Other agronomic traits,Leaf 1 width
+EXB084589,trait,,Leaf 1 width
+EXB084589,pve,13.0,13
+EXB084589,stat,,LR 18
+EXB056041,name,Tillno,Tillno 1999 2B
+EXB056041,marker,Tillno,
+EXB056041,trait class,Other agronomic traits,Tiller number
+EXB056041,trait,,Tillno (tiller number per plant) (1999)
+EXB056041,pve,34.0,17.9
+EXB056013,name,Anthesis,Anthesis 1998 2D
+EXB056013,marker,Anthesis,
+EXB056013,trait class,Other agronomic traits,Days to anthesis
+EXB056013,trait,,Anthesis (1998)
+EXB056013,pve,7.83,16.8
+EXB056046,name,Ears,Ears 1999 2D
+EXB056046,marker,Ears,
+EXB056046,trait class,Other agronomic traits,Spike number per unit area
+EXB056046,trait,,"Ears (head density, no. per m2) (1999)"
+EXB056046,pve,62.0,13.6
+EXB056042,name,Yield,Yield 1999 3A
+EXB056042,marker,Yield,
+EXB056042,trait class,Other agronomic traits,Grain yield
+EXB056042,trait,,Yield (1999)
+EXB056042,pve,48.0,12.2
+EXB056089,name,Al,1D-wPt-7946 – 1D-acc/ctc-1
+EXB056089,marker,Al,"1D-wPt-7946, 1D-acc/ctc-1"
+EXB056089,trait class,Other agronomic traits,Aluminium concentration
+EXB056089,trait,,Al concentration under aluminium stress
+EXB056089,pve,19.4,0.52
+EXB056089,stat,LOD 19.4; P 3.000e-02,
+EXB056089,effect,,0.03
+EXB056835,name,Blup,Qknps-DW-3A.1
+EXB056835,marker,Blup,"AX-110932569, AX-110919471"
+EXB056835,trait class,Other agronomic traits,Grain number per spike
+EXB056835,trait,,Kernel number per spike (BLUP)
+EXB056835,pve,2.75,12.52
+EXB056835,effect,,2.75
+EXB056839,name,Blup,Qknps-DW-3A.2
+EXB056839,marker,Blup,"AX-109399066, AX-111043802"
+EXB056839,trait class,Other agronomic traits,Grain number per spike
+EXB056839,trait,,Kernel number per spike (BLUP)
+EXB056839,pve,2.87,13.54
+EXB056839,effect,,2.87
+EXB083836,name,Greenhouse,Xpsp2999
+EXB083836,marker,Greenhouse,Xpsp2999
+EXB083836,pve,1.41,62.9
+EXB083836,stat,,LR 113.4
+EXB083836,effect,,1.41
+EXB031304,name,Dormancy,bcd454-wec80
+EXB031304,marker,Dormancy,bcd454-wec80
+EXB031304,trait class,Other agronomic traits,Seed dormancy
+EXB031304,trait,,Seed dormancy at 0 week (%)
+EXB031304,pve,7.1,9.2
+EXB031304,effect,,-7.1
+EXB031307,name,Dormancy,t00958-bcd256a
+EXB031307,marker,Dormancy,t00958-bcd256a
+EXB031307,trait class,Other agronomic traits,Seed dormancy
+EXB031307,trait,,Seed dormancy after 3 weeks (%)
+EXB031307,pve,19.6,16.9
+EXB031307,effect,,-19.6
+EXB031285,name,Culm,t08866-t10006
+EXB031285,marker,Culm,t08866-t10006
+EXB031285,trait class,Other agronomic traits,Culm length
+EXB031285,trait,,Culm length (cm)
+EXB031285,pve,11.6,7.6
+EXB031285,stat,LOD 7.6,LOD 2.7
+EXB031285,effect,,-11.6
+EXB031296,name,Awn,t04121-psr901
+EXB031296,marker,Awn,t04121-psr901
+EXB031296,trait class,Other agronomic traits,Awn length
+EXB031296,trait,,Awn length (cm)
+EXB031296,pve,1.7,12.6
+EXB031296,effect,,-1.7
+EXB031288,name,Ear,t06868-JIP
+EXB031288,marker,Ear,t06868-JIP
+EXB031288,trait class,Other agronomic traits,Spike length
+EXB031288,trait,,Ear length (cm)
+EXB031288,pve,1.8,13.2
+EXB031288,stat,LOD 16.1,LOD 3.0
+EXB031288,effect,,1.8
+EXB031290,name,Number,t06868-JIP
+EXB031290,marker,Number,t06868-JIP
+EXB031290,trait class,Other agronomic traits,Spikelet number per spike
+EXB031290,trait,,Number of spikelets / spike
+EXB031290,pve,9.0,50
+EXB031290,stat,LOD 13.2,LOD 10.1
+EXB031290,effect,,9.0
+EXB031299,name,Glume,wec57-t06868
+EXB031299,marker,Glume,wec57-t06868
+EXB031299,trait class,Other agronomic traits,Glume length
+EXB031299,trait,,Glume length (mm)
+EXB031299,stat,LOD 7.9,LOD 4.2
+EXB031299,effect,,-0.1
+EXB031303,name,Heading,t06868-JIP
+EXB031303,marker,Heading,t06868-JIP
+EXB031303,trait class,Other agronomic traits,Days to heading
+EXB031303,trait,,Heading date (day)
+EXB031303,pve,27.6,68.2
+EXB031303,stat,LOD 11.5,LOD 21.5
+EXB031303,effect,,27.6
+EXB019699,name,Thousand,1B_542725487
+EXB019699,marker,Thousand,1B_542725487
+EXB019699,trait class,Grain yield,Thousand grain weight
+EXB019699,trait,,Thousand kernel weight
+EXB019699,pve,4.77,3
+EXB019699,stat,P 3.000e-02,-log10(p) 4.77
+EXB019699,effect,,0.37
+EXB019709,name,Days,3B_705185712
+EXB019709,marker,Days,3B_705185712
+EXB019709,trait class,Grain yield,Days to heading
+EXB019709,trait,,Days to heading
+EXB019709,pve,5.98,2
+EXB019709,stat,P 2.000e-02,-log10(p) 5.98
+EXB019709,effect,,0.39
+EXB056712,name,Genotype,Xcdo1376
+EXB056712,marker,Genotype,Xcdo1376
+EXB056712,trait class,Other agronomic traits,Polyphenol oxidase activity
+EXB056712,trait,,"Polyphenol oxidase activity, L-DOPA (NY18/CC, Wooster greenhouse 1994)"
+EXB056712,pve,12.0,12
+EXB056712,stat,LOD 12.0,LOD 2.3
+EXB056710,name,Genotype,Xfba314
+EXB056710,marker,Genotype,Xfba314
+EXB056710,trait class,Other agronomic traits,Polyphenol oxidase activity
+EXB056710,trait,,"Polyphenol oxidase activity, L-DOPA (M6/Opata 85, Tule Lake 1998)"
+EXB056710,pve,23.0,23
+EXB056709,name,Year,Xfbb189
+EXB056709,marker,Year,Xfbb189
+EXB056709,trait class,Other agronomic traits,Polyphenol oxidase activity
+EXB056709,trait,,"Polyphenol oxidase activity, L-DOPA (M6/Opata 85, Tule Lake 1998)"
+EXB056709,pve,85.0,18
+EXB030779,name,Flour,abc156b
+EXB030779,marker,Flour,abc156b
+EXB030779,trait class,Grain yield,Flour protein content
+EXB030779,trait,,Flour protein
+EXB030779,pve,15.0,15
+EXB030784,name,Mixograph,mwg938a
+EXB030784,marker,Mixograph,mwg938a
+EXB030784,trait class,Dough rheology,Mixograph tolerance
+EXB030784,trait,"Mixograph peak height 1AL-1 GluAx1 2.9 15 16,11,8,7",Mixograph tolerance
+EXB030784,pve,14.0,14
+EXB030783,name,Bread,ksuF43c
+EXB030783,marker,Bread,ksuF43c
+EXB030783,trait class,Grain yield,Bread mixing time
+EXB030783,trait,,Bread mixing time
+EXB030783,pve,13.0,13
+EXB030786,name,Loaf,Pkaba1c
+EXB030786,marker,Loaf,Pkaba1c
+EXB030786,trait class,Dough rheology,Bread loaf volume
+EXB030786,trait,"Mixograph peak height 1AL-1 GluAx1 2.9 15 16,11,8,7",Loaf volume
+EXB030786,pve,12.0,12
+EXB030786,stat,LOD 12.0,LOD 2.3
+EXB030785,name,Cookie,cdo718
+EXB030785,marker,Cookie,cdo718
+EXB030785,trait class,Dough rheology,Cookie top grain
+EXB030785,trait,"Mixograph peak height 1AL-1 GluAx1 2.9 15 16,11,8,7",Cookie top grain
+EXB030785,pve,11.0,11
+EXB030785,stat,LOD 11.0,LOD 2.2
+EXB063070,name,Grain,AT_27890
+EXB063070,marker,Grain,AT_27890
+EXB063070,trait class,Grain quality,Grain length
+EXB063070,trait,,Grain length (BLUP)
+EXB063070,stat,P 3.200e-05,P 3.20e-5
+EXB063070,effect,,0.12
+EXB063075,name,Grain,AT_85128
+EXB063075,marker,Grain,AT_85128
+EXB063075,trait class,Grain quality,Grain width
+EXB063075,trait,,Grain width (BLUP)
+EXB063075,stat,P 2.700e-09,P 2.70e-9
+EXB063075,effect,,0.07
+EXB063083,name,Grain,AT_87410
+EXB063083,marker,Grain,AT_87410
+EXB063083,trait class,Grain quality,Thousand grain weight
+EXB063083,trait,,Grain weight (BLUP)
+EXB063083,pve,10.0,
+EXB063083,stat,P 2.200e-07,P 2.20e-7
+EXB063083,effect,,0.03
+EXB060182,name,Zn,AT2707
+EXB060182,marker,Zn,AT2707
+EXB060182,trait class,Grain quality,Grain zinc (Zn)
+EXB060182,trait,,Grain zinc concentration (BLUP)
+EXB060182,pve,8.97,
+EXB060182,stat,P 1.080e-09,-log10(p) 8.97
+EXB060182,effect,,3.39
+EXB060177,name,Fe,AT68157
+EXB060177,marker,Fe,AT68157
+EXB060177,trait class,Grain quality,Grain iron (Fe)
+EXB060177,trait,,Grain iron concentration (BLUP)
+EXB060177,pve,6.67,
+EXB060177,stat,P 2.160e-07,-log10(p) 6.67
+EXB060177,effect,,3.45
+EXB060186,name,Cu,AT75576
+EXB060186,marker,Cu,AT75576
+EXB060186,trait class,Grain quality,Grain copper (Cu)
+EXB060186,trait,,Grain copper concentration (BLUP)
+EXB060186,pve,6.99,
+EXB060186,stat,P 1.030e-07,-log10(p) 6.99
+EXB060186,effect,,-0.76
+EXB060189,name,Mn,AT105092
+EXB060189,marker,Mn,AT105092
+EXB060189,trait class,Grain quality,Grain manganese (Mn)
+EXB060189,trait,,Grain manganese concentration (BLUP)
+EXB060189,pve,6.81,
+EXB060189,stat,P 1.550e-07,-log10(p) 6.81
+EXB060189,effect,,-5.74
+EXB019370,name,Days,RAC875_c9833_297
+EXB019370,marker,Days,RAC875_c9833_297
+EXB019370,trait class,Other agronomic traits,Days to heading
+EXB019370,trait,,Days to heading
+EXB019370,stat,P 5.020e-08,P 5.02e-8
+EXB019410,name,Grain,SpringWheatNAM_tag_65895
+EXB019410,marker,Grain,SpringWheatNAM_tag_65895
+EXB019410,trait class,Grain quality,Grain yield
+EXB019410,trait,Protein content,Grain yield
+EXB019410,stat,P 8.790e-08,P 8.79e-8
+EXB019374,name,Test,SpringWheatNAM_tag_312652
+EXB019374,marker,Test,SpringWheatNAM_tag_312652
+EXB019374,trait class,Other agronomic traits,Test weight
+EXB019374,trait,,Test weight
+EXB019374,pve,1.0,0.21
+EXB019374,stat,P 1.260e-06,P 1.26e-6
+EXB019367,name,Plant,IAAV971
+EXB019367,marker,Plant,IAAV971
+EXB019367,trait class,Other agronomic traits,Plant height
+EXB019367,trait,,Plant height
+EXB019367,stat,P 9.750e-37,P 9.75e-37
+EXB088778,name,locus,STI_GR 2A:347.90-380.85 Mb
+EXB088778,trait,,STI_GR (salt tolerance index for germination rate)
+EXB088779,name,locus,STI_MEAN 2A:347.90-380.85 Mb
+EXB088779,trait,,STI_MEAN (composite salt tolerance index)
+EXB088780,name,locus,STI_GR 2B:15.72-17.25 Mb
+EXB088780,trait,,STI_GR (salt tolerance index for germination rate)
+EXB088781,name,locus,STI_MEAN 2B:15.72-17.25 Mb
+EXB088781,trait,,STI_MEAN (composite salt tolerance index)
+EXB088782,name,locus,STI_GR 6A:83.85-93.51 Mb
+EXB088782,trait,,STI_GR (salt tolerance index for germination rate)
+EXB088783,name,locus,STI_MEAN 6A:83.85-93.51 Mb
+EXB088783,trait,,STI_MEAN (composite salt tolerance index)
+EXB019439,name,Dandaragan,LDB_4D_1
+EXB019439,marker,Dandaragan,LDB_4D_1
+EXB019439,trait,Plant Height,Plant height (Dandaragan 2018)
+EXB019439,stat,LOD 27.1,P 1.3935e-14
+EXB019441,name,Roseworthy,LDB_4D_1
+EXB019441,marker,Roseworthy,LDB_4D_1
+EXB019441,trait,Plant Height,Plant height (Roseworthy 2019)
+EXB019441,stat,LOD 21.9,P 1.58475e-11
+EXB081081,name,Biomass,Ex_c14755_1362
+EXB081081,marker,Biomass,Ex_c14755_1362
+EXB081081,trait class,Drought stress,Biomass and straw yield
+EXB081081,trait,,"Biomass (kg), rainfed, Sidi Al-Aidi"
+EXB081081,pve,4.17,
+EXB081081,stat,,-log10(p) 4.17
+EXB081081,effect,,0.07
+EXB081081,grade,D,C
+EXB081081,peak,,20.76948
+EXB081205,name,Biomass,Ex_c14755_1362
+EXB081205,marker,Biomass,Ex_c14755_1362
+EXB081205,trait class,Grain yield,Biomass and straw yield
+EXB081205,trait,,"Biomass (kg), rainfed, Sidi Al-Aidi"
+EXB081205,pve,4.17,
+EXB081205,stat,,-log10(p) 4.17
+EXB081205,effect,,0.07
+EXB081205,grade,D,C
+EXB081205,peak,,20.76948
+EXB081091,name,Biomass,IACX6092
+EXB081091,marker,Biomass,IACX6092
+EXB081091,trait class,Drought stress,Biomass and straw yield
+EXB081091,trait,,"Biomass (kg), rainfed, Sidi Al-Aidi"
+EXB081091,pve,3.02,
+EXB081091,stat,,-log10(p) 3.02
+EXB081091,effect,,-0.16
+EXB081091,grade,D,C
+EXB081091,peak,,519.20759
+EXB081215,name,Biomass,IACX6092
+EXB081215,marker,Biomass,IACX6092
+EXB081215,trait class,Grain yield,Biomass and straw yield
+EXB081215,trait,,"Biomass (kg), rainfed, Sidi Al-Aidi"
+EXB081215,pve,3.02,
+EXB081215,stat,,-log10(p) 3.02
+EXB081215,effect,,-0.16
+EXB081215,grade,D,C
+EXB081215,peak,,519.20759
+EXB084514,name,Dwarfism,wg546a – kabaG
+EXB084514,marker,Dwarfism,wg546a – kabaG
+EXB084514,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB084514,trait,CMa to tolerance,BYDV tolerance: Dwarfism
+EXB084514,stat,,LR 12.9
+EXB084516,name,Biomass,kabaG
+EXB084516,marker,Biomass,kabaG
+EXB084516,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB084516,trait,CMa to tolerance,BYDV tolerance: Biomass reduction
+EXB084516,stat,,LR 11.1
+EXB084500,name,Biomass,bcd1970b – bcd18a
+EXB084500,marker,Biomass,bcd1970b – bcd18a
+EXB084500,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB084500,trait,CMa to tolerance,BYDV tolerance: Biomass
+EXB084500,stat,,LR 20.1
+EXB084503,name,Yield,bcd1970b – bcd18a
+EXB084503,marker,Yield,bcd1970b – bcd18a
+EXB084503,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB084503,trait,CMa to tolerance,BYDV tolerance: Yield
+EXB084503,stat,,LR 18.4
+EXB084510,name,Yellowing,bcd611 – bcd102a
+EXB084510,marker,Yellowing,bcd611 – bcd102a
+EXB084510,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB084510,trait,CMa to tolerance,BYDV tolerance: Yellowing
+EXB084510,stat,,LR 18.7
+EXB084517,name,reduction,wg69a – wg818
+EXB084517,marker,reduction,wg69a – wg818
+EXB084517,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB084517,trait,CMa to tolerance,BYDV tolerance: Biomass reduction
+EXB084517,stat,,LR 12.2
+EXB084519,name,Height,pACCmCTA7
+EXB084519,marker,Height,pACCmCTA7
+EXB084519,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB084519,trait,CMa to tolerance,BYDV tolerance: Height
+EXB084519,pve,14.9,4.1
+EXB084519,stat,,LR 14.9
+EXB084498,name,Height,cdo949 – fba177b
+EXB084498,marker,Height,cdo949 – fba177b
+EXB084498,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB084498,trait,CMa to tolerance,BYDV tolerance: Height
+EXB084498,stat,,LR 9.0
+EXB084497,name,No.,bcd1103 – wg90
+EXB084497,marker,No.,bcd1103 – wg90
+EXB084497,trait class,Other agronomic traits,Barley yellow dwarf virus
+EXB084497,trait,CMa to tolerance,BYDV tolerance: No. of tillers
+EXB084497,pve,5.3,9.8
+EXB084497,stat,,LR 13.7
+EXB084522,name,Yellowing,Ltn
+EXB084522,marker,Yellowing,Ltn
+EXB084522,trait class,Grain yield,Barley yellow dwarf virus
+EXB084522,trait,,BYDV tolerance: Yellowing
+EXB084522,pve,7.0,7
+EXB084522,stat,,LR 10.6
+EXB080043,name,Field,Xcdo795/Xpsr115
+EXB080043,marker,Field,Xcdo795/Xpsr115
+EXB080043,trait class,Grain quality,Seed dormancy
+EXB080043,trait,,Seed dormancy (Field)
+EXB080043,pve,33.7,77.2
+EXB080043,effect,,33.7
+EXB080045,name,Glasshouse,Xcdo795/Xpsr115
+EXB080045,marker,Glasshouse,Xcdo795/Xpsr115
+EXB080045,trait class,Grain quality,Seed dormancy
+EXB080045,trait,,Seed dormancy (Glasshouse)
+EXB080045,pve,26.2,70.8
+EXB080045,effect,,26.2
+EXB080048,name,Growth,Xcdo795/Xpsr115
+EXB080048,marker,Growth,Xcdo795/Xpsr115
+EXB080048,trait class,Grain quality,Seed dormancy
+EXB080048,trait,,Seed dormancy (Growth chamber)
+EXB080048,pve,17.9,33
+EXB080048,effect,,17.9

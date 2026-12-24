@@ -1,0 +1,112 @@
+id,recommended_for_removal,reason
+EXB012843,yes,"A sentence ('22 genes on 3A and 3B'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB019063,no,"PLOS ONE 0170941 is not on the Mac or Drive and its web copy could not be fetched (rate limit); names Pasta, Pigment and Semolina are trait words, so the true QTL names cannot be recovered. Left unchanged."
+EXB019067,no,"PLOS ONE 0170941 is not on the Mac or Drive and its web copy could not be fetched (rate limit); names Pasta, Pigment and Semolina are trait words, so the true QTL names cannot be recovered. Left unchanged."
+EXB019073,no,"PLOS ONE 0170941 is not on the Mac or Drive and its web copy could not be fetched (rate limit); names Pasta, Pigment and Semolina are trait words, so the true QTL names cannot be recovered. Left unchanged."
+EXB019079,no,"PLOS ONE 0170941 is not on the Mac or Drive and its web copy could not be fetched (rate limit); names Pasta, Pigment and Semolina are trait words, so the true QTL names cannot be recovered. Left unchanged."
+EXB019082,no,"PLOS ONE 0170941 is not on the Mac or Drive and its web copy could not be fetched (rate limit); names Pasta, Pigment and Semolina are trait words, so the true QTL names cannot be recovered. Left unchanged."
+EXB020365,no,A cut word ('yes'); no row of the Laido 2014 tables matches the stored values. Left unchanged.
+EXB030501,yes,"A sentence ('Of the 10 genes, 7...'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB030788,yes,No row of Table 1 gives a QTL on chromosome 2B with LOD 5.0 and R2 6; 'type' and the trait text ('higher protein than NY18...') come from a sentence of the Results. Not a locus as stored. Recommended for removal; left unchanged until the owner confirms.
+EXB031122,yes,"A sentence on linkage-disequilibrium blocks ('chromosome 5A and 7B which contain 12 and 11 blocks'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB031140,yes,No row of Table 1 (ITMI mapping under controlled conditions) has the stored localization 6D with LOD 16 and R2 22.52. Recommended for removal; left unchanged until the owner confirms.
+EXB036652,yes,The same cut sentence as in the sibling record of this paper; no table row matches the stored values. Recommended for removal; left unchanged until the owner confirms.
+EXB036771,yes,"No table row matches the stored values (4A, 32 and 30); the name is a cut word of a sentence. Recommended for removal; left unchanged until the owner confirms."
+EXB037935,yes,No table row matches the stored values; the name is a cut word of a sentence. Left unchanged. Recommended for removal; left unchanged until the owner confirms.
+EXB037960,yes,"A sentence ('24 SNPs were on chromosome 4D'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB038086,yes,No row of the paper's tables has the stored value; the name is a cut word. Recommended for removal; left unchanged until the owner confirms.
+EXB038865,yes,"Row of a review table of association-mapping studies (Table 2 of the review), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB038867,yes,"Row of a review table of association-mapping studies (Table 2 of the review), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB056315,yes,"No table row matches the stored values (Mn, 4D, 8.8 and 42.0); the name is the element symbol only. Recommended for removal; left unchanged until the owner confirms."
+EXB063343,no,'Psy' is a genuine marker (phytoene synthase gene) from the supplementary MTA table of Bordes et al. 2013; the table gives only a genetic position (48 cM) and no statistics.
+EXB063713,yes,"A sentence about marker pairs in LD on chromosome 2B, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB063714,yes,"A sentence ('11 loci within 6 cM' on 5A), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB070627,yes,"A sentence about GBS markers in nine core parents, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB071041,no,Preprint rs-7577963 is not on the Mac or Drive; 'Pollen' is a trait word. Left unchanged.
+EXB072923,yes,"A sentence about RGA clones mapped 10 to 16 cM apart, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB072924,yes,"A sentence about RGA clones, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB072925,yes,"A sentence of the group-5 physical-map paper ('28 loci on 5DS'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB072926,yes,"Not a locus. The source maps RFLP clones to deletion intervals of group 5 chromosomes (Tables 1 and 2 list clone libraries and probes, with no QTL or trait gene); the name, class, PVE and LOD were text fragments. Recommended for removal; left unchanged until the owner confirms."
+EXB072927,yes,"Not a locus. The source maps RFLP clones to deletion intervals of group 5 chromosomes (Tables 1 and 2 list clone libraries and probes, with no QTL or trait gene); the name, class, PVE and LOD were text fragments. Recommended for removal; left unchanged until the owner confirms."
+EXB072928,yes,"Not a locus. The source maps RFLP clones to deletion intervals of group 5 chromosomes (Tables 1 and 2 list clone libraries and probes, with no QTL or trait gene); the name, class, PVE and LOD were text fragments. Recommended for removal; left unchanged until the owner confirms."
+EXB072929,yes,"Not a locus. The source maps RFLP clones to deletion intervals of group 5 chromosomes (Tables 1 and 2 list clone libraries and probes, with no QTL or trait gene); the name, class, PVE and LOD were text fragments. Recommended for removal; left unchanged until the owner confirms."
+EXB072930,yes,"Not a locus. The source maps RFLP clones to deletion intervals of group 5 chromosomes (Tables 1 and 2 list clone libraries and probes, with no QTL or trait gene); the name, class, PVE and LOD were text fragments. Recommended for removal; left unchanged until the owner confirms."
+EXB072931,yes,"Not a locus. The source maps RFLP clones to deletion intervals of group 5 chromosomes (Tables 1 and 2 list clone libraries and probes, with no QTL or trait gene); the name, class, PVE and LOD were text fragments. Recommended for removal; left unchanged until the owner confirms."
+EXB072933,yes,"Not a locus. The source maps RFLP clones to deletion intervals of group 5 chromosomes (Tables 1 and 2 list clone libraries and probes, with no QTL or trait gene); the name, class, PVE and LOD were text fragments. Recommended for removal; left unchanged until the owner confirms."
+EXB074215,no,A cut word ('chromosome') from preprint rs-663227; the paper is not on the Mac or Drive. Left unchanged.
+EXB074240,yes,"The earlier, wider interval (13.95 to 16.78 Mb on 7DS) for the same gene dv4, which was then narrowed to 15.32 to 16.78 Mb (EXB074241); not a separate locus. Recommended for removal; left unchanged until the owner confirms."
+EXB074254,no,A cut word ('chromosome') from preprint rs-2903564; the paper is not on the Mac or Drive. Left unchanged.
+EXB074256,no,A cut word ('smaller') from preprint rs-2903564; the paper is not on the Mac or Drive. Left unchanged.
+EXB074266,yes,"A sentence about a 3.7 to 9.7 Mb Ae. tauschii region, not a QTL row. Recommended for removal; left unchanged until the owner confirms."
+EXB074268,yes,"A sentence on microsatellite markers resolved on 7D, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB074279,yes,Second fragment ('peak') of the same MutMap sentence for gene tin6; the locus is carried by EXB074278. Recommended for removal; left unchanged until the owner confirms.
+EXB075281,yes,"A sentence ('some 4D that explained 28, 11 and 14 % of the total'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB075288,yes,"A sentence about 3 SSRs spanning 8.7 cM on chromosome 2A, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB076562,yes,"Not a locus. The values 11, 30, 46, 33 and 43 are the numbers of gwm primers (gwm11, gwm30, gwm46...) of the SSR tables (Tables 1 to 3 list amplified fragments and map coverage), not LOD or PVE, and the paper maps milling traits (test weight, thousand-kernel weight; its QTLs are in Table 5), not drought tolerance. Recommended for removal; left unchanged until the owner confirms."
+EXB076563,yes,"Not a locus. The values 11, 30, 46, 33 and 43 are the numbers of gwm primers (gwm11, gwm30, gwm46...) of the SSR tables (Tables 1 to 3 list amplified fragments and map coverage), not LOD or PVE, and the paper maps milling traits (test weight, thousand-kernel weight; its QTLs are in Table 5), not drought tolerance. Recommended for removal; left unchanged until the owner confirms."
+EXB076564,yes,"Not a locus. The values 11, 30, 46, 33 and 43 are the numbers of gwm primers (gwm11, gwm30, gwm46...) of the SSR tables (Tables 1 to 3 list amplified fragments and map coverage), not LOD or PVE, and the paper maps milling traits (test weight, thousand-kernel weight; its QTLs are in Table 5), not drought tolerance. Recommended for removal; left unchanged until the owner confirms."
+EXB076565,yes,"Not a locus. The values 11, 30, 46, 33 and 43 are the numbers of gwm primers (gwm11, gwm30, gwm46...) of the SSR tables (Tables 1 to 3 list amplified fragments and map coverage), not LOD or PVE, and the paper maps milling traits (test weight, thousand-kernel weight; its QTLs are in Table 5), not drought tolerance. Recommended for removal; left unchanged until the owner confirms."
+EXB076566,yes,"Not a locus. The values 11, 30, 46, 33 and 43 are the numbers of gwm primers (gwm11, gwm30, gwm46...) of the SSR tables (Tables 1 to 3 list amplified fragments and map coverage), not LOD or PVE, and the paper maps milling traits (test weight, thousand-kernel weight; its QTLs are in Table 5), not drought tolerance. Recommended for removal; left unchanged until the owner confirms."
+EXB076878,yes,"A sentence on map length of chromosomes 2A, 4B and 7A, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB077525,yes,"A sentence on SNP numbers per chromosome (the SNP-summary Table 1 of the paper), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB077526,yes,"A row of the SNP and linkage-disequilibrium summary table, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB077527,yes,"A row of the SNP and linkage-disequilibrium summary table, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB077528,yes,"A reference-list number ('75. Wilhelm EP ...'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB077580,yes,"A row of the deletion-line table (fraction length), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB078750,yes,"A sentence ('located within the first 25 Mb of 3AS, more than 75 Mb'), not a locus row. Recommended for removal; left unchanged until the owner confirms."
+EXB078829,yes,"A sentence ('7 markers on 2B and 13 markers on chromosome 2D'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB078832,yes,"A sentence ('8 markers on chromosome 5B, 13 markers each on...'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB079823,no,Preprint 10.1101/2020.02.14.947846 is not on the Mac or Drive; the name 'alleles' is a cut word. Left unchanged.
+EXB079824,no,Preprint 10.1101/2020.02.14.947846 is not on the Mac or Drive; the name 'Red' is a cut word. Left unchanged.
+EXB079870,yes,"Table 1 of Brinton et al. 2017 gives means of near-isogenic lines (TGW, yield, grain area, length, width by year), not QTL. The value read as a locus is a column of those means. Recommended for removal; left unchanged until the owner confirms."
+EXB079872,yes,"A sentence of the Results ('per spikelet, the statistical significance is driven by...'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB079873,yes,"A sentence of the Results about grain length of two NIL groups, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB079874,yes,"A sentence about transcripts per million in grain RNA-seq, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB079907,yes,"Zhai et al. 2016 (Frontiers in Plant Science), Table S2 lists synteny of each QTL region with rice and Brachypodium; the stored PVE and LOD (e.g. 18.01 and 26.58) are rice and Brachypodium Mb coordinates, not QTL statistics. Recommended for removal; the paper's Table 4 lists the real stable QTL regions. Left unchanged until the owner confirms."
+EXB079908,yes,"Zhai et al. 2016 (Frontiers in Plant Science), Table S2 lists synteny of each QTL region with rice and Brachypodium; the stored PVE and LOD (e.g. 18.01 and 26.58) are rice and Brachypodium Mb coordinates, not QTL statistics. Recommended for removal; the paper's Table 4 lists the real stable QTL regions. Left unchanged until the owner confirms."
+EXB079909,yes,"Zhai et al. 2016 (Frontiers in Plant Science), Table S2 lists synteny of each QTL region with rice and Brachypodium; the stored PVE and LOD (e.g. 18.01 and 26.58) are rice and Brachypodium Mb coordinates, not QTL statistics. Recommended for removal; the paper's Table 4 lists the real stable QTL regions. Left unchanged until the owner confirms."
+EXB079910,yes,"Zhai et al. 2016 (Frontiers in Plant Science), Table S2 lists synteny of each QTL region with rice and Brachypodium; the stored PVE and LOD (e.g. 18.01 and 26.58) are rice and Brachypodium Mb coordinates, not QTL statistics. Recommended for removal; the paper's Table 4 lists the real stable QTL regions. Left unchanged until the owner confirms."
+EXB079911,yes,"Zhai et al. 2016 (Frontiers in Plant Science), Table S2 lists synteny of each QTL region with rice and Brachypodium; the stored PVE and LOD (e.g. 18.01 and 26.58) are rice and Brachypodium Mb coordinates, not QTL statistics. Recommended for removal; the paper's Table 4 lists the real stable QTL regions. Left unchanged until the owner confirms."
+EXB079961,yes,"A sentence on the 1B QTLs for grain number ('explaining 4.18 and 5.6 %'); Table 3 of the paper lists no 1B QTL, so the record cannot be matched to one row. Recommended for removal; left unchanged until the owner confirms."
+EXB079978,yes,"A sentence on spike traits per chromosome, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB079979,yes,"A sentence on spike traits per chromosome, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB080011,yes,"A text fragment ('2D gel electrophoresis ... 3 to 6 replicates') of a proteome-mapping paper, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB080023,yes,"A sentence on map length ('1.6 cM on chromosome 6A to 5.9 cM'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB080513,yes,"A sentence of the group-5 physical-map paper ('28 on 5DS'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB080796,yes,"A row or sentence of the physical-mapping table of SSR markers, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB080850,no,"The paper (Can J Plant Sci 2009, CJPS09076) is not on the Mac or Drive; 'Total' is a table label. Left unchanged."
+EXB080871,yes,"A text fragment of an unrelated paragraph (gel and hybridization methods), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB080921,yes,"A sentence about QTL explaining 5.6 % of variation in starch, not a locus row. Recommended for removal; left unchanged until the owner confirms."
+EXB080961,no,"The paper (S1875-2780(09), Chinese journal) is not on the Mac or Drive, so the true locus cannot be recovered. Left unchanged."
+EXB081014,no,A cut word of a sentence ('and'); the paper (Liaqat et al. 2026) is not on the Mac or Drive as text I could match to a row. Left unchanged.
+EXB081202,yes,Not a locus. 'recorded' with 6.0 comes from a sentence of the Results text (MTAs 'recorded' under rainfed conditions); no row of Tables 2 to 4 gives chromosome 5B with a value of 6.0. Recommended for removal; left unchanged until the owner confirms.
+EXB081203,yes,"Duplicate of the grain-yield marker BobWhite_c2988_493 (EXB081108): 'chromosome 2B with -log10(p) = 3.81' is a sentence of the Results text, not a table row. Recommended for removal; left unchanged until the owner confirms."
+EXB081326,yes,Not a locus. 'recorded' with 6.0 comes from a sentence of the Results text (MTAs 'recorded' under rainfed conditions); no row of Tables 2 to 4 gives chromosome 5B with a value of 6.0. Recommended for removal; left unchanged until the owner confirms.
+EXB081477,yes,"A sentence ('on chromosome 7B, accounting for 48 % and 61 %'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB081539,yes,"A sentence on pairs of chromosomes ('6A and 6B'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB081591,yes,"A sentence on pairs of chromosomes ('6A and 6B'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB081782,yes,"No row of the paper's tables has the stored values (chromosome 5A, 6.0 and 1.413). Recommended for removal; left unchanged until the owner confirms."
+EXB081790,yes,"A sentence on the 2B region from 59 to 61 cM, not a locus row. Recommended for removal; left unchanged until the owner confirms."
+EXB083035,yes,"A cut word of a sentence ('at'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB083076,yes,"A cut word of a sentence ('chromosome'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB083077,yes,"A cut word of a sentence ('at'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB083134,yes,"A sentence ('12 significant MTAs on 6 chromosomes'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB083212,no,Preprint rs-1600193 is not on the Mac or Drive; 'Qp' is a QTL prefix only. Left unchanged.
+EXB083213,no,Preprint rs-1600193 is not on the Mac or Drive; 'Qp' is a QTL prefix only. Left unchanged.
+EXB083214,no,Preprint rs-1600193 is not on the Mac or Drive; 'Qp' is a QTL prefix only. Left unchanged.
+EXB083215,no,Preprint rs-1600193 is not on the Mac or Drive; 'Qp' is a QTL prefix only. Left unchanged.
+EXB083322,yes,The record repeats a 6D position (92 cM) of a heat-stress QTL table whose row names are BIL families; no single row matches the stored values. Recommended for removal; left unchanged until the owner confirms.
+EXB083366,yes,"A sentence on markers per linkage group ('2 (on 7B) to 39 (on 4A)'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB083411,yes,"A sentence about deletion lines and ALMT1 diagnostic markers (3BL), not a locus with its own table row. Recommended for removal; left unchanged until the owner confirms."
+EXB083456,yes,"A sentence ('MDA were 6.17 and 7.90 in the NIL 1A and NIL 1B'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB083786,yes,"A sentence of the Results, not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB083806,yes,"A sentence about linkage groups ('except for Chr. 7D'), not a locus. Recommended for removal; left unchanged until the owner confirms."
+EXB083816,no,"A cut word ('located') from a sentence of Nilsen et al. 2017 about the SSt1 locus, not a locus row. Left unchanged."
+EXB084252,yes,"A sentence giving the physical position of the gene TaWUSCHELL-1B (53.3 Mb), a candidate gene, not a QTL row. Recommended for removal; left unchanged until the owner confirms."
+EXB084304,yes,"Table 7 of the paper gives mean values of NIL groups (Avalon and Cadenza lines), not QTL. The value read as a locus is a column of NIL means. Recommended for removal; left unchanged until the owner confirms."
+EXB084315,yes,"Table 7 of the paper gives mean values of NIL groups (Avalon and Cadenza lines), not QTL. The value read as a locus is a column of NIL means. Recommended for removal; left unchanged until the owner confirms."
+EXB084523,yes,"A sentence ('11 high-confidence genes' in a 864.819 kb interval on 2B), not a locus row. Recommended for removal; left unchanged until the owner confirms."
+EXB084853,no,A cut word ('Quality'); the Mir Drikvand 2018 table rows could not be matched. Left unchanged.
+EXB084911,no,"Preprint rs-4494648 (Ma et al. 2025) is not on the Mac or Drive; 'Qtkw' is the QTL prefix only, the full name cannot be recovered. Left unchanged."
+SH-0243,no,"'Pal' is the candidate gene (phenylalanine ammonia-lyase) of Faris et al. 1999, a true locus name; the record is correct as entered."
+WB25-01003,no,'Br' is the brittle-rachis gene symbol of Peleg et al. 2011 (single gene mapped to 2A on a genetic map only); the record is correct as entered. Left unchanged.
