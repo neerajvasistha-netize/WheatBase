@@ -20,3 +20,13 @@ After the fix: 159,013 records; Meta-QTL 1,027 meta-QTL (was 1,018), Meta-GWAS 1
 - `negative_pve.csv` (9), `start_after_end.csv` (1).
 - About 49 positions between 1 kb and 50 kb (mostly QTL peaks in Lr/Yr papers) are probably unit slips but cannot be corrected without the paper.
 - 583 sources have no URL, 47 citations have no year, 50 sources have no records, 131 DOIs appear under two source keys.
+
+## Reference lists for the groups that need the papers (24 Dec 2026)
+`WheatBase_Flagged_Records_Reference_List.xlsx`, built by `reference_lists.py` from the CSVs above plus the page bundles:
+for each of the four groups (single-word names 278; positions beyond the chromosome end 543; negative PVE 9 and start after end 1;
+positions of 1-50 kb 49) a sheet of papers (citation, DOI link, number of flagged records) and a sheet of the flagged records.
+Correction found while building it: `audit_report.py` tested all 543 records against RefSeq v1.0 chromosome lengths. Tested against
+the length of each record's own assembly, 172 of the 543 are beyond the chromosome end (160 RefSeq v1.0, 12 RefSeq v2.1); the other 371
+are RefSeq v2.1 or v2.0 positions that only exceed the v1.0 length. Column L of `B_records` carries this test. The 1-50 kb group is read
+from the page bundles (49 records; the seed files give 48 because one record is overridden by a later seed file).
+
