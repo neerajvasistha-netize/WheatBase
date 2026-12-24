@@ -45,6 +45,7 @@ NEWCLS={'Male sterility':'Hybridization','Fertile tiller number':'Agronomic','Fl
         'Total crossover number':'Recombination','Pericentromeric crossover number':'Recombination','Distal crossover number':'Recombination'}
 # Mb intervals printed in the paper (Steadham 2021): RefSeq v1.0 5D; the paper gives them on the TA5602 5Mg map, aligned to Chinese Spring 5D
 TYPEWORD={'QTL':'QTL','MTA':'Marker-trait association','DG':'Gene locus'}
+CHE_V11=list(range(569900,570901,100))   # v1.1 numbers of the 11 interval genes (Table S1: TraesCS2B02G569900 ... TraesCS2B02G570900)
 
 def load(fn):
     raw=open(W+fn,encoding='utf-8').read(); d=json.loads(raw)
@@ -116,6 +117,25 @@ for row in ROWS:
         r.update({'start':s,'end':e,'grade':'C','asm':{'RefSeq v1.0':{'chr':chrom,'flag':'as_reported','start':s,'end':e},'RefSeq v2.1':o}})
         r['note']=r['note'].replace('Replaces the text-mined',("The Mb interval is printed in the paper for the translocation line TA5602 (5Mg segment), which the paper aligns to the Chinese Spring 5D reference (IWGSC gene IDs of RefSeq v1.0), so it is placed on RefSeq v1.0 5D. ")+'Replaces the text-mined')
         R.fix(r)
+    elif paper=='Che 2026':
+        # Table S1 of the supplement (supplied 24 Dec 2026) lists the 11 high-confidence genes of the 864.819 kb interval.
+        # The paper worked on RefSeq v2.1; gene positions come from the atlas's v2.1 gene models (web/gb/genes_2B.json).
+        gm={x[0]:x for x in json.load(open(W+'gb/genes_2B.json'))}
+        sp=[(gm[n][1],gm[n][1]+gm[n][2]-1) for n in CHE_V11]
+        gs,ge=min(a for a,b in sp),max(b for a,b in sp)
+        s,e=int(gs/1000)/1000,-int(-ge//1000)/1000          # Mb, rounded outwards to 3 decimals
+        res=R.L.lift('2B',s,e,R.rev,R.ref)
+        r.update({'start':s,'end':e,'ref':'RefSeq v2.1','grade':'C','asm':{'RefSeq v2.1':{'chr':'2B','flag':'as_reported','start':s,'end':e}}})
+        r['curation']="interval read from the paper and its Table S1 (gene list), 24 Dec 2026 (replaces a text-mined single-word record)"
+        r['evidence']=r['evidence']+"; Table S1 (11 interval genes)"
+        r['note']=r['note'].replace(' 11 high-confidence genes in RefSeq v2.1 (Table S1).','').replace(' Replaces the text-mined',
+          (f" The paper delimits ds to 864.819 kb on RefSeq v2.1 and prints no coordinates for the flanking markers ID2B2796 and ID2B7615. "
+           f"The position given is the span of the 11 high-confidence genes that Table S1 of the supplement lists in the interval, TraesCS2B03G1427000 to TraesCS2B03G1429200 "
+           f"(RefSeq v2.1, 2B:{gs:,}-{ge:,} bp, {(ge-gs+1)/1000:.1f} kb), which is the part of the interval that is certain; the other {864.819-(ge-gs+1)/1000:.1f} kb lies on the two flanks. "
+           f"Fig. 2B places the outer markers of the F3-mapped region, ID2B9891 and ID2B0108, at 769.290 and 773.270 Mb on RefSeq v2.1. "
+           f"The paper retains GA1OX1-B1 (TraesCS2B03G1429000) and GA3OX3-B1 (TraesCS2B03G1429200) as candidates. Replaces the text-mined"),1)
+        R.fix(r)
+        print('Che 2026 ds: 2B',gs,ge,'->',s,e,'; v1.0',r['asm'].get('RefSeq v1.0'))
     else:
         r['note']+=' Awaiting a physical position.'
     REC.append(r)
@@ -139,7 +159,7 @@ def pa(pid,key,au,yr,title,jr,doi,ptype,dis,status,inatlas,notes):
     papers[pid]={"id":pid,"disease":dis,"type":ptype,"authors":f"{au} ({yr})","title":title,"journal":jr,"link":'https://doi.org/'+doi,"check":"S","in_atlas":inatlas,"status":status,"assignee":"","where":"owner-supplied PDF","notes":notes}
 for p,(key,short,au,yr,title,jr,doi,ptype,main) in PAPERS.items():
     n=cnt[p]; pid='PA_EX_'+re.sub(r'[^A-Z0-9]','',p.upper().replace(' ',''))
-    sup={'Cui 2012':'; the supplement (Tables S1 and S2) was supplied','Neumann 2011':'; ESM Table 2 was supplied','Jordan 2018':'; the supplement (Tables S18, S21 and S22) was supplied'}.get(p,'')
+    sup={'Cui 2012':'; the supplement (Tables S1 and S2) was supplied','Neumann 2011':'; ESM Table 2 was supplied','Jordan 2018':'; the supplement (Tables S18, S21 and S22) was supplied','Che 2026':'; the supplement (Table S1, the 11 interval genes) was supplied'}.get(p,'')
     pa(pid,key,au,yr,title,jr,doi,ptype,main,'Added to atlas',True,f"{n} record{'s' if n!=1 else ''} ({key}); replaces {len(replaced[p])} text-mined single-word record{'s' if len(replaced[p])!=1 else ''}{sup}; citation checked against Crossref")
 for pid,(key,au,yr,title,jr,doi,dis,notes) in NOLOCI.items():
     pa(pid,key,au,yr,title,jr,doi,('Linkage map (methods)' if 'WANG' in pid else ('Gene Mapping / Positional Cloning' if 'SIMKOVA' in pid else 'QTL Mapping')),dis,'No positions available',False,notes+'; citation checked against Crossref')
