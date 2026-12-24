@@ -2,6 +2,16 @@ import json,glob,csv,os,re,sys,collections
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','liftover_tools'));import liftover_atlas as L
 import gzip
 HERE=os.path.dirname(os.path.abspath(__file__))
+# Chromosome lengths (24 Dec 2026 position check): a lifted position past the end of the chromosome is never kept.
+_LEN=json.load(open(os.path.join(HERE,'..','position_range_fix_dec24_2026','chr_lengths.json')))
+def _end_mb(asm,ch):
+    if asm=='RefSeq v1.0': x=_LEN['refseq_v1.0'].get(ch); return x/1e6+0.0005 if x else None
+    if asm=='RefSeq v2.1': x=_LEN['refseq_v2.1_extent'].get(ch); return x/1e6+0.005 if x else None
+    x=_LEN['cultivars_Mb'].get(asm,{}).get(ch); return x+0.05 if x else None
+def beyond(asm,ch,*vals):
+    "True if any coordinate (Mb) lies past the end of chromosome ch in assembly asm"
+    e=_end_mb(asm,ch)
+    return e is not None and any(v is not None and v>e for v in vals)
 c=json.load(gzip.open(os.path.join(HERE,'..','liftover_tools','_ref_cache.json.gz'),'rt'))
 ref={g:tuple(v) for g,v in c['ref'].items()}
 v21={g:tuple(v) for g,v in c['v21'].items()}
@@ -33,6 +43,7 @@ def v1(r):
         iv=e!=s; back=L.lift(ch,min(s,e),max(s,e),rev,ref)
         if 'start' not in back: return None
         c1=back.get('chr',ch)
+        if beyond('RefSeq v1.0',c1,back['start'],back['end']): return None
         a['RefSeq v1.0']={'chr':c1,'flag':'converted from RefSeq v2.1',**({'start':back['start'],'end':back['end']} if iv else {'peak':back['start']})}
         return c1,back['start'],back['end'],iv
     return None
@@ -50,6 +61,7 @@ def fix(r):
     for n in need:
         res=L.lift(ch,s,e,anc,T[n]); o={'chr':res.get('chr'),'flag':res['flag']}
         if 'start' in res: o.update({'start':res['start'],'end':res['end']} if iv else {'peak':res['start']})
+        if beyond(n,o.get('chr'),o.get('start'),o.get('end'),o.get('peak')): o={'chr':None,'flag':'unmapped'}; stat['past chromosome end']+=1
         old=a.get(n) or {}
         if GOOD[o['flag']]>GOOD.get(old.get('flag'),-2) or n not in a:
             a[n]=o; ch_=True; stat['improved '+o['flag']]+=1
