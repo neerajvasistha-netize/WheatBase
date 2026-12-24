@@ -1,0 +1,83 @@
+Source,Locus,Class,PVE,p-value,Atlas ids sharing them,Trait wording(s)
+AB_Kale2025,AX-94444906,Grain yield,,P = 6.514552e-06,AB-08952 AB-08953,Grain yield
+DX_WB_B12_0590,AX-94454052,Thousand grain weight,,,DX-01104 DX-01120,TKW
+DX_WB_B12_0590,AX-94537786,Grain protein content,,,DX-01096 DX-01115,Grain protein
+DX_WB_B12_0590,AX-94770504,Grain protein content,,,DX-01092 DX-01117,grain protein content
+DX_WB_B12_0590,AX-94978133,Normalized difference vegetation index,,,DX-01109 DX-01122,normalized difference vegetation index
+DX_WB_B12_0590,AX-95107750,Grain protein content,,,DX-01087 DX-01114,grain protein content
+DX_WB_B12_0590,AX-95111632,Normalized difference vegetation index,,,DX-01106 DX-01121,normalized difference vegetation index
+DX_WB_B12_0590,AX-95199688,Grain protein content,,,DX-01099 DX-01118,grain protein content
+DX_WB_B13_0617,QFfd.cib-2A,Grain form-density factor,,,DX-01165 DX-01198,Form-density factor
+DX_WB_B13_0617,QFfd.cib-2D,Grain form-density factor,,,DX-01166 DX-01199,Form-density factor
+DX_WB_B13_0617,QFfd.cib-3B,Grain form-density factor,,,DX-01167 DX-01200,Form-density factor
+DX_WB_B13_0617,QFfd.cib-4B,Grain form-density factor,,,DX-01168 DX-01201,Form-density factor
+DX_WB_B13_0617,QFfd.cib-4D,Grain form-density factor,,,DX-01169 DX-01202,Form-density factor
+DX_WB_B13_0617,QFfd.cib-6A,Grain form-density factor,,,DX-01170 DX-01203,Form-density factor
+DX_WB_B13_0617,QFfd.cib-7B,Grain form-density factor,,,DX-01171 DX-01204,Form-density factor
+DX_WB_B13_0617,QKd.cib-1A,Kernel diameter,,,DX-01134 DX-01206,Kernel diameter
+DX_WB_B13_0617,QKd.cib-4A,Kernel diameter,,,DX-01135 DX-01209,Kernel diameter
+DX_WB_B13_0617,QKd.cib-4D,Kernel diameter,,,DX-01137 DX-01220,Kernel diameter
+DX_WB_B13_0617,QKd.cib-6A,Kernel diameter,,,DX-01138 DX-01218,Kernel diameter
+DX_WB_B13_0617,QKp.cib-3D,Grain perimeter,,,DX-01144 DX-01177,Kernel perimeter
+DX_WB_B13_0617,QKp.cib-4D,Grain perimeter,,,DX-01145 DX-01178,Kernel perimeter
+DX_WB_B13_0617,QKp.cib-6A,Grain perimeter,,,DX-01146 DX-01179,Kernel perimeter
+DX_WB_B13_0617,QKrd.cib-3D,Grain roundness,,,DX-01156 DX-01189,Kernel roundness
+DX_WB_B13_0617,QKrd.cib-4B.1,Grain roundness,,,DX-01157 DX-01190,Kernel roundness
+DX_WB_B13_0617,QKrd.cib-4B.2,Grain roundness,,,DX-01158 DX-01191 DX-01212,Kernel roundness
+DX_WB_B13_0617,QKrd.cib-4D.1,Grain roundness,,,DX-01159 DX-01192,Kernel roundness
+DX_WB_B13_0617,QKrd.cib-4D.2,Grain roundness,,,DX-01160 DX-01193,Kernel roundness
+DX_WB_B13_0617,QKrd.cib-5A,Grain roundness,,,DX-01161 DX-01194,Kernel roundness
+DX_WB_B13_0617,QKrd.cib-5D.1,Grain roundness,,,DX-01162 DX-01195,Kernel roundness
+DX_WB_B13_0617,QKrd.cib-5D.2,Grain roundness,,,DX-01163 DX-01196,Kernel roundness
+DX_WB_B13_0617,QKrd.cib-7A,Grain roundness,,,DX-01164 DX-01197,Kernel roundness
+DX_WB_B13_0617,QKw.cib-4B,Grain width,,,DX-01130 DX-01210,Kernel width
+DX_WB_B13_0617,QKw.cib-4D,Grain width,,,DX-01131 DX-01213,Kernel width
+DX_WB_B17_0817,QGw.cib-3B,Grain width,,,DX-01237 DX-01242,grain width
+DX_WB_B17_0817,QGw.cib-4B.1,Grain width,,,DX-01238 DX-01243,grain width
+DX_WB_B18_0891,AX-94529286,Thousand grain weight,,,DX-01278 DX-01292,thousand kernel weight
+DX_WB_B18_0891,AX-94839969,Thousand grain weight,,,DX-01273 DX-01291,thousand kernel weight
+DX_WB_B18_0891,AX-94852292,Thousand grain weight,,,DX-01283 DX-01293,thousand kernel weight
+DX_WB_B34_1655,AX-108810559,Grain length,,,DX-01761 DX-01764,Kernel length
+DX_WB_B35_1676,QKw.sau-4B,Grain width,,,DX-13170 DX-13186 DX-13235,kernel width
+DX_WB_B39_1881,AX-108855171,Grain length,,,DX-01881 DX-01893,kernel length
+DX_WB_B39_1881,AX-109011587,Thousand grain weight,,,DX-01871 DX-01889,thousand kernel weight
+DX_WB_B39_1881,AX-109860096,Grain length,,,DX-01878 DX-01892,kernel length
+DX_WB_B39_1881,AX-110468887,Grain length,,,DX-01876 DX-01891,kernel length
+DX_WB_B39_1881,AX-110903292,Grain length,,,DX-01874 DX-01890,kernel length
+DX_WB_B39_1881,AX-111466887,Thousand grain weight,,,DX-01868 DX-01888,thousand kernel weight
+DX_WB_B39_1897,AX-109983514,Spikelet number per spike,,,DX-01929 DX-01930,Spikelet number per spike
+DX_WB_B4_0165,QSD.nau-2D.1,Spike density,,,DX-05625 DX-05627,spikelet density
+DX_WB_B4_0187,QKw.cas-1A.2,Grain width,,,DX-00862 DX-00874,kernel width
+DX_WB_B4_0187,QKw.cas-6A,Grain width,,,DX-00861 DX-00875,kernel width
+DX_WB_B4_0193,QKW.sicau-2D,Grain width,,,DX-00902 DX-00907,kernel width
+DX_WB_B5_0222,AX-109,Dough stability time,,,DX-07098 DX-07099,dough stability time
+EX_10_1007_S00344_025_11917_Y,AX-94936079,Instantaneous water use efficiency,31.9822,,EXB071062 EXB071084,Instantaneous water use efficiency (WUE)
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.1B(SW),Seed longevity,,,EXB087040 EXB087041 EXB087042 EXB087043 EXB087044 EXB087045 EXB087046 EXB087047 EXB087048 EXB087049,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.2A.1(WW),Seed longevity,,,EXB087050 EXB087051 EXB087052,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.2A.2(WW),Seed longevity,,,EXB087053 EXB087054 EXB087055 EXB087056 EXB087057 EXB087058 EXB087059,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.2B.1(SW),Seed longevity,,,EXB087062 EXB087063 EXB087064 EXB087065 EXB087066,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.2D(WW/SW),Seed longevity,,,EXB087068 EXB087069,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.3A(SW),Seed longevity,,,EXB087070 EXB087071,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.4B.1(SW),Seed longevity,,,EXB087075 EXB087076 EXB087077 EXB087078 EXB087079 EXB087080,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.4B.2(SW),Seed longevity,,,EXB087081 EXB087082 EXB087083 EXB087084 EXB087085 EXB087086 EXB087087 EXB087088 EXB087089 EXB087090,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.5B.1(SW),Seed longevity,,,EXB087091 EXB087092 EXB087093 EXB087094 EXB087095 EXB087096 EXB087097,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.6A(WW),Seed longevity,,,EXB087100 EXB087101 EXB087102,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.7A(WW/SW),Seed longevity,,,EXB087103 EXB087104 EXB087105,"Seed longevity (RAA, RCD)"
+EX_10_1007_S42976_020_00025_0,Q.Lng.ipk.7B(SW),Seed longevity,,,EXB087107 EXB087108,"Seed longevity (RAA, RCD)"
+EX_10_1038_S41598_026_68046_Z,TraesCS1A02G000005 | TaFT-1B,Glaucousness,,P_value = 2.2751E-4,THV-00457 THV-00459,Glaucousness / leaf waxiness
+EX_10_1038_S41598_026_68046_Z,TraesCS1B02G000196 | Gene196-1B,Glaucousness,,P_value = 2.2751E-4,THV-00460 THV-00461,Glaucousness / leaf waxiness
+EX_10_1038_S41598_026_68046_Z,TraesCS2A02G000385 | Gene385-2A,Glaucousness,,P_value = 8.6647999999999998E-4,THV-00444 THV-00445 THV-00446 THV-00447 THV-00448 THV-00449 THV-00450,Glaucousness / leaf waxiness
+EX_10_1038_S41598_026_68046_Z,TraesCS2A02G000387 | Gene387-2A,Glaucousness,,P_value = 2.2751E-4,THV-00466 THV-00467,Glaucousness / leaf waxiness
+EX_10_1038_S41598_026_68046_Z,TraesCS3A02G000656 | Gene656-3A,Glaucousness,,P_value = 2.2751E-4,THV-00471 THV-00472 THV-00473 THV-00474,Glaucousness / leaf waxiness
+EX_10_1038_S41598_026_68046_Z,TraesCS7A02G001812 | Gene1812-7A,Glaucousness,,P_value = 2.2751E-4,THV-00479 THV-00480 THV-00481 THV-00482,Glaucousness / leaf waxiness
+EX_10_1038_S41598_026_68046_Z,TraesCS7B02G001913 | Gene1913-7B,Glaucousness,,P_value = 2.2751E-4,THV-00485 THV-00487,Glaucousness / leaf waxiness
+EX_10_1038_S41598_026_68046_Z,TraesCS7B02G001950 | Gene1950-7B,Glaucousness,,P_value = 2.2751E-4,THV-00489 THV-00490 THV-00491 THV-00492 THV-00493 THV-00494,Glaucousness / leaf waxiness
+EX_10_1038_S41598_026_68046_Z,TraesCS7B02G001995 | Gene1995-7B,Glaucousness,,P_value = 2.2751E-4,THV-00486 THV-00488,Glaucousness / leaf waxiness
+EX_10_3389_FGENE_2022_1021180,MQTL1B.2,Grain protein content,7.65,LOD 4.15,EXB030510 EXB030565,Grain protein content (consensus regions)
+EX_10_3389_FGENE_2022_1021180,MQTL3A.1,Grain protein content,11.5,LOD 3.9,EXB030524 EXB030579,Grain protein content (consensus regions)
+EX_10_3389_FGENE_2022_1021180,MQTL3B.3,Grain protein content,3.8,LOD 4.3,EXB030529 EXB030584,Grain protein content (consensus regions)
+EX_10_3389_FPLS_2019_01347,GWAS-QTL,Yellow index,5,,EXB076263 EXB076266 EXB076309 EXB076321 EXB076323,yellow index
+EX_10_3389_FPLS_2019_01347,GWAS-QTL,Yellow index,6,,EXB076217 EXB076270 EXB076322 EXB076361 EXB076374,yellow index
+EX_10_3389_FPLS_2019_01347,hap-GWAS-QTL,Yellow index,3.8,,EXB076215 EXB076218,yellow index
+EX_10_3390_PLANTS14111728,QGpc-PA×P.ipbb-4A,Grain protein content,0.24,LOD 6.0,EXB030400 EXB030477,"Grain protein content | Grain protein content (GPC, %)"
+EX_10_3390_PLANTS14111728,QGpc-PA×P.ipbb-7B,Grain protein content,0.12,LOD 4.0,EXB030408 EXB030479,"Grain protein content | Grain protein content (GPC, %)"

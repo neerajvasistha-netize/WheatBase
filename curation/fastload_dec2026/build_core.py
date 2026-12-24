@@ -12,7 +12,8 @@ import json,glob,os,sys,collections,re
 DUMP=sys.argv[1] if len(sys.argv)>1 else '/home/claude/work/d1/dump'
 OUT=sys.argv[2] if len(sys.argv)>2 else '/home/claude/wheatnhr-atlas/web/fast'
 os.makedirs(OUT,exist_ok=True)
-for f in glob.glob(OUT+'/*.json'): os.remove(f)
+for f in glob.glob(OUT+'/*.json'):
+    if os.path.basename(f)!='community.json': os.remove(f)  # community.json is the consortium overlay, not a bundle
 REF={'RefSeq v1.0','RefSeq v2.1'}
 RARE=('arm','primers','snpseq','effect_unit','gene','race')
 rows=[]

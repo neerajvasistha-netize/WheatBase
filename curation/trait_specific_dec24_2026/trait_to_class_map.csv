@@ -1,0 +1,378 @@
+Trait as read from the paper,Atlas class,Section,How read,Records
+Grain amylopectin content (GApC),Amylopectin content,Quality,PVE and p-value) code GApC,8
+Grain amylopectin content (GApC),Amylopectin content,Quality,QTL name code,1
+Grain amylopectin content (GApC),Amylopectin content,Quality,table row code GApC,14
+Grain amylose content (GAsC),Amylose content,Quality,QTL name code,4
+Grain amylose content (GAsC),Amylose content,Quality,table row code GAsC,1
+Grain amylose content (GAsC),Amylose content,Quality,PVE and p-value) code GAsC,1
+Anther extrusion,Anther extrusion,Spike,single-trait paper,102
+Ash content,Ash content,Quality,record wording,1
+awn length,Awn length,Spike,table row code AL,3
+Baking value (BV),Baking value,Quality,record wording,87
+Biomass,Biomass and straw yield,Yield,table row wording,1
+biological yield,Biomass and straw yield,Yield,table row code BY,1
+BKFYELD,Break flour yield,Quality,"113x57) col ""Trait""",12
+Cd translocation factor (TF),Cadmium translocation factor,Abiotic,paper code TF,36
+canopy temperature,Canopy temperature,Physiology,table row code CT,5
+Δ13C,Carbon isotope discrimination,Physiology,table row wording,1
+Cookie diameter (CODI),Cookie diameter,Quality,table row code CODI,1
+anthesis date,Days to anthesis,Phenology,QTL name code,3
+flowering time,Days to flowering,Phenology,table row code FT,1
+DHE,Days to heading,Phenology,table row wording,1
+Days to heading,Days to heading,Phenology,table row wording,2
+Days to heading,Days to heading,Phenology,table row code DH,1
+heading date,Days to heading,Phenology,table row code HD,1
+heading time,Days to heading,Phenology,table row code HT,4
+DTM,Days to maturity,Phenology,"23x10) col ""Traits""",7
+Days to maturity,Days to maturity,Phenology,table row wording,1
+Dough development time,Dough development time,Quality,record wording,14
+development time,Dough development time,Quality,QTL name code,8
+development time,Dough development time,Quality,table row code DT,12
+dough development time,Dough development time,Quality,table row code DDT,26
+dough development time,Dough development time,Quality,table row code SV,10
+dough development time,Dough development time,Quality,table row code WGC,2
+dough development time,Dough development time,Quality,table row code GTW,5
+dough development time,Dough development time,Quality,table row code TSC,2
+dough development time,Dough development time,Quality,table row code DST,1
+Maximum tensile resistance,Dough maximum tensile resistance,Quality,QTL name code,8
+Dough Stability Time,Dough stability time,Quality,record wording,1
+Dough Stability Time,Dough stability time,Quality,"166x7) col ""Trait""",16
+Dough Stability Time,Dough stability time,Quality,166x7) first column,33
+Dough stability time,Dough stability time,Quality,record wording,10
+dough stability time,Dough stability time,Quality,QTL name code,16
+dough stability time,Dough stability time,Quality,table row code DST,5
+dough stability time,Dough stability time,Quality,table row code SV,3
+dough stability time,Dough stability time,Quality,table row code WGC,1
+dough stability time,Dough stability time,Quality,table row code GTW,1
+stability time,Dough stability time,Quality,table row code ST,1
+Maximum Resistance,Dough tenacity,Quality,record wording,1
+Maximum Resistance,Dough tenacity,Quality,166x7) first column,16
+Maximum Resistance,Dough tenacity,Quality,"166x7) col ""Trait""",1
+maximum resistance,Dough tenacity,Quality,QTL name code,11
+Tensile area,Dough tensile area,Quality,QTL name code,10
+Tensile elongation,Dough tensile elongation,Quality,QTL name code,13
+Water Absorption,Dough water absorption,Quality,record wording,1
+Water Absorption,Dough water absorption,Quality,"166x7) col ""Trait""",3
+Water absorption,Dough water absorption,Quality,record wording,10
+Water absorption,Dough water absorption,Quality,QTL name code,4
+Water absorption capacity,Dough water absorption,Quality,single-trait paper,42
+dough water absorption,Dough water absorption,Quality,table row code DWA,11
+dough water absorption,Dough water absorption,Quality,table row code DST,1
+dough water absorption,Dough water absorption,Quality,table row code WGC,3
+dough water absorption,Dough water absorption,Quality,table row code SV,7
+dough water absorption,Dough water absorption,Quality,table row code DDT,4
+dough water absorption,Dough water absorption,Quality,table row code GTW,2
+dough water absorption,Dough water absorption,Quality,table row code TSC,2
+water absorption,Dough water absorption,Quality,QTL name code,21
+Extension Area,Extensograph surface area,Quality,record wording,1
+Extension Area,Extensograph surface area,Quality,166x7) first column,16
+Extension Area,Extensograph surface area,Quality,"166x7) col ""Trait""",1
+extension area,Extensograph surface area,Quality,QTL name code,12
+falling number,Falling number,Quality,table row code FN,20
+falling number,Falling number,Quality,QTL name code,3
+Floret number per spikelet,Floret number,Spike,"187x9) col ""Traits""",1
+fertile florets per spikelet,Floret number,Spike,table row code FFPs,1
+FASH,Flour ash content,Quality,"113x57) col ""Trait""",2
+L*,Flour lightness (L*),Quality,record wording,7
+FPROT,Flour protein content,Quality,"113x57) col ""Trait""",9
+Flour protein content,Flour protein content,Quality,QTL name code,3
+Flour protein content,Flour protein content,Quality,record wording,1
+面粉蛋白质含量Flour protein content,Flour protein content,Quality,record wording,15
+A*,Flour redness (a*),Quality,record wording,6
+Flour swelling volume (FSV),Flour swelling volume,Quality,table row code FSV,3
+Flour color (Whiteness),Flour whiteness,Quality,record wording,4
+Flour whiteness degree,Flour whiteness,Quality,QTL name code,13
+B*,Flour yellowness (b*),Quality,record wording,10
+Extraction rate (%),Flour yield,Quality,record wording,16
+FYELD,Flour yield,Quality,"113x57) col ""Trait""",10
+Flour yield,Flour yield,Quality,single-trait paper,29
+Free amino acids,Free amino acid content,Quality,record wording,19
+Germination Index,Germination index,Phenology,QTL name code,1
+Germination rate,Germination rate,Phenology,QTL name code,1
+Glaucousness / leaf waxiness,Glaucousness,Agronomic,record wording,501
+Glaucousness score at anthesis (0–10),Glaucousness,Agronomic,record wording,31
+Gliadin content,Gliadin content,Quality,record wording,2
+Glume colour,Glume colour,Pigmentation,table row wording,2
+Glume hairiness,Glume hairiness,Spike,table row wording,1
+"Gluten deformation index in flour (GDI, unit)",Gluten deformation index,Quality,record wording,16
+Gluten strength,Gluten strength,Quality,table row wording,4
+Glutenin macropolymer content (GMP),Glutenin macropolymer content,Quality,PVE and p-value) code GMP,3
+Glutenin macropolymer content (GMP),Glutenin macropolymer content,Quality,table row code GMP,17
+Glutenin macropolymer content (GMP),Glutenin macropolymer content,Quality,QTL name code,4
+Maximum torque (BEM),GlutoPeak maximum torque (BEM/MT),Quality,record wording,1
+Peak maximum time (PMT),GlutoPeak peak maximum time (PMT),Quality,record wording,55
+peak maximum time,GlutoPeak peak maximum time (PMT),Quality,table row code PMT,1
+total anthocyanin content,Grain anthocyanin content,Pigmentation,QTL name code,1
+GCSA,Grain area,Grain,"36x17) col ""Trait""",3
+Grain surface area,Grain area,Grain,record wording,1
+Kernel area,Grain area,Grain,table row code KA,1
+grain area,Grain area,Grain,QTL name code,1
+B-glucan,Grain beta-glucan content,Quality,record wording,17
+Carotenoids,Grain carotenoid content,Quality,record wording,2
+Grain color,Grain colour,Pigmentation,record wording,2
+Grain color (GC),Grain colour,Pigmentation,record wording,67
+Grain Cu concentration,Grain copper (Cu),Micronutrient,record wording,17
+Grain copper concentration (GCuC),Grain copper (Cu),Micronutrient,record wording,34
+Crude fat,Grain crude fat content,Quality,record wording,26
+Form-density factor,Grain form-density factor,Grain,QTL name code,14
+FAsn,Grain free asparagine content,Quality,record wording,18
+Fructan,Grain fructan content,Quality,record wording,20
+SKHRD,Grain hardness,Quality,"113x57) col ""Trait""",5
+grain hardness,Grain hardness,Quality,QTL name code,7
+hardness index,Grain hardness,Quality,table row code HI,7
+kernel hardness,Grain hardness,Quality,QTL name code,2
+kernel hardness,Grain hardness,Quality,table row code Kh,1
+FE,Grain iron (Fe),Micronutrient,record wording,1
+GFE,Grain iron (Fe),Micronutrient,record wording,29
+GFeC,Grain iron (Fe),Micronutrient,table row wording,2
+GFeC,Grain iron (Fe),Micronutrient,"table column: table 1 col ""Trait""",2
+Grain iron concentration,Grain iron (Fe),Micronutrient,record wording,5
+Grain length,Grain length,Grain,table row wording,6
+Kernel length,Grain length,Grain,table row code KL,3
+Length,Grain length,Grain,record wording,17
+grain length,Grain length,Grain,table row code GL,2
+grain length,Grain length,Grain,QTL name code,1
+kernel length,Grain length,Grain,table row code KL,16
+kernel length,Grain length,Grain,QTL name code,2
+Kernel length/width ratio,Grain length-width ratio,Grain,"187x9) col ""Traits""",1
+Grain Mg concentration,Grain magnesium (Mg),Macronutrient,record wording,24
+Grain Mn concentration,Grain manganese (Mn),Micronutrient,record wording,5
+Kernel number per spike,Grain number per spike,Grain,QTL name code,3
+Kernels per spike,Grain number per spike,Grain,table row wording,1
+kernel number per spike,Grain number per spike,Grain,table row code KNS,1
+Total pentosans,Grain pentosan content,Quality,table row code TP,3
+Total pentosans,Grain pentosan content,Quality,QTL name code,1
+Kernel perimeter,Grain perimeter,Grain,QTL name code,6
+grain circumference,Grain perimeter,Grain,table row code GC,1
+grain circumference,Grain perimeter,Grain,QTL name code,5
+kernel perimeter,Grain perimeter,Grain,QTL name code,12
+Grain P concentration,Grain phosphorus (P),Macronutrient,record wording,14
+Grain polyphenol oxidase (PPO) activity,Grain polyphenol oxidase activity,Quality,record wording,2
+Grain K concentration,Grain potassium (K),Macronutrient,record wording,29
+3.5.8 Grain protein content,Grain protein content,Quality,record wording,19
+GPC,Grain protein content,Quality,table row wording,6
+Grain Protein Content,Grain protein content,Quality,record wording,1
+Grain Protein Content,Grain protein content,Quality,"166x7) col ""Trait""",16
+Grain protein,Grain protein content,Quality,table row wording,5
+Grain protein,Grain protein content,Quality,record wording,37
+Grain protein (WPROT),Grain protein content,Quality,table column: column code,1
+Grain protein concentration,Grain protein content,Quality,record wording,3
+Grain protein concentration,Grain protein content,Quality,QTL name code,11
+Grain protein content,Grain protein content,Quality,single-trait paper,141
+Grain protein content,Grain protein content,Quality,record wording,34
+Grain protein content,Grain protein content,Quality,QTL name code,17
+Grain protein content,Grain protein content,Quality,paper code GPC,4
+Grain protein content (GPC),Grain protein content,Quality,QTL name code,4
+Grain protein content (GPC),Grain protein content,Quality,PVE and p-value) code GPC,11
+Grain protein content (GPC),Grain protein content,Quality,table row code GPC,17
+Grain protein content (GPC),Grain protein content,Quality,record wording,3
+"Grain protein content (GPC, %)",Grain protein content,Quality,record wording,16
+Grain protein content (consensus regions),Grain protein content,Quality,single-trait paper,119
+Protein,Grain protein content,Quality,record wording,13
+Protein content,Grain protein content,Quality,table row wording,2
+Protein content,Grain protein content,Quality,record wording,25
+grain protein concentration,Grain protein content,Quality,QTL name code,25
+grain protein content,Grain protein content,Quality,QTL name code,8
+grain protein content,Grain protein content,Quality,table row code GPC,26
+grain protein content,Grain protein content,Quality,table row code WGC,6
+grain protein content,Grain protein content,Quality,table row code TSC,6
+grain protein content,Grain protein content,Quality,table row code DDT,7
+grain protein content,Grain protein content,Quality,table row code SV,9
+grain protein content,Grain protein content,Quality,table row code DWA,1
+grain protein content,Grain protein content,Quality,table row code DST,1
+grain protein content,Grain protein content,Quality,table row code GTW,2
+Kernel roundness,Grain roundness,Grain,QTL name code,19
+Grain Se concentration,Grain selenium (Se),Micronutrient,record wording,24
+Grain starch weight per plant,Grain starch weight per plant,Yield,QTL name code,8
+grain thickness,Grain thickness,Grain,QTL name code,1
+grain thickness,Grain thickness,Grain,table row code GT,2
+kernel thickness,Grain thickness,Grain,table row code KT,9
+Total nitrogen,Grain total nitrogen content,Macronutrient,record wording,105
+Grain vitreousness,Grain vitreousness,Quality,record wording,4
+Grain water weight per plant,Grain water weight per plant,Yield,QTL name code,11
+Grain weight per spike,Grain weight per spike,Grain,table row code GWPS,1
+GWid,Grain width,Grain,"36x17) col ""Trait""",13
+Grain width,Grain width,Grain,table row wording,10
+Grain width,Grain width,Grain,QTL name code,2
+Kernel width,Grain width,Grain,QTL name code,7
+Kernel width,Grain width,Grain,table row code KW,1
+Kernel width,Grain width,Grain,"187x9) col ""Traits""",4
+grain width,Grain width,Grain,table row code GW,29
+grain width,Grain width,Grain,QTL name code,44
+kernel width,Grain width,Grain,table row code KW,8
+kernel width,Grain width,Grain,QTL name code,54
+Grain yield,Grain yield,Yield,record wording code Yield,3
+Grain yield,Grain yield,Yield,table row code Yield,1
+Grain yield,Grain yield,Yield,record wording,7
+grain yield,Grain yield,Yield,table row code GY,13
+GZN,Grain zinc (Zn),Micronutrient,record wording,15
+GZnC,Grain zinc (Zn),Micronutrient,table row wording,1
+GZnC,Grain zinc (Zn),Micronutrient,"table column: table 1 col ""Trait""",1
+Grain Zn concentration,Grain zinc (Zn),Micronutrient,record wording,20
+Grain Zn content,Grain zinc (Zn),Micronutrient,record wording,11
+Grain zinc concentration,Grain zinc (Zn),Micronutrient,record wording,4
+Grain zinc concentration (GZnC),Grain zinc (Zn),Micronutrient,record wording,5
+Harvest index,Harvest index,Yield,record wording code Harvest_index,7
+harvest index,Harvest index,Yield,table row code HI,1
+Instantaneous water use efficiency (WUE),Instantaneous water use efficiency,Use efficiency,record wording code WUE,2
+Instantaneous water use efficiency (WUE),Instantaneous water use efficiency,Use efficiency,record wording code E,1
+Kernel diameter,Kernel diameter,Grain,QTL name code,9
+grain diameter,Kernel diameter,Grain,table row code GD,4
+grain diameter,Kernel diameter,Grain,QTL name code,1
+Kernel size (SKSIZE),Kernel size,Grain,table column: column code,5
+Lactic acid SRC,Lactic acid solvent retention capacity,Quality,table row wording,1
+Lactic acid solvent retention capacity (FSRL),Lactic acid solvent retention capacity,Quality,table column: column code,9
+乳酸SRC Lactic acid SRC,Lactic acid solvent retention capacity,Quality,record wording,12
+Lodging,Lodging resistance,Agronomic,QTL name code,3
+Tolerance index (TOL),Low phosphorus tolerance index,Abiotic,record wording code TOL,4
+Tolerance index (TOL),Low phosphorus tolerance index,Abiotic,table row code TOL,1
+Tolerance index (TOL),Low phosphorus tolerance index,Abiotic,record wording code Yield,1
+Tolerance index (TOL),Low phosphorus tolerance index,Abiotic,record wording code Harvest_index,1
+Mean productivity index (MPI),Mean productivity index,Abiotic,record wording code MPI,2
+Mean productivity index (MPI),Mean productivity index,Abiotic,record wording code Yield,1
+MSCOR,Milling score,Quality,"113x57) col ""Trait""",2
+8 min tail width,Mixograph 8 min tail width,Quality,record wording,2
+Bandwidth energy,Mixograph bandwidth energy,Quality,QTL name code,2
+Mixing development time,Mixograph development time,Quality,QTL name code,3
+Mixogram end height (EdHt),Mixograph end height,Quality,record wording,1
+Energy to peak,Mixograph energy to peak,Quality,QTL name code,3
+First minute slope,Mixograph first-minute slope,Quality,QTL name code,2
+Mixing peak integral,Mixograph midline peak integral,Quality,QTL name code,5
+Peak area,Mixograph midline peak integral,Quality,record wording,1
+peak area,Mixograph midline peak integral,Quality,table row code PA,1
+Mixing peak time,Mixograph midline peak time,Quality,QTL name code,7
+peak time,Mixograph midline peak time,Quality,table row code PT,16
+Mixing peak value,Mixograph midline peak value,Quality,QTL name code,5
+Mixing peak width,Mixograph midline peak width,Quality,QTL name code,4
+Mixograph midline peak width,Mixograph midline peak width,Quality,table row code MPW,1
+Peak bandwidth,Mixograph peak band width,Quality,QTL name code,1
+Mixogram peak height (PkHt),Mixograph peak height,Quality,record wording,3
+Peak height of mean curve,Mixograph peak height,Quality,QTL name code,3
+Mixing time,Mixograph peak time,Quality,record wording,2
+Mixogram time to peak (TTP),Mixograph peak time,Quality,record wording,2
+Mixogram peak width (PkWd),Mixograph peak width,Quality,record wording,2
+Slope after peak,Mixograph slope after peak,Quality,QTL name code,2
+Total energy,Mixograph total energy,Quality,QTL name code,2
+Mixograph width 2 mins (MPW2),Mixograph width at 2 minutes,Quality,table row code MPW2,5
+Moisture content,Moisture content,Quality,QTL name code,21
+Normalized difference vegetation index,Normalized difference vegetation index,Physiology,table row code NDVI,8
+normalized difference vegetation index,Normalized difference vegetation index,Physiology,table row code NDVI,5
+"Pasta colour (PC, CIE b)",Pasta colour,Quality,record wording,5
+Cooked firmness (CFN),Pasta cooked firmness,Quality,record wording,1
+Cooking loss (CL),Pasta cooking loss,Quality,record wording,1
+Net photosynthetic rate (A),Photosynthetic rate,Physiology,record wording code A,5
+Net photosynthetic rate (A),Photosynthetic rate,Physiology,table row code A,2
+Plant height,Plant height,Agronomic,single-trait paper,162
+Plant height,Plant height,Agronomic,table row wording,4
+Plant height,Plant height,Agronomic,table row code PH,2
+plant height,Plant height,Agronomic,paper code PH,59
+plant height,Plant height,Agronomic,table row code PH,9
+Plants per m²,Plants per square metre,Agronomic,record wording,4
+PPO activity,Polyphenol oxidase activity,Quality,record wording,43
+Polyphenol oxidase activity,Polyphenol oxidase activity,Quality,record wording,43
+Field sprouting (FS),Pre-harvest sprouting,Quality,record wording,47
+productive tiller number,Productive tiller number,Agronomic,QTL name code,5
+Root Cd concentration (RCD),Root cadmium concentration,Micronutrient,paper code RCD,3
+Flour SDS sedimentation (FSDS),Sedimentation value,Quality,table column: column code,12
+SDS sedimentation volume,Sedimentation value,Quality,record note,34
+SDS sedimentation volume,Sedimentation value,Quality,QTL name code,2
+SDS-sedimentation volume,Sedimentation value,Quality,table row code SV,31
+SDS-sedimentation volume,Sedimentation value,Quality,table row code DST,1
+SDS-sedimentation volume,Sedimentation value,Quality,table row code WGC,4
+SDS-sedimentation volume,Sedimentation value,Quality,table row code TSC,1
+SDS-sedimentation volume,Sedimentation value,Quality,table row code DDT,2
+SDS-sedimentation volume,Sedimentation value,Quality,table row code GPC,1
+SDS-sedimentation volume,Sedimentation value,Quality,table row code GTW,1
+Sedimentation volume,Sedimentation value,Quality,QTL name code,2
+Sodium dodecyl sulfate sedimentation (SDSS),Sedimentation value,Quality,record wording,11
+"Seed longevity (RAA, RCD)",Seed longevity,Phenology,record wording,72
+Vigor Index,Seed vigour,Phenology,QTL name code,2
+Semolina color (SC),Semolina colour,Quality,record wording,2
+Shoot Cd concentration (SCD),Shoot cadmium concentration,Micronutrient,paper code SCD,5
+Shoot dry weight (SDW),Shoot dry weight,Agronomic,paper code SDW,1
+Grain weight,Single grain weight,Grain,table row wording,3
+Grain weight,Single grain weight,Grain,QTL name code,6
+"Grain weight (GW, mg)",Single grain weight,Grain,record wording,2
+SKWT,Single grain weight,Grain,"113x57) col ""Trait""",9
+grain weight,Single grain weight,Grain,QTL name code,18
+grain weight,Single grain weight,Grain,table row code GW,1
+Carbonate solvent retention capacity (FSRC),Sodium carbonate solvent retention capacity,Quality,table column: column code,4
+碳酸钠SRC Sodium carbonate SRC,Sodium carbonate solvent retention capacity,Quality,record wording,1
+Spikelet density,Spike density,Spike,QTL name code,5
+spikelet density,Spike density,Spike,table row code SD,2
+spikelet density,Spike density,Spike,QTL name code,3
+Spike harvest index,Spike harvest index,Spike,"187x9) col ""Traits""",1
+Spike index,Spike index,Spike,record wording,2
+SL,Spike length,Spike,"23x10) col ""Traits""",16
+spike length,Spike length,Spike,table row code Sl,11
+spike length,Spike length,Spike,QTL name code,8
+spike length,Spike length,Spike,table row code SL,3
+spike number per plant,Spike number per plant,Spike,QTL name code,2
+Leading spike weight,Spike weight,Spike,"187x9) col ""Traits""",1
+SNS,Spikelet number per spike,Spike,"23x10) col ""Traits""",7
+Spikelet number per spike,Spikelet number per spike,Spike,"187x9) col ""Traits""",1
+Spikelet number per spike,Spikelet number per spike,Spike,table row code SNS,2
+Spikelets per spike,Spikelet number per spike,Spike,table row wording,7
+spikelet number per spike,Spikelet number per spike,Spike,table row code SNS,9
+Grain starch content,Starch content,Quality,QTL name code,9
+starch content,Starch content,Quality,QTL name code,6
+total starch content,Starch content,Quality,table row code TSC,14
+total starch content,Starch content,Quality,table row code DST,2
+total starch content,Starch content,Quality,table row code WGC,8
+total starch content,Starch content,Quality,table row code DDT,8
+total starch content,Starch content,Quality,table row code SV,11
+total starch content,Starch content,Quality,table row code GPC,2
+total starch content,Starch content,Quality,table row code GTW,5
+total starch content,Starch content,Quality,table row code DWA,1
+Sterile spikelet number per spike,Sterile spikelet number,Spike,"187x9) col ""Traits""",2
+Stomatal conductance (gs),Stomatal conductance,Physiology,record wording code gs,4
+Stomatal conductance (gs),Stomatal conductance,Physiology,table row code gs,2
+Sucrose solvent retention capacity (FSRS),Sucrose solvent retention capacity,Quality,table row code FSRS,6
+蔗糖SRC Sucrose SRC,Sucrose solvent retention capacity,Quality,record wording,5
+Grain volume weight,Test weight,Quality,table row wording,5
+TWT,Test weight,Quality,"113x57) col ""Trait""",10
+TWT,Test weight,Quality,table row wording,1
+Test weight,Test weight,Quality,table row wording,1
+Test weight,Test weight,Quality,QTL name code,1
+grain test weight,Test weight,Quality,table row code GTW,13
+grain test weight,Test weight,Quality,table row code SV,10
+grain test weight,Test weight,Quality,table row code WGC,3
+grain test weight,Test weight,Quality,table row code GPC,2
+grain test weight,Test weight,Quality,table row code DWA,1
+grain test weight,Test weight,Quality,table row code TSC,2
+grain test weight,Test weight,Quality,table row code DDT,6
+test weight,Test weight,Quality,QTL name code,16
+test weight,Test weight,Quality,table row code TW,3
+1000-kernel weight,Thousand grain weight,Grain,table row wording,1
+"Grain weight (candidate gene association, TGW)",Thousand grain weight,Grain,single-trait paper,145
+TKW,Thousand grain weight,Grain,table row wording,2
+Thousand grain weight,Thousand grain weight,Grain,table row code TGW,4
+Thousand kernel weight,Thousand grain weight,Grain,table row wording,1
+Thousand kernel weight,Thousand grain weight,Grain,"187x9) col ""Traits""",1
+Thousand kernel weight,Thousand grain weight,Grain,table row code TKW,1
+Thousand-Grain Weight,Thousand grain weight,Grain,"166x7) col ""Trait""",1
+Thousand-kernel weight,Thousand grain weight,Grain,single-trait paper,37
+thousand grain weight,Thousand grain weight,Grain,table row code TGW,34
+thousand kernel weight,Thousand grain weight,Grain,table row code TKW,39
+Energy after maximum torque (EnPM),Torque energy after maximum torque,Quality,record wording,5
+Energy to 15 s before maximum torque (EnAM),Torque energy before maximum torque (15 s),Quality,record wording,11
+Energy to maximum torque (EnMT),Torque energy to maximum torque,Quality,record wording,6
+Transpiration rate (E),Transpiration rate,Physiology,record wording code E,11
+Transpiration rate (E),Transpiration rate,Physiology,table row code E,1
+Water solvent retention capacity (FSRW),Water solvent retention capacity,Quality,table row code FSRW,9
+水SRC Water SRC,Water solvent retention capacity,Quality,record wording,5
+Stem water-soluble carbohydrate content,Water-soluble carbohydrates,Yield,single-trait paper,30
+Wet Gluten Content,Wet gluten content,Quality,"166x7) col ""Trait""",2
+Wet gluten content,Wet gluten content,Quality,single-trait paper,125
+wet gluten content,Wet gluten content,Quality,QTL name code,7
+wet gluten content,Wet gluten content,Quality,table row code WGC,16
+wet gluten content,Wet gluten content,Quality,table row code DST,2
+wet gluten content,Wet gluten content,Quality,table row code TSC,5
+wet gluten content,Wet gluten content,Quality,table row code SV,9
+wet gluten content,Wet gluten content,Quality,table row code GPC,1
+wet gluten content,Wet gluten content,Quality,table row code DDT,3
+wet gluten content,Wet gluten content,Quality,table row code DWA,1
+Yellow endosperm colour,Yellow endosperm colour,Quality,record wording,8
+Yellow Index,Yellow index,Pigmentation,table row wording,1
+yellow index,Yellow index,Pigmentation,paper code YI,31
+yellow index,Yellow index,Pigmentation,table row code YI,5

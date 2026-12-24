@@ -1,0 +1,56 @@
+"""More aliases (batch 2)."""
+def install(add):
+    add('Amylopectin content', 'amylopectin content', 'gapc', 'grain amylopectin content')
+    add('Amylose content', 'gasc', 'grain amylose content')
+    add('Glutenin macropolymer content', 'gmp', 'glutenin macropolymer', 'glutenin macropolymer content')
+    add('Root cadmium concentration', 'root cadmium concentration', 'root cd concentration')
+    add('Shoot cadmium concentration', 'shoot cadmium concentration', 'shoot cd concentration')
+    add('Cadmium translocation factor', 'tf (cd)', 'cd translocation factor', 'cadmium translocation factor', 'translocation factor')
+    add('Photosynthetic rate', 'net photosynthetic rate', 'photosynthetic rate', 'net photosynthesis rate', 'photosynthesis rate')
+    add('Transpiration rate', 'transpiration rate', 'transpiration')
+    add('Stomatal conductance', 'stomatal conductance')
+    add('Instantaneous water use efficiency', 'iwue', 'wue', 'instantaneous water use efficiency', 'water use efficiency')
+    add('Harvest index', 'harvest index', 'harvest_index')
+    add('Low phosphorus tolerance index', 'yield tolerance index')
+    add('Mean productivity index', 'mean productivity index')
+    add('Yield stability index', 'ysi', 'yield stability index')
+    add('Lactic acid solvent retention capacity', 'src lactic acid src', 'lactic acid src')
+    add('Water solvent retention capacity', 'src water src', 'water src')
+    add('Sucrose solvent retention capacity', 'src sucrose src', 'sucrose src')
+    add('Sodium carbonate solvent retention capacity', 'src sodium carbonate src', 'sodium carbonate src', 'na2co3 src', 'carbonate src')
+    add('Yellow endosperm colour', 'yellow endosperm colour', 'yellow endosperm color', 'endosperm colour', 'endosperm color')
+    add('Gluten deformation index', 'gluten deformation index in flour (gdi, unit)', 'gdi')
+    add('Torque energy to maximum torque', 'energy to maximum torque (enmt)', 'enmt', 'energy to maximum torque')
+    add('Torque energy after maximum torque', 'energy after maximum torque (enpm)', 'enpm', 'energy after maximum torque')
+    add('Torque energy before maximum torque (15 s)', 'energy to 15 s before maximum torque (enam)', 'enam', 'energy to 15 s before maximum torque')
+    add('Plants per square metre', 'plants per m2', 'plants per m\u00b2', 'plant density')
+    add('Grain polyphenol oxidase activity', 'grain polyphenol oxidase (ppo) activity', 'grain ppo activity')
+    add('Spike index', 'spike index')
+    add('Mixograph 8 min tail width', '8 min tail width', 'mixograph 8 min tail width', 'mtxw')
+
+def install2(add):
+    add('Glume colour', 'glume colour', 'glume color', 'glume pigmentation')
+    add('Awn colour', 'awn colour', 'awn color')
+    add('Grain colour', 'seed coat colour', 'seed coat color')
+    add('Glume hairiness', 'glume hairiness', 'glume pubescence', 'hairy glume')
+    add('Plant growth habit', 'plant growth', 'growth habit', 'plant growth habit')
+    add('Gluten strength', 'gluten strength')
+    add('Carbon isotope discrimination', 'carbon isotope discrimination', '\u03b413c', 'delta13c', 'cid')
+    add('Spike density', 'spike density')
+
+def install3(add):
+    add('Mixograph peak time', 'mixograph peak time', 'mixing time', 'mixogram time to peak', 'ttp', 'time to peak', 'mixing time (mt)', 'mixograph mixing time', 'mixograph time to peak')
+    add('Mixograph peak width', 'mixograph peak width', 'mixogram peak width', 'pkwd')
+    add('Mixograph peak height', 'mixograph peak height', 'mixogram peak height', 'pkht')
+    add('Mixograph end height', 'mixogram end height', 'mixogram end height (edht)', 'edht')
+
+
+def install4(add):
+    """Wordings found among the last unresolved records (24 Dec 2026)."""
+    add('Grain width', 'gwid')
+    add('Grain area', 'gcsa', 'grain cross-sectional area', 'grain cross sectional area', 'grain cross-section area')
+    add('Grain perimeter', 'grain circumference', 'kernel circumference')
+    add('Sterile spikelet number', 'sterile spikelet number per spike', 'sterile spikelets per spike')
+    add('Grain length-width ratio', 'kernel length/width ratio', 'grain length/width ratio', 'kernel length-width ratio')
+    add('Spike harvest index', 'spike harvest index')
+    add('Spike weight', 'leading spike weight', 'main spike weight')

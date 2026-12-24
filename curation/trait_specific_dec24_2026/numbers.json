@@ -1,0 +1,19 @@
+{
+ "locus records that were in the three classes": 6353,
+ "specified": 4551,
+ "still generic": 2008,
+ "new split records this task": 206,
+ "classes of specified": 148,
+ "sources with loci still generic": 235,
+ "still generic by class": {
+  "Grain quality": 1529,
+  "Spike and grain traits (trait not stated)": 479,
+  "Glaucousness and cuticular wax": 0
+ },
+ "sources without a paper file": 22,
+ "loci in sources without a paper file": 215,
+ "sources needing the supplementary marker table": 36,
+ "loci there": 466,
+ "sources with loci but no trait beside them": 177,
+ "loci there2": 1327
+}
