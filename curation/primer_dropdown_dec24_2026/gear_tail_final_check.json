@@ -1,0 +1,74 @@
+{
+ "tail": "GCTACTCACCTGCAAACACGGTCATAGATTAGCCTCCTTC",
+ "length": 40,
+ "gc_percent": 50.0,
+ "composition": {
+  "A": 10,
+  "C": 14,
+  "G": 6,
+  "T": 10
+ },
+ "tm_c_primer3": 74.3,
+ "longest_run": 3,
+ "longest_self_complementary_stretch_nt": 4,
+ "hairpin_dg_cal_per_mol_55C": 0.0,
+ "hairpin_tm_c": 0.0,
+ "homodimer_dg_cal_per_mol_55C": 5823.2,
+ "longest_shared_stretch_with_FAM_tail_nt": 6,
+ "longest_shared_stretch_with_HEX_tail_nt": 5,
+ "panel_problems_gear_tailed": 18,
+ "panel_problems_gear_untailed_baseline": 18,
+ "panel_size_gear": 400,
+ "panel_problems_dual_tailed": 13,
+ "panel_problems_dual_baseline_no_40nt": 25,
+ "panel_size_dual": 200,
+ "tail_plus_FAM_homodimer_dg_cal": -570.9,
+ "tail_plus_HEX_homodimer_dg_cal": -4708.1,
+ "seed": 20261224,
+ "primer3_py": "2.4.0",
+ "conditions": {
+  "mv_conc": 50.0,
+  "dv_conc": 1.5,
+  "dntp_conc": 0.2,
+  "dna_conc": 250.0,
+  "temp_c": 55.0
+ },
+ "blast": {
+  "query": "blastn, word size 7, expect 1000, low-complexity filter off, reward 1 penalty -3, gap 5/2, core_nt, restricted by Entrez query",
+  "results": {
+   "Triticum aestivum": {
+    "rid": "JUKUAA45014",
+    "hits_reported": 566,
+    "rows_parsed": 566,
+    "longest_alignment_nt": 22,
+    "longest_alignment_identity_pct": 90.909,
+    "longest_alignment_subject": "XR_006469240.1",
+    "longest_alignment_query_span": [11, 32],
+    "n_alignments_ge_20nt": 9,
+    "n_alignments_ge_25nt": 0,
+    "min_evalue_text": "11",
+    "length_histogram": {"12": 305, "13": 185, "14": 36, "15": 7, "16": 11, "17": 5, "18": 8, "22": 9}
+   },
+   "Viridiplantae": {
+    "rid": "JUKUR1DB014",
+    "hits_reported": 613,
+    "rows_parsed": 613,
+    "longest_alignment_nt": 23,
+    "longest_alignment_identity_pct": 91.304,
+    "longest_alignment_subject": "XM_061490317.1",
+    "longest_alignment_query_span": [9, 31],
+    "n_alignments_ge_20nt": 22,
+    "n_alignments_ge_25nt": 0,
+    "min_evalue_text": "3.3",
+    "length_histogram": {"15": 349, "16": 164, "17": 35, "18": 20, "19": 23, "20": 20, "23": 2}
+   },
+   "blast_program": "BLASTN 2.18.0+",
+   "database": {"name": "Core nucleotide BLAST database", "sequences": "133,840,724", "letters": "1,113,745,853,336"}
+  }
+ },
+ "dual_check": {
+  "plain_gear_rank_among_top_12": 5,
+  "tail_plus_FAM_window60_hairpin_dg_cal": 0.0,
+  "tail_plus_HEX_window60_hairpin_dg_cal": 0.0
+ }
+}

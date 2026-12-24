@@ -89,7 +89,7 @@ python scripts/pipeline/table_s1_v13.py     # writes the spreadsheet
 The built page is a single HTML file that loads four JSON files from the same folder. It needs no
 server beyond static file hosting, and performs all of its analysis in the browser: physical
 meta-QTL, physical meta-GWAS, genes in a region, gene search, gene-family and GO/KEGG enrichment,
-susceptibility gene panel, marker lookup, PCR primer design (Standard, KASP compatible, AS-PCR compatible and GEAR), CAPS enzyme finder, GWAS
+susceptibility gene panel, marker lookup, polymerase chain reaction (PCR) primer design (Standard, Kompetitive Allele-Specific PCR (KASP) compatible, Allele-Specific PCR (AS-PCR) compatible, Gel-based Endpoint Allele Recognition (GEAR) and Dual-GEAR), CAPS enzyme finder, GWAS
 and QTL annotation, coordinate conversion and a sequence toolkit.
 
 ## Data sources

@@ -1,0 +1,31 @@
+{
+ "tail": "CTTGTACCATATAGTGGGCACATGCACGACGATTGGATAG",
+ "length": 40,
+ "gc_percent": 47.5,
+ "composition": {
+  "A": 11,
+  "C": 8,
+  "G": 11,
+  "T": 10
+ },
+ "tm_c_primer3": 73.2,
+ "longest_run": 3,
+ "longest_self_complementary_stretch_nt": 4,
+ "hairpin_dg_cal_per_mol_55C": 101.39825003252918,
+ "hairpin_structure_found": true,
+ "homodimer_dg_cal_per_mol_55C": 6367.657625369495,
+ "homodimer_structure_found": true,
+ "longest_shared_stretch_with_KASP_tails_nt": 5,
+ "panel_problems_tailed": 15,
+ "panel_problems_untailed_baseline": 18,
+ "panel_size": 400,
+ "seed": 20261224,
+ "conditions": {
+  "mv_conc": 50.0,
+  "dv_conc": 1.5,
+  "dntp_conc": 0.2,
+  "dna_conc": 250.0,
+  "temp_c": 55.0
+ },
+ "primer3_py": "2.4.0"
+}
