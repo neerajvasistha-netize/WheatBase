@@ -2,9 +2,9 @@
 
 Reads a dump of the atlas page (st.reports, made with /curation/fastload_dec2026/README.md, bundles off), picks the records of
 class Grain quality, and writes, next to this script:
-  WheatBase_unresolved_807_reference.xlsx   sheets: README, By paper, Records, Not on page
-  WheatBase_unresolved_807_records.csv      the Records sheet as CSV
-  WheatBase_unresolved_807_papers.bib       Zotero import, only the papers of these records
+  WheatBase_unresolved_<N>_reference.xlsx   sheets: README, By paper, Records, Not on page
+  WheatBase_unresolved_<N>_records.csv      the Records sheet as CSV
+  WheatBase_unresolved_<N>_papers.bib       Zotero import, only the papers of these records
 
 Inputs (all in this repository except the dump):
   <dump dir>/part*.json, sources.json       page dump (argument 1)
@@ -56,7 +56,7 @@ def doi_of(sid):
     d = m.group(0).rstrip('.,;)') if m else None
     return None if d and re.search(r'(/journal|/1984-|\(\d+)$', d) else d     # the atlas holds only a cut DOI: treated as unknown
 
-assert len(gq) == 807, len(gq)
+N = len(gq)      # 807 on 25 Dec 2026 before the Rahim et al. (2022) update, 792 after it (15 gene records got their traits from the paper)
 assert set(r['source'] for r in gq) == set(un), 'sources differ from unresolved_by_source.csv'
 
 # the two records of seed files that the page does not show
@@ -138,10 +138,10 @@ for sid in sorted(bysrc, key=lambda s: (-len(bysrc[s]), s)):
         'Example loci': '; '.join(x['Locus name as stored'] for x, _ in rs[:4]),
         'Flags': '; '.join(sorted({f for x, _ in rs for f in x['Flags'].split('; ') if f and f not in ('position: chromosome only', 'placed at the gene named by the record')})),
     })
-assert sum(p['Grain quality records left'] for p in papers) == 807 and len(papers) == 106
+assert sum(p['Grain quality records left'] for p in papers) == N and len(papers) == len(bysrc)
 
 # ------------------------------------------------------------------ CSV
-with open(HERE + '/WheatBase_unresolved_807_records.csv', 'w', newline='', encoding='utf-8-sig') as fh:
+with open(HERE + '/WheatBase_unresolved_%d_records.csv' % N, 'w', newline='', encoding='utf-8-sig') as fh:
     w = csv.DictWriter(fh, fieldnames=cols); w.writeheader(); w.writerows(rows)
 
 # ------------------------------------------------------------------ xlsx
@@ -193,7 +193,7 @@ else:
 n_rec, n_pap = len(rows), len(papers)
 lines = [
     ('WheatBase: reference file for the unresolved Grain quality records', 'title'),
-    ('Made 25 Dec 2026 from the atlas as it stands after the Grain quality pass (commit 85f2528).', None),
+    ('Made 25 Dec 2026 from the atlas as it stands after the Grain quality pass and the Rahim et al. (2022) update.', None),
     ('', None),
     ('Records still in class Grain quality', 'h'),
     ('Records (sheet Records)', f'=COUNTA(Records!A2:A{n_rec + 1})'),
@@ -213,7 +213,7 @@ lines += [('Supplementary or closed-access table not available, or the table doe
           ('Sheet Records: one row per locus with its position, marker, PVE, the table or sheet of the paper it came from, and the full atlas note.', None),
           ('Position columns are in Mb on the assembly named in the next column. A record with no position is known to the chromosome only; records named by a gene ID carry the position of that gene (grade B since 25 Dec 2026).', None),
           ('Type TG means trait-linked gene: the record is a gene-model ID only (for example TraesCS1D02G009500), placed at that gene and kept apart from QTL, MTA, QTN and major-gene records.', None),
-          ('The Zotero file WheatBase_unresolved_807_papers.bib holds the papers of these records (File > Import, then Find Available PDF).', None),
+          ('The Zotero file WheatBase_unresolved_%d_papers.bib holds the papers of these records (File > Import, then Find Available PDF).' % N, None),
           ('Two papers have no usable DOI in the atlas (EX_10_1371_JOURNAL and EX_10_4141_CJPS0820_TXT); they are in By paper with what is known and are not in the .bib file.', None),
           ('', None), ('Sources of the data', 'h'),
           ('Records and positions: the atlas page (WheatBase) as loaded from its seed files. Citations and DOI: the atlas, checked against Crossref (see trait_specific_dec24_2026/bib_check.csv).', None),
@@ -231,7 +231,7 @@ for text, kind in lines:
     c.alignment = Alignment(wrap_text=True, vertical='top')
     r += 1
 ws0.column_dimensions['A'].width = 110; ws0.column_dimensions['B'].width = 12
-wb.save(HERE + '/WheatBase_unresolved_807_reference.xlsx')
+wb.save(HERE + '/WheatBase_unresolved_%d_reference.xlsx' % N)
 
 # ------------------------------------------------------------------ bib
 def tex(s):
@@ -259,5 +259,5 @@ missing = sorted(set(bysrc) - covered)
 head = ('%% Encoding: UTF-8\n%% WheatBase: %d papers behind the %d Grain quality records that are still generic (25 Dec 2026).\n'
         '%% Zotero: File > Import, then select all items and use "Find Available PDF".\n'
         '%% Not in this file (no DOI known in full): %s\n\n') % (len(out), n_rec, ', '.join(missing))
-open(HERE + '/WheatBase_unresolved_807_papers.bib', 'w', encoding='utf-8').write(clean(head + '\n'.join(out)))
+open(HERE + '/WheatBase_unresolved_%d_papers.bib' % N, 'w', encoding='utf-8').write(clean(head + '\n'.join(out)))
 print('records', n_rec, '| papers', n_pap, '| bib entries', len(out), '| sources covered by bib', len(covered), '| missing', missing, '| not on page', len(seed_only))
