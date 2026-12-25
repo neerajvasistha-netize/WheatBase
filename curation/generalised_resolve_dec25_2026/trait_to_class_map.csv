@@ -1,210 +1,217 @@
-Trait as read from the paper,Atlas class,Class status,Section (new classes),How read,Records
-anther length,Anther length,existing,,table caption,3
-awn color,Awn colour,existing,,table row,3
-BIOMASS,Biomass and straw yield,existing,,table column,1
-BiOMASS,Biomass and straw yield,existing,,table column,1
-biomass yield,Biomass and straw yield,existing,,QTL name,4
-canopy temperature,Canopy temperature,existing,,table caption,17
-SPAD_LS,Chlorophyll content (SPAD),existing,,table row cell,1
-anthesis date,Days to anthesis,existing,,table row,2
-flowering time,Days to flowering,existing,,table row,6
-DH-Carr09,Days to heading,existing,,table row cell,2
-DH-Pros09,Days to heading,existing,,table row cell,1
-DTH,Days to heading,existing,,table column,6
-HD,Days to heading,existing,,table row cell,1
-HT,Days to heading,existing,,table row cell,2
-Heading date,Days to heading,existing,,table row,15
-Heading time,Days to heading,existing,,table row wording,1
-days to heading,Days to heading,existing,,table row,3
-days to heading,Days to heading,existing,,table caption,1
-heading date,Days to heading,existing,,table row,7
-Days to Maturity,Days to maturity,existing,,table row,4
-days to maturity,Days to maturity,existing,,table row,3
-physiological maturity,Days to maturity,existing,,table row,4
-water absorption,Dough water absorption,existing,,table row,2
-Drought tolerance,Drought tolerance,existing,,table row cell,1
-Falling Number,Falling number,existing,,QTL name,2
-Falling Number,Falling number,existing,,table row,3
-FLA,Flag leaf area,existing,,table row cell,3
-Flag leaf area,Flag leaf area,existing,,table row,3
-flag leaf area,Flag leaf area,existing,,table row,43
-FLL,Flag leaf length,existing,,table row cell,4
-Flag leaf length,Flag leaf length,existing,,table row,1
-Flag leaf length,Flag leaf length,existing,,table row cell,1
-flag leaf length,Flag leaf length,existing,,table row,26
-Floret number per spikelet,Floret number,existing,,QTL name,6
-Flour ash,Flour ash content,existing,,table row wording,1
-flour color,Flour colour,existing,,single-trait paper,24
-flour colour,Flour colour,existing,,table caption,1
-Flour protein,Flour protein content,existing,,table row,1
-Flour protein content,Flour protein content,existing,,table row wording,1
-Flour extraction,Flour yield,existing,,table row,2
-Flour yield,Flour yield,existing,,table row wording,1
-Flour yield (g),Flour yield,existing,,table row wording,1
-Crown Rot,Fusarium crown rot,existing,,single-trait paper,3
-crown rot,Fusarium crown rot,existing,,table caption,1
-Germination Index,Germination index,existing,,QTL name,1
-Germination index,Germination index,existing,,QTL name,1
-glaucousness,Glaucousness,existing,,single-trait paper,52
-Arabinoxylan Content,Grain arabinoxylan content,existing,,single-trait paper,11
-GA,Grain area,existing,,table column,6
-grain area,Grain area,existing,,trait,1
-carotenoids,Grain carotenoid content,existing,,table caption,3
-grain color,Grain colour,existing,,table caption,7
-factor form density,Grain form-density factor,existing,,table row,1
-factor form density,Grain form-density factor,existing,,QTL name,2
-fructan,Grain fructan content,existing,,table caption,7
-Grain hardness,Grain hardness,existing,,table row,8
-HI,Grain hardness,existing,,table column,2
-grain hardness,Grain hardness,existing,,table row,4
-grain texture,Grain hardness,existing,,table caption,3
-GFeC,Grain iron (Fe),existing,,table row wording,1
-Kernel length,Grain length,existing,,table row wording,1
-grain length,Grain length,existing,,table row,6
-grain length,Grain length,existing,,trait,1
-kernel length,Grain length,existing,,table row,4
-kernel length,Grain length,existing,,single-trait paper,1
-kernel length,Grain length,existing,,table caption,8
-Grain Number,Grain number per spike,existing,,single-trait paper,4
-Grain number per spike (GNS),Grain number per spike,existing,,table column,2
-KPS,Grain number per spike,existing,,table row cell,2
-Kernel number per spike,Grain number per spike,existing,,table row,1
-Kernel number per spike,Grain number per spike,existing,,table row wording,1
-Kernels per spike (KER),Grain number per spike,existing,,table row wording,1
-grain number,Grain number per spike,existing,,table row,4
-grain number per ear,Grain number per spike,existing,,table row,4
-grain number per spike,Grain number per spike,existing,,table row,11
-grain number per spike,Grain number per spike,existing,,QTL name,18
-kernel number per spike,Grain number per spike,existing,,table row,47
-kernel number per spike,Grain number per spike,existing,,table caption,24
-number of grains per spike,Grain number per spike,existing,,QTL name,5
-grain circumference,Grain perimeter,existing,,QTL name,5
-kernel circumference,Grain perimeter,existing,,QTL name,1
-GPC,Grain protein content,existing,,table row cell,1
-Grain Protein Content,Grain protein content,existing,,single-trait paper,1
-Grain protein,Grain protein content,existing,,table row wording,4
-Protein content,Grain protein content,existing,,table row wording,1
-grain protein concentration,Grain protein content,existing,,table row,12
-grain protein content,Grain protein content,existing,,table caption,18
-grain protein content,Grain protein content,existing,,table row,5
-protein,Grain protein content,existing,,table row cell,1
-protein content,Grain protein content,existing,,table row,1
-"protein,",Grain protein content,existing,,table row cell,1
-protein_coding,Grain protein content,existing,,table row cell,12
-Grain protein weight per plant,Grain protein weight per plant,existing,,QTL name,12
-kernel circularity,Grain roundness,existing,,QTL name,4
-grain thickness,Grain thickness,existing,,QTL name,2
-Grain weight per spike,Grain weight per spike,existing,,table row cell,2
-Kernel weight per spike,Grain weight per spike,existing,,table row cell,2
-grain weight per ear,Grain weight per spike,existing,,QTL name,12
-grain weight per ear,Grain weight per spike,existing,,table row,3
-grain weight per spike,Grain weight per spike,existing,,table row,41
-grain yield per spike,Grain weight per spike,existing,,QTL name,7
-kernel weight per spike,Grain weight per spike,existing,,table row,18
-KW,Grain width,existing,,table row cell,2
-Kernel width,Grain width,existing,,table row wording,2
-Kernel width,Grain width,existing,,QTL name,1
-grain width,Grain width,existing,,QTL name,21
-grain width,Grain width,existing,,table row,8
-kernel width,Grain width,existing,,table row,13
-kernel width,Grain width,existing,,QTL name,28
-kernel width,Grain width,existing,,trait,1
-GY,Grain yield,existing,,table column,4
-GY,Grain yield,existing,,table row cell,3
-GYP,Grain yield,existing,,table row wording,10
-GYP,Grain yield,existing,,table row cell,2
-Grain Yield,Grain yield,existing,,table row,1
-Grain yield,Grain yield,existing,,table caption,5
-Grain yield,Grain yield,existing,,table row,14
-grain yield,Grain yield,existing,,table row,26
-grain yield,Grain yield,existing,,single-trait paper,29
-grain yield per plant,Grain yield,existing,,table row,16
-Grain Zn Concentration,Grain zinc (Zn),existing,,single-trait paper,90
-Harvest Index,Harvest index,existing,,table row,8
-harvest index,Harvest index,existing,,table row,1
-KDR,Kernel diameter ratio,existing,,table row cell,1
-kernel diameter ratio,Kernel diameter ratio,existing,,QTL name,3
-Leaf Pubescence,Leaf pubescence,existing,,single-trait paper,2
-leaf pubescence,Leaf pubescence,existing,,table caption,5
-rolled leaf,Leaf rolling,existing,,single-trait paper,5
-Lodging,Lodging resistance,existing,,table row wording,5
-maximum tiller number per unit area,Maximum tiller number per unit area,existing,,QTL name,1
-peak time,Mixograph midline peak time,existing,,trait,2
-peak time,Mixograph midline peak time,existing,,table column,2
-normalized difference vegetation index,Normalized difference vegetation index,existing,,table row,1
-peduncle length,Peduncle length,existing,,QTL name,1
-PH,Plant height,existing,,table column,6
-PH,Plant height,existing,,table row cell,2
-Plant Height,Plant height,existing,,table row,5
-Plant height,Plant height,existing,,table row,8
-plant height,Plant height,existing,,table row,48
-PPO activity,Polyphenol oxidase activity,existing,,table caption,22
-polyphenol oxidase activity,Polyphenol oxidase activity,existing,,table caption,3
-Sprouting Index,Pre-harvest sprouting,existing,,QTL name,3
-Sprouting Index,Pre-harvest sprouting,existing,,table row,10
-pre harvest sprouting,Pre-harvest sprouting,existing,,table caption,31
-preharvest sprouting,Pre-harvest sprouting,existing,,single-trait paper,7
-PTN,Productive tiller number,existing,,table row wording,4
-effective tillers,Productive tiller number,existing,,record wording,2
-relative water content,Relative water content,new,Physiology,table caption,2
-SDS-sedimentation volume,Sedimentation value,existing,,table caption,2
-Zeleny,Sedimentation value,existing,,table caption,7
-Zeleny sedimentation value,Sedimentation value,existing,,QTL name,6
-seed maturation time,Seed maturation time,existing,,table row,1
-Shoot dry weight per plant,Shoot dry weight,existing,,record wording,1
-grain weight,Single grain weight,existing,,table caption,2
-kernel weight,Single grain weight,existing,,table caption,9
-small vascular bundles,Small vascular bundle number,existing,,table caption,3
-spike density,Spike density,existing,,table caption,2
-Spike harvest index,Spike harvest index,existing,,table row cell,1
-Spike length,Spike length,existing,,table row,3
-spike length,Spike length,existing,,table row,106
-spike length,Spike length,existing,,table caption,1
-Spike number,Spike number,existing,,table row cell,1
-spike number,Spike number,existing,,QTL name,11
-Ears per plant,Spike number per plant,existing,,QTL name,7
-Spike number per plant,Spike number per plant,existing,,table row,5
-number of spikes per plant,Spike number per plant,existing,,QTL name,6
-spike number per plant,Spike number per plant,existing,,QTL name,2
-SN,Spike number per unit area,existing,,table row cell,1
-Spike number per square meter,Spike number per unit area,existing,,QTL name,3
-spike number per m2,Spike number per unit area,existing,,QTL name,12
-spike number per square meter,Spike number per unit area,existing,,QTL name,9
-spike number per unit area,Spike number per unit area,existing,,QTL name,1
-spike number per unit area,Spike number per unit area,existing,,table row,1
-Leading spike weight,Spike weight,existing,,table row cell,1
-spike dry weight,Spike weight,existing,,table row,1
-spike dry weight,Spike weight,existing,,QTL name,9
-SNPs,Spikelet number per spike,existing,,table row wording,4
-spikelet number per spike,Spikelet number per spike,existing,,table row,11
-spikelet number per spike,Spikelet number per spike,existing,,QTL name,14
-spikelet number per spike,Spikelet number per spike,existing,,table caption,1
-total spikelet number,Spikelet number per spike,existing,,table row,2
-Starch,Starch content,existing,,table row cell,2
-grain starch content,Starch content,existing,,QTL name,2
-total starch content,Starch content,existing,,table row,8
-WSC content,Stem water-soluble carbohydrate content,existing,,table caption,37
-HW,Test weight,existing,,table row cell,7
-TW,Test weight,existing,,table column,1
-Test weight,Test weight,existing,,table row,2
-grain volume weight,Test weight,existing,,QTL name,1
-test weight,Test weight,existing,,table row,11
-TGW,Thousand grain weight,existing,,table row cell,1
-TKW,Thousand grain weight,existing,,table row wording,17
-TKW,Thousand grain weight,existing,,table column,3
-TKWT,Thousand grain weight,existing,,table row wording,1
-TKW_E1,Thousand grain weight,existing,,table row cell,1
-Thousand Grain Weight,Thousand grain weight,existing,,table row,2
-Thousand grain weight (TGW),Thousand grain weight,existing,,table column,2
-Thousand-kernel weight,Thousand grain weight,existing,,table row wording,1
-thousand grain weight,Thousand grain weight,existing,,single-trait paper,5
-thousand grain weight,Thousand grain weight,existing,,table row,21
-thousand grain weight,Thousand grain weight,existing,,trait,2
-thousand kernel weight,Thousand grain weight,existing,,table row,21
-thousand kernel weight,Thousand grain weight,existing,,table caption,12
-tiller number,Tiller number,existing,,table caption,5
-Total dry weight per plant,Total dry weight,existing,,record wording,1
-Total dry weight per plant,Total dry weight,existing,,table row,2
-total leaf area,Total leaf area,existing,,table column,1
-TPU,Total phosphorus uptake,existing,,table row cell,3
-yellow index,Yellow index,existing,,table caption,2
+Trait as read from the paper,Atlas class,Class status,Section (new classes),How read,Records,Round
+anther length,Anther length,existing,,table caption,3,1
+awn color,Awn colour,existing,,table row,3,1
+BIOMASS,Biomass and straw yield,existing,,table column,1,1
+BiOMASS,Biomass and straw yield,existing,,table column,1,1
+biomass yield,Biomass and straw yield,existing,,QTL name,4,1
+canopy temperature,Canopy temperature,existing,,table caption,17,1
+SPAD_LS,Chlorophyll content (SPAD),existing,,table row cell,1,1
+anthesis date,Days to anthesis,existing,,table row,2,1
+flowering time,Days to flowering,existing,,table row,6,1
+DH-Carr09,Days to heading,existing,,table row cell,2,1
+DH-Pros09,Days to heading,existing,,table row cell,1,1
+DTH,Days to heading,existing,,table column,6,1
+HD,Days to heading,existing,,table row cell,1,1
+HT,Days to heading,existing,,table row cell,2,1
+Heading date,Days to heading,existing,,table row,15,1
+Heading time,Days to heading,existing,,table row wording,1,1
+days to heading,Days to heading,existing,,table row,3,1
+days to heading,Days to heading,existing,,table caption,1,1
+heading date,Days to heading,existing,,table row,7,1
+Days to Maturity,Days to maturity,existing,,table row,4,1
+days to maturity,Days to maturity,existing,,table row,3,1
+physiological maturity,Days to maturity,existing,,table row,4,1
+water absorption,Dough water absorption,existing,,table row,2,1
+Drought tolerance,Drought tolerance,existing,,table row cell,1,1
+Falling Number,Falling number,existing,,QTL name,2,1
+Falling Number,Falling number,existing,,table row,3,1
+FLA,Flag leaf area,existing,,table row cell,3,1
+Flag leaf area,Flag leaf area,existing,,table row,3,1
+flag leaf area,Flag leaf area,existing,,table row,43,1
+FLL,Flag leaf length,existing,,table row cell,4,1
+Flag leaf length,Flag leaf length,existing,,table row,1,1
+Flag leaf length,Flag leaf length,existing,,table row cell,1,1
+flag leaf length,Flag leaf length,existing,,table row,26,1
+Floret number per spikelet,Floret number,existing,,QTL name,6,1
+Flour ash,Flour ash content,existing,,table row wording,1,1
+flour color,Flour colour,existing,,single-trait paper,24,1
+flour colour,Flour colour,existing,,table caption,1,1
+Flour protein,Flour protein content,existing,,table row,1,1
+Flour protein content,Flour protein content,existing,,table row wording,1,1
+Flour extraction,Flour yield,existing,,table row,2,1
+Flour yield,Flour yield,existing,,table row wording,1,1
+Flour yield (g),Flour yield,existing,,table row wording,1,1
+Crown Rot,Fusarium crown rot,existing,,single-trait paper,3,1
+crown rot,Fusarium crown rot,existing,,table caption,1,1
+Germination Index,Germination index,existing,,QTL name,1,1
+Germination index,Germination index,existing,,QTL name,1,1
+glaucousness,Glaucousness,existing,,single-trait paper,52,1
+Arabinoxylan Content,Grain arabinoxylan content,existing,,single-trait paper,11,1
+GA,Grain area,existing,,table column,6,1
+grain area,Grain area,existing,,trait,1,1
+carotenoids,Grain carotenoid content,existing,,table caption,3,1
+grain color,Grain colour,existing,,table caption,7,1
+factor form density,Grain form-density factor,existing,,table row,1,1
+factor form density,Grain form-density factor,existing,,QTL name,2,1
+fructan,Grain fructan content,existing,,table caption,7,1
+Grain hardness,Grain hardness,existing,,table row,8,1
+HI,Grain hardness,existing,,table column,2,1
+grain hardness,Grain hardness,existing,,table row,4,1
+grain texture,Grain hardness,existing,,table caption,3,1
+GFeC,Grain iron (Fe),existing,,table row wording,1,1
+Kernel length,Grain length,existing,,table row wording,1,1
+grain length,Grain length,existing,,table row,6,1
+grain length,Grain length,existing,,trait,1,1
+kernel length,Grain length,existing,,table row,4,1
+kernel length,Grain length,existing,,single-trait paper,1,1
+kernel length,Grain length,existing,,table caption,8,1
+Grain Number,Grain number per spike,existing,,single-trait paper,4,1
+Grain number per spike (GNS),Grain number per spike,existing,,table column,2,1
+KPS,Grain number per spike,existing,,table row cell,2,1
+Kernel number per spike,Grain number per spike,existing,,table row,1,1
+Kernel number per spike,Grain number per spike,existing,,table row wording,1,1
+Kernels per spike (KER),Grain number per spike,existing,,table row wording,1,1
+grain number,Grain number per spike,existing,,table row,4,1
+grain number per ear,Grain number per spike,existing,,table row,4,1
+grain number per spike,Grain number per spike,existing,,table row,11,1
+grain number per spike,Grain number per spike,existing,,QTL name,18,1
+kernel number per spike,Grain number per spike,existing,,table row,47,1
+kernel number per spike,Grain number per spike,existing,,table caption,24,1
+number of grains per spike,Grain number per spike,existing,,QTL name,5,1
+grain circumference,Grain perimeter,existing,,QTL name,5,1
+kernel circumference,Grain perimeter,existing,,QTL name,1,1
+GPC,Grain protein content,existing,,table row cell,1,1
+Grain Protein Content,Grain protein content,existing,,single-trait paper,1,1
+Grain protein,Grain protein content,existing,,table row wording,4,1
+Protein content,Grain protein content,existing,,table row wording,1,1
+grain protein concentration,Grain protein content,existing,,table row,12,1
+grain protein content,Grain protein content,existing,,table caption,18,1
+grain protein content,Grain protein content,existing,,table row,5,1
+protein,Grain protein content,existing,,table row cell,1,1
+protein content,Grain protein content,existing,,table row,1,1
+"protein,",Grain protein content,existing,,table row cell,1,1
+protein_coding,Grain protein content,existing,,table row cell,12,1
+Grain protein weight per plant,Grain protein weight per plant,existing,,QTL name,12,1
+kernel circularity,Grain roundness,existing,,QTL name,4,1
+grain thickness,Grain thickness,existing,,QTL name,2,1
+Grain weight per spike,Grain weight per spike,existing,,table row cell,2,1
+Kernel weight per spike,Grain weight per spike,existing,,table row cell,2,1
+grain weight per ear,Grain weight per spike,existing,,QTL name,12,1
+grain weight per ear,Grain weight per spike,existing,,table row,3,1
+grain weight per spike,Grain weight per spike,existing,,table row,41,1
+grain yield per spike,Grain weight per spike,existing,,QTL name,7,1
+kernel weight per spike,Grain weight per spike,existing,,table row,18,1
+KW,Grain width,existing,,table row cell,2,1
+Kernel width,Grain width,existing,,table row wording,2,1
+Kernel width,Grain width,existing,,QTL name,1,1
+grain width,Grain width,existing,,QTL name,21,1
+grain width,Grain width,existing,,table row,8,1
+kernel width,Grain width,existing,,table row,13,1
+kernel width,Grain width,existing,,QTL name,28,1
+kernel width,Grain width,existing,,trait,1,1
+GY,Grain yield,existing,,table column,4,1
+GY,Grain yield,existing,,table row cell,3,1
+GYP,Grain yield,existing,,table row wording,10,1
+GYP,Grain yield,existing,,table row cell,2,1
+Grain Yield,Grain yield,existing,,table row,1,1
+Grain yield,Grain yield,existing,,table caption,5,1
+Grain yield,Grain yield,existing,,table row,14,1
+grain yield,Grain yield,existing,,table row,26,1
+grain yield,Grain yield,existing,,single-trait paper,29,1
+grain yield per plant,Grain yield,existing,,table row,16,1
+Grain Zn Concentration,Grain zinc (Zn),existing,,single-trait paper,90,1
+Harvest Index,Harvest index,existing,,table row,8,1
+harvest index,Harvest index,existing,,table row,1,1
+KDR,Kernel diameter ratio,existing,,table row cell,1,1
+kernel diameter ratio,Kernel diameter ratio,existing,,QTL name,3,1
+Leaf Pubescence,Leaf pubescence,existing,,single-trait paper,2,1
+leaf pubescence,Leaf pubescence,existing,,table caption,5,1
+rolled leaf,Leaf rolling,existing,,single-trait paper,5,1
+Lodging,Lodging resistance,existing,,table row wording,5,1
+maximum tiller number per unit area,Maximum tiller number per unit area,existing,,QTL name,1,1
+peak time,Mixograph midline peak time,existing,,trait,2,1
+peak time,Mixograph midline peak time,existing,,table column,2,1
+normalized difference vegetation index,Normalized difference vegetation index,existing,,table row,1,1
+peduncle length,Peduncle length,existing,,QTL name,1,1
+PH,Plant height,existing,,table column,6,1
+PH,Plant height,existing,,table row cell,2,1
+Plant Height,Plant height,existing,,table row,5,1
+Plant height,Plant height,existing,,table row,8,1
+plant height,Plant height,existing,,table row,48,1
+PPO activity,Polyphenol oxidase activity,existing,,table caption,22,1
+polyphenol oxidase activity,Polyphenol oxidase activity,existing,,table caption,3,1
+Sprouting Index,Pre-harvest sprouting,existing,,QTL name,3,1
+Sprouting Index,Pre-harvest sprouting,existing,,table row,10,1
+pre harvest sprouting,Pre-harvest sprouting,existing,,table caption,31,1
+preharvest sprouting,Pre-harvest sprouting,existing,,single-trait paper,7,1
+PTN,Productive tiller number,existing,,table row wording,4,1
+effective tillers,Productive tiller number,existing,,record wording,2,1
+relative water content,Relative water content,new,Physiology,table caption,2,1
+SDS-sedimentation volume,Sedimentation value,existing,,table caption,2,1
+Zeleny,Sedimentation value,existing,,table caption,7,1
+Zeleny sedimentation value,Sedimentation value,existing,,QTL name,6,1
+seed maturation time,Seed maturation time,existing,,table row,1,1
+Shoot dry weight per plant,Shoot dry weight,existing,,record wording,1,1
+grain weight,Single grain weight,existing,,table caption,2,1
+kernel weight,Single grain weight,existing,,table caption,9,1
+small vascular bundles,Small vascular bundle number,existing,,table caption,3,1
+spike density,Spike density,existing,,table caption,2,1
+Spike harvest index,Spike harvest index,existing,,table row cell,1,1
+Spike length,Spike length,existing,,table row,3,1
+spike length,Spike length,existing,,table row,106,1
+spike length,Spike length,existing,,table caption,1,1
+Spike number,Spike number,existing,,table row cell,1,1
+spike number,Spike number,existing,,QTL name,11,1
+Ears per plant,Spike number per plant,existing,,QTL name,7,1
+Spike number per plant,Spike number per plant,existing,,table row,5,1
+number of spikes per plant,Spike number per plant,existing,,QTL name,6,1
+spike number per plant,Spike number per plant,existing,,QTL name,2,1
+SN,Spike number per unit area,existing,,table row cell,1,1
+Spike number per square meter,Spike number per unit area,existing,,QTL name,3,1
+spike number per m2,Spike number per unit area,existing,,QTL name,12,1
+spike number per square meter,Spike number per unit area,existing,,QTL name,9,1
+spike number per unit area,Spike number per unit area,existing,,QTL name,1,1
+spike number per unit area,Spike number per unit area,existing,,table row,1,1
+Leading spike weight,Spike weight,existing,,table row cell,1,1
+spike dry weight,Spike weight,existing,,table row,1,1
+spike dry weight,Spike weight,existing,,QTL name,9,1
+SNPs,Spikelet number per spike,existing,,table row wording,4,1
+spikelet number per spike,Spikelet number per spike,existing,,table row,11,1
+spikelet number per spike,Spikelet number per spike,existing,,QTL name,14,1
+spikelet number per spike,Spikelet number per spike,existing,,table caption,1,1
+total spikelet number,Spikelet number per spike,existing,,table row,2,1
+Starch,Starch content,existing,,table row cell,2,1
+grain starch content,Starch content,existing,,QTL name,2,1
+total starch content,Starch content,existing,,table row,8,1
+WSC content,Stem water-soluble carbohydrate content,existing,,table caption,37,1
+HW,Test weight,existing,,table row cell,7,1
+TW,Test weight,existing,,table column,1,1
+Test weight,Test weight,existing,,table row,2,1
+grain volume weight,Test weight,existing,,QTL name,1,1
+test weight,Test weight,existing,,table row,11,1
+TGW,Thousand grain weight,existing,,table row cell,1,1
+TKW,Thousand grain weight,existing,,table row wording,17,1
+TKW,Thousand grain weight,existing,,table column,3,1
+TKWT,Thousand grain weight,existing,,table row wording,1,1
+TKW_E1,Thousand grain weight,existing,,table row cell,1,1
+Thousand Grain Weight,Thousand grain weight,existing,,table row,2,1
+Thousand grain weight (TGW),Thousand grain weight,existing,,table column,2,1
+Thousand-kernel weight,Thousand grain weight,existing,,table row wording,1,1
+thousand grain weight,Thousand grain weight,existing,,single-trait paper,5,1
+thousand grain weight,Thousand grain weight,existing,,table row,21,1
+thousand grain weight,Thousand grain weight,existing,,trait,2,1
+thousand kernel weight,Thousand grain weight,existing,,table row,21,1
+thousand kernel weight,Thousand grain weight,existing,,table caption,12,1
+tiller number,Tiller number,existing,,table caption,5,1
+Total dry weight per plant,Total dry weight,existing,,record wording,1,1
+Total dry weight per plant,Total dry weight,existing,,table row,2,1
+total leaf area,Total leaf area,existing,,table column,1,1
+TPU,Total phosphorus uptake,existing,,table row cell,3,1
+yellow index,Yellow index,existing,,table caption,2,1
+GMoC,Grain molybdenum (Mo),existing,,table caption,52,2
+GY vector,Grain yield,existing,,table caption,19,2
+PPO activiy,Polyphenol oxidase activity,existing,,table caption,16,2
+spike extension length,Spike extension length,new,Spike,table caption,34,2
+vitamin B1 content,Vitamin B1 content,new,Quality,table caption,10,2
+vitamin B2 content,Vitamin B2 content,new,Quality,table caption,5,2
+wheat dwarf virus resistance,Wheat dwarf virus,existing,,table caption,19,2

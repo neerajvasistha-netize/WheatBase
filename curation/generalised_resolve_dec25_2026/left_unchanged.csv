@@ -66,7 +66,7 @@ DX-03046,IWB47765,DX_WB_B11_0547,Yield components (trait not stated),no trait fo
 DX-03048,Excalibur_c23801_115,DX_WB_B11_0547,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-03051,QGw.ccsu-7D.1,DX_WB_B11_0547,Yield components (trait not stated),no trait found in paper text | no locus-table caption found
 DX-03060,IWB17930,DX_WB_B11_0547,Yield components (trait not stated),"several traits in table rows: Grain width, Thousand grain weight | caption names a group of traits; caption names several traits"
-DX-03070,IWA94,DX_WB_B11_0547,Yield components (trait not stated),"several traits in table rows: Spike weight, Grain yield, Grain number per spike, Flag leaf length, Grain width, Plant height | caption names a group of traits; caption names several traits"
+DX-03070,IWA94,DX_WB_B11_0547,Yield components (trait not stated),"several traits in table rows: Spike weight, Grain width, Plant height, Grain yield, Grain number per spike, Flag leaf length | caption names a group of traits; caption names several traits"
 DX-03072,IWB20926,DX_WB_B11_0547,Yield components (trait not stated),"several traits in table rows: Days to heading, Thousand grain weight | caption names a group of traits; caption names several traits"
 DX-03073,IWB75191,DX_WB_B11_0547,Yield components (trait not stated),"several traits in table rows: Days to heading, Thousand grain weight | caption names a group of traits; caption names several traits"
 DX-03079,IWA2646,DX_WB_B11_0547,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
@@ -85,7 +85,7 @@ DX-05660,AX-110402120,DX_WB_B12_0584,Spike and grain traits (trait not stated),n
 DX-05662,AX-109822779,DX_WB_B12_0584,Spike and grain traits (trait not stated),no trait found in paper text | caption names a group of traits
 DX-05663,AX-108946470,DX_WB_B12_0584,Spike and grain traits (trait not stated),no trait found in paper text | caption names a group of traits
 DX-05664,AX-111003817,DX_WB_B12_0584,Spike and grain traits (trait not stated),no trait found in paper text | caption names a group of traits
-DX-05666,AX-111002945,DX_WB_B12_0584,Spike and grain traits (trait not stated),"several traits in table rows: Spike length, Spikelet number per spike | caption names a group of traits"
+DX-05666,AX-111002945,DX_WB_B12_0584,Spike and grain traits (trait not stated),"several traits in table rows: Spikelet number per spike, Spike length | caption names a group of traits"
 DX-05667,AX-111038058,DX_WB_B12_0584,Spike and grain traits (trait not stated),no trait found in paper text | caption names a group of traits
 DX-05668,QPD.ucas-1A.1,DX_WB_B12_0584,Spike and grain traits (trait not stated),no trait found in paper text | caption names a group of traits
 DX-05671,QIW.ucas-2A.1,DX_WB_B12_0584,Spike and grain traits (trait not stated),no trait found in paper text | caption names a group of traits
@@ -236,24 +236,8 @@ DX-03184,IWB23253,DX_WB_B16_0765,Yield components (trait not stated),"several tr
 DX-03188,QKspm.unl-3A.1,DX_WB_B16_0771,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-03189,QKspm.unl-3A.2,DX_WB_B16_0771,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-03191,QSpsm.unl-3A.1,DX_WB_B16_0771,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
-DX-11786,IWB55547,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11787,IWB31932,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11788,IWB6488,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11789,IWB61685,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11790,IWB62079,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11791,IWB22595,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11792,IWB25409,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11793,IWB75323,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11794,IWB25408,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11795,IWB80091,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11796,IWB77304,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11797,IWB75412,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11798,IWB8223,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11799,IWB66058,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11800,IWB47927,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11801,IWB28246,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11802,IWB58381,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
-DX-11803,IWB80091,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome wide significant MTAs identified for the PPO activiy using the model MLM + K. The M
+DX-11795,IWB80091,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | captions disagree
+DX-11803,IWB80091,DX_WB_B16_0773,Other agronomic traits,no trait found in paper text | captions disagree
 DX-03193,QSsm.saas-4B,DX_WB_B16_0781,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Putative QTLs detected in the RIL population from the cross Chuanmai 42×Chuannong 16
 DX-03229,QSsm.saas-2B.2,DX_WB_B16_0781,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Putative QTLs detected in the RIL population from the cross Chuanmai 42×Chuannong 16
 DX-03230,QSsm.saas-4D.1,DX_WB_B16_0781,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Putative QTLs detected in the RIL population from the cross Chuanmai 42×Chuannong 16
@@ -274,26 +258,11 @@ DX-11839,TraesCS4B02G240300,DX_WB_B17_0826,Other agronomic traits,"no trait foun
 DX-11840,TraesCS7B02G479300,DX_WB_B17_0826,Other agronomic traits,"no trait found in paper text | record is a gene identifier (candidate gene), not a marker or QTL"
 DX-11841,TraesCS3A02G499300,DX_WB_B17_0826,Other agronomic traits,"no trait found in paper text | record is a gene identifier (candidate gene), not a marker or QTL"
 DX-11842,TraesCS7B02G364800,DX_WB_B17_0826,Other agronomic traits,"no trait found in paper text | record is a gene identifier (candidate gene), not a marker or QTL"
-DX-11876,IWB1795,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.; caption names no known trait: – SNP markers significantly associated with vitamin B2 content in the association panel.
-DX-11877,IWB49825,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.
-DX-11878,IWB11577,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.; caption names no known trait: – SNP markers significantly associated with vitamin B2 content in the association panel.
-DX-11879,IWB13323,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.
-DX-11880,IWB64353,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.
-DX-11881,IWA1505,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.
-DX-11882,IWB53093,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.
-DX-11883,IWB48019,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.; caption names no known trait: – SNP markers significantly associated with vitamin B2 content in the association panel.
-DX-11884,IWB28597,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.
-DX-11885,IWB43809,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.; caption names no known trait: – SNP markers significantly associated with vitamin B2 content in the association panel.
-DX-11886,IWB69903,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.; caption names no known trait: – SNP markers significantly associated with vitamin B2 content in the association panel.
-DX-11887,IWA5508,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.
-DX-11888,IWA2479,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.
-DX-11889,IWB33834,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.
-DX-11890,IWB41653,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B1 content in the association panel.
-DX-11891,IWB58793,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B2 content in the association panel.
-DX-11892,IWB56921,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B2 content in the association panel.
-DX-11893,IWA8005,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B2 content in the association panel.
-DX-11894,IWB58995,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B2 content in the association panel.
-DX-11895,IWB65016,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | caption names no known trait: – SNP markers significantly associated with vitamin B2 content in the association panel.
+DX-11876,IWB1795,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | captions disagree
+DX-11878,IWB11577,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | captions disagree
+DX-11883,IWB48019,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | captions disagree
+DX-11885,IWB43809,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | captions disagree
+DX-11886,IWB69903,DX_WB_B17_0831,Other agronomic traits,no trait found in paper text | captions disagree
 DX-11916,TraesCS2D01G055700,DX_WB_B17_0834,Other agronomic traits,"no trait found in paper text | record is a gene identifier (candidate gene), not a marker or QTL"
 DX-11917,IWA3196,DX_WB_B17_0835,Other agronomic traits,no trait found in paper text | caption names a group of traits
 DX-11918,IWB34768,DX_WB_B17_0835,Other agronomic traits,no trait found in paper text | caption names a group of traits
@@ -318,7 +287,7 @@ DX-03333,BobWhite_c39053_78,DX_WB_B17_0838,Yield components (trait not stated),n
 DX-00218,AX-108770043,DX_WB_B17_0839,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-00220,AX-111696354,DX_WB_B17_0839,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-00222,AX-109316972,DX_WB_B17_0839,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
-DX-03337,QKlwr-2D.5,DX_WB_B18_0845,Yield components (trait not stated),"several traits in table rows: Grain perimeter, Spike length, Grain length, Days to flowering, Tiller number, Grain number per spike, Thousand grain weight | caption names a group of traits"
+DX-03337,QKlwr-2D.5,DX_WB_B18_0845,Yield components (trait not stated),"several traits in table rows: Spike length, Grain perimeter, Grain length, Days to flowering, Tiller number, Thousand grain weight, Grain number per spike | caption names a group of traits"
 DX-03355,RAC875_c24504_119,DX_WB_B18_0856,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Markers showing stable significant MTAs across environments and their gene annotation.; caption names several traits
 DX-03356,BS00063624_51,DX_WB_B18_0856,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Markers showing stable significant MTAs across environments and their gene annotation.; caption names several traits
 DX-03357,BobWhite_c35398_181,DX_WB_B18_0856,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Markers showing stable significant MTAs across environments and their gene annotation.
@@ -543,25 +512,6 @@ DX-02228,QPhen.rut-5A.3,DX_WB_B1_0037,Yield components (trait not stated),no tra
 DX-02229,QPhen.rut-5B.2,DX_WB_B1_0037,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-02231,QPhen.rut-6B,DX_WB_B1_0037,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-02232,QPhen.rut-7A.1,DX_WB_B1_0037,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
-DX-10819,AX-158596644,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10820,AX-158568302,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10821,AX-109865927,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10822,AX-158576714,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10823,AX-108915613,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10824,AX-110600522,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10825,AX-158544205,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10826,AX-108741100,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10827,AX-109299894,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10828,AX-110600522,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10829,AX-110385692,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10830,AX-158547970,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10831,AX-158576714,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10832,AX-109898892,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10833,AX-110038979,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10834,AX-109898892,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10835,AX-158544205,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10836,AX-109299894,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
-DX-10837,AX-109898892,DX_WB_B1_0041,Other agronomic traits,"no trait found in paper text | caption names no known trait: GWAS results using rrBLUP, mlmm, Sommer and NAM models for GY vector of 221 wheat genotype"
 DX-02280,AX-111634639,DX_WB_B1_0042,Yield components (trait not stated),"several traits in table rows: Plant height, Days to heading | caption names a group of traits; caption names no known trait: Major or stable QTL mapping results of multiple environment analysis."
 DX-02291,AX-110093465,DX_WB_B1_0042,Yield components (trait not stated),"several traits in table rows: Thousand grain weight, Grain number per spike | caption names a group of traits; caption names no known trait: Major or stable QTL mapping results of multiple environment analysis."
 DX-02292,AX-110502417,DX_WB_B1_0042,Yield components (trait not stated),"several traits in table rows: Grain number per spike, Grain width, Awn colour | caption names a group of traits; caption names no known trait: Major or stable QTL mapping results of multiple environment analysis."
@@ -892,7 +842,7 @@ DX-07728,TraesCS5D02G513100,DX_WB_B25_1185,Grain quality,"no trait found in pape
 DX-07729,TraesCS6B02G160400,DX_WB_B25_1185,Grain quality,"no trait found in paper text | record is a gene identifier (candidate gene), not a marker or QTL"
 DX-07730,TraesCS7A02G246200,DX_WB_B25_1185,Grain quality,"no trait found in paper text | record is a gene identifier (candidate gene), not a marker or QTL"
 DX-07731,TraesCS7D02G244800,DX_WB_B25_1185,Grain quality,"no trait found in paper text | record is a gene identifier (candidate gene), not a marker or QTL"
-DX-12313,BS00049922_51,DX_WB_B25_1188,Other agronomic traits,"several traits in table rows: Thermal time from heading to maturity, Thermal time from sowing to heading | caption names a group of traits"
+DX-12313,BS00049922_51,DX_WB_B25_1188,Other agronomic traits,"several traits in table rows: Thermal time from sowing to heading, Thermal time from heading to maturity | caption names a group of traits"
 DX-12317,BobWhite_c30140_119,DX_WB_B25_1198,Other agronomic traits,no trait found in paper text | caption names no known trait: Sixty-one QTNs identified using two or more than two multi-locus GWAS models. logarithm of
 DX-12318,wsnp_Ex_c24135_33382521,DX_WB_B25_1198,Other agronomic traits,no trait found in paper text | caption names no known trait: Sixty-one QTNs identified using two or more than two multi-locus GWAS models. logarithm of
 DX-12319,Ku_c8927_2075,DX_WB_B25_1198,Other agronomic traits,trait column wording not in alias: CEL | caption names no known trait: Sixty-one QTNs identified using two or more than two multi-locus GWAS models. logarithm of; caption names no known trait: Candidate genes around the reliable QTNs and their functional annotation. The durum (Svevo; caption names no known trait: QTNs comparison with QTL identified in the literature QTN	Chromosome	Trait	Marker Name	Alt
@@ -976,18 +926,18 @@ DX-03898,BS00098496_51,DX_WB_B26_1240,Yield components (trait not stated),no tra
 DX-03899,BS00093891_51,DX_WB_B26_1240,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-03900,RAC875_c6749_954*BobWhite_c44691_648,DX_WB_B26_1240,Yield components (trait not stated),no trait found in paper text | no locus-table caption found
 DX-03902,RFL_Contig854_2357,DX_WB_B26_1240,Yield components (trait not stated),no trait found in paper text | caption names a group of traits; caption names no known trait: Pleiotropic QTL detected in the Zhou 8425B/Chinese Spring population
-DX-01530,TraesCS1B01G213900,DX_WB_B26_1242,Spike and grain traits (trait not stated),"several traits in table rows: Grain width, Kernel diameter | record is a gene identifier (candidate gene), not a marker or QTL"
+DX-01530,TraesCS1B01G213900,DX_WB_B26_1242,Spike and grain traits (trait not stated),"several traits in table rows: Kernel diameter, Grain width | record is a gene identifier (candidate gene), not a marker or QTL"
 DX-01541,TraesCS6B01G363200,DX_WB_B26_1242,Spike and grain traits (trait not stated),"no trait found in paper text | record is a gene identifier (candidate gene), not a marker or QTL"
 DX-01542,TraesCS6B01G367200,DX_WB_B26_1242,Spike and grain traits (trait not stated),"no trait found in paper text | record is a gene identifier (candidate gene), not a marker or QTL"
-DX-03906,RAC875_rep_c111906_144,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf length, Flag leaf area | caption names a group of traits"
-DX-03907,Tdurum_contig19022_1524,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf length, Flag leaf area | caption names a group of traits"
-DX-03908,wsnp_CAP11_c2435_1256981,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf length, Flag leaf area | caption names a group of traits"
-DX-03909,Tdurum_contig73039_241,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf length, Flag leaf area | caption names a group of traits"
-DX-03910,Tdurum_contig4974_355,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf length, Flag leaf area | caption names a group of traits"
-DX-03911,Ku_c7989_781,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf length, Flag leaf area | caption names a group of traits"
-DX-03912,BobWhite_c36864_159,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf length, Flag leaf area | caption names a group of traits"
-DX-03913,Tdurum_contig41918_2469,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf length, Flag leaf area | caption names a group of traits"
-DX-03914,Tdurum_contig42029_1151,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf length, Flag leaf area | caption names a group of traits"
+DX-03906,RAC875_rep_c111906_144,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf area, Flag leaf length | caption names a group of traits"
+DX-03907,Tdurum_contig19022_1524,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf area, Flag leaf length | caption names a group of traits"
+DX-03908,wsnp_CAP11_c2435_1256981,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf area, Flag leaf length | caption names a group of traits"
+DX-03909,Tdurum_contig73039_241,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf area, Flag leaf length | caption names a group of traits"
+DX-03910,Tdurum_contig4974_355,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf area, Flag leaf length | caption names a group of traits"
+DX-03911,Ku_c7989_781,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf area, Flag leaf length | caption names a group of traits"
+DX-03912,BobWhite_c36864_159,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf area, Flag leaf length | caption names a group of traits"
+DX-03913,Tdurum_contig41918_2469,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf area, Flag leaf length | caption names a group of traits"
+DX-03914,Tdurum_contig42029_1151,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Flag leaf area, Flag leaf length | caption names a group of traits"
 DX-03915,BS00099128_51,DX_WB_B26_1243,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-03916,Tdurum_contig17320_458,DX_WB_B26_1243,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-03917,Excalibur_c43604_751,DX_WB_B26_1243,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
@@ -999,7 +949,7 @@ DX-03927,Tdurum_contig48366_1324,DX_WB_B26_1243,Yield components (trait not stat
 DX-03928,Tdurum_contig50783_67,DX_WB_B26_1243,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-03929,RAC875_rep_c105718_585,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Plant height, Spikelet number per spike | caption names a group of traits"
 DX-03930,BS00022854_51,DX_WB_B26_1243,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
-DX-03931,Ex_c52589_795,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Grain protein content, Wet gluten content | caption names a group of traits"
+DX-03931,Ex_c52589_795,DX_WB_B26_1243,Yield components (trait not stated),"several traits in table rows: Wet gluten content, Grain protein content | caption names a group of traits"
 DX-03942,QSn.aww-4B,DX_WB_B26_1247,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Marker-trait associations (MTA) detected by GWAS using QTCAT and GAPIT. p-value
 DX-03951,QPb.aww-4A,DX_WB_B26_1247,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Marker-trait associations (MTA) detected by GWAS using QTCAT and GAPIT. p-value
 DX-03952,QPb.aww-5D,DX_WB_B26_1247,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Marker-trait associations (MTA) detected by GWAS using QTCAT and GAPIT. p-value
@@ -1074,7 +1024,7 @@ DX-03989,QRkue-1B.1,DX_WB_B27_1283,Yield components (trait not stated),"no trait
 DX-03990,QSkue-1B,DX_WB_B27_1283,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
 DX-03991,QTkue-1B,DX_WB_B27_1283,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
 DX-03996,wsnp_CAP8_c4989_2410261,DX_WB_B27_1285,Yield components (trait not stated),"several traits in table rows: Plant height, Spike length | caption names a group of traits"
-DX-03997,wsnp_CAP8_c1419_836050,DX_WB_B27_1285,Yield components (trait not stated),"several traits in table rows: Plant height, Spike length, Thousand grain weight, Grain number per spike | caption names a group of traits"
+DX-03997,wsnp_CAP8_c1419_836050,DX_WB_B27_1285,Yield components (trait not stated),"several traits in table rows: Plant height, Spike length, Grain number per spike, Thousand grain weight | caption names a group of traits"
 DX-03998,wsnp_Ex_c33463_41948471,DX_WB_B27_1285,Yield components (trait not stated),"several traits in table rows: Plant height, Spike length | caption names a group of traits"
 DX-04010,wsnp_Ex_c3463_6348659,DX_WB_B27_1285,Yield components (trait not stated),"several traits in table rows: Spike length, Thousand grain weight | caption names a group of traits"
 DX-04015,wsnp_Ex_c1630_3105100,DX_WB_B27_1285,Yield components (trait not stated),"several traits in table rows: Grain number per spike, Spike length | caption names a group of traits"
@@ -1356,11 +1306,11 @@ DX-04499,QTp.ccsu-3A.2,DX_WB_B30_1434,Yield components (trait not stated),no tra
 DX-04500,QTp.ccsu-1D.2,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-04501,QBy.ccsu-1A.2,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-04502,QBy.ccsu-4B.2,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
-DX-04508,wsnp_Ra_c6586_11477949,DX_WB_B30_1437,Yield components (trait not stated),"several traits in table rows: Flag leaf angle, Tiller number, Plant height | caption names a group of traits"
-DX-04509,BS00076000_51,DX_WB_B30_1437,Yield components (trait not stated),"several traits in table rows: Tiller number, Flag leaf angle, Plant height | caption names a group of traits"
-DX-04510,RAC875_c56516_786,DX_WB_B30_1437,Yield components (trait not stated),"several traits in table rows: Flag leaf angle, Tiller number, Plant height | caption names no known trait: ).                                                        GH. For the trait FLA, we identi; caption names a group of traits"
-DX-04511,BS00024499_51,DX_WB_B30_1437,Yield components (trait not stated),"several traits in table rows: Tiller number, Flag leaf angle, Plant height | caption names a group of traits"
-DX-04512,Excalibur_c94962_57,DX_WB_B30_1437,Yield components (trait not stated),"several traits in table rows: Flag leaf angle, Plant height | caption names a group of traits"
+DX-04508,wsnp_Ra_c6586_11477949,DX_WB_B30_1437,Yield components (trait not stated),"several traits in table rows: Plant height, Tiller number, Flag leaf angle | caption names a group of traits"
+DX-04509,BS00076000_51,DX_WB_B30_1437,Yield components (trait not stated),"several traits in table rows: Tiller number, Plant height, Flag leaf angle | caption names a group of traits"
+DX-04510,RAC875_c56516_786,DX_WB_B30_1437,Yield components (trait not stated),"several traits in table rows: Plant height, Tiller number, Flag leaf angle | caption names no known trait: ).                                                        GH. For the trait FLA, we identi; caption names a group of traits"
+DX-04511,BS00024499_51,DX_WB_B30_1437,Yield components (trait not stated),"several traits in table rows: Tiller number, Plant height, Flag leaf angle | caption names a group of traits"
+DX-04512,Excalibur_c94962_57,DX_WB_B30_1437,Yield components (trait not stated),"several traits in table rows: Plant height, Flag leaf angle | caption names a group of traits"
 DX-04513,QTp.ccsu-1A.1,DX_WB_B30_1437,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-04514,QTp.ccsu-3D.1,DX_WB_B30_1437,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-04515,BS00023105_51,DX_WB_B30_1437,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
@@ -1378,40 +1328,6 @@ DX-01641,QGas.ccsu-7D.2,DX_WB_B30_1438,Spike and grain traits (trait not stated)
 DX-01645,QGPl.ccsu-5A.1,DX_WB_B30_1438,Spike and grain traits (trait not stated),no trait found in paper text | caption names a group of traits
 DX-04590,IWA731,DX_WB_B30_1460,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-04591,IWA6035,DX_WB_B30_1460,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
-DX-04785,QSEL.sicau-2CN-4D,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04786,QSEL.sicau-2CN-1B,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04787,QSEL.sicau-2CN-2A.1,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04789,QSEL.sicau-2CN-2D,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04790,QSEL.sicau-2CN-4A,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04791,QSEL.sicau-2CN-4D,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04792,AX-110400439,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04793,QSEL.sicau-2CN-5A,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04795,QSEL.sicau-2CN-5D,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04796,QSEL.sicau-2CN-6A.1,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04797,QSEL.sicau-2CN-6A.2,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04798,AX-109283360,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04799,QSEL.sicau-2CN-6D.1,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04800,AX-109088524,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04801,QSEL.sicau-2CN-6D.2,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04802,QSEL.sicau-2CN-7A,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04804,QSEL.sicau-2SY-2B.1,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04805,QSEL.sicau-2SY-2B.2,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04807,QSEL.sicau-2SY-3D.1,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04809,QSEL.sicau-2SY-3D.2,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04810,QSEL.sicau-2SY-4A,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04811,QSEL.sicau-2SY-4B.1,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04812,QSEL.sicau-2SY-4B.2,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04813,AX-111573292,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04814,QSEL.sicau-2SY-4D.1,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04815,AX-110572006,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04816,QSEL.sicau-2SY-4D.2,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04817,QSEL.sicau-2SY-5A,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04818,QSEL.sicau-2SY-5D,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04819,QSEL.sicau-2SY-6B.1,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04820,AX-109935603,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04821,QSEL.sicau-2SY-6B.2,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04822,QSEL.sicau-2SY-6D.1,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
-DX-04823,QSEL.sicau-2SY-6D.2,DX_WB_B30_1463,Yield components (trait not stated),no trait found in paper text | caption names no known trait: Quantitative trait loci (QTL) for spike extension length (SEL) identified from different e
 DX-00347,AX-108988107,DX_WB_B30_1465,Yield components (trait not stated),"several traits in table rows: Thousand grain weight, Plant height, Spike length | caption names no known trait: The best combination of haplotypes for each QTL; caption names a group of traits"
 DX-00348,AX-109230716,DX_WB_B30_1465,Yield components (trait not stated),no trait found in paper text | no locus-table caption found
 DX-00349,AX-108927509,DX_WB_B30_1465,Yield components (trait not stated),no trait found in paper text | no locus-table caption found
@@ -1547,7 +1463,7 @@ DX-05089,Tdurum_contig93884_223,DX_WB_B32_1531,Yield components (trait not state
 DX-05090,Tdurum_contig30569_579,DX_WB_B32_1531,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-05091,Excalibur_rep_c106698_235,DX_WB_B32_1531,Yield components (trait not stated),no trait found in paper text | caption names a group of traits; caption names no known trait: List of putative genes obtained from genome-wide association mapping of 111 spring bread w
 DX-05092,Excalibur_c54055_694,DX_WB_B32_1531,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
-DX-05093,BobWhite_c35700_56,DX_WB_B32_1531,Yield components (trait not stated),"several traits in table rows: Grain width, Grain length | caption names a group of traits"
+DX-05093,BobWhite_c35700_56,DX_WB_B32_1531,Yield components (trait not stated),"several traits in table rows: Grain length, Grain width | caption names a group of traits"
 DX-05094,wsnp_Ku_c10292_17066821,DX_WB_B32_1531,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-05095,Ku_c13637_545,DX_WB_B32_1531,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-05096,wsnp_Ex_c19454_28409258,DX_WB_B32_1531,Yield components (trait not stated),no trait found in paper text | caption names a group of traits; caption names no known trait: List of putative genes obtained from genome-wide association mapping of 111 spring bread w
@@ -2058,7 +1974,7 @@ DX-02605,TraesCS3B02G392600,DX_WB_B4_0181,Yield components (trait not stated),"n
 DX-11118,TraesCS2A01G000100,DX_WB_B4_0185,Other agronomic traits,"no trait found in paper text | record is a gene identifier (candidate gene), not a marker or QTL"
 DX-00876,AX-111196131,DX_WB_B4_0187,Spike and grain traits (trait not stated),"several traits in table rows: Grain length, Grain width, Thousand grain weight | caption names a group of traits"
 DX-00880,AX-111636086,DX_WB_B4_0187,Spike and grain traits (trait not stated),"several traits in table rows: Grain length, Grain width | caption names a group of traits"
-DX-00881,AX-110438513,DX_WB_B4_0187,Spike and grain traits (trait not stated),"several traits in table rows: Thousand grain weight, Grain width | caption names no known trait: Unconditional and conditional stable QTLs for TKW in wheat; caption names a group of traits"
+DX-00881,AX-110438513,DX_WB_B4_0187,Spike and grain traits (trait not stated),"several traits in table rows: Grain width, Thousand grain weight | caption names no known trait: Unconditional and conditional stable QTLs for TKW in wheat; caption names a group of traits"
 DX-00190,IWB42242,DX_WB_B4_0199,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-00191,IWB77729,DX_WB_B4_0199,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-00192,IWB72111,DX_WB_B4_0199,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
@@ -2679,28 +2595,9 @@ EXB034702,S7B_194609276-,EX_10_1007_S00122_023_04284_3,Other agronomic traits,no
 EXB034703,S7B_194609276-,EX_10_1007_S00122_023_04284_3,Other agronomic traits,no trait found in paper text | caption names several traits
 EXB034704,S7B_194609276-,EX_10_1007_S00122_023_04284_3,Other agronomic traits,no trait found in paper text | caption names several traits
 EXB034705,S7B_194609276-,EX_10_1007_S00122_023_04284_3,Other agronomic traits,no trait found in paper text | caption names several traits
-EXB083858,BS00050522_51,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye; caption names no known trait: Haplotype comparison of parental lines over the Qwdv.ifa-1B interval. Markers are ordered 
-EXB083859,BS00050522_51,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye; caption names no known trait: Haplotype comparison of parental lines over the Qwdv.ifa-1B interval. Markers are ordered 
-EXB083860,BS00050522_51,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye; caption names no known trait: Haplotype comparison of parental lines over the Qwdv.ifa-1B interval. Markers are ordered 
-EXB083861,Tdurum_contig70304_781,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083862,Tdurum_contig70304_781,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083863,Tdurum_contig70304_781,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083864,Tdurum_contig70304_781,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083843,AX-95197581,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083844,AX-95197581,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083845,AX-95197581,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083846,AX-95197581,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083847,Tdurum_contig75700_411,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083848,Tdurum_contig75700_411,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083849,Tdurum_contig75700_411,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083850,Tdurum_contig75700_411,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083851,AX-89595830,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083852,AX-89595830,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083853,AX-89595830,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083854,AX-95197581,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083855,AX-95197581,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083856,AX-95197581,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
-EXB083857,AX-95197581,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Location and estimates of QTL for BLUEs of wheat dwarf virus (WDV) resistance in single ye
+EXB083858,BS00050522_51,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Haplotype comparison of parental lines over the Qwdv.ifa-1B interval. Markers are ordered 
+EXB083859,BS00050522_51,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Haplotype comparison of parental lines over the Qwdv.ifa-1B interval. Markers are ordered 
+EXB083860,BS00050522_51,EX_10_1007_S00122_023_04349_3,Other agronomic traits,no trait found in paper text | caption names no known trait: Haplotype comparison of parental lines over the Qwdv.ifa-1B interval. Markers are ordered 
 EXB020427,"IWB6584,",EX_10_1007_S00122_024_04709_7,Other agronomic traits,no trait found in paper text | locus name is a table fragment
 EXB072839,QLGPC.cau-1B,EX_10_1007_S00122_024_04769_9,Grain quality,no trait found in paper text | no locus-table caption found
 EXB064698,Vrn-B1,EX_10_1007_S00122_025_04929_5,Grain quality,no trait found in paper text | caption names no known trait: Summary of marker-        Trait   Environment      BLINK       CMLM       FarmCPU       ML; caption names no known trait: Information of candicate QTL regions Identified by
@@ -3683,8 +3580,8 @@ EXB077381,Q5,EX_10_1038_S41598_018_38111_3,Other agronomic traits,no trait found
 EXB077382,Q6,EX_10_1038_S41598_018_38111_3,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB077379,Q2,EX_10_1038_S41598_018_38111_3,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB077383,Q10,EX_10_1038_S41598_018_38111_3,Other agronomic traits,no trait found in paper text | no locus-table caption found
-EXB083221,Xbarc200-Xbarc55,EX_10_1038_S41598_019_56979_7,Other agronomic traits,"several traits in table rows: Grain length, Grain area | caption names a group of traits"
-EXB083222,Xbarc56-Xbarc180,EX_10_1038_S41598_019_56979_7,Other agronomic traits,"several traits in table rows: Grain perimeter, Grain area | caption names a group of traits"
+EXB083221,Xbarc200-Xbarc55,EX_10_1038_S41598_019_56979_7,Other agronomic traits,"several traits in table rows: Grain area, Grain length | caption names a group of traits"
+EXB083222,Xbarc56-Xbarc180,EX_10_1038_S41598_019_56979_7,Other agronomic traits,"several traits in table rows: Grain area, Grain perimeter | caption names a group of traits"
 EXB083223,Xbarc76-Xwmc698,EX_10_1038_S41598_019_56979_7,Other agronomic traits,"several traits in table rows: Grain perimeter, Grain length | caption names a group of traits"
 EXB020466,geSNP9,EX_10_1038_S41598_020_60203_2,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB020464,geSNP2,EX_10_1038_S41598_020_60203_2,Other agronomic traits,no trait found in paper text | caption names no known trait: Genome-wide significant markers in multivariate GWAS in spring barley and winter wheat (P 
@@ -4913,12 +4810,12 @@ EXB030639,barc5–wPt-3114,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no
 EXB030640,MQTL_2A_5,EX_10_3389_FPLS_2021_709817,Other agronomic traits,"several traits in table rows: Thousand grain weight, Grain protein content | caption names no known trait: | Description of detected meta-quantitative trait loci (MQTL)."
 EXB030641,wmc612–gwm4c,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB030642,gwm311–wPt-799664,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
-EXB030643,gwm114,EX_10_3389_FPLS_2021_709817,Other agronomic traits,"several traits in table rows: Grain yield, Thousand grain weight, Grain number per spike, Spike number | caption names no known trait: | Description of detected meta-quantitative trait loci (MQTL)."
+EXB030643,gwm114,EX_10_3389_FPLS_2021_709817,Other agronomic traits,"several traits in table rows: Grain number per spike, Spike number, Grain yield, Thousand grain weight | caption names no known trait: | Description of detected meta-quantitative trait loci (MQTL)."
 EXB030644,Xwmc617.1–Xmag3798,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
-EXB030645,MQTL_2D_1,EX_10_3389_FPLS_2021_709817,Other agronomic traits,"several traits in table rows: Spike length, Plant height | caption names no known trait: | Description of detected meta-quantitative trait loci (MQTL)."
+EXB030645,MQTL_2D_1,EX_10_3389_FPLS_2021_709817,Other agronomic traits,"several traits in table rows: Plant height, Spike length | caption names no known trait: | Description of detected meta-quantitative trait loci (MQTL)."
 EXB030647,Xbarc310–Xbarc321,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB030648,Xwmc264–Xbarc1165,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
-EXB030649,wPt-664724–P39/M31-2,EX_10_3389_FPLS_2021_709817,Other agronomic traits,"several traits in table rows: Spike number, Plant height, Grain number per spike, Grain yield, Thousand grain weight, Spike length | caption names no known trait: | Description of detected meta-quantitative trait loci (MQTL)."
+EXB030649,wPt-664724–P39/M31-2,EX_10_3389_FPLS_2021_709817,Other agronomic traits,"several traits in table rows: Grain number per spike, Spike number, Grain yield, Thousand grain weight, Spike length, Plant height | caption names no known trait: | Description of detected meta-quantitative trait loci (MQTL)."
 EXB030650,cfd223–wPt-743340,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB030651,Xgwm892–wPt-8914,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB030652,wPt-733972–wPt-666681,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
@@ -4947,7 +4844,7 @@ EXB030677,wPt-2786–barc0045,EX_10_3389_FPLS_2021_709817,Other agronomic traits
 EXB030678,cfa2110–agc/ctc-6,EX_10_3389_FPLS_2021_709817,Other agronomic traits,"several traits in table rows: Grain yield, Thousand grain weight | caption names no known trait: | Description of detected meta-quantitative trait loci (MQTL)."
 EXB030679,barc0247–wPt-1325,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB030680,cfd0049–Xswes123.6,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
-EXB030681,MQTL_6D_2,EX_10_3389_FPLS_2021_709817,Other agronomic traits,"several traits in table rows: Grain yield, Spike number | caption names no known trait: | Description of detected meta-quantitative trait loci (MQTL)."
+EXB030681,MQTL_6D_2,EX_10_3389_FPLS_2021_709817,Other agronomic traits,"several traits in table rows: Spike number, Grain yield | caption names no known trait: | Description of detected meta-quantitative trait loci (MQTL)."
 EXB030682,wmc749–barc175,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB030683,Xcfa2114–gpw95010,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB030684,wPt-1259–Xmag2931.3,EX_10_3389_FPLS_2021_709817,Other agronomic traits,no trait found in paper text | no locus-table caption found
@@ -5786,10 +5683,10 @@ EXB084810,QChl-6A.1,EX_10_3724_SP_J_1006_2023_21018,Other agronomic traits,"no t
 EXB084811,QChl-6A,EX_10_3724_SP_J_1006_2023_21018,Other agronomic traits,"no trait found in paper text | caption names no known trait: Chlorophyll QTLs on chromosomes 2D, 4D, and 6A from previous studies"
 EXB084812,QChl.ksu-6A,EX_10_3724_SP_J_1006_2023_21018,Other agronomic traits,"no trait found in paper text | caption names no known trait: Chlorophyll QTLs on chromosomes 2D, 4D, and 6A from previous studies"
 EXB084813,QChlL.igdb,EX_10_3724_SP_J_1006_2023_21018,Other agronomic traits,"no trait found in paper text | caption names no known trait: Chlorophyll QTLs on chromosomes 2D, 4D, and 6A from previous studies"
-EXB088763,AX-110583484,EX_10_3724_SP_J_1006_2026_61003,Other agronomic traits,"several traits in table rows: Plant height, Height of center of gravity, Basal internode 2 length | no locus-table caption found"
-EXB088764,AX-110583484,EX_10_3724_SP_J_1006_2026_61003,Other agronomic traits,"several traits in table rows: Plant height, Height of center of gravity, Basal internode 2 length | no locus-table caption found"
-EXB088766,AX-111457323,EX_10_3724_SP_J_1006_2026_61003,Other agronomic traits,"several traits in table rows: Plant height, Height of center of gravity, Basal internode 2 length | no locus-table caption found"
-EXB088767,AX-111457323,EX_10_3724_SP_J_1006_2026_61003,Other agronomic traits,"several traits in table rows: Plant height, Height of center of gravity, Basal internode 2 length | no locus-table caption found"
+EXB088763,AX-110583484,EX_10_3724_SP_J_1006_2026_61003,Other agronomic traits,"several traits in table rows: Plant height, Basal internode 2 length, Height of center of gravity | no locus-table caption found"
+EXB088764,AX-110583484,EX_10_3724_SP_J_1006_2026_61003,Other agronomic traits,"several traits in table rows: Plant height, Basal internode 2 length, Height of center of gravity | no locus-table caption found"
+EXB088766,AX-111457323,EX_10_3724_SP_J_1006_2026_61003,Other agronomic traits,"several traits in table rows: Plant height, Basal internode 2 length, Height of center of gravity | no locus-table caption found"
+EXB088767,AX-111457323,EX_10_3724_SP_J_1006_2026_61003,Other agronomic traits,"several traits in table rows: Plant height, Basal internode 2 length, Height of center of gravity | no locus-table caption found"
 EXB035267,1A,EX_10_37934_ARCA_37_1_120,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB035268,1B,EX_10_37934_ARCA_37_1_120,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB035269,1D,EX_10_37934_ARCA_37_1_120,Other agronomic traits,no trait found in paper text | no locus-table caption found
@@ -6050,64 +5947,12 @@ SX-01112,AX-89524446,SX_038,Other agronomic traits,no trait found in paper text 
 SX-01113,AX-89401852,SX_038,Other agronomic traits,no trait found in paper text | no locus-table caption found
 SX-01115,AX-89404181,SX_038,Other agronomic traits,no trait found in paper text | no locus-table caption found
 SX-01116,AX-89454423,SX_038,Other agronomic traits,no trait found in paper text | no locus-table caption found
-SX-03518,AX-109972911,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03519,AX-109532923,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03520,AX-109449153,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03521,AX-111515528,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03522,AX-109323179,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03523,AX-110967398,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03524,AX-111698397,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03525,AX-111603918,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03526,AX-108793615,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03527,AX-108777425,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03528,AX-109930704,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03529,AX-110554284,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03530,AX-110492897,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03531,AX-110471201,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03532,AX-110130904,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03533,AX-109884666,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03534,AX-109493384,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03535,AX-108792390,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03536,AX-111160521,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03537,AX-109428070,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03538,AX-109292249,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03539,AX-111509211,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03540,AX-108980791,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03541,AX-109961153,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03542,AX-108923021,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03543,AX-109373105,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03544,AX-111512779,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03545,AX-111502719,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03546,AX-109529880,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03547,AX-110447468,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03548,AX-108980644,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03549,AX-110362101,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03550,AX-109360792,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03551,AX-110397450,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03552,AX-109290174,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03553,AX-111064107,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03554,AX-111727771,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03555,AX-109884043,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03556,AX-109973650,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
 SX-03557,AX-111502582,SX_039,Other agronomic traits,no trait found in paper text | no locus-table caption found
 SX-03558,AX-94551126,SX_039,Other agronomic traits,no trait found in paper text | no locus-table caption found
-SX-03559,AX-109440948,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03560,AX-94482751,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
 SX-03561,AX-108812253,SX_039,Other agronomic traits,no trait found in paper text | no locus-table caption found
 SX-03562,AX-109300285,SX_039,Other agronomic traits,no trait found in paper text | no locus-table caption found
-SX-03563,AX-111651652,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03564,AX-108892693,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03565,AX-108838121,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03566,AX-108908177,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03567,AX-109430725,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03568,AX-108928895,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03569,AX-111628949,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03570,AX-111044883,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03571,AX-110624913,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
 SX-03572,AX-111505110,SX_039,Other agronomic traits,no trait found in paper text | no locus-table caption found
 SX-03573,AX-86163556,SX_039,Other agronomic traits,no trait found in paper text | no locus-table caption found
-SX-03574,AX-111609105,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
-SX-03575,AX-111031595,SX_039,Other agronomic traits,no trait found in paper text | caption names no known trait: | Summary of common SNPs significantly associated with GMoC by GWAS.
 SX-03576,AX-109390432,SX_039,Other agronomic traits,no trait found in paper text | no locus-table caption found
 SX-03577,AX-111079945,SX_039,Other agronomic traits,no trait found in paper text | no locus-table caption found
 SX-03578,AX-109415589,SX_039,Other agronomic traits,no trait found in paper text | no locus-table caption found

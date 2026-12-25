@@ -32,7 +32,7 @@ def spans(text):
             ws = words[i:i + L]
             if ws[0].lower() in EDGE or ws[-1].lower() in EDGE: continue
             sp = ' '.join(ws); c = lookup(sp)
-            if c and L == 1 and (len(sp) < 5 or sp.lower() in GENERIC1): c = None
+            if c and L == 1 and (len(sp) < 5 or sp.lower() in GENERIC1) and not gen_curated.lookup(sp): c = None      # a reviewed one-word wording (GMoC) is kept
             if c and L == 1 and i + 1 < len(words) and words[i + 1].lower() in NEXTBAD: c = None      # 'copper tolerance', 'chlorophyll fluorescence' are other traits
             if c and i > 0 and words[i - 1].lower() in TIMECTX: c = None          # 'at anthesis', 'during grain filling': a stage, not the trait of the locus
             if c:

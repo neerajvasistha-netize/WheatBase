@@ -7,11 +7,12 @@ supplementary tables were extracted, and each record was given the trait the pap
 
 ## Result
 - 8,066 records in the five classes; 7,797 of them belong to 672 papers whose text was available.
-- 1,515 records were given their real trait (856 from Yield components, 507 from Other agronomic traits, 92 from Grain quality, 60 from Spike and grain traits).
+- Round 1: 1,515 records were given their real trait (856 from Yield components, 507 from Other agronomic traits, 92 from Grain quality, 60 from Spike and grain traits).
   Read from: trait code or wording on the table row 777, table caption 244, single-trait paper title and abstract 234, QTL-name code 223, trait column of a supplementary table 37, other 11.
+- Round 2 (caption wordings read in the papers and added to `gen_curated.py`): 155 more records, spike extension length 34 (DX_WB_B30_1463), grain molybdenum 52 (SX_039, GMoC), grain yield 19 (DX_WB_B1_0041, GY vector), wheat dwarf virus 19, polyphenol oxidase activity 16, vitamin B1 content 10 and vitamin B2 content 5; 3 new classes (Spike extension length in Spike, Vitamin B1 content and Vitamin B2 content in Quality), one trait each. In all, 1,670 records corrected; 6,396 records remain in the five classes.
 - 11 records were added because a locus is listed by the paper for two traits (one record per trait, `-t2` ids).
 - 1 new class, Relative water content (section Physiology), one trait only.
-- 6,282 records could not be given a trait from the paper (`left_unchanged.csv`, with the reason for each). They stay in their class until the supplementary table or the paper text gives the trait next to each locus; they are listed paper by paper in `../generalised_remaining_papers_dec25_2026/`.
+- 6,127 records in the papers with text could not be given a trait from the paper (`left_unchanged.csv`, with the reason for each). They stay in their class until the supplementary table or the paper text gives the trait next to each locus; they are listed paper by paper in `../generalised_remaining_papers_dec25_2026/`.
 
 ## Rules the reader follows (`gen_engine.py`, on top of `../other_agronomic_traits_dec25_2026/oa_engine.py`)
 1. A record is never given a trait the paper does not state.
