@@ -37,3 +37,6 @@ pandas 3.0.5; Playwright for Python 1.63.0 with Chromium 158.0.8127.88 (page tes
 - Source file and paper do not match: `EX_10_1016_S1002_0160_21` (11), `EX_10_1371_JOURNAL` (39), `EX_10_6084_M9_FIGSHARE` (7). Needs the right file from the owner.
 - Extraction artefacts (locus names are fragments of text or counts): see `suspect_records.csv`. They were not deleted; the owner decides.
 - Genes with several traits in one paper (for example NAM-A1: senescence, grain protein, zinc, iron; Payne 1987 Glu-1 alleles: bread-making quality) are left until each trait can be stated per record.
+
+## Step 8: reference file for the 807 records still in Grain quality (25 Dec 2026)
+`step8_reference_file.py` reads a dump of the page and writes `WheatBase_unresolved_807_reference.xlsx` (sheets README, By paper with 106 papers, Records with 807 rows, Not on page with 2 seed-file records that the page leaves out), `WheatBase_unresolved_807_records.csv` (the Records sheet) and `WheatBase_unresolved_807_papers.bib` (103 Zotero entries covering 104 sources; EX_10_1371_JOURNAL and EX_10_4141_CJPS0820_TXT have no DOI known in full and are only in the sheet). Per record: position, marker, PVE, the table of the paper it came from, the trait wording stored now, the reason it is unresolved and what would resolve it.
