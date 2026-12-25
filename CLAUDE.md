@@ -82,8 +82,8 @@ when the bundles are present; the seed-file path stays in index.html as the fall
 3. load the page headless and check the record count, the trait menu and a Meta-QTL/Meta-GWAS run;
 4. commit, push, and republish `index.html` plus the changed `fast/` files to the artifact.
 
-The artifact carries `index.html`, `fast/core*`, `fast/det*`, the small `fast/` files and `seed_base.json`.
-Website-only, because the artifact is near its 256 MiB cap: all `web/seed_*.json` (the build input) and
+The artifact carries `index.html`, `fast/core*`, `fast/det*` and the small `fast/` files (since 25 Dec 2026 not `seed_base.json` either: the artifact was within 400 KB of its cap, and that file is read only when `fast/manifest.json` is missing).
+Website-only, because the artifact is near its 256 MiB cap: all `web/seed_*.json` including `seed_base.json` (the build input) and
 `fast/asmc_*` (cultivar positions, about 49 MB). When a cultivar shard is not served the page marks that
 assembly unavailable (`__FAST.noasm`) and leaves it out of the assembly list, so the Claude page shows every
 record on RefSeq v2.1/v1.0 with its notes, and the website shows the 13 cultivar assemblies as well.
