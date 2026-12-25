@@ -20,3 +20,10 @@ Applied by `apply_home_layout.py` (idempotent, run after the earlier `apply_*.py
 Checked with Python 3.13.18, Playwright for Python 1.63.0 with Chromium 158.0.8127.88 and Node (`node --check`) at
 1400, 820 and 390 px: all eight parts highlight and open their card, click opens the Locus viewer, no page errors,
 29 script blocks without syntax errors.
+
+## Cards moved (later on 25 Dec 2026)
+
+`apply_home_cards.py` (run after `apply_home_layout.py`) moves the Reference assembly, Records by trait group and
+WheatBase news cards from the right column into the empty space under "Related wheat resources" in the left column
+(two columns: Reference assembly over Records by trait group, and News beside them; one column below 700 px). The right
+column now holds the plant panel only.

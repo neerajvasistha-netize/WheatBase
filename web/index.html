@@ -1268,6 +1268,10 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 @media (max-width:620px){.mgstats{grid-template-columns:repeat(2,minmax(0,1fr))}.mgstat b{font-size:28px}.mgsearch{padding:12px 14px}.mgpills{margin-left:0}.mgs-form select{max-width:120px}}
 /* tablet widths: the section tabs scroll instead of pushing the page wider than the screen */
 @media (max-width:980px){.navbar nav.tabs{flex:1 1 100%;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.navbar nav.tabs::-webkit-scrollbar{display:none}}
+
+.mgcards{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start;margin-top:22px}
+.mgcards .mgcol{display:flex;flex-direction:column;gap:16px}
+@media (max-width:700px){.mgcards{grid-template-columns:1fr}}
 </style>
 <style id="plant-css">
 .plantsvg{width:100%;height:auto;display:block;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
@@ -1425,6 +1429,31 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
         <a class="mgdb" href="https://plants.ensembl.org/Triticum_aestivum/Info/Index" target="_blank" rel="noopener"><i style="background:#1f6f84">E</i><div><b>Ensembl Plants</b><span>Triticum aestivum genome and genes</span></div></a>
         <a class="mgdb" href="https://urgi.versailles.inra.fr/" target="_blank" rel="noopener"><i style="background:#1d6b45">U</i><div><b>URGI</b><span>IWGSC wheat reference resources</span></div></a>
       </div>
+      <div class="mgcards">
+        <div class="mgcol">
+<div class="mgcard gold">
+        <h3>Reference assembly</h3>
+        <div class="mgbig">IWGSC CS RefSeq v2.1</div>
+        <p class="mgsub">Chinese Spring. Positions can also be shown on RefSeq v1.0 and on 13 other wheat cultivar genomes.</p>
+        <div class="mglk"><a data-go="v:locus" role="link" tabindex="0">Locus viewer</a><a data-go="v:sequence" role="link" tabindex="0">Genome browser</a><a data-go="t:genomic:conv" role="link" tabindex="0">Coordinate converter</a></div>
+      </div>
+      <div class="mgcard rose">
+        <h3>Records by trait group</h3>
+        <div id="mgTrait" aria-live="polite"></div>
+        <button class="btn" type="button" data-go="v:locus">Open the Locus viewer</button>
+      </div>
+        </div>
+<div class="mgcard green">
+        <h3>WheatBase news</h3>
+        <ul class="mgnews">
+          <li><time>25 Dec 2026</time><b>New Genomic tools: VIGS / HIGS compatible fragment design and a CRISPR site finder.</b></li>
+          <li><time>25 Dec 2026</time><b>Insect pests and nematodes are now separate trait groups, with one class for each organism.</b></li>
+          <li><time>25 Dec 2026</time><b>The Locus viewer joins the Genetic tools, and the Home wheat plant links loci to plant parts.</b></li>
+          <li><time>24 Dec 2026</time><b>PCR primer design: Standard, AS-PCR compatible, KASP compatible, GEAR and Dual-GEAR.</b></li>
+        </ul>
+        <p class="mgmore"><a data-go="v:about" role="link" tabindex="0">More news and changes</a></p>
+      </div>
+      </div>
     </div>
     <aside class="mgside" aria-label="WheatBase highlights">
   <!-- plant:start -->
@@ -1447,28 +1476,7 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
   <div class="plantinfo" id="plantInfo" aria-live="polite"></div></div>
 </div>
 <!-- plant:end -->
-      <div class="mgcard gold">
-        <h3>Reference assembly</h3>
-        <div class="mgbig">IWGSC CS RefSeq v2.1</div>
-        <p class="mgsub">Chinese Spring. Positions can also be shown on RefSeq v1.0 and on 13 other wheat cultivar genomes.</p>
-        <div class="mglk"><a data-go="v:locus" role="link" tabindex="0">Locus viewer</a><a data-go="v:sequence" role="link" tabindex="0">Genome browser</a><a data-go="t:genomic:conv" role="link" tabindex="0">Coordinate converter</a></div>
-      </div>
-      <div class="mgcard rose">
-        <h3>Records by trait group</h3>
-        <div id="mgTrait" aria-live="polite"></div>
-        <button class="btn" type="button" data-go="v:locus">Open the Locus viewer</button>
-      </div>
-      <div class="mgcard green">
-        <h3>WheatBase news</h3>
-        <ul class="mgnews">
-          <li><time>25 Dec 2026</time><b>New Genomic tools: VIGS / HIGS compatible fragment design and a CRISPR site finder.</b></li>
-          <li><time>25 Dec 2026</time><b>Insect pests and nematodes are now separate trait groups, with one class for each organism.</b></li>
-          <li><time>25 Dec 2026</time><b>The Locus viewer joins the Genetic tools, and the Home wheat plant links loci to plant parts.</b></li>
-          <li><time>24 Dec 2026</time><b>PCR primer design: Standard, AS-PCR compatible, KASP compatible, GEAR and Dual-GEAR.</b></li>
-        </ul>
-        <p class="mgmore"><a data-go="v:about" role="link" tabindex="0">More news and changes</a></p>
-      </div>
-    </aside>
+      </aside>
   </div>
 
   
