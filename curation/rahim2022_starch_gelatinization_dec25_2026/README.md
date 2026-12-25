@@ -32,4 +32,4 @@ Tools: pdftotext 24.02.0 (poppler), Python 3.13, relift lift-over of `curation/p
 Bundles rebuilt from a dump of the seed files (160,004 records, 184 more than before: 144 SNP records, 18 new gene records, 22 extra records for
 genes with several traits); bundles equal the seed dump on all 235 records of the source (0 mismatches); the page loads with no errors; both new
 classes are in the trait menu (Playwright for Python 1.63.0, Chromium 158.0.8127.88). Meta-QTL 1,027 clusters (unchanged, its default input is
-disease loci); Meta-GWAS 1,628 regions (was 1,629; the new SNPs join two existing regions). Grades: A 4,667, B 77,657, C 42,498, D 35,182.
+disease loci); Meta-GWAS 1,628 regions (1,629 before this paper's records were added). Grades: A 4,667, B 77,657, C 42,498, D 35,182.
