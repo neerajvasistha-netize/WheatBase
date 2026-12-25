@@ -49,3 +49,11 @@ read in this session.
 
 ## 25 Dec 2026, later: six resources, balanced columns
 Rebuild order after apply_home_resources.py (now six resources: GrainGenes, Ensembl Plants, URGI, IWGSC, KOMUGI, Gramene; owner: the last four are not required): `apply_home_trim.py` (removes the four from an older build), `apply_home_balance.py` (two news items; the left column stretches to the height of the right one), `apply_home_types.py` ("Records by type" in the Records card, counted live), then `../plant_radium_dec25_2026/apply_radium.py`. Measured at 1400, 1200, 1100, 820 and 390 px: both columns end at the same line, no horizontal scroll.
+
+## Two more Quick Links tiles (25 Dec 2026, 16:49 request "here two hide button may also come")
+`apply_home_tiles.py` adds a "miRNA finder" tile (`t:genomic:mirfind`) and a "Promoter finder" tile (`t:genomic:promo`) in front of
+"Coordinate converter". Quick Links now has 20 tiles: five full rows of four (ten rows of two on phones), no empty slot.
+Both tools were already in the Tools menu; only the Home tile was missing. Still reachable only from the Tools menu:
+miRNA targets, Sequence toolkit, CAPS enzyme finder.
+Checked with Playwright for Python 1.63.0 + Chromium 158.0.8127.88 (Python 3.13.18): grid 4 x 5 at 1400/1000/820 px, 2 x 10 at 480 and 390 px,
+each new tile opens its tool pane, no page errors.
