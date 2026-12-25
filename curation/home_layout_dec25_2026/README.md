@@ -67,3 +67,16 @@ Wheat Pangenome Database: 38 wheat varieties with BLAST, JBrowse2 and pairwise s
 the "Records by trait group" card share the spare height as row spacing. Run it after `apply_home_balance.py`; it can be run again safely.
 Checked headless at 1400, 1200, 1100, 820 and 390 px: eight cards in two columns, both Home columns end on the same line at 1400, 1200 and 1100 px,
 no horizontal scroll, no page errors, 29 inline scripts pass `node --check`.
+
+## Two more resources and no blank band (25 Dec 2026, 17:49 and 17:50)
+Owner: "fill this gap" (screenshot: blank space under the last row of resource cards) and "give some other most useful resource".
+- `apply_home_more_resources.py` now also adds **Expression Atlas** (https://www.ebi.ac.uk/gxa/home, EMBL-EBI: public gene expression data,
+  Triticum aestivum in its species list) and **Triticeae-GeneTribe** (http://wheat.cau.edu.cn/TGT/: connects Triticeae genome assemblies through
+  their genes, 13 species and 56 assemblies, micro and macro collinearity, gene description, Gene Ontology). Both pages were opened on 25 Dec 2026.
+  Ten cards, in alphabetical order, an even number so the two-column grid has no empty slot.
+- `apply_home_fit.py` removes the blank band. Cause: the right column is stretched to the height of the left one, and at widths of about
+  1050 to 1300 px the left column is up to 360 px taller (news and trait cards wrap onto more lines). The script chooses how many news entries are
+  shown (three at least; all stay under "More news and changes") by measuring the blank space for each count, lets the resource card grid and the
+  news entries share any remaining height, and re-runs on width changes, when the Home view is shown again and when the trait card is drawn.
+- Checked headless (Playwright for Python 1.63.0, Chromium 158.0.8127.88) at 860 to 1800 px: blank band under the resource cards 13 px (the panel
+  padding) at every width, both columns end on the same line, no horizontal scroll, no page errors, 29 inline scripts pass `node --check` (Node v22.23.5).

@@ -1363,6 +1363,14 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 /*home-balance2*/
 .mgcard.rose>#mgTrait{flex:1 1 auto;display:flex;flex-direction:column}
 .mgcard.rose>#mgTrait>.mgleg{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-between}
+/*home-fit*/
+.mgnews li.fit-off{display:none!important}
+.mgside>.mgres{display:flex;flex-direction:column}
+.mgside>.mgres>.mgdbs{flex:1 1 auto}
+.mgcard.green>.mgnews{flex:1 1 auto}
+.mgcard.green>.mgnews>li{display:flex;flex-direction:column;justify-content:center}
+.mgmain.fit-m .mgside>.mgres{flex:none}
+.mgmain.fit-m .mgcard.green>.mgnews{flex:none}
 </style><!-- plant-css:end -->
 </head>
 <body>
@@ -1475,7 +1483,7 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 <div class="mgcard green">
         <h3>WheatBase news</h3>
         <ul class="mgnews">
-          <li><time>25 Dec 2026</time><b>Related wheat resources now include the CIMMYT genebank with Seeds of Discovery and the Wheat Pangenome Database.</b></li>
+          <li><time>25 Dec 2026</time><b>Related wheat resources now include the CIMMYT genebank with Seeds of Discovery, the Wheat Pangenome Database, Expression Atlas and Triticeae-GeneTribe.</b></li>
           <li><time>25 Dec 2026</time><b>Search finds traits: type fertility restoration, restorer, CMS or hybrid necrosis in the Locus viewer search box.</b></li>
           <li><time>25 Dec 2026</time><b>Contribute, Add a record: the trait box is alphabetical, searchable by typing and accepts a new trait.</b></li>
           <li><time>25 Dec 2026</time><b>New Genomic tools: VIGS / HIGS compatible fragment design and a CRISPR site finder.</b></li>
@@ -1514,10 +1522,12 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
   <div class="mgdbs">
     <a class="mgdb" href="https://www.cimmyt.org/work/genetic-resources/" target="_blank" rel="noopener"><i style="background:#6a4c93">C</i><div><b>CIMMYT genebank</b><span>Wheat germplasm bank and Seeds of Discovery</span></div></a>
     <a class="mgdb" href="https://plants.ensembl.org/Triticum_aestivum/Info/Index" target="_blank" rel="noopener"><i style="background:#1f6f84">E</i><div><b>Ensembl Plants</b><span>Triticum aestivum genome and genes</span></div></a>
+    <a class="mgdb" href="https://www.ebi.ac.uk/gxa/home" target="_blank" rel="noopener"><i style="background:#b0527a">Ex</i><div><b>Expression Atlas</b><span>Public gene expression data, wheat included</span></div></a>
     <a class="mgdb" href="https://graingenes.org" target="_blank" rel="noopener"><i style="background:#9a6b00">G</i><div><b>GrainGenes</b><span>Wheat, barley, rye and oat genetics</span></div></a>
     <a class="mgdb" href="https://www.gramene.org/" target="_blank" rel="noopener"><i style="background:#2f7d4f">Gr</i><div><b>Gramene</b><span>Comparative plant genomics</span></div></a>
     <a class="mgdb" href="https://www.wheatgenome.org/" target="_blank" rel="noopener"><i style="background:#4a5fa8">I</i><div><b>IWGSC</b><span>International Wheat Genome Sequencing Consortium</span></div></a>
     <a class="mgdb" href="https://shigen.nig.ac.jp/wheat/komugi/" target="_blank" rel="noopener"><i style="background:#a63d2a">K</i><div><b>KOMUGI</b><span>Wheat strains and genetic resources (NBRP, Japan)</span></div></a>
+    <a class="mgdb" href="http://wheat.cau.edu.cn/TGT/" target="_blank" rel="noopener"><i style="background:#5b7f2b">T</i><div><b>Triticeae-GeneTribe</b><span>Gene homology and collinearity across Triticeae</span></div></a>
     <a class="mgdb" href="https://urgi.versailles.inra.fr/" target="_blank" rel="noopener"><i style="background:#1d6b45">U</i><div><b>URGI</b><span>IWGSC wheat reference resources</span></div></a>
     <a class="mgdb" href="https://avena.pw.usda.gov/GG3pangenome/wheat/ABD/" target="_blank" rel="noopener"><i style="background:#0f766e">P</i><div><b>Wheat Pangenome Database</b><span>BLAST, JBrowse2 and synteny for 38 wheat varieties</span></div></a>
   </div>
@@ -1532,6 +1542,39 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
   <p class="mgrel">Release <b>v1.0 · November 2026</b> · Reference assembly IWGSC RefSeq v2.1</p>
 </div>
 <!-- mghome:end -->
+<script id="home-fit-js">
+(function(){
+  var main=document.querySelector("#mgHome .mgmain");if(!main)return;
+  var side=main.querySelector(".mgside"),res=document.getElementById("mgRes"),left=main.children[0];
+  var news=left&&left.querySelector(".mgcard.green"),ul=news&&news.querySelector(".mgnews"),more=news&&news.querySelector(".mgmore");
+  if(!side||!res||!ul||!more)return;
+  var lis=[].slice.call(ul.children),busy=false,timer=0,lastW=-1;
+  function show(k){lis.forEach(function(li,i){li.classList.toggle("fit-off",i>=k);});}
+  function two(){return getComputedStyle(main).gridTemplateColumns.split(" ").length>1;}
+  function score(){
+    var gap=Math.max(0,side.getBoundingClientRect().bottom-res.getBoundingClientRect().bottom);
+    var nb=Math.max(0,more.getBoundingClientRect().top-ul.getBoundingClientRect().bottom-16);
+    return gap+nb;}
+  function fit(){
+    if(busy)return;busy=true;
+    try{
+      if(!main.getClientRects().length)return;
+      if(!two()){show(lis.length);return;}
+      main.classList.add("fit-m");
+      var best=lis.length,bs=1e9,k,s;
+      for(k=lis.length;k>=3;k--){show(k);s=score();if(s<bs-2){bs=s;best=k;}if(s<=2)break;}
+      main.classList.remove("fit-m");show(best);
+    }finally{main.classList.remove("fit-m");busy=false;}}
+  function later(ms){clearTimeout(timer);timer=setTimeout(fit,ms||120);}
+  if(window.ResizeObserver)new ResizeObserver(function(){var w=Math.round(main.getBoundingClientRect().width);if(w!==lastW){lastW=w;later(120);}}).observe(main);
+  else window.addEventListener("resize",function(){later(150);});
+  var tr=document.getElementById("mgTrait");
+  if(tr&&window.MutationObserver)new MutationObserver(function(){later(60);}).observe(tr,{childList:true,subtree:true});
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){later(60);});
+  window.addEventListener("load",function(){later(60);setTimeout(fit,1500);setTimeout(fit,4000);});
+  later(200);
+})();
+</script>
 <script id="mghome-js">
 (function(){
   var root=document.getElementById("mgHome");if(!root)return;
