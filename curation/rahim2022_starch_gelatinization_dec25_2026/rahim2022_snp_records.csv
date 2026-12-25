@@ -1,0 +1,145 @@
+Record id,SNP,Chr,Position bp (RefSeq v1.0),Peak Mb v2.1,P,R2 %,FDR P,Trait code,Class,Year,Table,Cultivar assemblies placed
+DX-RAHIM22-001,S2B_535126308,2B,535126308,543.1,0.00000,18,0.007,SGTp,Starch gelatinization peak temperature,2018-2019,3,13
+DX-RAHIM22-002,S4B_644843836,4B,644843836,643.974,0.00000,21,0.002,SGTp,Starch gelatinization peak temperature,2018-2019,3,13
+DX-RAHIM22-003,S4D_354553421,4D,354553421,354.598,0.00000,18,0.011,SGTe,Starch gelatinization enthalpy,2018-2019,3,13
+DX-RAHIM22-004,S5A_336548223,5A,336548223,336.992,0.00000,19,0.004,SGTp,Starch gelatinization peak temperature,2018-2019,3,13
+DX-RAHIM22-005,S5B_311254197,5B,311254197,314.302,0.00000,19,0.004,SGTc,Starch gelatinization conclusion temperature,2018-2019,3,11
+DX-RAHIM22-006,S6A_405651227,6A,405651227,408.158,0.00000,42,0.000,SGTp,Starch gelatinization peak temperature,2018-2019,3,13
+DX-RAHIM22-007,S7A_569064586,7A,569064586,572.946,0.00000,43,0.000,SGTp,Starch gelatinization peak temperature,2018-2019,3,13
+DX-RAHIM22-008,S7A_580960854,7A,580960854,584.862,0.00000,28,0.000,SGTp,Starch gelatinization peak temperature,2018-2019,3,13
+DX-RAHIM22-009,S2A_231131325,2A,231131325,235.568,0.00004,14,0.038,SGTc,Starch gelatinization conclusion temperature,2017-2018,3,13
+DX-RAHIM22-010,S2B_213409837,2B,213409837,221.458,0.00001,16,0.009,SGTe,Starch gelatinization enthalpy,2017-2018,3,13
+DX-RAHIM22-011,S2B_216531939,2B,216531939,224.547,0.00003,15,0.030,SGTe,Starch gelatinization enthalpy,2017-2018,3,13
+DX-RAHIM22-012,S2B_216531965,2B,216531965,224.547,0.00003,15,0.030,SGTe,Starch gelatinization enthalpy,2017-2018,3,13
+DX-RAHIM22-013,S4A_398390657,4A,398390657,397.427,0.00006,14,0.048,SGTo,Starch gelatinization onset temperature,2017-2018,3,13
+DX-RAHIM22-014,S4A_398390657,4A,398390657,397.427,0.00001,16,0.012,SGTe,Starch gelatinization enthalpy,2017-2018,3,13
+DX-RAHIM22-015,S4A_398390698,4A,398390698,397.427,0.00001,17,0.009,SGTo,Starch gelatinization onset temperature,2017-2018,3,13
+DX-RAHIM22-016,S4A_398390698,4A,398390698,397.427,0.00000,24,0.000,SGTp,Starch gelatinization peak temperature,2017-2018,3,13
+DX-RAHIM22-017,S4A_398390698,4A,398390698,397.427,0.00000,12,0.000,SGTc,Starch gelatinization conclusion temperature,2017-2018,3,13
+DX-RAHIM22-018,S4A_398390698,4A,398390698,397.427,0.00000,26,0.000,SGTe,Starch gelatinization enthalpy,2017-2018,3,13
+DX-RAHIM22-019,S5B_311254197,5B,311254197,314.302,0.00002,16,0.025,SGTc,Starch gelatinization conclusion temperature,2017-2018,3,11
+DX-RAHIM22-020,S5B_311254197,5B,311254197,314.302,0.00000,25,0.000,SGTr,Starch gelatinization temperature range,2017-2018,3,11
+DX-RAHIM22-021,S6B_660821808,6B,660821808,669.1,0.00006,14,0.047,SGTe,Starch gelatinization enthalpy,2017-2018,3,13
+DX-RAHIM22-022,S7A_403034693,7A,403034693,407.553,0.00000,18,0.007,SGTp,Starch gelatinization peak temperature,2017-2018,3,13
+DX-RAHIM22-023,S7A_403034693,7A,403034693,407.553,0.00000,17,0.009,SGTe,Starch gelatinization enthalpy,2017-2018,3,13
+DX-RAHIM22-024,S7A_505051541,7A,505051541,509.206,0.00002,14,0.022,SGTp,Starch gelatinization peak temperature,2017-2018,3,13
+DX-RAHIM22-025,S7A_505051559,7A,505051559,509.206,0.00006,12,0.047,SGTo,Starch gelatinization onset temperature,2017-2018,3,13
+DX-RAHIM22-026,S7A_505051559,7A,505051559,509.206,0.00000,16,0.009,SGTp,Starch gelatinization peak temperature,2017-2018,3,13
+DX-RAHIM22-027,S7A_578538301,7A,578538301,582.463,0.00000,23,0.000,SGTo,Starch gelatinization onset temperature,2017-2018,3,13
+DX-RAHIM22-028,S7A_578538301,7A,578538301,582.463,0.00000,22,0.000,SGTp,Starch gelatinization peak temperature,2017-2018,3,13
+DX-RAHIM22-029,S7A_578538301,7A,578538301,582.463,0.00000,19,0.002,SGTc,Starch gelatinization conclusion temperature,2017-2018,3,13
+DX-RAHIM22-030,S7B_353821030,7B,353821030,357.966,0.00001,16,0.009,SGTe,Starch gelatinization enthalpy,2017-2018,3,13
+DX-RAHIM22-031,S7B_353821087,7B,353821087,357.966,0.00001,17,0.009,SGTe,Starch gelatinization enthalpy,2017-2018,3,13
+DX-RAHIM22-032,S6A_317333125,6A,317333125,319.91,0.0001,15,0.050,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2018-2019,4,13
+DX-RAHIM22-033,S4A_118448935,4A,118448935,118.35,0.0001,16,0.047,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2018-2019,4,13
+DX-RAHIM22-034,S4A_118448933,4A,118448933,118.35,0.0001,16,0.049,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2018-2019,4,13
+DX-RAHIM22-035,S6B_670071262,6B,670071262,678.409,0.0000,16,0.023,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2018-2019,4,13
+DX-RAHIM22-036,S6B_670071278,6B,670071278,678.409,0.0000,16,0.023,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2018-2019,4,13
+DX-RAHIM22-037,S1A_62110960,1A,62110960,64.568,0.0001,17,0.032,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2018-2019,4,13
+DX-RAHIM22-038,S4D_452774296,4D,452774296,452.991,0.0000,17,0.006,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2018-2019,4,13
+DX-RAHIM22-039,S1A_62110942,1A,62110942,64.568,0.0000,17,0.029,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2018-2019,4,13
+DX-RAHIM22-040,S7B_276224702,7B,276224702,290.448,0.0000,18,0.027,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2018-2019,4,11
+DX-RAHIM22-041,S7A_578538289,7A,578538289,582.463,0.0000,18,0.017,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2018-2019,4,13
+DX-RAHIM22-042,S3B_635445425,3B,635445425,650.502,0.0000,19,0.013,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2018-2019,4,13
+DX-RAHIM22-043,S7B_251566533,7B,251566533,265.677,0.0000,19,0.007,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2018-2019,4,11
+DX-RAHIM22-044,S4B_492451114,4B,492451114,491.592,0.0000,20,0.007,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2018-2019,4,13
+DX-RAHIM22-045,S7B_276224702,7B,276224702,290.448,0.0000,22,0.002,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2018-2019,4,11
+DX-RAHIM22-046,S1A_271761584,1A,271761584,273.579,0.0000,22,0.001,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2018-2019,4,13
+DX-RAHIM22-047,S6A_317333125,6A,317333125,319.91,0.0000,23,0.001,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2018-2019,4,13
+DX-RAHIM22-048,S3B_635445425,3B,635445425,650.502,0.0000,25,0.000,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2018-2019,4,13
+DX-RAHIM22-049,S6A_317333125,6A,317333125,319.91,0.0000,26,0.000,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2018-2019,4,13
+DX-RAHIM22-050,S1B_505497872,1B,505497872,511.541,0.0000,27,0.000,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2018-2019,4,13
+DX-RAHIM22-051,S3B_635445425,3B,635445425,650.502,0.0000,29,0.000,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2018-2019,4,13
+DX-RAHIM22-052,S1A_368117838,1A,368117838,369.546,0.0001,11,0.028,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-053,S1A_368117843,1A,368117843,369.546,0.0001,11,0.026,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-054,S1A_3775435,1A,3775435,4.764,0.0001,15,0.014,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-055,S1A_394047890,1A,394047890,395.728,0.0000,19,0.001,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-056,S1A_394047902,1A,394047902,395.728,0.0000,19,0.001,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-057,S1A_394047955,1A,394047955,395.728,0.0000,20,0.001,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-058,S1A_394047971,1A,394047971,395.728,0.0000,19,0.001,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-059,S1A_394047999,1A,394047999,395.728,0.0000,19,0.001,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-060,S1A_548505171,1A,548505171,550.254,0.0000,17,0.004,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13
+DX-RAHIM22-061,S1A_548505221,1A,548505221,550.254,0.0000,35,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-062,S1A_548505221,1A,548505221,550.254,0.0000,36,0.000,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13
+DX-RAHIM22-063,S1A_548505258,1A,548505258,550.254,0.0000,35,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-064,S1A_548505258,1A,548505258,550.254,0.0000,36,0.000,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13
+DX-RAHIM22-065,S1A_548505276,1A,548505276,550.254,0.0000,35,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-066,S1A_548505276,1A,548505276,550.254,0.0000,36,0.000,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13
+DX-RAHIM22-067,S2A_144922874,2A,144922874,149.572,0.0000,18,0.001,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-068,S2A_456940593,2A,456940593,460.885,0.0000,17,0.003,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-069,S2A_553056144,2A,553056144,582.755,0.0000,19,0.001,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-070,S2A_553056144,2A,553056144,582.755,0.0000,17,0.004,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-071,S2B_194722304,2B,194722304,202.839,0.0002,13,0.047,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-072,S2B_213409837,2B,213409837,221.458,0.0000,19,0.001,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-073,S2B_312321783,2B,312321783,325.526,0.0000,14,0.010,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-074,S2B_312321783,2B,312321783,325.526,0.0000,13,0.011,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-075,S2B_402060102,2B,402060102,410.751,0.0001,14,0.021,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-076,S2B_409697058,2B,409697058,418.373,0.0000,19,0.001,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-077,S2B_442828998,2B,442828998,451.334,0.0000,44,0.000,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-078,S2B_442829020,2B,442829020,451.334,0.0000,44,0.000,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-079,S2B_538055117,2B,538055117,546.016,0.0000,19,0.001,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-080,S2B_538055117,2B,538055117,546.016,0.0000,18,0.001,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-081,S2B_538055223,2B,538055223,546.016,0.0000,19,0.001,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-082,S2B_538055223,2B,538055223,546.016,0.0000,18,0.001,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-083,S2B_664687219,2B,664687219,672.603,0.0000,18,0.000,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-084,S2B_664687219,2B,664687219,672.603,0.0000,18,0.001,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-085,S2B_664687233,2B,664687233,672.603,0.0000,18,0.000,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-086,S2B_664687233,2B,664687233,672.603,0.0000,18,0.001,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-087,S2D_299224642,2D,299224642,301.848,0.0001,12,0.023,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-088,S2D_82399770,2D,82399770,84.756,0.0002,13,0.034,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-089,S3A_495713466,3A,495713466,507.123,0.0001,10,0.025,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-090,S3A_495713466,3A,495713466,507.123,0.0003,9,0.050,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-091,S3A_495713520,3A,495713520,507.123,0.0000,14,0.000,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-092,S3A_495713520,3A,495713520,507.123,0.0002,9,0.039,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-093,S3B_453031107,3B,453031107,466.089,0.0000,39,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-094,S3B_453031107,3B,453031107,466.089,0.0000,35,0.000,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13
+DX-RAHIM22-095,S3B_587430079,3B,587430079,602.54,0.0000,19,0.001,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-096,S4A_353597297,4A,353597297,352.743,0.0000,13,0.009,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,12
+DX-RAHIM22-097,S4A_353597297,4A,353597297,352.743,0.0001,14,0.017,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,12
+DX-RAHIM22-098,S4A_355662304,4A,355662304,354.785,0.0000,22,0.000,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-099,S4A_398390657,4A,398390657,397.427,0.0000,22,0.000,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-100,S4A_398390698,4A,398390698,397.427,0.0000,23,0.000,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-101,S4B_224280691,4B,224280691,227.589,0.0000,30,0.000,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,11
+DX-RAHIM22-102,S4B_224280691,4B,224280691,227.589,0.0000,23,0.000,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,11
+DX-RAHIM22-103,S4B_224280691,4B,224280691,227.589,0.0000,24,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,11
+DX-RAHIM22-104,S4B_651840083,4B,651840083,651.191,0.0000,23,0.000,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-105,S4D_435019039,4D,435019039,434.825,0.0000,27,0.000,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-106,S4D_435019041,4D,435019041,434.825,0.0000,27,0.000,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-107,S4D_435019083,4D,435019083,434.825,0.0000,27,0.000,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-108,S5A_559549971,5A,559549971,561.374,0.0000,39,0.000,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13
+DX-RAHIM22-109,S5A_559549971,5A,559549971,561.374,0.0000,35,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-110,S5A_559550017,5A,559550017,561.374,0.0000,39,0.000,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13
+DX-RAHIM22-111,S5A_559550017,5A,559550017,561.374,0.0000,33,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-112,S5A_582743709,5A,582743709,584.612,0.0001,14,0.021,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-113,S5B_131060768,5B,131060768,132.373,0.0000,15,0.009,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-114,S5B_285111073,5B,285111073,288.19,0.0000,24,0.000,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,11
+DX-RAHIM22-115,S5B_285111073,5B,285111073,288.19,0.0000,18,0.000,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,11
+DX-RAHIM22-116,S5B_285111073,5B,285111073,288.19,0.0000,16,0.006,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,11
+DX-RAHIM22-117,S5B_285111147,5B,285111147,288.19,0.0000,24,0.000,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,11
+DX-RAHIM22-118,S5B_285111147,5B,285111147,288.19,0.0000,18,0.000,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,11
+DX-RAHIM22-119,S5B_285111147,5B,285111147,288.19,0.0000,15,0.007,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,11
+DX-RAHIM22-120,S5B_512766344,5B,512766344,515.807,0.0001,14,0.025,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,11
+DX-RAHIM22-121,S5B_512766433,5B,512766433,515.807,0.0001,14,0.025,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,11
+DX-RAHIM22-122,S5B_512766438,5B,512766438,515.807,0.0001,14,0.025,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,11
+DX-RAHIM22-123,S5D_21667511,5D,21667511,21.788,0.0000,18,0.003,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-124,S5D_508762924,5D,508762924,512.054,0.0000,15,0.008,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-125,S6B_619498758,6B,619498758,627.841,0.0000,17,0.003,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-126,S6B_660821808,6B,660821808,669.1,0.0000,29,0.000,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-127,S7A_578538301,7A,578538301,582.463,0.0002,12,0.031,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-128,S7A_607664323,7A,607664323,611.394,0.0001,10,0.022,ALcGTp,Amylose–lipid complex gelatinization peak temperature,2017-2018,4,13
+DX-RAHIM22-129,S7A_607664323,7A,607664323,611.394,0.0001,10,0.025,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-130,S7B_285753301,7B,285753301,299.931,0.0001,14,0.031,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,11
+DX-RAHIM22-131,S7B_553082667,7B,553082667,557.738,0.0001,10,0.028,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-132,S7B_688237415,7B,688237415,696.251,0.0000,19,0.001,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-133,S7B_688237415,7B,688237415,696.251,0.0001,14,0.021,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-134,S7B_688237517,7B,688237517,696.251,0.0000,20,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-135,S7B_688237517,7B,688237517,696.251,0.0001,14,0.025,ALcGTc,Amylose–lipid complex gelatinization conclusion temperature,2017-2018,4,13
+DX-RAHIM22-136,S7D_283999867,7D,283999867,285.928,0.0001,13,0.027,ALcGTe,Amylose–lipid complex gelatinization enthalpy,2017-2018,4,13
+DX-RAHIM22-137,S7D_45155604,7D,45155604,46.698,0.0000,34,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-138,S7D_45155604,7D,45155604,46.698,0.0000,32,0.000,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13
+DX-RAHIM22-139,S7D_45155645,7D,45155645,46.698,0.0000,36,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-140,S7D_45155645,7D,45155645,46.698,0.0000,35,0.000,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13
+DX-RAHIM22-141,S7D_45155648,7D,45155648,46.698,0.0000,34,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-142,S7D_45155648,7D,45155648,46.698,0.0000,32,0.000,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13
+DX-RAHIM22-143,S7D_45155709,7D,45155709,46.698,0.0000,34,0.000,ALcGTo,Amylose–lipid complex gelatinization onset temperature,2017-2018,4,13
+DX-RAHIM22-144,S7D_45155709,7D,45155709,46.698,0.0000,32,0.000,ALcGTr,Amylose–lipid complex gelatinization temperature range,2017-2018,4,13

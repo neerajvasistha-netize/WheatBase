@@ -1,0 +1,5 @@
+Gene,Trait printed in the gene table,SNP,Year,Why not taken
+TraesCS7A02G392200,SGTc,S7A_569064586,2018-2019,"Table 5 trait column names SGTc, but Table 3 lists no SGTc for S7A_569064586 in 2018-2019"
+TraesCS7B02G170900,ALcGTp,S7B_251566533,2018-2019,"Table 6 trait column names ALcGTp, but Table 4 lists no ALcGTp for S7B_251566533 in 2018-2019"
+TraesCS7B02G170900,ALcGTc,S7B_251566533,2018-2019,"Table 6 trait column names ALcGTc, but Table 4 lists no ALcGTc for S7B_251566533 in 2018-2019"
+TraesCS7D02G279900,ALcGTc,S7D_283999867,2017-2018,"Table 6 trait column names ALcGTc, but Table 4 lists no ALcGTc for S7D_283999867 in 2017-2018"

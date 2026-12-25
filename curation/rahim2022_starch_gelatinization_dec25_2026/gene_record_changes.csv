@@ -1,0 +1,56 @@
+Record id,Gene,Change
+DX-RAHIM22-G01,TraesCS7A02G392200,new gene record Starch gelatinization peak temperature
+DX-08659,TraesCS4A02G165200,Grain quality -> Starch gelatinization onset temperature
+DX-08659-t2,TraesCS4A02G165200,new record for Starch gelatinization enthalpy
+DX-08659-t3,TraesCS4A02G165200,new record for Starch gelatinization peak temperature
+DX-08660,TraesCS5B02G167900,Grain quality -> Starch gelatinization conclusion temperature
+DX-08660-t2,TraesCS5B02G167900,new record for Starch gelatinization temperature range
+DX-08661-t2,TraesCS6B02G383900,new record for Amylose–lipid complex gelatinization conclusion temperature
+DX-RAHIM22-G06,TraesCS7A02G294100,new gene record Starch gelatinization peak temperature
+DX-RAHIM22-G07,TraesCS7A02G294100,new gene record Starch gelatinization enthalpy
+DX-08662,TraesCS7A02G343800,Grain quality -> Starch gelatinization peak temperature
+DX-08662-t2,TraesCS7A02G343800,new record for Starch gelatinization onset temperature
+DX-08663,TraesCS7A02G398700,Grain quality -> Starch gelatinization onset temperature
+DX-08663-t2,TraesCS7A02G398700,new record for Starch gelatinization peak temperature
+DX-08663-t3,TraesCS7A02G398700,new record for Starch gelatinization conclusion temperature
+DX-08663-t4,TraesCS7A02G398700,new record for Amylose–lipid complex gelatinization enthalpy
+DX-RAHIM22-G12,TraesCS1A02G154900,new gene record Amylose–lipid complex gelatinization enthalpy
+DX-08670,TraesCS6A02G196600,Grain quality -> Amylose–lipid complex gelatinization onset temperature
+DX-08670-t2,TraesCS6A02G196600,new record for Amylose–lipid complex gelatinization peak temperature
+DX-08670-t3,TraesCS6A02G196600,new record for Amylose–lipid complex gelatinization conclusion temperature
+DX-08672-t2,TraesCS7B02G179900,new record for Amylose–lipid complex gelatinization conclusion temperature
+DX-RAHIM22-G16,TraesCS1A02G200900,new gene record Amylose–lipid complex gelatinization enthalpy
+DX-RAHIM22-G17,TraesCS1A02G004600,new gene record Amylose–lipid complex gelatinization enthalpy
+DX-RAHIM22-G18,TraesCS1A02G370900,new gene record Amylose–lipid complex gelatinization temperature range
+DX-RAHIM22-G19,TraesCS1A02G370900,new gene record Amylose–lipid complex gelatinization onset temperature
+DX-RAHIM22-G20,TraesCS2A02G180500,new gene record Amylose–lipid complex gelatinization enthalpy
+DX-RAHIM22-G21,TraesCS2A02G273900,new gene record Amylose–lipid complex gelatinization enthalpy
+DX-08674,TraesCS2A02G323000,Grain quality -> Amylose–lipid complex gelatinization peak temperature
+DX-08674-t2,TraesCS2A02G323000,new record for Amylose–lipid complex gelatinization conclusion temperature
+DX-08676,TraesCS2B02G257400,Grain quality -> Amylose–lipid complex gelatinization peak temperature
+DX-08676-t2,TraesCS2B02G257400,new record for Amylose–lipid complex gelatinization conclusion temperature
+DX-08680,TraesCS2B02G374900,Grain quality -> Amylose–lipid complex gelatinization peak temperature
+DX-08680-t2,TraesCS2B02G374900,new record for Amylose–lipid complex gelatinization conclusion temperature
+DX-08681,TraesCS2B02G467900,Grain quality -> Amylose–lipid complex gelatinization peak temperature
+DX-08681-t2,TraesCS2B02G467900,new record for Amylose–lipid complex gelatinization conclusion temperature
+DX-08684,TraesCS3A02G271000,Grain quality -> Amylose–lipid complex gelatinization peak temperature
+DX-08684-t2,TraesCS3A02G271000,new record for Amylose–lipid complex gelatinization conclusion temperature
+DX-08685,TraesCS3B02G280900,Grain quality -> Amylose–lipid complex gelatinization onset temperature
+DX-08685-t2,TraesCS3B02G280900,new record for Amylose–lipid complex gelatinization temperature range
+DX-RAHIM22-G28,TraesCS4A02G159900,new gene record Amylose–lipid complex gelatinization conclusion temperature
+DX-RAHIM22-G29,TraesCS4A02G159900,new gene record Amylose–lipid complex gelatinization temperature range
+DX-RAHIM22-G30,TraesCS4A02G159900,new gene record Amylose–lipid complex gelatinization enthalpy
+DX-RAHIM22-G31,TraesCS4B02G149800,new gene record Amylose–lipid complex gelatinization onset temperature
+DX-RAHIM22-G32,TraesCS4B02G149800,new gene record Amylose–lipid complex gelatinization peak temperature
+DX-RAHIM22-G33,TraesCS4B02G149800,new gene record Amylose–lipid complex gelatinization conclusion temperature
+DX-RAHIM22-G34,TraesCS4B02G359900,new gene record Amylose–lipid complex gelatinization enthalpy
+DX-RAHIM22-G35,TraesCS4D02G264400,new gene record Amylose–lipid complex gelatinization enthalpy
+DX-08688,TraesCS5B02G154700,Grain quality -> Amylose–lipid complex gelatinization onset temperature
+DX-08688-t2,TraesCS5B02G154700,new record for Amylose–lipid complex gelatinization peak temperature
+DX-08688-t3,TraesCS5B02G154700,new record for Amylose–lipid complex gelatinization conclusion temperature
+DX-08693,TraesCS7A02G406800,Grain quality -> Amylose–lipid complex gelatinization peak temperature
+DX-08693-t2,TraesCS7A02G406800,new record for Amylose–lipid complex gelatinization conclusion temperature
+DX-08695,TraesCS7B02G417900,Grain quality -> Amylose–lipid complex gelatinization conclusion temperature
+DX-08695-t2,TraesCS7B02G417900,new record for Amylose–lipid complex gelatinization onset temperature
+DX-08697,TraesCS7D02G075700,Grain quality -> Amylose–lipid complex gelatinization onset temperature
+DX-08697-t2,TraesCS7D02G075700,new record for Amylose–lipid complex gelatinization temperature range
