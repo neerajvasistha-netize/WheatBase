@@ -1,4 +1,5 @@
-"""Reference file for the records in class "Other agronomic traits" (25 Dec 2026).
+"""Reference file for the records of a class whose trait is generic (25 Dec 2026): "Other agronomic traits" (default) or
+"Spike and grain traits (trait not stated)".
 
 The class holds records whose trait is not named in the atlas: most carry a placeholder ("Agronomic / complex trait"), a bare code (D, GW, KDR)
 or no wording at all. This script lists, for every record and every paper, what the atlas stores, where the locus sits in the paper (table, PDF
@@ -10,7 +11,8 @@ Reads a dump of the atlas page (st.reports, made as in curation/fastload_dec2026
   WheatBase_Other_agronomic_traits_<N>_papers.bib       Zotero import (title, journal, year, DOI from the atlas citation)
   WheatBase_Other_agronomic_traits_<N>_DOIs.txt         one DOI per line (Zotero: Add Item by Identifier, paste the list)
 
-Run:  python3 -I make_reference.py <dump dir>
+Run:  python3 -I make_reference.py <dump dir> [class name] [file slug] [output dir]
+      defaults: "Other agronomic traits", Other_agronomic_traits, the folder of this script
 Python 3.13, openpyxl 3.1.5. No em dashes are written.
 """
 import sys, os, re, csv, json, glob, collections, html
@@ -18,8 +20,11 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
 
-HERE = os.path.dirname(os.path.abspath(__file__)); dump = sys.argv[1]
-CLASS = 'Other agronomic traits'
+dump = sys.argv[1]
+CLASS = sys.argv[2] if len(sys.argv) > 2 else 'Other agronomic traits'
+SLUG = sys.argv[3] if len(sys.argv) > 3 else 'Other_agronomic_traits'
+HERE = sys.argv[4] if len(sys.argv) > 4 else os.path.dirname(os.path.abspath(__file__))
+os.makedirs(HERE, exist_ok=True)
 def clean(s): return ('' if s is None else str(s)).replace('\u2014', ' - ')
 
 recs = []
@@ -45,7 +50,7 @@ def doi_of(sid):
     return None
 
 # ------------------------------------------------------------------ wording of the trait stored with a record
-PLACE = re.compile(r'^(Agronomic / complex trait|Yield-related trait \(specific trait not stated)', re.I)
+PLACE = re.compile(r'^(Agronomic / complex trait|Yield-related trait \(specific trait not stated|Spike & grain morphology)', re.I)   # placeholders of the two classes
 def wording(r):
     t = r.get('trait')
     if t and t != 'None': return clean(t).strip()
@@ -94,7 +99,7 @@ by = collections.defaultdict(list)
 for x in rows: by[x['Source id']].append(x)
 STAT = ['no wording stored', 'generic placeholder', 'abbreviation or code only', 'wording names more than one trait or none: check',
         'wording is a table label or text fragment: check', 'wording stored: check it names one trait']
-kind = lambda s: 'owner PDF extraction (EX/DX)' if s.startswith(('EX_', 'DX_')) else 'supplementary file extraction (SX)' if s.startswith('SX_') else 'other'
+kind = lambda s: 'owner PDF extraction (EX/DX)' if s.startswith(('EX_', 'DX_')) else 'supplementary file extraction (SX)' if s.startswith('SX_') else 'curated major-gene list (MG)' if s.startswith('MG_') else 'other'
 def todo(sid, locs):
     if sid.startswith('SX_'): return 'Open the supplementary file named in "Where in the paper" and read the trait of each locus (trait column, sheet name or legend).'
     t = '; '.join(l for l, _ in locs.most_common(3))
@@ -132,7 +137,7 @@ for x in rows:
 wording_rows = [{'Wording stored': w, 'Records': v[0], 'Papers': len(v[1]), 'Status': v[2]} for w, v in sorted(wsum.items(), key=lambda kv: (-kv[1][0], kv[0]))]
 
 # ------------------------------------------------------------------ CSV
-with open('%s/WheatBase_Other_agronomic_traits_%s_records.csv' % (HERE, tag), 'w', newline='', encoding='utf-8-sig') as fh:
+with open('%s/WheatBase_%s_%s_records.csv' % (HERE, SLUG, tag), 'w', newline='', encoding='utf-8-sig') as fh:
     w = csv.DictWriter(fh, fieldnames=cols); w.writeheader(); w.writerows(rows)
 
 # ------------------------------------------------------------------ xlsx
@@ -162,7 +167,7 @@ sheet(ws2, rows, {'Atlas record id': 14, 'Locus name as stored': 26, 'Type': 6, 
 sheet(ws3, wording_rows, {'Wording stored': 60, 'Records': 10, 'Papers': 10, 'Status': 44}, wrap=('Wording stored',), freeze='A2')
 n_rec, n_pap = len(rows), len(papers)
 def cnt(k): return f'=COUNTIF(Records!N2:N{n_rec + 1},"{k}")'
-lines = [('WheatBase: reference file for the records in class Other agronomic traits', 'title'),
+lines = [('WheatBase: reference file for the records in class ' + CLASS, 'title'),
          ('Made 25 Dec 2026 from the atlas as it stands after the Rahim et al. (2022) update (commit in the repository log).', None), ('', None),
          ('The class', 'h'),
          ('Records (sheet Records)', f'=COUNTA(Records!A2:A{n_rec + 1})'),
@@ -191,7 +196,7 @@ for text, k in lines:
         if k is not None: v = ws0.cell(r_, 2, k); v.font = Font(name=AR, bold=True, size=10); v.alignment = Alignment(horizontal='right')
     c.alignment = Alignment(wrap_text=True, vertical='top'); r_ += 1
 ws0.column_dimensions['A'].width = 110; ws0.column_dimensions['B'].width = 12
-wb.save('%s/WheatBase_Other_agronomic_traits_%s_reference.xlsx' % (HERE, tag))
+wb.save('%s/WheatBase_%s_%s_reference.xlsx' % (HERE, SLUG, tag))
 
 # ------------------------------------------------------------------ bib and DOI list
 def tex(s): return html.unescape(clean(s)).replace('\\', '').replace('&', r'\&').replace('%', r'\%').replace('#', r'\#').replace('_', r'\_').replace('$', r'\$')
@@ -219,14 +224,14 @@ for d, ps in groups.items():
     if q.get('journal'): f.append('  journal = {%s},' % tex(q['journal']))
     if q.get('year'): f.append('  year = {%s},' % q['year'])
     f.append('  doi = {%s},' % d); f.append('  url = {https://doi.org/%s},' % d)
-    f.append('  keywords = {WheatBase Other agronomic traits},')
-    f.append('  note = {WheatBase source %s; %d records in class Other agronomic traits; where in the paper: %s}' % (
+    f.append('  keywords = {WheatBase %s},' % tex(CLASS))
+    f.append(('  note = {WheatBase source %s; %d records in class ' + tex(CLASS) + '; where in the paper: %s}') % (
         ', '.join(tex(x['Source id']) for x in ps), sum(x['Records in class'] for x in ps), tex(p['Where the loci sit in the paper'][:150] or 'not recorded')))
     f.append('}'); out.append('\n'.join(f) + '\n')
-head = ('%% Encoding: UTF-8\n%% WheatBase: %d papers behind the %d records of class Other agronomic traits (25 Dec 2026).\n'
+head = ('%% Encoding: UTF-8\n%% WheatBase: %d papers behind the %d records of class ' + CLASS + ' (25 Dec 2026).\n'
         '%% Title, journal and year are read from the atlas citation (authors are left out: the atlas often lists the first author only). Zotero: File > Import, then select all items and use "Find Available PDF".\n'
         '%% Not in this file (no DOI known in full): %s\n\n') % (len(out), n_rec, ', '.join(nodoi) or 'none')
-open('%s/WheatBase_Other_agronomic_traits_%s_papers.bib' % (HERE, tag), 'w', encoding='utf-8').write(clean(head + '\n'.join(out)))
-open('%s/WheatBase_Other_agronomic_traits_%s_DOIs.txt' % (HERE, tag), 'w', encoding='utf-8').write('\n'.join(dois) + '\n')
+open('%s/WheatBase_%s_%s_papers.bib' % (HERE, SLUG, tag), 'w', encoding='utf-8').write(clean(head + '\n'.join(out)))
+open('%s/WheatBase_%s_%s_DOIs.txt' % (HERE, SLUG, tag), 'w', encoding='utf-8').write('\n'.join(dois) + '\n')
 print('records', n_rec, '| papers', n_pap, '| bib', len(out), '| no DOI', nodoi)
 print(collections.Counter(x['Trait description status'] for x in rows))
