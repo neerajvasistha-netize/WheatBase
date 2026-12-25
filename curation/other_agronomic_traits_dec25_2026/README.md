@@ -20,7 +20,7 @@ reported for several traits becomes one record per trait; no generalising.
    states it in the evidence field, the earlier wording kept in the note), added 137 classes to the atlas class list and, for 21 papers, their trait text.
 
 ## Result
-8,468 records: 3,675 specified (3,625 changed in place, 50 new records for loci reported for more than one trait), 4,793 left unchanged.
+8,468 records: 3,675 specified and changed in place (plus 50 new records for loci that the paper reports for more than one trait), 4,793 left unchanged.
 Specified by: table row 1,557, record wording 1,147, table column 400, QTL name 383, record name 189, trait code 76.
 `decisions.csv` lists every decision (record, paper, locus, trait read, class, how read); `trait_to_class_map.csv` the wording-to-class map;
 `left_unchanged.csv` every open record with the reason; `sources_in_scope.csv` the papers.
