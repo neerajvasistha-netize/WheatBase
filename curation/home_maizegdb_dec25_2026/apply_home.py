@@ -134,7 +134,7 @@ HOME = f'''<!-- mghome:start -->
       <section class="mgwel" aria-labelledby="mgWelT">
         <div>
           <h1 id="mgWelT">Welcome to WheatBase!</h1>
-          <p>WheatBase is a physical genomic atlas of published wheat trait loci. It places QTL, marker–trait associations and named genes from the literature on the Chinese Spring reference genome (IWGSC RefSeq v2.1), so that loci for disease and pest resistance, abiotic stress, yield, grain quality and other traits can be compared on one map. Use the tools below to view loci, build meta-QTL, annotate your own GWAS hits, pick candidate genes and design primers.</p>
+          <p>WheatBase is a physical genomic atlas of published wheat trait loci (QTL, marker–trait associations and named genes) on the Chinese Spring reference genome, IWGSC RefSeq v2.1.</p>
           <div class="mglinks"><a data-go="a:contribute" role="link" tabindex="0">Contribute your data</a><a data-go="a:cite" role="link" tabindex="0">Cite WheatBase</a><a href="mailto:neeraj.vasistha@rgu.ac.in">Contact us</a></div>
         </div>
         {ear()}
