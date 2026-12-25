@@ -57,3 +57,13 @@ Both tools were already in the Tools menu; only the Home tile was missing. Still
 miRNA targets, Sequence toolkit, CAPS enzyme finder.
 Checked with Playwright for Python 1.63.0 + Chromium 158.0.8127.88 (Python 3.13.18): grid 4 x 5 at 1400/1000/820 px, 2 x 10 at 480 and 390 px,
 each new tile opens its tool pane, no page errors.
+
+## More resources, alphabetical order (25 Dec 2026, 17:30 and 17:33)
+`apply_home_more_resources.py` adds two cards to "Related wheat resources": CIMMYT genebank with Seeds of Discovery
+(https://www.cimmyt.org/work/genetic-resources/) and the Wheat Pangenome Database (https://avena.pw.usda.gov/GG3pangenome/wheat/ABD/).
+Both pages were opened on 25 Dec 2026 and the card text follows what they say (CIMMYT: germplasm bank and the Seeds of Discovery project;
+Wheat Pangenome Database: 38 wheat varieties with BLAST, JBrowse2 and pairwise synteny). The eight cards are sorted alphabetically by name
+(case-insensitive, left to right, then down), a news entry records the change, and a small CSS rule (`/*home-balance2*/`) lets the two lists of
+the "Records by trait group" card share the spare height as row spacing. Run it after `apply_home_balance.py`; it can be run again safely.
+Checked headless at 1400, 1200, 1100, 820 and 390 px: eight cards in two columns, both Home columns end on the same line at 1400, 1200 and 1100 px,
+no horizontal scroll, no page errors, 29 inline scripts pass `node --check`.
