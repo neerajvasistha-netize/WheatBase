@@ -35,4 +35,14 @@ of the Loci by plant part panel: a pill on the picture (label only, like Abiotic
 locus of a class whose section is Biotroph, Hemibiotroph, Necrotroph, Virus, Bacterium, Nematode or Insect (20,470 loci,
 44 traits, the same figure as the Records by trait group card). The loci also stay under the plant part they affect, so
 Biotic stress overlaps with the organ parts; the list note says so. Clicking it shows the biotic classes in the Locus viewer.
-Rebuild order from the 12a2c1d index.html: apply_home_layout.py, apply_home_cards.py, apply_plant_biotic.py.
+Rebuild order from the 12a2c1d index.html: apply_home_layout.py, apply_home_cards.py, apply_plant_biotic.py, apply_home_resources.py, then (separate folder) ../network_pdf_dec25_2026/apply_net_pdf.py.
+
+## Related wheat resources under the plant panel (25 Dec 2026)
+
+Owner request: manage the space and add more wheat-related resources. `apply_home_resources.py` (run after
+`apply_plant_biotic.py`) takes the "Related wheat resources" block out of the left column and puts it in the right
+column under "Loci by plant part", as a compact two-column grid (one column below 380 px). Ten resources: GrainGenes,
+Ensembl Plants, URGI, IWGSC, KOMUGI, Gramene, Wheat Expression Browser (expVIP), WheatExp, WheatOmics, WheatIS. Every
+added site was opened on 25 Dec 2026 and its purpose taken from its own front page, or for WheatIS from the Wheat Initiative
+page and Sen et al. 2020 (F1000Research 9:536). CerealsDB and the Triticeae Toolbox were not added because they could not be
+read in this session.
