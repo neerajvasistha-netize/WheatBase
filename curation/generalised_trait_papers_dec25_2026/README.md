@@ -16,3 +16,5 @@ the 200 biggest 78 %.
 sheet "Summary". Publisher and link columns come from `curation/trait_references_dec25_2026/` (Crossref, OpenAlex).
 Scripts: `gen_explore.py` (reads the fast bundles), `build_needed.py` (needs `info.pkl` written by `build_workbook.py` of the other folder).
 Nothing in `web/` was changed.
+
+Superseded on 25 Dec 2026 by `../generalised_remaining_papers_dec25_2026/` (final list after the Mac was searched).
