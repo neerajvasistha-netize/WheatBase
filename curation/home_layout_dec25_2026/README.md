@@ -27,3 +27,12 @@ Checked with Python 3.13.18, Playwright for Python 1.63.0 with Chromium 158.0.81
 WheatBase news cards from the right column into the empty space under "Related wheat resources" in the left column
 (two columns: Reference assembly over Records by trait group, and News beside them; one column below 700 px). The right
 column now holds the plant panel only.
+
+## Biotic stress on the plant picture (25 Dec 2026)
+
+`apply_plant_biotic.py` (run after `apply_home_layout.py` and `apply_home_cards.py`) adds "Biotic stress" as a ninth entry
+of the Loci by plant part panel: a pill on the picture (label only, like Abiotic stress) and a list row. It gathers every
+locus of a class whose section is Biotroph, Hemibiotroph, Necrotroph, Virus, Bacterium, Nematode or Insect (20,470 loci,
+44 traits, the same figure as the Records by trait group card). The loci also stay under the plant part they affect, so
+Biotic stress overlaps with the organ parts; the list note says so. Clicking it shows the biotic classes in the Locus viewer.
+Rebuild order from the 12a2c1d index.html: apply_home_layout.py, apply_home_cards.py, apply_plant_biotic.py.

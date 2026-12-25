@@ -6,7 +6,7 @@
    column (.mgside), above the Reference assembly card; the right column is 440 px wide (was 340).
 3. The drawn plant is replaced by two pictures supplied by the owner (web/img/wheat_plant.jpg, whole plant, and
    web/img/wheat_grain_close.jpg, close-up of a grain), with transparent hotspots and labelled pills for the eight
-   plant parts; hover/click code (plant-js) unchanged.
+   plant parts and the two stress groups; hover/click code (plant-js) unchanged.
 4. The wheat-ear symbol #spk (used by the Welcome box) is kept in a small hidden <svg id="spkDefs">.
 """
 import re, sys, pathlib
@@ -75,17 +75,17 @@ stems = "".join([line(15, (645, 700), (645, 1000), (640, 1300), (635, 1430)),
                  line(13, (540, 1130), (570, 1300), (610, 1420)), line(13, (735, 1000), (715, 1250), (670, 1400))])
 
 svg = f"""<svg class="plantsvg" id="plantSvg" viewBox="0 0 600 590" role="group" aria-label="A wheat plant and a heap of grain: hover a part to see the loci mapped to it" preserveAspectRatio="xMidYMid meet">
-<defs><clipPath id="pcGrain"><rect x="412" y="452" width="160" height="136" rx="10"/></clipPath></defs>
+<defs><clipPath id="pcGrain"><rect x="412" y="456" width="160" height="132" rx="10"/></clipPath></defs>
 <rect width="600" height="590" rx="12" fill="#fff" stroke="#e4e0cf"/>
 <image class="pimg" href="img/wheat_plant.jpg" x="0" y="10" width="373.3" height="560" preserveAspectRatio="xMidYMid meet"/>
-<image class="pimg" href="img/wheat_grain_close.jpg" x="412" y="452" width="160" height="136" preserveAspectRatio="xMidYMid meet" clip-path="url(#pcGrain)"/>
+<image class="pimg" href="img/wheat_grain_close.jpg" x="412" y="456" width="160" height="132" preserveAspectRatio="xMidYMid meet" clip-path="url(#pcGrain)"/>
 <g class="part" data-part="plant"><rect class="preg" x="6" y="12" width="366" height="556" rx="8"/></g>
 <g class="part" data-part="root">{ell(620, 1660, 480, 240)}</g>
 <g class="part" data-part="spike">{ell(590, 350, 150, 340, -10)}</g>
 <g class="part" data-part="stem">{stems}</g>
 <g class="part" data-part="leaf">{leaves}</g>
-<g class="part" data-part="grain"><rect class="preg" x="413.5" y="453.5" width="157" height="133" rx="9"/></g>
-<g class="plabels">{pill("time","Flowering time",392,20,(392,34,205,58))}{pill("spike","Spike",392,64,(392,78,196,132))}{pill("leaf","Leaves",392,150,(392,164,262,262))}{pill("stem","Stem and tillers",392,270,(392,284,216,342))}{pill("plant","Whole plant",392,330)}{pill("stress","Abiotic stress",392,372)}{pill("root","Roots and crown",392,410,(392,424,268,488))}{pill("grain","Grain",420,460)}</g>
+<g class="part" data-part="grain"><rect class="preg" x="413.5" y="457.5" width="157" height="129" rx="9"/></g>
+<g class="plabels">{pill("time","Flowering time",392,20,(392,34,205,58))}{pill("spike","Spike",392,64,(392,78,196,132))}{pill("leaf","Leaves",392,150,(392,164,262,262))}{pill("stem","Stem and tillers",392,270,(392,284,216,342))}{pill("plant","Whole plant",392,312)}{pill("stress","Abiotic stress",392,348)}{pill("biotic","Biotic stress",392,384)}{pill("root","Roots and crown",392,420,(392,434,268,488))}{pill("grain","Grain",420,464)}</g>
 </svg>"""
 
 panel = f'''  <!-- plant:start -->
