@@ -98,26 +98,12 @@ TASKS = [
 SEARCH_ICON = ('<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" '
                'stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5"/></svg>')
 
-# wheat ear illustration (own drawing)
+# wheat ears: the original ear of the Home wheat plant picture (symbol #spk inside #plantSvg), three of them as in the picture
 def ear():
-    g = ['<svg class="mgear" viewBox="0 0 150 130" role="img" aria-label="Wheat ears">']
-    def one(x, y, scale, rot):
-        out = [f'<g transform="translate({x} {y}) rotate({rot}) scale({scale})">',
-               '<path d="M0 0V-96" stroke="#9a7a1c" stroke-width="2.4" fill="none" stroke-linecap="round"/>']
-        for i in range(8):
-            yy = -34 - i * 8.2
-            for sx in (-1, 1):
-                out.append(f'<ellipse cx="{sx*5.2}" cy="{yy}" rx="3.6" ry="7.2" transform="rotate({sx*24} {sx*5.2} {yy})" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/>')
-                out.append(f'<path d="M{sx*6.4} {yy-6}L{sx*13} {yy-30}" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/>')
-        out.append('<ellipse cx="0" cy="-102" rx="3" ry="6.2" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/>')
-        out.append('<path d="M0 -106L0 -126" stroke="#c99a1f" stroke-width=".9" fill="none"/>')
-        out.append('</g>')
-        return ''.join(out)
-    g.append(one(52, 128, .82, -14))
-    g.append(one(96, 128, .82, 13))
-    g.append(one(74, 130, 1.0, 0))
-    g.append('</svg>')
-    return ''.join(g)
+    return ('<svg class="mgear" data-figpdf="1" viewBox="-150 -236 300 246" role="img" aria-label="Wheat ears">'
+            '<use href="#spk" transform="translate(-86 -4) rotate(-6) scale(.86)"/>'
+            '<use href="#spk" transform="translate(88 -2) rotate(6) scale(.82)"/>'
+            '<use href="#spk" transform="translate(0 0) rotate(2)"/></svg>')
 
 
 HOME = f'''<!-- mghome:start -->
@@ -143,17 +129,16 @@ HOME = f'''<!-- mghome:start -->
     </div>
   </div>
 
-  <section class="mgwel" aria-labelledby="mgWelT">
-    <div>
-      <h1 id="mgWelT">Welcome to WheatBase!</h1>
-      <p>WheatBase is a physical genomic atlas of published wheat trait loci. It places QTL, marker–trait associations and named genes from the literature on the Chinese Spring reference genome (IWGSC RefSeq v2.1), so that loci for disease and pest resistance, abiotic stress, yield, grain quality and other traits can be compared on one map. Use the tools below to view loci, build meta-QTL, annotate your own GWAS hits, pick candidate genes and design primers.</p>
-      <div class="mglinks"><a data-go="a:contribute" role="link" tabindex="0">Contribute your data</a><a data-go="a:cite" role="link" tabindex="0">Cite WheatBase</a><a href="mailto:neeraj.vasistha@rgu.ac.in">Contact us</a></div>
-    </div>
-    {ear()}
-  </section>
-
   <div class="mgmain">
     <div>
+      <section class="mgwel" aria-labelledby="mgWelT">
+        <div>
+          <h1 id="mgWelT">Welcome to WheatBase!</h1>
+          <p>WheatBase is a physical genomic atlas of published wheat trait loci. It places QTL, marker–trait associations and named genes from the literature on the Chinese Spring reference genome (IWGSC RefSeq v2.1), so that loci for disease and pest resistance, abiotic stress, yield, grain quality and other traits can be compared on one map. Use the tools below to view loci, build meta-QTL, annotate your own GWAS hits, pick candidate genes and design primers.</p>
+          <div class="mglinks"><a data-go="a:contribute" role="link" tabindex="0">Contribute your data</a><a data-go="a:cite" role="link" tabindex="0">Cite WheatBase</a><a href="mailto:neeraj.vasistha@rgu.ac.in">Contact us</a></div>
+        </div>
+        {ear()}
+      </section>
       <div class="mgqh">
         <h2 id="mgQH">Quick Links</h2>
         <div class="mgseg" role="tablist" aria-label="Home shortcuts">

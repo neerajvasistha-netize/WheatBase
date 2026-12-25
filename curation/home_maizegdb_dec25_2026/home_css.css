@@ -11,13 +11,13 @@
 .mgs-sug{display:flex;gap:6px;flex-wrap:wrap;align-items:center;width:100%;color:rgba(255,255,255,.82);font-size:12.5px}
 .mgs-sug button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.34);border-radius:999px;padding:2px 11px;font-size:12.5px;cursor:pointer}
 .mgs-sug button:hover{background:rgba(255,255,255,.24)}
-.mgwel{position:relative;display:flex;gap:26px;align-items:center;justify-content:space-between;padding:22px 30px 20px;margin:0 0 24px;border-radius:14px;
+.mgwel{position:relative;display:flex;gap:20px;align-items:center;justify-content:space-between;padding:18px 24px 16px;margin:0 0 22px;border-radius:14px;
   border:1px solid color-mix(in srgb,var(--gold) 40%,var(--line));border-top:3px solid var(--gold);
   background:linear-gradient(135deg,color-mix(in srgb,#f6c36b 26%,var(--surface)),color-mix(in srgb,#f19c79 15%,var(--surface)));box-shadow:var(--shadow)}
-.mgwel h1{margin:0 0 8px;font:800 34px/1.1 var(--display);letter-spacing:-.01em;color:var(--mgred)}
-.mgwel p{max-width:780px;margin:0 0 12px;font-size:14.5px;line-height:1.55}
+.mgwel h1{margin:0 0 8px;font:800 30px/1.1 var(--display);letter-spacing:-.01em;color:var(--mgred)}
+.mgwel p{max-width:none;margin:0 0 10px;font-size:14px;line-height:1.55}
 .mgwel .mglinks a{margin-right:20px;font-size:13px;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.mgwel svg.mgear{flex:none;width:190px;height:165px}
+.mgwel svg.mgear{flex:none;width:150px;height:123px;align-self:flex-end}
 .mgmain{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start;margin:0 0 26px}
 .mgqh{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:0 0 10px}
 .mgqh h2{margin:0;font:800 25px/1.1 var(--display);color:var(--brand2)}
