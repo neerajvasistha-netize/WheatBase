@@ -1376,6 +1376,14 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 @media (min-width:901px) and (max-width:1180px){.foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foot-grid>div:nth-child(3){grid-column:1/-1}}
 .foot-links{display:flex;flex-wrap:wrap;gap:4px 14px}
 .foot-links a{margin-right:0;white-space:nowrap}
+/*page-spacing*/
+html body main{padding-bottom:0}
+html body .foot{margin-top:28px}
+html body .panel.locushd{padding-top:14px;padding-bottom:14px}
+html body .panel.locushd h2{margin-bottom:0}
+html body #homeFilt label[for="q"]{flex:0 0 auto;width:max-content;max-width:100%}
+html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
+@media (max-width:600px){html body #v-about .grid2>*{min-width:0}html body #v-about table{display:block;max-width:100%;overflow-x:auto}}
 </style><!-- plant-css:end -->
 </head>
 <body>
@@ -1637,7 +1645,7 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 <div id="gvrec">
   <div class="gvrow"><div class="panel gvmain">
     <h2>Genome view <span class="muted small" id="ideoNote">· Click a chromosome to filter or <button type="button" id="ideoAll" class="cnlink" style="padding:0;font-size:inherit">select all</button></span></h2>
-    <div class="ideo-wrap"><svg class="ideo" id="ideo" viewBox="0 0 1000 345" role="img" aria-label="Positions of anchored reports on the 21 wheat chromosomes"></svg></div>
+    <div class="ideo-wrap"><svg class="ideo" id="ideo" viewBox="0 0 1000 322" role="img" aria-label="Positions of anchored reports on the 21 wheat chromosomes"></svg></div>
     <div class="legend" id="legend"></div>
   </div>
   
@@ -6405,15 +6413,21 @@ html body .tmenu-pop .tmcol button{display:block;width:100%;text-align:left;padd
 html body .tmenu-pop .tmcol button:hover,html body .tmenu-pop .tmcol button:focus-visible{background:var(--accent-soft);outline:none}
 html body .tmenu-pop .tmcol button.on{background:var(--accent-soft);color:var(--brand-strong);font-weight:700}
 @media (max-width:640px){html body .tmenu-pop{grid-template-columns:1fr;min-width:0;width:calc(100vw - 20px)}}
+ html body .tmenu-pop .tmcol h4{margin:0 0 4px}
+ html body .tmenu-pop .tmcol h4 button.tmhd{display:inline-flex;align-items:center;gap:6px;width:auto;padding:5px 8px;border-radius:8px;font:700 11px/1.2 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);cursor:pointer}
+ html body .tmenu-pop .tmcol h4 button.tmhd::after{content:"\2192";font-size:13px;letter-spacing:0;transition:transform .12s}
+ html body .tmenu-pop .tmcol h4 button.tmhd:hover,html body .tmenu-pop .tmcol h4 button.tmhd:focus-visible{background:var(--accent-soft);color:var(--brand-strong)}
+ html body .tmenu-pop .tmcol h4 button.tmhd:hover::after{transform:translateX(3px)}
 </style>
 <script id="tmenu-js">(function(){var btn,pop;
 function items(g){return TG.G[g].items;}
 function curTool(){var h=(location.hash||"#browse").slice(1).split(/[\/?&]/)[0];return h;}
-function fill(){var cur=curTool();pop.innerHTML=["genetic","genomic"].map(function(g){var G=TG.G[g];return '<div class="tmcol" role="group" aria-label="'+G.title+'"><h4>'+G.title+'</h4>'+G.items.map(function(it){var on=it[1]==="view"?cur===it[2]:((cur===g||cur==="tools")&&TG.pane===it[2]&&TG.grp===g);return '<button type="button" role="menuitem" data-gk="'+it[1]+'" data-gid="'+it[2]+'" data-gg="'+g+'"'+(on?' class="on"':'')+'>'+it[0]+'</button>';}).join("")+'</div>';}).join("");}
+function fill(){var cur=curTool();pop.innerHTML=["genetic","genomic"].map(function(g){var G=TG.G[g];return '<div class="tmcol" role="group" aria-label="'+G.title+'"><h4><button type="button" role="menuitem" class="tmhd" data-gk="group" data-gid="'+g+'" data-gg="'+g+'" title="Open '+G.title+'">'+G.title+'</button></h4>'+G.items.map(function(it){var on=it[1]==="view"?cur===it[2]:((cur===g||cur==="tools")&&TG.pane===it[2]&&TG.grp===g);return '<button type="button" role="menuitem" data-gk="'+it[1]+'" data-gid="'+it[2]+'" data-gg="'+g+'"'+(on?' class="on"':'')+'>'+it[0]+'</button>';}).join("")+'</div>';}).join("");}
 function place(){var r=btn.getBoundingClientRect(),w=pop.offsetWidth||480;var top=r.bottom+8;pop.style.left=Math.max(10,Math.min(window.innerWidth-w-10,r.left))+"px";pop.style.top=top+"px";pop.style.maxHeight=Math.max(160,window.innerHeight-top-12)+"px";}
 function close(){if(pop&&!pop.hidden){pop.hidden=true;btn.setAttribute("aria-expanded","false");}}
 function open(){fill();pop.hidden=false;btn.setAttribute("aria-expanded","true");place();}
 function go(b){var k=b.dataset.gk,id=b.dataset.gid,g=b.dataset.gg;close();
+  if(k==="group"){TG.grp=g;if(location.hash!=="#"+g)location.hash="#"+g;else route();return;}
   if(k==="view"){location.hash="#"+id;return;}
   TG.grp=g;TG.pane=id;if(location.hash!=="#"+g)location.hash="#"+g;else route();}
 function mark(){var on=!!document.querySelector('nav.tabs a[data-view="genetic"][aria-current="page"],nav.tabs a[data-view="genomic"][aria-current="page"]');if(btn.classList.contains("cur")!==on)btn.classList.toggle("cur",on);if(on&&btn.getAttribute("aria-current")!=="true")btn.setAttribute("aria-current","true");else if(!on&&btn.hasAttribute("aria-current"))btn.removeAttribute("aria-current");}
