@@ -33,3 +33,15 @@ major genes.
 - Classes: MTA 103,802, QTL 41,781, QTN 7,052, TG 5,906, DG 1,149, CG 89, SG 36, MQTL 3, BSA 2.
 - Gene search for each of the four genes: the record is listed first as "Named by this gene"; its drawer shows class TG, grade B.
 - Meta-QTL: 999 clusters from 19,727 loci; Meta-GWAS: 1,621 regions; no page errors.
+
+## Second step (owner's go-ahead, 25 Dec 2026): grade C for marker-placed records
+`raise_marker_grades.py <dump dir>`: 8,701 records (8,712 seed copies) that carry a position from a placement script but were still
+grade D are now grade C, the grade those scripts give a record they place. By method: SNP probe alignment 3,639, position taken from
+the marker name 3,182, marker file placement 1,036, DArT tag alignment 599, Axiom probe position 256. Only records that are grade D
+with a position in the loaded page were touched (a record id can sit in several seed files). Log: `grade_C_raised_log.csv`.
+53 records that have a position stay at D (`kept_at_D.csv`): two "arm only" bin records (Tsc1 1AS, FCR 5DL region) and 51 hand-curated,
+auto-placed or table-derived records whose note names none of the placement methods; they need a look by the owner.
+
+Result (headless Chromium 158.0.8127.88, Playwright for Python 1.63.0): grades A 4,523, B 77,617, C 42,498, D 35,182 (none of the
+D records except those 53 has a position); bundles equal the seed dump (0 mismatches); Meta-QTL 1,027 clusters from 22,472 loci,
+Meta-GWAS 1,629 regions; no page errors.

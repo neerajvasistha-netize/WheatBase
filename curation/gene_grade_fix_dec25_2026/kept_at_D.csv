@@ -1,0 +1,60 @@
+id,locus,class,trait class,chr,assembly,curation note (start),seed file
+K0429,Snn3,SG,Septoria nodorum blotch,5B,RefSeq v2.1,hand,seed_ad60.json
+V2238,Yr34,DG,Stripe rust,5A,RefSeq v2.1,"original study, anchored by the Tong et al. (2024) compilation",seed_ad63.json
+K0214,Yr34 (map),DG,Stripe rust,5A,RefSeq v2.1,hand,seed_ad63.json
+PD6-054,Yr27,DG,Stripe rust,2B,RefSeq v2.1,auto (paper full text),seed_ad94.json
+Z0419,QSnb.fcu-1BS,QTL,Septoria nodorum blotch,1B,RefSeq v1.0,auto,seed_ad97.json
+Z0421,QSnb.fcu-4BS,QTL,Septoria nodorum blotch,4B,RefSeq v1.0,auto,seed_ad97.json
+Y0050,Qfhb.ndwp-3AL,QTL,Fusarium head blight,3A,RefSeq v1.0,auto,seed_ad98.json
+V1592,QTL_5A,QTL,Fusarium head blight,5A,RefSeq v1.0,auto,seed_ad98.json
+Z0154,Qfhs.umc-4BS,QTL,Fusarium head blight,4B,RefSeq v1.0,auto,seed_base.json
+Z0158,Qfhs.don-4BS,QTL,Fusarium head blight,4B,RefSeq v1.0,auto,seed_base.json
+Z0419,QSnb.fcu-1BS,QTL,Septoria nodorum blotch,1B,RefSeq v1.0,auto,seed_base.json
+Z0421,QSnb.fcu-4BS,QTL,Septoria nodorum blotch,4B,RefSeq v1.0,auto,seed_base.json
+Y0050,Qfhb.ndwp-3AL,QTL,Fusarium head blight,3A,RefSeq v1.0,auto,seed_base.json
+X50012,QFhb.hbaas-3DL,QTL,Fusarium head blight,3D,RefSeq v1.0,auto,seed_base.json
+V0184,wPt3965,MTA,Septoria tritici blotch,6A,RefSeq v1.0,auto,seed_base.json
+V0590,RAC875_c68978_126,MTA,Spot blotch,6B,RefSeq v1.0,auto,seed_base.json
+V0957,IWB70133,MTA,Fusarium head blight,6A,RefSeq v1.0,auto,seed_base.json
+V1126,Ra_c29107_289,QTN,Fusarium head blight,6A,RefSeq v1.0,auto,seed_base.json
+V1592,QTL_5A,QTL,Fusarium head blight,5A,RefSeq v1.0,auto,seed_base.json
+V1640,Snn6,SG,Septoria nodorum blotch,6A,RefSeq v1.0,hand,seed_base.json
+V1642,Snn1-B2,SG,Septoria nodorum blotch,1B,RefSeq v1.0,hand,seed_base.json
+V3233,QTL_1A,QTL,Common bunt,1A,RefSeq v2.1,auto,seed_base.json
+V3281,QTL_1B,QTL,Wheat dwarf virus,1B,RefSeq v1.0,auto,seed_base.json
+V0800,MQTL-5B.1,MQTL,Septoria nodorum blotch,5B,RefSeq v1.0,auto,seed_base.json
+V3542,7AL.1,QTL,Fusarium head blight,7A,RefSeq v1.0,auto,seed_base.json
+V3544,2DLc,QTL,Fusarium head blight,2D,RefSeq v1.0,auto,seed_base.json
+V3552,2AL,QTL,Fusarium head blight,2A,RefSeq v1.0,auto,seed_base.json
+V3555,2DLc (point),QTL,Fusarium head blight,2D,RefSeq v1.0,auto,seed_base.json
+K0048,Sr38,DG,Stem rust,2A,RefSeq v2.1,hand,seed_cgsw.json
+K0049,Yr5,DG,Stripe rust,2B,RefSeq v2.1,hand,seed_cgsw.json
+K0054,YrSP,DG,Stripe rust,2B,RefSeq v2.1,hand,seed_cgsw.json
+K0065,Lr10,DG,Leaf rust,1A,RefSeq v2.1,hand,seed_cgsw.json
+K0080,Pm31,DG,Powdery mildew,6A,RefSeq v2.1,hand,seed_cgsw.json
+K0108,Lr24,DG,Leaf rust,3D,RefSeq v2.1,hand,seed_cgsw.json
+K0170,Lr20,DG,Leaf rust,7A,RefSeq v2.1,hand,seed_cgsw.json
+K0180,Pm38,DG,Powdery mildew,7D,RefSeq v2.1,hand,seed_cgsw.json
+K0242,Pm12,DG,Powdery mildew,6B,RefSeq v2.1,hand,seed_cgsw.json
+K0324,Sr47,DG,Stem rust,2B,RefSeq v2.1,hand,seed_cgsw.json
+K0427,Rkn3,DG,Root-knot nematode,2A,RefSeq v2.1,hand,seed_cgsw.json
+K0429,Snn3,SG,Septoria nodorum blotch,5B,RefSeq v2.1,hand,seed_cgsw.json
+K0516,Sr57,DG,Stem rust,7D,RefSeq v2.1,hand,seed_cgsw.json
+K0709,Yr10,DG,Stripe rust,1B,RefSeq v2.1,hand,seed_cgsw.json
+DX-06651,QFo.igdb-6A,QTL,Minimum chlorophyll fluorescence (Fo),6A,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-06654,QFm.igdb-2B,QTL,Maximum chlorophyll fluorescence (Fm),2B,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-06655,QFm.igdb-3D,QTL,Maximum chlorophyll fluorescence (Fm),3D,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-06656,QFm.igdb-6A,QTL,Maximum chlorophyll fluorescence (Fm),6A,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-06657,QFm.igdb-6B,QTL,Maximum chlorophyll fluorescence (Fm),6B,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-06659,QFm.igdb-7A.2,QTL,Maximum chlorophyll fluorescence (Fm),7A,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-LI12-12,QFv/Fm.igdb-2B,QTL,Maximum photochemical efficiency of PSII (Fv/Fm),2B,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-LI12-13,QFv/Fm.igdb-5D,QTL,Maximum photochemical efficiency of PSII (Fv/Fm),5D,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-LI12-14,QFv/Fm.igdb-6A,QTL,Maximum photochemical efficiency of PSII (Fv/Fm),6A,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-LI12-15,QFv/Fm.igdb-6B,QTL,Maximum photochemical efficiency of PSII (Fv/Fm),6B,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-LI12-17,QFv/Fo.igdb-2B,QTL,Potential photochemical efficiency of PSII (Fv/Fo),2B,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-LI12-18,QFv/Fo.igdb-3D,QTL,Potential photochemical efficiency of PSII (Fv/Fo),3D,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+DX-LI12-19,QFv/Fo.igdb-6B,QTL,Potential photochemical efficiency of PSII (Fv/Fo),6B,RefSeq v1.0,trait and values taken from Table 4 (Dec 2026),seed_dx02.json
+EXB078632,Pm5a,DG,Powdery mildew,7B,RefSeq v2.1,"owner-supplied extraction workbook, Dec 2026",seed_ex06.json
+R063,Tsc1,SG,Tan spot,1A,arm only (1AS),hand,seed_live.json
+R157,FCR 5DL region (13.78 Mb),MTA,Fusarium crown rot,5D,arm only (5DL),hand,seed_live.json
+V0800,MQTL-5B.1,MQTL,Septoria nodorum blotch,5B,RefSeq v1.0,auto,seed_live.json
