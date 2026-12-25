@@ -1,0 +1,136 @@
+left unchanged: 5399
+locus records (unique ids): 8468
+specified: 3069
+split into several records: 49
+new classes: 128 {'Root': 14, 'Physiology': 12, 'Agronomic': 46, 'Grain': 3, 'Spike': 10, 'Quality': 11, 'Phenology': 10, 'Abiotic': 7, 'Macronutrient': 7, 'Pigmentation': 1, 'Use efficiency': 2, 'Yield': 5}
+    Agronomic | Aboveground weight per plant
+    Quality | Acid detergent lignin
+    Agronomic | Aerial dry matter
+    Spike | Anther length
+    Pigmentation | Anthocyanin accumulation
+    Yield | Apparent remobilization of stem water-soluble carbohydrates
+    Root | Average root diameter
+    Agronomic | Bending moment at breaking
+    Agronomic | Bending strength
+    Physiology | Canopy temperature depression at reproductive stage
+    Physiology | Chlorophyll content index
+    Agronomic | Crop ground cover
+    Agronomic | Culm wall area
+    Agronomic | Culm wall thickness
+    Quality | Dormancy index
+    Abiotic | Drought tolerance
+    Quality | Dry gluten content
+    Phenology | Emergence rate
+    Quality | Farinograph quality number
+    Agronomic | Final canopy height
+    Agronomic | Flag leaf angle
+    Agronomic | Flag leaf area
+    Agronomic | Flag leaf length
+    Agronomic | Flag leaf width-length ratio
+    Quality | Flour particle diameter
+    Quality | Flour particle specific surface
+    Agronomic | Fresh weight
+    Quality | Gluten protein content
+    Grain | Grain number per main spike
+    Grain | Grain number per metre
+    Macronutrient | Grain phosphorus uptake
+    Agronomic | Growth gain of fresh weight
+    Agronomic | Growth gain of leaf area
+    Agronomic | Growth gain of number of leaf
+    Agronomic | Growth gain of seedling height
+    Agronomic | Growth rate of fresh weight
+    Agronomic | Growth rate of leaf area
+    Agronomic | Growth rate of number of leaf
+    Agronomic | Growth rate of seedling height
+    Abiotic | Hail damage
+    Agronomic | Height of center of gravity
+    Quality | In vitro organic matter digestibility
+    Agronomic | Internode 2 stem strength
+    Grain | Kernel diameter ratio
+    Root | Lateral root tip number
+    Agronomic | Leaf area
+    Agronomic | Leaf area index
+    Agronomic | Leaf number
+    Agronomic | Leaf pubescence
+    Physiology | Leaf senescence rate
+    Agronomic | Length from flag leaf pulvinus to spike base
+    Spike | Length of spike neck
+    Physiology | Linear electron flow
+    Root | Maximum root length
+    Agronomic | Maximum tiller number per unit area
+    Quality | Metabolizable energy
+    Root | Network width to depth ratio
+    Quality | Neutral detergent fiber
+    Macronutrient | Nitrogen nutrition index
+    Physiology | Normalized chlorophyll pigment ratio index
+    Physiology | Normalized water index
+    Spike | Number of earheads
+    Phenology | Number of germinated seeds
+    Abiotic | P stress susceptibility index
+    Spike | Panicle filling rate
+    Use efficiency | Phosphorus acquisition efficiency
+    Use efficiency | Phosphorus harvest index
+    Physiology | Photosynthetically active radiation
+    Agronomic | Productive tiller number per unit area
+    Physiology | Proline content
+    Physiology | Reduction in chlorophyll content
+    Agronomic | Relative root dry weight under low nitrogen
+    Agronomic | Relative shoot dry weight under low nitrogen
+    Macronutrient | Relative shoot nitrogen accumulation under low nitrogen
+    Root | Root angle
+    Root | Root diameter
+    Root | Root fresh weight
+    Root | Root length density
+    Root | Root number
+    Macronutrient | Root potassium content per plant
+    Root | Root system depth
+    Root | Root system width
+    Root | Root tip number
+    Abiotic | Salinity tolerance
+    Phenology | Seed maturation date
+    Phenology | Seed maturation time
+    Spike | Seed set
+    Agronomic | Seedling fresh weight
+    Agronomic | Seedling habit
+    Agronomic | Seedling height
+    Phenology | Seedling vigour index
+    Root | Seminal root length
+    Agronomic | Shoot fresh weight
+    Agronomic | Shoot height
+    Macronutrient | Shoot phosphorus uptake
+    Macronutrient | Shoot potassium content per plant
+    Physiology | Shoot water content
+    Agronomic | Small vascular bundle number
+    Abiotic | Snow mold recovery
+    Abiotic | Sodium content
+    Spike | Spike number
+    Phenology | Stem elongation base temperature (Tmin)
+    Phenology | Stem elongation rate at optimum temperature (rmax)
+    Phenology | Stem elongation temperature response steepness (lrc)
+    Agronomic | Stem water-soluble carbohydrate content
+    Agronomic | Stem weight at anthesis
+    Agronomic | Stem weight at maturity
+    Agronomic | Stemlet wet weight
+    Agronomic | Stemlet wet weight to rootlet wet weight ratio
+    Spike | Sterile florets per spike
+    Spike | Sterile florets per spikelet
+    Spike | Stigma length
+    Physiology | Stomatal length
+    Physiology | Stomatal pore proportion
+    Abiotic | Stress tolerance index
+    Phenology | Thermal time from heading to maturity
+    Phenology | Thermal time from sowing to heading
+    Agronomic | Total leaf area
+    Macronutrient | Total phosphorus uptake
+    Root | Total root area
+    Spike | Total stigma length
+    Agronomic | Uppermost internode diameter
+    Quality | Water binding capacity
+    Yield | Water-soluble carbohydrate concentration at anthesis
+    Yield | Water-soluble carbohydrate concentration at maturity
+    Yield | Water-soluble carbohydrate content per stem at anthesis
+    Yield | Water-soluble carbohydrate content per stem at maturity
+    Agronomic | Yellow leaf number
+classes of the specified records: {'Other agronomic traits': 3069}
+
+dry run: nothing written to seeds

@@ -1,0 +1,257 @@
+left unchanged: 5298
+locus records (unique ids): 8468
+specified: 3170
+split into several records: 51
+new classes: 249 {'Quality': 232, 'Spike': 7, 'Agronomic': 5, 'Grain': 1, 'Phenology': 1, 'Use efficiency': 1, 'Abiotic': 1, 'Macronutrient': 1}
+    Quality | (chlorophyll content)
+    Quality | (spike) internode
+    Quality | AMMI wide adaptation index
+    Quality | Accelerated ageing
+    Quality | Acid detergent lignin
+    Quality | Across environments
+    Quality | Adult plant resistance
+    Quality | Aerial dry matter
+    Quality | Anther length
+    Quality | Anthocyanin accumulation
+    Quality | Area under the curve
+    Quality | Area under the disease progress curve
+    Quality | Average root diameter mm
+    Quality | Bending moment at breaking
+    Quality | Bending strength
+    Quality | Brown rust resistance
+    Quality | CMa to tolerance
+    Quality | Canopy temperature depression at reproductive stage
+    Quality | Chinese Spring
+    Quality | Chinese steamed bread
+    Quality | Chlorophyll content index
+    Quality | Convex hull area
+    Quality | Crop ground cover
+    Quality | Crown rot
+    Quality | Culm wall area
+    Quality | Culm wall thickness
+    Quality | Days to physiological maturity
+    Quality | Dormancy index
+    Quality | Drought stress conditions
+    Quality | Drought tolerance
+    Quality | Dry gluten content
+    Quality | Dry weight
+    Quality | Early filling stage
+    Quality | Elongation stage
+    Phenology | Emergence rate
+    Quality | Factor form density
+    Quality | Farinograph quality number
+    Quality | Fertile spikelet numbers per spike
+    Quality | Fertile tillers number
+    Quality | Fertility restoration ((Sv)-Sp x RILs)
+    Quality | Ferulic acid concentration
+    Quality | Field crown score
+    Quality | Final canopy height
+    Quality | First internode length counted from the top
+    Quality | Flag leaf angle
+    Quality | Flag leaf area
+    Quality | Flag leaf length
+    Quality | Flag leaf length LFL
+    Quality | Flag leaf width LFW
+    Quality | Flag leaf width-length ratio
+    Quality | Flour particle diameter
+    Quality | Flour particle specific surface
+    Quality | Fresh weight
+    Quality | Fresh wight
+    Quality | Fusarium damaged kernel
+    Quality | Fusarium damaged kernels
+    Quality | Gallic acid equivalent
+    Quality | Germination ratio
+    Quality | Gluten protein content
+    Quality | Grain P percentage
+    Quality | Grain P uptake
+    Quality | Grain color KC
+    Quality | Grain filled duration
+    Quality | Grain number per ear
+    Quality | Grain number per main spike
+    Quality | Grain projection area
+    Quality | Grain visual score
+    Quality | Grain was weighed
+    Quality | Grain weight per ear
+    Quality | Grains protein contents
+    Quality | Growth gain for number of leaf
+    Quality | Growth gain of fresh weight
+    Quality | Growth gain of leaf area
+    Quality | Growth gain of seedling height
+    Quality | Growth rate for number of leaf
+    Quality | Growth rate of fresh weight
+    Quality | Growth rate of leaf area
+    Quality | Growth rate of seedling height
+    Quality | Hail Damage
+    Quality | Height of center of gravity
+    Quality | High N
+    Quality | High resolution melting
+    Quality | Including stem strength of the first
+    Quality | Indicative of predominance in suggested that
+    Quality | Infection types
+    Quality | Internode 2 stem strength
+    Quality | Kechengmai 6
+    Grain | Kernel diameter ratio
+    Quality | Kernel moisture content
+    Quality | Kernel number (No. Spike 1)
+    Quality | Kernel per spike
+    Quality | Kernel yield
+    Quality | Late sowing time
+    Quality | Late sown
+    Quality | Lateral root tip number
+    Quality | Leaf Base
+    Quality | Leaf area
+    Quality | Leaf area index
+    Quality | Leaf pubescence
+    Quality | Leaf rolling index
+    Quality | Leaf senescence rate
+    Quality | Leaf senescence score
+    Quality | Leaves rolling
+    Quality | Length 2
+    Quality | Length from flag leaf pulvinus to spike base
+    Quality | Length of spike neck
+    Quality | Length of the second basal internode
+    Quality | Linear electron flow
+    Quality | Lipid transfer protein
+    Quality | Low N
+    Quality | Lowest tillers height
+    Quality | Mass of kernels
+    Quality | Maximum root length
+    Quality | Maximum tiller number per unit area
+    Quality | Mean of awning along the spike
+    Quality | Metabolizable energy
+    Quality | Middle filling stage
+    Quality | Network Width to Depth Ratio
+    Quality | Neutral detergent fiber
+    Quality | Nitrogen Nutrition Index
+    Quality | No apical meristem
+    Quality | No data
+    Quality | Normalized chlorophyll pigment ratio index
+    Quality | Normalized difference vegetative index
+    Quality | Normalized water index
+    Quality | Number of basal sterile spikelet
+    Quality | Number of earheads
+    Quality | Number of effective tillers per plant
+    Quality | Number of germinated seeds
+    Quality | Number of kernels
+    Quality | Number of kernels per meter
+    Quality | Number of leaf
+    Quality | Number of root tips
+    Quality | Number of total vascular bundles
+    Quality | Number of valid tillers
+    Quality | P acquisition efficiency
+    Quality | P harvest index
+    Quality | P stress susceptibility index
+    Use efficiency | P use efficiency
+    Quality | Panicle compactness
+    Quality | Panicle filling rate
+    Quality | Part by the action of polyphenol oxidase
+    Quality | Perimeter length
+    Quality | Photosynthetic active radiation
+    Quality | Plant heihgt
+    Quality | Prince Edward Island
+    Agronomic | Productive tiller number per unit area
+    Agronomic | Productive tillering
+    Quality | Proline content
+    Quality | Pubescent auricles
+    Quality | Red grain color
+    Quality | Reduction in chlorophyll content
+    Quality | RemWSC
+    Quality | Remobilization efficiency of stem water-soluble carbohydrates
+    Quality | Resistance to Pyrenophora teres f. maculata (Adult stage)
+    Quality | Restricted irrigated
+    Quality | Rolled leaf
+    Quality | Root K content per plant
+    Quality | Root System Depth
+    Quality | Root angle
+    Quality | Root diameter
+    Quality | Root fresh weight
+    Quality | Root length density
+    Quality | Root number
+    Quality | Root system width
+    Quality | SPWg
+    Quality | Salinity tolerance
+    Quality | Season 1
+    Quality | Season 2
+    Quality | Seed Set
+    Quality | Seed maturation date
+    Quality | Seed maturation time
+    Quality | Seedling fresh weight
+    Quality | Seedling habit
+    Quality | Seedling height
+    Quality | Seedling vigor index
+    Quality | Seeds per head
+    Quality | Selected a threshing machine
+    Quality | Seminal root length
+    Quality | Septoria tritici blotch resistance
+    Quality | Shape factor
+    Quality | Shoot K content per plant
+    Quality | Shoot P percentage
+    Quality | Shoot P uptake
+    Agronomic | Shoot dry weight per plant
+    Quality | Shoot fresh weight
+    Quality | Shoot height
+    Quality | Shoot water content
+    Quality | Shown for chromo- typic class
+    Quality | Simple sequence repeat
+    Quality | Single head grain weight
+    Quality | Single spike weight
+    Quality | Small vascular bundles
+    Quality | Snow mold recovery
+    Quality | Sodium content
+    Spike | Spike
+    Spike | Spike Related Traits
+    Spike | Spike lengths
+    Spike | Spike number
+    Spike | Spike number per spike
+    Spike | Spike number per square meter
+    Spike | Spikes per unit area
+    Quality | Stem weight at anthesis
+    Quality | Stem weight at maturity
+    Quality | Stemlet wet weight
+    Quality | Stemlet wet weight to rootlet wet weight ratio
+    Quality | Sterile florets per spike
+    Quality | Sterile florets per spikelet
+    Quality | Stigma length
+    Quality | Stomatal length
+    Quality | Stomatal pore proportion
+    Abiotic | Stress tolerance index
+    Quality | Temperature response of stem elongation: lrc
+    Quality | The middle of the spike
+    Quality | Thermal time from heading to maturity
+    Quality | Thermal time from sowing to heading
+    Quality | Thousand kernels weight
+    Quality | Tiller per plant
+    Quality | Timely sown
+    Quality | Total P uptake
+    Quality | Total aboveground weight per plant
+    Agronomic | Total dry weight per plant
+    Agronomic | Total dry weights
+    Quality | Total leaf area
+    Macronutrient | Total phosphorus uptake
+    Quality | Total root area
+    Quality | Total root tip number
+    Quality | Total spikelet number including sterile spikelet
+    Quality | Total stigma length
+    Quality | Treatment
+    Quality | Treatment 3
+    Quality | Unmanned Aerial Vehicle
+    Quality | Uppermost internode diameter
+    Quality | Vertical perimeter
+    Quality | Visual anther extrusion
+    Quality | Visual rating index
+    Quality | Visual score
+    Quality | Vitro organic matter digestibility
+    Quality | WSCCa
+    Quality | WSCCm
+    Quality | WSCa
+    Quality | WSCm
+    Quality | Water binding capacity
+    Quality | Water soluble carbohydrates
+    Quality | Wheat bran
+    Quality | Wild emmer wheat
+    Quality | Yellow leaf number
+    Quality | Yellow rust infection
+    Quality | Yellow-green leaf colour mutant
+classes of the specified records: {'Other agronomic traits': 3170}
+
+dry run: nothing written to seeds

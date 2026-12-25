@@ -1,0 +1,545 @@
+Trait as read from the paper,Atlas class,Class status,Section (new classes),How read,Records
+Aboveground biomass,Aboveground biomass,new,Agronomic,table row cell,2
+total aboveground weight per plant,Aboveground weight per plant,new,Agronomic,table row,2
+acid detergent lignin,Acid detergent lignin,new,Quality,table row,24
+aerial dry matter,Aerial dry matter,new,Agronomic,table row,2
+Aluminium resistance,Aluminium toxicity,existing,,single-trait paper,2
+anther extrusion,Anther extrusion,existing,,QTL name,3
+visual anther extrusion,Anther extrusion,existing,,table row,1
+anther length,Anther length,new,Spike,table row,5
+Anthocyanin accumulation,Anthocyanin accumulation,new,Pigmentation,record wording,4
+apparent remobilization of stem WSCs,Apparent remobilization of stem water-soluble carbohydrates,new,Yield,record wording,18
+average root diameter mm,Average root diameter,new,Root,table row,16
+Awn colour,Awn colour,existing,,table column,2
+Awn length,Awn length,existing,,table row wording,1
+awn length,Awn length,existing,,table row,6
+mean of awning along the spike,Awning,existing,,table row,1
+Length of the second basal internode,Basal internode 2 length,existing,,record wording,2
+number of basal sterile spikelet,Basal sterile spikelet number,existing,,QTL name,2
+Bending moment at breaking,Bending moment at breaking,new,Agronomic,record wording,1
+Bending strength,Bending strength,new,Agronomic,record wording,1
+biological yield,Biological yield,new,Yield,table row,1
+BLV,Bread loaf volume,existing,,record wording,1
+Loaf volume,Bread loaf volume,existing,,QTL name,30
+bread loaf volume,Bread loaf volume,existing,,table row,1
+Canopy temperature,Canopy temperature,existing,,table row,14
+canopy temperature,Canopy temperature,existing,,table row,7
+CTDR,Canopy temperature depression at reproductive stage,new,Physiology,table row cell,2
+Canopy temperature depression at reproductive stage,Canopy temperature depression at reproductive stage,new,Physiology,table row,14
+carbon isotope discrimination,Carbon isotope discrimination,existing,,table row,23
+carbon isotope discrimination,Carbon isotope discrimination,existing,,trait,4
+CHL,Chlorophyll content (SPAD),existing,,table row wording,1
+SPAD,Chlorophyll content (SPAD),existing,,table row wording,2
+SPAD,Chlorophyll content (SPAD),existing,,record wording,3
+SPAD_C,Chlorophyll content (SPAD),existing,,table row cell,6
+SPAD_H,Chlorophyll content (SPAD),existing,,table row cell,4
+mean chlorophyll content,Chlorophyll content (SPAD),existing,,QTL name,2
+CCM200 chlorophyll content,Chlorophyll content index,new,Physiology,table row,16
+chlorophyll content index,Chlorophyll content index,new,Physiology,table row,49
+crop ground cover,Crop ground cover,new,Agronomic,record wording,2
+culm wall area,Culm wall area,new,Agronomic,QTL name,1
+culm wall thickness,Culm wall thickness,new,Agronomic,QTL name,2
+Days to Anthesis,Days to anthesis,existing,,QTL name,3
+days to anthesis,Days to anthesis,existing,,table row,4
+dta,Days to anthesis,existing,,record wording,2
+DF,Days to flowering,existing,,table column,12
+DH,Days to heading,existing,,table column,6
+DH,Days to heading,existing,,record wording,41
+DH,Days to heading,existing,,table row cell,6
+DH-AE,Days to heading,existing,,table row cell,3
+DHE,Days to heading,existing,,table row wording,1
+HD,Days to heading,existing,,table row cell,2
+HD,Days to heading,existing,,table column,7
+Heading date,Days to heading,existing,,table row,4
+Heading date,Days to heading,existing,,table row wording,1
+Heading date,Days to heading,existing,,table row cell,1
+Heading time,Days to heading,existing,,record wording,1
+days to heading,Days to heading,existing,,table row,5
+dth,Days to heading,existing,,record wording,2
+heading date,Days to heading,existing,,table row,18
+heading date,Days to heading,existing,,trait,13
+heading time,Days to heading,existing,,table row,6
+DM,Days to maturity,existing,,table column,18
+DM-E1,Days to maturity,existing,,table row cell,6
+DM-E11,Days to maturity,existing,,table row cell,1
+DM-E2,Days to maturity,existing,,table row cell,1
+DTM,Days to maturity,existing,,table column,8
+Days to maturity,Days to maturity,existing,,table row,11
+Days to physiological maturity,Days to maturity,existing,,table row,1
+Maturity,Days to maturity,existing,,table row wording,3
+days to maturity,Days to maturity,existing,,record wording,21
+days to maturity,Days to maturity,existing,,table row,11
+maturity time,Days to maturity,existing,,table row,1
+physiological maturity date,Days to maturity,existing,,trait,7
+dormancy index,Dormancy index,new,Quality,record wording,4
+development time,Dough development time,existing,,QTL name,5
+dough development time,Dough development time,existing,,table row,1
+ST,Dough stability time,existing,,table column,1
+dough stability time,Dough stability time,existing,,table row,5
+water absorption,Dough water absorption,existing,,table row,2
+Drought tolerance,Drought tolerance,new,Abiotic,table row cell,1
+drought tolerance,Drought tolerance,new,Abiotic,record wording,5
+DG,Dry gluten content,new,Quality,table row cell,1
+dry gluten,Dry gluten content,new,Quality,table column,4
+dry gluten,Dry gluten content,new,Quality,table row,4
+Seedling emergence (Day 10),Emergence rate,new,Phenology,record wording,1
+"Seedling emergence (Day 9, Day 10, Both)",Emergence rate,new,Phenology,record wording,4
+Farinograph quality number,Farinograph quality number,new,Quality,QTL name,2
+FSN,Fertile spikelet number,existing,,table row wording,1
+fertile spikelet numbers per spike,Fertile spikelet number,existing,,table row,9
+ferulic acid concentration,Ferulic acid content,existing,,QTL name,2
+ferulic acid content,Ferulic acid content,existing,,table row,1
+final canopy height,Final canopy height,new,Agronomic,table row,11
+First internode length counted from the top,First internode length,existing,,record wording,1
+flag leaf angle,Flag leaf angle,new,Agronomic,record wording,1
+flag leaf area,Flag leaf area,new,Agronomic,record wording,3
+flag leaf area,Flag leaf area,new,Agronomic,table column,10
+flag leaf area,Flag leaf area,new,Agronomic,QTL name,2
+flag leaf area,Flag leaf area,new,Agronomic,table row,12
+Flag leaf length,Flag leaf length,new,Agronomic,table row,5
+Flag leaf length LFL,Flag leaf length,new,Agronomic,record wording,2
+flag leaf length,Flag leaf length,new,Agronomic,record wording,5
+flag leaf length,Flag leaf length,new,Agronomic,QTL name,4
+flag leaf length,Flag leaf length,new,Agronomic,table column,5
+flag leaf length,Flag leaf length,new,Agronomic,table row,23
+flag leaf stay green duration,Flag leaf stay-green duration,new,Agronomic,table row,7
+Flag leaf width LFW,Flag leaf width,existing,,record wording,13
+flag leaf width,Flag leaf width,existing,,table row,18
+flag leaf width-length ratio,Flag leaf width-length ratio,new,Agronomic,record wording,2
+flour particle diameter,Flour particle diameter,new,Quality,table row,3
+flour particle specific surface,Flour particle specific surface,new,Quality,table row,1
+FWD,Flour whiteness,existing,,table row wording,2
+Whiteness,Flour whiteness,existing,,record wording,1
+Whiteness,Flour whiteness,existing,,table column,6
+flour yield,Flour yield,existing,,table row,1
+Fresh weight,Fresh weight,new,Agronomic,record wording,31
+fresh wight,Fresh weight,new,Agronomic,QTL name,6
+crown rot,Fusarium crown rot,existing,,table row,21
+DON content,Fusarium head blight,existing,,record name,10
+FHB incidence,Fusarium head blight,existing,,record name,59
+FHB severity,Fusarium head blight,existing,,record name,56
+FHB visual rating index,Fusarium head blight,existing,,record name,64
+Fusarium damaged kernel,Fusarium head blight,existing,,table row,2
+Fusarium damaged kernel,Fusarium head blight,existing,,QTL name,1
+Fusarium damaged kernels,Fusarium head blight,existing,,table row,1
+GI,Germination index,existing,,record wording,13
+GI,Germination index,existing,,table column,3
+germination index,Germination index,existing,,table row,1
+germination index (GI).,Germination index,existing,,table row cell,1
+standard germination,Germination percentage,existing,,QTL name,21
+germination after accelerated ageing,Germination percentage after accelerated aging,existing,,QTL name,12
+germination after controlled deterioration,Germination percentage after controlled deterioration,new,Phenology,QTL name,1
+GR,Germination rate,existing,,record wording,3
+Glume colour,Glume colour,existing,,table column,3
+glume color,Glume colour,existing,,record wording,3
+Glume hairiness,Glume hairiness,existing,,table column,1
+Glume length (mm),Glume length,existing,,table row wording,1
+Gluten protein content,Gluten protein content,new,Quality,QTL name,6
+Gluten protein content,Gluten protein content,new,Quality,table row,3
+Gluten strength,Gluten strength,existing,,table column,1
+GA,Grain area,existing,,record wording,23
+grain area,Grain area,existing,,trait,1
+grain projection area,Grain area,existing,,record wording,2
+kernel area,Grain area,existing,,table row,8
+Grain color KC,Grain colour,existing,,record wording,3
+RGC,Grain colour,existing,,table row cell,2
+red grain color,Grain colour,existing,,table row,2
+GFD,Grain filling period,existing,,table row wording,3
+Grain filling duration,Grain filling period,existing,,table row,3
+Salinity_GFD_to_Control,Grain filling period,existing,,record wording,10
+Waterlogging_GFD_to_Control,Grain filling period,existing,,record wording,10
+grain filled duration,Grain filling period,existing,,table row,1
+Salinity_Mean_GFR_to_Control,Grain filling rate,existing,,record wording,10
+Salinity_Mean_GFR_to_Control,Grain filling rate,existing,,table row cell,2
+Waterlogging_Mean_GFR_to_Control,Grain filling rate,existing,,record wording,4
+factor form density,Grain form-density factor,existing,,record wording,4
+HI,Grain hardness,existing,,table row cell,1
+Hardness,Grain hardness,existing,,table row wording,4
+grain hardness,Grain hardness,existing,,table row,1
+grain hardness index,Grain hardness,existing,,table column,6
+grain hardness index,Grain hardness,existing,,table row,3
+hardness index,Grain hardness,existing,,table row,4
+GL,Grain length,existing,,table row cell,1
+KL,Grain length,existing,,table row cell,1
+Kernel length,Grain length,existing,,table row,1
+QGl.cau-,Grain length,existing,,table row cell,2
+grain length,Grain length,existing,,table row,7
+grain length,Grain length,existing,,trait,3
+grain length,Grain length,existing,,QTL name,8
+kernel length,Grain length,existing,,table row,5
+length,Grain length,existing,,record wording,1
+grain length to width ratio,Grain length-width ratio,existing,,table row,3
+GMnC,Grain manganese (Mn),existing,,record wording,1
+grain number per main spike,Grain number per main spike,new,Grain,table row,4
+number of kernels per meter,Grain number per metre,new,Grain,QTL name,11
+GN,Grain number per spike,existing,,table column,37
+GN,Grain number per spike,existing,,table row cell,20
+GNS_I1_BLUP,Grain number per spike,existing,,table row cell,1
+GPS,Grain number per spike,existing,,table column,5
+GpS,Grain number per spike,existing,,table column,3
+Grains per spike,Grain number per spike,existing,,table row,5
+KNPS,Grain number per spike,existing,,table row wording,8
+grain number per ear,Grain number per spike,existing,,table row,1
+grain number per ear,Grain number per spike,existing,,QTL name,8
+grains per spike,Grain number per spike,existing,,table row,2
+kernel number per spike,Grain number per spike,existing,,table row,2
+kernel number per spike,Grain number per spike,existing,,QTL name,13
+kernel per spike,Grain number per spike,existing,,table row,12
+kernels per spike,Grain number per spike,existing,,table row,12
+main spike grain number,Grain number per spike,existing,,table row,12
+mean grain number per spike,Grain number per spike,existing,,table row,2
+number of grains per spike,Grain number per spike,existing,,table row,2
+number of kernels,Grain number per spike,existing,,table row,3
+number of kernels per spike,Grain number per spike,existing,,QTL name,2
+number of kernels per spike,Grain number per spike,existing,,table row,2
+seeds per head,Grain number per spike,existing,,trait,7
+seeds per spike,Grain number per spike,existing,,table row,6
+grains per square meter,Grain number per unit area,existing,,table row,5
+Total pentosans,Grain pentosan content,existing,,QTL name,1
+GP,Grain perimeter,existing,,record wording,3
+kernel perimeter,Grain perimeter,existing,,record wording,23
+grain P percentage,Grain phosphorus (P),existing,,table column,6
+grain P percentage,Grain phosphorus (P),existing,,record wording,1
+total phosphorus content,Grain phosphorus (P),existing,,table row,3
+grain P uptake,Grain phosphorus uptake,new,Macronutrient,table column,14
+grain P uptake,Grain phosphorus uptake,new,Macronutrient,record wording,2
+K,Grain potassium (K),existing,,record wording,2
+Potassium content,Grain potassium (K),existing,,record wording,2
+GPC,Grain protein content,existing,,table row cell,1
+grain protein content,Grain protein content,existing,,table row,13
+grains protein contents,Grain protein content,existing,,table row,8
+whole-grain protein content,Grain protein content,existing,,table row,4
+Roundness,Grain roundness,existing,,table row cell,3
+grain roundness,Grain roundness,existing,,QTL name,3
+Grain thickness,Grain thickness,existing,,QTL name,1
+QGt.cau-,Grain thickness,existing,,table row cell,1
+grain thickness,Grain thickness,existing,,QTL name,2
+grain thickness,Grain thickness,existing,,record wording,12
+grain weight per plant,Grain weight per plant,existing,,table row,8
+Single head grain weight,Grain weight per spike,existing,,table row,1
+grain weight per ear,Grain weight per spike,existing,,table row,2
+grain weight per ear,Grain weight per spike,existing,,QTL name,5
+grain weight per ear,Grain weight per spike,existing,,trait,1
+grain weight per spike,Grain weight per spike,existing,,table row,3
+kernel weight per spike,Grain weight per spike,existing,,QTL name,8
+kernel weight per spike,Grain weight per spike,existing,,table row,1
+main spike grain weight,Grain weight per spike,existing,,table row,12
+mean sub-tiller grain weight,Grain weight per spike,existing,,table row,6
+GW,Grain width,existing,,table row cell,1
+Width,Grain width,existing,,table row wording,1
+grain width,Grain width,existing,,table row,8
+grain width,Grain width,existing,,record wording,55
+grain width (mm),Grain width,existing,,record wording,4
+kernel width,Grain width,existing,,table row,13
+kernel width,Grain width,existing,,QTL name,1
+GY,Grain yield,existing,,table row cell,4
+GY,Grain yield,existing,,table column,9
+GY-BY,Grain yield,existing,,table row cell,1
+GYLD,Grain yield,existing,,table row wording,3
+Grain yield,Grain yield,existing,,table row,1
+Salinity_Yield_to_Control,Grain yield,existing,,record wording,10
+Salinity_Yield_to_Control,Grain yield,existing,,table row cell,3
+Waterlogging_Yield_to_Control,Grain yield,existing,,record wording,8
+Waterlogging_Yield_to_Control,Grain yield,existing,,table row cell,2
+Yld,Grain yield,existing,,table row wording,1
+grain yield,Grain yield,existing,,table row,16
+grain yield,Grain yield,existing,,trait,6
+kernel yield,Grain yield,existing,,record wording,1
+Zn,Grain zinc (Zn),existing,,table column,1
+Growth gain of fresh weight,Growth gain of fresh weight,new,Agronomic,record wording,15
+Growth gain of leaf area,Growth gain of leaf area,new,Agronomic,record wording,14
+Growth gain for number of leaf,Growth gain of number of leaf,new,Agronomic,record wording,8
+Growth gain of seedling height,Growth gain of seedling height,new,Agronomic,record wording,10
+Growth rate of fresh weight,Growth rate of fresh weight,new,Agronomic,record wording,31
+Growth rate of leaf area,Growth rate of leaf area,new,Agronomic,record wording,2
+Growth rate for number of leaf,Growth rate of number of leaf,new,Agronomic,record wording,10
+Growth rate of seedling height,Growth rate of seedling height,new,Agronomic,record wording,4
+Hail Damage,Hail damage,new,Abiotic,record wording,8
+Harvest index,Harvest index,existing,,table row,5
+harvest index,Harvest index,existing,,table row,7
+Height of center of gravity,Height of center of gravity,new,Agronomic,record wording,2
+in vitro organic matter digestibility,In vitro organic matter digestibility,new,Quality,table row,1
+water use efficiency,Instantaneous water use efficiency,existing,,table row,2
+water use efficiency,Instantaneous water use efficiency,existing,,QTL name,1
+internode 2 stem strength,Internode 2 stem strength,new,Agronomic,table row,3
+GD,Kernel diameter,existing,,record wording,2
+kernel diameter ratio,Kernel diameter ratio,new,Grain,QTL name,1
+kernel diameter ratio,Kernel diameter ratio,new,Grain,record wording,36
+lateral root tip number,Lateral root tip number,new,Root,record wording,1
+Leaf area,Leaf area,new,Agronomic,record wording,2
+leaf area,Leaf area,new,Agronomic,table column,9
+leaf area index,Leaf area index,new,Agronomic,table row,2
+leaf area index,Leaf area index,new,Agronomic,trait,1
+Yellow-green leaf colour mutant,Leaf colour,existing,,record wording,1
+Number of leaf,Leaf number,new,Agronomic,record wording,9
+leaf pubescence,Leaf pubescence,new,Agronomic,QTL name,5
+LR-E10,Leaf rolling,existing,,table row cell,4
+Rolled leaf,Leaf rolling,existing,,table row,17
+leaf rolling index,Leaf rolling,existing,,QTL name,1
+leaves rolling,Leaf rolling,existing,,table row,3
+brown rust resistance,Leaf rust,existing,,table row,4
+leaf senescence score,Leaf senescence,existing,,QTL name,4
+leaf senescence rate,Leaf senescence rate,new,Physiology,QTL name,18
+length from flag leaf pulvinus to spike base,Length from flag leaf pulvinus to spike base,new,Agronomic,QTL name,3
+Length of spike neck,Length of spike neck,new,Spike,QTL name,4
+linear electron flow,Linear electron flow,new,Physiology,table row,10
+LDG,Lodging resistance,existing,,record wording,2
+lodging resistance,Lodging resistance,existing,,table row,9
+maximum root length,Maximum root length,new,Root,table row,4
+maximum root length,Maximum root length,new,Root,record wording,1
+maximum tiller number per unit area,Maximum tiller number per unit area,new,Agronomic,table row,3
+metabolizable energy,Metabolizable energy,new,Quality,table row,3
+MPV,Mixograph midline peak value,existing,,record wording,11
+MPW,Mixograph midline peak width,existing,,record wording,12
+Kernel moisture content,Moisture content,existing,,table row,1
+Network Width to Depth Ratio,Network width to depth ratio,new,Root,table row,5
+neutral detergent fiber,Neutral detergent fiber,new,Quality,table row,4
+Nitrogen Nutrition Index,Nitrogen nutrition index,new,Macronutrient,table row,4
+normalized chlorophyll pigment ratio index,Normalized chlorophyll pigment ratio index,new,Physiology,table row,1
+NDVI,Normalized difference vegetation index,existing,,table row,2
+normalized difference vegetative index,Normalized difference vegetation index,existing,,record wording,8
+normalized water index,Normalized water index,new,Physiology,trait,1
+normalized water index,Normalized water index,new,Physiology,table row,1
+number of earheads,Number of earheads,new,Spike,table row,2
+number of germinated seeds,Number of germinated seeds,new,Phenology,QTL name,3
+P stress susceptibility index,P stress susceptibility index,new,Abiotic,record wording,1
+P stress susceptibility index,P stress susceptibility index,new,Abiotic,table column,1
+Panicle filling rate,Panicle filling rate,new,Spike,record wording,4
+Firmness,Pasta cooked firmness,existing,,table row wording,7
+CLOSS,Pasta cooking loss,existing,,record wording,1
+胚芽鞘长度 CL,Pasta cooking loss,existing,,table row wording,2
+PL,Peduncle length,existing,,table column,2
+peduncle length,Peduncle length,existing,,QTL name,12
+peduncle length,Peduncle length,existing,,table row,4
+P acquisition efficiency,Phosphorus acquisition efficiency,new,Use efficiency,record wording,1
+P harvest index,Phosphorus harvest index,new,Use efficiency,table column,11
+P harvest index,Phosphorus harvest index,new,Use efficiency,record wording,2
+P harvest index,Phosphorus harvest index,new,Use efficiency,table row,2
+P use efficiency,Phosphorus use efficiency,existing,,table column,11
+P use efficiency,Phosphorus use efficiency,existing,,table row,1
+Photosynthetic active radiation,Photosynthetically active radiation,new,Physiology,table row,2
+Plant growth,Plant growth habit,existing,,table column,2
+plant growth habit,Plant growth habit,existing,,table column,1
+plant growth habit,Plant growth habit,existing,,table row,4
+"Dwarfing gene Rht18 (Rht14 locus), plant height",Plant height,existing,,single-trait paper,1
+Height,Plant height,existing,,table row wording,2
+Height (3.42),Plant height,existing,,record wording,3
+PH,Plant height,existing,,table row cell,8
+PH,Plant height,existing,,table column,19
+PH.6*,Plant height,existing,,table row cell,1
+Plant height,Plant height,existing,,table row,21
+Plant height,Plant height,existing,,table row wording,4
+Plant heihgt,Plant height,existing,,record wording,4
+The plant height of the,Plant height,existing,,table row wording,1
+height,Plant height,existing,,table row,4
+height,Plant height,existing,,trait,1
+plant height,Plant height,existing,,table row,92
+plant height,Plant height,existing,,QTL name,14
+plant height,Plant height,existing,,trait,7
+PPO,Polyphenol oxidase activity,existing,,record wording,3
+sprouting index,Pre-harvest sprouting,existing,,table row,1
+Productive tiller number,Productive tiller number,existing,,QTL name,5
+fertile tiller number,Productive tiller number,existing,,table row,3
+fertile tillers number,Productive tiller number,existing,,QTL name,1
+number of effective tillers per plant,Productive tiller number,existing,,record wording,13
+number of valid tillers,Productive tiller number,existing,,QTL name,2
+productive tillering,Productive tiller number,existing,,QTL name,3
+productive tiller number per unit area,Productive tiller number per unit area,new,Agronomic,table row,3
+Proline content,Proline content,new,Physiology,record wording,1
+reduction in chlorophyll content,Reduction in chlorophyll content,new,Physiology,QTL name,6
+relative germination after accelerated ageing,Relative germination after accelerated ageing,new,Phenology,QTL name,11
+relative germination after controlled deterioration,Relative germination after controlled deterioration,new,Phenology,QTL name,12
+RRDW,Relative root dry weight under low nitrogen,new,Agronomic,table row cell,1
+relative root dry weight (low N index),Relative root dry weight under low nitrogen,new,Agronomic,record wording,22
+relative root dry weight (low N index),Relative root dry weight under low nitrogen,new,Agronomic,table column,7
+relative shoot dry weight (low N index),Relative shoot dry weight under low nitrogen,new,Agronomic,record wording,16
+relative shoot N accumulation (low N index),Relative shoot nitrogen accumulation under low nitrogen,new,Macronutrient,record wording,18
+relative shoot N accumulation (low N index),Relative shoot nitrogen accumulation under low nitrogen,new,Macronutrient,table column,5
+root angle,Root angle,new,Root,table column,12
+root diameter,Root diameter,new,Root,QTL name,2
+Root fresh weight,Root fresh weight,new,Root,record wording,2
+root fresh weight,Root fresh weight,new,Root,table row,29
+root length density,Root length density,new,Root,table row,15
+RN-DRC,Root number,new,Root,table row cell,8
+root number,Root number,new,Root,table row,40
+root number,Root number,new,Root,table column,11
+root K content per plant,Root potassium content per plant,new,Macronutrient,table row,2
+root K content per plant,Root potassium content per plant,new,Macronutrient,QTL name,1
+Root System Depth,Root system depth,new,Root,record wording,1
+root system width,Root system width,new,Root,record wording,5
+Number of root tips,Root tip number,new,Root,trait,1
+Number of root tips,Root tip number,new,Root,table row,1
+total root tip number,Root tip number,new,Root,record wording,1
+salinity tolerance,Salinity tolerance,new,Abiotic,table row,1
+SDS,Sedimentation value,existing,,table column,2
+Zeleny sedimentation value,Sedimentation value,existing,,table column,3
+Zeleny sedimentation value,Sedimentation value,existing,,table row cell,2
+seed germination at 10 °C,Seed germination at 10 °C,new,Phenology,record wording,6
+seed germination at 20 °C,Seed germination at 20 °C,new,Phenology,record wording,8
+Seed germination rate / seed longevity,Seed longevity,existing,,record wording,58
+Seed longevity / germination rate,Seed longevity,existing,,record wording,12
+seed maturation date,Seed maturation date,new,Phenology,QTL name,19
+seed maturation date,Seed maturation date,new,Phenology,table row,1
+seed maturation time,Seed maturation time,new,Phenology,QTL name,2
+Seed Set,Seed set,new,Spike,record wording,4
+main spike seed-setting rate,Seed set,new,Spike,table row,10
+mean sub-tiller seed-setting rate,Seed set,new,Spike,table row,10
+seed-setting rate per plant,Seed set,new,Spike,table row,10
+seedling fresh weight,Seedling fresh weight,new,Agronomic,table row,2
+Seedling habit,Seedling habit,new,Agronomic,record wording,1
+Seedling height,Seedling height,new,Agronomic,record wording,7
+seedling vigor index,Seedling vigour index,new,Phenology,QTL name,3
+Seminal root length,Seminal root length,new,Root,record wording,9
+STB.1*,Septoria tritici blotch,existing,,table row cell,1
+Septoria tritici blotch resistance,Septoria tritici blotch,existing,,table row,6
+Shoot dry weight (SDW),Shoot dry weight,existing,,QTL name,2
+Shoot dry weight (SDW),Shoot dry weight,existing,,table row,1
+Shoot dry weight per plant,Shoot dry weight,existing,,table row,1
+Shoot dry weight per plant,Shoot dry weight,existing,,record wording,14
+shoot dry weight per plant,Shoot dry weight,existing,,QTL name,1
+shoot dry weight per plant,Shoot dry weight,existing,,table row,2
+Shoot fresh weight,Shoot fresh weight,new,Agronomic,record wording,3
+shoot height,Shoot height,new,Agronomic,table row,1
+shoot height,Shoot height,new,Agronomic,QTL name,1
+Shoot Mg-use efficiency (SMgUE),Shoot magnesium use efficiency,existing,,QTL name,1
+Shoot Mg-use efficiency (SMgUE),Shoot magnesium use efficiency,existing,,table row,1
+shoot P percentage,Shoot phosphorus content,existing,,record wording,1
+shoot P uptake,Shoot phosphorus uptake,new,Macronutrient,record wording,1
+shoot P uptake,Shoot phosphorus uptake,new,Macronutrient,table column,3
+shoot K content per plant,Shoot potassium content per plant,new,Macronutrient,table row,2
+Shoot K-use efficiency (SKUE),Shoot potassium use efficiency,existing,,QTL name,1
+Shoot water content,Shoot water content,new,Physiology,record wording,1
+Shoot water content,Shoot water content,new,Physiology,table row,2
+grain weight,Single grain weight,existing,,trait,4
+the grain weight,Single grain weight,existing,,table row,5
+small vascular bundles,Small vascular bundle number,new,Agronomic,QTL name,1
+snow mold recovery,Snow mold recovery,new,Abiotic,table row,2
+Sodium content,Sodium content,new,Abiotic,record wording,7
+Salinity_NaK_to_Control,Sodium to potassium ratio,new,Abiotic,record wording,10
+Waterlogging_NaK_to_Control,Sodium to potassium ratio,new,Abiotic,record wording,10
+panicle compactness,Spike compactness,existing,,record wording,2
+SL,Spike length,existing,,table row cell,8
+SL,Spike length,existing,,table column,6
+SL (cm),Spike length,existing,,table column,2
+Spike length,Spike length,existing,,table row,12
+Spike length,Spike length,existing,,table column,2
+spike length,Spike length,existing,,table row,56
+spike length,Spike length,existing,,trait,2
+spike lengths,Spike length,existing,,table row,2
+SN,Spike number,new,Spike,table row cell,1
+spike number,Spike number,new,Spike,record wording,23
+SN,Spike number per plant,existing,,table column,3
+SN,Spike number per plant,existing,,record wording,3
+SPP,Spike number per plant,existing,,table column,14
+spike number per plant,Spike number per plant,existing,,QTL name,1
+spikes per plant,Spike number per plant,existing,,QTL name,1
+Spikes per unit area,Spike number per unit area,existing,,record wording,6
+spike number per square meter,Spike number per unit area,existing,,QTL name,9
+spike number per unit area,Spike number per unit area,existing,,QTL name,1
+spikes per square meter,Spike number per unit area,existing,,table row,7
+EW-GWE,Spike weight,existing,,table row cell,2
+SW,Spike weight,existing,,table row cell,1
+SW,Spike weight,existing,,record wording,8
+Sw_S1,Spike weight,existing,,table row cell,1
+single spike weight,Spike weight,existing,,table row,4
+spike weight,Spike weight,existing,,table row,41
+spike weight,Spike weight,existing,,QTL name,5
+spike weight,Spike weight,existing,,record wording,14
+SNS,Spikelet number per spike,existing,,table column,8
+SNS,Spikelet number per spike,existing,,table row wording,1
+SNS-E10,Spikelet number per spike,existing,,table row cell,1
+SPS,Spikelet number per spike,existing,,table column,3
+Spikelets per spike,Spikelet number per spike,existing,,table column,2
+Spn,Spikelet number per spike,existing,,table row wording,1
+number of spikelets per spike,Spikelet number per spike,existing,,table row,9
+spikelet number,Spikelet number per spike,existing,,table row,2
+spikelet number per spike,Spikelet number per spike,existing,,record wording,7
+total spikelet number including sterile spikelet,Spikelet number per spike,existing,,table row,1
+total spikelet number per spike,Spikelet number per spike,existing,,table row,18
+TSC,Starch content,existing,,table row wording,1
+grain starch content,Starch content,existing,,record wording,7
+whole-grain starch content,Starch content,existing,,table row,6
+Temperature response of stem elongation: T[min],Stem elongation base temperature (Tmin),new,Phenology,record wording,55
+Temperature response of stem elongation: r[max],Stem elongation rate at optimum temperature (rmax),new,Phenology,record wording,30
+Temperature response of stem elongation: lrc,Stem elongation temperature response steepness (lrc),new,Phenology,record wording,33
+Water soluble carbohydrates,Stem water-soluble carbohydrate content,new,Agronomic,table row,2
+stem weight at anthesis,Stem weight at anthesis,new,Agronomic,record wording,2
+stem weight at maturity,Stem weight at maturity,new,Agronomic,record wording,2
+Stemlet wet weight,Stemlet wet weight,new,Agronomic,QTL name,2
+Stemlet wet weight to rootlet wet weight ratio,Stemlet wet weight to rootlet wet weight ratio,new,Agronomic,QTL name,2
+sterile florets per spike,Sterile florets per spike,new,Spike,QTL name,3
+sterile florets per spikelet,Sterile florets per spikelet,new,Spike,QTL name,7
+sterile spikelet number per spike,Sterile spikelet number,existing,,table row,8
+stigma length,Stigma length,new,Spike,table row,1
+stomatal conductance,Stomatal conductance,existing,,table row,7
+stomatal length,Stomatal length,new,Physiology,table row,13
+stomatal pore proportion,Stomatal pore proportion,new,Physiology,table row,10
+yellow rust infection,Stripe rust,existing,,QTL name,2
+HW,Test weight,existing,,table row cell,3
+TW,Test weight,existing,,record wording,10
+TW,Test weight,existing,,table row cell,1
+Test weight,Test weight,existing,,record wording,10
+Test weight,Test weight,existing,,table row wording,1
+Test weight,Test weight,existing,,table row,3
+Twt,Test weight,existing,,record wording,10
+hectoliter weight,Test weight,existing,,table row,1
+test weight,Test weight,existing,,trait,5
+volume weight,Test weight,existing,,table row,1
+thermal time from heading to maturity,Thermal time from heading to maturity,new,Phenology,table row,1
+thermal time from sowing to heading,Thermal time from sowing to heading,new,Phenology,table row,3
+QTgw.,Thousand grain weight,existing,,table row cell,1
+Salinity_TKW_to_Control,Thousand grain weight,existing,,record wording,10
+TGW,Thousand grain weight,existing,,table row cell,1
+TGW,Thousand grain weight,existing,,table row wording,10
+TGW,Thousand grain weight,existing,,table column,5
+TKW,Thousand grain weight,existing,,table row wording,7
+TKW,Thousand grain weight,existing,,table row cell,68
+TKW,Thousand grain weight,existing,,table column,5
+Thousand grain weight,Thousand grain weight,existing,,table row wording,2
+Waterlogging_TKW_to_Control,Thousand grain weight,existing,,record wording,6
+thousand grain weight,Thousand grain weight,existing,,table row,33
+thousand grain weight,Thousand grain weight,existing,,trait,2
+thousand kernel weight,Thousand grain weight,existing,,table row,65
+thousand kernel weight,Thousand grain weight,existing,,trait,10
+thousand kernels weight,Thousand grain weight,existing,,table row,1
+stress tolerance index,Thousand grain weight stress tolerance index under drought,new,Abiotic,QTL name,9
+stress tolerance index,Thousand grain weight stress tolerance index under drought,new,Abiotic,table row,2
+Tiller number,Tiller number,existing,,table row wording,3
+Tiller number,Tiller number,existing,,QTL name,4
+Tiller per plant,Tiller number,existing,,table row,4
+number of tillers,Tiller number,existing,,table row,14
+tiller number,Tiller number,existing,,record wording,2
+tiller number,Tiller number,existing,,table row,2
+tiller number,Tiller number,existing,,QTL name,4
+Concentration of total Ca (TCaCE),Total calcium concentration,existing,,table row,2
+Concentration of total Ca (TCaCE),Total calcium concentration,existing,,QTL name,2
+Total dry weights,Total dry weight,existing,,QTL name,1
+Total dry weights,Total dry weight,existing,,table row,5
+total dry weight per plant,Total dry weight,existing,,QTL name,1
+total leaf area,Total leaf area,new,Agronomic,table row,2
+total P uptake,Total phosphorus uptake,new,Macronutrient,record wording,2
+total P uptake,Total phosphorus uptake,new,Macronutrient,table column,8
+total phosphorus uptake,Total phosphorus uptake,new,Macronutrient,table row,4
+total root area,Total root area,new,Root,table row,11
+Total Stigma Length,Total stigma length,new,Spike,QTL name,6
+transpiration rate,Transpiration rate,existing,,QTL name,9
+transpiration rate,Transpiration rate,existing,,table row,6
+uppermost internode diameter,Uppermost internode diameter,new,Agronomic,QTL name,2
+water binding capacity,Water binding capacity,new,Quality,table column,8
+water binding capacity,Water binding capacity,new,Quality,table row,3
+WE-AX,Water-extractable grain arabinoxylan content,existing,,table row wording,9
+WEAX,Water-extractable grain arabinoxylan content,existing,,record wording,10
+water-soluble carbohydrates at anthesis,Water-soluble carbohydrate concentration at anthesis,new,Yield,record wording,23
+water-soluble carbohydrates at maturity,Water-soluble carbohydrate concentration at maturity,new,Yield,record wording,5
+total WSC content at anthesis,Water-soluble carbohydrate content per stem at anthesis,new,Yield,record wording,7
+total WSC content at anthesis,Water-soluble carbohydrate content per stem at anthesis,new,Yield,table row,5
+total WSC content at maturity,Water-soluble carbohydrate content per stem at maturity,new,Yield,record wording,11
+WGC,Wet gluten content,existing,,table row cell,1
+wet gluten,Wet gluten content,existing,,table column,10
+wet gluten,Wet gluten content,existing,,table row,4
+wet gluten content,Wet gluten content,existing,,table row,1
+wet gluten content,Wet gluten content,existing,,QTL name,4
+yellow leaf number,Yellow leaf number,new,Agronomic,table row,1
+yellow leaf number,Yellow leaf number,new,Agronomic,record wording,1
+YPC,Yellow pigment content,existing,,record wording,7
+yellow pigment concentration,Yellow pigment content,existing,,table row,1
