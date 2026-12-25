@@ -17,11 +17,7 @@ R=[("G","#9a6b00","GrainGenes","https://graingenes.org","Wheat, barley, rye and 
    ("U","#1d6b45","URGI","https://urgi.versailles.inra.fr/","IWGSC wheat reference resources"),
    ("I","#4a5fa8","IWGSC","https://www.wheatgenome.org/","International Wheat Genome Sequencing Consortium"),
    ("K","#a63d2a","KOMUGI","https://shigen.nig.ac.jp/wheat/komugi/","Wheat strains and genetic resources (NBRP, Japan)"),
-   ("Gr","#2f7d4f","Gramene","https://www.gramene.org/","Comparative plant genomics"),
-   ("X","#7a4aa0","Wheat Expression Browser","https://www.wheat-expression.com/","Gene expression across published RNA-seq studies (expVIP)"),
-   ("We","#2c7a8c","WheatExp","https://wheat.pw.usda.gov/WheatExp/","Homoeologue-specific expression in polyploid wheat"),
-   ("Wo","#8a6a1f","WheatOmics","http://wheatomics.sdau.edu.cn/","Wheat multi-omics platform"),
-   ("Is","#3f6f2a","WheatIS","http://wheatis.org/","International Wheat Information System")]
+   ("Gr","#2f7d4f","Gramene","https://www.gramene.org/","Comparative plant genomics")]
 items="\n".join(f'    <a class="mgdb" href="{u}" target="_blank" rel="noopener"><i style="background:{c}">{k}</i><div><b>{n}</b><span>{d}</span></div></a>' for k,c,n,u,d in R)
 block=f'''<!-- res:start -->
 <div class="panel mgres" id="mgRes">

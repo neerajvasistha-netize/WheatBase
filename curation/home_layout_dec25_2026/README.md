@@ -46,3 +46,6 @@ Ensembl Plants, URGI, IWGSC, KOMUGI, Gramene, Wheat Expression Browser (expVIP),
 added site was opened on 25 Dec 2026 and its purpose taken from its own front page, or for WheatIS from the Wheat Initiative
 page and Sen et al. 2020 (F1000Research 9:536). CerealsDB and the Triticeae Toolbox were not added because they could not be
 read in this session.
+
+## 25 Dec 2026, later: six resources, balanced columns
+Rebuild order after apply_home_resources.py (now six resources: GrainGenes, Ensembl Plants, URGI, IWGSC, KOMUGI, Gramene; owner: the last four are not required): `apply_home_trim.py` (removes the four from an older build), `apply_home_balance.py` (two news items; the left column stretches to the height of the right one), `apply_home_types.py` ("Records by type" in the Records card, counted live), then `../plant_radium_dec25_2026/apply_radium.py`. Measured at 1400, 1200, 1100, 820 and 390 px: both columns end at the same line, no horizontal scroll.
