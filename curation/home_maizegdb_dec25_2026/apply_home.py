@@ -26,6 +26,8 @@ G = {
  "annot":  '<path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/>',
  "major":  '<circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3.5M15 12v2.5"/>',
  "genes":  '<path d="M3 9h12V6l6 6-6 6v-3H3z"/>',
+ "vigs":   '<path d="M3 13c2.5-5 5 5 7.5 0"/><path d="M13.5 13c2.5-5 5 5 7.5 0"/><path d="M12 5v14"/>',
+ "crispr": '<circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M8 8.5L20 17M8 15.5L20 7"/>',
  "pcr":    '<path d="M3 8h16m-3.5-3.5L19 8l-3.5 3.5"/><path d="M21 16H5m3.5-3.5L5 16l3.5 3.5"/>',
  "expr":   '<rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/>',
  "enrich": '<path d="M4 6h15M4 12h10M4 18h6"/>',
@@ -69,6 +71,8 @@ QUICK = [
  tile("Major genes explorer", "", "major", GREEN, "t:genetic:sgene"),
  tile("Genes", "", "genes", TEAL, "t:genomic:genes"),
  tile("PCR primer design", "", "pcr", TEAL, "t:genomic:pcr"),
+ tile("VIGS / HIGS design", "", "vigs", TEAL, "t:genomic:vigs"),
+ tile("CRISPR site finder", "", "crispr", TEAL, "t:genomic:crispr"),
  tile("In-silico expression", "DEGs", "expr", TEAL, "t:genomic:expr"),
  tile("Enrichment", "", "enrich", TEAL, "t:genomic:enrich"),
  tile("Network and response map", "", "net", TEAL, "t:genomic:netmap"),
@@ -172,6 +176,7 @@ HOME = f'''<!-- mghome:start -->
       <div class="mgcard green">
         <h3>WheatBase news</h3>
         <ul class="mgnews">
+          <li><time>25 Dec 2026</time><b>New Genomic tools: VIGS / HIGS compatible fragment design and a CRISPR site finder.</b></li>
           <li><time>25 Dec 2026</time><b>Insect pests and nematodes are now separate trait groups, with one class for each organism.</b></li>
           <li><time>25 Dec 2026</time><b>The Locus viewer joins the Genetic tools, and the Home wheat plant links loci to plant parts.</b></li>
           <li><time>24 Dec 2026</time><b>PCR primer design: Standard, AS-PCR compatible, KASP compatible, GEAR and Dual-GEAR.</b></li>
