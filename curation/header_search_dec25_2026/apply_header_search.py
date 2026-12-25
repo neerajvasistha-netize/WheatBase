@@ -1,7 +1,7 @@
 """Search box in the header, 25 Dec 2026 (owner's request: the search strip of the Home page "should be in the first box, just after WheatBase").
 The search form (type menu, field, button) moves from the Home page strip into the green header band, directly after the WheatBase title, so it is on every page.
 The "Try" examples open in a small panel under the box when the empty box is clicked. The form keeps its ids (mgsForm, mgsScope, mgsIn), so the search code of the Home script is unchanged.
-The tagline pill of the header is hidden to make room (the release is also stated in the Home footer line and the status bar).
+The tagline ("A Trait Discovery Atlas for Wheat · release v1.0") is written in italic below the WheatBase title, as the owner asked (25 Dec 2026, 15:24 IST).
 Run from the repository root:  python3 -I curation/header_search_dec25_2026/apply_header_search.py web/index.html   (idempotent)"""
 import re
 import sys
@@ -30,7 +30,8 @@ SUG = '''<div class="mgs-sug" id="hsSug" role="group" aria-label="Search example
 </div>
 '''
 CSS = '''<style id="hsearch-css">
-html body header.top.hero .eyebrow{display:none}
+html body header.top.hero .brand{flex-direction:column;align-items:flex-start;gap:0}
+html body header.top.hero .eyebrow{display:block!important;margin:1px 0 0!important;padding:0 0 0 54px!important;background:none!important;border:0!important;border-radius:0!important;font:italic 500 12.5px/1.25 var(--body)!important;letter-spacing:0!important;text-transform:none!important;color:rgba(255,255,255,.9)!important;white-space:nowrap}
 html body header.top.hero .hero-in{flex-wrap:wrap;row-gap:10px}
 html body .hs-wrap{flex:1 1 380px;min-width:0;max-width:760px}
 html body .hs-wrap .mgs-form{width:100%;max-width:none;flex:none}
@@ -39,9 +40,10 @@ html body .hs-wrap .mgs-form select{font-size:13px;max-width:170px}
 html body .hs-wrap .mgs-form button{width:46px}
 html body #hsSug{position:fixed;z-index:60;box-sizing:border-box;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.28);background:linear-gradient(120deg,#0e3a25,#1f5a3a 58%,#4a6e22);box-shadow:0 10px 30px rgba(0,0,0,.3);width:auto;min-width:260px}
 html body #hsSug[hidden]{display:none}
-@media (max-width:1000px){html body .hs-wrap .mgs-form select{max-width:128px}}
+@media (max-width:1060px){html body .hs-wrap{order:5;flex:1 1 100%;max-width:none}}
 @media (max-width:700px){
-  html body .hs-wrap{order:5;flex:1 1 100%;max-width:none}
+  html body header.top.hero .eyebrow{white-space:normal;font-size:11.5px!important;padding-left:46px!important}
+  html body header.top.hero .brand{max-width:calc(100% - 118px)}
   html body .hs-wrap .mgs-form select{max-width:118px}
 }
 </style>
