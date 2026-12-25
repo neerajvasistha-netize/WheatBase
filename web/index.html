@@ -1176,6 +1176,99 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 }
 </style>
 <script id="palette-early">(function(){var M={browse:"emerald",genetic:"ocean",genomic:"violet",papers:"sunset",downloads:"teal",about:"rose"};var r=document.documentElement,v="browse";try{var h=(location.hash||"").replace(/^#/,"").split(/[\/?&]/)[0];if(M[h])v=h;else if(h==="locus"||h==="region"||h==="finemap")v="genetic";}catch(e){}var p="auto";try{p=localStorage.getItem("wb-palette")||"auto";}catch(e){}r.setAttribute("data-view",v);r.setAttribute("data-palette",/^(emerald|ocean|violet|sunset|teal|rose)$/.test(p)?p:M[v]);})();</script>
+<style id="mghome-css">
+/* WheatBase Home in the style of the MaizeGDB beta home page (layout idea only; own colours, icons and text). */
+.mghome{--mgred:color-mix(in srgb,var(--bad) 78%,var(--ink))}
+.mgsearch{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;padding:14px 20px;margin:0 0 16px;border-radius:16px;
+  background:linear-gradient(120deg,#0e3a25,#1f5a3a 58%,#4a6e22);box-shadow:var(--shadow)}
+.mgsearch .mgs-t{font:700 15px/1.2 var(--display);color:#fff;letter-spacing:.01em}
+.mgs-form{flex:1 1 440px;display:flex;max-width:860px;background:#fff;border-radius:12px;border:2px solid rgba(255,255,255,.6);overflow:hidden}
+.mgs-form input{flex:1;min-width:0;border:0;outline:0;padding:11px 14px;font-size:15px;background:#fff;color:#17201d}
+.mgs-form input::placeholder{color:#6b7772}
+.mgs-form button{border:0;width:54px;background:#123f2c;color:#fff;cursor:pointer;display:grid;place-items:center}
+.mgs-form button:hover{background:#1d6b45}
+.mgs-sug{display:flex;gap:6px;flex-wrap:wrap;align-items:center;width:100%;color:rgba(255,255,255,.82);font-size:12.5px}
+.mgs-sug button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.34);border-radius:999px;padding:2px 11px;font-size:12.5px;cursor:pointer}
+.mgs-sug button:hover{background:rgba(255,255,255,.24)}
+.mgwel{position:relative;display:flex;gap:26px;align-items:center;justify-content:space-between;padding:22px 30px 20px;margin:0 0 24px;border-radius:14px;
+  border:1px solid color-mix(in srgb,var(--gold) 40%,var(--line));border-top:3px solid var(--gold);
+  background:linear-gradient(135deg,color-mix(in srgb,#f6c36b 26%,var(--surface)),color-mix(in srgb,#f19c79 15%,var(--surface)));box-shadow:var(--shadow)}
+.mgwel h1{margin:0 0 8px;font:800 34px/1.1 var(--display);letter-spacing:-.01em;color:var(--mgred)}
+.mgwel p{max-width:780px;margin:0 0 12px;font-size:14.5px;line-height:1.55}
+.mgwel .mglinks a{margin-right:20px;font-size:13px;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.mgwel svg.mgear{flex:none;width:190px;height:165px}
+.mgmain{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start;margin:0 0 26px}
+.mgqh{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:0 0 10px}
+.mgqh h2{margin:0;font:800 25px/1.1 var(--display);color:var(--brand2)}
+.mgqh h2::before{display:none}
+.mgseg{display:inline-flex;gap:2px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface);box-shadow:var(--shadow)}
+.mgseg button{border:0;background:transparent;border-radius:999px;padding:6px 14px;font:600 13px/1 var(--body);cursor:pointer;color:var(--muted)}
+.mgseg button:hover{color:var(--ink)}
+.mgseg button[aria-selected="true"]{background:var(--accent-soft);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.mgtiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 10px}
+.mgtile{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;padding:14px 8px 12px;min-height:118px;border:1px solid transparent;border-radius:12px;
+  text-align:center;font:600 13px/1.25 var(--body);color:var(--ink);text-decoration:none;cursor:pointer}
+.mgtile:hover,.mgtile:focus-visible{background:var(--surface);border-color:var(--line);box-shadow:var(--shadow)}
+.mgtile.hot{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 28%,var(--line));box-shadow:var(--shadow)}
+.mgic{flex:none;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,var(--a,#1d6b45),var(--b,#3f9a63));box-shadow:0 2px 6px rgba(16,40,30,.22),inset 0 1px 0 rgba(255,255,255,.28)}
+.mgic svg{width:30px;height:30px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mgtile:hover .mgic{transform:translateY(-1px)}
+.mgtile small{display:block;font:400 11.5px/1.3 var(--body);color:var(--muted)}
+.mgtile .mgnew{position:absolute;top:7px;right:9px;font:800 9.5px/1 var(--body);letter-spacing:.07em;text-transform:uppercase;background:var(--brand2);color:#fff;border-radius:999px;padding:3px 7px}
+.mgdbh{margin:22px 0 8px;font:700 14px/1.2 var(--display)}
+.mgdbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mgdb{display:flex;gap:10px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);text-decoration:none;color:var(--ink)}
+.mgdb:hover{box-shadow:var(--shadow)}
+.mgdb i{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font:800 13px/1 var(--display);font-style:normal;color:#fff}
+.mgdb b{display:block;font-size:13px}.mgdb span{display:block;font-size:11.5px;color:var(--muted)}
+.mgside{display:flex;flex-direction:column;gap:16px}
+.mgcard{border:1px solid var(--line);border-top-width:3px;border-radius:12px;padding:14px 16px;background:var(--surface);box-shadow:var(--shadow)}
+.mgcard h3{margin:0 0 8px;font:800 15px/1.2 var(--display)}
+.mgcard.gold{border-top-color:var(--gold);background:color-mix(in srgb,#f6d98a 20%,var(--surface))}
+.mgcard.rose{border-top-color:var(--mgred);background:color-mix(in srgb,var(--bad) 7%,var(--surface))}
+.mgcard.rose h3{color:var(--mgred)}
+.mgcard.green{border-top-color:var(--brand2);background:color-mix(in srgb,var(--ok) 7%,var(--surface))}
+.mgcard .mgbig{font:700 17px/1.2 var(--mono);margin:2px 0 4px}
+.mgcard .mgsub{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+.mgcard .mglk{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px}
+.mgcard .mglk a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.mgbar{display:flex;height:16px;border-radius:999px;overflow:hidden;margin:6px 0 10px;background:var(--chrom)}
+.mgbar i{display:block;height:100%}
+.mgleg{display:grid;gap:5px;font-size:13px;margin:0 0 10px}
+.mgleg div{display:flex;align-items:center;gap:8px}
+.mgleg em{width:10px;height:10px;border-radius:3px;flex:none}
+.mgleg b{margin-left:auto;font-variant-numeric:tabular-nums}
+.mgcard .btn{font-size:12.5px;padding:5px 12px}
+.mgnews{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mgnews time{display:block;font:11.5px/1.3 var(--mono);color:var(--muted)}
+.mgnews b{display:block;font-size:13px;line-height:1.35;color:var(--ink)}
+.mgnews li+li{border-top:1px solid var(--line);padding-top:10px}
+.mgmore{margin-top:10px;font-size:12.5px}
+.mgmore a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.mgstats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin:26px 0 8px;padding-top:24px;border-top:1px solid var(--line)}
+.mgstat{border:1px solid var(--line);border-left:4px solid var(--c,var(--brand2));border-radius:12px;padding:14px 16px 13px;background:var(--surface);box-shadow:var(--shadow)}
+.mgstat b{display:block;font:700 34px/1.05 Georgia,"Times New Roman",serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.mgstat strong{display:block;margin-top:5px;font-size:14px}
+.mgstat span{display:block;margin-top:2px;font-size:12px;line-height:1.35;color:var(--muted)}
+.mgrel{text-align:center;margin:12px 0 22px;font-size:13px;color:var(--muted)}
+.mgrel b{font-family:var(--mono);color:var(--ink)}
+#v-browse .plantpanel{margin:0 0 6px}
+@media (max-width:1040px){.mgmain{grid-template-columns:1fr}.mgwel svg.mgear{display:none}}
+@media (max-width:760px){.mgtiles{grid-template-columns:repeat(2,minmax(0,1fr))}.mgdbs{grid-template-columns:1fr}.mgwel h1{font-size:28px}}
+
+.mgpills{display:flex;gap:8px;margin-left:auto}
+.mgpills button{border:0;border-radius:999px;padding:6px 16px;background:#fff;color:#123f2c;font:700 13px/1 var(--body);cursor:pointer}
+.mgpills button:hover{background:#ffe9a8}
+.mgs-form select{border:0;border-right:1px solid #d9e0dd;padding:0 10px;background:#f2f5f3;color:#17201d;font-size:13.5px;max-width:190px;cursor:pointer}
+.mgtiles[hidden]{display:none}
+.mgsecth{margin:6px 0 8px;font:800 20px/1.2 var(--display);color:var(--brand2)}
+.mgsecth::before{display:none}
+
+@media (max-width:1180px){.mgstats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:620px){.mgstats{grid-template-columns:repeat(2,minmax(0,1fr))}.mgstat b{font-size:28px}.mgsearch{padding:12px 14px}.mgpills{margin-left:0}.mgs-form select{max-width:120px}}
+/* tablet widths: the section tabs scroll instead of pushing the page wider than the screen */
+@media (max-width:980px){.navbar nav.tabs{flex:1 1 100%;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.navbar nav.tabs::-webkit-scrollbar{display:none}}
+</style>
 <style id="plant-css">
 .plantpanel{margin-bottom:14px}
 .plantrow{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:18px;align-items:start}
@@ -1279,9 +1372,83 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
  .curnote code{background:#3a3322}
 }
 </style>
-  
-  <div class="stats" id="stats"></div>
-<!-- plant:start -->
+  <!-- mghome:start -->
+<div class="mghome" id="mgHome">
+  <div class="mgsearch">
+    <span class="mgs-t">Search WheatBase</span>
+    <div class="mgpills"><button type="button" data-go="v:downloads">Downloads</button><button type="button" data-go="a:contribute">Contribute</button></div>
+    <form class="mgs-form" id="mgsForm" role="search" autocomplete="off">
+      <select id="mgsScope" aria-label="What to search">
+        <option value="records">Loci and records</option>
+        <option value="genome">Genome browser (gene, marker, region)</option>
+        <option value="papers">Papers</option>
+        <option value="ask">Ask the assistant</option>
+      </select>
+      <input id="mgsIn" type="search" placeholder="Search loci, QTL, genes, markers, traits, papers ..." aria-label="Search WheatBase">
+      <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5"/></svg></button>
+    </form>
+    <div class="mgs-sug">Try
+      <button type="button" data-q="Tsn1" data-s="records">Tsn1</button>
+      <button type="button" data-q="Fhb1" data-s="records">Fhb1</button>
+      <button type="button" data-q="6A:26.5-26.8" data-s="genome">6A:26.5-26.8</button>
+      <button type="button" data-q="Which loci control spot blotch resistance?" data-s="ask">Which loci control spot blotch resistance?</button>
+    </div>
+  </div>
+
+  <section class="mgwel" aria-labelledby="mgWelT">
+    <div>
+      <h1 id="mgWelT">Welcome to WheatBase!</h1>
+      <p>WheatBase is a physical genomic atlas of published wheat trait loci. It places QTL, marker–trait associations and named genes from the literature on the Chinese Spring reference genome (IWGSC RefSeq v2.1), so that loci for disease and pest resistance, abiotic stress, yield, grain quality and other traits can be compared on one map. Use the tools below to view loci, build meta-QTL, annotate your own GWAS hits, pick candidate genes and design primers.</p>
+      <div class="mglinks"><a data-go="a:contribute" role="link" tabindex="0">Contribute your data</a><a data-go="a:cite" role="link" tabindex="0">Cite WheatBase</a><a href="mailto:neeraj.vasistha@rgu.ac.in">Contact us</a></div>
+    </div>
+    <svg class="mgear" viewBox="0 0 150 130" role="img" aria-label="Wheat ears"><g transform="translate(52 128) rotate(-14) scale(0.82)"><path d="M0 0V-96" stroke="#9a7a1c" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-34.0" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -34.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -40.0L-13 -64.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-34.0" rx="3.6" ry="7.2" transform="rotate(24 5.2 -34.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -40.0L13 -64.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-42.2" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -42.2)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -48.2L-13 -72.2" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-42.2" rx="3.6" ry="7.2" transform="rotate(24 5.2 -42.2)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -48.2L13 -72.2" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-50.4" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -50.4)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -56.4L-13 -80.4" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-50.4" rx="3.6" ry="7.2" transform="rotate(24 5.2 -50.4)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -56.4L13 -80.4" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-58.599999999999994" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -58.599999999999994)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -64.6L-13 -88.6" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-58.599999999999994" rx="3.6" ry="7.2" transform="rotate(24 5.2 -58.599999999999994)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -64.6L13 -88.6" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-66.8" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -66.8)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -72.8L-13 -96.8" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-66.8" rx="3.6" ry="7.2" transform="rotate(24 5.2 -66.8)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -72.8L13 -96.8" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-75.0" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -75.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -81.0L-13 -105.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-75.0" rx="3.6" ry="7.2" transform="rotate(24 5.2 -75.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -81.0L13 -105.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-83.19999999999999" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -83.19999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -89.19999999999999L-13 -113.19999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-83.19999999999999" rx="3.6" ry="7.2" transform="rotate(24 5.2 -83.19999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -89.19999999999999L13 -113.19999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-91.39999999999999" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -91.39999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -97.39999999999999L-13 -121.39999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-91.39999999999999" rx="3.6" ry="7.2" transform="rotate(24 5.2 -91.39999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -97.39999999999999L13 -121.39999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="-102" rx="3" ry="6.2" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M0 -106L0 -126" stroke="#c99a1f" stroke-width=".9" fill="none"/></g><g transform="translate(96 128) rotate(13) scale(0.82)"><path d="M0 0V-96" stroke="#9a7a1c" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-34.0" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -34.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -40.0L-13 -64.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-34.0" rx="3.6" ry="7.2" transform="rotate(24 5.2 -34.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -40.0L13 -64.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-42.2" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -42.2)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -48.2L-13 -72.2" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-42.2" rx="3.6" ry="7.2" transform="rotate(24 5.2 -42.2)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -48.2L13 -72.2" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-50.4" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -50.4)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -56.4L-13 -80.4" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-50.4" rx="3.6" ry="7.2" transform="rotate(24 5.2 -50.4)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -56.4L13 -80.4" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-58.599999999999994" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -58.599999999999994)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -64.6L-13 -88.6" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-58.599999999999994" rx="3.6" ry="7.2" transform="rotate(24 5.2 -58.599999999999994)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -64.6L13 -88.6" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-66.8" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -66.8)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -72.8L-13 -96.8" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-66.8" rx="3.6" ry="7.2" transform="rotate(24 5.2 -66.8)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -72.8L13 -96.8" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-75.0" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -75.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -81.0L-13 -105.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-75.0" rx="3.6" ry="7.2" transform="rotate(24 5.2 -75.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -81.0L13 -105.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-83.19999999999999" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -83.19999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -89.19999999999999L-13 -113.19999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-83.19999999999999" rx="3.6" ry="7.2" transform="rotate(24 5.2 -83.19999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -89.19999999999999L13 -113.19999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-91.39999999999999" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -91.39999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -97.39999999999999L-13 -121.39999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-91.39999999999999" rx="3.6" ry="7.2" transform="rotate(24 5.2 -91.39999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -97.39999999999999L13 -121.39999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="-102" rx="3" ry="6.2" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M0 -106L0 -126" stroke="#c99a1f" stroke-width=".9" fill="none"/></g><g transform="translate(74 130) rotate(0) scale(1.0)"><path d="M0 0V-96" stroke="#9a7a1c" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-34.0" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -34.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -40.0L-13 -64.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-34.0" rx="3.6" ry="7.2" transform="rotate(24 5.2 -34.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -40.0L13 -64.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-42.2" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -42.2)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -48.2L-13 -72.2" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-42.2" rx="3.6" ry="7.2" transform="rotate(24 5.2 -42.2)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -48.2L13 -72.2" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-50.4" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -50.4)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -56.4L-13 -80.4" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-50.4" rx="3.6" ry="7.2" transform="rotate(24 5.2 -50.4)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -56.4L13 -80.4" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-58.599999999999994" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -58.599999999999994)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -64.6L-13 -88.6" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-58.599999999999994" rx="3.6" ry="7.2" transform="rotate(24 5.2 -58.599999999999994)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -64.6L13 -88.6" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-66.8" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -66.8)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -72.8L-13 -96.8" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-66.8" rx="3.6" ry="7.2" transform="rotate(24 5.2 -66.8)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -72.8L13 -96.8" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-75.0" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -75.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -81.0L-13 -105.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-75.0" rx="3.6" ry="7.2" transform="rotate(24 5.2 -75.0)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -81.0L13 -105.0" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-83.19999999999999" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -83.19999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -89.19999999999999L-13 -113.19999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-83.19999999999999" rx="3.6" ry="7.2" transform="rotate(24 5.2 -83.19999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -89.19999999999999L13 -113.19999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="-5.2" cy="-91.39999999999999" rx="3.6" ry="7.2" transform="rotate(-24 -5.2 -91.39999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M-6.4 -97.39999999999999L-13 -121.39999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="5.2" cy="-91.39999999999999" rx="3.6" ry="7.2" transform="rotate(24 5.2 -91.39999999999999)" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M6.4 -97.39999999999999L13 -121.39999999999999" stroke="#c99a1f" stroke-width=".9" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="-102" rx="3" ry="6.2" fill="#e3b341" stroke="#9a7a1c" stroke-width=".9"/><path d="M0 -106L0 -126" stroke="#c99a1f" stroke-width=".9" fill="none"/></g></svg>
+  </section>
+
+  <div class="mgmain">
+    <div>
+      <div class="mgqh">
+        <h2 id="mgQH">Quick Links</h2>
+        <div class="mgseg" role="tablist" aria-label="Home shortcuts">
+          <button type="button" role="tab" aria-selected="true" data-tab="quick">Quick Links</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="res">Key Resources</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="task">Common Tasks</button>
+        </div>
+      </div>
+      <div class="mgtiles" data-pane="quick"><a class="mgtile hot" role="link" tabindex="0" data-go="v:locus"><span class=mgnew>New</span><span class="mgic" style="--a:#1d6b45;--b:#43a06a"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="3" width="8" height="18" rx="4"/><path d="M8 9h8M8 15h8"/></svg></span><span>Locus viewer</span><small>map and records</small></a><a class="mgtile" role="link" tabindex="0" data-go="v:sequence"><span class="mgic" style="--a:#1f6f84;--b:#3ba3bb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3c0 6 10 6 10 9s-10 3-10 9"/><path d="M17 3c0 6-10 6-10 9s10 3 10 9"/><path d="M9 7.5h6M9 16.5h6"/></svg></span><span>Genome browser and BLAST</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genetic:pmq"><span class="mgic" style="--a:#1d6b45;--b:#43a06a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M7 11h12M5 16h8M9 21h10"/><path d="M12 3v18" stroke-dasharray="1 3"/></svg></span><span>Meta-QTL</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genetic:pmg"><span class="mgic" style="--a:#1d6b45;--b:#43a06a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-5M8 20V9M12 20V4M16 20v-8M20 20V7"/></svg></span><span>Meta-GWAS</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genetic:pmi"><span class="mgic" style="--a:#1d6b45;--b:#43a06a"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span><span>Mega locus viewer</span></a><a class="mgtile" role="link" tabindex="0" data-go="v:finemap"><span class="mgic" style="--a:#1d6b45;--b:#43a06a"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5M8.5 11h5M11 8.5v5"/></svg></span><span>Candidate gene mapping</span></a><a class="mgtile" role="link" tabindex="0" data-go="v:region"><span class="mgic" style="--a:#1d6b45;--b:#43a06a"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="1.5"/><path d="M7 8v3M11 8v4M15 8v3M19 8v4"/></svg></span><span>Genomic interval search</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genetic:markers"><span class="mgic" style="--a:#1d6b45;--b:#43a06a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-6-6-11a6 6 0 0112 0c0 5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg></span><span>Marker mapping</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genetic:anno"><span class="mgic" style="--a:#1d6b45;--b:#43a06a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg></span><span>Annotate GWAS/QTL hits</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genetic:sgene"><span class="mgic" style="--a:#1d6b45;--b:#43a06a"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3.5M15 12v2.5"/></svg></span><span>Major genes explorer</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genomic:genes"><span class="mgic" style="--a:#1f6f84;--b:#3ba3bb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h12V6l6 6-6 6v-3H3z"/></svg></span><span>Genes</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genomic:pcr"><span class="mgic" style="--a:#1f6f84;--b:#3ba3bb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h16m-3.5-3.5L19 8l-3.5 3.5"/><path d="M21 16H5m3.5-3.5L5 16l3.5 3.5"/></svg></span><span>PCR primer design</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genomic:expr"><span class="mgic" style="--a:#1f6f84;--b:#3ba3bb"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></svg></span><span>In-silico expression</span><small>DEGs</small></a><a class="mgtile" role="link" tabindex="0" data-go="t:genomic:enrich"><span class="mgic" style="--a:#1f6f84;--b:#3ba3bb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h15M4 12h10M4 18h6"/></svg></span><span>Enrichment</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genomic:netmap"><span class="mgic" style="--a:#1f6f84;--b:#3ba3bb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.2 7l7.6.7M7.3 8.2l3.5 7.6M16.7 10.2l-3.5 5.6"/></svg></span><span>Network and response map</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genomic:conv"><span class="mgic" style="--a:#1f6f84;--b:#3ba3bb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14m-3.5-3.5L18 8l-3.5 3.5"/><path d="M20 16H6m3.5-3.5L6 16l3.5 3.5"/></svg></span><span>Coordinate converter</span></a></div>
+      <div class="mgtiles" data-pane="res" hidden><a class="mgtile" role="link" tabindex="0" data-go="v:papers"><span class="mgic" style="--a:#9a6b00;--b:#d9a52b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg></span><span>Papers to curate</span></a><a class="mgtile" role="link" tabindex="0" data-go="v:downloads"><span class="mgic" style="--a:#9a6b00;--b:#d9a52b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 20h14"/></svg></span><span>Downloads</span></a><a class="mgtile" role="link" tabindex="0" data-go="v:about"><span class="mgic" style="--a:#9a6b00;--b:#d9a52b"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.4"/></svg></span><span>About and changes</span></a><a class="mgtile" role="link" tabindex="0" data-go="a:contribute"><span class="mgic" style="--a:#9a6b00;--b:#d9a52b"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span><span>Contribute data</span><small>with proof</small></a><a class="mgtile" role="link" tabindex="0" data-go="a:cite"><span class="mgic" style="--a:#9a6b00;--b:#d9a52b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M9 9h6M9 13h6"/></svg></span><span>How to cite</span></a><a class="mgtile" role="link" tabindex="0" data-go="a:use"><span class="mgic" style="--a:#9a6b00;--b:#d9a52b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span>Data use</span></a><a class="mgtile" role="link" tabindex="0" data-go="a:notice"><span class="mgic" style="--a:#9a6b00;--b:#d9a52b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h12l-3 4 3 4H5"/></svg></span><span>Curation notice</span></a><a class="mgtile" role="link" tabindex="0" data-go="a:tour"><span class="mgic" style="--a:#9a6b00;--b:#d9a52b"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span><span>Guided tour</span></a></div>
+      <div class="mgtiles" data-pane="task" hidden><a class="mgtile" role="link" tabindex="0" data-go="v:locus"><span class="mgic" style="--a:#a63d2a;--b:#d9694f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V9"/><path d="M12 9c0-3 2-5 5-5 0 3-2 5-5 5zM12 13c0-3-2-5-5-5 0 3 2 5 5 5z"/></svg></span><span>Find loci for a trait</span></a><a class="mgtile" role="link" tabindex="0" data-go="v:sequence"><span class="mgic" style="--a:#a63d2a;--b:#d9694f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3c0 6 10 6 10 9s-10 3-10 9"/><path d="M17 3c0 6-10 6-10 9s10 3 10 9"/><path d="M9 7.5h6M9 16.5h6"/></svg></span><span>Look up a gene, marker or region</span></a><a class="mgtile" role="link" tabindex="0" data-go="v:region"><span class="mgic" style="--a:#a63d2a;--b:#d9694f"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="1.5"/><path d="M7 8v3M11 8v4M15 8v3M19 8v4"/></svg></span><span>See what lies in a region</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genetic:pmq"><span class="mgic" style="--a:#a63d2a;--b:#d9694f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M7 11h12M5 16h8M9 21h10"/><path d="M12 3v18" stroke-dasharray="1 3"/></svg></span><span>Combine QTL into meta-QTL</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genetic:anno"><span class="mgic" style="--a:#a63d2a;--b:#d9694f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg></span><span>Annotate my GWAS hits</span></a><a class="mgtile" role="link" tabindex="0" data-go="v:finemap"><span class="mgic" style="--a:#a63d2a;--b:#d9694f"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5M8.5 11h5M11 8.5v5"/></svg></span><span>Pick candidate genes</span></a><a class="mgtile" role="link" tabindex="0" data-go="t:genomic:pcr"><span class="mgic" style="--a:#a63d2a;--b:#d9694f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h16m-3.5-3.5L19 8l-3.5 3.5"/><path d="M21 16H5m3.5-3.5L5 16l3.5 3.5"/></svg></span><span>Design primers</span></a><a class="mgtile" role="link" tabindex="0" data-go="v:locus"><span class="mgic" style="--a:#a63d2a;--b:#d9694f"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M9 10v9"/></svg></span><span>Browse a table of records</span></a></div>
+      <h3 class="mgdbh">Related wheat resources</h3>
+      <div class="mgdbs">
+        <a class="mgdb" href="https://graingenes.org" target="_blank" rel="noopener"><i style="background:#9a6b00">G</i><div><b>GrainGenes</b><span>Wheat, barley, rye and oat genetics</span></div></a>
+        <a class="mgdb" href="https://plants.ensembl.org/Triticum_aestivum/Info/Index" target="_blank" rel="noopener"><i style="background:#1f6f84">E</i><div><b>Ensembl Plants</b><span>Triticum aestivum genome and genes</span></div></a>
+        <a class="mgdb" href="https://urgi.versailles.inra.fr/" target="_blank" rel="noopener"><i style="background:#1d6b45">U</i><div><b>URGI</b><span>IWGSC wheat reference resources</span></div></a>
+      </div>
+    </div>
+    <aside class="mgside" aria-label="WheatBase highlights">
+      <div class="mgcard gold">
+        <h3>Reference assembly</h3>
+        <div class="mgbig">IWGSC CS RefSeq v2.1</div>
+        <p class="mgsub">Chinese Spring. Positions can also be shown on RefSeq v1.0 and on 13 other wheat cultivar genomes.</p>
+        <div class="mglk"><a data-go="v:locus" role="link" tabindex="0">Locus viewer</a><a data-go="v:sequence" role="link" tabindex="0">Genome browser</a><a data-go="t:genomic:conv" role="link" tabindex="0">Coordinate converter</a></div>
+      </div>
+      <div class="mgcard rose">
+        <h3>Records by trait group</h3>
+        <div id="mgTrait" aria-live="polite"></div>
+        <button class="btn" type="button" data-go="v:locus">Open the Locus viewer</button>
+      </div>
+      <div class="mgcard green">
+        <h3>WheatBase news</h3>
+        <ul class="mgnews">
+          <li><time>25 Dec 2026</time><b>Insect pests and nematodes are now separate trait groups, with one class for each organism.</b></li>
+          <li><time>25 Dec 2026</time><b>The Locus viewer joins the Genetic tools, and the Home wheat plant links loci to plant parts.</b></li>
+          <li><time>24 Dec 2026</time><b>PCR primer design: Standard, AS-PCR compatible, KASP compatible, GEAR and Dual-GEAR.</b></li>
+        </ul>
+        <p class="mgmore"><a data-go="v:about" role="link" tabindex="0">More news and changes</a></p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- plant:start -->
 <div class="panel plantpanel" id="plantPanel">
   <h2>Loci by plant part <span class="muted small">· hover a part of the wheat plant to see the loci linked to it, click to open them in the Locus viewer</span></h2>
   <div class="plantrow"><div class="plantfig"><svg class="plantsvg" id="plantSvg" viewBox="0 0 900 600" role="group" aria-label="Wheat plant: hover a part to see the loci mapped to it" preserveAspectRatio="xMidYMid meet">
@@ -1324,6 +1491,58 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 </svg></div><div class="plantinfo" id="plantInfo" aria-live="polite"></div></div>
 </div>
 <!-- plant:end -->
+
+  <div class="mgstats" id="stats"></div>
+  <p class="mgrel">Release <b>v1.0 · November 2026</b> · Reference assembly IWGSC RefSeq v2.1</p>
+</div>
+<!-- mghome:end -->
+<script id="mghome-js">
+(function(){
+  var root=document.getElementById("mgHome");if(!root)return;
+  function Q(s){return document.querySelector(s);}
+  function toolsGo(grp,id){
+    location.hash="#"+grp;var n=0;
+    (function t(){var b=document.querySelector('.view.on .gbtn[data-gid="'+id+'"]');
+      if(b&&b.dataset.gg===grp){b.click();return;}
+      if(n++<40)setTimeout(t,60);})();}
+  function act(a){
+    if(a==="contribute"){if(window.WTM_contribute)window.WTM_contribute("new");}
+    else if(a==="cite"){var c=document.getElementById("citeTxt");if(c)c.scrollIntoView({behavior:"smooth",block:"center"});}
+    else if(a==="use"){var g=document.querySelector(".foot .foot-grid > div:nth-child(3)");if(g)g.scrollIntoView({behavior:"smooth",block:"center"});}
+    else if(a==="notice"){var b=document.getElementById("cnOpen");if(b)b.click();}
+    else if(a==="tour"){assistant(function(){var x=document.getElementById("asTour");if(x)x.click();});}}
+  function assistant(cb){var pn=document.getElementById("asPanel");
+    if(!pn||pn.hidden){var f=document.querySelector(".as-fab");if(f)f.click();}
+    setTimeout(cb,120);}
+  function go(code){
+    var p=String(code||"").split(":");
+    if(p[0]==="v")location.hash="#"+p[1];
+    else if(p[0]==="t")toolsGo(p[1],p[2]);
+    else if(p[0]==="a")act(p[1]);
+    if(p[0]!=="a")setTimeout(function(){window.scrollTo(0,0);},60);}
+  root.addEventListener("click",function(e){
+    var el=e.target.closest("[data-go]");if(el&&root.contains(el)){e.preventDefault();go(el.getAttribute("data-go"));return;}
+    var tb=e.target.closest(".mgseg button");if(tb){showTab(tb.dataset.tab);return;}
+    var ch=e.target.closest(".mgs-sug button");if(ch){Q("#mgsIn").value=ch.dataset.q;Q("#mgsScope").value=ch.dataset.s;search();}});
+  root.addEventListener("keydown",function(e){
+    if((e.key==="Enter"||e.key===" ")&&e.target.matches&&e.target.matches(".mgtile,.mglk a,.mglinks a,.mgmore a")){e.preventDefault();var c=e.target.getAttribute("data-go");if(c)go(c);}});
+  function showTab(k){
+    var names={quick:"Quick Links",res:"Key Resources",task:"Common Tasks"};
+    root.querySelectorAll(".mgseg button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.tab===k?"true":"false");});
+    root.querySelectorAll(".mgtiles").forEach(function(p){p.hidden=p.dataset.pane!==k;});
+    var h=document.getElementById("mgQH");if(h)h.textContent=names[k]||"Quick Links";}
+  function fire(el){el.dispatchEvent(new Event("input",{bubbles:true}));}
+  function search(){
+    var q=Q("#mgsIn").value.trim(),sc=Q("#mgsScope").value;if(!q)return;
+    if(sc==="records"){var i=Q("#q");if(i){i.value=q;fire(i);}location.hash="#locus";setTimeout(function(){window.scrollTo(0,0);},60);}
+    else if(sc==="genome"){location.hash="#sequence";var n=0;(function t(){var i=Q("#gbQ"),b=Q("#gbFind");if(i&&b&&i.offsetParent){i.value=q;b.click();window.scrollTo(0,0);return;}if(n++<40)setTimeout(t,60);})();}
+    else if(sc==="papers"){var p=Q("#pq");if(p){p.value=q;fire(p);}location.hash="#papers";setTimeout(function(){window.scrollTo(0,0);},60);}
+    else{assistant(function(){var i=document.getElementById("asIn"),f=document.getElementById("asF");
+      if(i&&f){i.value=q;if(f.requestSubmit)f.requestSubmit();else f.dispatchEvent(new Event("submit",{cancelable:true,bubbles:true}));}});}}
+  Q("#mgsForm").addEventListener("submit",function(e){e.preventDefault();search();});
+})();
+</script>
+
   
 </section>
 
@@ -1973,8 +2192,23 @@ function sorted(list){const {k,dir}=st.sort;return list.slice().sort((a,b)=>{let
 /* ---------- render ---------- */
 function renderStats(){const all=Object.values(st.reports);const loci=computeLoci(all);const cl=clusters(loci);
   const anch=all.filter(r=>anchored(r,st.asm)).length;const studies=new Set(all.map(r=>r.source)).size;
-  $("#stats").innerHTML=[[all.length,"reports"],[anch,"with a physical position"],[loci.length,"merged loci"],[studies+Object.values(st.papers).filter(p=>/^(No positions available|Not relevant)$/.test(p.status||"")).length,"papers reviewed"],[new Set(all.map(r=>r.disease)).size,"traits"],[cl.length,"shared regions"]]
-   .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");}
+  const nf=n=>Number(n).toLocaleString("en-US");
+  const papers=studies+Object.values(st.papers).filter(p=>/^(No positions available|Not relevant)$/.test(p.status||"")).length;
+  const items=[[all.length,"Reports","Published QTL, marker–trait associations and genes","#1d6b45"],
+   [anch,"With a physical position","Placed on IWGSC RefSeq v2.1 and RefSeq v1.0","#9a6b00"],
+   [loci.length,"Merged loci","Overlapping reports of one trait on one chromosome","#1f6f84"],
+   [papers,"Papers reviewed","Sources behind the records","#a63d2a"],
+   [new Set(all.map(r=>r.disease)).size,"Traits","Each class names one trait","#6b4e9e"],
+   [cl.length,"Shared regions","Where loci of more than one trait overlap","#4a6e22"]];
+  $("#stats").innerHTML=items.map(([n,t,d,c])=>`<div class="mgstat" style="--c:${c}"><b>${nf(n)}</b><strong>${t}</strong><span>${d}</span></div>`).join("");
+  try{renderHomeTraits(all);}catch(e){}}
+function renderHomeTraits(all){const el=$("#mgTrait");if(!el)return;
+  const sec={};DIS.forEach(d=>{sec[d[0]]=d[2];});const top={};TRAIT_TREE.forEach(([t,cats])=>cats.forEach(c=>c[1].forEach(x=>{top[x]=t;})));
+  const cnt={};all.forEach(r=>{const g=top[sec[r.disease]];if(g)cnt[g]=(cnt[g]||0)+1;});
+  const cols={"Biotic stress":"#b3472f","Abiotic stress":"#1f6f84","Other traits":"#1d6b45"};
+  const names=Object.keys(cols);const tot=names.reduce((a,n)=>a+(cnt[n]||0),0)||1;
+  el.innerHTML=`<div class="mgbar" role="img" aria-label="Share of records by trait group">${names.map(n=>`<i style="width:${(100*(cnt[n]||0)/tot).toFixed(2)}%;background:${cols[n]}"></i>`).join("")}</div>`+
+   `<div class="mgleg">${names.map(n=>`<div><em style="background:${cols[n]}"></em>${n}<b>${(cnt[n]||0).toLocaleString("en-US")}</b></div>`).join("")}</div>`;}
 const TRAIT_TREE=[["Biotic stress",[["Diseases caused by necrotrophic fungi",["Necrotroph"]],["Diseases caused by hemibiotrophic fungi",["Hemibiotroph"]],["Diseases caused by biotrophic fungi",["Biotroph"]],["Viral diseases",["Virus"]],["Bacterial diseases",["Bacterium"]],["Diseases caused by nematodes",["Nematode"]],["Insect pests",["Insect"]]]],["Abiotic stress",[["Abiotic stresses",["Abiotic"]]]],["Other traits",[["Phenology",["Phenology"]],["Plant height, tillering and canopy",["Agronomic"]],["Spike traits",["Spike"]],["Grain traits",["Grain"]],["Yield and biomass",["Yield"]],["Grain quality and pre-harvest sprouting",["Quality"]],["Micronutrients",["Micronutrient"]],["Macronutrients",["Macronutrient"]],["Roots",["Root"]],["Pigmentation",["Pigmentation"]],["Resource use efficiency",["Use efficiency"]],["Physiology",["Physiology"]],["Biotechnology and herbicide resistance",["Biotechnology"]],["Hybridisation and fertility",["Hybridization"]],["Recombination and meiosis",["Recombination"]]]]];
 const BIOTIC=new Set(DIS.filter(d=>["Necrotroph","Hemibiotroph","Biotroph","Virus","Bacterium","Nematode","Insect"].includes(d[2])).map(d=>d[0]));const trFam=d=>BIOTIC.has(d)?"biotic":d;
 const TR_OPEN=new Set(TRAIT_TREE.flatMap(([top,cats])=>[top,...cats.map(c=>c[0])]));

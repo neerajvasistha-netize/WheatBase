@@ -1,0 +1,91 @@
+/* WheatBase Home in the style of the MaizeGDB beta home page (layout idea only; own colours, icons and text). */
+.mghome{--mgred:color-mix(in srgb,var(--bad) 78%,var(--ink))}
+.mgsearch{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;padding:14px 20px;margin:0 0 16px;border-radius:16px;
+  background:linear-gradient(120deg,#0e3a25,#1f5a3a 58%,#4a6e22);box-shadow:var(--shadow)}
+.mgsearch .mgs-t{font:700 15px/1.2 var(--display);color:#fff;letter-spacing:.01em}
+.mgs-form{flex:1 1 440px;display:flex;max-width:860px;background:#fff;border-radius:12px;border:2px solid rgba(255,255,255,.6);overflow:hidden}
+.mgs-form input{flex:1;min-width:0;border:0;outline:0;padding:11px 14px;font-size:15px;background:#fff;color:#17201d}
+.mgs-form input::placeholder{color:#6b7772}
+.mgs-form button{border:0;width:54px;background:#123f2c;color:#fff;cursor:pointer;display:grid;place-items:center}
+.mgs-form button:hover{background:#1d6b45}
+.mgs-sug{display:flex;gap:6px;flex-wrap:wrap;align-items:center;width:100%;color:rgba(255,255,255,.82);font-size:12.5px}
+.mgs-sug button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.34);border-radius:999px;padding:2px 11px;font-size:12.5px;cursor:pointer}
+.mgs-sug button:hover{background:rgba(255,255,255,.24)}
+.mgwel{position:relative;display:flex;gap:26px;align-items:center;justify-content:space-between;padding:22px 30px 20px;margin:0 0 24px;border-radius:14px;
+  border:1px solid color-mix(in srgb,var(--gold) 40%,var(--line));border-top:3px solid var(--gold);
+  background:linear-gradient(135deg,color-mix(in srgb,#f6c36b 26%,var(--surface)),color-mix(in srgb,#f19c79 15%,var(--surface)));box-shadow:var(--shadow)}
+.mgwel h1{margin:0 0 8px;font:800 34px/1.1 var(--display);letter-spacing:-.01em;color:var(--mgred)}
+.mgwel p{max-width:780px;margin:0 0 12px;font-size:14.5px;line-height:1.55}
+.mgwel .mglinks a{margin-right:20px;font-size:13px;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.mgwel svg.mgear{flex:none;width:190px;height:165px}
+.mgmain{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start;margin:0 0 26px}
+.mgqh{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:0 0 10px}
+.mgqh h2{margin:0;font:800 25px/1.1 var(--display);color:var(--brand2)}
+.mgqh h2::before{display:none}
+.mgseg{display:inline-flex;gap:2px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface);box-shadow:var(--shadow)}
+.mgseg button{border:0;background:transparent;border-radius:999px;padding:6px 14px;font:600 13px/1 var(--body);cursor:pointer;color:var(--muted)}
+.mgseg button:hover{color:var(--ink)}
+.mgseg button[aria-selected="true"]{background:var(--accent-soft);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.mgtiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 10px}
+.mgtile{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;padding:14px 8px 12px;min-height:118px;border:1px solid transparent;border-radius:12px;
+  text-align:center;font:600 13px/1.25 var(--body);color:var(--ink);text-decoration:none;cursor:pointer}
+.mgtile:hover,.mgtile:focus-visible{background:var(--surface);border-color:var(--line);box-shadow:var(--shadow)}
+.mgtile.hot{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 28%,var(--line));box-shadow:var(--shadow)}
+.mgic{flex:none;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,var(--a,#1d6b45),var(--b,#3f9a63));box-shadow:0 2px 6px rgba(16,40,30,.22),inset 0 1px 0 rgba(255,255,255,.28)}
+.mgic svg{width:30px;height:30px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mgtile:hover .mgic{transform:translateY(-1px)}
+.mgtile small{display:block;font:400 11.5px/1.3 var(--body);color:var(--muted)}
+.mgtile .mgnew{position:absolute;top:7px;right:9px;font:800 9.5px/1 var(--body);letter-spacing:.07em;text-transform:uppercase;background:var(--brand2);color:#fff;border-radius:999px;padding:3px 7px}
+.mgdbh{margin:22px 0 8px;font:700 14px/1.2 var(--display)}
+.mgdbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mgdb{display:flex;gap:10px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);text-decoration:none;color:var(--ink)}
+.mgdb:hover{box-shadow:var(--shadow)}
+.mgdb i{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font:800 13px/1 var(--display);font-style:normal;color:#fff}
+.mgdb b{display:block;font-size:13px}.mgdb span{display:block;font-size:11.5px;color:var(--muted)}
+.mgside{display:flex;flex-direction:column;gap:16px}
+.mgcard{border:1px solid var(--line);border-top-width:3px;border-radius:12px;padding:14px 16px;background:var(--surface);box-shadow:var(--shadow)}
+.mgcard h3{margin:0 0 8px;font:800 15px/1.2 var(--display)}
+.mgcard.gold{border-top-color:var(--gold);background:color-mix(in srgb,#f6d98a 20%,var(--surface))}
+.mgcard.rose{border-top-color:var(--mgred);background:color-mix(in srgb,var(--bad) 7%,var(--surface))}
+.mgcard.rose h3{color:var(--mgred)}
+.mgcard.green{border-top-color:var(--brand2);background:color-mix(in srgb,var(--ok) 7%,var(--surface))}
+.mgcard .mgbig{font:700 17px/1.2 var(--mono);margin:2px 0 4px}
+.mgcard .mgsub{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+.mgcard .mglk{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px}
+.mgcard .mglk a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.mgbar{display:flex;height:16px;border-radius:999px;overflow:hidden;margin:6px 0 10px;background:var(--chrom)}
+.mgbar i{display:block;height:100%}
+.mgleg{display:grid;gap:5px;font-size:13px;margin:0 0 10px}
+.mgleg div{display:flex;align-items:center;gap:8px}
+.mgleg em{width:10px;height:10px;border-radius:3px;flex:none}
+.mgleg b{margin-left:auto;font-variant-numeric:tabular-nums}
+.mgcard .btn{font-size:12.5px;padding:5px 12px}
+.mgnews{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mgnews time{display:block;font:11.5px/1.3 var(--mono);color:var(--muted)}
+.mgnews b{display:block;font-size:13px;line-height:1.35;color:var(--ink)}
+.mgnews li+li{border-top:1px solid var(--line);padding-top:10px}
+.mgmore{margin-top:10px;font-size:12.5px}
+.mgmore a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.mgstats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin:26px 0 8px;padding-top:24px;border-top:1px solid var(--line)}
+.mgstat{border:1px solid var(--line);border-left:4px solid var(--c,var(--brand2));border-radius:12px;padding:14px 16px 13px;background:var(--surface);box-shadow:var(--shadow)}
+.mgstat b{display:block;font:700 34px/1.05 Georgia,"Times New Roman",serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.mgstat strong{display:block;margin-top:5px;font-size:14px}
+.mgstat span{display:block;margin-top:2px;font-size:12px;line-height:1.35;color:var(--muted)}
+.mgrel{text-align:center;margin:12px 0 22px;font-size:13px;color:var(--muted)}
+.mgrel b{font-family:var(--mono);color:var(--ink)}
+#v-browse .plantpanel{margin:0 0 6px}
+@media (max-width:1040px){.mgmain{grid-template-columns:1fr}.mgwel svg.mgear{display:none}}
+@media (max-width:760px){.mgtiles{grid-template-columns:repeat(2,minmax(0,1fr))}.mgdbs{grid-template-columns:1fr}.mgwel h1{font-size:28px}}
+
+.mgpills{display:flex;gap:8px;margin-left:auto}
+.mgpills button{border:0;border-radius:999px;padding:6px 16px;background:#fff;color:#123f2c;font:700 13px/1 var(--body);cursor:pointer}
+.mgpills button:hover{background:#ffe9a8}
+.mgs-form select{border:0;border-right:1px solid #d9e0dd;padding:0 10px;background:#f2f5f3;color:#17201d;font-size:13.5px;max-width:190px;cursor:pointer}
+.mgtiles[hidden]{display:none}
+.mgsecth{margin:6px 0 8px;font:800 20px/1.2 var(--display);color:var(--brand2)}
+.mgsecth::before{display:none}
+
+@media (max-width:1180px){.mgstats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:620px){.mgstats{grid-template-columns:repeat(2,minmax(0,1fr))}.mgstat b{font-size:28px}.mgsearch{padding:12px 14px}.mgpills{margin-left:0}.mgs-form select{max-width:120px}}
+/* tablet widths: the section tabs scroll instead of pushing the page wider than the screen */
+@media (max-width:980px){.navbar nav.tabs{flex:1 1 100%;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.navbar nav.tabs::-webkit-scrollbar{display:none}}
