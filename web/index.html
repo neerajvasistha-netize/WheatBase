@@ -1616,7 +1616,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
     setTimeout(cb,120);}
   function go(code){
     var p=String(code||"").split(":");
-    if(p[0]==="v")location.hash="#"+p[1];
+    if(p[0]==="v"){if(p[1]==="locus"&&location.hash!=="#locus"&&window.WTM_locusDefault)window.WTM_locusDefault();location.hash="#"+p[1];}
     else if(p[0]==="t")toolsGo(p[1],p[2]);
     else if(p[0]==="a")act(p[1]);
     if(p[0]!=="a")setTimeout(function(){window.scrollTo(0,0);},60);}
@@ -2744,7 +2744,7 @@ function tgRender(view){const grp=view==="region"||view==="finemap"||view==="loc
   document.querySelectorAll("[data-gbar]").forEach(bar=>{if(!bar.closest(".view.on"))return;
     bar.innerHTML=`<div class="gbar-in"><span class="gbar-t">${TG.G[grp].title}</span>${TG.G[grp].items.map(([l,k,id])=>{const on=k==="view"?view===id:(view==="tools"&&TG.pane===id);return `<button type="button" class="gbtn${on?" on":""}" data-gk="${k}" data-gid="${id}" data-gg="${grp}">${l}</button>`;}).join("")}</div>`;
     bar.querySelectorAll(".gbtn").forEach(b=>b.onclick=()=>{const k=b.dataset.gk,id=b.dataset.gid,g=b.dataset.gg;
-      if(k==="view"){location.hash="#"+id;return;}
+      if(k==="view"){if(id==="locus"&&location.hash!=="#locus"&&window.WTM_locusDefault)window.WTM_locusDefault();location.hash="#"+id;return;}
       TG.grp=g;TG.pane=id;if(location.hash!=="#"+g)location.hash="#"+g;else{route();}});});}
 function ppMode(m){if(!["std","asp","kasp","gear","dgear"].includes(m))m="std";const s=$("#ppMode");if(s)s.value=m;[["std","ppStd"],["asp","ppAsp"],["kasp","ppKasp"],["gear","ppGear"],["dgear","ppDual"]].forEach(([q,id])=>{const e=$("#"+id);if(e)e.style.display=q===m?"":"none";});}
 function tTab(k){if(k==="asp"||k==="kasp"||k==="gear"||k==="dgear"){ppMode(k);k="pcr";}const g=Object.keys(TGROUP).find(x=>TGROUP[x].includes(k))||k;TG.pane=g;const gg=tgGroupOf(g);if(gg)TG.grp=gg;setTimeout(()=>tgRender("tools"),0);const show=TGROUP[g]||[g];document.querySelectorAll(".ttab").forEach(b=>b.classList.toggle("on",b.dataset.t===g));document.querySelectorAll(".tpane").forEach(p=>p.style.display=show.includes(p.id.slice(3))?"":"none");if(["pmq","pmg","pmi"].includes(g))setTimeout(metaAuto,60);}
@@ -6349,11 +6349,13 @@ function hot(id){
 function show(id){if(CUR===id)return;CUR=id;render();}
 function apply(id){
   const S=stats(),names=S.P[id].names;if(!names.length)return;
-  ["#q","#fChr","#fFrom","#fTo"].forEach(s=>{const e=document.querySelector(s);if(e)e.value="";});
+  ["#q","#fChr","#fFrom","#fTo","#fGrade","#fCur"].forEach(s=>{const e=document.querySelector(s);if(e)e.value="";});st.mapD=null;
   if(window.WTM_clsSel){window.WTM_clsSel.clear();window.WTM_clsSync&&window.WTM_clsSync();}
   st.dOn=new Set(names);renderLegend();renderTable();
+  const rw=document.getElementById("recWrap"),sb=document.getElementById("showRec");
+  if(rw&&rw.hidden){rw.hidden=false;if(sb){sb.textContent="Hide records";sb.setAttribute("aria-expanded","true");}}
   if(location.hash!=="#locus")location.hash="#locus";
-  setTimeout(()=>{window.scrollTo(0,0);},60);}
+  setTimeout(()=>{const f=document.getElementById("homeFilt");window.scrollTo(0,f?Math.max(0,f.getBoundingClientRect().top+window.scrollY-84):0);},150);}
 function pick(id){show(id);apply(id);}
 function same(a,b){if(a.length!==b.size)return false;for(const n of a)if(!b.has(n))return false;return true;}
 window.plantSync=function(){
@@ -6377,6 +6379,13 @@ function init(){
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();
 </script><!-- plant-js:end -->
+<script id="locus-default-js">
+/* Locus viewer: back to the default view (default trait Pigmentation, no filters, records collapsed). Used by plain visits from other pages. */
+window.WTM_locusDefault=function(){
+  try{var rs=document.getElementById("reset");if(rs)rs.click();
+    var rw=document.getElementById("recWrap"),sb=document.getElementById("showRec");
+    if(rw&&!rw.hidden){rw.hidden=true;if(sb){sb.textContent="Show records";sb.setAttribute("aria-expanded","false");}}}catch(e){}};
+</script>
 <script id="theme-toggle-js">(function(){var root=document.documentElement;
 function cur(){var t=root.getAttribute("data-theme");return t||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");}
 function mk(){var host=document.querySelector("header.top .hero-in");if(!host||document.getElementById("themeBtn"))return;
@@ -6445,7 +6454,7 @@ function close(){if(pop&&!pop.hidden){pop.hidden=true;btn.setAttribute("aria-exp
 function open(){fill();pop.hidden=false;btn.setAttribute("aria-expanded","true");place();}
 function go(b){var k=b.dataset.gk,id=b.dataset.gid,g=b.dataset.gg;close();
   if(k==="group"){TG.grp=g;if(location.hash!=="#"+g)location.hash="#"+g;else route();return;}
-  if(k==="view"){location.hash="#"+id;return;}
+  if(k==="view"){if(id==="locus"&&location.hash!=="#locus"&&window.WTM_locusDefault)window.WTM_locusDefault();location.hash="#"+id;return;}
   TG.grp=g;TG.pane=id;if(location.hash!=="#"+g)location.hash="#"+g;else route();}
 function mark(){var on=!!document.querySelector('nav.tabs a[data-view="genetic"][aria-current="page"],nav.tabs a[data-view="genomic"][aria-current="page"]');if(btn.classList.contains("cur")!==on)btn.classList.toggle("cur",on);if(on&&btn.getAttribute("aria-current")!=="true")btn.setAttribute("aria-current","true");else if(!on&&btn.hasAttribute("aria-current"))btn.removeAttribute("aria-current");}
 function init(){btn=document.getElementById("tmenuBtn");if(!btn||document.getElementById("tmenuPop"))return;
