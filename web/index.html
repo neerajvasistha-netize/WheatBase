@@ -225,6 +225,7 @@ tbody tr:hover{background:var(--accent-soft)}
 .qsb:focus-visible{outline:2px solid var(--accent)}
 .gvrow{display:flex;gap:14px;align-items:stretch;margin-bottom:14px}
 .locushd{margin-bottom:14px}.locushd h2{margin:0}
+html body .locushd{padding-top:16px;padding-bottom:16px}html body .locushd h2{margin:0}
 .gvrow .gvmain{flex:1 1 auto;min-width:0;margin-bottom:0}
 .qs.qsv{flex:0 0 230px;display:flex;flex-direction:column;gap:10px;margin:0}
 .qs.qsv li{flex:1 1 0;align-items:flex-start}
@@ -1282,7 +1283,7 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
   <div class="stats" id="stats"></div>
 <!-- plant:start -->
 <div class="panel plantpanel" id="plantPanel">
-  <h2>Loci by plant part <span class="muted small">· hover a part of the wheat plant to see the loci linked to it, click to draw them on the genome view</span></h2>
+  <h2>Loci by plant part <span class="muted small">· hover a part of the wheat plant to see the loci linked to it, click to open them in the Locus viewer</span></h2>
   <div class="plantrow"><div class="plantfig"><svg class="plantsvg" id="plantSvg" viewBox="0 0 900 600" role="group" aria-label="Wheat plant: hover a part to see the loci mapped to it" preserveAspectRatio="xMidYMid meet">
 <defs>
 <linearGradient id="pSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0ee"/><stop offset=".55" stop-color="#e9f1dc"/><stop offset="1" stop-color="#f6ecc4"/></linearGradient>
@@ -1323,7 +1324,14 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 </svg></div><div class="plantinfo" id="plantInfo" aria-live="polite"></div></div>
 </div>
 <!-- plant:end -->
-  <div id="gvrec">
+  
+</section>
+
+<section class="view" id="v-locus">
+  <div class="gbar" data-gbar></div>
+  <div class="panel locushd"><h2>Locus viewer <span class="muted small">· every locus on the 21 chromosomes (Genome view) and the full records table; filter by trait, chromosome, region or text</span></h2></div>
+  <div id="locusHost">
+<div id="gvrec">
   <div class="gvrow"><div class="panel gvmain">
     <h2>Genome view <span class="muted small" id="ideoNote">· Click a chromosome to filter or <button type="button" id="ideoAll" class="cnlink" style="padding:0;font-size:inherit">select all</button></span></h2>
     <div class="ideo-wrap"><svg class="ideo" id="ideo" viewBox="0 0 1000 345" role="img" aria-label="Positions of anchored reports on the 21 wheat chromosomes"></svg></div>
@@ -1352,12 +1360,7 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
     <th data-sort="start" class="r">Start</th><th data-sort="end" class="r">End</th><th data-sort="peak" class="r">Peak</th>
     <th data-sort="marker">Marker</th><th data-sort="lod" class="r" title="LOD reported by the original source; blank when not given">LOD</th><th data-sort="grade">Grade</th><th data-sort="donor" class="c-don" title="Genotype that carries the resistance or desirable allele or gene (for abiotic stress and other traits, the genotype or panel given for the study); not applicable to association (GWAS) panels">Resistance source</th><th data-sort="country" class="c-cty" title="Country where the study (phenotyping) was conducted">Country</th><th data-sort="species" class="c-sp" title="Species of the mapped germplasm, from the paper (bread wheat unless the paper names another species)">Species</th><th class="c-loc" title="Site(s) where the experiment was run, as stated in the paper (see the record for coordinates and the quoted text)">Experiment location</th><th data-sort="race" class="c-race" title="Pathogen race, pathotype or isolate used in the study (pathogen and pest traits only)">Race / pathotype / isolate</th><th data-sort="source">Reference</th></tr></thead><tbody></tbody></table></div>
   </div>
-</section>
-
-<section class="view" id="v-locus">
-  <div class="gbar" data-gbar></div>
-  <div class="panel locushd"><h2>Locus viewer <span class="muted small">· the genome view and the records, the same live view and filters as on Home</span></h2></div>
-  <div id="locusHost"></div>
+</div>
 </section>
 
 <section class="view" id="v-region">
@@ -1972,7 +1975,7 @@ function renderStats(){const all=Object.values(st.reports);const loci=computeLoc
   const anch=all.filter(r=>anchored(r,st.asm)).length;const studies=new Set(all.map(r=>r.source)).size;
   $("#stats").innerHTML=[[all.length,"reports"],[anch,"with a physical position"],[loci.length,"merged loci"],[studies+Object.values(st.papers).filter(p=>/^(No positions available|Not relevant)$/.test(p.status||"")).length,"papers reviewed"],[new Set(all.map(r=>r.disease)).size,"traits"],[cl.length,"shared regions"]]
    .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");}
-const TRAIT_TREE=[["Biotic stress",[["Diseases caused by necrotrophic fungi",["Necrotroph"]],["Diseases caused by hemibiotrophic fungi",["Hemibiotroph"]],["Diseases caused by biotrophic fungi",["Biotroph"]],["Viral diseases",["Virus"]],["Bacterial diseases",["Bacterium"]],["Diseases caused by nematodes",["Nematode"]],["Insect pests",["Insect"]]]],["Abiotic stress",[["Abiotic stresses",["Abiotic"]]]],["Other traits",[["Phenology",["Phenology"]],["Plant height, tillering and canopy",["Agronomic"]],["Spike traits",["Spike"]],["Grain traits",["Grain"]],["Yield and biomass",["Yield"]],["Grain quality and pre-harvest sprouting",["Quality"]],["Grain micronutrients",["Micronutrient"]],["Grain macronutrients",["Macronutrient"]],["Roots",["Root"]],["Pigmentation",["Pigmentation"]],["Resource use efficiency",["Use efficiency"]],["Physiology",["Physiology"]],["Biotechnology and herbicide resistance",["Biotechnology"]],["Hybridisation and fertility",["Hybridization"]],["Recombination and meiosis",["Recombination"]]]]];
+const TRAIT_TREE=[["Biotic stress",[["Diseases caused by necrotrophic fungi",["Necrotroph"]],["Diseases caused by hemibiotrophic fungi",["Hemibiotroph"]],["Diseases caused by biotrophic fungi",["Biotroph"]],["Viral diseases",["Virus"]],["Bacterial diseases",["Bacterium"]],["Diseases caused by nematodes",["Nematode"]],["Insect pests",["Insect"]]]],["Abiotic stress",[["Abiotic stresses",["Abiotic"]]]],["Other traits",[["Phenology",["Phenology"]],["Plant height, tillering and canopy",["Agronomic"]],["Spike traits",["Spike"]],["Grain traits",["Grain"]],["Yield and biomass",["Yield"]],["Grain quality and pre-harvest sprouting",["Quality"]],["Micronutrients",["Micronutrient"]],["Macronutrients",["Macronutrient"]],["Roots",["Root"]],["Pigmentation",["Pigmentation"]],["Resource use efficiency",["Use efficiency"]],["Physiology",["Physiology"]],["Biotechnology and herbicide resistance",["Biotechnology"]],["Hybridisation and fertility",["Hybridization"]],["Recombination and meiosis",["Recombination"]]]]];
 const BIOTIC=new Set(DIS.filter(d=>["Necrotroph","Hemibiotroph","Biotroph","Virus","Bacterium","Nematode","Insect"].includes(d[2])).map(d=>d[0]));const trFam=d=>BIOTIC.has(d)?"biotic":d;
 const TR_OPEN=new Set(TRAIT_TREE.flatMap(([top,cats])=>[top,...cats.map(c=>c[0])]));
 let TRN=null;
@@ -2216,7 +2219,7 @@ function csv(){const cols=["id","name","cls","disease","species","trait_as_repor
     A.flatMap(a=>{const c=co(r,a)||{};return [q(c.chr),q(c.start),q(c.end),q(c.peak),q(a===BASE?(/^RefSeq v2/.test(r.ref||"")?"converted":"as reported"):(c.flag||""))];})).join(","))).join("\n");}
 /* ---------- events ---------- */
 /* Locus viewer (Genetic tools): the Genome view and the Records section of Home, one block moved to whichever of the two views is open, so both show the same live filters, map and table */
-function locusPlace(on){const w=document.getElementById("gvrec");if(!w)return;if(on){const h=document.getElementById("locusHost");if(h&&w.parentNode!==h)h.appendChild(w);}else{const sx=document.getElementById("stats");if(sx&&w.parentNode!==sx.parentNode)sx.after(w);}}
+function locusPlace(on){return;const w=document.getElementById("gvrec");if(!w)return;if(on){const h=document.getElementById("locusHost");if(h&&w.parentNode!==h)h.appendChild(w);}else{const sx=document.getElementById("stats");if(sx&&w.parentNode!==sx.parentNode)sx.after(w);}}
 function route(){const v0=(location.hash||"#browse").slice(1);let v=v0;if(v0==="genetic"||v0==="genomic"){TG.grp=v0;v="tools";}const ok=["browse","locus","region","finemap","sequence","tools","papers","downloads","about"].includes(v)?v:"browse";
   locusPlace(ok==="locus");
   document.querySelectorAll(".view").forEach(s=>s.classList.toggle("on",s.id==="v-"+ok));
@@ -4789,6 +4792,53 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
       labs().forEach(l=>{l.querySelector("input").checked=false;}); face();});
     b.addEventListener("change",face); face();
   }
+  /* Trait popup (Dec 2026): Meta-QTL, Meta-GWAS and the Mega locus viewer use the same grouped popup as the
+     Records section (groups, colour swatches, record counts, Select all and Clear). The original checkboxes stay
+     in the page, hidden, and remain the single source of truth each tool reads ("none ticked = all traits"). */
+  function tpBox(id){
+    const b=q1("#"+id); if(!b||b.dataset.ts) return;
+    const inputs=()=>[].slice.call(b.querySelectorAll("input[type=checkbox]"));
+    if(!inputs().length) return;
+    b.dataset.ts="1";
+    const have=new Set(inputs().map(i=>i.value));
+    const open=new Set(TR_OPEN);
+    const wrap=document.createElement("span"); wrap.className="trsel tpsel";
+    wrap.innerHTML='<button type="button" class="mselb tpbtn" aria-haspopup="true" aria-expanded="false"><span class="tplab">All traits</span><span aria-hidden="true">\u25BE</span></button><div class="trmenu tpmenu" role="dialog" aria-label="Choose traits" hidden></div>';
+    b.parentNode.insertBefore(wrap,b); b.style.display="none";
+    const btn=wrap.querySelector(".tpbtn"), menu=wrap.querySelector(".tpmenu"), lab=wrap.querySelector(".tplab");
+    const ticked=()=>new Set(inputs().filter(i=>i.checked).map(i=>i.value));
+    const groups=()=>{const placed=new Set();
+      const g=TRAIT_TREE.map(([top,cats])=>[top,cats.map(([c,ls])=>{const ns=DIS.filter(d=>ls.includes(d[2])&&have.has(d[0])).map(d=>d[0]);ns.forEach(n=>placed.add(n));return [c,ns];}).filter(x=>x[1].length)]).filter(x=>x[1].length);
+      const rest=[...have].filter(n=>!placed.has(n)).sort();if(rest.length)g.push(["Other traits",[["Not grouped",rest]]]);return g;};
+    const face=()=>{const t=ticked(),n=t.size,N=have.size;let s;
+      if(n===0||n===N)s="All traits";else if(n===1)s=[...t][0];
+      else{const g=[].concat(...groups().map(x=>x[1])).find(c=>c[1].length===n&&c[1].every(x=>t.has(x)));s=g?g[0]+" ("+n+")":n+" traits";}
+      lab.textContent=s;btn.classList.toggle("partial",n>0&&n<N);};
+    const render=()=>{const t=ticked(),cnt={};Object.values(st.reports).forEach(r=>cnt[r.disease]=(cnt[r.disease]||0)+1);
+      const sum=ns=>ns.reduce((a,n)=>a+(cnt[n]||0),0);
+      const state=ns=>{const k=ns.filter(n=>t.has(n)).length;return k===0?"none":k===ns.length?"all":"some";};
+      const row=(ns,key,label,total,lv,isOpen,kids)=>{const s=state(ns);
+        return '<div class="trrow lv'+lv+'">'+(kids?'<button type="button" class="trcar" data-tropen="'+esc(key)+'" aria-expanded="'+isOpen+'" aria-label="'+(isOpen?"Collapse ":"Expand ")+esc(key)+'">'+(isOpen?"\u25BE":"\u25B8")+'</button>':'<span class="trcar"></span>')
+          +'<label><input type="checkbox" data-trnames="'+esc(ns.join("|"))+'"'+(s==="all"?" checked":"")+(s==="some"?' data-ind="1"':"")+'> '+label+' <span class="muted">'+total.toLocaleString()+'</span></label></div>';};
+      let h='<div class="trhead"><b>Show traits</b><span><button type="button" class="cnlink" data-trall="1">Select all</button> <button type="button" class="cnlink" data-trall="0">Clear</button></span></div>';
+      groups().forEach(([top,cats])=>{const all=[].concat(...cats.map(c=>c[1]));const o=open.has(top);
+        h+=row(all,top,"<b>"+esc(top)+"</b>",sum(all),0,o,true);
+        if(o)cats.forEach(([cat,ns])=>{const oc=open.has(cat);h+=row(ns,cat,esc(cat),sum(ns),1,oc,true);
+          if(oc)ns.slice().sort().forEach(n=>{h+=row([n],n,'<span class="sw" style="background:'+(DCOL[n]||"#888")+'"></span>'+esc(n),cnt[n]||0,2,false,false);});});});
+      menu.innerHTML=h;menu.querySelectorAll("input[data-ind]").forEach(i=>i.indeterminate=true);face();};
+    const apply=(names,on)=>{const set=new Set(names);let first=null;
+      inputs().forEach(i=>{if(set.has(i.value)&&i.checked!==on){i.checked=on;if(!first)first=i;}});
+      render();if(first)first.dispatchEvent(new Event("change",{bubbles:true}));};
+    const close=()=>{menu.hidden=true;btn.setAttribute("aria-expanded","false");};
+    btn.addEventListener("click",e=>{e.stopPropagation();menu.hidden=!menu.hidden;btn.setAttribute("aria-expanded",String(!menu.hidden));if(!menu.hidden)render();});
+    menu.addEventListener("click",e=>{e.stopPropagation();const c=e.target.closest("[data-tropen]");
+      if(c){const k=c.dataset.tropen;open.has(k)?open.delete(k):open.add(k);render();return;}
+      const a=e.target.closest("[data-trall]");if(a)apply([...have],a.dataset.trall==="1");});
+    menu.addEventListener("change",e=>{const i=e.target.closest("input[data-trnames]");if(!i)return;e.stopPropagation();apply(i.dataset.trnames.split("|"),i.checked);});
+    document.addEventListener("click",e=>{if(!menu.hidden&&!wrap.contains(e.target))close();});
+    document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!menu.hidden){close();btn.focus();}});
+    b.addEventListener("change",face); face();
+  }
   function sel(id){
     const s=q1("#"+id); if(!s||s.dataset.ts||s.options.length<10) return;
     s.dataset.ts="1";
@@ -4809,7 +4859,7 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
     });
   }
   function wire(){
-    ["pmqDisBox","pmgDisBox","pmiDisBox"].forEach(box);
+    ["pmqDisBox","pmgDisBox","pmiDisBox"].forEach(tpBox);
     ["mgDis","rgDis","exRegDis","exCandDis","exLookDis","pDis","dlDis"].forEach(sel);
   }
   /* A pane's options can arrive after its tab opens (the expression tools fetch their
@@ -4822,6 +4872,14 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
 })();
 
 </script>
+<style id="traitpop-css">
+.tpsel{position:relative;display:inline-block;vertical-align:middle;margin:0 4px}
+.tpsel .tpbtn{width:auto;min-width:150px;max-width:340px;min-height:34px;padding:5px 10px;font-size:14px}
+.tpsel .trmenu{z-index:80;text-align:left;font-weight:400;font-size:13.5px;color:var(--ink)}
+.tpsel .trmenu label{display:inline-flex;flex-direction:row;align-items:center;gap:6px;flex:1;margin:0;font:400 13.5px/1.4 var(--body);color:var(--ink)}
+.tpsel .trmenu input{padding:0;margin:0;width:auto;min-width:0;font-size:inherit;border-radius:3px;background:revert;border:revert}
+</style>
+<!-- traitpop-css:end -->
 <style id="figpdf-css">
 .figbar{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:8px 0 0}
 .figbar .btn{min-height:32px;padding:5px 12px;font-size:13px}
@@ -5098,7 +5156,7 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
      <div class="tscroll"><table class="tbl"><thead><tr><th>Disease</th><th>Pathogen</th><th>Gene / locus</th><th>Chr / arm</th><th>Position (RefSeq v2.1, Mb)</th><th>Molecular class</th><th>Markers (diagnostic / linked)</th><th>Resistance source</th><th>Key references</th><th>Atlas records</th></tr></thead><tbody>${R.map((r,i)=>{const h=atlasHits(r[2]);
        return `<tr><td class="small"><span class="dchip"><span class="sw" style="background:${DCOL[r[0]]||DCOL[r[0].split(" /")[0]]||"#888"}"></span>${esc(r[0])}</span></td><td class="small"><i>${esc(r[1])}</i></td><td><b>${esc(r[2])}</b></td><td>${esc(r[3])}</td><td class="small">${esc(r[4])}</td><td class="small">${esc(r[5])}</td><td class="small mono" style="max-width:240px">${esc(r[6])}</td><td class="small">${esc(r[7])}</td><td class="small" style="max-width:260px">${esc(r[8])}</td><td class="num">${h.length?`<a href="#" class="rgHit" data-q="${esc(String(r[2]).split(/[\s\/(,]/)[0])}">${h.length}</a>`:"–"}</td></tr>`;}).join("")}</tbody></table></div>
      <p class="small muted">Atlas records: atlas loci whose name starts with the gene symbol; click to list them in the record table.</p>`;
-    out.querySelectorAll(".rgHit").forEach(a=>a.onclick=e=>{e.preventDefault();const qq=$("#q");if(qq){location.hash="#home";qq.value=a.dataset.q;qq.dispatchEvent(new Event("input",{bubbles:true}));const sb=$("#showRec");if(sb)setTimeout(()=>sb.click(),50);}});}
+    out.querySelectorAll(".rgHit").forEach(a=>a.onclick=e=>{e.preventDefault();const qq=$("#q");if(qq){location.hash="#locus";qq.value=a.dataset.q;qq.dispatchEvent(new Event("input",{bubbles:true}));const sb=$("#showRec");if(sb)setTimeout(()=>sb.click(),50);}});}
   function hook(){const s=$("#rgDis"),q=$("#rgQ"),c=$("#rgCls"),b=$("#rgCsv");if(!s)return;s.onchange=render;c.onchange=render;let t=null;q.oninput=()=>{clearTimeout(t);t=setTimeout(render,200);};
     b.onclick=async()=>{const D=await load();saveText("WheatBase_major_R_genes.csv",toCSV([["disease","pathogen","gene","chromosome_arm","position_RefSeq_v2.1_Mb","molecular_class","markers","resistance_source","key_references","atlas_records"]].concat(D.rows.map(r=>r.concat([atlasHits(r[2]).length])))));};}
   const start=()=>{hook();const p=document.getElementById("tp-rgenes");if(!p)return;new MutationObserver(()=>{if(p.style.display!=="none"&&!p.dataset.done){p.dataset.done="1";render();}}).observe(p,{attributes:true,attributeFilter:["style"]});if(p.style.display!=="none"){p.dataset.done="1";render();}};
@@ -5245,9 +5303,9 @@ function asTools(){return [
    const ov=(A,lo,hi)=>A?A.filter(m=>m.c===i.chr&&m[hi]>=i.from_mb&&m[lo]<=i.to_mb).map(m=>m.id):"not computed yet";
    return {loci:L.length,by_disease:d,known_genes:knownGenesIn(i.chr,i.from_mb,i.to_mb).map(g=>g.name),genes:(G.g[i.chr]||[]).filter(g=>g[0]>=i.from_mb&&g[0]<=i.to_mb).length,meta_qtl:typeof PMQ!=="undefined"&&PMQ?ov(PMQ.res,"lo","hi"):"not computed yet",meta_gwas:typeof PMG!=="undefined"&&PMG?ov(PMG.sig,"ldLo","ldHi"):"not computed yet"};}},
  {name:"show_on_map",description:"Show records on the atlas home page: sets the trait(s), chromosome, position range and search text, then opens the map and table for the user.",inputSchema:{type:"object",properties:{diseases:{type:"array",items:{type:"string"}},chr:{type:"string"},from_mb:{type:"number"},to_mb:{type:"number"},query:{type:"string"}}},
-  execute:i=>{location.hash="#browse";if(i.diseases&&i.diseases.length)st.dOn=new Set(i.diseases.filter(d=>DISN().includes(d)));$("#fChr").value=i.chr||"";$("#fFrom").value=i.from_mb??"";$("#fTo").value=i.to_mb??"";$("#q").value=i.query||"";setTimeout(()=>{renderLegend();renderTable();},60);return {shown:true};}},
- {name:"open_tool",description:"Open a part of the atlas for the user. Allowed: home, major_genes, meta_qtl, meta_gwas, mega_loci, region_search, candidate_gene_mapping, genome_browser, primer_design, allele_specific_primer, kasp, gear, dual_gear, caps, genes, enrichment, expression, mirna_finder, mirna_targets, promoter_finder, downloads, contribute, join_group, tour.",inputSchema:{type:"object",properties:{tool:{type:"string"}},required:["tool"]},
-  execute:i=>{const P={major_genes:"sgene",meta_qtl:"pmq",meta_gwas:"pmg",mega_loci:"pmi",primer_design:"pcr",allele_specific_primer:"asp",kasp:"kasp",gear:"gear",dual_gear:"dgear",caps:"caps",genes:"genes",enrichment:"enrich",expression:"expr",mirna_finder:"mirfind",mirna_targets:"mirtgt",promoter_finder:"promo"};const V={home:"#browse",region_search:"#region",candidate_gene_mapping:"#finemap",genome_browser:"#sequence",downloads:"#downloads"};
+  execute:i=>{location.hash="#locus";if(i.diseases&&i.diseases.length)st.dOn=new Set(i.diseases.filter(d=>DISN().includes(d)));$("#fChr").value=i.chr||"";$("#fFrom").value=i.from_mb??"";$("#fTo").value=i.to_mb??"";$("#q").value=i.query||"";setTimeout(()=>{renderLegend();renderTable();},60);return {shown:true};}},
+ {name:"open_tool",description:"Open a part of the atlas for the user. Allowed: home, locus_viewer, major_genes, meta_qtl, meta_gwas, mega_loci, region_search, candidate_gene_mapping, genome_browser, primer_design, allele_specific_primer, kasp, gear, dual_gear, caps, genes, enrichment, expression, mirna_finder, mirna_targets, promoter_finder, downloads, contribute, join_group, tour.",inputSchema:{type:"object",properties:{tool:{type:"string"}},required:["tool"]},
+  execute:i=>{const P={major_genes:"sgene",meta_qtl:"pmq",meta_gwas:"pmg",mega_loci:"pmi",primer_design:"pcr",allele_specific_primer:"asp",kasp:"kasp",gear:"gear",dual_gear:"dgear",caps:"caps",genes:"genes",enrichment:"enrich",expression:"expr",mirna_finder:"mirfind",mirna_targets:"mirtgt",promoter_finder:"promo"};const V={home:"#browse",locus_viewer:"#locus",region_search:"#region",candidate_gene_mapping:"#finemap",genome_browser:"#sequence",downloads:"#downloads"};
    if(i.tool==="tour"){startTour();return {opened:"tour"};}if(i.tool==="contribute"){window.WTM_contribute&&WTM_contribute("new");return {opened:i.tool};}if(i.tool==="join_group"){window.WTM_contribute&&WTM_contribute("join");return {opened:i.tool};}
    if(V[i.tool]){location.hash=V[i.tool];return {opened:i.tool};}const pn=P[i.tool];if(!pn)return {error:"unknown tool"};const g=tgGroupOf(pn);TG.grp=g;TG.pane=(pn==="asp"||pn==="kasp"||pn==="gear"||pn==="dgear")?"pcr":pn;location.hash="#"+g;setTimeout(()=>tTab(pn),80);return {opened:i.tool};}}];}
 /* ---------- Search that works without Claude (website, and fallback on the Claude page) ---------- */
@@ -5315,7 +5373,7 @@ function asLocalCore(q){
   if(tool&&!(P.chr&&P.from!=null)){asToolReply(tool);return;}
   if(/how many|summary|overview|statistics|\bstats?\b/.test(ql)&&!hasPlace&&!P.tokens.length&&!P.cls.size){
     const S=asTools().find(t=>t.name==="atlas_summary").execute({});const top=Object.entries(S.by_disease).sort((a,b)=>b[1]-a[1]).slice(0,8).map(([k,v])=>k+" "+fmtN(v)).join(", ");
-    asRich([fmtN(S.records)+" records in the atlas: "+Object.entries(S.by_class).sort((a,b)=>b[1]-a[1]).map(([k,v])=>k+" "+fmtN(v)).join(", ")+".","Largest traits: "+top+"."],[["Open the map and table",()=>{location.hash="#browse";}]]);return;}
+    asRich([fmtN(S.records)+" records in the atlas: "+Object.entries(S.by_class).sort((a,b)=>b[1]-a[1]).map(([k,v])=>k+" "+fmtN(v)).join(", ")+".","Largest traits: "+top+"."],[["Open the map and table",()=>{location.hash="#locus";}]]);return;}
   if(!hasPlace&&!P.tokens.length&&!P.cls.size){asRich(["I could not match that to a trait, a region, a record or a tool. Try a trait (“stripe rust”, “grain colour”), a gene, marker or study name (“Lr34”, “Fhb1”), a region (“2B 600-700 Mb”), or a tool (“Meta-QTL”, “primer design”, “allele-specific primer”, “KASP”, “GEAR”, “Dual-GEAR”)."],[["Guided tour",()=>asTools().find(x=>x.name==="open_tool").execute({tool:"tour"})]]);return;}
   const dset=P.traits.length?new Set(P.traits):null;let L=Object.values(st.reports);
   L=L.filter(r=>(!dset||dset.has(r.disease))&&(!P.chr||r.chr===P.chr)&&(!P.cls.size||P.cls.has(r.cls)));
@@ -5369,10 +5427,11 @@ async function asSend(){const inp=$("#asIn"),q=inp.value.trim();if(!q||AS.busy)r
 /* ---------- Guided tour ---------- */
 const TOUR=[
  ["#browse","nav.tabs","Welcome to WheatBase version 1: a physical atlas of published wheat trait loci. Positions are shown on the Chinese Spring reference genome, IWGSC RefSeq v2.1, and can be switched to RefSeq v1.0 or to 13 other wheat cultivar genomes. These tabs open the main sections."],
- ["#browse","#ideo","The chromosome map shows every locus of the chosen traits on the 21 chromosomes. Hover a mark for its name; click a chromosome to zoom."],
- ["#browse","#trBtn","Choose one trait, several, or all traits here. The map and the records table follow your choice."],
- ["#browse","#q","Search by locus, gene, marker or study, and narrow by chromosome, class or position."],
- ["#browse","#tbl","The records table lists each locus with its position, resistance source, country and study. Click a row for the full record and its evidence."],
+ ["#browse","#plantSvg","Home shows the wheat plant. Hover a part (spike, grain, leaves, stem and tillers, roots, flowering time, abiotic stress or the whole plant) to see the loci linked to it; click to open them in the Locus viewer."],
+ ["#locus","#ideo","The Locus viewer (Genetic tools) draws the chromosome map: it shows every locus of the chosen traits on the 21 chromosomes. Hover a mark for its name; click a chromosome to zoom."],
+ ["#locus","#trBtn","Choose one trait, several, or all traits here. The map and the records table follow your choice."],
+ ["#locus","#q","Search by locus, gene, marker or study, and narrow by chromosome, class or position."],
+ ["#locus","#tbl","The records table lists each locus with its position, resistance source, country and study. Click a row for the full record and its evidence."],
  ["#genetic","[data-gid='sgene']","Genetic tools start with the Major genes explorer: named genes per chromosome, their species of origin, susceptibility genes, wild-origin loci and the R gene catalogue."],
  ["#genetic","[data-gid='pmq']","Meta-QTL clusters the mapped QTL into consensus regions directly on the physical map, with validation by GWAS and a View figure for each region."],
  ["#genetic","[data-gid='pmg']","Meta-GWAS combines published marker-trait associations into regions supported by independent studies."],
@@ -5549,10 +5608,10 @@ function cardHTML(id){
   ${tr.length>8?`<p class="small muted" style="margin:2px 0 0">and ${fmt(tr.length-8)} more traits</p>`:""}
   <div class="pi-sub">Where they lie <span class="muted small">(homoeologous groups 1 to 7, ${esc(S.asm)})</span></div>${chart(o)}
   <div class="pi-leg"><span><i style="background:${GCOL.A}"></i>A genome</span><span><i style="background:${GCOL.B}"></i>B genome</span><span><i style="background:${GCOL.D}"></i>D genome</span></div>
-  <button type="button" class="btn primary pi-go" data-part="${id}"${o.names.length?"":" disabled"}>${sel?"Drawn on the genome view \u2713":"Draw these loci on the genome view"}</button>`;}
+  <button type="button" class="btn primary pi-go" data-part="${id}"${o.names.length?"":" disabled"}>${sel?"Shown in the Locus viewer \u2713":"Show these loci in the Locus viewer"}</button>`;}
 function listHTML(){
   const S=stats(),mx=Math.max(1,...PARTS.map(p=>S.P[p.id].n));
-  return `<p class="pi-hint">Hover a part of the plant to see the loci linked to it. Click a part to draw its loci on the genome view below.</p><ul class="pi-list">`+
+  return `<p class="pi-hint">Hover a part of the plant to see the loci linked to it. Click a part to open its loci in the Locus viewer (genome view and records).</p><ul class="pi-list">`+
     PARTS.map(p=>`<li><button type="button" class="pi-row${SELP===p.id?" sel":""}" data-part="${p.id}"><span class="dot" style="background:${p.col}"></span><span class="nm">${esc(p.name)}</span><span class="bar"><i style="width:${Math.max(2,S.P[p.id].n/mx*100).toFixed(1)}%;background:${p.col}"></i></span><b>${fmt(S.P[p.id].n)}</b></button></li>`).join("")+
     `</ul><p class="small muted pi-note">Each trait is assigned to the plant part where it is mainly expressed or measured, so every locus is counted once.</p>`;}
 function render(){const el=document.getElementById("plantInfo");if(!el)return;try{el.innerHTML=CUR?cardHTML(CUR):listHTML();}catch(e){el.innerHTML='<p class="muted small">The plant-part summary could not be drawn.</p>';}}
@@ -5565,7 +5624,8 @@ function apply(id){
   ["#q","#fChr","#fFrom","#fTo"].forEach(s=>{const e=document.querySelector(s);if(e)e.value="";});
   if(window.WTM_clsSel){window.WTM_clsSel.clear();window.WTM_clsSync&&window.WTM_clsSync();}
   st.dOn=new Set(names);renderLegend();renderTable();
-  const t=document.getElementById("ideo");if(t&&t.scrollIntoView)t.scrollIntoView({behavior:"smooth",block:"center"});}
+  if(location.hash!=="#locus")location.hash="#locus";
+  setTimeout(()=>{window.scrollTo(0,0);},60);}
 function pick(id){show(id);apply(id);}
 function same(a,b){if(a.length!==b.size)return false;for(const n of a)if(!b.has(n))return false;return true;}
 window.plantSync=function(){

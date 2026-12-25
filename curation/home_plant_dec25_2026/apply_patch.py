@@ -10,7 +10,7 @@ css = (here/"plant.css").read_text(encoding="utf-8")
 js = (here/"plant_ui.js").read_text(encoding="utf-8")
 
 markup = ('<!-- plant:start -->\n<div class="panel plantpanel" id="plantPanel">\n'
- '  <h2>Loci by plant part <span class="muted small">· hover a part of the wheat plant to see the loci linked to it, click to draw them on the genome view</span></h2>\n'
+ '  <h2>Loci by plant part <span class="muted small">· hover a part of the wheat plant to see the loci linked to it, click to open them in the Locus viewer</span></h2>\n'
  '  <div class="plantrow"><div class="plantfig">' + svg + '</div><div class="plantinfo" id="plantInfo" aria-live="polite"></div></div>\n</div>\n<!-- plant:end -->')
 
 def swap(s, start, end, new, anchor_after=None, anchor_before=None):

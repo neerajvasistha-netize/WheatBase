@@ -89,10 +89,10 @@ function cardHTML(id){
   ${tr.length>8?`<p class="small muted" style="margin:2px 0 0">and ${fmt(tr.length-8)} more traits</p>`:""}
   <div class="pi-sub">Where they lie <span class="muted small">(homoeologous groups 1 to 7, ${esc(S.asm)})</span></div>${chart(o)}
   <div class="pi-leg"><span><i style="background:${GCOL.A}"></i>A genome</span><span><i style="background:${GCOL.B}"></i>B genome</span><span><i style="background:${GCOL.D}"></i>D genome</span></div>
-  <button type="button" class="btn primary pi-go" data-part="${id}"${o.names.length?"":" disabled"}>${sel?"Drawn on the genome view \u2713":"Draw these loci on the genome view"}</button>`;}
+  <button type="button" class="btn primary pi-go" data-part="${id}"${o.names.length?"":" disabled"}>${sel?"Shown in the Locus viewer \u2713":"Show these loci in the Locus viewer"}</button>`;}
 function listHTML(){
   const S=stats(),mx=Math.max(1,...PARTS.map(p=>S.P[p.id].n));
-  return `<p class="pi-hint">Hover a part of the plant to see the loci linked to it. Click a part to draw its loci on the genome view below.</p><ul class="pi-list">`+
+  return `<p class="pi-hint">Hover a part of the plant to see the loci linked to it. Click a part to open its loci in the Locus viewer (genome view and records).</p><ul class="pi-list">`+
     PARTS.map(p=>`<li><button type="button" class="pi-row${SELP===p.id?" sel":""}" data-part="${p.id}"><span class="dot" style="background:${p.col}"></span><span class="nm">${esc(p.name)}</span><span class="bar"><i style="width:${Math.max(2,S.P[p.id].n/mx*100).toFixed(1)}%;background:${p.col}"></i></span><b>${fmt(S.P[p.id].n)}</b></button></li>`).join("")+
     `</ul><p class="small muted pi-note">Each trait is assigned to the plant part where it is mainly expressed or measured, so every locus is counted once.</p>`;}
 function render(){const el=document.getElementById("plantInfo");if(!el)return;try{el.innerHTML=CUR?cardHTML(CUR):listHTML();}catch(e){el.innerHTML='<p class="muted small">The plant-part summary could not be drawn.</p>';}}
@@ -105,7 +105,8 @@ function apply(id){
   ["#q","#fChr","#fFrom","#fTo"].forEach(s=>{const e=document.querySelector(s);if(e)e.value="";});
   if(window.WTM_clsSel){window.WTM_clsSel.clear();window.WTM_clsSync&&window.WTM_clsSync();}
   st.dOn=new Set(names);renderLegend();renderTable();
-  const t=document.getElementById("ideo");if(t&&t.scrollIntoView)t.scrollIntoView({behavior:"smooth",block:"center"});}
+  if(location.hash!=="#locus")location.hash="#locus";
+  setTimeout(()=>{window.scrollTo(0,0);},60);}
 function pick(id){show(id);apply(id);}
 function same(a,b){if(a.length!==b.size)return false;for(const n of a)if(!b.has(n))return false;return true;}
 window.plantSync=function(){
