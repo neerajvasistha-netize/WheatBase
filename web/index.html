@@ -1371,6 +1371,11 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 .mgcard.green>.mgnews>li{display:flex;flex-direction:column;justify-content:center}
 .mgmain.fit-m .mgside>.mgres{flex:none}
 .mgmain.fit-m .mgcard.green>.mgnews{flex:none}
+/*foot-balance*/
+@media (min-width:901px){.foot-grid{grid-template-columns:minmax(0,.95fr) minmax(0,.95fr) minmax(0,1.6fr);column-gap:28px}}
+@media (min-width:901px) and (max-width:1180px){.foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foot-grid>div:nth-child(3){grid-column:1/-1}}
+.foot-links{display:flex;flex-wrap:wrap;gap:4px 14px}
+.foot-links a{margin-right:0;white-space:nowrap}
 </style><!-- plant-css:end -->
 </head>
 <body>
