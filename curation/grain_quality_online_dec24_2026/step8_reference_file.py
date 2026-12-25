@@ -92,7 +92,8 @@ def flags(r, sid):
     if why.startswith('the source file and the paper do not match'): f.append('source file and paper do not match')
     if not doi_of(sid): f.append('DOI not known in full')
     if r.get('trait_kind') == 'named' and not r['source'].startswith(('MG_', 'SX_')): f.append('trait text stored with the record is a text fragment')
-    if r['grade'] == 'D': f.append('position: chromosome only')
+    if not (num(r.get('peak')) or num(r.get('start'))): f.append('position: chromosome only')
+    elif re.search(r'TraesCS[1-7][ABD]0[123]G\d{6,7}', (r.get('name') or '') + ' ' + (r.get('marker') or '')): f.append('placed at the gene named by the record')
     return '; '.join(f)
 
 rows = []
@@ -135,7 +136,7 @@ for sid in sorted(bysrc, key=lambda s: (-len(bysrc[s]), s)):
         'Table or file location of the loci': '; '.join(l for l, _ in locs.most_common(6)),
         'Trait wording stored with the records': '; '.join('%s (%d)' % (l, n) for l, n in labels.most_common(4)),
         'Example loci': '; '.join(x['Locus name as stored'] for x, _ in rs[:4]),
-        'Flags': '; '.join(sorted({f for x, _ in rs for f in x['Flags'].split('; ') if f and f != 'position: chromosome only'})),
+        'Flags': '; '.join(sorted({f for x, _ in rs for f in x['Flags'].split('; ') if f and f not in ('position: chromosome only', 'placed at the gene named by the record')})),
     })
 assert sum(p['Grain quality records left'] for p in papers) == 807 and len(papers) == 106
 
@@ -210,7 +211,8 @@ lines += [('Supplementary or closed-access table not available, or the table doe
           ('', None), ('How to use', 'h'),
           ('Sheet By paper: one row per paper, with the DOI link, what would resolve it, where the loci sit in the paper and the trait wording the records carry now.', None),
           ('Sheet Records: one row per locus with its position, marker, PVE, the table or sheet of the paper it came from, and the full atlas note.', None),
-          ('Position columns are in Mb on the assembly named in the next column; grade D means the chromosome is known and the position is not yet placed.', None),
+          ('Position columns are in Mb on the assembly named in the next column. A record with no position is known to the chromosome only; records named by a gene ID carry the position of that gene (grade B since 25 Dec 2026).', None),
+          ('Type TG means trait-linked gene: the record is a gene-model ID only (for example TraesCS1D02G009500), placed at that gene and kept apart from QTL, MTA, QTN and major-gene records.', None),
           ('The Zotero file WheatBase_unresolved_807_papers.bib holds the papers of these records (File > Import, then Find Available PDF).', None),
           ('Two papers have no usable DOI in the atlas (EX_10_1371_JOURNAL and EX_10_4141_CJPS0820_TXT); they are in By paper with what is known and are not in the .bib file.', None),
           ('', None), ('Sources of the data', 'h'),
