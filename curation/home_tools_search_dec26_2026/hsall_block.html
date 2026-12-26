@@ -1,0 +1,147 @@
+<style id="hsall-css">
+html body #hsRes{position:fixed;z-index:61;box-sizing:border-box;min-width:300px;max-height:min(72vh,600px);overflow:auto;padding:6px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);box-shadow:0 14px 38px rgba(8,24,18,.28)}
+html body #hsRes[hidden]{display:none}
+#hsRes .hsr-h{display:flex;align-items:center;gap:8px;padding:9px 10px 4px;font:800 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#hsRes .hsr-h em{margin-left:auto;font:600 11px/1 var(--body);font-style:normal;letter-spacing:0;text-transform:none}
+#hsRes .hsr{display:flex;align-items:center;gap:11px;width:100%;padding:7px 10px;border:0;border-radius:10px;background:transparent;color:inherit;text-align:left;cursor:pointer;font:inherit}
+#hsRes .hsr:hover,#hsRes .hsr.on,#hsRes .hsr:focus-visible{background:var(--accent-soft);outline:0}
+#hsRes .hsr-i{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;color:var(--ic,var(--accent));background:color-mix(in srgb,var(--ic,var(--accent)) 12%,var(--surface))}
+#hsRes .hsr-i svg{width:19px;height:19px}
+#hsRes .hsr-t{min-width:0;flex:1}
+#hsRes .hsr-t b{display:block;font:700 13.5px/1.25 var(--body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hsRes .hsr-t small{display:block;font:400 12px/1.3 var(--body);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hsRes .hsr-n{flex:none;font:700 11.5px/1 var(--body);color:var(--muted);background:var(--chrom);border-radius:999px;padding:4px 8px}
+#hsRes mark{background:color-mix(in srgb,var(--accent) 38%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+#hsRes .hsr-e{padding:12px 12px 10px;color:var(--muted);font-size:13px}
+#hsRes .c-gen{--ic:#0f7a4f}#hsRes .c-gnm{--ic:#1a74a0}#hsRes .c-res{--ic:#a3701a}#hsRes .c-tsk{--ic:#c2452d}#hsRes .c-trt{--ic:#6b4e9e}#hsRes .c-rec{--ic:#4a6e22}#hsRes .c-pap{--ic:#a63d2a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #hsRes .c-gen{--ic:#5cc28e}:root:not([data-theme="light"]) #hsRes .c-gnm{--ic:#6bb8dc}:root:not([data-theme="light"]) #hsRes .c-res{--ic:#e3b341}:root:not([data-theme="light"]) #hsRes .c-tsk{--ic:#f2847c}:root:not([data-theme="light"]) #hsRes .c-trt{--ic:#b79df0}:root:not([data-theme="light"]) #hsRes .c-rec{--ic:#a8d26a}:root:not([data-theme="light"]) #hsRes .c-pap{--ic:#f2847c}}
+:root[data-theme="dark"] #hsRes .c-gen{--ic:#5cc28e}:root[data-theme="dark"] #hsRes .c-gnm{--ic:#6bb8dc}:root[data-theme="dark"] #hsRes .c-res{--ic:#e3b341}:root[data-theme="dark"] #hsRes .c-tsk{--ic:#f2847c}:root[data-theme="dark"] #hsRes .c-trt{--ic:#b79df0}:root[data-theme="dark"] #hsRes .c-rec{--ic:#a8d26a}:root[data-theme="dark"] #hsRes .c-pap{--ic:#f2847c}
+</style>
+<div id="hsRes" role="listbox" aria-label="Search results" hidden></div>
+<script id="hsall-js">
+/* Header search, scope "Everything": live results for tools and pages, traits, named genes, loci and records, papers,
+   with a genome-browser lookup and the assistant as last rows. Records are matched on locus name, marker, source and trait. */
+(function(){
+  var form=document.getElementById("mgsForm"),inp=document.getElementById("mgsIn"),sc=document.getElementById("mgsScope"),pop=document.getElementById("hsRes"),sug=document.getElementById("hsSug");
+  if(!form||!inp||!sc||!pop)return;
+  function esc2(t){return String(t==null?"":t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function lc(t){return String(t==null?"":t).toLowerCase();}
+  function mark(t,q){t=String(t==null?"":t);var i=lc(t).indexOf(q);if(!q||i<0)return esc2(t);return esc2(t.slice(0,i))+"<mark>"+esc2(t.slice(i,i+q.length))+"</mark>"+esc2(t.slice(i+q.length));}
+  function nf(n){return Number(n).toLocaleString("en-US");}
+  var GENEC={DG:1,CG:1,SG:1};
+  /* tools and pages: icon and extra search words for each */
+  var KW={locus:["map","map","locus loci records table genome view chromosome ideogram"],pmq:["mqtl","","meta qtl consensus"],pmg:["mgwas","","meta gwas hotspot"],pmi:["layers","","mega locus overlap shared regions"],
+    region:["ruler","","interval region coordinates window"],finemap:["cand","","candidate gene fine mapping"],markers:["pin","","marker snp ssr kasp flanking"],anno:["tag","","annotate gwas qtl hits"],
+    sgene:["star","","major genes named cloned designated gene explorer"],sequence:["helix","","genome browser blast sequence fasta align"],seqkit:["seqdoc","","sequence toolkit reverse complement translate gc orf"],
+    genes:["gene","","gene annotation traescs models"],pcr:["pcr","","primer pcr kasp gear amplify design"],caps:["scissors","","caps enzyme restriction digest cleaved"],conv:["swap","","coordinate converter liftover v1.0 v2.1 refseq"],
+    enrich:["bars","","enrichment go kegg"],netmap:["net","","network response map"],expr:["heat","","expression deg rna-seq transcript"],mirfind:["hairpin","","mirna microrna"],mirtgt:["mirtgt","","mirna target"],
+    promo:["promo","","promoter cis element"],vigs:["leaf","","vigs higs silencing rnai"],crispr:["crispr","","crispr guide grna cas9 pam"]};
+  var PAGES=[["Home","v:browse","home","Page","home start"],["Papers to curate","v:papers","book","Page","papers list curation"],["Downloads","v:downloads","download","Page","download data csv files"],["About and changes","v:about","info","Page","about news changes release"],
+    ["Contribute data","a:contribute","filepl","Page","contribute add record submit proof"],["How to cite","a:cite","quote","Page","cite citation reference"],["Data use","a:use","shield","Page","licence license data use terms"],["Curation notice","a:notice","alert","Page","curation notice"],["Guided tour","a:tour","compass","Page","tour help guide"]];
+  function toolList(){
+    var out=[],G=(typeof TG!=="undefined"&&TG.G)?TG.G:null;
+    if(G)["genetic","genomic"].forEach(function(g){(G[g]&&G[g].items||[]).forEach(function(it){var k=KW[it[2]]||["search","",""],code=(it[1]==="view"?"v:":"t:"+g+":")+it[2];
+      out.push({label:it[0],code:code,icon:k[0],grp:G[g].title,cat:g==="genetic"?"gen":"gnm",hay:lc(it[0]+" "+k[2])});});});
+    PAGES.forEach(function(p){out.push({label:p[0],code:p[1],icon:p[2],grp:p[3],cat:"res",hay:lc(p[0]+" "+p[4])});});
+    return out;}
+  /* record index, rebuilt when the number of records changes */
+  var IX={n:-1},SH={};
+  function index(){var R=st.reports,keys=Object.keys(R);if(IX.n===keys.length)return IX;
+    var arr=new Array(keys.length),nm=new Array(keys.length),tc={};
+    for(var i=0;i<keys.length;i++){var r=R[keys[i]];arr[i]=r;nm[i]=lc((r.name||"")+" "+(r.marker||""));tc[r.disease]=(tc[r.disease]||0)+1;}
+    IX={n:keys.length,arr:arr,nm:nm,tc:tc};SH={};return IX;}
+  function srcHay(k){var v=SH[k];if(v===undefined){var s=st.sources&&st.sources[k];v=SH[k]=lc(k+" "+(s?(s.short||"")+" "+(s.citation||""):""));}return v;}
+  function tokensOk(h,q){var t=q.split(/\s+/);for(var i=0;i<t.length;i++)if(h.indexOf(t[i])<0)return false;return true;}
+  function search(qraw){
+    var q=lc(qraw.trim()),res={q:q,tools:[],traits:[],genes:[],locs:[],papers:[],nRec:0,nPapers:0,nPapCur:0};
+    if(q.length<2)return res;
+    res.tools=toolList().filter(function(t){return tokensOk(t.hay,q);}).sort(function(a,b){return (lc(a.label).indexOf(q)===0?0:1)-(lc(b.label).indexOf(q)===0?0:1);}).slice(0,5);
+    var ix=index(),tset={};
+    var dis=(typeof DIS!=="undefined")?DIS:[];
+    dis.forEach(function(d){var n=lc(d[0]);if(n.indexOf(q)>=0||(typeof traitMatch==="function"&&traitMatch(q,d[0])))tset[d[0]]=1;});
+    res.traits=Object.keys(tset).filter(function(n){return ix.tc[n];}).sort(function(a,b){var pa=lc(a).indexOf(q)===0?0:1,pb=lc(b).indexOf(q)===0?0:1;return pa-pb||ix.tc[b]-ix.tc[a];}).slice(0,5).map(function(n){return {name:n,n:ix.tc[n]};});
+    var gm={},lm={};
+    for(var i=0;i<ix.arr.length;i++){var r=ix.arr[i],hit=ix.nm[i].indexOf(q)>=0,any=hit;
+      if(!any){any=!!tset[r.disease]||srcHay(r.source).indexOf(q)>=0;}
+      if(!any)continue;res.nRec++;
+      if(hit){var k=lc(r.name),m=GENEC[r.cls]?gm:lm;var e=m[k];if(!e)e=m[k]={name:r.name,n:0,dis:{},chr:{},cls:r.cls};e.n++;e.dis[r.disease]=1;if(r.chr)e.chr[r.chr]=1;}}
+    function fin(m,skip){return Object.keys(m).filter(function(k){return !skip||!skip[k];}).map(function(k){return m[k];}).sort(function(a,b){var pa=lc(a.name).indexOf(q)===0?0:1,pb=lc(b.name).indexOf(q)===0?0:1;return pa-pb||b.n-a.n||a.name.length-b.name.length;});}
+    res.genes=fin(gm).slice(0,4);res.locs=fin(lm,gm).slice(0,5);
+    var S=st.sources||{};
+    Object.keys(S).forEach(function(k){if(srcHay(k).indexOf(q)>=0){res.nPapers++;if(res.papers.length<4)res.papers.push(k);}});
+    var P=st.papers?Object.values(st.papers):[];
+    P.forEach(function(p){if(tokensOk(lc([p.authors,p.title,p.journal].join(" ")),q))res.nPapCur++;});
+    return res;}
+  function icon(n){return '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mgi-'+n+'"/></svg>';}
+  function row(cat,ic,title,sub,k,v,n){return '<button type="button" class="hsr c-'+cat+'" role="option" data-k="'+k+'" data-v="'+esc2(v)+'"><span class="hsr-i">'+icon(ic)+'</span><span class="hsr-t"><b>'+title+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</span>'+(n!=null?'<span class="hsr-n">'+n+'</span>':'')+'</button>';}
+  function head(t,extra){return '<div class="hsr-h">'+t+(extra?'<em>'+extra+'</em>':'')+'</div>';}
+  function citeTail(k){var s=st.sources[k]||{},c=String(s.citation||"");var i=c.indexOf(")");return c.slice(i>=0?i+1:0).replace(/^[\s.,:;]+/,"");}
+  function genomeLike(q){return /^(traescs|chr)?[1-7][abd]?\d{0,2}[a-z]?\d{0,6}$/i.test("x")||/^traescs/i.test(q)||/^(chr)?[1-7][abd]\s*[:_ ]\s*[\d.,]+(\s*[-–]\s*[\d.,]+)?(\s*mb)?$/i.test(q)||/^[1-7][abd]:/i.test(q);}
+  function render(qraw){
+    var q=lc(qraw.trim()),r=search(qraw),h="";
+    var glike=genomeLike(q.replace(/\s+/g," "));
+    function gRow(){return row("gnm","helix",'Look up “'+esc2(qraw.trim())+'” in the Genome browser','Gene, marker, region or sequence (with BLAST)',"genome",qraw.trim());}
+    if(glike)h+=head("Genome")+gRow();
+    if(r.tools.length){h+=head("Tools and pages");r.tools.forEach(function(t){h+=row(t.cat,t.icon,mark(t.label,q),esc2(t.grp),"tool",t.code);});}
+    if(r.traits.length){h+=head("Traits");r.traits.forEach(function(t){h+=row("trt","leaf",mark(t.name,q),"Show these loci in the Map viewer","trait",t.name,nf(t.n));});}
+    if(r.genes.length){h+=head("Named and cloned genes");r.genes.forEach(function(g){var d=Object.keys(g.dis);h+=row("gen","star",mark(g.name,q),esc2(d.slice(0,2).join(", ")+(d.length>2?" +"+(d.length-2):"")+(Object.keys(g.chr).length?" · "+Object.keys(g.chr).slice(0,3).join(", "):"")),"rec",g.name,g.n>1?"×"+g.n:null);});}
+    if(r.locs.length){h+=head("Loci and records");r.locs.forEach(function(g){var d=Object.keys(g.dis);h+=row("rec","pin",mark(g.name,q),esc2(g.cls+" · "+d.slice(0,2).join(", ")+(d.length>2?" +"+(d.length-2):"")+(Object.keys(g.chr).length?" · "+Object.keys(g.chr).slice(0,3).join(", "):"")),"rec",g.name,g.n>1?"×"+g.n:null);});}
+    if(r.nRec){h+=row("rec","table",'Open all '+nf(r.nRec)+' matching records','In the Map viewer: genome view and records table',"recs",qraw.trim());}
+    if(r.papers.length||r.nPapCur){h+=head("Papers",r.nPapers?nf(r.nPapers)+" in the atlas":"");
+      r.papers.forEach(function(k){var s=st.sources[k]||{};h+=row("pap","book",mark(s.short||k,q),esc2(citeTail(k).slice(0,110)),"paper",k);});
+      if(r.nPapCur)h+=row("pap","book",nf(r.nPapCur)+' in the Papers to curate list','Open the list with this search',"paplist",qraw.trim());}
+    if(!glike)h+=head("Elsewhere")+gRow();
+    h+=row("res","chat",'Ask the assistant: “'+esc2(qraw.trim())+'”','Plain-language questions about the atlas',"ask",qraw.trim());
+    return {html:h,res:r,glike:glike};}
+  var cur=-1,tmr=null,last="";
+  function place(){var r=form.getBoundingClientRect();pop.style.left=Math.max(8,r.left)+"px";pop.style.top=(r.bottom+6)+"px";pop.style.width=Math.min(Math.max(r.width,360),window.innerWidth-16)+"px";}
+  function hide(){pop.hidden=true;cur=-1;}
+  function items(){return [].slice.call(pop.querySelectorAll(".hsr"));}
+  function hl(i){var b=items();if(!b.length)return;if(i<0)i=b.length-1;if(i>=b.length)i=0;b.forEach(function(x,j){x.classList.toggle("on",j===i);});cur=i;if(b[i].scrollIntoView)b[i].scrollIntoView({block:"nearest"});}
+  function update(){
+    var q=inp.value.trim();
+    if(sc.value!=="all"||q.length<2){hide();return;}
+    if(typeof st==="undefined"||!st.reports||!Object.keys(st.reports).length){hide();return;}
+    var o=render(q);pop.innerHTML=o.html;place();pop.hidden=false;cur=-1;last=q;if(sug)sug.hidden=true;}
+  function openRecords(v){try{var i=document.getElementById("q");if(i){i.value=v;i.dispatchEvent(new Event("input",{bubbles:true}));}}catch(e){}
+    if(location.hash!=="#locus"){if(window.WTM_locusDefault&&location.hash!=="#locus")window.WTM_locusDefault();location.hash="#locus";}setTimeout(function(){window.scrollTo(0,0);},60);}
+  function openTrait(name){try{["#q","#fChr","#fFrom","#fTo","#fGrade","#fCur"].forEach(function(s){var e=document.querySelector(s);if(e)e.value="";});st.mapD=null;
+      if(window.WTM_clsSel){window.WTM_clsSel.clear();window.WTM_clsSync&&window.WTM_clsSync();}
+      st.dOn=new Set([name]);renderLegend();renderTable();
+      var rw=document.getElementById("recWrap"),sb=document.getElementById("showRec");if(rw&&rw.hidden){rw.hidden=false;if(sb){sb.textContent="Hide records";sb.setAttribute("aria-expanded","true");}}}catch(e){}
+    if(location.hash!=="#locus")location.hash="#locus";setTimeout(function(){window.scrollTo(0,0);},60);}
+  function openGenome(q){location.hash="#sequence";var n=0;(function t(){var i=document.getElementById("gbQ"),b=document.getElementById("gbFind");if(i&&b&&i.offsetParent){i.value=q;b.click();window.scrollTo(0,0);return;}if(n++<40)setTimeout(t,60);})();}
+  function openPapers(q){var p=document.getElementById("pq");if(p){p.value=q;p.dispatchEvent(new Event("input",{bubbles:true}));}location.hash="#papers";setTimeout(function(){window.scrollTo(0,0);},60);}
+  function ask(q){var fab=document.getElementById("asPanel");if(!fab||fab.hidden){var f=document.querySelector(".as-fab");if(f)f.click();}
+    setTimeout(function(){var i=document.getElementById("asIn"),f=document.getElementById("asF");if(i&&f){i.value=q;if(f.requestSubmit)f.requestSubmit();else f.dispatchEvent(new Event("submit",{cancelable:true,bubbles:true}));}},140);}
+  function act(k,v){hide();
+    if(k==="tool"){if(window.WTM_go){if(v==="v:browse"){location.hash="#browse";window.scrollTo(0,0);}else window.WTM_go(v);}}
+    else if(k==="trait")openTrait(v);else if(k==="rec"||k==="recs"||k==="paper")openRecords(v);
+    else if(k==="genome")openGenome(v);else if(k==="paplist")openPapers(v);else if(k==="ask")ask(v);}
+  window.WTM_searchAll=function(q){hide();var o=render(q),r=o.res,t=lc(q);
+    if(o.glike){openGenome(q);return;}
+    if(/\?\s*$/.test(q)||q.split(/\s+/).length>=6){ask(q);return;}
+    if(r.tools.length&&lc(r.tools[0].label)===t){act("tool",r.tools[0].code);return;}
+    if(r.nRec){openRecords(q);return;}
+    if(r.traits.length){openTrait(r.traits[0].name);return;}
+    if(r.tools.length){act("tool",r.tools[0].code);return;}
+    if(r.nPapCur){openPapers(q);return;}
+    openGenome(q);};
+  inp.addEventListener("input",function(){clearTimeout(tmr);if(!inp.value.trim()){hide();return;}tmr=setTimeout(update,140);});
+  inp.addEventListener("focus",function(){if(inp.value.trim().length>=2&&sc.value==="all")update();});
+  sc.addEventListener("change",function(){if(sc.value==="all")update();else hide();});
+  inp.addEventListener("keydown",function(e){
+    if(pop.hidden)return;
+    if(e.key==="ArrowDown"){e.preventDefault();hl(cur+1);}
+    else if(e.key==="ArrowUp"){e.preventDefault();hl(cur-1);}
+    else if(e.key==="Enter"&&cur>=0){var b=items()[cur];if(b){e.preventDefault();e.stopPropagation();act(b.getAttribute("data-k"),b.getAttribute("data-v"));}}
+    else if(e.key==="Escape"){hide();}});
+  form.addEventListener("submit",function(){clearTimeout(tmr);hide();},true);
+  pop.addEventListener("mousedown",function(e){if(e.target.closest(".hsr"))e.preventDefault();});
+  pop.addEventListener("click",function(e){var b=e.target.closest(".hsr");if(b)act(b.getAttribute("data-k"),b.getAttribute("data-v"));});
+  pop.addEventListener("mousemove",function(e){var b=e.target.closest(".hsr");if(b){var i=items().indexOf(b);if(i!==cur)hl(i);}});
+  document.addEventListener("mousedown",function(e){if(!pop.hidden&&e.target!==inp&&!pop.contains(e.target)&&e.target!==sc)hide();});
+  window.addEventListener("resize",function(){if(!pop.hidden)place();});
+  window.addEventListener("scroll",function(e){if(!pop.hidden&&!pop.contains(e.target))hide();},{passive:true,capture:true});
+})();
+</script>
