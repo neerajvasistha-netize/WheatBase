@@ -5,6 +5,7 @@ import json,os,re,csv,collections,unicodedata
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.abspath(os.path.join(HERE,'..','..','..'))
 META=json.load(open(HERE+'/crossref_meta_batch2.json')); REC=json.load(open(ROOT+'/web/seed_mg05.json'))
 TXT='/home/claude/work/sutexts/'  # full texts read in this session (open PMC copies); a paper without one was read from its abstract only
+DL='/mnt/user-data/uploads/Downloads/WheatBase/Susceptibility_Genes_Papers/_text/'  # texts extracted from the PDFs and supplements the owner downloaded (26 Dec 2026, evening)
 def clean(s): return str(s).replace('\u2010','-').replace('\u2011','-').replace('&amp;','&').replace('\u2009',' ')
 PUB={'10.1111':'Wiley','10.1007':'Springer Nature','10.1038':'Springer Nature','10.1016':'Elsevier','10.1093':'Oxford University Press','10.1104':'American Society of Plant Biologists (OUP)','10.1094':'American Phytopathological Society',
      '10.3390':'MDPI (open access)','10.3389':'Frontiers (open access)','10.1186':'BMC (open access)','10.1126':'AAAS (Science)','10.1021':'American Chemical Society','10.15252':'EMBO Press'}
@@ -14,9 +15,12 @@ for r in REC['reports']:
     by_doi[d].append(r)
 def has_text(d):
     f=TXT+d.replace('/','_')+'.txt'
-    return os.path.exists(f) and os.path.getsize(f)>5000
+    if os.path.exists(f) and os.path.getsize(f)>5000: return True
+    k=d.replace('/','_')+'.txt'
+    return os.path.isdir(DL) and any(n.endswith('_'+k) and os.path.getsize(DL+n)>5000 for n in os.listdir(DL))
 rows=[]
 def add(d,gene,trait,status,need,priority):
+    if has_text(d) and priority.startswith('1'): priority='3 (read in full, decision unchanged)'  # a not-added gene whose paper was downloaded and read
     m=META[d]; au=m['authors'][0][0]+' et al.' if len(m['authors'])>1 else m['authors'][0][0]
     rows.append({'publisher':PUB.get(d.split('/')[0],'other'),'priority':priority,'gene':gene,'trait':trait,'first_author_year':f"{au} ({m['year']})",'title':clean(m['title']),'journal':clean(m['journal']),
                  'doi':d,'link':'https://doi.org/'+d,'status_in_atlas':status,'full_text_read_here':'yes' if has_text(d) else 'no (abstract only)','what_the_download_would_settle':need})

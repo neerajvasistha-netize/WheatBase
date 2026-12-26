@@ -70,3 +70,47 @@ Reference list for the papers that would settle chromosomes, gene IDs or missing
 
 ## Tools and versions (accessed 26 Dec 2026)
 Python 3.13.18; Playwright for Python 1.63.0 with Chromium 158.0.8127.88; NCBI E-utilities; Europe PMC REST; Crossref REST; OpenAlex; git 2.43.0.
+
+# Batch 2, stage 2 (26 Dec 2026, evening): full texts of the papers the owner downloaded
+
+Owner's request: some of the susceptibility gene papers were downloaded (PDF, with supplementary files); update every related section of the atlas.
+
+## What was read
+- 43 papers and 14 supplementary files (Word and Excel) in `Downloads/WheatBase/Susceptibility_Genes_Papers`. The text was extracted on the owner's Mac (Python 3.10.12, poppler pdftotext 22.02.0,
+  pypdf 7.2.0, openpyxl 3.1.5, python-docx 1.2.0) and read in the workspace (Python 3.13.18, poppler pdftotext 24.02.0, LibreOffice 24.2.7.2 for converted office files).
+- Every record of those papers was compared with the full text: gene name and copy, chromosome, IWGSC gene model, evidence sentence and grade. A chromosome or gene ID was added only where the text of the paper ties
+  the named gene to it (a chromosome that comes from the gene name itself, as for Ta7ANPR1, is allowed and says so in the record note). Records stay without a chromosome when the paper gives none.
+  A gene model is used for placement only when it is an IWGSC v1.1 high-confidence gene on the chromosome the paper states; low-confidence or v1.0 (01G) IDs are written in the note and the record stays chromosome-only.
+- `batch2/add_susceptibility_genes_batch2.py` was extended and re-run. Record IDs are stable: the first copy of a split gene keeps its old ID, the other copies are new (`SU-0132` to `SU-0153`).
+  The run prints "ids kept 118, new ids 22, old ids no longer used []". Batch 2 is now 140 records (`SU-0014` to `SU-0153`); with batch 1 the atlas holds 153 susceptibility related gene records.
+- The record count in each `PA_SU_*` paper entry note is refreshed by the same script (`web/seed_ab01.json`, and `web/fast/papers.json` for the page).
+
+## Changes by gene
+| Change | Genes |
+|---|---|
+| One record per sub-genome copy (was one record for the gene) | TaEDR1 (1A, 1B, 1D); TaRsfS (5A, 5B, 5D; powdery mildew and stripe rust); TaPsIPK1 (6A, 6B, 6D); TaWRKY19 (2A, 2B grade A, 2D grade B); TaWRKY27 (3A, 3B, 3D); TaSTP3 (2A, 2B, 2D); TaSTP6 (2A, 2B, 2D); TaCSN5 stripe rust (2A, 2B, 2D); TaNFXL1 (7A, 7B, 7D); TaPDIL5-1 (4A, 4B, 4D) |
+| Placed at the gene model named in the paper | TaPsbP4A-1 (TraesCS4A02G101500); TaWRKY27 (3A, 3B, 3D); TaSTP3 (2A, 2B, 2D); TaSTP6 (2A, 2B); TaTGA13 (TraesCS3A02G190700); TaCSN5 stripe rust (2A, 2D); TaCAMTA4, Sun et al. 2024 (TraesCS3A02G433300, the v1.1 gene of the paper's v2.1 ID TraesCS3A03G1007300); TaeIF4E (3A, 3B, 3D); TaPDIL5-1 (4A, 4B, 4D); TaVQ22 (TraesCS7D02G329300) |
+| Chromosome added, no placement | TaMDAR6 (7D); TaTIR1 (1A); TaNFXL1 (7A, 7B, 7D); TaSTP6-2D and TaCSN5-2B (paper gives only a low-confidence model, written in the note) |
+| Grade changed | TaTGA13 B to A: a Kronos TILLING mutant (stop gained, 3A) was tested in addition to VIGS and the authors state the mutant phenotype; the figure itself was not in the text read |
+| Renamed | the three leaf rust TaCSN5 records are now `TaCSN5-2A`, `-2B`, `-2D` (were "TaCSN5 (2A homeologue)" and so on) |
+| Evidence rewritten | TaPDIL5-1: four homozygous triple mutants (aabbdd-1 to -4, cv. Fielder) stayed green after WYMV inoculation and were also resistant to Chinese wheat mosaic virus |
+| Checked against the text, no change | TaMED25, TaHDT701, TaADF3, TaRBP1, TaRac6, TaPP2Ac, TaMYC4-1B, Ta7ANPR1, TaBln1 |
+| Paper gives no chromosome or ID, record unchanged | TaPOD70, TaMDHAR4, TaLSD1, TaNAC1, TaNAC30, TaRop10, TaNAC21/22 (stripe rust), TaHRC (Chen 2022; the supplement of He 2024 gave no match), TaIMP-alpha, TaGW2 (TaGW2-6A was used in the assays, but the RNAi target is not tied to a chromosome) |
+| Read, still not added | TaDAD2 (Wang 2011, opposite direction), TaEMB3003 (Li 2026, no silencing or mutant result that raises resistance), TaNAC21/22 for leaf rust (Guo 2026, downstream module only) |
+
+Totals after the update (`web/seed_mg05.json`): 140 records; grade A 51, B 87, C 2; 120 with a chromosome; 65 placed at a gene model (RefSeq v1.0 and v2.1, and the 13 cultivar assemblies by `curation/pangenome_anchors_dec2026/relift.py`).
+
+## Rebuild and checks
+- `web/fast/` rebuilt with `curation/fastload_dec2026/build_core.py` from a seed-file dump: 160,329 records (22 more than before).
+- The page loaded from the new bundles and the page loaded from the seed files give the same 160,329 records (compared field by field through a hash of every record, all 13 cultivar assemblies loaded; 0 mismatches).
+  The two internal fields the bundles never carried (the default `trait_kind` label "named" and underscore diagnostic fields such as `_disease_was`) are left out of that comparison.
+- Headless page test: 153 susceptibility related gene records (Powdery mildew 51, Stripe rust 71, Stem rust 5, Leaf rust 8, Fusarium head blight 6, Wheat yellow mosaic virus 6, Barley yellow dwarf virus 2, Sharp eyespot 3, Hessian fly 1);
+  the Major genes explorer shows 64 susceptibility related genes from 153 records (copies grouped); the trait menu lists the four new virus and pest traits; Meta-QTL 975 regions; Meta-GWAS 1,628 regions; no page errors.
+
+## Papers still to download
+`batch2/remaining_papers.csv` and `.bib` were regenerated (47 papers). Seven have no full text here: TaHA2 (Plant Cell 2026), Mds-1 (Nat Commun 2013), TaHRC (Nat Genet 2019), TaLr34 (Funct Integr Genomics 2025),
+TaMP (Nat Plants 2026), TaNAC35 (Mol Genet Genomics 2021), TaS3 (Plant Cell Rep 2013). Five more (TaCDPK27, TaClpS1, TaSDN1, TaCAMTA4 Wang 2019, TaMCA1) were read from open PubMed Central text only,
+so their supplementary tables are still missing. Two downloads are damaged or duplicated: `Data_Sheet_1.docx` of Nyamesorto 2022 is a truncated download (its text was recovered), and the supplement of Sun 2024 was saved eight times.
+
+## Tools and versions (accessed 26 Dec 2026)
+Python 3.13.18 (workspace) and 3.10.12 (Mac); poppler pdftotext 24.02.0 and 22.02.0; pypdf 7.2.0; openpyxl 3.1.5; python-docx 1.2.0; LibreOffice 24.2.7.2; Playwright for Python 1.63.0 with Chromium 158.0.8127.88; Crossref REST API; git 2.43.0.

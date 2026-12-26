@@ -7,6 +7,9 @@ silencing, knockdown, knockout, mutation or deletion of the gene raises resistan
 3. Registers seed_mg05.json in the index.html seed list and extends suBase/suStatus so that copy suffixes such as -4A, -2D and mutant wording group and label correctly.
 Genes not added (reasons in README.md): TaDAD2, TaMP, TaEMB3003; TaMLO, TaCIPK14 and TaSTP13 were added in batch 1.
 Tools: Python 3.13, Crossref REST API, NCBI E-utilities (PubMed, PMC) and Europe PMC accessed 26 Dec 2026.
+Second stage (26 Dec 2026, evening): the full texts and supplements of 43 of the 55 papers were downloaded by the owner and read; chromosomes, gene models and copy numbers
+taken from them are applied below (single records split into one record per homoeolog, gene models added). Record ids stay stable: a record keeps the id it had before
+(see ALIAS and the id assignment at the end); new records get new ids from SU-0132.
 Run: python3 -I curation/susceptibility_genes_dec26_2026/batch2/add_susceptibility_genes_batch2.py"""
 import json,os,re,sys,gzip,collections,unicodedata
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.abspath(os.path.join(HERE,'..','..','..')); W=ROOT+'/web/'
@@ -38,6 +41,10 @@ CUR_NOCHR=("curated susceptibility related gene (26 Dec 2026): the source paper 
 CUR_GENE=("curated susceptibility related gene (26 Dec 2026): chromosome and gene model {g} (IWGSC RefSeq v1.1 annotation) as named in the source paper; placed at the position of that gene model "
           "(RefSeq v1.0 from the v1.1 gene cache, RefSeq v2.1 converted from RefSeq v1.0, cultivar assemblies by anchor liftover)")
 n0=13; RECS=[]; PLACED=0
+_OLDF=W+'seed_mg05.json'
+OLD=json.load(open(_OLDF))['reports'] if os.path.exists(_OLDF) else []
+OLDID={}
+for _r in OLD: OLDID.setdefault((_r['name'],_r['source'],_r['disease']),_r['id'])
 def mk(name,trait,ch,doi,grade,ev,note,gid=None):
     global n0,PLACED
     n0+=1; src="SU_"+KEY[doi]; short=cite(doi)[1]
@@ -72,8 +79,8 @@ D=dict(EDR1="10.1111/tpj.13599",S3="10.1007/s00299-013-1501-7",MED25="10.1104/pp
  PDIL5="10.1111/nph.18002",PP2AC="10.3389/fpls.2018.01437",VQ22="10.1094/PHYTO-02-23-0058-FI",MDS1="10.1038/ncomms3070",SDN1="10.15252/embj.2021110521",IMP="10.1111/pbi.14204")
 assert all(v in META for v in D.values()),[v for v in D.values() if v not in META]
 # ============================================================ POWDERY MILDEW (Blumeria graminis f. sp. tritici, Bgt)
-mk("TaEDR1",PM,None,D['EDR1'],"A","Knock-down of TaEDR1 by virus-induced gene silencing or RNA interference enhanced wheat resistance to powdery mildew; CRISPR/Cas9 modification of all three TaEDR1 homoeologs produced Taedr1 plants that were resistant to powdery mildew and did not show mildew-induced cell death, with no off-target mutations detected",
-   "The abstract does not state the chromosomes of the three homoeologs.")
+three("TaEDR1",[("1A",None),("1B",None),("1D",None)],PM,D['EDR1'],"A","Knock-down of TaEDR1 by virus-induced gene silencing or RNA interference enhanced wheat resistance to powdery mildew; CRISPR/Cas9 modification of all three TaEDR1 homoeologs produced Taedr1 plants that were resistant to powdery mildew and did not show mildew-induced cell death, with no off-target mutations detected",
+      "The full text names the three homoeologs TaEDR1-1A (chromosome 1AS, 959 amino acids), TaEDR1-1B (1BL, 963) and TaEDR1-1D (1DL, 962); no gene model is given.",style="dash")
 mk("TaS3",PM,None,D['S3'],"B","TaS3 (Triticum aestivum susceptibility), a gene encoding a ubiquitin-like protease 1 (ULP1) family protein, was found exclusively expressed in the susceptible cultivar; transient gene silencing (interference) by biolistic transformation of wheat epidermal cells decreased pathogen penetration by 19%, and overexpression increased susceptibility",
    "The abstract does not state the chromosome.")
 for ch in ("5A","5B","5D"):
@@ -100,31 +107,37 @@ three("TaSWI3B",[("6A","TraesCS6A02G167800"),("6B","TraesCS6B02G195400"),("6D","
       "The paper names the three TaSWI3B copies on chromosomes 6A, 6B and 6D.",style="dash")
 three("TaSWI3D",[("4A","TraesCS4A02G261600"),("4B","TraesCS4B02G053000"),("4D","TraesCS4D02G053300")],PM,D['SWI3D'],"B","Silencing of TaSWI3D potentiated wheat powdery mildew resistance, whereas overexpression attenuated resistance to Bgt; TaSWI3D maintains epigenetic suppression of the SA biosynthesis activator TaSARD1",
       "The paper names the three TaSWI3D copies on chromosomes 4A, 4B and 4D.",style="dash")
-mk("TaPsbP4A-1",PM,None,D['PSBP'],"B","The silencing of TaPsbP4A-1 (a newly identified photosystem II subunit P gene) increased the resistance of common wheat Bainong AK58 to Bgt; TaPsbP4A-1 expression was induced by Bgt",
-   "The gene name places it in the A subgenome; the text read gives no chromosome number for it.")
+mk("TaPsbP4A-1",PM,"4A",D['PSBP'],"B","The silencing of TaPsbP4A-1 (a newly identified photosystem II subunit P gene) increased the resistance of common wheat Bainong AK58 to Bgt; TaPsbP4A-1 expression was induced by Bgt",
+   "The full text lists TaPsbP4A-1 as TraesCS4A02G101500 (chromosome 4A); the homoeologs are named TaPsbP4B-2 and TaPsbP4D-2.","TraesCS4A02G101500")
 mk("tae-miR397",PM,None,D['MIR397'],"C","Overexpression of tae-miR397 in common wheat Bainong207 enhanced susceptibility to powdery mildew at the seedling and adult stages, with faster Bgt spore germination and mycelial growth than in the wild type; the paper concludes that tae-miR397 is a negative regulator of resistance to powdery mildew",
-   "Grade C: the evidence is overexpression, not loss of function.")
+   "Grade C: the evidence is overexpression, not loss of function. The full text predicts the target gene Tae-WIP (wound-induced protein) as TraesCS6A02G134500; the chromosome of the miR397 locus itself is not stated, so none is set.")
 three("TaMKP1",[("1A","TraesCS1A02G045300"),("1B","TraesCS1B02G058600"),("1D","TraesCS1D02G046000")],PM,D['MKP1'],"A","CRISPR/Cas9 knock-down mutants of TaMKP1 (MAP kinase phosphatase 1) showed enhanced resistance to powdery mildew (Bgt) and also to stripe rust, and had higher yield than wild type without infection; TaMKP1 interacts directly with TaMPK3/4/6, which are required for MAPK-mediated defence signalling",
       "The paper names the three TaMKP1 homoeologs on chromosomes 1A, 1B and 1D.")
-mk("TaRsfS",PM,None,D['RSFS'],"A","TaRsfS knockout (TaRsfS-KO) increased wheat resistance to powdery mildew and stripe rust without affecting key agronomic traits, whereas overexpression reduced resistance; TaRsfS interacts with TaOPR1 (jasmonic acid biosynthesis) and reduces JA production",
-   "The abstract does not state the chromosome.")
+three("TaRsfS",[("5A",None),("5B",None),("5D",None)],PM,D['RSFS'],"A","TaRsfS knockout (TaRsfS-KO) increased wheat resistance to powdery mildew and stripe rust without affecting key agronomic traits, whereas overexpression reduced resistance; TaRsfS interacts with TaOPR1 (jasmonic acid biosynthesis) and reduces JA production",
+      "The full text reports three copies of TaRsfS on chromosomes 5AL, 5BL and 5DL, all three mutated by CRISPR-Cas9 in the knockout line; no gene models are given.",style="dash")
 # ============================================================ STRIPE RUST (Puccinia striiformis f. sp. tritici, Pst)
-mk("TaPsIPK1",SR,None,D['PSIPK1'],"A","CRISPR-Cas9 inactivation of the receptor-like cytoplasmic kinase gene TaPsIPK1 in wheat confers broad-spectrum resistance against Pst without impacting important agronomic traits in two years of field tests; the Pst effector PsSpg1 binds TaPsIPK1 and the disruption leads to immune priming without constitutive defense activation",
-   "The abstract does not state the chromosome.")
-mk("TaWRKY19",SR,None,D['WRKY19'],"A","Wheat mutant lines with mutations in all three TaWRKY19 copies conferred strong resistance to Pst by enhancing host ROS accumulation, whereas stable overexpression of TaWRKY19 increased susceptibility to an avirulent Pst race; TaWRKY19 represses TaNOX10 and the three paralogous genes have partially redundant roles",
-   "The abstract does not state the chromosomes of the three copies.")
-mk("TaWRKY27",SR,None,D['WRKY27'],"B","Knockdown (downregulation) of TaWRKY27 in wheat conferred increased resistance to Pst, while overexpression substantially decreased resistance and increased auxin accumulation; TaWRKY27 activates TaACO3 and TaSRG1, which also negatively regulate resistance",
-   "The abstract does not state the chromosome.")
-mk("TaSTP3",SR,None,D['STP3'],"B","RNA interference (RNAi) of the sugar transporter TaSTP3 in wheat showed that TaSTP3 confers enhanced susceptibility to Pst, and overexpression increased sucrose accumulation and suppressed defense-related genes; TaWRKY19, TaWRKY61 and TaWRKY82 activate TaSTP3",
-   "The abstract does not state the chromosome.")
-mk("TaSTP6",SR,None,D['STP6'],"B","Knockdown of the sugar transporter TaSTP6 by barley stripe mosaic virus-induced gene silencing reduced wheat susceptibility to Pst pathotype CYR31, and ABA induces TaSTP6 expression; overexpression in Arabidopsis promoted susceptibility to powdery mildew and glucose accumulation",
-   "The abstract and the open text do not state the chromosome.")
+three("TaPsIPK1",[("6A",None),("6B",None),("6D",None)],SR,D['PSIPK1'],"A","CRISPR-Cas9 inactivation of the receptor-like cytoplasmic kinase gene TaPsIPK1 in wheat confers broad-spectrum resistance against Pst without impacting important agronomic traits in two years of field tests; the Pst effector PsSpg1 binds TaPsIPK1 and the disruption leads to immune priming without constitutive defense activation",
+      "The full text names the three homoeologs TaPsIPK1-6A, TaPsIPK1-6B and TaPsIPK1-6D (all three edited together by three guide RNAs in the knockout line); the chromosomes are taken from these names and no gene models are given in the text.",style="dash")
+_ev19="Wheat mutant lines with mutations in all three TaWRKY19 copies conferred strong resistance to Pst by enhancing host ROS accumulation, whereas stable overexpression of TaWRKY19 increased susceptibility to an avirulent Pst race; TaWRKY19 represses TaNOX10 and the three paralogous genes have partially redundant roles"
+_n19="The full text names the three paralogs TaWRKY19-2A, TaWRKY19-2B and TaWRKY19-2D; no gene models are given."
+mk("TaWRKY19-2A",SR,"2A",D['WRKY19'],"A",_ev19,_n19+" The Cas9 mutants tawrky19-A (2A edited) and tawrky19-AB (2A and 2B edited) were strongly resistant to Pst.")
+mk("TaWRKY19-2B",SR,"2B",D['WRKY19'],"A",_ev19,_n19+" The Cas9 mutants tawrky19-B (2B edited) and tawrky19-AB (2A and 2B edited) were strongly resistant to Pst.")
+mk("TaWRKY19-2D",SR,"2D",D['WRKY19'],"B","Silencing of all three TaWRKY19 copies by virus-induced gene silencing (two RNAi fragments) increased wheat resistance to Pst, and the abstract reports that mutant lines with mutations in all three TaWRKY19 copies conferred strong resistance; TaWRKY19 represses TaNOX10 and the three paralogous genes have partially redundant roles",
+   _n19+" Grade B because the mutants described in the text read carry edits in 2A and 2B, and 2D is supported by silencing of all three copies and by the abstract.")
+_ev27="Knockdown (downregulation) of TaWRKY27 in wheat conferred increased resistance to Pst, while overexpression substantially decreased resistance and increased auxin accumulation; TaWRKY27 activates TaACO3 and TaSRG1, which also negatively regulate resistance"
+three("TaWRKY27",[("3A","TraesCS3A02G347500"),("3B","TraesCS3B02G379200"),("3D","TraesCS3D02G341100")],SR,D['WRKY27'],"B",_ev27,
+      "The full text names three subgenome copies, TaWRKY27-3A (TraesCS3A02G347500), TaWRKY27-3B (TraesCS3B02G379200) and TaWRKY27-3D (TraesCS3D02G341100); the overexpression plants carry the 3D copy.",style="dash")
+three("TaSTP3",[("2A","TraesCS2A02G259500"),("2B","TraesCS2B02G282400"),("2D","TraesCS2D02G264200")],SR,D['STP3'],"B","RNA interference (RNAi) of the sugar transporter TaSTP3 in wheat showed that TaSTP3 confers enhanced susceptibility to Pst, and overexpression increased sucrose accumulation and suppressed defense-related genes; TaWRKY19, TaWRKY61 and TaWRKY82 activate TaSTP3",
+      "The full text names the three copies TaSTP3-2A (TraesCS2A02G259500), TaSTP3-2B (TraesCS2B02G282400) and TaSTP3-2D (TraesCS2D02G264200); the RNAi lines are TaSTP3-RNAi-5 and -15.",style="dash")
+_ev6="Knockdown of the sugar transporter TaSTP6 by barley stripe mosaic virus-induced gene silencing reduced wheat susceptibility to Pst pathotype CYR31, and ABA induces TaSTP6 expression; overexpression in Arabidopsis promoted susceptibility to powdery mildew and glucose accumulation"
+three("TaSTP6",[("2A","TraesCS2A02G205500"),("2B","TraesCS2B02G232900"),("2D",None)],SR,D['STP6'],"B",_ev6,
+      "The full text names the three copies TaSTP6-2A (TraesCS2A02G205500), TaSTP6-2B (TraesCS2B02G232900) and TaSTP6-2D (TraesCS2D02G230100LC, a low-confidence IWGSC v1.1 model that is not in the gene table used for placement, so the 2D copy is placed on its chromosome only); TaSTP6-2D was used to construct the silencing and expression vectors.",style="dash")
 mk("TaSWEET14d",SR,"1D",D['SWEET14D'],"A","Knockout of TaSWEET14d (a Pst-induced SWEET sugar transporter) led to enhanced wheat resistance to Pst, whereas overexpression promoted susceptibility to stripe rust and sugar accumulation in leaves; the wheat repressor TaMYB50 suppresses TaSWEET14d and the effector Pst15882 prevents this repression",
    "The paper gives TaSWEET14d as TraesCS1D02G052700 on chromosome 1D (the subgenome copies on 1A, TraesCS1A02G050400, and 1B, TraesCS1B02G066900, are not expressed).","TraesCS1D02G052700")
 three("TaBCAT1",[("4A","TraesCS4A02G059800"),("4B","TraesCS4B02G235400"),("4D","TraesCS4D02G236800")],SR,D['BCAT1'],"A","TaBCAT1 (branched-chain amino acid aminotransferase) is required for yellow (stripe) and stem rust infection; TILLING mutants (Kronos) with premature-stop or splice-acceptor mutations in TaBCAT1-A and TaBCAT1-B supported limited sporulation, and the double mutant displayed an almost completely resistant phenotype to Pst isolate 13/14, with raised salicylic acid and defense-gene expression",
       "The paper names the three homoeologous copies of TaBCAT1 on chromosomes 4A, 4B and 4D.")
 mk("TaGW2",SR,None,D['GW2'],"B","TaGW2 (an E3 ubiquitin ligase known to reduce kernel size and weight) knockdown lines showed enhanced resistance to multiple Pst races, whereas overexpression reduced the host defence response and promoted Pst growth; TaGW2 degrades TaSnRK1\u03b3 and TaVPS24",
-   "The abstract does not state the chromosome.")
+   "The full text uses the copy TaGW2-6A in its interaction and ubiquitination assays but gives no chromosome for the gene knocked down by RNAi, so none is set.")
 for ch,acc in (("4A","AK333112.1"),("5B","OM803180"),("5D","OM803181")):
     mk(f"TaBln1 ({ch} copy)",SR,ch,D['BLN1'],"B","Knockdown of TaBln1 (Blufensin1, a susceptibility factor of basal defense) by virus-induced gene silencing reduced Pst growth and development and enhanced the host defense response; TaBln1 interacts with TaCaM3 and reduces Ca2+ influx",
        f"The paper lists the copies TaBln1-4A (AK333112.1), TaBln1-5B (OM803180) and TaBln1-5D (OM803181); this record is the {ch} copy ({acc}).")
@@ -134,8 +147,8 @@ three("TaRBP1",[("2A",None),("2B",None),("2D",None)],SR,D['RBP1'],"B","Knockdown
       "The paper found three copies of TaRBP1 (97% sequence similarity) on chromosomes 2A, 2B and 2D.")
 mk("TaHA2",SR,None,D['HA2'],"A","CRISPR-Cas9-mediated inactivation of TaHA2 (plasma membrane H+-ATPase) in wheat conferred broad-spectrum resistance against multiple rust pathogens without compromising agronomic traits, whereas overexpression exacerbated apoplastic acidification and Pst susceptibility; the effector PstCFEM2 binds TaHA2",
    "The abstract does not state the chromosome.")
-mk("TaTGA13",SR,None,D['TGA13'],"B","Virus-induced gene silencing of TaTGA13 (one of 38 wheat TGA transcription factors) enhanced stripe rust resistance, identifying it as a negative regulator and susceptibility factor; polymorphism and haplotype analysis of genome-wide association data supported the role",
-   "The abstract does not state the chromosome of TaTGA13.")
+mk("TaTGA13",SR,"3A",D['TGA13'],"A","Virus-induced gene silencing of TaTGA13 (one of 38 wheat TGA transcription factors) enhanced stripe rust resistance, and a Kronos TILLING mutant of the gene (kronos984, premature stop codon at position 238,686,660 on chromosome 3A) was used in the stripe rust assays; the authors state that the VIGS assay and the mutant phenotype confirmed TaTGA13 as a negative regulator of stripe rust resistance, supported by a haplotype analysis of genome-wide association data",
+   "The full text gives TaTGA13 as TraesCS3A02G190700 on chromosome 3A; the mutant phenotype is shown in a figure whose data were not in the text read, so the result is taken from the authors' statement.","TraesCS3A02G190700")
 three("TaELP2",[("1A","TraesCS1A02G104700"),("1B","TraesCS1B02G116100"),("1D","TraesCS1D02G096900")],SR,D['ELP2'],"B","Transient silencing of TaELP2 (Elongator subunit 2) by virus-induced gene silencing markedly increased wheat resistance to Pst, whereas overexpression had the opposite effect; TaELP2 interacts with TaDCL1 and TaELP3",
       "The paper gives the three TaELP2 gene models as TraesCS1A02G104700, TraesCS1B02G116100 and TraesCS1D02G096900 (chromosomes 1A, 1B and 1D). A Correction to this paper was published (doi 10.1111/mpp.70262).")
 three("TaCESA7",[("3A","TraesCS3A02G289900"),("3B","TraesCS3B02G324500"),("3D","TraesCS3D02G289600")],SR,D['CESA7'],"A","Knockdown of the cellulose synthase TaCESA7 by RNA interference and virus-induced gene silencing restricted Pst hyphal spread and promoted ROS accumulation, lignin deposition and PR gene expression, and CRISPR-Cas9-mediated inactivation of TaCESA7 conferred broad-spectrum resistance to Pst without affecting agronomic traits; stable overexpression weakened resistance",
@@ -150,10 +163,10 @@ three("TaADF3",[("5A",None),("5B",None),("5D",None)],SR,D['ADF3'],"B","Virus-ind
       "The paper describes TaADF3 as a three-copy gene located on chromosomes 5AL, 5BL and 5DL.")
 mk("TaMDHAR4",SR,None,D['MDHAR4'],"B","Knockdown of TaMDHAR4 (monodehydroascorbate reductase) by virus-induced gene silencing enhanced wheat resistance to Pst by inhibiting sporulation in the compatible interaction, with more necrotic area at infection sites and suppressed hypha elongation",
    "The abstract does not state the chromosome.")
-mk("TaMDAR6",SR,None,D['MDAR6'],"B","TaMDAR6 (monodehydroascorbate reductase) knocked-down plants showed increased H2O2 production and programmed cell death and significantly reduced initial pathogen development upon Pst infection; the paper concludes that TaMDAR6 contributes to plant susceptibility",
-   "The abstract does not state the chromosome.")
+mk("TaMDAR6",SR,"7D",D['MDAR6'],"B","TaMDAR6 (monodehydroascorbate reductase) knocked-down plants showed increased H2O2 production and programmed cell death and significantly reduced initial pathogen development upon Pst infection; the paper concludes that TaMDAR6 contributes to plant susceptibility",
+   "The full text places the silenced gene on chromosome 7DL (GenBank KP201873); the other two copies, TaMDAR6-a (7AL) and TaMDAR6-b (7BL), were not silenced by the construct.")
 mk("TaDIR1-2",SR,None,D['DIR12'],"B","Knocking down TaDIR1-2 (a lipid transfer protein ortholog of AtDIR1) through virus-induced gene silencing increased wheat resistance to Pst with hypersensitive response, more H2O2 and SA and higher TaPR1, TaPR2, TaPAL and TaNOX expression",
-   "The open text refers to the IWGSC data for the chromosomal location but does not state it.")
+   "The text does not state the chromosome; Supplementary Table S2 gives the silencing fragment as 100% identical to the IWGSC survey-sequence gene TRIAE_5AS_AA1263280.1 (and 93% to TRIAE_5BS_AA1380450.1), which is not a chromosome assignment of the gene, so none is set.")
 mk("TaRop10",SR,None,D['ROP10'],"B","Knocking down TaRop10 (a small GTP-binding protein) and TaTrxh9 with BSMV-VIGS showed that they negatively regulate defense signaling in response to Pst infection",
    "The abstract does not state the chromosome.")
 three("TaClpS1",[("2A","TraesCS2A02G022700"),("2B",None),("2D",None)],SR,D['CLPS1'],"B","Knockdown of TaClpS1 via virus-induced gene silencing increased wheat resistance against Pst, with more hypersensitive response, ROS and TaPR1/TaPR2 expression and fewer haustoria, shorter infection hyphae and smaller infection area",
@@ -164,14 +177,14 @@ mk("TaZFP8-5B",SR,"5B",D['ZFP8'],"B","Knocking down the expression of TaZFP8 (a 
    "The paper gives TaZFP8-5B as TraesCS5B02G229800.","TraesCS5B02G229800")
 mk("TaNAC21/22",SR,None,D['NAC2122'],"B","Silencing of the individual gene showed that TaNAC21/22, the NAC transcription factor target of tae-miR164, negatively regulates wheat resistance to stripe rust",
    "The abstract does not state the chromosome; the Plant Biotechnology Journal paper on the miR171a-TaSCL6-1 module (leaf rust) was not used because it does not test TaNAC21/22 loss of function.")
-mk("TaCSN5",SR,None,D['CSN5_SR'],"B","TaCSN5-RNAi wheat lines showed increased resistance to multiple races of Pst, whereas overexpression of TaCSN5 in wheat significantly increased susceptibility to Pst with decreased SA accumulation; TaCSN5 negatively regulates TaG3NPR1 genes of the SA pathway",
-   "The abstract does not state the chromosome of the silenced gene (the leaf rust paper on TaCSN5 places the homeologues on chromosomes 2A, 2B and 2D).")
+three("TaCSN5",[("2A","TraesCS2A02G504600"),("2B",None),("2D","TraesCS2D02G505300")],SR,D['CSN5_SR'],"B","TaCSN5-RNAi wheat lines showed increased resistance to multiple races of Pst, whereas overexpression of TaCSN5 in wheat significantly increased susceptibility to Pst with decreased SA accumulation; TaCSN5 negatively regulates TaG3NPR1 genes of the SA pathway",
+      "The supplementary table of the paper lists the three group 2 copies as TaCSN5-2A (TraesCS2A02G504600), TaCSN5-2B (TraesCS2B01G792000LC, a low-confidence model that is not in the gene table used for placement, so the 2B copy is placed on its chromosome only) and TaCSN5-2D (TraesCS2D02G505300).",style="dash")
 three("TaMKP1",[("1A","TraesCS1A02G045300"),("1B","TraesCS1B02G058600"),("1D","TraesCS1D02G046000")],SR,D['MKP1'],"A","CRISPR/Cas9 knock-down mutants of TaMKP1 (MAP kinase phosphatase 1) showed enhanced resistance to stripe rust caused by Pst and also to powdery mildew, and had higher yield than wild type without infection; TaMKP1 interacts directly with TaMPK3/4/6, which are required for MAPK-mediated defence signalling",
       "The paper names the three TaMKP1 homoeologs on chromosomes 1A, 1B and 1D.")
 mk("TaMYC4-1B",SR,"1B",D['MYC4'],"A","Knockout of TaMYC4-1BL in Cadenza rendered new resistance to races of stem, leaf and stripe rust pathogens; the gene was upregulated only in susceptible lines in the presence of the pathogens",
    "The paper locates the MYC4 transcription factor on chromosome 1B (TaMYC4-1B, long arm).")
-mk("TaRsfS",SR,None,D['RSFS'],"A","TaRsfS knockout (TaRsfS-KO) increased wheat resistance to stripe rust and powdery mildew without affecting key agronomic traits, whereas overexpression reduced resistance; TaRsfS interacts with TaOPR1 (jasmonic acid biosynthesis)",
-   "The abstract does not state the chromosome.")
+three("TaRsfS",[("5A",None),("5B",None),("5D",None)],SR,D['RSFS'],"A","TaRsfS knockout (TaRsfS-KO) increased wheat resistance to stripe rust and powdery mildew without affecting key agronomic traits, whereas overexpression reduced resistance; TaRsfS interacts with TaOPR1 (jasmonic acid biosynthesis)",
+      "The full text reports three copies of TaRsfS on chromosomes 5AL, 5BL and 5DL, all three mutated by CRISPR-Cas9 in the knockout line; no gene models are given.",style="dash")
 # ============================================================ STEM RUST (Puccinia graminis f. sp. tritici)
 three("TaBCAT1",[("4A","TraesCS4A02G059800"),("4B","TraesCS4B02G235400"),("4D","TraesCS4D02G236800")],SM,D['BCAT1'],"A","TaBCAT1 (branched-chain amino acid aminotransferase) is required for yellow (stripe) and stem rust infection, and TaBCAT1 disruption mutants (TILLING lines) had elevated branched-chain amino acid and salicylic acid levels with enhanced defense gene expression; the double mutant (TaBCAT1-A and TaBCAT1-B disrupted) had lesions without sporulation after infection with Pgt isolate UK-01, so that TaBCAT1 disruption reduced susceptibility to both Pst and Pgt",
       "The paper names the three homoeologous copies of TaBCAT1 on chromosomes 4A, 4B and 4D.")
@@ -183,14 +196,14 @@ mk("TaMYC4-1B",SM,"1B",D['MYC4'],"A","Down-regulation of TaMYC4-1B using barley 
 mk("TaLr34 (susceptibility allele homologs)",LR,None,D['LR34'],"A","CRISPR-Cas9 knockout of the homologs of the susceptibility allele TaLr34 (guides in the conserved exon 11) in the cultivar Galaxy-13 gave five edited plants (of 21 transformed) with resistance to moderate resistance against leaf rust in the glasshouse and in the field over three seasons at multiple locations, without compromising grain yield and agronomic performance",
    "The abstract does not state the chromosome.")
 for ch,gr in (("2A","A"),("2B","B"),("2D","A")):
-    mk(f"TaCSN5 ({ch} homeologue)",LR,ch,D['CSN5_LR'],gr,"Down-regulation of all three TaCSN5 homeologues"+(" or mutations in the homeologues on chromosomes 2A or 2D" if gr=="A" else "")+" resulted in significantly enhanced resistance to leaf rust, with a seven-fold increase in PR1 expression; the paper concludes that the COP9 subunit 5-like gene is a negative regulator of leaf rust resistance",
+    mk(f"TaCSN5-{ch}",LR,ch,D['CSN5_LR'],gr,"Down-regulation of all three TaCSN5 homeologues"+(" or mutations in the homeologues on chromosomes 2A or 2D" if gr=="A" else "")+" resulted in significantly enhanced resistance to leaf rust, with a seven-fold increase in PR1 expression; the paper concludes that the COP9 subunit 5-like gene is a negative regulator of leaf rust resistance",
        f"The paper identified the homeologues on the long arms of group 2 chromosomes (contigs on 2AL, 2BL and 2DL); this record is the {ch} homeologue.")
 mk("TaNAC35",LR,None,D['NAC35'],"B","BSMV-VIGS of TaNAC35 in the wheat line Thatcher + Lr14b (TcLr14b) gave enhanced resistance (infection type 1) to Puccinia triticina pathotype THTT, which was fully virulent (infection type 4) on control plants, with fewer haustorial mother cells and less mycelial growth",
    "The abstract does not state the chromosome.")
 mk("TaCAMTA4",LR,None,D['CAMTA4_A'],"B","Virus-induced gene silencing-based knockdown of TaCAMTA4 (calmodulin-binding transcription activator) and disease assays verified that silencing of TaCAMTA4 resulted in enhanced resistance to Puccinia triticina race 165; TaCAMTA4 interacts with TaCaM4-1",
    "The abstract does not state the chromosome.")
-mk("TaCAMTA4",LR,None,D['CAMTA4_B'],"B","Silencing of TaCAMTA4 increased local H2O2 accumulation and Puccinia triticina resistance in TcLr26 (Lr26 background); TaCAMTA4 binds the TaCAT1 promoter and activates catalase 1, and silencing of TaCAT1 also enhanced resistance",
-   "The abstract does not state the chromosome.")
+mk("TaCAMTA4",LR,"3A",D['CAMTA4_B'],"B","Silencing of TaCAMTA4 increased local H2O2 accumulation and Puccinia triticina resistance in TcLr26 (Lr26 background); TaCAMTA4 binds the TaCAT1 promoter and activates catalase 1, and silencing of TaCAT1 also enhanced resistance",
+   "The full text gives TaCAMTA4 as TraesCS3A03G1007300 (IWGSC RefSeq v2.1 annotation, chromosome 3A), which corresponds to the v1.1 gene TraesCS3A02G433300 in the v1.1 to v2.1 gene ID map used here; the record is placed at that gene.","TraesCS3A02G433300")
 mk("TaMYC4-1B",LR,"1B",D['MYC4'],"A","Knockout of TaMYC4-1BL in Cadenza rendered new resistance to races of stem, leaf and stripe rust pathogens",
    "The paper locates the MYC4 transcription factor on chromosome 1B (TaMYC4-1B, long arm).")
 # ============================================================ FUSARIUM HEAD BLIGHT
@@ -198,17 +211,17 @@ mk("TaHRC",FHB,None,D['HRC_A'],"A","TaHRC, a gene encoding a putative histidine-
    "TaHRC is the gene underlying the Fhb1 locus; the abstract does not state the chromosome, so none is set here.")
 mk("TaHRC",FHB,None,D['HRC_B'],"C","Reports that a wild-type allele of TaHRC suppresses the calcium-mediated immune response to Fusarium graminearum infection and facilitates the spread of Fusarium head blight symptoms within a wheat spike",
    "Grade C: only the highlight summary of this paper could be read, so the experimental detail is not recorded.")
-mk("TaNFXL1",FHB,None,D['NFXL1'],"A","Functional testing using both virus-induced gene silencing and CRISPR-mediated genome editing indicated that TaNFXL1 (a deoxynivalenol-induced transcription factor) represses Fusarium graminearum resistance; DON-induced TaNFXL1 expression was greater in a susceptible genotype than in the resistant genotype Wuhan 1",
-   "The abstract does not state the chromosome.")
-mk("TaTIR1",FHB,None,D['TIR1'],"B","RNAi-mediated knockdown of the auxin receptor gene TaTIR1 increased Fusarium head blight resistance, and exogenous auxin increased FHB susceptibility; the authors support TaTIR1 knockdown for controlling FHB",
-   "The abstract does not state the chromosome. A Correction to this paper was published (doi 10.1111/jipb.13870).")
+three("TaNFXL1",[("7A",None),("7B",None),("7D",None)],FHB,D['NFXL1'],"A","Functional testing using both virus-induced gene silencing and CRISPR-mediated genome editing indicated that TaNFXL1 (a deoxynivalenol-induced transcription factor) represses Fusarium graminearum resistance; DON-induced TaNFXL1 expression was greater in a susceptible genotype than in the resistant genotype Wuhan 1",
+      "The full text refers to six TaNFXL1 homeologs and calls TraesCS7B01G434700 a TaNFXL1 homeolog; its annotation table lists the group 7 genes TraesCS7A01G518800, TraesCS7B01G434700 and TraesCS7D01G508800 (IWGSC v1.0 annotation) under NFXL1, which are the three records given here. The other homeologs are not recorded.",style="dash")
+mk("TaTIR1",FHB,"1A",D['TIR1'],"B","RNAi-mediated knockdown of the auxin receptor gene TaTIR1 increased Fusarium head blight resistance, and exogenous auxin increased FHB susceptibility; the authors support TaTIR1 knockdown for controlling FHB",
+   "The full text names the primer target gene as TraesCS1A01G091300 (IWGSC v1.0 annotation, chromosome 1A), which is not in the gene table used for placement, so the record is chromosome-only. A Correction to this paper was published (doi 10.1111/jipb.13870).")
 # ============================================================ VIRUSES
 WY="Wheat yellow mosaic virus"; BY="Barley yellow dwarf virus"
-for ch in ("3A","3B","3D"):
+for ch,gid in (("3A","TraesCS3A02G521500"),("3B","TraesCS3B02G591300"),("3D","TraesCS3D02G527800")):
     mk(f"TaeIF4E ({ch} copy)",WY,ch,D['EIF4E'],"A","CRISPR/Cas9-guided knockout of the three TaeIF4E homoeoalleles (edited triple mutant aabbdd in cv. Fielder) improved resistance to Wheat yellow mosaic virus in hexaploid wheat without yield penalty",
-       "The paper reports edits at the target site in subgenomes 3A, 3B and 3D (three, three and two edited plants).")
-mk("TaPDIL5-1",WY,None,D['PDIL5'],"A","Simultaneous editing of the homoeoalleles of the host factor gene TaPDIL5-1 confers Wheat yellow mosaic virus resistance in hexaploid wheat (title of the paper; the TaeIF4E paper of the same group calls this an identical finding)",
-   "Only the title was available (no abstract was retrieved) and the full text was not read, so no chromosome is set.")
+       "The full text gives the homoeoalleles as TaeIF4E-A (TraesCS3A02G521500), TaeIF4E-B (TraesCS3B02G591300) and TaeIF4E-D (TraesCS3D02G527800); edits at the target site were found in subgenomes 3A, 3B and 3D (three, three and two edited plants).",gid)
+three("TaPDIL5-1",[("4A","TraesCS4A02G107900"),("4B","TraesCS4B02G196700"),("4D","TraesCS4D02G197000")],WY,D['PDIL5'],"A","Simultaneous CRISPR/Cas9 editing of the three homoeoalleles of the host factor gene TaPDIL5-1 gave four homozygous triple mutants (aabbdd-1 to -4, cv. Fielder) that stayed green after mechanical inoculation with Wheat yellow mosaic virus, with barely detectable viral RNA and no infection-induced oxidative burst, whereas wild-type plants turned yellow; the triple mutants were also resistant to Chinese wheat mosaic virus",
+      "The full text gives the three homoeologs as TaPDIL5-1-4A (TraesCS4A02G107900), TaPDIL5-1-4B (TraesCS4B02G196700) and TaPDIL5-1-4D (TraesCS4D02G197000).",style="dash")
 mk("TaSDN1 (D homoeolog)",BY,None,D['SDN1'],"A","CRISPR/Cas9 mutation of the TaSDN1-D homoeolog of common wheat (single nucleotide deleted, premature stop codon) gave the TaSDN1-dd mutant with the highest Barley yellow dwarf virus resistance (largest plant height and root length, lowest viral coat protein transcript and protein) and the heterozygous TaSDN1-Dd was more resistant than the wild-type line; SDN1 (small RNA-degrading nuclease 1) degrades viral siRNAs",
    "The paper also reports barley HvSDN1; the chromosome of TaSDN1 is not stated in the text read.")
 mk("TaIMP-\u03b11 and TaIMP-\u03b12",BY,None,D['IMP'],"A","Among eight common wheat CRISPR mutants with two to four TaIMP-\u03b11 and TaIMP-\u03b12 genes mutated, the triple mutant \u03b11aaBBDD/\u03b12AAbbdd and the tetra-mutant \u03b11aabbdd/\u03b12AAbbDD displayed strong Barley yellow dwarf virus resistance without negative effects on plant growth under field conditions; the importin-\u03b1 proteins carry the viral 17K protein into the nucleus",
@@ -217,10 +230,28 @@ mk("TaIMP-\u03b11 and TaIMP-\u03b12",BY,None,D['IMP'],"A","Among eight common wh
 for ch in ("4D","4B"):
     mk(f"TaPP2Ac-{ch}",  "Sharp eyespot",ch,D['PP2AC'],"B",f"Virus-induced gene silencing (transcriptional knockdown) of TaPP2Ac-{ch} (catalytic subunit of protein phosphatase 2A) significantly increased wheat resistance to Rhizoctonia cerealis (sharp eyespot), with higher PR2 and ROS-scavenging gene expression; TaPP2Ac-4D and TaPP2Ac-4B, but not TaPP2Ac-4A, were induced by infection",
        "The paper places TaPP2Ac-4D on the long arm of chromosome 4D with homologs on 4A and 4B.")
-mk("TaVQ22","Sharp eyespot",None,D['VQ22'],"B","TaVQ22 silencing reduced ROS accumulation and enhanced the resistance of wheat to Rhizoctonia cerealis (called wheat sheath blight in the paper); TaVQ22 interacts with TaWRKY19-2B and inhibits its transcriptional activation",
-   "The abstract does not state the chromosome of TaVQ22.")
+mk("TaVQ22","Sharp eyespot","7D",D['VQ22'],"B","TaVQ22 silencing reduced ROS accumulation and enhanced the resistance of wheat to Rhizoctonia cerealis (called wheat sheath blight in the paper); TaVQ22 interacts with TaWRKY19-2B and inhibits its transcriptional activation",
+   "The full text gives TaVQ22 as TraesCS7D02G329300 (chromosome 7D).","TraesCS7D02G329300")
 mk("Mds-1","Hessian fly","3A",D['MDS1'],"B","Mayetiola destructor susceptibility-1 (Mds-1) on wheat chromosome 3AS encodes a small heat-shock protein and is a major susceptibility gene for infestation by the Hessian fly; silencing of Mds-1 by RNA interference confers immunity to all Hessian fly biotypes, and ectopic expression suppresses resistance mediated by the gene H13",
    "The abstract gives the location as wheat chromosome 3AS.")
+# ---------------------------------------------------------------------------------------------------- stable ids
+# a record keeps the id it had in the earlier version of seed_mg05.json; the first copy of a record that is now split per homoeolog takes the id of the single record
+ALIAS={("TaEDR1-1A","EDR1"):"TaEDR1",("TaPsIPK1-6A","PSIPK1"):"TaPsIPK1",("TaWRKY19-2A","WRKY19"):"TaWRKY19",("TaWRKY27-3A","WRKY27"):"TaWRKY27",("TaSTP3-2A","STP3"):"TaSTP3",("TaSTP6-2A","STP6"):"TaSTP6",
+       ("TaRsfS-5A","RSFS"):"TaRsfS",("TaCSN5-2A","CSN5_SR"):"TaCSN5",("TaNFXL1-7A","NFXL1"):"TaNFXL1",("TaPDIL5-1-4A","PDIL5"):"TaPDIL5-1",
+       ("TaCSN5-2A","CSN5_LR"):"TaCSN5 (2A homeologue)",("TaCSN5-2B","CSN5_LR"):"TaCSN5 (2B homeologue)",("TaCSN5-2D","CSN5_LR"):"TaCSN5 (2D homeologue)"}
+_keyname={KEY[D[k]]:k for k in D}
+_next=max([int(o['id'][3:]) for o in OLD]+[131]); _used=set(); _new=0
+for r in RECS:
+    k0=_keyname[r['source'][3:]]; nm=ALIAS.get((r['name'],k0),r['name'])
+    oid=OLDID.get((nm,r['source'],r['disease']))
+    if oid and oid not in _used: r['id']=oid; _used.add(oid)
+    else: r['id']=None
+for r in RECS:
+    if r['id'] is None:
+        _next+=1; r['id']=f"SU-{_next:04d}"; _new+=1; _used.add(r['id'])
+assert len({r['id'] for r in RECS})==len(RECS)
+_lost=[o['id'] for o in OLD if o['id'] not in {r['id'] for r in RECS}]
+print('ids kept',len(RECS)-_new,'new ids',_new,'old ids no longer used',_lost)
 # ---------------------------------------------------------------------------------------------------- write
 for r in RECS: assert '\u2014' not in r['note'] and '\u2014' not in r['evidence'] and '\u00c3' not in r['note'],r['id']
 used=sorted({r['source'] for r in RECS}); DOIOF={v:k for k,v in KEY.items()}; sources={}
@@ -234,7 +265,11 @@ ab=json.load(open(W+'seed_ab01.json')); pa={r['id'] for r in ab['reports']}; cnt
 for r in RECS: trs[r['source']].append(r['disease'])
 newpa=0
 for s in used:
-    if 'PA_'+s in pa: continue
+    if 'PA_'+s in pa:  # existing entry: keep it, only refresh the record count in its note when the copy split changed it
+        e=next(x for x in ab['reports'] if x['id']=='PA_'+s)
+        if re.fullmatch(r'\d+ susceptibility related gene records? \(26 Dec 2026\)',e.get('notes','')):
+            e['notes']=f"{cnt[s]} susceptibility related gene record{'s' if cnt[s]>1 else ''} (26 Dec 2026)"
+        continue
     d=DOIOF[s[3:]]; c,sh=cite(d); tr=collections.Counter(trs[s]).most_common(1)[0][0]
     ab['reports'].append({"id":"PA_"+s,"disease":tr,"type":"Gene","authors":sh,"title":META[d]['title'],"journal":"","link":f"https://doi.org/{d}","check":"S","in_atlas":True,"status":"Added to atlas","assignee":"","where":"",
         "notes":f"{cnt[s]} susceptibility related gene record{'s' if cnt[s]>1 else ''} (26 Dec 2026)"}); newpa+=1
