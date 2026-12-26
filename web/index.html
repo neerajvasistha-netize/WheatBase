@@ -435,6 +435,11 @@ label.chk{display:flex!important;flex-direction:row!important;align-items:flex-s
 table,.tbl{width:auto;max-width:none}
 th,td,.tbl th,.tbl td{padding:5px 10px}
 body{padding-bottom:72px}
+/* Major genes explorer (sensitivity, susceptibility, wild / alien-origin, bread wheat-origin, R genes): no excess space between columns.
+   Headings may wrap to two lines, so a short column (miRNA, copies, records, grade) is no wider than its content. */
+html body :is(#tp-sgene,#tp-susgene,#tp-wild,#tp-bwgenes,#tp-rgenes) table{width:auto;table-layout:auto}
+html body :is(#tp-sgene,#tp-susgene,#tp-wild,#tp-bwgenes,#tp-rgenes) table th{white-space:normal;padding:10px 8px;letter-spacing:.03em;line-height:1.25;vertical-align:bottom}
+html body :is(#tp-sgene,#tp-susgene,#tp-wild,#tp-bwgenes,#tp-rgenes) table td{padding:9px 8px;max-width:15rem}
 </style>
 <style id="brand-link-css">
 /* The title is a link to the home view. It must look exactly as the heading did, so it
