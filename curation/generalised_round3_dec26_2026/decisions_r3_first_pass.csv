@@ -1,0 +1,220 @@
+Atlas id,Source,Locus,Trait as read,Atlas class,How read
+DX-03044,DX_WB_B11_0547,IWB50438,TKW,Thousand grain weight,"table column: sheet Sheet1 col ""Trait"""
+DX-03046,DX_WB_B11_0547,IWB47765,TKW,Thousand grain weight,"table column: sheet Sheet1 col ""Trait"""
+DX-03060,DX_WB_B11_0547,IWB17930,KW,Grain width,table row cell
+DX-03070,DX_WB_B11_0547,IWA94,SDW,Spike weight,table row cell
+DX-03079,DX_WB_B11_0547,IWA2646,plant height,Plant height,table row code PH
+DX-03080,DX_WB_B11_0547,IWA5929,plant height,Plant height,table row code PH
+DX-03081,DX_WB_B11_0547,IWB12568,plant height,Plant height,table row code PH
+DX-03082,DX_WB_B11_0547,IWB2743,plant height,Plant height,table row code PH
+DX-03087,DX_WB_B11_0547,IWB41225,flag leaf length,Flag leaf length,table row code FLL
+DX-11440,DX_WB_B12_0585,RFL_Contig1338_2062,plant height,Plant height,table row cell
+DX-11443,DX_WB_B12_0585,wsnp_Ex_c25505_34771897,plant height,Plant height,table row cell
+DX-11445,DX_WB_B12_0585,AX-94429192,HD,Days to heading,"table column: sheet Table S13 col ""Trait"""
+DX-11641,DX_WB_B14_0655,Excalibur_rep_c71107_517,grain filling duration,Grain filling period,table row code GFD
+DX-03132,DX_WB_B15_0739,QFFE.perg-5A,grain number per spike,Grain number per spike,table row code GNs
+DX-10738,DX_WB_B1_0007,BS00034554_51,GNE_2018,Grain number per spike,table row cell
+DX-02159,DX_WB_B1_0035,TraesCS1B03G0935200,TKW_2016,Thousand grain weight,table row cell
+DX-02160,DX_WB_B1_0035,TraesCS1D03G0780700,days to maturity,Days to maturity,table row code DM
+DX-02161,DX_WB_B1_0035,TraesCS2B03G0551900,days to maturity,Days to maturity,table row code DM
+DX-02163,DX_WB_B1_0035,TraesCS2B03G1224900,days to maturity,Days to maturity,table row code DM
+DX-02164,DX_WB_B1_0035,TraesCS2B03G1392800,days to maturity,Days to maturity,table row code DM
+DX-02165,DX_WB_B1_0035,TraesCS3A03G0766300,TKW_2018,Thousand grain weight,table row cell
+DX-02167,DX_WB_B1_0035,TraesCS3B03G0984700,days to maturity,Days to maturity,table row code DM
+DX-02169,DX_WB_B1_0035,TraesCS4D03G0082900,days to maturity,Days to maturity,table row code DM
+DX-02170,DX_WB_B1_0035,TraesCS5A03G1017500,days to maturity,Days to maturity,table row code DM
+DX-02171,DX_WB_B1_0035,TraesCS5B03G1055600,days to maturity,Days to maturity,table row code DM
+DX-02173,DX_WB_B1_0035,TraesCS6A03G0791700,days to maturity,Days to maturity,table row code DM
+DX-02280,DX_WB_B1_0042,AX-111634639,PH,Plant height,"table column: sheet Single environment analysis col ""Traits"""
+DX-02280,DX_WB_B1_0042,AX-111634639,HD,Days to heading,"table column: sheet Single environment analysis col ""Traits"""
+DX-02280,DX_WB_B1_0042,AX-111634639,TKW,Thousand grain weight,"table column: sheet Single environment analysis col ""Traits"""
+DX-02280,DX_WB_B1_0042,AX-111634639,AC,Amylose content,"table column: sheet eQTLs that interact with QTL col ""Traits"""
+DX-02291,DX_WB_B1_0042,AX-110093465,KPS,Grain number per spike,"table column: sheet multiple environment analysis col ""Traits"""
+DX-02291,DX_WB_B1_0042,AX-110093465,PH,Plant height,"table column: sheet All eQTLs Detected col ""Traits"""
+DX-02292,DX_WB_B1_0042,AX-110502417,KPS,Grain number per spike,"table column: sheet Single environment analysis col ""Traits"""
+DX-02292,DX_WB_B1_0042,AX-110502417,LWR,Grain length-width ratio,"table column: sheet eQTLs that interact with QTL col ""Traits"""
+DX-02292,DX_WB_B1_0042,AX-110502417,AC,Amylose content,"table column: sheet eQTLs that interact with QTL col ""Traits"""
+DX-02292,DX_WB_B1_0042,AX-110502417,PH,Plant height,"table column: sheet All eQTLs Detected col ""Traits"""
+DX-02297,DX_WB_B1_0042,AX-109561279,KL,Grain length,"table column: sheet eQTLs that interact with QTL col ""Traits"""
+DX-02297,DX_WB_B1_0042,AX-109561279,PH,Plant height,"table column: sheet All eQTLs Detected col ""Traits"""
+DX-02304,DX_WB_B1_0042,AX-111618813,AC,Amylose content,"table column: sheet eQTLs that interact with QTL col ""Traits"""
+DX-02307,DX_WB_B1_0042,AX-109487166,KPS,Grain number per spike,"table column: sheet Single environment analysis col ""Traits"""
+DX-02309,DX_WB_B1_0042,AX-108788663,PH,Plant height,"table column: sheet All eQTLs Detected col ""Traits"""
+DX-12204,DX_WB_B20_0959,TraesCS4B01G187600,Zinc,Grain zinc (Zn),"table column: sheet Table S4 col ""Trait"""
+DX-12207,DX_WB_B20_0959,TraesCS6B01G053100,Calcium,Grain calcium (Ca),"table column: sheet Table S4 col ""Trait"""
+DX-12214,DX_WB_B20_0959,TraesCS3A01G300400,Magnesium,Grain magnesium (Mg),"table column: sheet Table S4 col ""Trait"""
+DX-03906,DX_WB_B26_1243,RAC875_rep_c111906_144,flag leaf area,Flag leaf area,table column: column code
+DX-03906,DX_WB_B26_1243,RAC875_rep_c111906_144,Flag leaf length,Flag leaf length,table column: column code
+DX-03907,DX_WB_B26_1243,Tdurum_contig19022_1524,flag leaf area,Flag leaf area,table column: column code
+DX-03907,DX_WB_B26_1243,Tdurum_contig19022_1524,Flag leaf length,Flag leaf length,table column: column code
+DX-03908,DX_WB_B26_1243,wsnp_CAP11_c2435_1256981,flag leaf area,Flag leaf area,table column: column code
+DX-03908,DX_WB_B26_1243,wsnp_CAP11_c2435_1256981,Flag leaf length,Flag leaf length,table column: column code
+DX-03909,DX_WB_B26_1243,Tdurum_contig73039_241,flag leaf area,Flag leaf area,table column: column code
+DX-03909,DX_WB_B26_1243,Tdurum_contig73039_241,Flag leaf length,Flag leaf length,table column: column code
+DX-03910,DX_WB_B26_1243,Tdurum_contig4974_355,flag leaf area,Flag leaf area,table column: column code
+DX-03910,DX_WB_B26_1243,Tdurum_contig4974_355,Flag leaf length,Flag leaf length,table column: column code
+DX-03911,DX_WB_B26_1243,Ku_c7989_781,flag leaf area,Flag leaf area,table column: column code
+DX-03911,DX_WB_B26_1243,Ku_c7989_781,Flag leaf length,Flag leaf length,table column: column code
+DX-03912,DX_WB_B26_1243,BobWhite_c36864_159,flag leaf area,Flag leaf area,table column: column code
+DX-03912,DX_WB_B26_1243,BobWhite_c36864_159,Flag leaf length,Flag leaf length,table column: column code
+DX-03913,DX_WB_B26_1243,Tdurum_contig41918_2469,flag leaf area,Flag leaf area,table column: column code
+DX-03913,DX_WB_B26_1243,Tdurum_contig41918_2469,Flag leaf length,Flag leaf length,table column: column code
+DX-03914,DX_WB_B26_1243,Tdurum_contig42029_1151,flag leaf area,Flag leaf area,table column: column code
+DX-03914,DX_WB_B26_1243,Tdurum_contig42029_1151,Flag leaf length,Flag leaf length,table column: column code
+DX-03915,DX_WB_B26_1243,BS00099128_51,flag leaf area,Flag leaf area,table column: column code
+DX-03916,DX_WB_B26_1243,Tdurum_contig17320_458,flag leaf area,Flag leaf area,table column: column code
+DX-03917,DX_WB_B26_1243,Excalibur_c43604_751,flag leaf area,Flag leaf area,table column: column code
+DX-03918,DX_WB_B26_1243,Tdurum_contig100205_499,flag leaf area,Flag leaf area,table column: column code
+DX-03942,DX_WB_B26_1247,QSn.aww-4B,Spike number,Spike number,table row cell
+DX-04010,DX_WB_B27_1285,wsnp_Ex_c3463_6348659,SL,Spike length,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04015,DX_WB_B27_1285,wsnp_Ex_c1630_3105100,SL,Spike length,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04015,DX_WB_B27_1285,wsnp_Ex_c1630_3105100,KNPS,Grain number per spike,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04022,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,SNPS,Spikelet number per spike,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04022,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,KWPS,Grain weight per spike,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04027,DX_WB_B27_1285,wsnp_Ku_c29102_39008953,KNPS,Grain number per spike,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04027,DX_WB_B27_1285,wsnp_Ku_c29102_39008953,KWPS,Grain weight per spike,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04029,DX_WB_B27_1285,wsnp_Ex_c11837_18996495,KNPS,Grain number per spike,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04043,DX_WB_B27_1285,wsnp_Ex_c12341_19693570,KWPS,Grain weight per spike,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04065,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,SNPS,Spikelet number per spike,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04065,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,KWPS,Grain weight per spike,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04073,DX_WB_B27_1287,AX-109900989,PH,Plant height,"table column: sheet Sheet1 col ""Trait"""
+DX-00326,DX_WB_B28_1350,QPTN.uia2-4A,productive tiller number per unit area,Productive tiller number per unit area,QTL name code
+DX-00327,DX_WB_B28_1350,QPTN.uia2-6A,productive tiller number per unit area,Productive tiller number per unit area,QTL name code
+DX-00336,DX_WB_B28_1350,QPtn.uia2-6A,productive tiller number per unit area,Productive tiller number per unit area,QTL name code
+DX-00338,DX_WB_B28_1350,QPtn.uia2-4A,productive tiller number per unit area,Productive tiller number per unit area,QTL name code
+DX-12603,DX_WB_B28_1352,QFlyd.tk.tarc-4D,flour protein content,Flour protein content,table row code FPC
+DX-12604,DX_WB_B28_1352,QFlyd.tk.tarc-6B,flour protein content,Flour protein content,table row code FPC
+DX-12605,DX_WB_B28_1352,QFlyd.tk.tarc-7A,flour protein content,Flour protein content,table row code FPC
+DX-10838,DX_WB_B2_0065,wsnp_Ex_rep_c103167_88182254,anther extrusion,Anther extrusion,table row code AE
+DX-10839,DX_WB_B2_0065,Tdurum_contig30517_578,anther extrusion,Anther extrusion,table row code AE
+DX-10840,DX_WB_B2_0065,Tdurum_contig30517_310,anther extrusion,Anther extrusion,table row code AE
+DX-10841,DX_WB_B2_0065,BS00062724_51,anther extrusion,Anther extrusion,table row code AE
+DX-10842,DX_WB_B2_0065,wsnp_Ex_c13109_20725640,anther extrusion,Anther extrusion,table row code AE
+DX-10843,DX_WB_B2_0065,wsnp_Ex_c23235_32471767,anther extrusion,Anther extrusion,table row code AE
+DX-10844,DX_WB_B2_0065,Excalibur_c10496_651,anther extrusion,Anther extrusion,table row code AE
+DX-10845,DX_WB_B2_0065,wsnp_Ex_c23230_32466568,anther extrusion,Anther extrusion,table row code AE
+DX-10846,DX_WB_B2_0065,wsnp_Ex_rep_c107911_91350866,anther extrusion,Anther extrusion,table row code AE
+DX-10847,DX_WB_B2_0065,wsnp_Ex_rep_c107911_91350930,anther extrusion,Anther extrusion,table row code AE
+DX-10848,DX_WB_B2_0065,wsnp_Ex_c21198_30327016,anther extrusion,Anther extrusion,table row code AE
+DX-10849,DX_WB_B2_0065,wsnp_Ku_rep_c89089_82009060,anther extrusion,Anther extrusion,table row code AE
+DX-10850,DX_WB_B2_0065,wsnp_Ku_c13043_20902807,anther extrusion,Anther extrusion,table row code AE
+DX-10851,DX_WB_B2_0065,Ex_c11930_509,anther extrusion,Anther extrusion,table row code AE
+DX-10867,DX_WB_B2_0067,RAC875_c30584_75,Days to maturity,Days to maturity,table row wording
+DX-10882,DX_WB_B2_0067,BS00062567_51,Spike length,Spike length,table row wording
+DX-02449,DX_WB_B2_0080,IWB71175,HD,Days to heading,"table column: sheet Лист1 col ""Trait"""
+DX-02457,DX_WB_B2_0080,IWB25684,HD,Days to heading,"table column: sheet Лист1 col ""Trait"""
+DX-02536,DX_WB_B2_0097,AX-94678469,PL,Peduncle length,"table column: sheet Лист1 col ""Trait"""
+DX-02552,DX_WB_B2_0097,AX-94480370,TKW,Thousand grain weight,"table column: sheet Лист2 col ""Trait"""
+DX-02559,DX_WB_B2_0097,AX-94523972,PH,Plant height,"table column: sheet Лист1 col ""Trait"""
+DX-02559,DX_WB_B2_0097,AX-94523972,TKW,Thousand grain weight,"table column: sheet Лист2 col ""Trait"""
+DX-05240,DX_WB_B35_1695,AX-94691802,calcium-depen-,Grain calcium (Ca),table row cell
+DX-10902,DX_WB_B3_0100,BS00021705_51,TKW,Thousand grain weight,"table column: table tbl[0] col ""Trait"""
+DX-10906,DX_WB_B3_0100,BS00011516_51,KL,Grain length,"table column: table tbl[0] col ""Trait"""
+DX-10909,DX_WB_B3_0100,BS00046263_51,SL,Spike length,"table column: table tbl[0] col ""Trait"""
+DX-10910,DX_WB_B3_0100,RAC875_c48703_148,PH,Plant height,"table column: table tbl[0] col ""Trait"""
+DX-10911,DX_WB_B3_0100,RAC875_c829_611,PL,Peduncle length,"table column: table tbl[0] col ""Trait"""
+DX-10912,DX_WB_B3_0100,Excalibur_c39508_88,TKW,Thousand grain weight,"table column: table tbl[0] col ""Trait"""
+DX-10920,DX_WB_B3_0100,Tdurum_contig29974_90,TKW,Thousand grain weight,"table column: table tbl[0] col ""Trait"""
+DX-10923,DX_WB_B3_0100,BobWhite_c9961_402,KL,Grain length,"table column: table tbl[0] col ""Trait"""
+DX-10924,DX_WB_B3_0100,Ra_c72517_981,kernel number per spike,Grain number per spike,table column: column code
+DX-10927,DX_WB_B3_0100,CAP12_rep_c3980_87,SL,Spike length,"table column: table tbl[0] col ""Trait"""
+DX-10932,DX_WB_B3_0100,Tdurum_contig29563_183,PH,Plant height,"table column: table tbl[0] col ""Trait"""
+DX-10933,DX_WB_B3_0100,Tdurum_contig29489_176,PH,Plant height,"table column: table tbl[0] col ""Trait"""
+DX-10939,DX_WB_B3_0100,BS00021705_51,TKW,Thousand grain weight,"table column: table tbl[0] col ""Trait"""
+DX-10940,DX_WB_B3_0100,Ra_c72517_981,kernel number per spike,Grain number per spike,table column: column code
+DX-02582,DX_WB_B3_0107,wsnp_Ex_c2389_4479352,heading date,Days to heading,table row code HD
+DX-02603,DX_WB_B4_0181,TraesCS5A02G372900,grain weight per spike,Grain weight per spike,table row code GWPS
+DX-00881,DX_WB_B4_0187,AX-110438513,TKW,Thousand grain weight,"table column: sheet Table S2 col ""Traits"""
+DX-00881,DX_WB_B4_0187,AX-110438513,KW,Single grain weight,"table column: sheet Table S2 col ""Traits"""
+DX-02650,DX_WB_B5_0241,TraesCS3B03G1455900,Ca,Grain calcium (Ca),"table column: sheet Sheet1 col ""Trait"""
+DX-02651,DX_WB_B5_0241,Excalibur_c2023_345,drought tolerance,Drought tolerance,table row cell
+DX-02677,DX_WB_B6_0271,QGpd.lfl-2A.1,grain protein content,Grain protein content,table row code GPC
+DX-02678,DX_WB_B6_0271,QGpd.lfl-2A.2,grain protein content,Grain protein content,table row code GPC
+DX-02680,DX_WB_B6_0271,QGpd.lfl-3B,grain protein content,Grain protein content,table row code GPC
+DX-02682,DX_WB_B6_0271,QGpd.lfl-5B,grain protein content,Grain protein content,table row code GPC
+DX-02683,DX_WB_B6_0271,QGpd.lfl-7A.1,grain protein content,Grain protein content,table row code GPC
+DX-02684,DX_WB_B6_0271,QGpd.lfl-7A.2,grain protein content,Grain protein content,table row code GPC
+DX-02685,DX_WB_B6_0271,QGpd.lfl-7A.3,grain protein content,Grain protein content,table row code GPC
+DX-02686,DX_WB_B6_0271,QGyd.lfl-1B,grain protein content,Grain protein content,table row code GPC
+DX-02687,DX_WB_B6_0271,QGyd.lfl-2A,grain protein content,Grain protein content,table row code GPC
+DX-02688,DX_WB_B6_0271,QGyd.lfl-4A,grain protein content,Grain protein content,table row code GPC
+DX-02689,DX_WB_B6_0271,QGpy.lfl-1B,grain protein content,Grain protein content,table row code GPC
+DX-02691,DX_WB_B6_0271,QEwpy.lfl-2B,grain protein content,Grain protein content,table row code GPC
+DX-02692,DX_WB_B6_0271,QEwpy.lfl-7A,grain protein content,Grain protein content,table row code GPC
+EXB081765,EX_10_1186_S12870_019_1754_6,S1A_14224631,Grain yield,Grain yield,table row code GY
+EXB081675,EX_10_1186_S12870_019_1754_6,S1B_608238167,Grain filling duration (GFD),Grain filling period,"table column: table tbl[3] col ""Trait"""
+EXB081773,EX_10_1186_S12870_019_1754_6,S2D_21561794,Grain yield,Grain yield,table row code GY
+EXB081774,EX_10_1186_S12870_019_1754_6,S2D_22673899,Grain yield,Grain yield,table row code GY
+EXB081775,EX_10_1186_S12870_019_1754_6,S3A_21102523,Grain yield,Grain yield,table row code GY
+EXB081652,EX_10_1186_S12870_019_1754_6,S4A_610095520,Days to heading (DH),Days to heading,"table column: table tbl[3] col ""Trait"""
+EXB081652,EX_10_1186_S12870_019_1754_6,S4A_610095520,Grain filling duration (GFD),Grain filling period,"table column: table tbl[3] col ""Trait"""
+EXB081679,EX_10_1186_S12870_019_1754_6,S4A_610095520,Days to heading (DH),Days to heading,"table column: table tbl[3] col ""Trait"""
+EXB081679,EX_10_1186_S12870_019_1754_6,S4A_610095520,Grain filling duration (GFD),Grain filling period,"table column: table tbl[3] col ""Trait"""
+EXB081776,EX_10_1186_S12870_019_1754_6,S5A_129333455,Grain yield,Grain yield,table row code GY
+EXB081777,EX_10_1186_S12870_019_1754_6,S6D_471249189,Grain yield,Grain yield,table row code GY
+EXB081778,EX_10_1186_S12870_019_1754_6,S7A_268653916,Grain yield,Grain yield,table row code GY
+EXB081779,EX_10_1186_S12870_019_1754_6,S7A_511720607,Grain yield,Grain yield,table row code GY
+EXB081780,EX_10_1186_S12870_019_1754_6,S7A_512974235,Grain yield,Grain yield,table row code GY
+EXB083146,EX_10_3389_FPLS_2022_1082513,AX-94488007,TGW_IR_BLUP,Thousand grain weight,table row cell
+EXB083144,EX_10_3389_FPLS_2022_1082513,AX-95133680,TGW_IR_20,Thousand grain weight,table row cell
+EXB083156,EX_10_3389_FPLS_2022_1082513,AX-94824733,TGW_CBLUP,Thousand grain weight,table row cell
+EXB083143,EX_10_3389_FPLS_2022_1082513,AX-94888039,TGW_IR_20,Thousand grain weight,table row cell
+EXB083147,EX_10_3389_FPLS_2022_1082513,AX-94937080,TGW_IR_20,Thousand grain weight,table row cell
+EXB083148,EX_10_3389_FPLS_2022_1082513,AX-95189725,TGW_IR_21,Thousand grain weight,table row cell
+EXB019589,EX_10_3390_PLANTS10030539,iniaGBS26286,WSCCm_m2,Water-soluble carbohydrate content per stem at maturity,table row cell
+EXB019631,EX_10_3390_PLANTS10030539,TRIAE_CS42_1DL_TGACv1_061540_AA0198260,total WSC content at anthesis,Water-soluble carbohydrate content per stem at anthesis,table column: column code
+EXB019635,EX_10_3390_PLANTS10030539,iniaGBS101959,WSCCm_m2,Water-soluble carbohydrate content per stem at maturity,table row cell
+EXB019636,EX_10_3390_PLANTS10030539,iniaGBS101960,WSCCm_m2,Water-soluble carbohydrate content per stem at maturity,table row cell
+EXB019640,EX_10_3390_PLANTS10030539,TRIAE_CS42_1DL_TGACv1_061540_AA0198260,total WSC content at anthesis,Water-soluble carbohydrate content per stem at anthesis,table column: column code
+EXB019660,EX_10_3390_PLANTS10030539,TRIAE_CS42_1BL_TGACv1_032431_AA0129810,WSCCa_m2,Water-soluble carbohydrate content per stem at anthesis,table row cell
+EXB019618,EX_10_3390_PLANTS10030539,iniaGBS40097,WSCCa_m2,Water-soluble carbohydrate content per stem at anthesis,table row cell
+EXB019632,EX_10_3390_PLANTS10030539,iniaGBS52622,WSCCa_m2,Water-soluble carbohydrate content per stem at anthesis,table row cell
+EXB019655,EX_10_3390_PLANTS10030539,iniaGBS96992,WSCCa_m2,Water-soluble carbohydrate content per stem at anthesis,table row cell
+EXB019658,EX_10_3390_PLANTS10030539,iniaGBS96994,WSCCa_m2,Water-soluble carbohydrate content per stem at anthesis,table row cell
+EXB019662,EX_10_3390_PLANTS10030539,TRIAE_CS42_3AL_TGACv1_193968_AA0623670,WSCCa_m2,Water-soluble carbohydrate content per stem at anthesis,table row cell
+EXB019630,EX_10_3390_PLANTS10030539,iniaGBS5248,total WSC content at anthesis,Water-soluble carbohydrate content per stem at anthesis,table column: column code
+EXB019639,EX_10_3390_PLANTS10030539,iniaGBS5248,total WSC content at anthesis,Water-soluble carbohydrate content per stem at anthesis,table column: column code
+EXB019624,EX_10_3390_PLANTS10030539,iniaGBS81455,total WSC content at maturity,Water-soluble carbohydrate content per stem at maturity,table column: column code
+EXB019588,EX_10_3390_PLANTS10030539,iniaGBS83992,total WSC content at maturity,Water-soluble carbohydrate content per stem at maturity,table column: column code
+EXB019634,EX_10_3390_PLANTS10030539,iniaGBS78102,WSCCa_m2,Water-soluble carbohydrate content per stem at anthesis,table row cell
+EXB019633,EX_10_3390_PLANTS10030539,iniaGBS32516,WSCCa_m2,Water-soluble carbohydrate content per stem at anthesis,table row cell
+EXB019651,EX_10_3390_PLANTS10030539,iniaGBS28777,WSCCa_m2,Water-soluble carbohydrate content per stem at anthesis,table row cell
+EXB019653,EX_10_3390_PLANTS10030539,iniaGBS28778,WSCCa_m2,Water-soluble carbohydrate content per stem at anthesis,table row cell
+EXB034747,EX_10_3390_PLANTS11243520,Chr2D_HB059_02512,root system width,Root system width,table column: column code
+EXB034755,EX_10_3390_PLANTS11243520,Chr4D_HB006_04688,SPAD,Chlorophyll content (SPAD),"table column: sheet Tabelle1 col ""Trait"""
+EXB034756,EX_10_3390_PLANTS11243520,Chr4D_HB006_04687,SPAD,Chlorophyll content (SPAD),"table column: sheet Tabelle1 col ""Trait"""
+SX-11506,SX_029,q5B-4,DDT,Dough development time,table row cell
+SX-11512,SX_029,q5D-2,grain test weight,Test weight,table row code GTW
+SX-11528,SX_029,q6B-6,dough development time,Dough development time,table row code DDT
+SX-B0061,SX_LIU2019SB,QGN.1A_wsnp_Ex_c33452_41938013-GENE-0069_468,grain number,Grain number per spike,QTL name code
+SX-B0062,SX_LIU2019SB,QGN.1A_agg-cac-6-aca-cag-13,grain number,Grain number per spike,QTL name code
+SX-B0063,SX_LIU2019SB,QGN.1Bb_act-ctc-7-agg-cat-11,grain number,Grain number per spike,QTL name code
+SX-B0064,SX_LIU2019SB,QGN.1Bb_act-ctc-5-aac-ctg-4,grain number,Grain number per spike,QTL name code
+SX-B0065,SX_LIU2019SB,QGN.1D_wPt-7038-wPt-5503,grain number,Grain number per spike,QTL name code
+SX-B0066,SX_LIU2019SB,QGN.2A_1228172-999517,grain number,Grain number per spike,QTL name code
+SX-B0067,SX_LIU2019SB,QGN.2B_aag-ctc-3-acc-ctc-2,grain number,Grain number per spike,QTL name code
+SX-B0068,SX_LIU2019SB,QGN.3Aa_CAP7_c1467_220-wPt-398,grain number,Grain number per spike,QTL name code
+SX-B0069,SX_LIU2019SB,QGN.3Bb_Ku_c24488_1050-RAC875_rep_c111781_179,grain number,Grain number per spike,QTL name code
+SX-B0070,SX_LIU2019SB,QGN.4A_aca-ctg-7-BS00059454_51,grain number,Grain number per spike,QTL name code
+SX-B0071,SX_LIU2019SB,QGN.4A_wmc048d-act-cag-3,grain number,Grain number per spike,QTL name code
+SX-B0072,SX_LIU2019SB,QGN.4A_wmc048c-1089414,grain number,Grain number per spike,QTL name code
+SX-B0073,SX_LIU2019SB,QGN.4A_1072050-Ra_c7973_1185,grain number,Grain number per spike,QTL name code
+SX-B0074,SX_LIU2019SB,QGN.4B_RFL_Contig2277_1527-Tdurum_contig67399_676,grain number,Grain number per spike,QTL name code
+SX-B0075,SX_LIU2019SB,QGN.4B_Tdurum_contig64772_417-Excalibur_c17607_542,grain number,Grain number per spike,QTL name code
+SX-B0076,SX_LIU2019SB,QGN.4B_agc-cag-2-aag-cta-5,grain number,Grain number per spike,QTL name code
+SX-B0077,SX_LIU2019SB,QGN.4Db_Kukri_c3474_395-Excalibur_c22632_576,grain number,Grain number per spike,QTL name code
+SX-B0078,SX_LIU2019SB,QGN.5A_barc0360-barc040,grain number,Grain number per spike,QTL name code
+SX-B0079,SX_LIU2019SB,QGN.6B_RAC875_c68525_284-Excalibur_c11823_1105,grain number,Grain number per spike,QTL name code
+SX-B0080,SX_LIU2019SB,QGN.6B_acg-cta-5-acc-ctg-9,grain number,Grain number per spike,QTL name code
+SX-B0081,SX_LIU2019SB,QGN.6B_aca-cta-3-aca-caa-7,grain number,Grain number per spike,QTL name code
+SX-B0082,SX_LIU2019SB,QGN.6B_wPt-4924-barc0178,grain number,Grain number per spike,QTL name code
+SX-B0083,SX_LIU2019SB,QGN.6Db_BS00094670_51-GENE-4153_101,grain number,Grain number per spike,QTL name code
+SX-B0084,SX_LIU2019SB,QGN.7A_BobWhite_c25105_507-RAC875_rep_c69356_504,grain number,Grain number per spike,QTL name code
+SX-B0085,SX_LIU2019SB,QGN.7A_wPt-4220-aag-cta-7,grain number,Grain number per spike,QTL name code
+SX-B0086,SX_LIU2019SB,QGN.7Da_Excalibur_c55782_55-IAAV5917,grain number,Grain number per spike,QTL name code
+SX-B0127,SX_LIU2019SB,QGN.1A_RAC875_c47930_448-RAC875_c7563_273,grain number,Grain number per spike,QTL name code
+SX-B0128,SX_LIU2019SB,QGN.4A_aca-cta-8-aca-ctg-3,grain number,Grain number per spike,QTL name code
+SX-B0133,SX_LIU2019SB,QGN.1Bb_agg-cat-11-wPt-2052,grain number,Grain number per spike,QTL name code
+SX-B0134,SX_LIU2019SB,QGN.4A_1051389-1152450,grain number,Grain number per spike,QTL name code
+SX-B0135,SX_LIU2019SB,QGN.6B_barc0178-Ku_c32100_105,grain number,Grain number per spike,QTL name code
+SX-B0136,SX_LIU2019SB,QGN.7A_BS00066885_51-RFL_Contig854_2291,grain number,Grain number per spike,QTL name code

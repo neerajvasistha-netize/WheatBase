@@ -1,0 +1,12 @@
+Atlas id,Source,Locus,Trait as read,Atlas class,How read,Check,Block labels seen
+EXB034738,EX_10_1002_TPG2_20252,AX-108790581,flag leaf length/width ratio,Flag leaf length-width ratio,table column: column code,locus row not found,FLW
+SX-05482,SX_019,GENE-4428_113,final viscosity,Final viscosity,table column: column code,locus row not found,TV
+SX-05482,SX_019,GENE-4428_113,peak viscosity,Peak viscosity,table column: column code,locus row not found,TV
+SX-05484,SX_019,Excalibur_c54892_188,setback,Setback viscosity,table column: column code,locus row not found,FV
+SX-03596,SX_028,4341220,flowering time (FRA 2010),Days to flowering,table column: column code,locus row not found,1B | FT across sites
+SX-03600,SX_028,16704573,flowering time (FRA 2010),Days to flowering,table column: column code,locus row not found,7D | FT across sites
+SX-03600,SX_028,16704573,flowering time (GBR 2010),Days to flowering,table column: column code,locus row not found,7D | FT across sites
+SX-03600,SX_028,16704573,flowering time (GER 2010),Days to flowering,table column: column code,locus row not found,7D | FT across sites
+SX-03604,SX_028,255590080,presence/absence of awns,Awning,table column: column code,locus row not found,FT GER 2010
+SX-03606,SX_028,63134685,grain yield (DEU 2011),Grain yield,table column: column code,locus row not found,7B | GY across sites
+SX-03609,SX_028,91330138,grain yield (GBR 2011),Grain yield,table column: column code,locus row not found,GY DEU 2011

@@ -1,0 +1,119 @@
+Trait as read from the paper,Atlas class,Class status,Section (new classes),How read,Records
+anther extrusion,Anther extrusion,existing,,table row,14
+AC,Awn colour,existing,,table column,3
+presence/absence of awns,Awning,existing,,table column,10
+breakdown,Breakdown viscosity,existing,,table column,2
+breakdown (BD),Breakdown viscosity,existing,,record name,18
+coleoptile length (CL),Coleoptile length,existing,,record name,2
+flowering time (FRA 2010),Days to flowering,existing,,table column,2
+"flowering time (FRA 2010, GBR 2010, GER 2010)",Days to flowering,existing,,table column,1
+"flowering time (FRA 2010, across sites)",Days to flowering,existing,,table column,1
+flowering time (GER 2010),Days to flowering,existing,,table column,2
+flowering time (across sites),Days to flowering,existing,,table column,2
+Days to heading (DH),Days to heading,existing,,table column,2
+HD,Days to heading,existing,,table column,4
+Days to maturity,Days to maturity,existing,,table row wording,1
+DDT,Dough development time,existing,,table row cell,1
+dough development time,Dough development time,existing,,table row,1
+water absorption (WAB),Dough water absorption,existing,,record name,6
+drought tolerance,Drought tolerance,existing,,table row cell,1
+fertile spikelet number per spike,Fertile spikelet number,existing,,table row,4
+fertile spikelet number per spike,Fertile spikelet number,existing,,table column,3
+final viscosity,Final viscosity,existing,,table column,2
+final viscosity (FV),Final viscosity,existing,,record name,11
+flag leaf area,Flag leaf area,existing,,table column,13
+Flag leaf length,Flag leaf length,existing,,table column,9
+flag leaf length,Flag leaf length,existing,,table row,1
+flag leaf length/width ratio,Flag leaf length-width ratio,new,Agronomic,record wording,2
+flag leaf length/width ratio,Flag leaf length-width ratio,new,Agronomic,table column,3
+flag leaf length/width ratio,Flag leaf length-width ratio,new,Agronomic,QTL name,3
+flag leaf potassium (K+) concentration,Flag leaf potassium (K+) concentration,existing,,record wording,4
+Na+,Flag leaf sodium (Na+) concentration,existing,,table row cell,1
+flag leaf sodium (Na+) concentration,Flag leaf sodium (Na+) concentration,existing,,record wording,2
+flag leaf width,Flag leaf width,existing,,record wording,3
+flag leaf width,Flag leaf width,existing,,table column,3
+flag leaf width,Flag leaf width,existing,,QTL name,2
+flour yield,Flour yield,existing,,QTL name,27
+plant waxiness,Glaucousness and cuticular wax,existing,,record wording,4
+glume pubescence,Glume hairiness,existing,,table column,1
+gluten index,Gluten index,existing,,table column,1
+Ca,Grain calcium (Ca),existing,,table column,1
+Calcium,Grain calcium (Ca),existing,,table column,1
+Grain filling duration (GFD),Grain filling period,existing,,table column,3
+grain filling duration,Grain filling period,existing,,table row,1
+"grain iron concentration (CBLUP, IR_BLUP)",Grain iron (Fe),existing,,table column,1
+grain iron concentration (IR_20),Grain iron (Fe),existing,,table column,1
+"grain iron concentration (LS_20, LS_BLUP)",Grain iron (Fe),existing,,table column,2
+grain iron concentration (LS_21),Grain iron (Fe),existing,,table column,1
+grain iron concentration (RI_BLUP),Grain iron (Fe),existing,,table column,1
+KL,Grain length,existing,,table column,3
+LWR,Grain length-width ratio,existing,,table column,1
+kernel length/width ratio,Grain length-width ratio,existing,,table column,2
+lithium,Grain lithium (Li),existing,,table column,2
+Magnesium,Grain magnesium (Mg),existing,,table column,1
+GNE_2018,Grain number per spike,existing,,table row cell,1
+KNPS,Grain number per spike,existing,,table column,3
+KPS,Grain number per spike,existing,,table column,3
+grain number per ear (2017),Grain number per spike,existing,,table column,7
+"grain number per ear (2017, 2018)",Grain number per spike,existing,,table column,3
+grain number per ear (2018),Grain number per spike,existing,,table column,7
+grain number per spike,Grain number per spike,existing,,table row,1
+kernel number per spike,Grain number per spike,existing,,table column,2
+grain weight per plant,Grain weight per plant,existing,,table column,13
+KWPS,Grain weight per spike,existing,,table column,4
+grain weight per ear (2017),Grain weight per spike,existing,,table column,1
+grain weight per ear (2017),Grain weight per spike,existing,,table row,1
+grain weight per ear (2018),Grain weight per spike,existing,,table row,3
+grain weight per spike,Grain weight per spike,existing,,table row,1
+KW,Grain width,existing,,table row cell,1
+KW,Grain width,existing,,table column,1
+Grain yield,Grain yield,existing,,table row,9
+grain yield (DEU 2011),Grain yield,existing,,table column,1
+"grain yield (DEU 2011, GBR 2011)",Grain yield,existing,,table column,1
+"grain yield (DEU 2011, across sites)",Grain yield,existing,,table column,1
+grain yield (FRA 2010),Grain yield,existing,,table column,1
+grain yield (GBR 2011),Grain yield,existing,,table column,1
+yield per square meter,Grain yield,existing,,table column,5
+yield per square meter,Grain yield,existing,,table row cell,6
+Zinc,Grain zinc (Zn),existing,,table column,1
+grain zinc concentration (IR_20),Grain zinc (Zn),existing,,table column,1
+peak time (PeT),Pasting peak time,existing,,record name,6
+pasting temperature,Pasting temperature,existing,,table column,1
+peak viscosity,Peak viscosity,existing,,table column,2
+peak viscosity (PV),Peak viscosity,existing,,record name,10
+PL,Peduncle length,existing,,table column,2
+PH,Plant height,existing,,table column,10
+plant height,Plant height,existing,,table row cell,2
+productive tiller number per unit area,Productive tiller number per unit area,existing,,QTL name,4
+convex hull area,Root convex hull area,new,Root,record wording,6
+root to shoot ratio (RDW:SDW),Root to shoot dry weight ratio,existing,,record wording,1
+root volume (RV),Root volume,existing,,record name,4
+seedling dry weight (SDW),Seedling dry weight,existing,,record name,21
+leaf length,Seedling leaf length,new,Agronomic,record wording,8
+seedling length (SL),Seedling length,new,Agronomic,record name,2
+seedling vigour index-II (SVI.II),Seedling vigour index II,new,Agronomic,record name,4
+SRL,Seminal root length,existing,,table row cell,1
+total length of seminal roots,Seminal root length,existing,,table column,2
+necrosis (AUDPC_N),Septoria tritici blotch,existing,,record wording,8
+setback,Setback viscosity,existing,,table column,2
+setback (SB),Setback viscosity,existing,,record name,9
+SL,Spike length,existing,,table column,4
+Spike length,Spike length,existing,,table row wording,1
+spike length,Spike length,existing,,trait named in the title of supplementary sheet Table S13,31
+Spike number,Spike number,existing,,table row cell,1
+SNPS,Spikelet number per spike,existing,,table column,2
+number of spikelets per spike,Spikelet number per spike,existing,,trait named in the title of supplementary sheet Table S14,53
+spikelets per spike,Spikelet number per spike,existing,,record wording,1
+grain test weight,Test weight,existing,,table row,1
+TGW_CBLUP,Thousand grain weight,existing,,table row cell,1
+TGW_IR_20,Thousand grain weight,existing,,table row cell,3
+TGW_IR_21,Thousand grain weight,existing,,table row cell,1
+TGW_IR_BLUP,Thousand grain weight,existing,,table row cell,1
+TKW,Thousand grain weight,existing,,table column,10
+TKW_2016,Thousand grain weight,existing,,table row cell,1
+TKW_2018,Thousand grain weight,existing,,table row cell,1
+trough viscosity,Trough viscosity,existing,,table column,1
+trough viscosity (TV),Trough viscosity,existing,,record name,10
+P concentration in whole plant,Whole-plant phosphorus concentration,new,Macronutrient,record wording,1
+P concentration in whole plant,Whole-plant phosphorus concentration,new,Macronutrient,table column,4
+winter survival rate,Winter survival rate,new,Abiotic,table column,3

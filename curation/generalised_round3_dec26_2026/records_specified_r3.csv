@@ -1,0 +1,508 @@
+Atlas id,Source,Locus,Earlier class,New class (trait as named in the paper),Trait wording used,How read
+DX-00190,DX_WB_B4_0199,IWB42242,Yield components (trait not stated),Fertile spikelet number,fertile spikelet number per spike,table row code fSNS
+DX-00191,DX_WB_B4_0199,IWB77729,Yield components (trait not stated),Fertile spikelet number,fertile spikelet number per spike,table row code fSNS
+DX-00192,DX_WB_B4_0199,IWB72111,Yield components (trait not stated),Fertile spikelet number,fertile spikelet number per spike,table row code fSNS
+DX-00193,DX_WB_B4_0199,IWB5089,Yield components (trait not stated),Fertile spikelet number,fertile spikelet number per spike,table row code fSNS
+DX-00195,DX_WB_B4_0199,QTL-5A,Yield components (trait not stated),Fertile spikelet number,fertile spikelet number per spike,table column: column code
+DX-00196,DX_WB_B4_0199,QTL-6A,Yield components (trait not stated),Fertile spikelet number,fertile spikelet number per spike,table column: column code
+DX-00197,DX_WB_B4_0199,QTL-7A,Yield components (trait not stated),Fertile spikelet number,fertile spikelet number per spike,table column: column code
+DX-00326,DX_WB_B28_1350,QPTN.uia2-4A,Yield components (trait not stated),Productive tiller number per unit area,productive tiller number per unit area,QTL name code
+DX-00327,DX_WB_B28_1350,QPTN.uia2-6A,Yield components (trait not stated),Productive tiller number per unit area,productive tiller number per unit area,QTL name code
+DX-00336,DX_WB_B28_1350,QPtn.uia2-6A,Yield components (trait not stated),Productive tiller number per unit area,productive tiller number per unit area,QTL name code
+DX-00338,DX_WB_B28_1350,QPtn.uia2-4A,Yield components (trait not stated),Productive tiller number per unit area,productive tiller number per unit area,QTL name code
+DX-00876,DX_WB_B4_0187,AX-111196131,Spike and grain traits (trait not stated),Grain length-width ratio,kernel length/width ratio,table column: column code
+DX-00880,DX_WB_B4_0187,AX-111636086,Spike and grain traits (trait not stated),Grain length-width ratio,kernel length/width ratio,table column: column code
+DX-00881,DX_WB_B4_0187,AX-110438513,Spike and grain traits (trait not stated),Thousand grain weight,TKW,"table column: sheet Table S2 col ""Traits"""
+DX-00881-t2,DX_WB_B4_0187,AX-110438513,Spike and grain traits (trait not stated),Grain width,KW,"table column: sheet Table S2 col ""Traits"""
+DX-02159,DX_WB_B1_0035,TraesCS1B03G0935200,Yield components (trait not stated),Thousand grain weight,TKW_2016,table row cell
+DX-02165,DX_WB_B1_0035,TraesCS3A03G0766300,Yield components (trait not stated),Thousand grain weight,TKW_2018,table row cell
+DX-02280,DX_WB_B1_0042,AX-111634639,Yield components (trait not stated),Plant height,PH,"table column: sheet Single environment analysis col ""Traits"""
+DX-02280-t2,DX_WB_B1_0042,AX-111634639,Yield components (trait not stated),Days to heading,HD,"table column: sheet Single environment analysis col ""Traits"""
+DX-02280-t3,DX_WB_B1_0042,AX-111634639,Yield components (trait not stated),Thousand grain weight,TKW,"table column: sheet Single environment analysis col ""Traits"""
+DX-02280-t4,DX_WB_B1_0042,AX-111634639,Yield components (trait not stated),Awn colour,AC,"table column: sheet Single environment analysis col ""Traits"""
+DX-02291,DX_WB_B1_0042,AX-110093465,Yield components (trait not stated),Grain number per spike,KPS,"table column: sheet multiple environment analysis col ""Traits"""
+DX-02291-t2,DX_WB_B1_0042,AX-110093465,Yield components (trait not stated),Plant height,PH,"table column: sheet multiple environment analysis col ""Traits"""
+DX-02292,DX_WB_B1_0042,AX-110502417,Yield components (trait not stated),Grain number per spike,KPS,"table column: sheet Single environment analysis col ""Traits"""
+DX-02292-t2,DX_WB_B1_0042,AX-110502417,Yield components (trait not stated),Grain length-width ratio,LWR,"table column: sheet Single environment analysis col ""Traits"""
+DX-02292-t3,DX_WB_B1_0042,AX-110502417,Yield components (trait not stated),Awn colour,AC,"table column: sheet Single environment analysis col ""Traits"""
+DX-02292-t4,DX_WB_B1_0042,AX-110502417,Yield components (trait not stated),Plant height,PH,"table column: sheet Single environment analysis col ""Traits"""
+DX-02297,DX_WB_B1_0042,AX-109561279,Yield components (trait not stated),Grain length,KL,"table column: sheet eQTLs that interact with QTL col ""Traits"""
+DX-02297-t2,DX_WB_B1_0042,AX-109561279,Yield components (trait not stated),Plant height,PH,"table column: sheet eQTLs that interact with QTL col ""Traits"""
+DX-02304,DX_WB_B1_0042,AX-111618813,Yield components (trait not stated),Awn colour,AC,"table column: sheet eQTLs that interact with QTL col ""Traits"" (wording checked in the paper"
+DX-02307,DX_WB_B1_0042,AX-109487166,Yield components (trait not stated),Grain number per spike,KPS,"table column: sheet Single environment analysis col ""Traits"""
+DX-02309,DX_WB_B1_0042,AX-108788663,Yield components (trait not stated),Plant height,PH,"table column: sheet All eQTLs Detected col ""Traits"""
+DX-02449,DX_WB_B2_0080,IWB71175,Yield components (trait not stated),Days to heading,HD,"table column: sheet Лист1 col ""Trait"""
+DX-02457,DX_WB_B2_0080,IWB25684,Yield components (trait not stated),Days to heading,HD,"table column: sheet Лист1 col ""Trait"""
+DX-02536,DX_WB_B2_0097,AX-94678469,Yield components (trait not stated),Peduncle length,PL,"table column: sheet Лист1 col ""Trait"""
+DX-02552,DX_WB_B2_0097,AX-94480370,Yield components (trait not stated),Thousand grain weight,TKW,"table column: sheet Лист2 col ""Trait"""
+DX-02559,DX_WB_B2_0097,AX-94523972,Yield components (trait not stated),Plant height,PH,"table column: sheet Лист1 col ""Trait"""
+DX-02559-t2,DX_WB_B2_0097,AX-94523972,Yield components (trait not stated),Thousand grain weight,TKW,"table column: sheet Лист1 col ""Trait"""
+DX-02603,DX_WB_B4_0181,TraesCS5A02G372900,Yield components (trait not stated),Grain weight per spike,grain weight per spike,table row code GWPS
+DX-02650,DX_WB_B5_0241,TraesCS3B03G1455900,Yield components (trait not stated),Grain calcium (Ca),Ca,"table column: sheet Sheet1 col ""Trait"""
+DX-02651,DX_WB_B5_0241,Excalibur_c2023_345,Yield components (trait not stated),Drought tolerance,drought tolerance,table row cell
+DX-03044,DX_WB_B11_0547,IWB50438,Yield components (trait not stated),Thousand grain weight,TKW,"table column: sheet Sheet1 col ""Trait"""
+DX-03046,DX_WB_B11_0547,IWB47765,Yield components (trait not stated),Thousand grain weight,TKW,"table column: sheet Sheet1 col ""Trait"""
+DX-03060,DX_WB_B11_0547,IWB17930,Yield components (trait not stated),Grain width,KW,table row cell
+DX-03087,DX_WB_B11_0547,IWB41225,Yield components (trait not stated),Flag leaf length,flag leaf length,table row code FLL
+DX-03132,DX_WB_B15_0739,QFFE.perg-5A,Yield components (trait not stated),Grain number per spike,grain number per spike,table row code GNs
+DX-03906,DX_WB_B26_1243,RAC875_rep_c111906_144,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03906-t2,DX_WB_B26_1243,RAC875_rep_c111906_144,Yield components (trait not stated),Flag leaf length,Flag leaf length,table column: column code
+DX-03907,DX_WB_B26_1243,Tdurum_contig19022_1524,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03907-t2,DX_WB_B26_1243,Tdurum_contig19022_1524,Yield components (trait not stated),Flag leaf length,Flag leaf length,table column: column code
+DX-03908,DX_WB_B26_1243,wsnp_CAP11_c2435_1256981,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03908-t2,DX_WB_B26_1243,wsnp_CAP11_c2435_1256981,Yield components (trait not stated),Flag leaf length,Flag leaf length,table column: column code
+DX-03909,DX_WB_B26_1243,Tdurum_contig73039_241,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03909-t2,DX_WB_B26_1243,Tdurum_contig73039_241,Yield components (trait not stated),Flag leaf length,Flag leaf length,table column: column code
+DX-03910,DX_WB_B26_1243,Tdurum_contig4974_355,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03910-t2,DX_WB_B26_1243,Tdurum_contig4974_355,Yield components (trait not stated),Flag leaf length,Flag leaf length,table column: column code
+DX-03911,DX_WB_B26_1243,Ku_c7989_781,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03911-t2,DX_WB_B26_1243,Ku_c7989_781,Yield components (trait not stated),Flag leaf length,Flag leaf length,table column: column code
+DX-03912,DX_WB_B26_1243,BobWhite_c36864_159,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03912-t2,DX_WB_B26_1243,BobWhite_c36864_159,Yield components (trait not stated),Flag leaf length,Flag leaf length,table column: column code
+DX-03913,DX_WB_B26_1243,Tdurum_contig41918_2469,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03913-t2,DX_WB_B26_1243,Tdurum_contig41918_2469,Yield components (trait not stated),Flag leaf length,Flag leaf length,table column: column code
+DX-03914,DX_WB_B26_1243,Tdurum_contig42029_1151,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03914-t2,DX_WB_B26_1243,Tdurum_contig42029_1151,Yield components (trait not stated),Flag leaf length,Flag leaf length,table column: column code
+DX-03915,DX_WB_B26_1243,BS00099128_51,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03916,DX_WB_B26_1243,Tdurum_contig17320_458,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03917,DX_WB_B26_1243,Excalibur_c43604_751,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03918,DX_WB_B26_1243,Tdurum_contig100205_499,Yield components (trait not stated),Flag leaf area,flag leaf area,table column: column code
+DX-03942,DX_WB_B26_1247,QSn.aww-4B,Yield components (trait not stated),Spike number,Spike number,table row cell
+DX-04010,DX_WB_B27_1285,wsnp_Ex_c3463_6348659,Yield components (trait not stated),Spike length,SL,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04015,DX_WB_B27_1285,wsnp_Ex_c1630_3105100,Yield components (trait not stated),Spike length,SL,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04015-t2,DX_WB_B27_1285,wsnp_Ex_c1630_3105100,Yield components (trait not stated),Grain number per spike,KNPS,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04022,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,Yield components (trait not stated),Spikelet number per spike,SNPS,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04022-t2,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,Yield components (trait not stated),Grain weight per spike,KWPS,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04027,DX_WB_B27_1285,wsnp_Ku_c29102_39008953,Yield components (trait not stated),Grain number per spike,KNPS,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04027-t2,DX_WB_B27_1285,wsnp_Ku_c29102_39008953,Yield components (trait not stated),Grain weight per spike,KWPS,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04029,DX_WB_B27_1285,wsnp_Ex_c11837_18996495,Yield components (trait not stated),Grain number per spike,KNPS,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04043,DX_WB_B27_1285,wsnp_Ex_c12341_19693570,Yield components (trait not stated),Grain weight per spike,KWPS,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04065,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,Yield components (trait not stated),Spikelet number per spike,SNPS,"table column: sheet Additional file 5. Table S5 col ""Trait"""
+DX-04073,DX_WB_B27_1287,AX-109900989,Yield components (trait not stated),Plant height,PH,"table column: sheet Sheet1 col ""Trait"""
+DX-10702,DX_WB_B1_0007,wsnp_Ex_c539_1072859,Other agronomic traits,Grain number per spike,"grain number per ear (2017, 2018)",table column: column code
+DX-10703,DX_WB_B1_0007,Tdurum_contig71499_211,Other agronomic traits,Grain number per spike,grain number per ear (2017),table column: column code
+DX-10704,DX_WB_B1_0007,Ex_c101666_634,Other agronomic traits,Grain number per spike,"grain number per ear (2017, 2018)",table column: column code
+DX-10706,DX_WB_B1_0007,BS00064039_51,Other agronomic traits,Grain weight per spike,grain weight per ear (2017),table column: column code
+DX-10708,DX_WB_B1_0007,RAC875_c35819_165,Other agronomic traits,Grain number per spike,grain number per ear (2018),table column: column code
+DX-10709,DX_WB_B1_0007,RFL_Contig4336_184,Other agronomic traits,Grain number per spike,grain number per ear (2018),table column: column code
+DX-10710,DX_WB_B1_0007,Ra_c9427_300,Other agronomic traits,Grain number per spike,grain number per ear (2018),table column: column code
+DX-10711,DX_WB_B1_0007,Tdurum_contig25432_1377,Other agronomic traits,Grain number per spike,grain number per ear (2018),table column: column code
+DX-10712,DX_WB_B1_0007,Tdurum_contig569_263,Other agronomic traits,Grain number per spike,grain number per ear (2018),table column: column code
+DX-10713,DX_WB_B1_0007,wsnp_Ex_c10751_17505459,Other agronomic traits,Grain weight per spike,grain weight per ear (2018),table row code GWE2018
+DX-10714,DX_WB_B1_0007,RAC875_c94519_448,Other agronomic traits,Grain number per spike,grain number per ear (2018),table column: column code
+DX-10715,DX_WB_B1_0007,BS00010339_51,Other agronomic traits,Grain number per spike,grain number per ear (2017),table column: column code
+DX-10716,DX_WB_B1_0007,wsnp_Ex_c14595_22634031,Other agronomic traits,Grain weight per spike,grain weight per ear (2018),table row code GWE2018
+DX-10717,DX_WB_B1_0007,Ex_c101666_634,Other agronomic traits,Grain number per spike,"grain number per ear (2017, 2018)",table column: column code
+DX-10719,DX_WB_B1_0007,RAC875_c95150_286,Other agronomic traits,Grain number per spike,grain number per ear (2017),table column: column code
+DX-10720,DX_WB_B1_0007,wsnp_CAP12_c1503_764765,Other agronomic traits,Grain number per spike,grain number per ear (2017),table column: column code
+DX-10722,DX_WB_B1_0007,AX-94525876,Other agronomic traits,Grain weight per spike,grain weight per ear (2017),table row code GWE2017
+DX-10727,DX_WB_B1_0007,AX-95124335,Other agronomic traits,Grain number per spike,grain number per ear (2017),table column: column code
+DX-10730,DX_WB_B1_0007,Tdurum_contig27887_55,Other agronomic traits,Grain number per spike,grain number per ear (2018),table column: column code
+DX-10731,DX_WB_B1_0007,BS00021718_51,Other agronomic traits,Grain number per spike,grain number per ear (2017),table column: column code
+DX-10732,DX_WB_B1_0007,BS00022276_51,Other agronomic traits,Grain weight per spike,grain weight per ear (2018),table row code GWE2018
+DX-10733,DX_WB_B1_0007,BS00021718_51,Other agronomic traits,Grain number per spike,grain number per ear (2017),table column: column code
+DX-10738,DX_WB_B1_0007,BS00034554_51,Other agronomic traits,Grain number per spike,GNE_2018,table row cell
+DX-10838,DX_WB_B2_0065,wsnp_Ex_rep_c103167_88182254,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10839,DX_WB_B2_0065,Tdurum_contig30517_578,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10840,DX_WB_B2_0065,Tdurum_contig30517_310,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10841,DX_WB_B2_0065,BS00062724_51,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10842,DX_WB_B2_0065,wsnp_Ex_c13109_20725640,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10843,DX_WB_B2_0065,wsnp_Ex_c23235_32471767,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10844,DX_WB_B2_0065,Excalibur_c10496_651,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10845,DX_WB_B2_0065,wsnp_Ex_c23230_32466568,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10846,DX_WB_B2_0065,wsnp_Ex_rep_c107911_91350866,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10847,DX_WB_B2_0065,wsnp_Ex_rep_c107911_91350930,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10848,DX_WB_B2_0065,wsnp_Ex_c21198_30327016,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10849,DX_WB_B2_0065,wsnp_Ku_rep_c89089_82009060,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10850,DX_WB_B2_0065,wsnp_Ku_c13043_20902807,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10851,DX_WB_B2_0065,Ex_c11930_509,Other agronomic traits,Anther extrusion,anther extrusion,table row code AE
+DX-10864,DX_WB_B2_0067,BS00024617_51,Other agronomic traits,Winter survival rate,winter survival rate,table column: column code
+DX-10865,DX_WB_B2_0067,RAC875_c23340_2243,Other agronomic traits,Winter survival rate,winter survival rate,table column: column code
+DX-10866,DX_WB_B2_0067,wsnp_Ex_c53426_56666788,Other agronomic traits,Winter survival rate,winter survival rate,table column: column code
+DX-10867,DX_WB_B2_0067,RAC875_c30584_75,Other agronomic traits,Days to maturity,Days to maturity,table row wording
+DX-10882,DX_WB_B2_0067,BS00062567_51,Other agronomic traits,Spike length,Spike length,table row wording
+DX-10902,DX_WB_B3_0100,BS00021705_51,Other agronomic traits,Thousand grain weight,TKW,"table column: table tbl[0] col ""Trait"""
+DX-10906,DX_WB_B3_0100,BS00011516_51,Other agronomic traits,Grain length,KL,"table column: table tbl[0] col ""Trait"""
+DX-10909,DX_WB_B3_0100,BS00046263_51,Other agronomic traits,Spike length,SL,"table column: table tbl[0] col ""Trait"""
+DX-10910,DX_WB_B3_0100,RAC875_c48703_148,Other agronomic traits,Plant height,PH,"table column: table tbl[0] col ""Trait"""
+DX-10911,DX_WB_B3_0100,RAC875_c829_611,Other agronomic traits,Peduncle length,PL,"table column: table tbl[0] col ""Trait"""
+DX-10912,DX_WB_B3_0100,Excalibur_c39508_88,Other agronomic traits,Thousand grain weight,TKW,"table column: table tbl[0] col ""Trait"""
+DX-10920,DX_WB_B3_0100,Tdurum_contig29974_90,Other agronomic traits,Thousand grain weight,TKW,"table column: table tbl[0] col ""Trait"""
+DX-10923,DX_WB_B3_0100,BobWhite_c9961_402,Other agronomic traits,Grain length,KL,"table column: table tbl[0] col ""Trait"""
+DX-10924,DX_WB_B3_0100,Ra_c72517_981,Other agronomic traits,Grain number per spike,kernel number per spike,table column: column code
+DX-10927,DX_WB_B3_0100,CAP12_rep_c3980_87,Other agronomic traits,Spike length,SL,"table column: table tbl[0] col ""Trait"""
+DX-10932,DX_WB_B3_0100,Tdurum_contig29563_183,Other agronomic traits,Plant height,PH,"table column: table tbl[0] col ""Trait"""
+DX-10933,DX_WB_B3_0100,Tdurum_contig29489_176,Other agronomic traits,Plant height,PH,"table column: table tbl[0] col ""Trait"""
+DX-10939,DX_WB_B3_0100,BS00021705_51,Other agronomic traits,Thousand grain weight,TKW,"table column: table tbl[0] col ""Trait"""
+DX-10940,DX_WB_B3_0100,Ra_c72517_981,Other agronomic traits,Grain number per spike,kernel number per spike,table column: column code
+DX-11440,DX_WB_B12_0585,RFL_Contig1338_2062,Other agronomic traits,Plant height,plant height,table row cell
+DX-11443,DX_WB_B12_0585,wsnp_Ex_c25505_34771897,Other agronomic traits,Plant height,plant height,table row cell
+DX-11445,DX_WB_B12_0585,AX-94429192,Other agronomic traits,Days to heading,HD,"table column: sheet Table S13 col ""Trait"""
+DX-11641,DX_WB_B14_0655,Excalibur_rep_c71107_517,Other agronomic traits,Grain filling period,grain filling duration,table row code GFD
+DX-12167,DX_WB_B19_0910,QYM2-AxC.ipbb-1D,Yield components (trait not stated),Grain yield,yield per square meter,table column: column code
+DX-12168,DX_WB_B19_0910,QYM2-AxC.ipbb-2D.1,Yield components (trait not stated),Grain yield,yield per square meter,table column: column code
+DX-12169,DX_WB_B19_0910,QYM2-AxC.ipbb-2D.2,Yield components (trait not stated),Grain yield,yield per square meter,table column: column code
+DX-12170,DX_WB_B19_0910,QYM2-AxC.ipbb-3B,Yield components (trait not stated),Grain yield,yield per square meter,table column: column code
+DX-12171,DX_WB_B19_0910,QYM2-AxC.ipbb-4D,Yield components (trait not stated),Grain yield,yield per square meter,table row cell
+DX-12172,DX_WB_B19_0910,QYM2-AxC.ipbb-5A.1,Yield components (trait not stated),Grain yield,yield per square meter,table row cell
+DX-12173,DX_WB_B19_0910,QYM2-AxC.ipbb-5A.2,Yield components (trait not stated),Grain yield,yield per square meter,table row cell
+DX-12174,DX_WB_B19_0910,QYM2-AxC.ipbb-5D,Yield components (trait not stated),Grain yield,yield per square meter,table row cell
+DX-12175,DX_WB_B19_0910,QYM2-AxC.ipbb-6A,Yield components (trait not stated),Grain yield,yield per square meter,table row cell
+DX-12176,DX_WB_B19_0910,QYM2-AxC.ipbb-7B,Yield components (trait not stated),Grain yield,yield per square meter,table row cell
+DX-12191,DX_WB_B19_0910,QYM2-AxC.ipbb-1B,Yield components (trait not stated),Grain yield,yield per square meter,table column: column code
+DX-12204,DX_WB_B20_0959,TraesCS4B01G187600,Other agronomic traits,Grain zinc (Zn),Zinc,"table column: sheet Table S4 col ""Trait"""
+DX-12205,DX_WB_B20_0959,TraesCS5A01G096300,Other agronomic traits,Grain lithium (Li),lithium,table column: column code
+DX-12206,DX_WB_B20_0959,TraesCS1B01G375400,Other agronomic traits,Grain lithium (Li),lithium,table column: column code
+DX-12207,DX_WB_B20_0959,TraesCS6B01G053100,Other agronomic traits,Grain calcium (Ca),Calcium,"table column: sheet Table S4 col ""Trait"""
+DX-12214,DX_WB_B20_0959,TraesCS3A01G300400,Other agronomic traits,Grain magnesium (Mg),Magnesium,"table column: sheet Table S4 col ""Trait"""
+DX-12591,DX_WB_B28_1352,QFlyd.kk.tarc-2D,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12592,DX_WB_B28_1352,QFlyd.kk.tarc-4D,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12593,DX_WB_B28_1352,QFlyd.kk.tarc-7A,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12594,DX_WB_B28_1352,QFlyd.sk.tarc-3B,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12595,DX_WB_B28_1352,QFlyd.sk.tarc-4D,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12596,DX_WB_B28_1352,QFlyd.sk.tarc-5A,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12597,DX_WB_B28_1352,QFlyd.sk.tarc-7A,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12598,DX_WB_B28_1352,QFlyd.sk.tarc-7B,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12599,DX_WB_B28_1352,QFlyd.sk.tarc-7D,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12600,DX_WB_B28_1352,QFlyd.tk.tarc-2B,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12601,DX_WB_B28_1352,QFlyd.tk.tarc-2D,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12602,DX_WB_B28_1352,QFlyd.tk.tarc-3B,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12603,DX_WB_B28_1352,QFlyd.tk.tarc-4D,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12604,DX_WB_B28_1352,QFlyd.tk.tarc-6B,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12605,DX_WB_B28_1352,QFlyd.tk.tarc-7A,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12615,DX_WB_B28_1352,QFlyd.m.tarc-2B,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12616,DX_WB_B28_1352,QFlyd.m.tarc-2D,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12617,DX_WB_B28_1352,QFlyd.m.tarc-3A,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12618,DX_WB_B28_1352,QFlyd.m.tarc-3B,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12619,DX_WB_B28_1352,QFlyd.m.tarc-4D,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12620,DX_WB_B28_1352,QFlyd.m.tarc-5A,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12621,DX_WB_B28_1352,QFlyd.m.tarc-5D,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12622,DX_WB_B28_1352,QFlyd.m.tarc-6B,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12623,DX_WB_B28_1352,QFlyd.m.tarc-6D,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12624,DX_WB_B28_1352,QFlyd.m.tarc-7A,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12625,DX_WB_B28_1352,QFlyd.m.tarc-7B,Other agronomic traits,Flour yield,flour yield,QTL name code
+DX-12626,DX_WB_B28_1352,QFlyd.m.tarc-7D,Other agronomic traits,Flour yield,flour yield,QTL name code
+EXB000008,EX_10_1038_S41598_026_54504_1,Affx-92401591,Other agronomic traits,Flag leaf potassium (K+) concentration,flag leaf potassium (K+) concentration,K+) concentration (record wording (paper code K+)
+EXB000012,EX_10_1038_S41598_026_54504_1,Affx-92894929,Other agronomic traits,Flag leaf potassium (K+) concentration,flag leaf potassium (K+) concentration,K+) concentration (record wording (paper code K+)
+EXB000016,EX_10_1038_S41598_026_54504_1,Affx-92820148,Other agronomic traits,Flag leaf potassium (K+) concentration,flag leaf potassium (K+) concentration,K+) concentration (record wording (paper code K+)
+EXB000017,EX_10_1038_S41598_026_54504_1,Affx-92479244,Other agronomic traits,Flag leaf sodium (Na+) concentration,flag leaf sodium (Na+) concentration,Na+) concentration (record wording (paper code Na+)
+EXB000019,EX_10_1038_S41598_026_54504_1,Affx-92347920,Other agronomic traits,Flag leaf sodium (Na+) concentration,flag leaf sodium (Na+) concentration,Na+) concentration (record wording (paper code Na+)
+EXB000028,EX_10_1038_S41598_026_54504_1,Affx-92852330,Other agronomic traits,Flag leaf sodium (Na+) concentration,Na+,table row cell
+EXB000032,EX_10_1038_S41598_026_54504_1,Affx-92856948,Other agronomic traits,Flag leaf potassium (K+) concentration,flag leaf potassium (K+) concentration,K+) concentration (record wording (paper code K+)
+EXB000050,EX_10_1038_S41598_026_54504_1,Affx-92834091,Other agronomic traits,Spikelet number per spike,spikelets per spike,record wording (paper code SPKLT)
+EXB010028,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010029,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010030,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010031,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010032,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010033,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010034,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010035,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010036,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010037,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010038,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010039,EX_10_3390_GENES14101902,S1D_SVI-II,Other agronomic traits,Seedling vigour index II,seedling vigour index-II (SVI.II),record name
+EXB010040,EX_10_3390_GENES14101902,S1D_SVI-II,Other agronomic traits,Seedling vigour index II,seedling vigour index-II (SVI.II),record name
+EXB010042,EX_10_3390_GENES14101902,S2C_CL,Other agronomic traits,Coleoptile length,coleoptile length (CL),record name
+EXB010043,EX_10_3390_GENES14101902,S2C_SL,Other agronomic traits,Seedling length,seedling length (SL),record name
+EXB010045,EX_10_3390_GENES14101902,S2D_RV,Other agronomic traits,Root volume,root volume (RV),record name
+EXB010046,EX_10_3390_GENES14101902,S2D_RV,Other agronomic traits,Root volume,root volume (RV),record name
+EXB010075,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010076,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010077,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010078,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010079,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010080,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010081,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010082,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010083,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010084,EX_10_3390_GENES14101902,S1D_SDW,Other agronomic traits,Seedling dry weight,seedling dry weight (SDW),record name
+EXB010085,EX_10_3390_GENES14101902,S1D_SVI-II,Other agronomic traits,Seedling vigour index II,seedling vigour index-II (SVI.II),record name
+EXB010086,EX_10_3390_GENES14101902,S1D_SVI-II,Other agronomic traits,Seedling vigour index II,seedling vigour index-II (SVI.II),record name
+EXB010088,EX_10_3390_GENES14101902,S2C_CL,Other agronomic traits,Coleoptile length,coleoptile length (CL),record name
+EXB010089,EX_10_3390_GENES14101902,S2C_SL,Other agronomic traits,Seedling length,seedling length (SL),record name
+EXB010091,EX_10_3390_GENES14101902,S2D_RV,Other agronomic traits,Root volume,root volume (RV),record name
+EXB010092,EX_10_3390_GENES14101902,S2D_RV,Other agronomic traits,Root volume,root volume (RV),record name
+EXB012552,EX_10_1186_S12870_025_06171_Z,1A_20940731,Other agronomic traits,Gluten index,gluten index,table column: column code
+EXB019714,EX_10_3389_FPLS_2019_00919,IWA1562,Other agronomic traits,Flag leaf width,flag leaf width,record wording (paper code FLW)
+EXB019719,EX_10_3389_FPLS_2019_00919,IWA627,Other agronomic traits,Glaucousness and cuticular wax,plant waxiness,record wording (paper code WX)
+EXB019748,EX_10_3389_FPLS_2019_00919,IWA8201,Other agronomic traits,Glaucousness and cuticular wax,plant waxiness,record wording (paper code WX)
+EXB019749,EX_10_3389_FPLS_2019_00919,IWA8202,Other agronomic traits,Glaucousness and cuticular wax,plant waxiness,record wording (paper code WX)
+EXB019756,EX_10_3389_FPLS_2019_00919,IWA4622,Other agronomic traits,Glaucousness and cuticular wax,plant waxiness,record wording (paper code WX)
+EXB020668,EX_10_1038_S41598_021_87182_2,AX-95167695,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020669,EX_10_1038_S41598_021_87182_2,AX-94955419,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020670,EX_10_1038_S41598_021_87182_2,AX-94642006,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020671,EX_10_1038_S41598_021_87182_2,AX-95257093,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020673,EX_10_1038_S41598_021_87182_2,AX-94453018,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020674,EX_10_1038_S41598_021_87182_2,AX-95003018,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020675,EX_10_1038_S41598_021_87182_2,AX-95210917,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020727,EX_10_1038_S41598_021_87182_2,AX-94757759,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020728,EX_10_1038_S41598_021_87182_2,AX-95154536,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020729,EX_10_1038_S41598_021_87182_2,AX-94638131,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020730,EX_10_1038_S41598_021_87182_2,AX-94966346,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020731,EX_10_1038_S41598_021_87182_2,AX-94677860,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020732,EX_10_1038_S41598_021_87182_2,AX-94697260,Other agronomic traits,Grain weight per plant,grain weight per plant,table column: column code
+EXB020750,EX_10_1038_S41598_021_87182_2,AX-94998682,Other agronomic traits,Whole-plant phosphorus concentration,P concentration in whole plant,record wording (paper code PCON)
+EXB020751,EX_10_1038_S41598_021_87182_2,AX-95156986,Other agronomic traits,Whole-plant phosphorus concentration,P concentration in whole plant,table column: column code
+EXB020752,EX_10_1038_S41598_021_87182_2,AX-94952598,Other agronomic traits,Whole-plant phosphorus concentration,P concentration in whole plant,table column: column code
+EXB020753,EX_10_1038_S41598_021_87182_2,AX-95180361,Other agronomic traits,Whole-plant phosphorus concentration,P concentration in whole plant,table column: column code
+EXB020754,EX_10_1038_S41598_021_87182_2,AX-94793154,Other agronomic traits,Whole-plant phosphorus concentration,P concentration in whole plant,table column: column code
+EXB020931,EX_10_1007_S00122_026_05423_2,qSTB-1B.1,Other agronomic traits,Septoria tritici blotch,necrosis (AUDPC_N),AUDPC_N) (record wording (paper code AUDPC_N)
+EXB020932,EX_10_1007_S00122_026_05423_2,qSTB-3D.1,Other agronomic traits,Septoria tritici blotch,necrosis (AUDPC_N),AUDPC_N) (record wording (paper code AUDPC_N)
+EXB020933,EX_10_1007_S00122_026_05423_2,qSTB-6D.1,Other agronomic traits,Septoria tritici blotch,necrosis (AUDPC_N),AUDPC_N) (record wording (paper code AUDPC_N)
+EXB020934,EX_10_1007_S00122_026_05423_2,qSTB-3A.1,Other agronomic traits,Septoria tritici blotch,necrosis (AUDPC_N),AUDPC_N) (record wording (paper code AUDPC_N)
+EXB020935,EX_10_1007_S00122_026_05423_2,qSTB-3D.1,Other agronomic traits,Septoria tritici blotch,necrosis (AUDPC_N),AUDPC_N) (record wording (paper code AUDPC_N)
+EXB020936,EX_10_1007_S00122_026_05423_2,qSTB-2D.1,Other agronomic traits,Septoria tritici blotch,necrosis (AUDPC_N),AUDPC_N) (record wording (paper code AUDPC_N)
+EXB020937,EX_10_1007_S00122_026_05423_2,qSTB-3D.1,Other agronomic traits,Septoria tritici blotch,necrosis (AUDPC_N),AUDPC_N) (record wording (paper code AUDPC_N)
+EXB020938,EX_10_1007_S00122_026_05423_2,qSTB-3D.1,Other agronomic traits,Septoria tritici blotch,necrosis (AUDPC_N),AUDPC_N) (record wording (paper code AUDPC_N)
+EXB021140,EX_10_1007_S10142_026_01925_W,AX-94726902,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 4.100e-04)
+EXB021143,EX_10_1007_S10142_026_01925_W,AX-94800178,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.333e-04)
+EXB021145,EX_10_1007_S10142_026_01925_W,AX-94800178,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.331e-04)
+EXB021147,EX_10_1007_S10142_026_01925_W,AX-94800178,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.850e-04)
+EXB021151,EX_10_1007_S10142_026_01925_W,AX-94515082,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.295e-07)
+EXB021152,EX_10_1007_S10142_026_01925_W,AX-94725733,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 4.454e-05)
+EXB021156,EX_10_1007_S10142_026_01925_W,AX-94515082,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.554e-10)
+EXB021160,EX_10_1007_S10142_026_01925_W,AX-94520713,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.113e-06)
+EXB021162,EX_10_1007_S10142_026_01925_W,AX-94879786,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 8.259e-07)
+EXB021163,EX_10_1007_S10142_026_01925_W,AX-95632126,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.369e-06)
+EXB021164,EX_10_1007_S10142_026_01925_W,AX-95632126,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.313e-06)
+EXB021165,EX_10_1007_S10142_026_01925_W,AX-94520713,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 1.961e-04)
+EXB021166,EX_10_1007_S10142_026_01925_W,AX-94508109,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 4.294e-04)
+EXB021167,EX_10_1007_S10142_026_01925_W,AX-94879786,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 4.612e-04)
+EXB021168,EX_10_1007_S10142_026_01925_W,AX-95632126,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 5.911e-04)
+EXB021169,EX_10_1007_S10142_026_01925_W,AX-94702170,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 1.886e-04)
+EXB021170,EX_10_1007_S10142_026_01925_W,AX-94611599,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 1.104e-04)
+EXB021174,EX_10_1007_S10142_026_01925_W,AX-95241788,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.939e-04)
+EXB021175,EX_10_1007_S10142_026_01925_W,AX-94599436,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 5.137e-04)
+EXB021176,EX_10_1007_S10142_026_01925_W,AX-94872610,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 5.427e-04)
+EXB021187,EX_10_1007_S10142_026_01925_W,AX-95243564,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.241e-04)
+EXB021188,EX_10_1007_S10142_026_01925_W,AX-95243564,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.933e-04)
+EXB021189,EX_10_1007_S10142_026_01925_W,AX-94426211,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.130e-05)
+EXB021190,EX_10_1007_S10142_026_01925_W,AX-94426211,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.689e-05)
+EXB021191,EX_10_1007_S10142_026_01925_W,AX-94720837,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 6.188e-04)
+EXB021192,EX_10_1007_S10142_026_01925_W,AX-94799503,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 4.767e-05)
+EXB021193,EX_10_1007_S10142_026_01925_W,AX-94696020,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 7.083e-05)
+EXB021194,EX_10_1007_S10142_026_01925_W,AX-94461481,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.802e-04)
+EXB021195,EX_10_1007_S10142_026_01925_W,AX-94525717,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.454e-04)
+EXB021196,EX_10_1007_S10142_026_01925_W,AX-94696367,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 1.806e-04)
+EXB021197,EX_10_1007_S10142_026_01925_W,AX-94696367,Spike and grain traits (trait not stated),Spike length,spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 1.828e-04)
+EXB021199,EX_10_1007_S10142_026_01925_W,AX-94405692,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 6.741e-05)
+EXB021200,EX_10_1007_S10142_026_01925_W,AX-95128677,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.392e-11)
+EXB021204,EX_10_1007_S10142_026_01925_W,AX-95128677,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.255e-08)
+EXB021209,EX_10_1007_S10142_026_01925_W,AX-94508109,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.870e-07)
+EXB021211,EX_10_1007_S10142_026_01925_W,AX-94508109,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.751e-07)
+EXB021213,EX_10_1007_S10142_026_01925_W,AX-94520713,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.606e-04)
+EXB021214,EX_10_1007_S10142_026_01925_W,AX-94508109,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.750e-04)
+EXB021215,EX_10_1007_S10142_026_01925_W,AX-95632126,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.608e-04)
+EXB021216,EX_10_1007_S10142_026_01925_W,AX-94496249,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.991e-04)
+EXB021217,EX_10_1007_S10142_026_01925_W,AX-94879786,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 4.008e-04)
+EXB021218,EX_10_1007_S10142_026_01925_W,AX-94700776,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 4.117e-04)
+EXB021219,EX_10_1007_S10142_026_01925_W,AX-94508109,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.309e-04)
+EXB021220,EX_10_1007_S10142_026_01925_W,AX-94520713,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.427e-04)
+EXB021221,EX_10_1007_S10142_026_01925_W,AX-94508109,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.266e-04)
+EXB021222,EX_10_1007_S10142_026_01925_W,AX-94520713,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.399e-04)
+EXB021223,EX_10_1007_S10142_026_01925_W,AX-94702170,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.333e-05)
+EXB021224,EX_10_1007_S10142_026_01925_W,AX-95652719,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 5.520e-05)
+EXB021225,EX_10_1007_S10142_026_01925_W,AX-94516631,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.808e-04)
+EXB021226,EX_10_1007_S10142_026_01925_W,AX-94702170,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 8.598e-05)
+EXB021227,EX_10_1007_S10142_026_01925_W,AX-94702170,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 8.736e-05)
+EXB021228,EX_10_1007_S10142_026_01925_W,AX-94714284,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.087e-04)
+EXB021229,EX_10_1007_S10142_026_01925_W,AX-95241788,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 4.470e-07)
+EXB021230,EX_10_1007_S10142_026_01925_W,AX-94872610,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.268e-07)
+EXB021231,EX_10_1007_S10142_026_01925_W,AX-95241788,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.509e-04)
+EXB021232,EX_10_1007_S10142_026_01925_W,AX-94872610,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.009e-04)
+EXB021233,EX_10_1007_S10142_026_01925_W,AX-94599436,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.186e-04)
+EXB021234,EX_10_1007_S10142_026_01925_W,AX-94900738,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.720e-04)
+EXB021235,EX_10_1007_S10142_026_01925_W,AX-94872610,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.469e-04)
+EXB021236,EX_10_1007_S10142_026_01925_W,AX-95241788,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.608e-04)
+EXB021237,EX_10_1007_S10142_026_01925_W,AX-94599436,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.891e-04)
+EXB021238,EX_10_1007_S10142_026_01925_W,AX-94872610,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.430e-04)
+EXB021239,EX_10_1007_S10142_026_01925_W,AX-95241788,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.582e-04)
+EXB021240,EX_10_1007_S10142_026_01925_W,AX-94599436,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.832e-04)
+EXB021249,EX_10_1007_S10142_026_01925_W,AX-94856416,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.068e-04)
+EXB021250,EX_10_1007_S10142_026_01925_W,AX-94696020,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 4.654e-05)
+EXB021251,EX_10_1007_S10142_026_01925_W,AX-94696020,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 7.629e-05)
+EXB021252,EX_10_1007_S10142_026_01925_W,AX-94696020,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 7.374e-05)
+EXB021253,EX_10_1007_S10142_026_01925_W,AX-94408038,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.416e-04)
+EXB021254,EX_10_1007_S10142_026_01925_W,AX-94696367,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.770e-05)
+EXB021255,EX_10_1007_S10142_026_01925_W,AX-94696367,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 6.975e-05)
+EXB021256,EX_10_1007_S10142_026_01925_W,AX-94696367,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.180e-05)
+EXB021257,EX_10_1007_S10142_026_01925_W,AX-94696367,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.190e-05)
+EXB021258,EX_10_1007_S10142_026_01925_W,AX-94696367,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.288e-04)
+EXB021259,EX_10_1007_S10142_026_01925_W,AX-94413894,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.639e-04)
+EXB021260,EX_10_1007_S10142_026_01925_W,AX-94696367,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.825e-04)
+EXB021261,EX_10_1007_S10142_026_01925_W,AX-94653866,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.864e-04)
+EXB021262,EX_10_1007_S10142_026_01925_W,AX-94413894,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.911e-04)
+EXB021263,EX_10_1007_S10142_026_01925_W,AX-94696367,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.380e-04)
+EXB021264,EX_10_1007_S10142_026_01925_W,AX-94413894,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.594e-04)
+EXB021265,EX_10_1007_S10142_026_01925_W,AX-94653866,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.516e-04)
+EXB021266,EX_10_1007_S10142_026_01925_W,AX-94696367,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.390e-04)
+EXB021267,EX_10_1007_S10142_026_01925_W,AX-94413894,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.611e-04)
+EXB021268,EX_10_1007_S10142_026_01925_W,AX-94653866,Other agronomic traits,Spikelet number per spike,number of spikelets per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.532e-04)
+EXB030797,EX_10_3390_AGRONOMY15040790,q.PV.2A,Other agronomic traits,Peak viscosity,peak viscosity (PV),record name
+EXB030798,EX_10_3390_AGRONOMY15040790,q.PV.5A,Other agronomic traits,Peak viscosity,peak viscosity (PV),record name
+EXB030799,EX_10_3390_AGRONOMY15040790,q.PV.6A,Other agronomic traits,Peak viscosity,peak viscosity (PV),record name
+EXB030800,EX_10_3390_AGRONOMY15040790,q.PV.2A,Other agronomic traits,Peak viscosity,peak viscosity (PV),record name
+EXB030801,EX_10_3390_AGRONOMY15040790,q.PV.2D,Other agronomic traits,Peak viscosity,peak viscosity (PV),record name
+EXB030802,EX_10_3390_AGRONOMY15040790,q.PV.6A,Other agronomic traits,Peak viscosity,peak viscosity (PV),record name
+EXB030803,EX_10_3390_AGRONOMY15040790,q.PV.2A,Other agronomic traits,Peak viscosity,peak viscosity (PV),record name
+EXB030804,EX_10_3390_AGRONOMY15040790,q.PV.6A,Other agronomic traits,Peak viscosity,peak viscosity (PV),record name
+EXB030805,EX_10_3390_AGRONOMY15040790,q.PV.2A,Other agronomic traits,Peak viscosity,peak viscosity (PV),record name
+EXB030806,EX_10_3390_AGRONOMY15040790,q.PV.6A,Other agronomic traits,Peak viscosity,peak viscosity (PV),record name
+EXB030807,EX_10_3390_AGRONOMY15040790,q.TV.2A,Other agronomic traits,Trough viscosity,trough viscosity (TV),record name
+EXB030808,EX_10_3390_AGRONOMY15040790,q.TV.6A,Other agronomic traits,Trough viscosity,trough viscosity (TV),record name
+EXB030809,EX_10_3390_AGRONOMY15040790,q.TV.7B,Other agronomic traits,Trough viscosity,trough viscosity (TV),record name
+EXB030810,EX_10_3390_AGRONOMY15040790,q.TV.2A,Other agronomic traits,Trough viscosity,trough viscosity (TV),record name
+EXB030811,EX_10_3390_AGRONOMY15040790,q.TV.3D,Other agronomic traits,Trough viscosity,trough viscosity (TV),record name
+EXB030812,EX_10_3390_AGRONOMY15040790,q.TV.5B,Other agronomic traits,Trough viscosity,trough viscosity (TV),record name
+EXB030813,EX_10_3390_AGRONOMY15040790,q.TV.6A,Other agronomic traits,Trough viscosity,trough viscosity (TV),record name
+EXB030814,EX_10_3390_AGRONOMY15040790,q.TV.6D,Other agronomic traits,Trough viscosity,trough viscosity (TV),record name
+EXB030815,EX_10_3390_AGRONOMY15040790,q.TV.2A,Other agronomic traits,Trough viscosity,trough viscosity (TV),record name
+EXB030816,EX_10_3390_AGRONOMY15040790,q.TV.6A,Other agronomic traits,Trough viscosity,trough viscosity (TV),record name
+EXB030817,EX_10_3390_AGRONOMY15040790,q.BD.3A1,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030818,EX_10_3390_AGRONOMY15040790,q.BD.5A,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030819,EX_10_3390_AGRONOMY15040790,q.BD.5D,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030820,EX_10_3390_AGRONOMY15040790,q.BD.6D,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030821,EX_10_3390_AGRONOMY15040790,q.BD.7B,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030822,EX_10_3390_AGRONOMY15040790,q.BD.2A,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030823,EX_10_3390_AGRONOMY15040790,q.BD.2D,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030824,EX_10_3390_AGRONOMY15040790,q.BD.5D,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030825,EX_10_3390_AGRONOMY15040790,q.BD.2D,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030826,EX_10_3390_AGRONOMY15040790,q.BD.3A2,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030827,EX_10_3390_AGRONOMY15040790,q.BD.4D,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030828,EX_10_3390_AGRONOMY15040790,q.BD.5B,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030829,EX_10_3390_AGRONOMY15040790,q.BD.5D,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030830,EX_10_3390_AGRONOMY15040790,q.BD.2A,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030831,EX_10_3390_AGRONOMY15040790,q.BD.2D,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030832,EX_10_3390_AGRONOMY15040790,q.BD.4D,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030833,EX_10_3390_AGRONOMY15040790,q.BD.5B,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030834,EX_10_3390_AGRONOMY15040790,q.BD.5D,Other agronomic traits,Breakdown viscosity,breakdown (BD),record name
+EXB030835,EX_10_3390_AGRONOMY15040790,q.FV.2A,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030836,EX_10_3390_AGRONOMY15040790,q.FV.2B,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030837,EX_10_3390_AGRONOMY15040790,q.FV.5A,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030838,EX_10_3390_AGRONOMY15040790,q.FV.7B1,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030839,EX_10_3390_AGRONOMY15040790,q.FV.3B,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030840,EX_10_3390_AGRONOMY15040790,q.FV.3D,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030841,EX_10_3390_AGRONOMY15040790,q.FV.5B,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030842,EX_10_3390_AGRONOMY15040790,q.FV.6A,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030843,EX_10_3390_AGRONOMY15040790,q.FV.1D,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030844,EX_10_3390_AGRONOMY15040790,q.FV.5A,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030845,EX_10_3390_AGRONOMY15040790,q.FV.7B2,Other agronomic traits,Final viscosity,final viscosity (FV),record name
+EXB030846,EX_10_3390_AGRONOMY15040790,q.SB.5A,Other agronomic traits,Setback viscosity,setback (SB),record name
+EXB030847,EX_10_3390_AGRONOMY15040790,q.SB.7B,Other agronomic traits,Setback viscosity,setback (SB),record name
+EXB030848,EX_10_3390_AGRONOMY15040790,q.SB.1A,Other agronomic traits,Setback viscosity,setback (SB),record name
+EXB030849,EX_10_3390_AGRONOMY15040790,q.SB.7B,Other agronomic traits,Setback viscosity,setback (SB),record name
+EXB030850,EX_10_3390_AGRONOMY15040790,q.SB.5A,Other agronomic traits,Setback viscosity,setback (SB),record name
+EXB030851,EX_10_3390_AGRONOMY15040790,q.SB.6A,Other agronomic traits,Setback viscosity,setback (SB),record name
+EXB030852,EX_10_3390_AGRONOMY15040790,q.SB.7B,Other agronomic traits,Setback viscosity,setback (SB),record name
+EXB030853,EX_10_3390_AGRONOMY15040790,q.SB.5A,Other agronomic traits,Setback viscosity,setback (SB),record name
+EXB030854,EX_10_3390_AGRONOMY15040790,q.SB.7B,Other agronomic traits,Setback viscosity,setback (SB),record name
+EXB030855,EX_10_3390_AGRONOMY15040790,q.PeT.3D,Other agronomic traits,Pasting peak time,peak time (PeT),record name
+EXB030856,EX_10_3390_AGRONOMY15040790,q.PeT.6A1,Other agronomic traits,Pasting peak time,peak time (PeT),record name
+EXB030857,EX_10_3390_AGRONOMY15040790,q.PeT.1B,Other agronomic traits,Pasting peak time,peak time (PeT),record name
+EXB030858,EX_10_3390_AGRONOMY15040790,q.PeT.3D,Other agronomic traits,Pasting peak time,peak time (PeT),record name
+EXB030859,EX_10_3390_AGRONOMY15040790,q.PeT.6A2,Other agronomic traits,Pasting peak time,peak time (PeT),record name
+EXB030860,EX_10_3390_AGRONOMY15040790,q.PeT.7D,Other agronomic traits,Pasting peak time,peak time (PeT),record name
+EXB034712,EX_10_1002_TPG2_20252,QFlw.sau-AM-2A,Other agronomic traits,Flag leaf width,flag leaf width,record wording (paper code FLW)
+EXB034714,EX_10_1002_TPG2_20252,AX-108914590,Other agronomic traits,Flag leaf width,flag leaf width,table column: column code
+EXB034715,EX_10_1002_TPG2_20252,QFlw.sau-AM-4B.2,Other agronomic traits,Flag leaf width,flag leaf width,QTL name code
+EXB034717,EX_10_1002_TPG2_20252,QFlw.sau-AM-5B,Other agronomic traits,Flag leaf width,flag leaf width,QTL name code
+EXB034726,EX_10_1002_TPG2_20252,QFlr.sau-AM-1A,Other agronomic traits,Flag leaf length-width ratio,flag leaf length/width ratio,record wording (paper code FLR)
+EXB034728,EX_10_1002_TPG2_20252,AX-109305134,Other agronomic traits,Flag leaf length-width ratio,flag leaf length/width ratio,table column: column code
+EXB034729,EX_10_1002_TPG2_20252,QFlr.sau-AM-5A,Other agronomic traits,Flag leaf length-width ratio,flag leaf length/width ratio,QTL name code
+EXB034730,EX_10_1002_TPG2_20252,AX-110998408,Other agronomic traits,Flag leaf length-width ratio,flag leaf length/width ratio,table column: column code
+EXB034731,EX_10_1002_TPG2_20252,QFlr.sau-AM-7A.2,Other agronomic traits,Flag leaf length-width ratio,flag leaf length/width ratio,QTL name code
+EXB034732,EX_10_1002_TPG2_20252,QFlr.sau-AM-3B,Other agronomic traits,Flag leaf length-width ratio,flag leaf length/width ratio,QTL name code
+EXB034734,EX_10_1002_TPG2_20252,AX-111701879,Other agronomic traits,Flag leaf length-width ratio,flag leaf length/width ratio,table column: column code
+EXB034736,EX_10_1002_TPG2_20252,AX-110401357,Other agronomic traits,Flag leaf width,flag leaf width,record wording (paper code FLW)
+EXB034737,EX_10_1002_TPG2_20252,AX-110530880,Other agronomic traits,Flag leaf width,flag leaf width,table column: column code
+EXB034738,EX_10_1002_TPG2_20252,AX-108790581,Other agronomic traits,Flag leaf width,flag leaf width,table column: column code
+EXB034742,EX_10_1002_TPG2_20252,AX-109490522,Other agronomic traits,Flag leaf length-width ratio,flag leaf length/width ratio,record wording (paper code FLR)
+EXB034743,EX_10_3390_PLANTS11243520,Chr6D_SNP_22391_C,Other agronomic traits,Root convex hull area,convex hull area,record wording (paper code CHA)
+EXB034744,EX_10_3390_PLANTS11243520,Chr6D_SNP_22391_A,Other agronomic traits,Root convex hull area,convex hull area,record wording (paper code CHA)
+EXB034745,EX_10_3390_PLANTS11243520,Chr1B_SNP_01734_A,Other agronomic traits,Root convex hull area,convex hull area,record wording (paper code CHA)
+EXB034746,EX_10_3390_PLANTS11243520,Chr1B_SNP_01734_G,Other agronomic traits,Root convex hull area,convex hull area,record wording (paper code CHA)
+EXB034747,EX_10_3390_PLANTS11243520,Chr2D_HB059_02512,Other agronomic traits,Root convex hull area,convex hull area,record wording (paper code CHA)
+EXB034748,EX_10_3390_PLANTS11243520,Chr7D_HB001_08251,Other agronomic traits,Root convex hull area,convex hull area,record wording (paper code CHA)
+EXB034749,EX_10_3390_PLANTS11243520,Chr4B_HB018_04274,Other agronomic traits,Seedling leaf length,leaf length,record wording (paper code LLE)
+EXB034750,EX_10_3390_PLANTS11243520,Chr4B_HB018_04273,Other agronomic traits,Seedling leaf length,leaf length,record wording (paper code LLE)
+EXB034751,EX_10_3390_PLANTS11243520,Chr4D_HB008_04691,Other agronomic traits,Seedling leaf length,leaf length,record wording (paper code LLE)
+EXB034752,EX_10_3390_PLANTS11243520,Chr4D_HB008_04692,Other agronomic traits,Seedling leaf length,leaf length,record wording (paper code LLE)
+EXB034753,EX_10_3390_PLANTS11243520,Chr4B_HB018_04274,Other agronomic traits,Seedling leaf length,leaf length,record wording (paper code LLE)
+EXB034754,EX_10_3390_PLANTS11243520,Chr4B_HB018_04273,Other agronomic traits,Seedling leaf length,leaf length,record wording (paper code LLE)
+EXB034755,EX_10_3390_PLANTS11243520,Chr4D_HB006_04688,Other agronomic traits,Seedling leaf length,leaf length,record wording (paper code LLE)
+EXB034756,EX_10_3390_PLANTS11243520,Chr4D_HB006_04687,Other agronomic traits,Seedling leaf length,leaf length,record wording (paper code LLE)
+EXB034757,EX_10_3390_PLANTS11243520,Chr2A_HB170_01621,Other agronomic traits,Root to shoot dry weight ratio,root to shoot ratio (RDW:SDW),RDW:SDW) (record wording (paper code R:S)
+EXB081652,EX_10_1186_S12870_019_1754_6,S4A_610095520,Other agronomic traits,Days to heading,Days to heading (DH),"table column: table tbl[3] col ""Trait"""
+EXB081652-t2,EX_10_1186_S12870_019_1754_6,S4A_610095520,Other agronomic traits,Grain filling period,Grain filling duration (GFD),"table column: table tbl[3] col ""Trait"""
+EXB081675,EX_10_1186_S12870_019_1754_6,S1B_608238167,Other agronomic traits,Grain filling period,Grain filling duration (GFD),"table column: table tbl[3] col ""Trait"""
+EXB081679,EX_10_1186_S12870_019_1754_6,S4A_610095520,Other agronomic traits,Days to heading,Days to heading (DH),"table column: table tbl[3] col ""Trait"""
+EXB081679-t2,EX_10_1186_S12870_019_1754_6,S4A_610095520,Other agronomic traits,Grain filling period,Grain filling duration (GFD),"table column: table tbl[3] col ""Trait"""
+EXB081765,EX_10_1186_S12870_019_1754_6,S1A_14224631,Other agronomic traits,Grain yield,Grain yield,table row code GY
+EXB081773,EX_10_1186_S12870_019_1754_6,S2D_21561794,Other agronomic traits,Grain yield,Grain yield,table row code GY
+EXB081774,EX_10_1186_S12870_019_1754_6,S2D_22673899,Other agronomic traits,Grain yield,Grain yield,table row code GY
+EXB081775,EX_10_1186_S12870_019_1754_6,S3A_21102523,Other agronomic traits,Grain yield,Grain yield,table row code GY
+EXB081776,EX_10_1186_S12870_019_1754_6,S5A_129333455,Other agronomic traits,Grain yield,Grain yield,table row code GY
+EXB081777,EX_10_1186_S12870_019_1754_6,S6D_471249189,Other agronomic traits,Grain yield,Grain yield,table row code GY
+EXB081778,EX_10_1186_S12870_019_1754_6,S7A_268653916,Other agronomic traits,Grain yield,Grain yield,table row code GY
+EXB081779,EX_10_1186_S12870_019_1754_6,S7A_511720607,Other agronomic traits,Grain yield,Grain yield,table row code GY
+EXB081780,EX_10_1186_S12870_019_1754_6,S7A_512974235,Other agronomic traits,Grain yield,Grain yield,table row code GY
+EXB083135,EX_10_3389_FPLS_2022_1082513,AX-94877284,Other agronomic traits,Grain iron (Fe),grain iron concentration (IR_20),table column: column code
+EXB083136,EX_10_3389_FPLS_2022_1082513,AX-95168777,Other agronomic traits,Grain iron (Fe),grain iron concentration (RI_BLUP),table column: column code
+EXB083137,EX_10_3389_FPLS_2022_1082513,AX-94393306,Other agronomic traits,Grain iron (Fe),"grain iron concentration (LS_20, LS_BLUP)",table column: column code
+EXB083138,EX_10_3389_FPLS_2022_1082513,AX-94565216,Other agronomic traits,Grain iron (Fe),grain iron concentration (LS_21),table column: column code
+EXB083139,EX_10_3389_FPLS_2022_1082513,AX-94393306,Other agronomic traits,Grain iron (Fe),"grain iron concentration (LS_20, LS_BLUP)",table column: column code
+EXB083140,EX_10_3389_FPLS_2022_1082513,AX-94850629,Other agronomic traits,Grain iron (Fe),"grain iron concentration (CBLUP, IR_BLUP)",table column: column code
+EXB083141,EX_10_3389_FPLS_2022_1082513,AX-95095792,Other agronomic traits,Grain zinc (Zn),grain zinc concentration (IR_20),table column: column code
+EXB083143,EX_10_3389_FPLS_2022_1082513,AX-94888039,Other agronomic traits,Thousand grain weight,TGW_IR_20,table row cell
+EXB083144,EX_10_3389_FPLS_2022_1082513,AX-95133680,Other agronomic traits,Thousand grain weight,TGW_IR_20,table row cell
+EXB083146,EX_10_3389_FPLS_2022_1082513,AX-94488007,Other agronomic traits,Thousand grain weight,TGW_IR_BLUP,table row cell
+EXB083147,EX_10_3389_FPLS_2022_1082513,AX-94937080,Other agronomic traits,Thousand grain weight,TGW_IR_20,table row cell
+EXB083148,EX_10_3389_FPLS_2022_1082513,AX-95189725,Other agronomic traits,Thousand grain weight,TGW_IR_21,table row cell
+EXB083156,EX_10_3389_FPLS_2022_1082513,AX-94824733,Other agronomic traits,Thousand grain weight,TGW_CBLUP,table row cell
+SX-03596,SX_028,4341220,Other agronomic traits,Days to flowering,"flowering time (FRA 2010, across sites)",table column: column code
+SX-03597,SX_028,40429328,Other agronomic traits,Days to flowering,flowering time (across sites),table column: column code
+SX-03598,SX_028,161648992,Other agronomic traits,Days to flowering,flowering time (across sites),table column: column code
+SX-03600,SX_028,16704573,Other agronomic traits,Days to flowering,"flowering time (FRA 2010, GBR 2010, GER 2010)",table column: column code
+SX-03602,SX_028,235214268,Other agronomic traits,Days to flowering,flowering time (FRA 2010),table column: column code
+SX-03603,SX_028,162064175,Other agronomic traits,Days to flowering,flowering time (FRA 2010),table column: column code
+SX-03604,SX_028,255590080,Other agronomic traits,Days to flowering,flowering time (GER 2010),table column: column code
+SX-03605,SX_028,11414393,Other agronomic traits,Days to flowering,flowering time (GER 2010),table column: column code
+SX-03606,SX_028,63134685,Other agronomic traits,Grain yield,"grain yield (DEU 2011, across sites)",table column: column code
+SX-03607,SX_028,245277017,Other agronomic traits,Grain yield,grain yield (GBR 2011),table column: column code
+SX-03608,SX_028,63170228,Other agronomic traits,Grain yield,grain yield (FRA 2010),table column: column code
+SX-03609,SX_028,91330138,Other agronomic traits,Grain yield,"grain yield (DEU 2011, GBR 2011)",table column: column code
+SX-03610,SX_028,51065955,Other agronomic traits,Grain yield,grain yield (DEU 2011),table column: column code
+SX-03621,SX_028,189392425,Other agronomic traits,Awning,presence/absence of awns,table column: column code
+SX-03622,SX_028,343103677,Other agronomic traits,Awning,presence/absence of awns,table column: column code
+SX-03623,SX_028,337609921,Other agronomic traits,Awning,presence/absence of awns,table column: column code
+SX-03624,SX_028,7738369,Other agronomic traits,Awning,presence/absence of awns,table column: column code
+SX-03625,SX_028,266558255,Other agronomic traits,Awning,presence/absence of awns,table column: column code
+SX-03626,SX_028,140267912,Other agronomic traits,Awning,presence/absence of awns,table column: column code
+SX-03627,SX_028,227301584,Other agronomic traits,Awning,presence/absence of awns,table column: column code
+SX-03628,SX_028,129053488,Other agronomic traits,Awning,presence/absence of awns,table column: column code
+SX-03629,SX_028,3758004,Other agronomic traits,Awning,presence/absence of awns,table column: column code
+SX-03630,SX_028,5155743,Other agronomic traits,Awning,presence/absence of awns,table column: column code
+SX-05009,SX_027,AX-94506140,Spike and grain traits (trait not stated),Glume hairiness,glume pubescence,table column: column code
+SX-05475,SX_046,Qwab.tamu.1D.7,Other agronomic traits,Dough water absorption,water absorption (WAB),record name
+SX-05476,SX_046,Qwab.tamu.3B.696,Other agronomic traits,Dough water absorption,water absorption (WAB),record name
+SX-05477,SX_046,Qwab.tamu.5A.588,Other agronomic traits,Dough water absorption,water absorption (WAB),record name
+SX-05478,SX_046,Qwab.tamu.2D.398,Other agronomic traits,Dough water absorption,water absorption (WAB),record name
+SX-05479,SX_046,Qwab.tamu.2A.762,Other agronomic traits,Dough water absorption,water absorption (WAB),record name
+SX-05480,SX_046,Qwab.tamu.5B.532,Other agronomic traits,Dough water absorption,water absorption (WAB),record name
+SX-05481,SX_019,Tdurum_contig56373_348,Other agronomic traits,Peak viscosity,peak viscosity,table column: column code
+SX-05482,SX_019,GENE-4428_113,Other agronomic traits,Trough viscosity,trough viscosity,table column: column code
+SX-05483,SX_019,wsnp_be488670A_Ta_2_1,Other agronomic traits,Breakdown viscosity,breakdown,table column: column code
+SX-05484,SX_019,Excalibur_c54892_188,Other agronomic traits,Final viscosity,final viscosity,table column: column code
+SX-05485,SX_019,Kukri_c2121_1936,Other agronomic traits,Setback viscosity,setback,table column: column code
+SX-05487,SX_019,Excalibur_c33675_201,Other agronomic traits,Pasting temperature,pasting temperature,table column: column code
+SX-05488,SX_019,Excalibur_c9183_1397,Other agronomic traits,Breakdown viscosity,breakdown,table column: column code
+SX-05488-t2,SX_019,Excalibur_c9183_1397,Other agronomic traits,Peak viscosity,peak viscosity,table column: column code
+SX-05489,SX_019,BS00067650_51,Other agronomic traits,Final viscosity,final viscosity,table column: column code
+SX-05490,SX_019,Tdurum_contig48766_257,Other agronomic traits,Setback viscosity,setback,table column: column code
+SX-11318,SX_030,AX-94973293,Other agronomic traits,Seminal root length,total length of seminal roots,table column: column code
+SX-11319,SX_030,AX-111479104,Other agronomic traits,Seminal root length,total length of seminal roots,table column: column code
+SX-11321,SX_030,AX-110460684,Other agronomic traits,Seminal root length,SRL,table row cell
+SX-11506,SX_029,q5B-4,Grain quality,Dough development time,DDT,table row cell
+SX-11512,SX_029,q5D-2,Grain quality,Test weight,grain test weight,table row code GTW
+SX-11528,SX_029,q6B-6,Grain quality,Dough development time,dough development time,table row code DDT

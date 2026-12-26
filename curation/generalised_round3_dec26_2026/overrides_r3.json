@@ -1,0 +1,13 @@
+{
+ "SX_LIU2019SB|*": "SKIP",
+ "DX_WB_B35_1695|calcium-depen-": "SKIP",
+ "DX_WB_B1_0035|days to maturity": "SKIP",
+ "DX_WB_B28_1352|flour protein content": "SKIP",
+ "DX_WB_B6_0271|grain protein content": "SKIP",
+ "EX_10_3390_PLANTS10030539|*": "SKIP",
+ "DX_WB_B11_0547|SDW": "SKIP",
+ "DX_WB_B11_0547|plant height": "SKIP",
+ "DX_WB_B3_0107|heading date": "SKIP",
+ "DX_WB_B1_0042|AC": "Awn colour",
+ "DX_WB_B4_0187|KW": "Grain width"
+}

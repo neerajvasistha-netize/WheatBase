@@ -1,0 +1,15 @@
+left unchanged: 2659
+locus records (unique ids): 3141
+specified: 482
+split into several records: 22
+new classes: 7 {'Abiotic': 1, 'Agronomic': 4, 'Macronutrient': 1, 'Root': 1}
+    Agronomic | Flag leaf length-width ratio
+    Root | Root convex hull area
+    Agronomic | Seedling leaf length
+    Agronomic | Seedling length
+    Agronomic | Seedling vigour index II
+    Macronutrient | Whole-plant phosphorus concentration
+    Abiotic | Winter survival rate
+classes of the specified records: {'Yield components (trait not stated)': 66, 'Other agronomic traits': 378, 'Spike and grain traits (trait not stated)': 35, 'Grain quality': 3}
+classes added to DIS: 7
+seed files written: 18 | new records: 25 | split duplicates not created: 1 | same-key records kept: 5 | paper entries set: 2 | paper entries left: 122

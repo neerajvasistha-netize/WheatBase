@@ -1,0 +1,515 @@
+Atlas id,Source,Locus,Trait as read,Atlas class,How read,Check,Block labels seen
+DX-03044,DX_WB_B11_0547,IWB50438,TKW,Thousand grain weight,"table column: sheet Sheet1 col ""Trait""",trait wording on the locus line,Trait
+DX-03046,DX_WB_B11_0547,IWB47765,TKW,Thousand grain weight,"table column: sheet Sheet1 col ""Trait""",trait wording on the locus line,Trait
+DX-03060,DX_WB_B11_0547,IWB17930,KW,Grain width,table row cell,trait block label above the locus row: KW,KW
+DX-03087,DX_WB_B11_0547,IWB41225,flag leaf length,Flag leaf length,table row code FLL,trait wording on the locus line,FLW
+DX-11440,DX_WB_B12_0585,RFL_Contig1338_2062,plant height,Plant height,table row cell,trait wording on the locus line,2023 | Elite panel | Marker-trait associations cons
+DX-11443,DX_WB_B12_0585,wsnp_Ex_c25505_34771897,plant height,Plant height,table row cell,trait wording on the locus line,2022 | 2023 | 6B | Elite panel | Marker-trait associations cons | digital canopy
+DX-11445,DX_WB_B12_0585,AX-94429192,HD,Days to heading,"table column: sheet Table S13 col ""Trait""",trait wording on the locus line,2022 | Marker-trait associations cons | digital canopy model-derived t
+DX-11641,DX_WB_B14_0655,Excalibur_rep_c71107_517,grain filling duration,Grain filling period,table row code GFD,trait wording on the locus line,"Int. J. Mol. Sci. 2023, 24, 17"
+DX-03132,DX_WB_B15_0739,QFFE.perg-5A,grain number per spike,Grain number per spike,table row code GNs,trait wording on the locus line,"# Nicole Pretini, Leonardo S.  | Enhancing wheat yield potentia | N. Pretini et "
+DX-12167,DX_WB_B19_0910,QYM2-AxC.ipbb-1D,yield per square meter,Grain yield,table column: column code,trait wording on the locus line,"Amalova et al. (2021), PeerJ,  | with the association for YM2 ("
+DX-12168,DX_WB_B19_0910,QYM2-AxC.ipbb-2D.1,yield per square meter,Grain yield,table column: column code,trait wording on the locus line,"Amalova et al. (2021), PeerJ,  | Table 5 (continued)"
+DX-12169,DX_WB_B19_0910,QYM2-AxC.ipbb-2D.2,yield per square meter,Grain yield,table column: column code,trait wording on the locus line,"Amalova et al. (2021), PeerJ,  | Table 5 (continued)"
+DX-12170,DX_WB_B19_0910,QYM2-AxC.ipbb-3B,yield per square meter,Grain yield,table column: column code,trait wording on the locus line,"Amalova et al. (2021), PeerJ,  | Table 5 (continued)"
+DX-12171,DX_WB_B19_0910,QYM2-AxC.ipbb-4D,yield per square meter,Grain yield,table row cell,trait wording on the locus line,"Amalova et al. (2021), PeerJ, "
+DX-12172,DX_WB_B19_0910,QYM2-AxC.ipbb-5A.1,yield per square meter,Grain yield,table row cell,trait wording on the locus line,"Amalova et al. (2021), PeerJ,  | Figure 3 The position of ident"
+DX-12173,DX_WB_B19_0910,QYM2-AxC.ipbb-5A.2,yield per square meter,Grain yield,table row cell,trait wording on the locus line,"Amalova et al. (2021), PeerJ, "
+DX-12174,DX_WB_B19_0910,QYM2-AxC.ipbb-5D,yield per square meter,Grain yield,table row cell,trait wording on the locus line,"Amalova et al. (2021), PeerJ,  | Table 5 (continued)"
+DX-12175,DX_WB_B19_0910,QYM2-AxC.ipbb-6A,yield per square meter,Grain yield,table row cell,trait wording on the locus line,"Amalova et al. (2021), PeerJ, "
+DX-12176,DX_WB_B19_0910,QYM2-AxC.ipbb-7B,yield per square meter,Grain yield,table row cell,trait wording on the locus line,"Amalova et al. (2021), PeerJ,  | Table 5 (continued)"
+DX-12191,DX_WB_B19_0910,QYM2-AxC.ipbb-1B,yield per square meter,Grain yield,table column: column code,trait wording on the locus line,"Amalova et al. (2021), PeerJ,  | Table 5 (continued)"
+DX-10702,DX_WB_B1_0007,wsnp_Ex_c539_1072859,grain number per ear (2017),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10702,DX_WB_B1_0007,wsnp_Ex_c539_1072859,grain number per ear (2018),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51 | ON"
+DX-10703,DX_WB_B1_0007,Tdurum_contig71499_211,grain number per ear (2017),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10704,DX_WB_B1_0007,Ex_c101666_634,grain number per ear (2017),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10704,DX_WB_B1_0007,Ex_c101666_634,grain number per ear (2018),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51 | ON"
+DX-10706,DX_WB_B1_0007,BS00064039_51,grain weight per ear (2017),Grain weight per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10708,DX_WB_B1_0007,RAC875_c35819_165,grain number per ear (2018),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10709,DX_WB_B1_0007,RFL_Contig4336_184,grain number per ear (2018),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10710,DX_WB_B1_0007,Ra_c9427_300,grain number per ear (2018),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10711,DX_WB_B1_0007,Tdurum_contig25432_1377,grain number per ear (2018),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10712,DX_WB_B1_0007,Tdurum_contig569_263,grain number per ear (2018),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10713,DX_WB_B1_0007,wsnp_Ex_c10751_17505459,grain weight per ear (2018),Grain weight per spike,table row code GWE2018,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10714,DX_WB_B1_0007,RAC875_c94519_448,grain number per ear (2018),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10715,DX_WB_B1_0007,BS00010339_51,grain number per ear (2017),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10716,DX_WB_B1_0007,wsnp_Ex_c14595_22634031,grain weight per ear (2018),Grain weight per spike,table row code GWE2018,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10717,DX_WB_B1_0007,Ex_c101666_634,grain number per ear (2017),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10717,DX_WB_B1_0007,Ex_c101666_634,grain number per ear (2018),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51 | ON"
+DX-10719,DX_WB_B1_0007,RAC875_c95150_286,grain number per ear (2017),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10720,DX_WB_B1_0007,wsnp_CAP12_c1503_764765,grain number per ear (2017),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10722,DX_WB_B1_0007,AX-94525876,grain weight per ear (2017),Grain weight per spike,table row code GWE2017,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10727,DX_WB_B1_0007,AX-95124335,grain number per ear (2017),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10730,DX_WB_B1_0007,Tdurum_contig27887_55,grain number per ear (2018),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10731,DX_WB_B1_0007,BS00021718_51,grain number per ear (2017),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10732,DX_WB_B1_0007,BS00022276_51,grain weight per ear (2018),Grain weight per spike,table row code GWE2018,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10733,DX_WB_B1_0007,BS00021718_51,grain number per ear (2017),Grain number per spike,table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51"
+DX-10738,DX_WB_B1_0007,BS00034554_51,GNE_2018,Grain number per spike,table row cell,trait wording on the locus line,"Int. J. Mol. Sci. 2026, 27, 51 | and Elena A. Salina 1,2"
+DX-02159,DX_WB_B1_0035,TraesCS1B03G0935200,TKW_2016,Thousand grain weight,table row cell,trait wording on the locus line,
+DX-02165,DX_WB_B1_0035,TraesCS3A03G0766300,TKW_2018,Thousand grain weight,table row cell,trait wording on the locus line,
+DX-02280,DX_WB_B1_0042,AX-111634639,PH,Plant height,"table column: sheet Single environment analysis col ""Traits""",trait block label above the locus row: PH,"PH | Plants 2023, 12, 847"
+DX-02280,DX_WB_B1_0042,AX-111634639,HD,Days to heading,"table column: sheet Single environment analysis col ""Traits""",trait block label above the locus row: HD,"HD | PH | Plants 2023, 12, 847"
+DX-02280,DX_WB_B1_0042,AX-111634639,TKW,Thousand grain weight,"table column: sheet Single environment analysis col ""Traits""",trait block label above the locus row: TKW,"HD | PH | Plants 2023, 12, 847 | TKW"
+DX-02280,DX_WB_B1_0042,AX-111634639,AC,Awn colour,"table column: sheet eQTLs that interact with QTL col ""Traits"" (wording checked in the paper)",trait block label above the locus row: AC,"AC | C9 | HD | PH | Plants 2023, 12, 847 | TKW"
+DX-02291,DX_WB_B1_0042,AX-110093465,KPS,Grain number per spike,"table column: sheet multiple environment analysis col ""Traits""",trait block label above the locus row: KPS,"KPS | LWR | Plants 2023, | Plants 2023, 12, 847 | TKW"
+DX-02291,DX_WB_B1_0042,AX-110093465,PH,Plant height,"table column: sheet All eQTLs Detected col ""Traits""",trait block label above the locus row: PH,"KPS | LWR | PH | Plants 2023, | Plants 2023, 12, 847 | TKW"
+DX-02292,DX_WB_B1_0042,AX-110502417,KPS,Grain number per spike,"table column: sheet Single environment analysis col ""Traits""",trait block label above the locus row: KPS,"KPS | Plants 2023, 12, 847 | Plants 2023, 12,QArea.nwafu-1B"
+DX-02292,DX_WB_B1_0042,AX-110502417,LWR,Grain length-width ratio,"table column: sheet eQTLs that interact with QTL col ""Traits""",trait block label above the locus row: LWR,"Area | C27 | KPS | LWR | Plants 2023, 12, 847 | Plants 2023, 12,QArea.nwafu-1B |"
+DX-02292,DX_WB_B1_0042,AX-110502417,AC,Awn colour,"table column: sheet eQTLs that interact with QTL col ""Traits"" (wording checked in the paper)",trait block label above the locus row: AC,"AC | Area | C27 | KPS | LWR | Plants 2023, 12, 847 | Plants 2023, 12,QArea.nwafu"
+DX-02292,DX_WB_B1_0042,AX-110502417,PH,Plant height,"table column: sheet All eQTLs Detected col ""Traits""",trait block label above the locus row: PH,"AC | Area | C27 | KPS | LWR | PH | Plants 2023, 12, 847 | Plants 2023, 12,QArea."
+DX-02297,DX_WB_B1_0042,AX-109561279,KL,Grain length,"table column: sheet eQTLs that interact with QTL col ""Traits""",trait block label above the locus row: KL,"KL | Plants 2023, 12, 847"
+DX-02297,DX_WB_B1_0042,AX-109561279,PH,Plant height,"table column: sheet All eQTLs Detected col ""Traits""",trait block label above the locus row: PH,"KL | PH | Peri | Plants 2023, 12, 847"
+DX-02304,DX_WB_B1_0042,AX-111618813,AC,Awn colour,"table column: sheet eQTLs that interact with QTL col ""Traits"" (wording checked in the paper)",trait block label above the locus row: AC,"AC | LWR | Plants 2023, 12, 847 | Plants 2023, 12,QArea.nwafu-1B"
+DX-02307,DX_WB_B1_0042,AX-109487166,KPS,Grain number per spike,"table column: sheet Single environment analysis col ""Traits""",trait block label above the locus row: KPS,"KPS | Plants 2023, 12, 847 | Plants 2023, 12,QArea.nwafu-1B"
+DX-02309,DX_WB_B1_0042,AX-108788663,PH,Plant height,"table column: sheet All eQTLs Detected col ""Traits""",trait block label above the locus row: PH,"Area | C15 | PH | Plants 2023, 12, 847 | Plants 2023, 12,QArea.nwafu-1B"
+DX-12204,DX_WB_B20_0959,TraesCS4B01G187600,Zinc,Grain zinc (Zn),"table column: sheet Table S4 col ""Trait""",trait wording on the locus line,"Int. J. Mol. Sci. 2018, 19, 32"
+DX-12205,DX_WB_B20_0959,TraesCS5A01G096300,lithium,Grain lithium (Li),table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2018, 19, 32"
+DX-12206,DX_WB_B20_0959,TraesCS1B01G375400,lithium,Grain lithium (Li),table column: column code,trait wording on the locus line,"Int. J. Mol. Sci. 2018, 19, 32"
+DX-12207,DX_WB_B20_0959,TraesCS6B01G053100,Calcium,Grain calcium (Ca),"table column: sheet Table S4 col ""Trait""",trait wording on the locus line,"Int. J. Mol. Sci. 2018, 19, 32"
+DX-12214,DX_WB_B20_0959,TraesCS3A01G300400,Magnesium,Grain magnesium (Mg),"table column: sheet Table S4 col ""Trait""",trait wording on the locus line,"Int. J. Mol. Sci. 2018, 19, 32"
+DX-03906,DX_WB_B26_1243,RAC875_rep_c111906_144,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03906,DX_WB_B26_1243,RAC875_rep_c111906_144,Flag leaf length,Flag leaf length,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03907,DX_WB_B26_1243,Tdurum_contig19022_1524,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03907,DX_WB_B26_1243,Tdurum_contig19022_1524,Flag leaf length,Flag leaf length,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03908,DX_WB_B26_1243,wsnp_CAP11_c2435_1256981,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03908,DX_WB_B26_1243,wsnp_CAP11_c2435_1256981,Flag leaf length,Flag leaf length,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03909,DX_WB_B26_1243,Tdurum_contig73039_241,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03909,DX_WB_B26_1243,Tdurum_contig73039_241,Flag leaf length,Flag leaf length,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03910,DX_WB_B26_1243,Tdurum_contig4974_355,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03910,DX_WB_B26_1243,Tdurum_contig4974_355,Flag leaf length,Flag leaf length,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03911,DX_WB_B26_1243,Ku_c7989_781,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03911,DX_WB_B26_1243,Ku_c7989_781,Flag leaf length,Flag leaf length,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03912,DX_WB_B26_1243,BobWhite_c36864_159,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03912,DX_WB_B26_1243,BobWhite_c36864_159,Flag leaf length,Flag leaf length,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03913,DX_WB_B26_1243,Tdurum_contig41918_2469,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03913,DX_WB_B26_1243,Tdurum_contig41918_2469,Flag leaf length,Flag leaf length,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03914,DX_WB_B26_1243,Tdurum_contig42029_1151,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03914,DX_WB_B26_1243,Tdurum_contig42029_1151,Flag leaf length,Flag leaf length,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03915,DX_WB_B26_1243,BS00099128_51,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03916,DX_WB_B26_1243,Tdurum_contig17320_458,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03917,DX_WB_B26_1243,Excalibur_c43604_751,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03918,DX_WB_B26_1243,Tdurum_contig100205_499,flag leaf area,Flag leaf area,table column: column code,reviewed: paper table row names the locus with the trait codes FLL/FLA,
+DX-03942,DX_WB_B26_1247,QSn.aww-4B,Spike number,Spike number,table row cell,trait wording on the locus line,Genome-wide association mappin | Number of spikes | PLOS ONE | https://doi.org/1
+DX-04010,DX_WB_B27_1285,wsnp_Ex_c3463_6348659,SL,Spike length,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait wording on the locus line,
+DX-04015,DX_WB_B27_1285,wsnp_Ex_c1630_3105100,SL,Spike length,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait block label above the locus row: SL,"10YZ), wsnp_Ex_c1630_3105100-5 | KNPS | SL | Trait"
+DX-04015,DX_WB_B27_1285,wsnp_Ex_c1630_3105100,KNPS,Grain number per spike,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait block label above the locus row: KNPS,"10YZ), wsnp_Ex_c1630_3105100-5 | KNPS | Trait"
+DX-04022,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,SNPS,Spikelet number per spike,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait block label above the locus row: SNPS,SNPS
+DX-04022,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,KWPS,Grain weight per spike,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait block label above the locus row: KWPS,KWPS | SNPS | Trait
+DX-04027,DX_WB_B27_1285,wsnp_Ku_c29102_39008953,KNPS,Grain number per spike,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait block label above the locus row: KNPS,Guo et al. BMC Plant Biology ( | KNPS
+DX-04027,DX_WB_B27_1285,wsnp_Ku_c29102_39008953,KWPS,Grain weight per spike,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait block label above the locus row: KWPS,Guo et al. BMC Plant Biology ( | KNPS | KWPS | Trait
+DX-04029,DX_WB_B27_1285,wsnp_Ex_c11837_18996495,KNPS,Grain number per spike,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait block label above the locus row: KNPS,KNPS
+DX-04043,DX_WB_B27_1285,wsnp_Ex_c12341_19693570,KWPS,Grain weight per spike,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait wording on the locus line,
+DX-04065,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,SNPS,Spikelet number per spike,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait block label above the locus row: SNPS,SNPS
+DX-04065,DX_WB_B27_1285,wsnp_Ex_rep_c67136_65617520,KWPS,Grain weight per spike,"table column: sheet Additional file 5. Table S5 col ""Trait""",trait block label above the locus row: KWPS,KWPS | SNPS | Trait
+DX-04073,DX_WB_B27_1287,AX-109900989,PH,Plant height,"table column: sheet Sheet1 col ""Trait""",trait wording on the locus line,"distributed on chr. 3B, 5A, 7B | five with PWT, 15 with MT, 27  | phenotypes of "
+DX-00326,DX_WB_B28_1350,QPTN.uia2-4A,productive tiller number per unit area,Productive tiller number per unit area,QTL name code,reviewed: QTL names QPtn / QPTN with the trait defined in the paper,
+DX-00327,DX_WB_B28_1350,QPTN.uia2-6A,productive tiller number per unit area,Productive tiller number per unit area,QTL name code,reviewed: QTL names QPtn / QPTN with the trait defined in the paper,
+DX-00336,DX_WB_B28_1350,QPtn.uia2-6A,productive tiller number per unit area,Productive tiller number per unit area,QTL name code,reviewed: QTL names QPtn / QPTN with the trait defined in the paper,
+DX-00338,DX_WB_B28_1350,QPtn.uia2-4A,productive tiller number per unit area,Productive tiller number per unit area,QTL name code,reviewed: QTL names QPtn / QPTN with the trait defined in the paper,
+DX-12591,DX_WB_B28_1352,QFlyd.kk.tarc-2D,flour yield,Flour yield,QTL name code,trait wording on the locus line,
+DX-12592,DX_WB_B28_1352,QFlyd.kk.tarc-4D,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12593,DX_WB_B28_1352,QFlyd.kk.tarc-7A,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12594,DX_WB_B28_1352,QFlyd.sk.tarc-3B,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12595,DX_WB_B28_1352,QFlyd.sk.tarc-4D,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12596,DX_WB_B28_1352,QFlyd.sk.tarc-5A,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12597,DX_WB_B28_1352,QFlyd.sk.tarc-7A,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12598,DX_WB_B28_1352,QFlyd.sk.tarc-7B,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12599,DX_WB_B28_1352,QFlyd.sk.tarc-7D,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12600,DX_WB_B28_1352,QFlyd.tk.tarc-2B,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12601,DX_WB_B28_1352,QFlyd.tk.tarc-2D,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12602,DX_WB_B28_1352,QFlyd.tk.tarc-3B,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12603,DX_WB_B28_1352,QFlyd.tk.tarc-4D,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12604,DX_WB_B28_1352,QFlyd.tk.tarc-6B,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12605,DX_WB_B28_1352,QFlyd.tk.tarc-7A,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12615,DX_WB_B28_1352,QFlyd.m.tarc-2B,flour yield,Flour yield,QTL name code,trait wording on the locus line,
+DX-12616,DX_WB_B28_1352,QFlyd.m.tarc-2D,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12617,DX_WB_B28_1352,QFlyd.m.tarc-3A,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd | PLOS ONE
+DX-12618,DX_WB_B28_1352,QFlyd.m.tarc-3B,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd | PLOS ONE
+DX-12619,DX_WB_B28_1352,QFlyd.m.tarc-4D,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd | PLOS ONE
+DX-12620,DX_WB_B28_1352,QFlyd.m.tarc-5A,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd | PLOS ONE
+DX-12621,DX_WB_B28_1352,QFlyd.m.tarc-5D,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd | PLOS ONE
+DX-12622,DX_WB_B28_1352,QFlyd.m.tarc-6B,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd | PLOS ONE
+DX-12623,DX_WB_B28_1352,QFlyd.m.tarc-6D,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd | PLOS ONE
+DX-12624,DX_WB_B28_1352,QFlyd.m.tarc-7A,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd | PLOS ONE
+DX-12625,DX_WB_B28_1352,QFlyd.m.tarc-7B,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd
+DX-12626,DX_WB_B28_1352,QFlyd.m.tarc-7D,flour yield,Flour yield,QTL name code,trait block label above the locus row: FlYd,FlYd | PLOS ONE
+DX-10838,DX_WB_B2_0065,wsnp_Ex_rep_c103167_88182254,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10839,DX_WB_B2_0065,Tdurum_contig30517_578,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10840,DX_WB_B2_0065,Tdurum_contig30517_310,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10841,DX_WB_B2_0065,BS00062724_51,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10842,DX_WB_B2_0065,wsnp_Ex_c13109_20725640,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,
+DX-10843,DX_WB_B2_0065,wsnp_Ex_c23235_32471767,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10844,DX_WB_B2_0065,Excalibur_c10496_651,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10845,DX_WB_B2_0065,wsnp_Ex_c23230_32466568,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10846,DX_WB_B2_0065,wsnp_Ex_rep_c107911_91350866,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10847,DX_WB_B2_0065,wsnp_Ex_rep_c107911_91350930,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"10, 895. https://doi.org/10.33 | Plants 2021, 10, 895"
+DX-10848,DX_WB_B2_0065,wsnp_Ex_c21198_30327016,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10849,DX_WB_B2_0065,wsnp_Ku_rep_c89089_82009060,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10850,DX_WB_B2_0065,wsnp_Ku_c13043_20902807,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10851,DX_WB_B2_0065,Ex_c11930_509,anther extrusion,Anther extrusion,table row code AE,trait wording on the locus line,"Plants 2021, 10, 895"
+DX-10864,DX_WB_B2_0067,BS00024617_51,winter survival rate,Winter survival rate,table column: column code,trait block label above the locus row: Winter survival rate,Winter survival rate
+DX-10865,DX_WB_B2_0067,RAC875_c23340_2243,winter survival rate,Winter survival rate,table column: column code,trait block label above the locus row: Winter survival rate,Winter survival rate
+DX-10866,DX_WB_B2_0067,wsnp_Ex_c53426_56666788,winter survival rate,Winter survival rate,table column: column code,trait block label above the locus row: Winter survival rate,Winter survival rate
+DX-10867,DX_WB_B2_0067,RAC875_c30584_75,Days to maturity,Days to maturity,table row wording,trait block label above the locus row: Days to maturity,Days to maturity
+DX-10882,DX_WB_B2_0067,BS00062567_51,Spike length,Spike length,table row wording,trait block label above the locus row: Spike length,Spike length
+DX-02449,DX_WB_B2_0080,IWB71175,HD,Days to heading,"table column: sheet Лист1 col ""Trait""",trait wording on the locus line,
+DX-02457,DX_WB_B2_0080,IWB25684,HD,Days to heading,"table column: sheet Лист1 col ""Trait""",trait wording on the locus line,
+DX-02536,DX_WB_B2_0097,AX-94678469,PL,Peduncle length,"table column: sheet Лист1 col ""Trait""",trait wording on the locus line,6
+DX-02552,DX_WB_B2_0097,AX-94480370,TKW,Thousand grain weight,"table column: sheet Лист2 col ""Trait""",trait wording on the locus line,22
+DX-02559,DX_WB_B2_0097,AX-94523972,PH,Plant height,"table column: sheet Лист1 col ""Trait""",trait wording on the locus line,
+DX-02559,DX_WB_B2_0097,AX-94523972,TKW,Thousand grain weight,"table column: sheet Лист2 col ""Trait""",trait wording on the locus line,29
+DX-10902,DX_WB_B3_0100,BS00021705_51,TKW,Thousand grain weight,"table column: table tbl[0] col ""Trait""",trait wording on the locus line,954 Congwei Sun et al. | chf0088@163.com)
+DX-10906,DX_WB_B3_0100,BS00011516_51,KL,Grain length,"table column: table tbl[0] col ""Trait""",trait block label above the locus row: KL,"0573_51, IACX9238 and BS000115 | 954 Congwei Sun et al. | KL | Table 1 Repetitiv"
+DX-10909,DX_WB_B3_0100,BS00046263_51,SL,Spike length,"table column: table tbl[0] col ""Trait""",trait block label above the locus row: SL,SL | Table 1 Repetitive SNPs and th
+DX-10910,DX_WB_B3_0100,RAC875_c48703_148,PH,Plant height,"table column: table tbl[0] col ""Trait""",trait block label above the locus row: PH,PH | Table 1 Repetitive SNPs and th
+DX-10911,DX_WB_B3_0100,RAC875_c829_611,PL,Peduncle length,"table column: table tbl[0] col ""Trait""",trait block label above the locus row: PL,PL | Table 1 Repetitive SNPs and th
+DX-10912,DX_WB_B3_0100,Excalibur_c39508_88,TKW,Thousand grain weight,"table column: table tbl[0] col ""Trait""",trait wording on the locus line,
+DX-10920,DX_WB_B3_0100,Tdurum_contig29974_90,TKW,Thousand grain weight,"table column: table tbl[0] col ""Trait""",trait block label above the locus row: TKW,954 Congwei Sun et al. | TKW
+DX-10923,DX_WB_B3_0100,BobWhite_c9961_402,KL,Grain length,"table column: table tbl[0] col ""Trait""",trait block label above the locus row: KL,BS00003733_51 and BobWhite_c99 | KL
+DX-10924,DX_WB_B3_0100,Ra_c72517_981,kernel number per spike,Grain number per spike,table column: column code,reviewed: paper table row has the trait code KNS in the row of the marker,
+DX-10927,DX_WB_B3_0100,CAP12_rep_c3980_87,SL,Spike length,"table column: table tbl[0] col ""Trait""",trait block label above the locus row: SL,SL
+DX-10932,DX_WB_B3_0100,Tdurum_contig29563_183,PH,Plant height,"table column: table tbl[0] col ""Trait""",trait block label above the locus row: PH,PH
+DX-10933,DX_WB_B3_0100,Tdurum_contig29489_176,PH,Plant height,"table column: table tbl[0] col ""Trait""",trait block label above the locus row: PH,PH
+DX-10939,DX_WB_B3_0100,BS00021705_51,TKW,Thousand grain weight,"table column: table tbl[0] col ""Trait""",trait wording on the locus line,954 Congwei Sun et al. | chf0088@163.com)
+DX-10940,DX_WB_B3_0100,Ra_c72517_981,kernel number per spike,Grain number per spike,table column: column code,reviewed: paper table row has the trait code KNS in the row of the marker,
+DX-02603,DX_WB_B4_0181,TraesCS5A02G372900,grain weight per spike,Grain weight per spike,table row code GWPS,trait wording on the locus line,gene expression analysis of th
+DX-00876,DX_WB_B4_0187,AX-111196131,kernel length/width ratio,Grain length-width ratio,table column: column code,trait wording on the locus line,
+DX-00880,DX_WB_B4_0187,AX-111636086,kernel length/width ratio,Grain length-width ratio,table column: column code,trait wording on the locus line,
+DX-00881,DX_WB_B4_0187,AX-110438513,TKW,Thousand grain weight,"table column: sheet Table S2 col ""Traits""",trait wording on the locus line,
+DX-00881,DX_WB_B4_0187,AX-110438513,KW,Grain width,"table column: sheet Table S2 col ""Traits"" (wording checked in the paper)",trait block label above the locus row: KW,KW | TKW | major QTLs QTkw.cas-4A and QKl
+DX-00190,DX_WB_B4_0199,IWB42242,fertile spikelet number per spike,Fertile spikelet number,table row code fSNS,trait wording on the locus line,
+DX-00191,DX_WB_B4_0199,IWB77729,fertile spikelet number per spike,Fertile spikelet number,table row code fSNS,trait block label above the locus row: fSNS QfSNS.uia-4A 16AB,fSNS QfSNS.uia-4A 16AB
+DX-00192,DX_WB_B4_0199,IWB72111,fertile spikelet number per spike,Fertile spikelet number,table row code fSNS,trait block label above the locus row: fSNS QfSNS.uia-4A 16AB,PTN | fSNS QfSNS.uia-4A 16AB
+DX-00193,DX_WB_B4_0199,IWB5089,fertile spikelet number per spike,Fertile spikelet number,table row code fSNS,trait block label above the locus row: fSNS QfSNS.uia-4A 16AB,fSNS QfSNS.uia-4A 16AB
+DX-00195,DX_WB_B4_0199,QTL-5A,fertile spikelet number per spike,Fertile spikelet number,table column: column code,"reviewed: paper Table 3 lists QTL-5A, -6A, -7A with fSNS",
+DX-00196,DX_WB_B4_0199,QTL-6A,fertile spikelet number per spike,Fertile spikelet number,table column: column code,"reviewed: paper Table 3 lists QTL-5A, -6A, -7A with fSNS",
+DX-00197,DX_WB_B4_0199,QTL-7A,fertile spikelet number per spike,Fertile spikelet number,table column: column code,"reviewed: paper Table 3 lists QTL-5A, -6A, -7A with fSNS",
+DX-02650,DX_WB_B5_0241,TraesCS3B03G1455900,Ca,Grain calcium (Ca),"table column: sheet Sheet1 col ""Trait""",trait wording on the locus line,
+DX-02651,DX_WB_B5_0241,Excalibur_c2023_345,drought tolerance,Drought tolerance,table row cell,trait wording on the locus line,"Plants 2024, 13, 3472"
+EXB034726,EX_10_1002_TPG2_20252,QFlr.sau-AM-1A,flag leaf length/width ratio,Flag leaf length-width ratio,record wording (paper code FLR),trait wording on the locus line,
+EXB034712,EX_10_1002_TPG2_20252,QFlw.sau-AM-2A,flag leaf width,Flag leaf width,record wording (paper code FLW),trait wording on the locus line,
+EXB034736,EX_10_1002_TPG2_20252,AX-110401357,flag leaf width,Flag leaf width,record wording (paper code FLW),trait wording on the locus line,
+EXB034728,EX_10_1002_TPG2_20252,AX-109305134,flag leaf length/width ratio,Flag leaf length-width ratio,table column: column code,trait wording on the locus line,
+EXB034742,EX_10_1002_TPG2_20252,AX-109490522,flag leaf length/width ratio,Flag leaf length-width ratio,record wording (paper code FLR),trait wording on the locus line,
+EXB034714,EX_10_1002_TPG2_20252,AX-108914590,flag leaf width,Flag leaf width,table column: column code,trait wording on the locus line,
+EXB034732,EX_10_1002_TPG2_20252,QFlr.sau-AM-3B,flag leaf length/width ratio,Flag leaf length-width ratio,QTL name code,trait wording on the locus line,
+EXB034737,EX_10_1002_TPG2_20252,AX-110530880,flag leaf width,Flag leaf width,table column: column code,trait block label above the locus row: FLW,FLW
+EXB034715,EX_10_1002_TPG2_20252,QFlw.sau-AM-4B.2,flag leaf width,Flag leaf width,QTL name code,trait wording on the locus line,
+EXB034729,EX_10_1002_TPG2_20252,QFlr.sau-AM-5A,flag leaf length/width ratio,Flag leaf length-width ratio,QTL name code,trait wording on the locus line,
+EXB034738,EX_10_1002_TPG2_20252,AX-108790581,flag leaf width,Flag leaf width,table column: column code,trait block label above the locus row: FLW,FLW
+EXB034717,EX_10_1002_TPG2_20252,QFlw.sau-AM-5B,flag leaf width,Flag leaf width,QTL name code,trait wording on the locus line,
+EXB034734,EX_10_1002_TPG2_20252,AX-111701879,flag leaf length/width ratio,Flag leaf length-width ratio,table column: column code,trait wording on the locus line,
+EXB034730,EX_10_1002_TPG2_20252,AX-110998408,flag leaf length/width ratio,Flag leaf length-width ratio,table column: column code,trait wording on the locus line,
+EXB034731,EX_10_1002_TPG2_20252,QFlr.sau-AM-7A.2,flag leaf length/width ratio,Flag leaf length-width ratio,QTL name code,trait wording on the locus line,
+EXB020931,EX_10_1007_S00122_026_05423_2,qSTB-1B.1,necrosis (AUDPC_N),Septoria tritici blotch,record wording (paper code AUDPC_N),trait wording on the locus line,"2022), suggesting that qSTB-1B | AX-94632775 | qSTB-1B.1 | the underlying mechan"
+EXB020936,EX_10_1007_S00122_026_05423_2,qSTB-2D.1,necrosis (AUDPC_N),Septoria tritici blotch,record wording (paper code AUDPC_N),trait wording on the locus line,(Kildea et al. 2020; Orellana- | 1B.1 and qSTB-2D.1 met the FDR | AX-94455930 | 
+EXB020934,EX_10_1007_S00122_026_05423_2,qSTB-3A.1,necrosis (AUDPC_N),Septoria tritici blotch,record wording (paper code AUDPC_N),trait wording on the locus line,"AX-94766803 | qSTB-3A.1, was detected only i | region near 609 Mb, or another | "
+EXB020932,EX_10_1007_S00122_026_05423_2,qSTB-3D.1,necrosis (AUDPC_N),Septoria tritici blotch,record wording (paper code AUDPC_N),trait wording on the locus line,reproduction and host tissue d
+EXB020935,EX_10_1007_S00122_026_05423_2,qSTB-3D.1,necrosis (AUDPC_N),Septoria tritici blotch,record wording (paper code AUDPC_N),trait wording on the locus line,reproduction and host tissue d
+EXB020937,EX_10_1007_S00122_026_05423_2,qSTB-3D.1,necrosis (AUDPC_N),Septoria tritici blotch,record wording (paper code AUDPC_N),trait wording on the locus line,reproduction and host tissue d
+EXB020938,EX_10_1007_S00122_026_05423_2,qSTB-3D.1,necrosis (AUDPC_N),Septoria tritici blotch,record wording (paper code AUDPC_N),trait wording on the locus line,reproduction and host tissue d
+EXB020933,EX_10_1007_S00122_026_05423_2,qSTB-6D.1,necrosis (AUDPC_N),Septoria tritici blotch,record wording (paper code AUDPC_N),trait wording on the locus line,
+EXB021140,EX_10_1007_S10142_026_01925_W,AX-94726902,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 4.100e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021143,EX_10_1007_S10142_026_01925_W,AX-94800178,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.333e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021145,EX_10_1007_S10142_026_01925_W,AX-94800178,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.331e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021147,EX_10_1007_S10142_026_01925_W,AX-94800178,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.850e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021151,EX_10_1007_S10142_026_01925_W,AX-94515082,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.295e-07),line check (verify_r3); record has no statistic in the paper text,
+EXB021152,EX_10_1007_S10142_026_01925_W,AX-94725733,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 4.454e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021156,EX_10_1007_S10142_026_01925_W,AX-94515082,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.554e-10),line check (verify_r3); record has no statistic in the paper text,
+EXB021199,EX_10_1007_S10142_026_01925_W,AX-94405692,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 6.741e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021200,EX_10_1007_S10142_026_01925_W,AX-95128677,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.392e-11),line check (verify_r3); record has no statistic in the paper text,
+EXB021204,EX_10_1007_S10142_026_01925_W,AX-95128677,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.255e-08),line check (verify_r3); record has no statistic in the paper text,
+EXB021160,EX_10_1007_S10142_026_01925_W,AX-94520713,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.113e-06),line check (verify_r3); record has no statistic in the paper text,
+EXB021162,EX_10_1007_S10142_026_01925_W,AX-94879786,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 8.259e-07),line check (verify_r3); record has no statistic in the paper text,
+EXB021163,EX_10_1007_S10142_026_01925_W,AX-95632126,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.369e-06),line check (verify_r3); record has no statistic in the paper text,
+EXB021164,EX_10_1007_S10142_026_01925_W,AX-95632126,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.313e-06),line check (verify_r3); record has no statistic in the paper text,
+EXB021165,EX_10_1007_S10142_026_01925_W,AX-94520713,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 1.961e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021166,EX_10_1007_S10142_026_01925_W,AX-94508109,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 4.294e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021167,EX_10_1007_S10142_026_01925_W,AX-94879786,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 4.612e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021168,EX_10_1007_S10142_026_01925_W,AX-95632126,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 5.911e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021209,EX_10_1007_S10142_026_01925_W,AX-94508109,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.870e-07),line check (verify_r3); record has no statistic in the paper text,
+EXB021211,EX_10_1007_S10142_026_01925_W,AX-94508109,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.751e-07),line check (verify_r3); record has no statistic in the paper text,
+EXB021213,EX_10_1007_S10142_026_01925_W,AX-94520713,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.606e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021214,EX_10_1007_S10142_026_01925_W,AX-94508109,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.750e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021215,EX_10_1007_S10142_026_01925_W,AX-95632126,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.608e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021216,EX_10_1007_S10142_026_01925_W,AX-94496249,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.991e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021217,EX_10_1007_S10142_026_01925_W,AX-94879786,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 4.008e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021218,EX_10_1007_S10142_026_01925_W,AX-94700776,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 4.117e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021219,EX_10_1007_S10142_026_01925_W,AX-94508109,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.309e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021220,EX_10_1007_S10142_026_01925_W,AX-94520713,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.427e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021221,EX_10_1007_S10142_026_01925_W,AX-94508109,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.266e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021222,EX_10_1007_S10142_026_01925_W,AX-94520713,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.399e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021169,EX_10_1007_S10142_026_01925_W,AX-94702170,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 1.886e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021170,EX_10_1007_S10142_026_01925_W,AX-94611599,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 1.104e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021223,EX_10_1007_S10142_026_01925_W,AX-94702170,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.333e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021224,EX_10_1007_S10142_026_01925_W,AX-95652719,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 5.520e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021225,EX_10_1007_S10142_026_01925_W,AX-94516631,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.808e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021226,EX_10_1007_S10142_026_01925_W,AX-94702170,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 8.598e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021227,EX_10_1007_S10142_026_01925_W,AX-94702170,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 8.736e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021228,EX_10_1007_S10142_026_01925_W,AX-94714284,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.087e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021174,EX_10_1007_S10142_026_01925_W,AX-95241788,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.939e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021175,EX_10_1007_S10142_026_01925_W,AX-94599436,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 5.137e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021176,EX_10_1007_S10142_026_01925_W,AX-94872610,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 5.427e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021229,EX_10_1007_S10142_026_01925_W,AX-95241788,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 4.470e-07),line check (verify_r3); record has no statistic in the paper text,
+EXB021230,EX_10_1007_S10142_026_01925_W,AX-94872610,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.268e-07),line check (verify_r3); record has no statistic in the paper text,
+EXB021231,EX_10_1007_S10142_026_01925_W,AX-95241788,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.509e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021232,EX_10_1007_S10142_026_01925_W,AX-94872610,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.009e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021233,EX_10_1007_S10142_026_01925_W,AX-94599436,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.186e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021234,EX_10_1007_S10142_026_01925_W,AX-94900738,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.720e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021235,EX_10_1007_S10142_026_01925_W,AX-94872610,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.469e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021236,EX_10_1007_S10142_026_01925_W,AX-95241788,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.608e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021237,EX_10_1007_S10142_026_01925_W,AX-94599436,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.891e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021238,EX_10_1007_S10142_026_01925_W,AX-94872610,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.430e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021239,EX_10_1007_S10142_026_01925_W,AX-95241788,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.582e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021240,EX_10_1007_S10142_026_01925_W,AX-94599436,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.832e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021187,EX_10_1007_S10142_026_01925_W,AX-95243564,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.241e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021188,EX_10_1007_S10142_026_01925_W,AX-95243564,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.933e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021189,EX_10_1007_S10142_026_01925_W,AX-94426211,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.130e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021190,EX_10_1007_S10142_026_01925_W,AX-94426211,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 2.689e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021191,EX_10_1007_S10142_026_01925_W,AX-94720837,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 6.188e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021192,EX_10_1007_S10142_026_01925_W,AX-94799503,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 4.767e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021193,EX_10_1007_S10142_026_01925_W,AX-94696020,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 7.083e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021249,EX_10_1007_S10142_026_01925_W,AX-94856416,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.068e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021250,EX_10_1007_S10142_026_01925_W,AX-94696020,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 4.654e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021251,EX_10_1007_S10142_026_01925_W,AX-94696020,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 7.629e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021252,EX_10_1007_S10142_026_01925_W,AX-94696020,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 7.374e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021194,EX_10_1007_S10142_026_01925_W,AX-94461481,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.802e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021253,EX_10_1007_S10142_026_01925_W,AX-94408038,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.416e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021195,EX_10_1007_S10142_026_01925_W,AX-94525717,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 3.454e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021196,EX_10_1007_S10142_026_01925_W,AX-94696367,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 1.806e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021197,EX_10_1007_S10142_026_01925_W,AX-94696367,spike length,Spike length,trait named in the title of supplementary sheet Table S13 (row with this marker and P 1.828e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021254,EX_10_1007_S10142_026_01925_W,AX-94696367,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.770e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021255,EX_10_1007_S10142_026_01925_W,AX-94696367,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 6.975e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021256,EX_10_1007_S10142_026_01925_W,AX-94696367,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.180e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021257,EX_10_1007_S10142_026_01925_W,AX-94696367,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.190e-05),line check (verify_r3); record has no statistic in the paper text,
+EXB021258,EX_10_1007_S10142_026_01925_W,AX-94696367,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.288e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021259,EX_10_1007_S10142_026_01925_W,AX-94413894,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.639e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021260,EX_10_1007_S10142_026_01925_W,AX-94696367,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.825e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021261,EX_10_1007_S10142_026_01925_W,AX-94653866,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.864e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021262,EX_10_1007_S10142_026_01925_W,AX-94413894,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.911e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021263,EX_10_1007_S10142_026_01925_W,AX-94696367,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.380e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021264,EX_10_1007_S10142_026_01925_W,AX-94413894,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.594e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021265,EX_10_1007_S10142_026_01925_W,AX-94653866,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.516e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021266,EX_10_1007_S10142_026_01925_W,AX-94696367,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 1.390e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021267,EX_10_1007_S10142_026_01925_W,AX-94413894,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 2.611e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB021268,EX_10_1007_S10142_026_01925_W,AX-94653866,number of spikelets per spike,Spikelet number per spike,trait named in the title of supplementary sheet Table S14 (row with this marker and P 3.532e-04),line check (verify_r3); record has no statistic in the paper text,
+EXB020669,EX_10_1038_S41598_021_87182_2,AX-94955419,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020730,EX_10_1038_S41598_021_87182_2,AX-94966346,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020750,EX_10_1038_S41598_021_87182_2,AX-94998682,P concentration in whole plant,Whole-plant phosphorus concentration,record wording (paper code PCON),trait wording on the locus line,
+EXB020675,EX_10_1038_S41598_021_87182_2,AX-95210917,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020674,EX_10_1038_S41598_021_87182_2,AX-95003018,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020751,EX_10_1038_S41598_021_87182_2,AX-95156986,P concentration in whole plant,Whole-plant phosphorus concentration,table column: column code,trait wording on the locus line,
+EXB020728,EX_10_1038_S41598_021_87182_2,AX-95154536,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020668,EX_10_1038_S41598_021_87182_2,AX-95167695,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020670,EX_10_1038_S41598_021_87182_2,AX-94642006,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020727,EX_10_1038_S41598_021_87182_2,AX-94757759,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020729,EX_10_1038_S41598_021_87182_2,AX-94638131,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020752,EX_10_1038_S41598_021_87182_2,AX-94952598,P concentration in whole plant,Whole-plant phosphorus concentration,table column: column code,trait wording on the locus line,
+EXB020753,EX_10_1038_S41598_021_87182_2,AX-95180361,P concentration in whole plant,Whole-plant phosphorus concentration,table column: column code,trait wording on the locus line,
+EXB020673,EX_10_1038_S41598_021_87182_2,AX-94453018,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020732,EX_10_1038_S41598_021_87182_2,AX-94697260,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020754,EX_10_1038_S41598_021_87182_2,AX-94793154,P concentration in whole plant,Whole-plant phosphorus concentration,table column: column code,trait wording on the locus line,
+EXB020731,EX_10_1038_S41598_021_87182_2,AX-94677860,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB020671,EX_10_1038_S41598_021_87182_2,AX-95257093,grain weight per plant,Grain weight per plant,table column: column code,trait wording on the locus line,
+EXB000008,EX_10_1038_S41598_026_54504_1,Affx-92401591,flag leaf potassium (K+) concentration,Flag leaf potassium (K+) concentration,record wording (paper code K+),trait wording on the locus line,
+EXB000012,EX_10_1038_S41598_026_54504_1,Affx-92894929,flag leaf potassium (K+) concentration,Flag leaf potassium (K+) concentration,record wording (paper code K+),trait wording on the locus line,
+EXB000016,EX_10_1038_S41598_026_54504_1,Affx-92820148,flag leaf potassium (K+) concentration,Flag leaf potassium (K+) concentration,record wording (paper code K+),trait wording on the locus line,
+EXB000017,EX_10_1038_S41598_026_54504_1,Affx-92479244,flag leaf sodium (Na+) concentration,Flag leaf sodium (Na+) concentration,record wording (paper code Na+),trait wording on the locus line,
+EXB000019,EX_10_1038_S41598_026_54504_1,Affx-92347920,flag leaf sodium (Na+) concentration,Flag leaf sodium (Na+) concentration,record wording (paper code Na+),trait wording on the locus line,
+EXB000028,EX_10_1038_S41598_026_54504_1,Affx-92852330,Na+,Flag leaf sodium (Na+) concentration,table row cell,trait wording on the locus line,Fig. 4. Multivariate cluster a
+EXB000032,EX_10_1038_S41598_026_54504_1,Affx-92856948,flag leaf potassium (K+) concentration,Flag leaf potassium (K+) concentration,record wording (paper code K+),trait wording on the locus line,
+EXB000050,EX_10_1038_S41598_026_54504_1,Affx-92834091,spikelets per spike,Spikelet number per spike,record wording (paper code SPKLT),trait wording on the locus line,
+EXB081765,EX_10_1186_S12870_019_1754_6,S1A_14224631,Grain yield,Grain yield,table row code GY,trait block label above the locus row: Grain yield (GY),Grain yield (GY)
+EXB081675,EX_10_1186_S12870_019_1754_6,S1B_608238167,Grain filling duration (GFD),Grain filling period,"table column: table tbl[3] col ""Trait""",trait block label above the locus row: Grain filling duration (GFD),Grain filling duration (GFD)
+EXB081773,EX_10_1186_S12870_019_1754_6,S2D_21561794,Grain yield,Grain yield,table row code GY,trait wording on the locus line,27 | Trait
+EXB081774,EX_10_1186_S12870_019_1754_6,S2D_22673899,Grain yield,Grain yield,table row code GY,trait wording on the locus line,29 | Trait
+EXB081775,EX_10_1186_S12870_019_1754_6,S3A_21102523,Grain yield,Grain yield,table row code GY,trait wording on the locus line,30 | Trait
+EXB081652,EX_10_1186_S12870_019_1754_6,S4A_610095520,Days to heading (DH),Days to heading,"table column: table tbl[3] col ""Trait""",trait block label above the locus row: Days to heading (DH),Days to heading (DH) | Genome B
+EXB081652,EX_10_1186_S12870_019_1754_6,S4A_610095520,Grain filling duration (GFD),Grain filling period,"table column: table tbl[3] col ""Trait""",trait block label above the locus row: Grain filling duration (GFD),Days to heading (DH) | Genome B | Grain filling duration (GFD)
+EXB081679,EX_10_1186_S12870_019_1754_6,S4A_610095520,Days to heading (DH),Days to heading,"table column: table tbl[3] col ""Trait""",trait block label above the locus row: Days to heading (DH),Days to heading (DH) | Genome B
+EXB081679,EX_10_1186_S12870_019_1754_6,S4A_610095520,Grain filling duration (GFD),Grain filling period,"table column: table tbl[3] col ""Trait""",trait block label above the locus row: Grain filling duration (GFD),Days to heading (DH) | Genome B | Grain filling duration (GFD)
+EXB081776,EX_10_1186_S12870_019_1754_6,S5A_129333455,Grain yield,Grain yield,table row code GY,trait wording on the locus line,32 | Trait
+EXB081777,EX_10_1186_S12870_019_1754_6,S6D_471249189,Grain yield,Grain yield,table row code GY,trait wording on the locus line,33 | Trait
+EXB081778,EX_10_1186_S12870_019_1754_6,S7A_268653916,Grain yield,Grain yield,table row code GY,trait wording on the locus line,35 | Trait
+EXB081779,EX_10_1186_S12870_019_1754_6,S7A_511720607,Grain yield,Grain yield,table row code GY,trait wording on the locus line,36 | Trait
+EXB081780,EX_10_1186_S12870_019_1754_6,S7A_512974235,Grain yield,Grain yield,table row code GY,trait wording on the locus line,37 | Trait
+EXB012552,EX_10_1186_S12870_025_06171_Z,1A_20940731,gluten index,Gluten index,table column: column code,trait block label above the locus row: Gluten index,Gluten index
+EXB019714,EX_10_3389_FPLS_2019_00919,IWA1562,flag leaf width,Flag leaf width,record wording (paper code FLW),trait wording on the locus line,
+EXB019719,EX_10_3389_FPLS_2019_00919,IWA627,plant waxiness,Glaucousness and cuticular wax,record wording (paper code WX),trait wording on the locus line,
+EXB019748,EX_10_3389_FPLS_2019_00919,IWA8201,plant waxiness,Glaucousness and cuticular wax,record wording (paper code WX),trait wording on the locus line,
+EXB019749,EX_10_3389_FPLS_2019_00919,IWA8202,plant waxiness,Glaucousness and cuticular wax,record wording (paper code WX),trait wording on the locus line,
+EXB019756,EX_10_3389_FPLS_2019_00919,IWA4622,plant waxiness,Glaucousness and cuticular wax,record wording (paper code WX),trait wording on the locus line,
+EXB083146,EX_10_3389_FPLS_2022_1082513,AX-94488007,TGW_IR_BLUP,Thousand grain weight,table row cell,trait wording on the locus line,(SCAMPs) were found in the reg | TABLE 4 Signiﬁcant marker trai | The location o
+EXB083144,EX_10_3389_FPLS_2022_1082513,AX-95133680,TGW_IR_20,Thousand grain weight,table row cell,trait wording on the locus line,TABLE 4 Signiﬁcant marker trai
+EXB083136,EX_10_3389_FPLS_2022_1082513,AX-95168777,grain iron concentration (RI_BLUP),Grain iron (Fe),table column: column code,trait wording on the locus line,"TABLE 4 Signiﬁcant marker trai | near AX-95168777, i.e., C-5 cy"
+EXB083138,EX_10_3389_FPLS_2022_1082513,AX-94565216,grain iron concentration (LS_21),Grain iron (Fe),table column: column code,trait wording on the locus line,
+EXB083140,EX_10_3389_FPLS_2022_1082513,AX-94850629,grain iron concentration (CBLUP),Grain iron (Fe),table column: column code,trait wording on the locus line,4 | TABLE 4 Signiﬁcant marker trai | triphosphate hydrolase. Simila
+EXB083140,EX_10_3389_FPLS_2022_1082513,AX-94850629,grain iron concentration (IR_BLUP),Grain iron (Fe),table column: column code,trait wording on the locus line,TABLE 4 Signiﬁcant marker trai | triphosphate hydrolase. Simila
+EXB083156,EX_10_3389_FPLS_2022_1082513,AX-94824733,TGW_CBLUP,Thousand grain weight,table row cell,trait wording on the locus line,TABLE 4 Signiﬁcant marker trai | glycoside hydrolase superfamil
+EXB083143,EX_10_3389_FPLS_2022_1082513,AX-94888039,TGW_IR_20,Thousand grain weight,table row cell,trait wording on the locus line,TABLE 4 Signiﬁcant marker trai | regulation and translation-rel
+EXB083141,EX_10_3389_FPLS_2022_1082513,AX-95095792,grain zinc concentration (IR_20),Grain zinc (Zn),table column: column code,trait wording on the locus line,Genome-wide association study
+EXB083147,EX_10_3389_FPLS_2022_1082513,AX-94937080,TGW_IR_20,Thousand grain weight,table row cell,trait wording on the locus line,AX-94937080. This was found to | TABLE 4 Signiﬁcant marker trai
+EXB083135,EX_10_3389_FPLS_2022_1082513,AX-94877284,grain iron concentration (IR_20),Grain iron (Fe),table column: column code,trait wording on the locus line,
+EXB083148,EX_10_3389_FPLS_2022_1082513,AX-95189725,TGW_IR_21,Thousand grain weight,table row cell,trait wording on the locus line,TABLE 4 Signiﬁcant marker trai | genomic region of AX-95189725 
+EXB083137,EX_10_3389_FPLS_2022_1082513,AX-94393306,grain iron concentration (LS_20),Grain iron (Fe),table column: column code,trait wording on the locus line,"and 3.82 Mb, respectively (Fig"
+EXB083137,EX_10_3389_FPLS_2022_1082513,AX-94393306,grain iron concentration (LS_BLUP),Grain iron (Fe),table column: column code,trait wording on the locus line,"TABLE 4 Signiﬁcant marker trai | and 3.82 Mb, respectively (Fig"
+EXB083139,EX_10_3389_FPLS_2022_1082513,AX-94393306,grain iron concentration (LS_20),Grain iron (Fe),table column: column code,trait wording on the locus line,"and 3.82 Mb, respectively (Fig"
+EXB083139,EX_10_3389_FPLS_2022_1082513,AX-94393306,grain iron concentration (LS_BLUP),Grain iron (Fe),table column: column code,trait wording on the locus line,"TABLE 4 Signiﬁcant marker trai | and 3.82 Mb, respectively (Fig"
+EXB030848,EX_10_3390_AGRONOMY15040790,q.SB.1A,setback (SB),Setback viscosity,record name,trait wording on the locus line,
+EXB030857,EX_10_3390_AGRONOMY15040790,q.PeT.1B,peak time (PeT),Pasting peak time,record name,trait wording on the locus line,
+EXB030843,EX_10_3390_AGRONOMY15040790,q.FV.1D,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030797,EX_10_3390_AGRONOMY15040790,q.PV.2A,peak viscosity (PV),Peak viscosity,record name,trait wording on the locus line,
+EXB030800,EX_10_3390_AGRONOMY15040790,q.PV.2A,peak viscosity (PV),Peak viscosity,record name,trait wording on the locus line,
+EXB030803,EX_10_3390_AGRONOMY15040790,q.PV.2A,peak viscosity (PV),Peak viscosity,record name,trait wording on the locus line,
+EXB030805,EX_10_3390_AGRONOMY15040790,q.PV.2A,peak viscosity (PV),Peak viscosity,record name,trait wording on the locus line,
+EXB030807,EX_10_3390_AGRONOMY15040790,q.TV.2A,trough viscosity (TV),Trough viscosity,record name,trait wording on the locus line,
+EXB030810,EX_10_3390_AGRONOMY15040790,q.TV.2A,trough viscosity (TV),Trough viscosity,record name,trait wording on the locus line,
+EXB030815,EX_10_3390_AGRONOMY15040790,q.TV.2A,trough viscosity (TV),Trough viscosity,record name,trait wording on the locus line,
+EXB030822,EX_10_3390_AGRONOMY15040790,q.BD.2A,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030830,EX_10_3390_AGRONOMY15040790,q.BD.2A,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030835,EX_10_3390_AGRONOMY15040790,q.FV.2A,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030836,EX_10_3390_AGRONOMY15040790,q.FV.2B,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030801,EX_10_3390_AGRONOMY15040790,q.PV.2D,peak viscosity (PV),Peak viscosity,record name,trait wording on the locus line,
+EXB030823,EX_10_3390_AGRONOMY15040790,q.BD.2D,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030825,EX_10_3390_AGRONOMY15040790,q.BD.2D,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030831,EX_10_3390_AGRONOMY15040790,q.BD.2D,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030817,EX_10_3390_AGRONOMY15040790,q.BD.3A1,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030826,EX_10_3390_AGRONOMY15040790,q.BD.3A2,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030839,EX_10_3390_AGRONOMY15040790,q.FV.3B,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030811,EX_10_3390_AGRONOMY15040790,q.TV.3D,trough viscosity (TV),Trough viscosity,record name,trait wording on the locus line,
+EXB030840,EX_10_3390_AGRONOMY15040790,q.FV.3D,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030855,EX_10_3390_AGRONOMY15040790,q.PeT.3D,peak time (PeT),Pasting peak time,record name,trait wording on the locus line,
+EXB030858,EX_10_3390_AGRONOMY15040790,q.PeT.3D,peak time (PeT),Pasting peak time,record name,trait wording on the locus line,
+EXB030827,EX_10_3390_AGRONOMY15040790,q.BD.4D,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030832,EX_10_3390_AGRONOMY15040790,q.BD.4D,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030798,EX_10_3390_AGRONOMY15040790,q.PV.5A,peak viscosity (PV),Peak viscosity,record name,trait wording on the locus line,
+EXB030818,EX_10_3390_AGRONOMY15040790,q.BD.5A,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030837,EX_10_3390_AGRONOMY15040790,q.FV.5A,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030844,EX_10_3390_AGRONOMY15040790,q.FV.5A,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030846,EX_10_3390_AGRONOMY15040790,q.SB.5A,setback (SB),Setback viscosity,record name,trait wording on the locus line,
+EXB030850,EX_10_3390_AGRONOMY15040790,q.SB.5A,setback (SB),Setback viscosity,record name,trait wording on the locus line,
+EXB030853,EX_10_3390_AGRONOMY15040790,q.SB.5A,setback (SB),Setback viscosity,record name,trait wording on the locus line,
+EXB030812,EX_10_3390_AGRONOMY15040790,q.TV.5B,trough viscosity (TV),Trough viscosity,record name,trait wording on the locus line,
+EXB030828,EX_10_3390_AGRONOMY15040790,q.BD.5B,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030833,EX_10_3390_AGRONOMY15040790,q.BD.5B,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030841,EX_10_3390_AGRONOMY15040790,q.FV.5B,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030819,EX_10_3390_AGRONOMY15040790,q.BD.5D,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030824,EX_10_3390_AGRONOMY15040790,q.BD.5D,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030829,EX_10_3390_AGRONOMY15040790,q.BD.5D,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030834,EX_10_3390_AGRONOMY15040790,q.BD.5D,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030799,EX_10_3390_AGRONOMY15040790,q.PV.6A,peak viscosity (PV),Peak viscosity,record name,trait wording on the locus line,
+EXB030802,EX_10_3390_AGRONOMY15040790,q.PV.6A,peak viscosity (PV),Peak viscosity,record name,trait wording on the locus line,
+EXB030804,EX_10_3390_AGRONOMY15040790,q.PV.6A,peak viscosity (PV),Peak viscosity,record name,trait wording on the locus line,
+EXB030806,EX_10_3390_AGRONOMY15040790,q.PV.6A,peak viscosity (PV),Peak viscosity,record name,trait wording on the locus line,
+EXB030808,EX_10_3390_AGRONOMY15040790,q.TV.6A,trough viscosity (TV),Trough viscosity,record name,trait wording on the locus line,
+EXB030813,EX_10_3390_AGRONOMY15040790,q.TV.6A,trough viscosity (TV),Trough viscosity,record name,trait wording on the locus line,
+EXB030816,EX_10_3390_AGRONOMY15040790,q.TV.6A,trough viscosity (TV),Trough viscosity,record name,trait wording on the locus line,
+EXB030842,EX_10_3390_AGRONOMY15040790,q.FV.6A,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030851,EX_10_3390_AGRONOMY15040790,q.SB.6A,setback (SB),Setback viscosity,record name,trait wording on the locus line,
+EXB030856,EX_10_3390_AGRONOMY15040790,q.PeT.6A1,peak time (PeT),Pasting peak time,record name,trait wording on the locus line,
+EXB030859,EX_10_3390_AGRONOMY15040790,q.PeT.6A2,peak time (PeT),Pasting peak time,record name,trait wording on the locus line,
+EXB030814,EX_10_3390_AGRONOMY15040790,q.TV.6D,trough viscosity (TV),Trough viscosity,record name,trait wording on the locus line,
+EXB030820,EX_10_3390_AGRONOMY15040790,q.BD.6D,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030809,EX_10_3390_AGRONOMY15040790,q.TV.7B,trough viscosity (TV),Trough viscosity,record name,trait wording on the locus line,
+EXB030821,EX_10_3390_AGRONOMY15040790,q.BD.7B,breakdown (BD),Breakdown viscosity,record name,trait wording on the locus line,
+EXB030838,EX_10_3390_AGRONOMY15040790,q.FV.7B1,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030845,EX_10_3390_AGRONOMY15040790,q.FV.7B2,final viscosity (FV),Final viscosity,record name,trait wording on the locus line,
+EXB030847,EX_10_3390_AGRONOMY15040790,q.SB.7B,setback (SB),Setback viscosity,record name,trait wording on the locus line,
+EXB030849,EX_10_3390_AGRONOMY15040790,q.SB.7B,setback (SB),Setback viscosity,record name,trait wording on the locus line,
+EXB030852,EX_10_3390_AGRONOMY15040790,q.SB.7B,setback (SB),Setback viscosity,record name,trait wording on the locus line,
+EXB030854,EX_10_3390_AGRONOMY15040790,q.SB.7B,setback (SB),Setback viscosity,record name,trait wording on the locus line,
+EXB030860,EX_10_3390_AGRONOMY15040790,q.PeT.7D,peak time (PeT),Pasting peak time,record name,trait wording on the locus line,
+EXB010031,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010077,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010042,EX_10_3390_GENES14101902,S2C_CL,coleoptile length (CL),Coleoptile length,record name,trait wording on the locus line,
+EXB010043,EX_10_3390_GENES14101902,S2C_SL,seedling length (SL),Seedling length,record name,trait wording on the locus line,
+EXB010088,EX_10_3390_GENES14101902,S2C_CL,coleoptile length (CL),Coleoptile length,record name,trait wording on the locus line,
+EXB010089,EX_10_3390_GENES14101902,S2C_SL,seedling length (SL),Seedling length,record name,trait wording on the locus line,
+EXB010028,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010033,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010039,EX_10_3390_GENES14101902,S1D_SVI-II,seedling vigour index-II (SVI.II),Seedling vigour index II,record name,trait wording on the locus line,
+EXB010075,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010079,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010085,EX_10_3390_GENES14101902,S1D_SVI-II,seedling vigour index-II (SVI.II),Seedling vigour index II,record name,trait wording on the locus line,
+EXB010038,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010084,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010040,EX_10_3390_GENES14101902,S1D_SVI-II,seedling vigour index-II (SVI.II),Seedling vigour index II,record name,trait wording on the locus line,
+EXB010086,EX_10_3390_GENES14101902,S1D_SVI-II,seedling vigour index-II (SVI.II),Seedling vigour index II,record name,trait wording on the locus line,
+EXB010046,EX_10_3390_GENES14101902,S2D_RV,root volume (RV),Root volume,record name,trait wording on the locus line,
+EXB010092,EX_10_3390_GENES14101902,S2D_RV,root volume (RV),Root volume,record name,trait wording on the locus line,
+EXB010030,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010036,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010082,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010029,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010034,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010076,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010080,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010035,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010081,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010037,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010083,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010032,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010078,EX_10_3390_GENES14101902,S1D_SDW,seedling dry weight (SDW),Seedling dry weight,record name,trait wording on the locus line,
+EXB010045,EX_10_3390_GENES14101902,S2D_RV,root volume (RV),Root volume,record name,trait wording on the locus line,
+EXB010091,EX_10_3390_GENES14101902,S2D_RV,root volume (RV),Root volume,record name,trait wording on the locus line,
+EXB034745,EX_10_3390_PLANTS11243520,Chr1B_SNP_01734_A,convex hull area,Root convex hull area,record wording (paper code CHA),trait wording on the locus line,
+EXB034746,EX_10_3390_PLANTS11243520,Chr1B_SNP_01734_G,convex hull area,Root convex hull area,record wording (paper code CHA),trait wording on the locus line,
+EXB034757,EX_10_3390_PLANTS11243520,Chr2A_HB170_01621,root to shoot ratio (RDW:SDW),Root to shoot dry weight ratio,record wording (paper code R:S),trait wording on the locus line,
+EXB034747,EX_10_3390_PLANTS11243520,Chr2D_HB059_02512,convex hull area,Root convex hull area,record wording (paper code CHA),trait wording on the locus line,
+EXB034749,EX_10_3390_PLANTS11243520,Chr4B_HB018_04274,leaf length,Seedling leaf length,record wording (paper code LLE),trait wording on the locus line,
+EXB034750,EX_10_3390_PLANTS11243520,Chr4B_HB018_04273,leaf length,Seedling leaf length,record wording (paper code LLE),trait wording on the locus line,
+EXB034753,EX_10_3390_PLANTS11243520,Chr4B_HB018_04274,leaf length,Seedling leaf length,record wording (paper code LLE),trait wording on the locus line,
+EXB034754,EX_10_3390_PLANTS11243520,Chr4B_HB018_04273,leaf length,Seedling leaf length,record wording (paper code LLE),trait wording on the locus line,
+EXB034751,EX_10_3390_PLANTS11243520,Chr4D_HB008_04691,leaf length,Seedling leaf length,record wording (paper code LLE),trait wording on the locus line,
+EXB034752,EX_10_3390_PLANTS11243520,Chr4D_HB008_04692,leaf length,Seedling leaf length,record wording (paper code LLE),trait wording on the locus line,
+EXB034755,EX_10_3390_PLANTS11243520,Chr4D_HB006_04688,leaf length,Seedling leaf length,record wording (paper code LLE),trait wording on the locus line,
+EXB034756,EX_10_3390_PLANTS11243520,Chr4D_HB006_04687,leaf length,Seedling leaf length,record wording (paper code LLE),trait wording on the locus line,
+EXB034743,EX_10_3390_PLANTS11243520,Chr6D_SNP_22391_C,convex hull area,Root convex hull area,record wording (paper code CHA),trait wording on the locus line,
+EXB034744,EX_10_3390_PLANTS11243520,Chr6D_SNP_22391_A,convex hull area,Root convex hull area,record wording (paper code CHA),trait wording on the locus line,
+EXB034748,EX_10_3390_PLANTS11243520,Chr7D_HB001_08251,convex hull area,Root convex hull area,record wording (paper code CHA),trait wording on the locus line,
+SX-05481,SX_019,Tdurum_contig56373_348,peak viscosity,Peak viscosity,table column: column code,trait wording on the locus line,
+SX-05482,SX_019,GENE-4428_113,trough viscosity,Trough viscosity,table column: column code,trait wording on the locus line,
+SX-05483,SX_019,wsnp_be488670A_Ta_2_1,breakdown,Breakdown viscosity,table column: column code,trait wording on the locus line,
+SX-05484,SX_019,Excalibur_c54892_188,final viscosity,Final viscosity,table column: column code,trait wording on the locus line,
+SX-05485,SX_019,Kukri_c2121_1936,setback,Setback viscosity,table column: column code,trait wording on the locus line,
+SX-05487,SX_019,Excalibur_c33675_201,pasting temperature,Pasting temperature,table column: column code,trait wording on the locus line,
+SX-05488,SX_019,Excalibur_c9183_1397,breakdown,Breakdown viscosity,table column: column code,trait wording on the locus line,
+SX-05488,SX_019,Excalibur_c9183_1397,peak viscosity,Peak viscosity,table column: column code,trait wording on the locus line,
+SX-05489,SX_019,BS00067650_51,final viscosity,Final viscosity,table column: column code,trait wording on the locus line,
+SX-05490,SX_019,Tdurum_contig48766_257,setback,Setback viscosity,table column: column code,trait wording on the locus line,
+SX-05009,SX_027,AX-94506140,glume pubescence,Glume hairiness,table column: column code,trait wording on the locus line,
+SX-03596,SX_028,4341220,flowering time (across sites),Days to flowering,table column: column code,trait block label above the locus row: FT across sites,FT across sites
+SX-03597,SX_028,40429328,flowering time (across sites),Days to flowering,table column: column code,trait block label above the locus row: FT across sites,FT across sites
+SX-03598,SX_028,161648992,flowering time (across sites),Days to flowering,table column: column code,trait block label above the locus row: FT across sites,FT across sites
+SX-03602,SX_028,235214268,flowering time (FRA 2010),Days to flowering,table column: column code,trait block label above the locus row: FT FRA 2010,FT FRA 2010
+SX-03603,SX_028,162064175,flowering time (FRA 2010),Days to flowering,table column: column code,trait block label above the locus row: FT FRA 2010,FT FRA 2010
+SX-03604,SX_028,255590080,flowering time (GER 2010),Days to flowering,table column: column code,trait block label above the locus row: FT GER 2010,FT GER 2010
+SX-03605,SX_028,11414393,flowering time (GER 2010),Days to flowering,table column: column code,trait block label above the locus row: FT GER 2010,FT GER 2010
+SX-03606,SX_028,63134685,grain yield (across sites),Grain yield,table column: column code,trait block label above the locus row: GY across sites,GY across sites
+SX-03607,SX_028,245277017,grain yield (GBR 2011),Grain yield,table column: column code,trait block label above the locus row: GY GBR 2011,GY GBR 2011
+SX-03608,SX_028,63170228,grain yield (FRA 2010),Grain yield,table column: column code,trait block label above the locus row: GY FRA 2010,GY FRA 2010
+SX-03609,SX_028,91330138,grain yield (DEU 2011),Grain yield,table column: column code,trait block label above the locus row: GY DEU 2011,GY DEU 2011
+SX-03610,SX_028,51065955,grain yield (DEU 2011),Grain yield,table column: column code,trait block label above the locus row: GY DEU 2011,GY DEU 2011
+SX-03621,SX_028,189392425,presence/absence of awns,Awning,table column: column code,trait block label above the locus row: Awns,Awns
+SX-03622,SX_028,343103677,presence/absence of awns,Awning,table column: column code,trait block label above the locus row: Awns,Awns
+SX-03623,SX_028,337609921,presence/absence of awns,Awning,table column: column code,trait block label above the locus row: Awns,Awns
+SX-03624,SX_028,7738369,presence/absence of awns,Awning,table column: column code,trait block label above the locus row: Awns,Awns
+SX-03625,SX_028,266558255,presence/absence of awns,Awning,table column: column code,trait block label above the locus row: Awns,Awns
+SX-03626,SX_028,140267912,presence/absence of awns,Awning,table column: column code,trait block label above the locus row: Awns,Awns
+SX-03627,SX_028,227301584,presence/absence of awns,Awning,table column: column code,trait block label above the locus row: Awns,Awns
+SX-03628,SX_028,129053488,presence/absence of awns,Awning,table column: column code,trait block label above the locus row: Awns,Awns
+SX-03629,SX_028,3758004,presence/absence of awns,Awning,table column: column code,trait block label above the locus row: Awns,Awns
+SX-03630,SX_028,5155743,presence/absence of awns,Awning,table column: column code,trait block label above the locus row: Awns,Awns
+SX-11506,SX_029,q5B-4,DDT,Dough development time,table row cell,trait wording on the locus line,The signiﬁcant correlation bet | q5B-4
+SX-11512,SX_029,q5D-2,grain test weight,Test weight,table row code GTW,trait wording on the locus line,TraesCS5D02G431100 | q5D-2
+SX-11528,SX_029,q6B-6,dough development time,Dough development time,table row code DDT,trait wording on the locus line,
+SX-11318,SX_030,AX-94973293,total length of seminal roots,Seminal root length,table column: column code,trait wording on the locus line,
+SX-11319,SX_030,AX-111479104,total length of seminal roots,Seminal root length,table column: column code,trait wording on the locus line,
+SX-11321,SX_030,AX-110460684,SRL,Seminal root length,table row cell,trait wording on the locus line,
+SX-05475,SX_046,Qwab.tamu.1D.7,water absorption (WAB),Dough water absorption,record name,reviewed: QTL names start with Qwab = water absorption QTL (paper: Qwab.tamu.1A.514),
+SX-05476,SX_046,Qwab.tamu.3B.696,water absorption (WAB),Dough water absorption,record name,reviewed: QTL names start with Qwab = water absorption QTL (paper: Qwab.tamu.1A.514),
+SX-05477,SX_046,Qwab.tamu.5A.588,water absorption (WAB),Dough water absorption,record name,reviewed: QTL names start with Qwab = water absorption QTL (paper: Qwab.tamu.1A.514),
+SX-05478,SX_046,Qwab.tamu.2D.398,water absorption (WAB),Dough water absorption,record name,reviewed: QTL names start with Qwab = water absorption QTL (paper: Qwab.tamu.1A.514),
+SX-05479,SX_046,Qwab.tamu.2A.762,water absorption (WAB),Dough water absorption,record name,reviewed: QTL names start with Qwab = water absorption QTL (paper: Qwab.tamu.1A.514),
+SX-05480,SX_046,Qwab.tamu.5B.532,water absorption (WAB),Dough water absorption,record name,reviewed: QTL names start with Qwab = water absorption QTL (paper: Qwab.tamu.1A.514),
+SX-03600,SX_028,16704573,flowering time (across sites),Days to flowering,table block FT across sites (row with this marker and p-value),manual: block label above the locus row with its own p-value: FT across sites,
