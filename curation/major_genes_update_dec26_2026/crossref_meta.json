@@ -1,0 +1,1287 @@
+{
+ "Cigan2017": {
+  "doi": "10.1111/pbi.12633",
+  "title": "Targeted mutagenesis of a conserved anther‐expressed P450 gene confers male sterility in monocots",
+  "authors": [
+   [
+    "Cigan",
+    "A. Mark"
+   ],
+   [
+    "Singh",
+    "Manjit"
+   ],
+   [
+    "Benn",
+    "Geoffrey"
+   ],
+   [
+    "Feigenbutz",
+    "Lanie"
+   ],
+   [
+    "Kumar",
+    "Manish"
+   ],
+   [
+    "Cho",
+    "Myeong‐Je"
+   ],
+   [
+    "Svitashev",
+    "Sergei"
+   ],
+   [
+    "Young",
+    "Joshua"
+   ]
+  ],
+  "journal": "Plant Biotechnology Journal",
+  "volume": "15",
+  "issue": "3",
+  "page": "379-389",
+  "year": 2017,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Sun2019": {
+  "doi": "10.1111/tpj.14168",
+  "title": "A wheat dominant dwarfing line with Rht12, which reduces stem cell length and affects gibberellic acid synthesis, is a 5AL terminal deletion line",
+  "authors": [
+   [
+    "Sun",
+    "Linhe"
+   ],
+   [
+    "Yang",
+    "Wenlong"
+   ],
+   [
+    "Li",
+    "Yafei"
+   ],
+   [
+    "Shan",
+    "Qiangqiang"
+   ],
+   [
+    "Ye",
+    "Xiaobin"
+   ],
+   [
+    "Wang",
+    "Dongzhi"
+   ],
+   [
+    "Yu",
+    "Kang"
+   ],
+   [
+    "Lu",
+    "Weiwen"
+   ],
+   [
+    "Xin",
+    "Peiyong"
+   ],
+   [
+    "Pei",
+    "Zhong"
+   ],
+   [
+    "Guo",
+    "Xiaoli"
+   ],
+   [
+    "Liu",
+    "Dongcheng"
+   ],
+   [
+    "Sun",
+    "Jiazhu"
+   ],
+   [
+    "Zhan",
+    "Kehui"
+   ],
+   [
+    "Chu",
+    "Jinfang"
+   ],
+   [
+    "Zhang",
+    "Aimin"
+   ]
+  ],
+  "journal": "The Plant Journal",
+  "volume": "97",
+  "issue": "5",
+  "page": "887-900",
+  "year": 2019,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Wang2019": {
+  "doi": "10.1111/tpj.14440",
+  "title": "Gene editing of the wheat homologs of TONNEAU 1‐recruiting motif encoding gene affects grain shape and weight in wheat",
+  "authors": [
+   [
+    "Wang",
+    "Wei"
+   ],
+   [
+    "Pan",
+    "Qianli"
+   ],
+   [
+    "Tian",
+    "Bin"
+   ],
+   [
+    "He",
+    "Fei"
+   ],
+   [
+    "Chen",
+    "Yueying"
+   ],
+   [
+    "Bai",
+    "Guihua"
+   ],
+   [
+    "Akhunova",
+    "Alina"
+   ],
+   [
+    "Trick",
+    "Harold N."
+   ],
+   [
+    "Akhunov",
+    "Eduard"
+   ]
+  ],
+  "journal": "The Plant Journal",
+  "volume": "100",
+  "issue": "2",
+  "page": "251-264",
+  "year": 2019,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Chai2022": {
+  "doi": "10.1016/j.molp.2022.01.013",
+  "title": "A natural variation in Ribonuclease H-like gene underlies Rht8 to confer “Green Revolution” trait in wheat",
+  "authors": [
+   [
+    "Chai",
+    "Lingling"
+   ],
+   [
+    "Xin",
+    "Mingming"
+   ],
+   [
+    "Dong",
+    "Chaoqun"
+   ],
+   [
+    "Chen",
+    "Zhaoyan"
+   ],
+   [
+    "Zhai",
+    "Huijie"
+   ],
+   [
+    "Zhuang",
+    "Junhong"
+   ],
+   [
+    "Cheng",
+    "Xuejiao"
+   ],
+   [
+    "Wang",
+    "Naijiao"
+   ],
+   [
+    "Geng",
+    "Jia"
+   ],
+   [
+    "Wang",
+    "Xiaobo"
+   ],
+   [
+    "Bian",
+    "Ruolin"
+   ],
+   [
+    "Yao",
+    "Yingyin"
+   ],
+   [
+    "Guo",
+    "Weilong"
+   ],
+   [
+    "Hu",
+    "Zhaorong"
+   ],
+   [
+    "Peng",
+    "Huiru"
+   ],
+   [
+    "Bai",
+    "Guihua"
+   ],
+   [
+    "Sun",
+    "Qixin"
+   ],
+   [
+    "Su",
+    "Zhenqi"
+   ],
+   [
+    "Liu",
+    "Jie"
+   ],
+   [
+    "Ni",
+    "Zhongfu"
+   ]
+  ],
+  "journal": "Molecular Plant",
+  "volume": "15",
+  "issue": "3",
+  "page": "377-380",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "DAttilia2026": {
+  "doi": "10.1016/j.plaphy.2025.110998",
+  "title": "Intragenic overexpression of TONNEAU 1b enhances grain length and weight in durum wheat",
+  "authors": [
+   [
+    "D'Attilia",
+    "Chiara"
+   ],
+   [
+    "Camerlengo",
+    "Francesco"
+   ],
+   [
+    "Palombieri",
+    "Samuela"
+   ],
+   [
+    "Frittelli",
+    "Arianna"
+   ],
+   [
+    "Éva",
+    "Csaba"
+   ],
+   [
+    "Sestili",
+    "Francesco"
+   ]
+  ],
+  "journal": "Plant Physiology and Biochemistry",
+  "volume": "231",
+  "issue": null,
+  "page": "110998",
+  "year": 2026,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Torada2016": {
+  "doi": "10.1016/j.cub.2016.01.063",
+  "title": "A Causal Gene for Seed Dormancy on Wheat Chromosome 4A Encodes a MAP Kinase Kinase",
+  "authors": [
+   [
+    "Torada",
+    "Atsushi"
+   ],
+   [
+    "Koike",
+    "Michiya"
+   ],
+   [
+    "Ogawa",
+    "Taiichi"
+   ],
+   [
+    "Takenouchi",
+    "Yu"
+   ],
+   [
+    "Tadamura",
+    "Kazuki"
+   ],
+   [
+    "Wu",
+    "Jianzhong"
+   ],
+   [
+    "Matsumoto",
+    "Takashi"
+   ],
+   [
+    "Kawaura",
+    "Kanako"
+   ],
+   [
+    "Ogihara",
+    "Yasunari"
+   ]
+  ],
+  "journal": "Current Biology",
+  "volume": "26",
+  "issue": "6",
+  "page": "782-787",
+  "year": 2016,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Zikhali2016": {
+  "doi": "10.1093/jxb/erv458",
+  "title": "Delimitation of the Earliness per se D1 (Eps-D1) flowering gene to a subtelomeric chromosomal deletion in bread wheat (Triticum aestivum)",
+  "authors": [
+   [
+    "Zikhali",
+    "Meluleki"
+   ],
+   [
+    "Wingen",
+    "Luzie U."
+   ],
+   [
+    "Griffiths",
+    "Simon"
+   ]
+  ],
+  "journal": "Journal of Experimental Botany",
+  "volume": "67",
+  "issue": "1",
+  "page": "287-299",
+  "year": 2016,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Buss2020": {
+  "doi": "10.1093/jxb/eraa443",
+  "title": "Overgrowth mutants determine the causal role of gibberellin GA2oxidaseA13 in Rht12 dwarfism of wheat",
+  "authors": [
+   [
+    "Buss",
+    "Wolfram"
+   ],
+   [
+    "Ford",
+    "Brett A"
+   ],
+   [
+    "Foo",
+    "Eloise"
+   ],
+   [
+    "Schnippenkoetter",
+    "Wendelin"
+   ],
+   [
+    "Borrill",
+    "Philippa"
+   ],
+   [
+    "Brooks",
+    "Brenton"
+   ],
+   [
+    "Ashton",
+    "Anthony R"
+   ],
+   [
+    "Chandler",
+    "Peter M"
+   ],
+   [
+    "Spielmeyer",
+    "Wolfgang"
+   ]
+  ],
+  "journal": "Journal of Experimental Botany",
+  "volume": "71",
+  "issue": "22",
+  "page": "7171-7178",
+  "year": 2020,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Gasperini2012": {
+  "doi": "10.1093/jxb/ers138",
+  "title": "Genetic and physiological analysis of Rht8 in bread wheat: an alternative source of semi-dwarfism with a reduced sensitivity to brassinosteroids",
+  "authors": [
+   [
+    "Gasperini",
+    "D"
+   ],
+   [
+    "Greenland",
+    "A"
+   ],
+   [
+    "Hedden",
+    "P"
+   ],
+   [
+    "Dreos",
+    "R"
+   ],
+   [
+    "Harwood",
+    "W"
+   ],
+   [
+    "Griffiths",
+    "S"
+   ]
+  ],
+  "journal": "Journal of Experimental Botany",
+  "volume": "63",
+  "issue": null,
+  "page": "4419-4436",
+  "year": 2012,
+  "type": "journal-article",
+  "source": "PubMed PMID 22791821 (Crossref currently returns a 2014 correction notice for this DOI; DOI as printed on the paper)"
+ },
+ "Dong2026": {
+  "doi": "10.1093/plcell/koag081",
+  "title": "Phase separation of Rht8 -derived RNHL1 integrates ethylene and gibberellin signaling to regulate wheat internode elongation",
+  "authors": [
+   [
+    "Dong",
+    "Chaoqun"
+   ],
+   [
+    "Cheng",
+    "Xiliu"
+   ],
+   [
+    "Yuan",
+    "Meng"
+   ],
+   [
+    "Zhang",
+    "Zhe"
+   ],
+   [
+    "Wang",
+    "Yiqing"
+   ],
+   [
+    "Liu",
+    "Jing"
+   ],
+   [
+    "Song",
+    "Long"
+   ],
+   [
+    "Wang",
+    "Haoran"
+   ],
+   [
+    "Jiang",
+    "Yujie"
+   ],
+   [
+    "Liu",
+    "Xiangqing"
+   ],
+   [
+    "Wu",
+    "Jianhui"
+   ],
+   [
+    "Yao",
+    "Yingyin"
+   ],
+   [
+    "Ni",
+    "Zhongfu"
+   ],
+   [
+    "Sun",
+    "Qixin"
+   ],
+   [
+    "Chai",
+    "Lingling"
+   ],
+   [
+    "Liu",
+    "Jie"
+   ]
+  ],
+  "journal": "The Plant Cell",
+  "volume": "38",
+  "issue": "4",
+  "page": "koag081",
+  "year": 2026,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Shorinola2016": {
+  "doi": "10.1093/jxb/erw194",
+  "title": "The wheat Phs-A1 pre-harvest sprouting resistance locus delays the rate of seed dormancy loss and maps 0.3 cM distal to the PM19 genes in UK germplasm",
+  "authors": [
+   [
+    "Shorinola",
+    "Oluwaseyi"
+   ],
+   [
+    "Bird",
+    "Nicholas"
+   ],
+   [
+    "Simmonds",
+    "James"
+   ],
+   [
+    "Berry",
+    "Simon"
+   ],
+   [
+    "Henriksson",
+    "Tina"
+   ],
+   [
+    "Jack",
+    "Peter"
+   ],
+   [
+    "Werner",
+    "Peter"
+   ],
+   [
+    "Gerjets",
+    "Tanja"
+   ],
+   [
+    "Scholefield",
+    "Duncan"
+   ],
+   [
+    "Balcárková",
+    "Barbara"
+   ],
+   [
+    "Valárik",
+    "Miroslav"
+   ],
+   [
+    "Holdsworth",
+    "M. J."
+   ],
+   [
+    "Flintham",
+    "John"
+   ],
+   [
+    "Uauy",
+    "Cristobal"
+   ]
+  ],
+  "journal": "Journal of Experimental Botany",
+  "volume": "67",
+  "issue": "14",
+  "page": "4169-4178",
+  "year": 2016,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Dixon2018": {
+  "doi": "10.1105/tpc.17.00961",
+  "title": "TEOSINTE BRANCHED1 Regulates Inflorescence Architecture and Development in Bread Wheat (Triticum aestivum)",
+  "authors": [
+   [
+    "Dixon",
+    "Laura E."
+   ],
+   [
+    "Greenwood",
+    "Julian R."
+   ],
+   [
+    "Bencivenga",
+    "Stefano"
+   ],
+   [
+    "Zhang",
+    "Peng"
+   ],
+   [
+    "Cockram",
+    "James"
+   ],
+   [
+    "Mellers",
+    "Gregory"
+   ],
+   [
+    "Ramm",
+    "Kerrie"
+   ],
+   [
+    "Cavanagh",
+    "Colin"
+   ],
+   [
+    "Swain",
+    "Steve M."
+   ],
+   [
+    "Boden",
+    "Scott A."
+   ]
+  ],
+  "journal": "The Plant Cell",
+  "volume": "30",
+  "issue": "3",
+  "page": "563-581",
+  "year": 2018,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Dixon2020": {
+  "doi": "10.1093/jxb/eraa252",
+  "title": "TEOSINTE BRANCHED1 regulates height and stem internode length in bread wheat",
+  "authors": [
+   [
+    "Dixon",
+    "Laura E"
+   ],
+   [
+    "Pasquariello",
+    "Marianna"
+   ],
+   [
+    "Boden",
+    "Scott A"
+   ]
+  ],
+  "journal": "Journal of Experimental Botany",
+  "volume": "71",
+  "issue": "16",
+  "page": "4742-4750",
+  "year": 2020,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Distelfeld2009": {
+  "doi": "10.1104/pp.108.129353",
+  "title": "Genetic and Molecular Characterization of the VRN2 Loci in Tetraploid Wheat",
+  "authors": [
+   [
+    "Distelfeld",
+    "Assaf"
+   ],
+   [
+    "Tranquilli",
+    "Gabriela"
+   ],
+   [
+    "Li",
+    "Chengxia"
+   ],
+   [
+    "Yan",
+    "Liuling"
+   ],
+   [
+    "Dubcovsky",
+    "Jorge"
+   ]
+  ],
+  "journal": "Plant Physiology",
+  "volume": "149",
+  "issue": "1",
+  "page": "245-257",
+  "year": 2009,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Sakuma2019": {
+  "doi": "10.1073/pnas.1815465116",
+  "title": "Unleashing floret fertility in wheat through the mutation of a homeobox gene",
+  "authors": [
+   [
+    "Sakuma",
+    "Shun"
+   ],
+   [
+    "Golan",
+    "Guy"
+   ],
+   [
+    "Guo",
+    "Zifeng"
+   ],
+   [
+    "Ogawa",
+    "Taiichi"
+   ],
+   [
+    "Tagiri",
+    "Akemi"
+   ],
+   [
+    "Sugimoto",
+    "Kazuhiko"
+   ],
+   [
+    "Bernhardt",
+    "Nadine"
+   ],
+   [
+    "Brassac",
+    "Jonathan"
+   ],
+   [
+    "Mascher",
+    "Martin"
+   ],
+   [
+    "Hensel",
+    "Goetz"
+   ],
+   [
+    "Ohnishi",
+    "Shizen"
+   ],
+   [
+    "Jinno",
+    "Hironobu"
+   ],
+   [
+    "Yamashita",
+    "Yoko"
+   ],
+   [
+    "Ayalon",
+    "Idan"
+   ],
+   [
+    "Peleg",
+    "Zvi"
+   ],
+   [
+    "Schnurbusch",
+    "Thorsten"
+   ],
+   [
+    "Komatsuda",
+    "Takao"
+   ]
+  ],
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "116",
+  "issue": "11",
+  "page": "5182-5187",
+  "year": 2019,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Borrill2022": {
+  "doi": "10.1073/pnas.2209875119",
+  "title": "An autoactive NB-LRR gene causes Rht13 dwarfism in wheat",
+  "authors": [
+   [
+    "Borrill",
+    "Philippa"
+   ],
+   [
+    "Mago",
+    "Rohit"
+   ],
+   [
+    "Xu",
+    "Tianyuan"
+   ],
+   [
+    "Ford",
+    "Brett"
+   ],
+   [
+    "Williams",
+    "Simon J."
+   ],
+   [
+    "Derkx",
+    "Adinda"
+   ],
+   [
+    "Bovill",
+    "William D."
+   ],
+   [
+    "Hyles",
+    "Jessica"
+   ],
+   [
+    "Bhatt",
+    "Dhara"
+   ],
+   [
+    "Xia",
+    "Xiaodi"
+   ],
+   [
+    "MacMillan",
+    "Colleen"
+   ],
+   [
+    "White",
+    "Rosemary"
+   ],
+   [
+    "Buss",
+    "Wolfram"
+   ],
+   [
+    "Molnár",
+    "István"
+   ],
+   [
+    "Walkowiak",
+    "Sean"
+   ],
+   [
+    "Olsen",
+    "Odd-Arne"
+   ],
+   [
+    "Doležel",
+    "Jaroslav"
+   ],
+   [
+    "Pozniak",
+    "Curtis J."
+   ],
+   [
+    "Spielmeyer",
+    "Wolfgang"
+   ]
+  ],
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "119",
+  "issue": "48",
+  "page": "e2209875119",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Yan2006": {
+  "doi": "10.1073/pnas.0607142103",
+  "title": "The wheat and barley vernalization gene VRN3 is an orthologue of FT",
+  "authors": [
+   [
+    "Yan",
+    "L."
+   ],
+   [
+    "Fu",
+    "D."
+   ],
+   [
+    "Li",
+    "C."
+   ],
+   [
+    "Blechl",
+    "A."
+   ],
+   [
+    "Tranquilli",
+    "G."
+   ],
+   [
+    "Bonafede",
+    "M."
+   ],
+   [
+    "Sanchez",
+    "A."
+   ],
+   [
+    "Valarik",
+    "M."
+   ],
+   [
+    "Yasuda",
+    "S."
+   ],
+   [
+    "Dubcovsky",
+    "J."
+   ]
+  ],
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "103",
+  "issue": "51",
+  "page": "19581-19586",
+  "year": 2006,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Zhang2022": {
+  "doi": "10.1126/science.abm0717",
+  "title": "TaCol-B5 modifies spike architecture and enhances grain yield in wheat",
+  "authors": [
+   [
+    "Zhang",
+    "Xiaoyu"
+   ],
+   [
+    "Jia",
+    "Haiyan"
+   ],
+   [
+    "Li",
+    "Tian"
+   ],
+   [
+    "Wu",
+    "Jizhong"
+   ],
+   [
+    "Nagarajan",
+    "Ragupathi"
+   ],
+   [
+    "Lei",
+    "Lei"
+   ],
+   [
+    "Powers",
+    "Carol"
+   ],
+   [
+    "Kan",
+    "Chia-Cheng"
+   ],
+   [
+    "Hua",
+    "Wei"
+   ],
+   [
+    "Liu",
+    "Zhiyong"
+   ],
+   [
+    "Chen",
+    "Charles"
+   ],
+   [
+    "Carver",
+    "Brett F."
+   ],
+   [
+    "Yan",
+    "Liuling"
+   ]
+  ],
+  "journal": "Science",
+  "volume": "376",
+  "issue": "6589",
+  "page": "180-183",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Kippes2015": {
+  "doi": "10.1073/pnas.1514883112",
+  "title": "Identification of the VERNALIZATION 4 gene reveals the origin of spring growth habit in ancient wheats from South Asia",
+  "authors": [
+   [
+    "Kippes",
+    "Nestor"
+   ],
+   [
+    "Debernardi",
+    "Juan M."
+   ],
+   [
+    "Vasquez-Gross",
+    "Hans A."
+   ],
+   [
+    "Akpinar",
+    "Bala A."
+   ],
+   [
+    "Budak",
+    "Hikment"
+   ],
+   [
+    "Kato",
+    "Kenji"
+   ],
+   [
+    "Chao",
+    "Shiaoman"
+   ],
+   [
+    "Akhunov",
+    "Eduard"
+   ],
+   [
+    "Dubcovsky",
+    "Jorge"
+   ]
+  ],
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "112",
+  "issue": "39",
+  "page": null,
+  "year": 2015,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Yan2004": {
+  "doi": "10.1126/science.1094305",
+  "title": "The Wheat VRN2 Gene Is a Flowering Repressor Down-Regulated by Vernalization",
+  "authors": [
+   [
+    "Yan",
+    "Liuling"
+   ],
+   [
+    "Loukoianov",
+    "Artem"
+   ],
+   [
+    "Blechl",
+    "Ann"
+   ],
+   [
+    "Tranquilli",
+    "Gabriela"
+   ],
+   [
+    "Ramakrishna",
+    "Wusirika"
+   ],
+   [
+    "SanMiguel",
+    "Phillip"
+   ],
+   [
+    "Bennetzen",
+    "Jeffrey L."
+   ],
+   [
+    "Echenique",
+    "Viviana"
+   ],
+   [
+    "Dubcovsky",
+    "Jorge"
+   ]
+  ],
+  "journal": "Science",
+  "volume": "303",
+  "issue": "5664",
+  "page": "1640-1644",
+  "year": 2004,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Shorinola2017": {
+  "doi": "10.3389/fpls.2017.01555",
+  "title": "Haplotype Analysis of the Pre-harvest Sprouting Resistance Locus Phs-A1 Reveals a Causal Role of TaMKK3-A in Global Germplasm",
+  "authors": [
+   [
+    "Shorinola",
+    "Oluwaseyi"
+   ],
+   [
+    "Balcárková",
+    "Barbara"
+   ],
+   [
+    "Hyles",
+    "Jessica"
+   ],
+   [
+    "Tibbits",
+    "Josquin F. G."
+   ],
+   [
+    "Hayden",
+    "Matthew J."
+   ],
+   [
+    "Holušova",
+    "Katarina"
+   ],
+   [
+    "Valárik",
+    "Miroslav"
+   ],
+   [
+    "Distelfeld",
+    "Assaf"
+   ],
+   [
+    "Torada",
+    "Atsushi"
+   ],
+   [
+    "Barrero",
+    "Jose M."
+   ],
+   [
+    "Uauy",
+    "Cristobal"
+   ]
+  ],
+  "journal": "Frontiers in Plant Science",
+  "volume": "8",
+  "issue": null,
+  "page": "1555",
+  "year": 2017,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Sakuma2024": {
+  "doi": "10.3390/plants13030330",
+  "title": "A Catalog of GNI-A1 Genes That Regulate Floret Fertility in a Diverse Bread Wheat Collection",
+  "authors": [
+   [
+    "Sakuma",
+    "Shun"
+   ],
+   [
+    "Yamashita",
+    "Yoko"
+   ],
+   [
+    "Suzuki",
+    "Takako"
+   ],
+   [
+    "Nasuda",
+    "Shuhei"
+   ]
+  ],
+  "journal": "Plants",
+  "volume": "13",
+  "issue": "3",
+  "page": "330",
+  "year": 2024,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Khalid2023": {
+  "doi": "10.3390/genes14030699",
+  "title": "Genetic Effects of GA-Responsive Dwarfing Gene Rht13 on Plant Height, Peduncle Length, Internodal Length and Grain Yield of Wheat under Drought Stress",
+  "authors": [
+   [
+    "Khalid",
+    "Muhammad"
+   ],
+   [
+    "Ali",
+    "Zulfiqar"
+   ],
+   [
+    "Tahir",
+    "Muhammad"
+   ],
+   [
+    "Ghaffar",
+    "Abdul"
+   ],
+   [
+    "Ahmad",
+    "Javed"
+   ]
+  ],
+  "journal": "Genes",
+  "volume": "14",
+  "issue": "3",
+  "page": "699",
+  "year": 2023,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Ma2022": {
+  "doi": "10.3390/plants11223116",
+  "title": "Allelic Variations in Phenology Genes of Eastern U.S. Soft Winter and Korean Winter Wheat and Their Associations with Heading Date",
+  "authors": [
+   [
+    "Ma",
+    "Fengyun"
+   ],
+   [
+    "Brown-Guedira",
+    "Gina"
+   ],
+   [
+    "Kang",
+    "Moonseok"
+   ],
+   [
+    "Baik",
+    "Byung-Kee"
+   ]
+  ],
+  "journal": "Plants",
+  "volume": "11",
+  "issue": "22",
+  "page": "3116",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "Nakamaru2025": {
+  "doi": "10.1270/jsbbs.24071",
+  "title": "Development and validation of a new co-dominant DNA marker for selecting the null allele of polyphenol oxidase gene &lt;i&gt;Ppo-D1&lt;/i&gt; in common wheat (&lt;i&gt;Triticum aestivum&lt;/i&gt; L.)",
+  "authors": [
+   [
+    "Nakamaru",
+    "Akiko"
+   ],
+   [
+    "Kato",
+    "Keita"
+   ],
+   [
+    "Ikenaga",
+    "Sachiko"
+   ],
+   [
+    "Nakamura",
+    "Toshiki"
+   ],
+   [
+    "Hatakeyama",
+    "Katsunori"
+   ]
+  ],
+  "journal": "Breeding Science",
+  "volume": "75",
+  "issue": "2",
+  "page": "102-110",
+  "year": 2025,
+  "type": "journal-article",
+  "updated_by": []
+ }
+}
