@@ -5,12 +5,15 @@ silencing, knockdown, knockout, mutation or deletion of the gene raises resistan
    relift.py); all other records are chromosome-only or carry no chromosome (nothing is invented).
 2. Adds PA_ entries for the new sources to web/seed_ab01.json (citations from Crossref, crossref_meta_batch2.json).
 3. Registers seed_mg05.json in the index.html seed list and extends suBase/suStatus so that copy suffixes such as -4A, -2D and mutant wording group and label correctly.
-Genes not added (reasons in README.md): TaDAD2, TaMP, TaEMB3003; TaMLO, TaCIPK14 and TaSTP13 were added in batch 1.
+Genes not added (reasons in README.md): TaDAD2, TaEMB3003; TaMLO, TaCIPK14 and TaSTP13 were added in batch 1. TaMP was added in the third stage (below).
 Tools: Python 3.13, Crossref REST API, NCBI E-utilities (PubMed, PMC) and Europe PMC accessed 26 Dec 2026.
 Second stage (26 Dec 2026, evening): the full texts and supplements of 43 of the 55 papers were downloaded by the owner and read; chromosomes, gene models and copy numbers
 taken from them are applied below (single records split into one record per homoeolog, gene models added). Record ids stay stable: a record keeps the id it had before
 (see ALIAS and the id assignment at the end); new records get new ids from SU-0132.
-Run: python3 -I curation/susceptibility_genes_dec26_2026/batch2/add_susceptibility_genes_batch2.py"""
+Third stage (26 Dec 2026, night): the owner's table Wheat_Related_Genes_Database-v2.xlsx (curation/susceptibility_genes_dec26_2026/owner_table/) gives details for 12 genes whose papers could not be downloaded:
+pathogen effector, resistance source, country, copies, chromosome and gene product. They are applied through OWN below (record fields effector, donor, country, copies, product); TaMP, which had no record, is added from the table
+(grade C); TaNAC35 is split into its three copies. DOIs and citations of the table were checked against Crossref (the Mds-1 DOI in the table points to another paper, so the atlas DOI 10.1038/ncomms3070 is kept).
+Run: python3 -I curation/susceptibility_genes_dec26_2026/batch2/add_susceptibility_genes_batch2.py   (run it on the current web/seed_mg05.json: record ids are kept by name, source and disease)"""
 import json,os,re,sys,gzip,collections,unicodedata
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.abspath(os.path.join(HERE,'..','..','..')); W=ROOT+'/web/'
 sys.path.insert(0,ROOT+'/curation/pangenome_anchors_dec2026')
@@ -40,11 +43,36 @@ CUR_CHR=("curated susceptibility gene (26 Dec 2026): chromosome from the source 
 CUR_NOCHR=("curated susceptibility gene (26 Dec 2026): the source paper (abstract or open text) gives no chromosome, so the record carries no chromosome and no position; nothing was inferred")
 CUR_GENE=("curated susceptibility gene (26 Dec 2026): chromosome and gene model {g} (IWGSC RefSeq v1.1 annotation) as named in the source paper; placed at the position of that gene model "
           "(RefSeq v1.0 from the v1.1 gene cache, RefSeq v2.1 converted from RefSeq v1.0, cultivar assemblies by anchor liftover)")
+CUR_TBL=("curated susceptibility gene (26 Dec 2026): chromosome from the owner's table (Wheat_Related_Genes_Database-v2.xlsx); the source paper was not read in full, so this is a chromosome-only record")
 n0=13; RECS=[]; PLACED=0
 _OLDF=W+'seed_mg05.json'
 OLD=json.load(open(_OLDF))['reports'] if os.path.exists(_OLDF) else []
 OLDID={}
 for _r in OLD: OLDID.setdefault((_r['name'],_r['source'],_r['disease']),_r['id'])
+# details from the owner's table (12 genes); keyed by (record-name prefix, key in D). chr_table: the chromosome of the record comes from the table.
+OWN={('Mds-1','MDS1'):dict(country='USA',product='Small heat shock protein (hsp16.9)'),
+ ('TaHRC','HRC_A'):dict(donor='Sumai 3 (and Fhb1-bearing lines)',country='USA',copies=1,product='Histidine-rich calcium-binding protein (Fhb1 locus)',chr_table=True),
+ ('TaLr34','LR34'):dict(donor='Galaxy-13 (CRISPR-edited lines)',country='Pakistan',copies=1,product='ABC transporter (Lr34/Yr18 locus)',chr_table=True),
+ ('TaMP','MP'):dict(effector='Secreted protease from Pst',donor='Wheat knockout lines (TaMP-KO)',country='China',product='Plasma membrane-anchored N-myristoylated protein (TaNO7)'),
+ ('TaNAC35','NAC35'):dict(donor='Thatcher + Lr14b (TcLr14b)',country='China',product='NAC transcription factor (1164 bp ORF)',chr_table=True),
+ ('TaS3','S3'):dict(donor='Common wheat (compatible host lines)',country='China; Switzerland',product='SUMO-pathway related susceptibility protein'),
+ ('TaCAMTA4','CAMTA4_A'):dict(donor='Common wheat (VIGS silenced lines)',country='China',product='Calmodulin-binding transcription activator 4'),
+ ('TaMCA1','MCA1'):dict(donor='Common wheat (BSMV-VIGS silenced lines)',country='China',product='Type I metacaspase (homolog of AtMC1)'),
+ ('TaCDPK27','CDPK27'):dict(donor='Common wheat (silenced lines)',country='China',product='Calcium-dependent protein kinase 27 (1875 bp ORF, 624 aa)'),
+ ('TaClpS1','CLPS1'):dict(donor='Common wheat',country='China',product='Clp protease adaptor subunit S1 (161 aa)'),
+ ('TaSDN1','SDN1'):dict(effector='Viral virulence protein (suppressed by GRIK1-SnRK1)',donor='Wheat edited lines',country='China',product='Small RNA degrading nuclease 1'),
+ ('TaHA2','HA2'):dict(effector='PstCFEM2',donor='Common wheat',country='China',product='Plasma membrane H+-ATPase 2')}
+_OWNW={'effector':'pathogen effector','donor':'resistance source','country':'country','copies':'number of copies to disrupt','product':'gene product'}
+def own(r,dkey):
+    for (pre,k),o in OWN.items():
+        if k==dkey and r['name'].startswith(pre):
+            if r['name']=='TaMP' and r['disease']!='Stripe rust': o={x:v for x,v in o.items() if x!='effector'}
+            for f in _OWNW:
+                if f in o: r[f]=o[f]
+            w=([ 'chromosome'] if o.get('chr_table') else [])+[_OWNW[f] for f in _OWNW if f in o]
+            if o.get('chr_table'): r['curation']=CUR_TBL
+            r['_own']=" The owner's table (Wheat_Related_Genes_Database-v2.xlsx, 26 Dec 2026) supplies the "+", ".join(w[:-1])+" and "+w[-1]+"; its DOI and citation were checked against Crossref and the paper was not read in full."
+            return
 def mk(name,trait,ch,doi,grade,ev,note,gid=None):
     global n0,PLACED
     n0+=1; src="SU_"+KEY[doi]; short=cite(doi)[1]
@@ -60,6 +88,8 @@ def mk(name,trait,ch,doi,grade,ev,note,gid=None):
     elif gid: print('WARNING gene model not usable',gid,name,ch)
     elif ch: tail=" Chromosome-only record."+tail
     r["note"]=f"{ev}. {note}{tail} See {short}.".replace('..','.')
+    own(r,_keyname0[doi])
+    if '_own' in r: r["note"]=r["note"][:-len(f" See {short}.")]+r.pop('_own')+f" See {short}."
     RECS.append(r); return r
 def three(base,items,trait,doi,grade,ev,note,style="par"):
     for ch,gid in items:
@@ -77,7 +107,9 @@ D=dict(EDR1="10.1111/tpj.13599",S3="10.1007/s00299-013-1501-7",MED25="10.1104/pp
  NAC2122="10.1111/mpp.12089",CAMTA4_A="10.1038/s41598-018-36385-1",CAMTA4_B="10.1093/plphys/kiae443",NPR1="10.1111/nph.16748",MYC4="10.3389/fpls.2022.962973",MKP1="10.1111/pbi.14312",
  RSFS="10.1111/pce.15172",HRC_A="10.1038/s41588-019-0425-8",HRC_B="10.1093/plphys/kiac352",NFXL1="10.1094/MPMI-11-19-0332-R",TIR1="10.1111/jipb.12992",EIF4E="10.1111/pbi.14002",
  PDIL5="10.1111/nph.18002",PP2AC="10.3389/fpls.2018.01437",VQ22="10.1094/PHYTO-02-23-0058-FI",MDS1="10.1038/ncomms3070",SDN1="10.15252/embj.2021110521",IMP="10.1111/pbi.14204")
+D['MP']="10.1038/s41477-026-02324-6"
 assert all(v in META for v in D.values()),[v for v in D.values() if v not in META]
+_keyname0={v:k for k,v in D.items()}
 # ============================================================ POWDERY MILDEW (Blumeria graminis f. sp. tritici, Bgt)
 three("TaEDR1",[("1A",None),("1B",None),("1D",None)],PM,D['EDR1'],"A","Knock-down of TaEDR1 by virus-induced gene silencing or RNA interference enhanced wheat resistance to powdery mildew; CRISPR/Cas9 modification of all three TaEDR1 homoeologs produced Taedr1 plants that were resistant to powdery mildew and did not show mildew-induced cell death, with no off-target mutations detected",
       "The full text names the three homoeologs TaEDR1-1A (chromosome 1AS, 959 amino acids), TaEDR1-1B (1BL, 963) and TaEDR1-1D (1DL, 962); no gene model is given.",style="dash")
@@ -185,6 +217,10 @@ mk("TaMYC4-1B",SR,"1B",D['MYC4'],"A","Knockout of TaMYC4-1BL in Cadenza rendered
    "The paper locates the MYC4 transcription factor on chromosome 1B (TaMYC4-1B, long arm).")
 three("TaRsfS",[("5A",None),("5B",None),("5D",None)],SR,D['RSFS'],"A","TaRsfS knockout (TaRsfS-KO) increased wheat resistance to stripe rust and powdery mildew without affecting key agronomic traits, whereas overexpression reduced resistance; TaRsfS interacts with TaOPR1 (jasmonic acid biosynthesis)",
       "The full text reports three copies of TaRsfS on chromosomes 5AL, 5BL and 5DL, all three mutated by CRISPR-Cas9 in the knockout line; no gene models are given.",style="dash")
+_evmp=("TaMP (a plasma membrane-anchored N-myristoylated protein, also called TaNO7) relocalizes from the plasma membrane to chloroplasts upon exposure to pathogen-associated molecular patterns; a secreted protease of the rust fungus Puccinia striiformis f. sp. tritici hijacks and promotes this relocalization, increasing wheat susceptibility to rust fungus, and in chloroplasts TaMP promotes the degradation of TaGluTR, a positive regulator of stripe rust resistance; the owner's table lists overexpression lines and TaMP-KO (loss-of-function) lines")
+_nmp=("Grade C: the abstract states that TaMP increases susceptibility, but neither the abstract nor the owner's table states that the TaMP-KO lines are more resistant, so the grade stays C until the paper is read. The chromosome is not given (hexaploid wheat, subgenomes not detailed in the table). An Author Correction was published (doi 10.1038/s41477-026-02480-9).")
+mk("TaMP",SR,None,D['MP'],"C",_evmp,_nmp)
+mk("TaMP",LR,None,D['MP'],"C",_evmp,_nmp+" The abstract names stripe rust only; leaf rust is taken from the owner's table.")
 # ============================================================ STEM RUST (Puccinia graminis f. sp. tritici)
 three("TaBCAT1",[("4A","TraesCS4A02G059800"),("4B","TraesCS4B02G235400"),("4D","TraesCS4D02G236800")],SM,D['BCAT1'],"A","TaBCAT1 (branched-chain amino acid aminotransferase) is required for yellow (stripe) and stem rust infection, and TaBCAT1 disruption mutants (TILLING lines) had elevated branched-chain amino acid and salicylic acid levels with enhanced defense gene expression; the double mutant (TaBCAT1-A and TaBCAT1-B disrupted) had lesions without sporulation after infection with Pgt isolate UK-01, so that TaBCAT1 disruption reduced susceptibility to both Pst and Pgt",
       "The paper names the three homoeologous copies of TaBCAT1 on chromosomes 4A, 4B and 4D.")
@@ -193,13 +229,13 @@ mk("Ta7ANPR1",SM,"7A",D['NPR1'],"A","Knocking out Ta7ANPR1 (an NB-ARC-NPR1 fusio
 mk("TaMYC4-1B",SM,"1B",D['MYC4'],"A","Down-regulation of TaMYC4-1B using barley stripe mosaic virus-induced gene silencing (BSMV-VIGS) in the susceptible cultivar Chinese Spring enhanced its resistance to the stem rust pathogen, and knockout of TaMYC4-1BL in Cadenza rendered new resistance to races of stem, leaf and stripe rust",
    "The paper locates the MYC4 transcription factor on chromosome 1B (TaMYC4-1B, long arm).")
 # ============================================================ LEAF RUST (Puccinia triticina, Pt)
-mk("TaLr34 (susceptibility allele homologs)",LR,None,D['LR34'],"A","CRISPR-Cas9 knockout of the homologs of the susceptibility allele TaLr34 (guides in the conserved exon 11) in the cultivar Galaxy-13 gave five edited plants (of 21 transformed) with resistance to moderate resistance against leaf rust in the glasshouse and in the field over three seasons at multiple locations, without compromising grain yield and agronomic performance",
-   "The abstract does not state the chromosome.")
+mk("TaLr34 (susceptibility allele homologs)",LR,"7D",D['LR34'],"A","CRISPR-Cas9 knockout of the homologs of the susceptibility allele TaLr34 (guides in the conserved exon 11) in the cultivar Galaxy-13 gave five edited plants (of 21 transformed) with resistance to moderate resistance against leaf rust in the glasshouse and in the field over three seasons at multiple locations, without compromising grain yield and agronomic performance",
+   "The abstract does not state the chromosome, which is taken from the owner's table (7DS).")
 for ch,gr in (("2A","A"),("2B","B"),("2D","A")):
     mk(f"TaCSN5-{ch}",LR,ch,D['CSN5_LR'],gr,"Down-regulation of all three TaCSN5 homeologues"+(" or mutations in the homeologues on chromosomes 2A or 2D" if gr=="A" else "")+" resulted in significantly enhanced resistance to leaf rust, with a seven-fold increase in PR1 expression; the paper concludes that the COP9 subunit 5-like gene is a negative regulator of leaf rust resistance",
        f"The paper identified the homeologues on the long arms of group 2 chromosomes (contigs on 2AL, 2BL and 2DL); this record is the {ch} homeologue.")
-mk("TaNAC35",LR,None,D['NAC35'],"B","BSMV-VIGS of TaNAC35 in the wheat line Thatcher + Lr14b (TcLr14b) gave enhanced resistance (infection type 1) to Puccinia triticina pathotype THTT, which was fully virulent (infection type 4) on control plants, with fewer haustorial mother cells and less mycelial growth",
-   "The abstract does not state the chromosome.")
+three("TaNAC35",[("7A",None),("7B",None),("7D",None)],LR,D['NAC35'],"B","BSMV-VIGS of TaNAC35 in the wheat line Thatcher + Lr14b (TcLr14b) gave enhanced resistance (infection type 1) to Puccinia triticina pathotype THTT, which was fully virulent (infection type 4) on control plants, with fewer haustorial mother cells and less mycelial growth",
+   "The abstract does not state the chromosome; the owner's table gives three copies, on chromosomes 7A, 7B and 7D.",style="dash")
 mk("TaCAMTA4",LR,None,D['CAMTA4_A'],"B","Virus-induced gene silencing-based knockdown of TaCAMTA4 (calmodulin-binding transcription activator) and disease assays verified that silencing of TaCAMTA4 resulted in enhanced resistance to Puccinia triticina race 165; TaCAMTA4 interacts with TaCaM4-1",
    "The abstract does not state the chromosome.")
 mk("TaCAMTA4",LR,"3A",D['CAMTA4_B'],"B","Silencing of TaCAMTA4 increased local H2O2 accumulation and Puccinia triticina resistance in TcLr26 (Lr26 background); TaCAMTA4 binds the TaCAT1 promoter and activates catalase 1, and silencing of TaCAT1 also enhanced resistance",
@@ -207,8 +243,8 @@ mk("TaCAMTA4",LR,"3A",D['CAMTA4_B'],"B","Silencing of TaCAMTA4 increased local H
 mk("TaMYC4-1B",LR,"1B",D['MYC4'],"A","Knockout of TaMYC4-1BL in Cadenza rendered new resistance to races of stem, leaf and stripe rust pathogens",
    "The paper locates the MYC4 transcription factor on chromosome 1B (TaMYC4-1B, long arm).")
 # ============================================================ FUSARIUM HEAD BLIGHT
-mk("TaHRC",FHB,None,D['HRC_A'],"A","TaHRC, a gene encoding a putative histidine-rich calcium-binding protein, is the key determinant of Fhb1-mediated resistance to Fusarium head blight; TaHRC encodes a nuclear protein conferring FHB susceptibility and a deletion spanning the start codon of this gene results in FHB resistance (TaHRC-R allele)",
-   "TaHRC is the gene underlying the Fhb1 locus; the abstract does not state the chromosome, so none is set here.")
+mk("TaHRC",FHB,"3B",D['HRC_A'],"A","TaHRC, a gene encoding a putative histidine-rich calcium-binding protein, is the key determinant of Fhb1-mediated resistance to Fusarium head blight; TaHRC encodes a nuclear protein conferring FHB susceptibility and a deletion spanning the start codon of this gene results in FHB resistance (TaHRC-R allele)",
+   "TaHRC is the gene underlying the Fhb1 locus; the abstract does not state the chromosome, which is taken from the owner's table (3BS, the Fhb1 locus).")
 mk("TaHRC",FHB,None,D['HRC_B'],"C","Reports that a wild-type allele of TaHRC suppresses the calcium-mediated immune response to Fusarium graminearum infection and facilitates the spread of Fusarium head blight symptoms within a wheat spike",
    "Grade C: only the highlight summary of this paper could be read, so the experimental detail is not recorded.")
 three("TaNFXL1",[("7A",None),("7B",None),("7D",None)],FHB,D['NFXL1'],"A","Functional testing using both virus-induced gene silencing and CRISPR-mediated genome editing indicated that TaNFXL1 (a deoxynivalenol-induced transcription factor) represses Fusarium graminearum resistance; DON-induced TaNFXL1 expression was greater in a susceptible genotype than in the resistant genotype Wuhan 1",
@@ -238,12 +274,12 @@ mk("Mds-1","Hessian fly","3A",D['MDS1'],"B","Mayetiola destructor susceptibility
 # a record keeps the id it had in the earlier version of seed_mg05.json; the first copy of a record that is now split per homoeolog takes the id of the single record
 ALIAS={("TaEDR1-1A","EDR1"):"TaEDR1",("TaPsIPK1-6A","PSIPK1"):"TaPsIPK1",("TaWRKY19-2A","WRKY19"):"TaWRKY19",("TaWRKY27-3A","WRKY27"):"TaWRKY27",("TaSTP3-2A","STP3"):"TaSTP3",("TaSTP6-2A","STP6"):"TaSTP6",
        ("TaRsfS-5A","RSFS"):"TaRsfS",("TaCSN5-2A","CSN5_SR"):"TaCSN5",("TaNFXL1-7A","NFXL1"):"TaNFXL1",("TaPDIL5-1-4A","PDIL5"):"TaPDIL5-1",
-       ("TaCSN5-2A","CSN5_LR"):"TaCSN5 (2A homeologue)",("TaCSN5-2B","CSN5_LR"):"TaCSN5 (2B homeologue)",("TaCSN5-2D","CSN5_LR"):"TaCSN5 (2D homeologue)"}
+       ("TaNAC35-7A","NAC35"):"TaNAC35",("TaCSN5-2A","CSN5_LR"):"TaCSN5 (2A homeologue)",("TaCSN5-2B","CSN5_LR"):"TaCSN5 (2B homeologue)",("TaCSN5-2D","CSN5_LR"):"TaCSN5 (2D homeologue)"}
 _keyname={KEY[D[k]]:k for k in D}
 _next=max([int(o['id'][3:]) for o in OLD]+[131]); _used=set(); _new=0
 for r in RECS:
     k0=_keyname[r['source'][3:]]; nm=ALIAS.get((r['name'],k0),r['name'])
-    oid=OLDID.get((nm,r['source'],r['disease']))
+    oid=OLDID.get((nm,r['source'],r['disease'])) or OLDID.get((r['name'],r['source'],r['disease']))
     if oid and oid not in _used: r['id']=oid; _used.add(oid)
     else: r['id']=None
 for r in RECS:

@@ -1,10 +1,10 @@
 """Crossref metadata for the papers behind the second set of Susceptibility gene records and the reference list (26 Dec 2026).
-Reads the DOIs in picks.py (plus two added by later searches) and writes crossref_meta_batch2.json keyed by DOI.
+Reads the DOIs in picks.py (plus three added by later searches: TaSDN1, TaIMP, and TaMP from the owner's table) and writes crossref_meta_batch2.json keyed by DOI.
 Tool: Python urllib, Crossref REST API (api.crossref.org/works/<doi>), accessed 26 Dec 2026."""
 import re,json,urllib.error,urllib.request,urllib.parse,time,os,sys
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE)
 from picks import PICKS
-EXTRA=["10.15252/embj.2021110521","10.1111/pbi.14204"]
+EXTRA=["10.15252/embj.2021110521","10.1111/pbi.14204","10.1038/s41477-026-02324-6"]
 DOIS=sorted({d for v in PICKS.values() for d in v}|set(EXTRA))
 fn=os.path.join(HERE,'crossref_meta_batch2.json')
 out=json.load(open(fn)) if os.path.exists(fn) else {}

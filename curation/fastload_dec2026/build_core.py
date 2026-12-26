@@ -3,7 +3,7 @@
 fast/core##.json      columnar core: everything the atlas needs for statistics, maps, tables,
                       filters and analyses, including RefSeq v1.0/v2.1 positions
 fast/pa.json          paper entries (PA_*) verbatim
-fast/rare.json        rarely used fields (arm, primers, snpseq, effect_unit, gene, race)
+fast/rare.json        rarely used fields (arm, primers, snpseq, effect_unit, gene, race, effector, copies, product)
 fast/sources.json     st.sources ; fast/papers.json  st.papers
 fast/det##.json       note and evidence - loaded in the background after first paint
 fast/asmc_<asm>##.json cultivar-assembly positions - fetched when that assembly is selected
@@ -15,7 +15,7 @@ os.makedirs(OUT,exist_ok=True)
 for f in glob.glob(OUT+'/*.json'):
     if os.path.basename(f)!='community.json': os.remove(f)  # community.json is the consortium overlay, not a bundle
 REF={'RefSeq v1.0','RefSeq v2.1'}
-RARE=('arm','primers','snpseq','effect_unit','gene','race')
+RARE=('arm','primers','snpseq','effect_unit','gene','race','effector','copies','product')
 rows=[]
 for f in sorted(glob.glob(DUMP+'/part*.json')): rows.extend(json.load(open(f)))
 pa=[r for r in rows if str(r['id']).startswith('PA_')]
