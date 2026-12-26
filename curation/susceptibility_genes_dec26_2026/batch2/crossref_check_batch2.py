@@ -1,4 +1,4 @@
-"""Crossref metadata for the papers behind the second set of Susceptibility related gene records and the reference list (26 Dec 2026).
+"""Crossref metadata for the papers behind the second set of Susceptibility gene records and the reference list (26 Dec 2026).
 Reads the DOIs in picks.py (plus two added by later searches) and writes crossref_meta_batch2.json keyed by DOI.
 Tool: Python urllib, Crossref REST API (api.crossref.org/works/<doi>), accessed 26 Dec 2026."""
 import re,json,urllib.error,urllib.request,urllib.parse,time,os,sys

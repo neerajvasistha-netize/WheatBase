@@ -1,4 +1,4 @@
-"""Susceptibility related genes, batch 1 (26 Dec 2026). New gene class SU in the Major genes explorer: wheat susceptibility (S) genes, i.e. genes whose loss of function or knockdown
+"""Susceptibility genes, batch 1 (26 Dec 2026). New gene class SU in the Major genes explorer: wheat susceptibility (S) genes, i.e. genes whose loss of function or knockdown
 raises resistance or whose product promotes compatibility with the pathogen. The old section 'Susceptibility genes' (class SG: Tsn1, Snn and Tsc series) holds effector (toxin) SENSITIVITY genes and
 is now called Sensitivity genes.
 1. Adds web/seed_mg04.json (SU-0001 ...): one record per paper and gene copy. Chromosomes are those stated in the source papers or, for MLO, in Acevedo-Garcia et al. (2017, who give
@@ -24,7 +24,7 @@ def cite(k):
     tail=f"{m['journal']} {vol}"+(f":{pg}" if pg else '')
     return f"{a} ({m['year']}) {m['title']}. {tail}", m['doi'], f"{m['authors'][0][0]} et al. ({m['year']})"
 def short(k): return f"{META[k]['authors'][0][0]} et al. ({META[k]['year']})"
-CUR=("curated susceptibility related gene (26 Dec 2026): chromosome from the source paper (see note); no verifiable RefSeq coordinate could be assigned from the open text, "
+CUR=("curated susceptibility gene (26 Dec 2026): chromosome from the source paper (see note); no verifiable RefSeq coordinate could be assigned from the open text, "
      "so this is a chromosome-only record")
 n0=0
 RECS=[]
@@ -32,7 +32,7 @@ def mk(name,trait,ch,key,grade,ev,note):
     global n0
     n0+=1
     r={"id":f"SU-{n0:04d}","name":name,"cls":"SU","disease":trait,"trait":trait,"trait_kind":"named","chr":ch,"start":None,"end":None,"peak":None,"ref":"RefSeq v2.1",
-       "marker":"","pve":"","stat":"","source":"SU_"+key,"grade":grade,"curation":CUR,"evidence":ev,"note":f"{ev}. {note} Chromosome-only record. Added as a Susceptibility related gene (26 Dec 2026). See {short(key)}.",
+       "marker":"","pve":"","stat":"","source":"SU_"+key,"grade":grade,"curation":CUR,"evidence":ev,"note":f"{ev}. {note} Chromosome-only record. Added as a Susceptibility gene (26 Dec 2026). See {short(key)}.",
        "asm":{},"species":SP}
     RECS.append(r); return r
 PM="Powdery mildew"; SR="Stripe rust"
@@ -63,7 +63,7 @@ for ch in ("4A","4B","4D"):
     mk(f"TaSTP13 ({ch} copy)",SR,ch,"Huai2020","B",ev,"The paper finds three copies of TaSTP13 on chromosomes 4A, 4B and 4D (coding sequences differ in 54 nucleotides, 98.62% identity); the Lr67 resistance gene is a natural mutation of TaSTP13 (as stated in the abstract). The silencing was not tested copy by copy.")
 cl=0
 for r in RECS: cl+=bool(R.fix(r))
-print('new susceptibility related records',len(RECS),'cultivar lifts',cl)
+print('new susceptibility gene records',len(RECS),'cultivar lifts',cl)
 for r in RECS:
     assert '\u2014' not in r['note'] and '\u2014' not in r['evidence'] and 'Ã' not in r['note']
 used=sorted({r['source'] for r in RECS}); sources={}
@@ -79,7 +79,7 @@ for s in used:
     if 'PA_'+s in pa: continue
     c,d,sh=cite(s[3:]); tr=collections.Counter(trs[s]).most_common(1)[0][0]
     ab['reports'].append({"id":"PA_"+s,"disease":tr,"type":"Gene","authors":sh,"title":META[s[3:]]['title'],"journal":"","link":f"https://doi.org/{d}","check":"S","in_atlas":True,"status":"Added to atlas","assignee":"","where":"",
-        "notes":f"{cnt[s]} susceptibility related gene record{'s' if cnt[s]>1 else ''} (26 Dec 2026)"})
+        "notes":f"{cnt[s]} susceptibility gene record{'s' if cnt[s]>1 else ''} (26 Dec 2026)"})
 keepfmt(W+'seed_ab01.json',ab)
 h=open(W+'index.html',encoding='utf-8').read()
 if '"seed_mg04.json"' not in h:

@@ -1,4 +1,4 @@
-# Sensitivity genes and Susceptibility related genes (26 Dec 2026)
+# Sensitivity genes and Susceptibility genes (26 Dec 2026)
 
 Owner's request: sensitivity and susceptibility are two different classes of gene. The Major genes explorer had one section
 called "Susceptibility genes", but all of its 36 records are effector (toxin) sensitivity genes (Tsn1, Snn1 to Snn7 and their
@@ -8,7 +8,7 @@ copies, Tsc1, Tsc2). The section was split in two.
 | Class code | Section in the Major genes explorer | Meaning | Records |
 |---|---|---|---|
 | `SG` | Sensitivity genes | Host gene that makes the plant sensitive to a necrotrophic effector (toxin); loss of the gene gives insensitivity | 36 (unchanged) |
-| `SU` | Susceptibility related genes | Host susceptibility (S) gene that helps the pathogen to infect; loss of function or knockdown raises resistance | 13 (new) |
+| `SU` | Susceptibility genes | Host susceptibility (S) gene that helps the pathogen to infect; loss of function or knockdown raises resistance | 13 (new) |
 
 Grade for `SU`: A = loss-of-function mutant, TILLING, TALEN or CRISPR line shown to give resistance in wheat; B = knockdown (VIGS or RNAi) only.
 
@@ -52,7 +52,7 @@ other pests), searching the literature online, and give a reference list for the
   C = reported as a susceptibility factor with no loss-of-function test seen (2: tae-miR397 by overexpression, TaHRC Plant Physiol 2022 highlight only).
 - Positions: 45 records name the IWGSC gene model (TraesCS..02G) and a chromosome that agrees with it, so they sit at that gene model (RefSeq v1.0 from the v1.1 gene cache, RefSeq v2.1 converted,
   the 13 cultivar assemblies by `curation/pangenome_anchors_dec2026/relift.py`). 36 records have a chromosome from the paper only; 37 have no chromosome because the paper (or its abstract) gives none. Nothing was inferred.
-- Bundles rebuilt with `curation/fastload_dec2026/build_core.py` from a seed-file dump (160,307 records); headless page test: Major genes explorer shows 64 susceptibility related genes from 131 records
+- Bundles rebuilt with `curation/fastload_dec2026/build_core.py` from a seed-file dump (160,307 records); headless page test: Major genes explorer shows 64 susceptibility genes from 131 records
   (batch 1 and 2) and still 17 sensitivity genes from 36 records; Meta-QTL pane loads; no page errors.
 
 ## Genes in the list not added as records
@@ -82,7 +82,7 @@ Owner's request: some of the susceptibility gene papers were downloaded (PDF, wi
   the named gene to it (a chromosome that comes from the gene name itself, as for Ta7ANPR1, is allowed and says so in the record note). Records stay without a chromosome when the paper gives none.
   A gene model is used for placement only when it is an IWGSC v1.1 high-confidence gene on the chromosome the paper states; low-confidence or v1.0 (01G) IDs are written in the note and the record stays chromosome-only.
 - `batch2/add_susceptibility_genes_batch2.py` was extended and re-run. Record IDs are stable: the first copy of a split gene keeps its old ID, the other copies are new (`SU-0132` to `SU-0153`).
-  The run prints "ids kept 118, new ids 22, old ids no longer used []". Batch 2 is now 140 records (`SU-0014` to `SU-0153`); with batch 1 the atlas holds 153 susceptibility related gene records.
+  The run prints "ids kept 118, new ids 22, old ids no longer used []". Batch 2 is now 140 records (`SU-0014` to `SU-0153`); with batch 1 the atlas holds 153 susceptibility gene records.
 - The record count in each `PA_SU_*` paper entry note is refreshed by the same script (`web/seed_ab01.json`, and `web/fast/papers.json` for the page).
 
 ## Changes by gene
@@ -104,8 +104,16 @@ Totals after the update (`web/seed_mg05.json`): 140 records; grade A 51, B 87, C
 - `web/fast/` rebuilt with `curation/fastload_dec2026/build_core.py` from a seed-file dump: 160,329 records (22 more than before).
 - The page loaded from the new bundles and the page loaded from the seed files give the same 160,329 records (compared field by field through a hash of every record, all 13 cultivar assemblies loaded; 0 mismatches).
   The two internal fields the bundles never carried (the default `trait_kind` label "named" and underscore diagnostic fields such as `_disease_was`) are left out of that comparison.
-- Headless page test: 153 susceptibility related gene records (Powdery mildew 51, Stripe rust 71, Stem rust 5, Leaf rust 8, Fusarium head blight 6, Wheat yellow mosaic virus 6, Barley yellow dwarf virus 2, Sharp eyespot 3, Hessian fly 1);
-  the Major genes explorer shows 64 susceptibility related genes from 153 records (copies grouped); the trait menu lists the four new virus and pest traits; Meta-QTL 975 regions; Meta-GWAS 1,628 regions; no page errors.
+- Headless page test: 153 susceptibility gene records (Powdery mildew 51, Stripe rust 71, Stem rust 5, Leaf rust 8, Fusarium head blight 6, Wheat yellow mosaic virus 6, Barley yellow dwarf virus 2, Sharp eyespot 3, Hessian fly 1);
+  the Major genes explorer shows 64 susceptibility genes from 153 records (copies grouped); the trait menu lists the four new virus and pest traits; Meta-QTL 975 regions; Meta-GWAS 1,628 regions; no page errors.
+
+## Rename and new table columns (26 Dec 2026, evening)
+Owner's request: name the section "Susceptibility genes" (not "Susceptibility related genes") and give its table the same caption row as the Sensitivity genes table.
+- Every user-visible "Susceptibility related gene(s)" in `web/index.html`, the record text in `seed_mg04.json`, `seed_mg05.json`, the `PA_SU_*` notes in `seed_ab01.json` and the generator scripts now reads "Susceptibility gene(s)". The pane heading is "Susceptibility genes" and the button "List susceptibility genes".
+- `runSU()` was rewritten. Columns: Gene, miRNA (predicted), Disease/Trait, Chr, Position (v2.1, Mb), Evidence, Candidate gene, Copies to disrupt, Records, Details. The miRNA (predicted) column is the one the page adds to every gene table; the Gene cell carries the candidate gene IDs in hidden text so the column is filled for genes that have a gene model.
+- Main record of a gene: the one with a position, then the highest evidence grade. The position is the RefSeq v2.1 value of that record (a position or interval in Mb); when the gene lies on several chromosomes the chromosome is given in brackets. Candidate gene IDs come only from the record's `marker` field when it is a TraesCS gene ID, never from free-text notes. Copies to disrupt is the gene plus its homoeologs found by `homoeologs()`; without a gene model it is the number of sub-genome copies recorded, otherwise a dash.
+- Columns of the Sensitivity genes table that are not carried over: Pathogen effector (susceptibility genes act through host processes, only 5 records mention an effector), Resistance source and Country (no donor line or country is recorded for susceptibility records, so the columns would be empty). The former Source column is still in the CSV (`WheatBase_susceptibility_genes.csv`) and in the Details view. Adding resistance source and country would need new curation of the cultivar background and trial country in each paper.
+- Bundles were rebuilt after the rename (160,329 records); the page loaded from the bundles equals the page loaded from the seed files (0 mismatches over 160,329 records); headless test of the new table: 64 genes from 153 records, 25 genes with a candidate gene ID and a position, Details and CSV work, no page errors.
 
 ## Papers still to download
 `batch2/remaining_papers.csv` and `.bib` were regenerated (47 papers). Seven have no full text here: TaHA2 (Plant Cell 2026), Mds-1 (Nat Commun 2013), TaHRC (Nat Genet 2019), TaLr34 (Funct Integr Genomics 2025),

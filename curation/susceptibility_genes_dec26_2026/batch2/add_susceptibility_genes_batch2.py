@@ -1,4 +1,4 @@
-"""Susceptibility related genes, batch 2 (26 Dec 2026): the genes pasted by the owner (TaEDR1 ... TaVQ22, Mds-1), each added only where the primary paper reports that
+"""Susceptibility genes, batch 2 (26 Dec 2026): the genes pasted by the owner (TaEDR1 ... TaVQ22, Mds-1), each added only where the primary paper reports that
 silencing, knockdown, knockout, mutation or deletion of the gene raises resistance (or, grade C, that the gene promotes susceptibility, as stated in the abstract).
 1. Adds web/seed_mg05.json (SU-0014 ...): one record per paper, disease and gene copy. Chromosomes are those stated in the source papers. Where the paper names the
    IWGSC gene model (TraesCS..02G..) the record is placed at that gene model (RefSeq v1.0 from the v1.1 gene cache, RefSeq v2.1 converted, cultivar assemblies by
@@ -36,9 +36,9 @@ def cite(d):
     return f"{a} ({m['year']}) {m['title']}. {tail}", f"{m['authors'][0][0]} et al. ({m['year']})"
 # gene positions (RefSeq v1.0 from the IWGSC v1.1 gene cache)
 _c=json.load(gzip.open(ROOT+'/curation/liftover_tools/_ref_cache.json.gz','rt')); REF={g:tuple(v) for g,v in _c['ref'].items()}
-CUR_CHR=("curated susceptibility related gene (26 Dec 2026): chromosome from the source paper (see note); no verifiable RefSeq coordinate could be assigned from the open text, so this is a chromosome-only record")
-CUR_NOCHR=("curated susceptibility related gene (26 Dec 2026): the source paper (abstract or open text) gives no chromosome, so the record carries no chromosome and no position; nothing was inferred")
-CUR_GENE=("curated susceptibility related gene (26 Dec 2026): chromosome and gene model {g} (IWGSC RefSeq v1.1 annotation) as named in the source paper; placed at the position of that gene model "
+CUR_CHR=("curated susceptibility gene (26 Dec 2026): chromosome from the source paper (see note); no verifiable RefSeq coordinate could be assigned from the open text, so this is a chromosome-only record")
+CUR_NOCHR=("curated susceptibility gene (26 Dec 2026): the source paper (abstract or open text) gives no chromosome, so the record carries no chromosome and no position; nothing was inferred")
+CUR_GENE=("curated susceptibility gene (26 Dec 2026): chromosome and gene model {g} (IWGSC RefSeq v1.1 annotation) as named in the source paper; placed at the position of that gene model "
           "(RefSeq v1.0 from the v1.1 gene cache, RefSeq v2.1 converted from RefSeq v1.0, cultivar assemblies by anchor liftover)")
 n0=13; RECS=[]; PLACED=0
 _OLDF=W+'seed_mg05.json'
@@ -50,7 +50,7 @@ def mk(name,trait,ch,doi,grade,ev,note,gid=None):
     n0+=1; src="SU_"+KEY[doi]; short=cite(doi)[1]
     r={"id":f"SU-{n0:04d}","name":name,"cls":"SU","disease":trait,"trait":trait,"trait_kind":"named","chr":ch,"start":None,"end":None,"peak":None,"ref":"RefSeq v2.1","marker":"",
        "pve":"","stat":"","source":src,"grade":grade,"curation":CUR_CHR if ch else CUR_NOCHR,"evidence":ev,"asm":{},"species":SP}
-    tail=" Added as a Susceptibility related gene (26 Dec 2026)."
+    tail=" Added as a Susceptibility gene (26 Dec 2026)."
     if gid and ch and gid in REF and REF[gid][0]==ch:
         c,p=REF[gid]; res=R.L.lift(c,p,p,R.anc,R.v21); p=round(p,6)
         r.update({"marker":gid,"ref":"RefSeq v1.0","peak":p,"curation":CUR_GENE.format(g=gid)})
@@ -267,12 +267,12 @@ newpa=0
 for s in used:
     if 'PA_'+s in pa:  # existing entry: keep it, only refresh the record count in its note when the copy split changed it
         e=next(x for x in ab['reports'] if x['id']=='PA_'+s)
-        if re.fullmatch(r'\d+ susceptibility related gene records? \(26 Dec 2026\)',e.get('notes','')):
-            e['notes']=f"{cnt[s]} susceptibility related gene record{'s' if cnt[s]>1 else ''} (26 Dec 2026)"
+        if re.fullmatch(r'\d+ susceptibility (?:related )?gene records? \(26 Dec 2026\)',e.get('notes','')):
+            e['notes']=f"{cnt[s]} susceptibility gene record{'s' if cnt[s]>1 else ''} (26 Dec 2026)"
         continue
     d=DOIOF[s[3:]]; c,sh=cite(d); tr=collections.Counter(trs[s]).most_common(1)[0][0]
     ab['reports'].append({"id":"PA_"+s,"disease":tr,"type":"Gene","authors":sh,"title":META[d]['title'],"journal":"","link":f"https://doi.org/{d}","check":"S","in_atlas":True,"status":"Added to atlas","assignee":"","where":"",
-        "notes":f"{cnt[s]} susceptibility related gene record{'s' if cnt[s]>1 else ''} (26 Dec 2026)"}); newpa+=1
+        "notes":f"{cnt[s]} susceptibility gene record{'s' if cnt[s]>1 else ''} (26 Dec 2026)"}); newpa+=1
 keepfmt(W+'seed_ab01.json',ab)
 h=open(W+'index.html',encoding='utf-8').read()
 if '"seed_mg05.json"' not in h:
