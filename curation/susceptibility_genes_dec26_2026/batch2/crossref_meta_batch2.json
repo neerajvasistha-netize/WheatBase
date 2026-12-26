@@ -1,0 +1,3187 @@
+{
+ "10.1007/s00299-013-1501-7": {
+  "doi": "10.1007/s00299-013-1501-7",
+  "title": "Wheat gene TaS3 contributes to powdery mildew susceptibility",
+  "authors": [
+   [
+    "Li",
+    "Shaohui"
+   ],
+   [
+    "Ji",
+    "Rui"
+   ],
+   [
+    "Dudler",
+    "Robert"
+   ],
+   [
+    "Yong",
+    "Mingli"
+   ],
+   [
+    "Deng",
+    "Qide"
+   ],
+   [
+    "Wang",
+    "Zhengyi"
+   ],
+   [
+    "Hu",
+    "Dongwei"
+   ]
+  ],
+  "journal": "Plant Cell Reports",
+  "volume": "32",
+  "issue": "12",
+  "page": "1891-1901",
+  "year": 2013,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1007/s00438-020-01746-x": {
+  "doi": "10.1007/s00438-020-01746-x",
+  "title": "TaNAC35 acts as a negative regulator for leaf rust resistance in a compatible interaction between common wheat and Puccinia triticina",
+  "authors": [
+   [
+    "Zhang",
+    "Na"
+   ],
+   [
+    "Yuan",
+    "Shengliang"
+   ],
+   [
+    "Zhao",
+    "Chenguang"
+   ],
+   [
+    "Park",
+    "Robert F."
+   ],
+   [
+    "Wen",
+    "Xiaolei"
+   ],
+   [
+    "Yang",
+    "Wenxiang"
+   ],
+   [
+    "Zhang",
+    "Na"
+   ],
+   [
+    "Liu",
+    "Daqun"
+   ]
+  ],
+  "journal": "Molecular Genetics and Genomics",
+  "volume": "296",
+  "issue": "2",
+  "page": "279-287",
+  "year": 2021,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1007/s10142-025-01751-6": {
+  "doi": "10.1007/s10142-025-01751-6",
+  "title": "CRISPR-Cas9 based editing of the susceptibility allele TaLr34 enhances leaf rust resistance in bread wheat without yield penalty",
+  "authors": [
+   [
+    "Javaid",
+    "Muhammad Makky"
+   ],
+   [
+    "Ahmed",
+    "Javed"
+   ],
+   [
+    "Ahmed",
+    "Moddassir"
+   ],
+   [
+    "Awan",
+    "Muhammad Jawad Akbar"
+   ],
+   [
+    "Waqas",
+    "Muhammad Abu Bakar"
+   ],
+   [
+    "Ali",
+    "Zahir"
+   ],
+   [
+    "Saeed",
+    "Nasir A."
+   ]
+  ],
+  "journal": "Functional &amp; Integrative Genomics",
+  "volume": "25",
+  "issue": "1",
+  "page": "236",
+  "year": 2025,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1007/s44154-025-00244-7": {
+  "doi": "10.1007/s44154-025-00244-7",
+  "title": "Cellulose synthase TaCESA7 negatively regulates wheat resistance to stripe rust by reducing cell wall lignification",
+  "authors": [
+   [
+    "Zhang",
+    "Yanqin"
+   ],
+   [
+    "Yu",
+    "Longhui"
+   ],
+   [
+    "Guo",
+    "Shuangyuan"
+   ],
+   [
+    "Huang",
+    "Xueling"
+   ],
+   [
+    "Chen",
+    "Yihan"
+   ],
+   [
+    "Gan",
+    "Pengfei"
+   ],
+   [
+    "lin",
+    "Yi"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Zhang",
+    "Xinmei"
+   ]
+  ],
+  "journal": "Stress Biology",
+  "volume": "5",
+  "issue": "1",
+  "page": "42",
+  "year": 2025,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1016/j.cell.2022.06.027": {
+  "doi": "10.1016/j.cell.2022.06.027",
+  "title": "Inactivation of a wheat protein kinase gene confers broad-spectrum resistance to rust fungi",
+  "authors": [
+   [
+    "Wang",
+    "Ning"
+   ],
+   [
+    "Tang",
+    "Chunlei"
+   ],
+   [
+    "Fan",
+    "Xin"
+   ],
+   [
+    "He",
+    "Mengying"
+   ],
+   [
+    "Gan",
+    "Pengfei"
+   ],
+   [
+    "Zhang",
+    "Shan"
+   ],
+   [
+    "Hu",
+    "Zeyu"
+   ],
+   [
+    "Wang",
+    "Xiaodong"
+   ],
+   [
+    "Yan",
+    "Tong"
+   ],
+   [
+    "Shu",
+    "Weixue"
+   ],
+   [
+    "Yu",
+    "Ligang"
+   ],
+   [
+    "Zhao",
+    "Jinren"
+   ],
+   [
+    "He",
+    "Jiani"
+   ],
+   [
+    "Li",
+    "Lili"
+   ],
+   [
+    "Wang",
+    "Jianfeng"
+   ],
+   [
+    "Huang",
+    "Xueling"
+   ],
+   [
+    "Huang",
+    "Lili"
+   ],
+   [
+    "Zhou",
+    "Jian-Min"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ]
+  ],
+  "journal": "Cell",
+  "volume": "185",
+  "issue": "16",
+  "page": "2961-2974.e19",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1016/j.chom.2024.04.002": {
+  "doi": "10.1016/j.chom.2024.04.002",
+  "title": "A phase-separated protein hub modulates resistance to Fusarium head blight in wheat",
+  "authors": [
+   [
+    "He",
+    "Yi"
+   ],
+   [
+    "Yang",
+    "Xiujuan"
+   ],
+   [
+    "Xia",
+    "Xiaobo"
+   ],
+   [
+    "Wang",
+    "Yuhua"
+   ],
+   [
+    "Dong",
+    "Yifan"
+   ],
+   [
+    "Wu",
+    "Lei"
+   ],
+   [
+    "Jiang",
+    "Peng"
+   ],
+   [
+    "Zhang",
+    "Xu"
+   ],
+   [
+    "Jiang",
+    "Cong"
+   ],
+   [
+    "Ma",
+    "Hongxiang"
+   ],
+   [
+    "Ma",
+    "Wujun"
+   ],
+   [
+    "Liu",
+    "Cong"
+   ],
+   [
+    "Whitford",
+    "Ryan"
+   ],
+   [
+    "Tucker",
+    "Matthew R."
+   ],
+   [
+    "Zhang",
+    "Zhengguang"
+   ],
+   [
+    "Li",
+    "Gang"
+   ]
+  ],
+  "journal": "Cell Host &amp; Microbe",
+  "volume": "32",
+  "issue": "5",
+  "page": "710-726.e10",
+  "year": 2024,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1016/j.plantsci.2021.110937": {
+  "doi": "10.1016/j.plantsci.2021.110937",
+  "title": "The small GTP-binding protein TaRop10 interacts with TaTrxh9 and functions as a negative regulator of wheat resistance against the stripe rust",
+  "authors": [
+   [
+    "Shi",
+    "Beibei"
+   ],
+   [
+    "Wang",
+    "Juan"
+   ],
+   [
+    "Gao",
+    "Haifeng"
+   ],
+   [
+    "Yang",
+    "Qichao"
+   ],
+   [
+    "Wang",
+    "Yang"
+   ],
+   [
+    "Day",
+    "Brad"
+   ],
+   [
+    "Ma",
+    "Qing"
+   ]
+  ],
+  "journal": "Plant Science",
+  "volume": "309",
+  "issue": null,
+  "page": "110937",
+  "year": 2021,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1016/j.plantsci.2025.112758": {
+  "doi": "10.1016/j.plantsci.2025.112758",
+  "title": "Genome-wide identification of TGA transcription factors in wheat and the TaTGA13 negatively modulates stripe rust resistance",
+  "authors": [
+   [
+    "Liu",
+    "Jiajie"
+   ],
+   [
+    "Li",
+    "Rui"
+   ],
+   [
+    "Xiang",
+    "Mingjie"
+   ],
+   [
+    "Yuan",
+    "Xunyin"
+   ],
+   [
+    "Tian",
+    "Yifan"
+   ],
+   [
+    "Zhang",
+    "Xuanqi"
+   ],
+   [
+    "Wang",
+    "Jingyao"
+   ],
+   [
+    "Wu",
+    "Jianhui"
+   ],
+   [
+    "Zeng",
+    "Qingdong"
+   ],
+   [
+    "Han",
+    "Dejun"
+   ]
+  ],
+  "journal": "Plant Science",
+  "volume": "362",
+  "issue": null,
+  "page": "112758",
+  "year": 2026,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1016/j.plaphy.2013.07.009": {
+  "doi": "10.1016/j.plaphy.2013.07.009",
+  "title": "Wheat zinc finger protein TaLSD1, a negative regulator of programmed cell death, is involved in wheat resistance against stripe rust fungus",
+  "authors": [
+   [
+    "Guo",
+    "Jun"
+   ],
+   [
+    "Bai",
+    "Pengfei"
+   ],
+   [
+    "Yang",
+    "Qian"
+   ],
+   [
+    "Liu",
+    "Furong"
+   ],
+   [
+    "Wang",
+    "Xiaodong"
+   ],
+   [
+    "Huang",
+    "Lili"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ]
+  ],
+  "journal": "Plant Physiology and Biochemistry",
+  "volume": "71",
+  "issue": null,
+  "page": "164-172",
+  "year": 2013,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1016/j.plaphy.2013.12.015": {
+  "doi": "10.1016/j.plaphy.2013.12.015",
+  "title": "TaMDHAR4, a monodehydroascorbate reductase gene participates in the interactions between wheat and Puccinia striiformis f. sp. tritici",
+  "authors": [
+   [
+    "Feng",
+    "Hao"
+   ],
+   [
+    "Liu",
+    "Wei"
+   ],
+   [
+    "Zhang",
+    "Qiong"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Wang",
+    "Xiaodong"
+   ],
+   [
+    "Duan",
+    "Xiaoyuan"
+   ],
+   [
+    "Li",
+    "Feng"
+   ],
+   [
+    "Huang",
+    "Lili"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ]
+  ],
+  "journal": "Plant Physiology and Biochemistry",
+  "volume": "76",
+  "issue": null,
+  "page": "7-16",
+  "year": 2014,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1021/acs.jafc.6c05000": {
+  "doi": "10.1021/acs.jafc.6c05000",
+  "title": "Cross-Talk Between a Nematode Effector–Targeted Metabolic Enzyme and a Lectin Receptor Kinase Regulates Wheat Immunity",
+  "authors": [
+   [
+    "Li",
+    "Fayu"
+   ],
+   [
+    "Zhao",
+    "Wei"
+   ],
+   [
+    "Chen",
+    "Manyu"
+   ],
+   [
+    "Gan",
+    "Ting"
+   ],
+   [
+    "Zhang",
+    "Xiaoxiao"
+   ],
+   [
+    "Jian",
+    "Heng"
+   ],
+   [
+    "Quentin",
+    "Michaël"
+   ],
+   [
+    "Favery",
+    "Bruno"
+   ],
+   [
+    "Liu",
+    "Qian"
+   ],
+   [
+    "Yang",
+    "Shanshan"
+   ]
+  ],
+  "journal": "Journal of Agricultural and Food Chemistry",
+  "volume": "74",
+  "issue": "24",
+  "page": "18694-18708",
+  "year": 2026,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1038/ncomms3070": {
+  "doi": "10.1038/ncomms3070",
+  "title": "Wheat Mds-1 encodes a heat-shock protein and governs susceptibility towards the Hessian fly gall midge",
+  "authors": [
+   [
+    "Liu",
+    "Xuming"
+   ],
+   [
+    "Khajuria",
+    "Chitvan"
+   ],
+   [
+    "Li",
+    "Jiarui"
+   ],
+   [
+    "Trick",
+    "Harold N."
+   ],
+   [
+    "Huang",
+    "Li"
+   ],
+   [
+    "Gill",
+    "Bikram S."
+   ],
+   [
+    "Reeck",
+    "Gerald R."
+   ],
+   [
+    "Antony",
+    "Ginny"
+   ],
+   [
+    "White",
+    "Frank F."
+   ],
+   [
+    "Chen",
+    "Ming-Shun"
+   ]
+  ],
+  "journal": "Nature Communications",
+  "volume": "4",
+  "issue": "1",
+  "page": "2070",
+  "year": 2013,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1038/s41477-026-02324-6": {
+  "doi": "10.1038/s41477-026-02324-6",
+  "title": "N-myristoylation-mediated shuttling of TaMP from plasma membrane to chloroplasts increases wheat susceptibility to rust fungi",
+  "authors": [
+   [
+    "Yang",
+    "Wenjuan"
+   ],
+   [
+    "Cao",
+    "Mengzhen"
+   ],
+   [
+    "Wu",
+    "Qin"
+   ],
+   [
+    "Jiang",
+    "Qiantao"
+   ],
+   [
+    "Ma",
+    "Jian"
+   ],
+   [
+    "Zhang",
+    "Yazhou"
+   ],
+   [
+    "Qi",
+    "Pengfei"
+   ],
+   [
+    "Jiang",
+    "Yunfeng"
+   ],
+   [
+    "Chen",
+    "Guoyue"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Wei",
+    "Yuming"
+   ],
+   [
+    "Xu",
+    "Qiang"
+   ]
+  ],
+  "journal": "Nature Plants",
+  "volume": "12",
+  "issue": "7",
+  "page": "1373-1389",
+  "year": 2026,
+  "type": "journal-article",
+  "updated_by": [
+   [
+    "correction",
+    "10.1038/s41477-026-02480-9"
+   ]
+  ]
+ },
+ "10.1038/s41588-019-0425-8": {
+  "doi": "10.1038/s41588-019-0425-8",
+  "title": "A deletion mutation in TaHRC confers Fhb1 resistance to Fusarium head blight in wheat",
+  "authors": [
+   [
+    "Su",
+    "Zhenqi"
+   ],
+   [
+    "Bernardo",
+    "Amy"
+   ],
+   [
+    "Tian",
+    "Bin"
+   ],
+   [
+    "Chen",
+    "Hui"
+   ],
+   [
+    "Wang",
+    "Shan"
+   ],
+   [
+    "Ma",
+    "Hongxiang"
+   ],
+   [
+    "Cai",
+    "Shibin"
+   ],
+   [
+    "Liu",
+    "Dongtao"
+   ],
+   [
+    "Zhang",
+    "Dadong"
+   ],
+   [
+    "Li",
+    "Tao"
+   ],
+   [
+    "Trick",
+    "Harold"
+   ],
+   [
+    "St. Amand",
+    "Paul"
+   ],
+   [
+    "Yu",
+    "Jianming"
+   ],
+   [
+    "Zhang",
+    "Zengyan"
+   ],
+   [
+    "Bai",
+    "Guihua"
+   ]
+  ],
+  "journal": "Nature Genetics",
+  "volume": "51",
+  "issue": "7",
+  "page": "1099-1105",
+  "year": 2019,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1038/s41598-018-36385-1": {
+  "doi": "10.1038/s41598-018-36385-1",
+  "title": "TaCAMTA4, a Calmodulin-Interacting Protein, Involved in Defense Response of Wheat to Puccinia triticina",
+  "authors": [
+   [
+    "Wang",
+    "Yuelin"
+   ],
+   [
+    "Wei",
+    "Fengju"
+   ],
+   [
+    "Zhou",
+    "Hui"
+   ],
+   [
+    "Liu",
+    "Na"
+   ],
+   [
+    "Niu",
+    "Xiaonan"
+   ],
+   [
+    "Yan",
+    "Chao"
+   ],
+   [
+    "Zhang",
+    "Lifeng"
+   ],
+   [
+    "Han",
+    "Shengfang"
+   ],
+   [
+    "Hou",
+    "Chunyan"
+   ],
+   [
+    "Wang",
+    "Dongmei"
+   ]
+  ],
+  "journal": "Scientific Reports",
+  "volume": "9",
+  "issue": "1",
+  "page": "641",
+  "year": 2019,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1038/srep26946": {
+  "doi": "10.1038/srep26946",
+  "title": "TaMCA1, a regulator of cell death, is important for the interaction between wheat and Puccinia striiformis",
+  "authors": [
+   [
+    "Hao",
+    "Yingbin"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Wang",
+    "Kang"
+   ],
+   [
+    "Li",
+    "Huayi"
+   ],
+   [
+    "Duan",
+    "Xiaoyuan"
+   ],
+   [
+    "Tang",
+    "Chunlei"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ]
+  ],
+  "journal": "Scientific Reports",
+  "volume": "6",
+  "issue": "1",
+  "page": "26946",
+  "year": 2016,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1093/plcell/koab049": {
+  "doi": "10.1093/plcell/koab049",
+  "title": "The branched-chain amino acid aminotransferase TaBCAT1 modulates amino acid metabolism and positively regulates wheat rust susceptibility",
+  "authors": [
+   [
+    "Corredor-Moreno",
+    "Pilar"
+   ],
+   [
+    "Minter",
+    "Francesca"
+   ],
+   [
+    "Davey",
+    "Phoebe E"
+   ],
+   [
+    "Wegel",
+    "Eva"
+   ],
+   [
+    "Kular",
+    "Baldeep"
+   ],
+   [
+    "Brett",
+    "Paul"
+   ],
+   [
+    "Lewis",
+    "Clare M"
+   ],
+   [
+    "Morgan",
+    "Yvie M L"
+   ],
+   [
+    "Macías Pérez",
+    "Luis A"
+   ],
+   [
+    "Korolev",
+    "Andrey V"
+   ],
+   [
+    "Hill",
+    "Lionel"
+   ],
+   [
+    "Saunders",
+    "Diane G O"
+   ]
+  ],
+  "journal": "The Plant Cell",
+  "volume": "33",
+  "issue": "5",
+  "page": "1728-1747",
+  "year": 2021,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1093/plcell/koac001": {
+  "doi": "10.1093/plcell/koac001",
+  "title": "Transcriptional repression of TaNOX10 by TaWRKY19 compromises ROS generation and enhances wheat susceptibility to stripe rust",
+  "authors": [
+   [
+    "Wang",
+    "Ning"
+   ],
+   [
+    "Fan",
+    "Xin"
+   ],
+   [
+    "He",
+    "Mengying"
+   ],
+   [
+    "Hu",
+    "Zeyu"
+   ],
+   [
+    "Tang",
+    "Chunlei"
+   ],
+   [
+    "Zhang",
+    "Shan"
+   ],
+   [
+    "Lin",
+    "Dexing"
+   ],
+   [
+    "Gan",
+    "Pengfei"
+   ],
+   [
+    "Wang",
+    "Jianfeng"
+   ],
+   [
+    "Huang",
+    "Xueling"
+   ],
+   [
+    "Gao",
+    "Caixia"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ]
+  ],
+  "journal": "The Plant Cell",
+  "volume": "34",
+  "issue": "5",
+  "page": "1784-1803",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1093/plcell/koag021": {
+  "doi": "10.1093/plcell/koag021",
+  "title": "The rust effector PstCFEM2 manipulates TaHA2- and TaCIPK9-mediated apoplastic acidification to promote wheat susceptibility",
+  "authors": [
+   [
+    "Zhang",
+    "Yanqin"
+   ],
+   [
+    "Guo",
+    "Shuangyuan"
+   ],
+   [
+    "Yu",
+    "Longhui"
+   ],
+   [
+    "Lin",
+    "Yi"
+   ],
+   [
+    "Liu",
+    "Haoshan"
+   ],
+   [
+    "Huang",
+    "Xueling"
+   ],
+   [
+    "Tang",
+    "Chunlei"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Zhang",
+    "Xinmei"
+   ]
+  ],
+  "journal": "The Plant Cell",
+  "volume": "38",
+  "issue": "2",
+  "page": "koag021",
+  "year": 2026,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1093/plphys/kiac112": {
+  "doi": "10.1093/plphys/kiac112",
+  "title": "TaBln1, a member of the Blufensin family, negatively regulates wheat resistance to stripe rust by reducing Ca2+ influx",
+  "authors": [
+   [
+    "Guo",
+    "Shuangyuan"
+   ],
+   [
+    "Zhang",
+    "Yanqin"
+   ],
+   [
+    "Li",
+    "Min"
+   ],
+   [
+    "Zeng",
+    "Peng"
+   ],
+   [
+    "Zhang",
+    "Qiong"
+   ],
+   [
+    "Li",
+    "Xing"
+   ],
+   [
+    "Xu",
+    "Quanle"
+   ],
+   [
+    "Li",
+    "Tao"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Zhang",
+    "Xinmei"
+   ]
+  ],
+  "journal": "Plant Physiology",
+  "volume": "189",
+  "issue": "3",
+  "page": "1380-1396",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1093/plphys/kiac352": {
+  "doi": "10.1093/plphys/kiac352",
+  "title": "TaHRC suppresses the calcium-mediated immune response and triggers wheat Fusarium head blight susceptibility",
+  "authors": [
+   [
+    "Chen",
+    "Hui"
+   ],
+   [
+    "Su",
+    "Zhenqi"
+   ],
+   [
+    "Tian",
+    "Bin"
+   ],
+   [
+    "Hao",
+    "Guixia"
+   ],
+   [
+    "Trick",
+    "Harold N"
+   ],
+   [
+    "Bai",
+    "Guihua"
+   ]
+  ],
+  "journal": "Plant Physiology",
+  "volume": "190",
+  "issue": "3",
+  "page": "1566-1569",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1093/plphys/kiae443": {
+  "doi": "10.1093/plphys/kiae443",
+  "title": "TaCAMTA4 negatively regulates H2O2-dependent wheat leaf rust resistance by activating catalase 1 expression",
+  "authors": [
+   [
+    "Sun",
+    "Tianjie"
+   ],
+   [
+    "Ma",
+    "Nan"
+   ],
+   [
+    "Jiao",
+    "Yuanyuan"
+   ],
+   [
+    "Wang",
+    "Qian"
+   ],
+   [
+    "Wang",
+    "Qipeng"
+   ],
+   [
+    "Liu",
+    "Na"
+   ],
+   [
+    "Chen",
+    "Yan"
+   ],
+   [
+    "Han",
+    "Shengfang"
+   ],
+   [
+    "Hou",
+    "Chunyan"
+   ],
+   [
+    "Wang",
+    "Rongna"
+   ],
+   [
+    "Wang",
+    "Dongmei"
+   ]
+  ],
+  "journal": "Plant Physiology",
+  "volume": "196",
+  "issue": "3",
+  "page": "2078-2088",
+  "year": 2024,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1093/plphys/kiaf257": {
+  "doi": "10.1093/plphys/kiaf257",
+  "title": "The transcription factor TaWRKY27 confers enhanced stripe rust susceptibility by facilitating auxin accumulation in wheat",
+  "authors": [
+   [
+    "Yao",
+    "Mohan"
+   ],
+   [
+    "Liu",
+    "Zhen"
+   ],
+   [
+    "Qiao",
+    "Yixin"
+   ],
+   [
+    "Hou",
+    "Yuanfei"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Liu",
+    "Jie"
+   ]
+  ],
+  "journal": "Plant Physiology",
+  "volume": "198",
+  "issue": "3",
+  "page": "kiaf257",
+  "year": 2025,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1094/MPMI-06-10-0131": {
+  "doi": "10.1094/MPMI-06-10-0131",
+  "title": "TaDAD2, a Negative Regulator of Programmed Cell Death, Is Important for the Interaction Between Wheat and the Stripe Rust Fungus",
+  "authors": [
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Tang",
+    "Chunlei"
+   ],
+   [
+    "Zhang",
+    "Hongchang"
+   ],
+   [
+    "Xu",
+    "Jin-Rong"
+   ],
+   [
+    "Liu",
+    "Bo"
+   ],
+   [
+    "LV",
+    "Jie"
+   ],
+   [
+    "Han",
+    "Dejun"
+   ],
+   [
+    "Huang",
+    "Lili"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ]
+  ],
+  "journal": "Molecular Plant-Microbe Interactions®",
+  "volume": "24",
+  "issue": "1",
+  "page": "79-90",
+  "year": 2011,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1094/MPMI-11-19-0332-R": {
+  "doi": "10.1094/MPMI-11-19-0332-R",
+  "title": "Genome Editing of a Deoxynivalenol-Induced Transcription Factor Confers Resistance to Fusarium graminearum in Wheat",
+  "authors": [
+   [
+    "Brauer",
+    "Elizabeth K."
+   ],
+   [
+    "Balcerzak",
+    "Margaret"
+   ],
+   [
+    "Rocheleau",
+    "Hélène"
+   ],
+   [
+    "Leung",
+    "Winnie"
+   ],
+   [
+    "Schernthaner",
+    "Johann"
+   ],
+   [
+    "Subramaniam",
+    "Rajagopal"
+   ],
+   [
+    "Ouellet",
+    "Thérèse"
+   ]
+  ],
+  "journal": "Molecular Plant-Microbe Interactions®",
+  "volume": "33",
+  "issue": "3",
+  "page": "553-560",
+  "year": 2020,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1094/PHYTO-01-23-0001-FI": {
+  "doi": "10.1094/PHYTO-01-23-0001-FI",
+  "title": "Wheat Class III Peroxidase TaPOD70 Is a Potential Susceptibility Factor Negatively Regulating Wheat Resistance to Blumeria graminis f. sp. tritici",
+  "authors": [
+   [
+    "Li",
+    "Ruobing"
+   ],
+   [
+    "Zhang",
+    "Xiaoxu"
+   ],
+   [
+    "Zhao",
+    "Bingjie"
+   ],
+   [
+    "Song",
+    "Panpan"
+   ],
+   [
+    "Zhang",
+    "Xiaomei"
+   ],
+   [
+    "Wang",
+    "Baotong"
+   ],
+   [
+    "Li",
+    "Qiang"
+   ]
+  ],
+  "journal": "Phytopathology®",
+  "volume": "113",
+  "issue": "5",
+  "page": "873-883",
+  "year": 2023,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1094/PHYTO-02-23-0058-FI": {
+  "doi": "10.1094/PHYTO-02-23-0058-FI",
+  "title": "TaVQ22 Interacts with TaWRKY19-2B to Negatively Regulate Wheat Resistance to Sheath Blight",
+  "authors": [
+   [
+    "Gao",
+    "Zhen"
+   ],
+   [
+    "Geng",
+    "Xingxia"
+   ],
+   [
+    "Xiang",
+    "Linrun"
+   ],
+   [
+    "Shao",
+    "Chunyu"
+   ],
+   [
+    "Geng",
+    "Qiang"
+   ],
+   [
+    "Wu",
+    "Jun"
+   ],
+   [
+    "Yang",
+    "Qunhui"
+   ],
+   [
+    "Liu",
+    "Shuhui"
+   ],
+   [
+    "Chen",
+    "Xinhong"
+   ]
+  ],
+  "journal": "Phytopathology®",
+  "volume": "114",
+  "issue": "2",
+  "page": "454-463",
+  "year": 2024,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1104/pp.15.01784": {
+  "doi": "10.1104/pp.15.01784",
+  "title": "The Wheat Mediator Subunit TaMED25 Interacts with the Transcription Factor TaEIL1 to Negatively Regulate Disease Resistance against Powdery Mildew",
+  "authors": [
+   [
+    "Liu",
+    "Jie"
+   ],
+   [
+    "Zhang",
+    "Tianren"
+   ],
+   [
+    "Jia",
+    "Jizeng"
+   ],
+   [
+    "Sun",
+    "Jiaqiang"
+   ]
+  ],
+  "journal": "Plant Physiology",
+  "volume": "170",
+  "issue": "3",
+  "page": "1799-1816",
+  "year": 2016,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1104/pp.19.00632": {
+  "doi": "10.1104/pp.19.00632",
+  "title": "ABA-Induced Sugar Transporter TaSTP6 Promotes Wheat Susceptibility to Stripe Rust",
+  "authors": [
+   [
+    "Huai",
+    "Baoyu"
+   ],
+   [
+    "Yang",
+    "Qian"
+   ],
+   [
+    "Qian",
+    "Yingrui"
+   ],
+   [
+    "Qian",
+    "Wenhao"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Liu",
+    "Jie"
+   ]
+  ],
+  "journal": "Plant Physiology",
+  "volume": "181",
+  "issue": "3",
+  "page": "1328-1343",
+  "year": 2019,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/jipb.12627": {
+  "doi": "10.1111/jipb.12627",
+  "title": "A novel wheat NAC transcription factor, Ta NAC30, negatively regulates resistance of wheat to stripe rust",
+  "authors": [
+   [
+    "Wang",
+    "Bing"
+   ],
+   [
+    "Wei",
+    "Jinping"
+   ],
+   [
+    "Song",
+    "Na"
+   ],
+   [
+    "Wang",
+    "Ning"
+   ],
+   [
+    "Zhao",
+    "Jing"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ]
+  ],
+  "journal": "Journal of Integrative Plant Biology",
+  "volume": "60",
+  "issue": "5",
+  "page": "432-443",
+  "year": 2018,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/jipb.12992": {
+  "doi": "10.1111/jipb.12992",
+  "title": "Integrated metabolo‐transcriptomics and functional characterization reveals that the wheat auxin receptor TIR1 negatively regulates defense against Fusarium graminearum",
+  "authors": [
+   [
+    "Su",
+    "Peisen"
+   ],
+   [
+    "Zhao",
+    "Lanfei"
+   ],
+   [
+    "Li",
+    "Wen"
+   ],
+   [
+    "Zhao",
+    "Jinxiao"
+   ],
+   [
+    "Yan",
+    "Jun"
+   ],
+   [
+    "Ma",
+    "Xin"
+   ],
+   [
+    "Li",
+    "Anfei"
+   ],
+   [
+    "Wang",
+    "Hongwei"
+   ],
+   [
+    "Kong",
+    "Lingrang"
+   ]
+  ],
+  "journal": "Journal of Integrative Plant Biology",
+  "volume": "63",
+  "issue": "2",
+  "page": "340-352",
+  "year": 2021,
+  "type": "journal-article",
+  "updated_by": [
+   [
+    "correction",
+    "10.1111/jipb.13870"
+   ]
+  ]
+ },
+ "10.1111/mpp.12089": {
+  "doi": "10.1111/mpp.12089",
+  "title": "The target gene of tae‐ miR164, a novel NAC transcription factor from the NAM subfamily, negatively regulates resistance of wheat to stripe rust",
+  "authors": [
+   [
+    "Feng",
+    "Hao"
+   ],
+   [
+    "Duan",
+    "Xiaoyuan"
+   ],
+   [
+    "Zhang",
+    "Qiong"
+   ],
+   [
+    "Li",
+    "Xiaorui"
+   ],
+   [
+    "Wang",
+    "Bing"
+   ],
+   [
+    "Huang",
+    "Lili"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ]
+  ],
+  "journal": "Molecular Plant Pathology",
+  "volume": "15",
+  "issue": "3",
+  "page": "284-296",
+  "year": 2014,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/mpp.12467": {
+  "doi": "10.1111/mpp.12467",
+  "title": "A wheat COP9 subunit 5 ‐like gene is negatively involved in host response to leaf rust",
+  "authors": [
+   [
+    "Zhang",
+    "Hongtao"
+   ],
+   [
+    "Wang",
+    "Xiaojing"
+   ],
+   [
+    "Giroux",
+    "Michael J."
+   ],
+   [
+    "Huang",
+    "Li"
+   ]
+  ],
+  "journal": "Molecular Plant Pathology",
+  "volume": "18",
+  "issue": "1",
+  "page": "125-133",
+  "year": 2017,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/mpp.13034": {
+  "doi": "10.1111/mpp.13034",
+  "title": "RNAi‐mediated stable silencing of TaCSN5 confers broad‐spectrum resistance to Puccinia striiformis f. sp. tritici",
+  "authors": [
+   [
+    "Bai",
+    "Xingxuan"
+   ],
+   [
+    "Huang",
+    "Xueling"
+   ],
+   [
+    "Tian",
+    "Shuxin"
+   ],
+   [
+    "Peng",
+    "Huan"
+   ],
+   [
+    "Zhan",
+    "Gangming"
+   ],
+   [
+    "Goher",
+    "Farhan"
+   ],
+   [
+    "Guo",
+    "Jia"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Guo",
+    "Jun"
+   ]
+  ],
+  "journal": "Molecular Plant Pathology",
+  "volume": "22",
+  "issue": "4",
+  "page": "410-421",
+  "year": 2021,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/mpp.13364": {
+  "doi": "10.1111/mpp.13364",
+  "title": "TaRBP1 stabilizes TaGLTP and negatively regulates stripe rust resistance in wheat",
+  "authors": [
+   [
+    "Li",
+    "Yue"
+   ],
+   [
+    "Zhang",
+    "Rongrong"
+   ],
+   [
+    "Wu",
+    "Yu"
+   ],
+   [
+    "Wu",
+    "Qin"
+   ],
+   [
+    "Jiang",
+    "Qiantao"
+   ],
+   [
+    "Ma",
+    "Jian"
+   ],
+   [
+    "Zhang",
+    "Yazhou"
+   ],
+   [
+    "Qi",
+    "Pengfei"
+   ],
+   [
+    "Chen",
+    "Guoyue"
+   ],
+   [
+    "Jiang",
+    "Yunfeng"
+   ],
+   [
+    "Zheng",
+    "Youliang"
+   ],
+   [
+    "Wei",
+    "Yuming"
+   ],
+   [
+    "Xu",
+    "Qiang"
+   ]
+  ],
+  "journal": "Molecular Plant Pathology",
+  "volume": "24",
+  "issue": "10",
+  "page": "1205-1219",
+  "year": 2023,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/mpp.70225": {
+  "doi": "10.1111/mpp.70225",
+  "title": "TaELP2 Interacts With TaDCL1 and Negatively Regulates Wheat Resistance Against Stripe Rust",
+  "authors": [
+   [
+    "Li",
+    "Min"
+   ],
+   [
+    "Chen",
+    "Yihan"
+   ],
+   [
+    "Guo",
+    "Shuangyuan"
+   ],
+   [
+    "Zhang",
+    "Ziyi"
+   ],
+   [
+    "Wang",
+    "Jianfeng"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Zhang",
+    "Xinmei"
+   ]
+  ],
+  "journal": "Molecular Plant Pathology",
+  "volume": "27",
+  "issue": "2",
+  "page": "e70225",
+  "year": 2026,
+  "type": "journal-article",
+  "updated_by": [
+   [
+    "correction",
+    "10.1111/mpp.70262"
+   ]
+  ]
+ },
+ "10.1111/nph.16748": {
+  "doi": "10.1111/nph.16748",
+  "title": "A new mode of NPR1 action via an NB‐ARC–NPR1 fusion protein negatively regulates the defence response in wheat to stem rust pathogen",
+  "authors": [
+   [
+    "Wang",
+    "Xiaojing"
+   ],
+   [
+    "Zhang",
+    "Hongtao"
+   ],
+   [
+    "Nyamesorto",
+    "Bernard"
+   ],
+   [
+    "Luo",
+    "Yi"
+   ],
+   [
+    "Mu",
+    "Xiaoqian"
+   ],
+   [
+    "Wang",
+    "Fangyan"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Lagudah",
+    "Evans"
+   ],
+   [
+    "Huang",
+    "Li"
+   ]
+  ],
+  "journal": "New Phytologist",
+  "volume": "228",
+  "issue": "3",
+  "page": "959-972",
+  "year": 2020,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/nph.18002": {
+  "doi": "10.1111/nph.18002",
+  "title": "Simultaneous editing of host factor gene TaPDIL5‐1 homoeoalleles confers wheat yellow mosaic virus resistance in hexaploid wheat",
+  "authors": [
+   [
+    "Kan",
+    "Jinhong"
+   ],
+   [
+    "Cai",
+    "Yu"
+   ],
+   [
+    "Cheng",
+    "Chunyuan"
+   ],
+   [
+    "Jiang",
+    "Congcong"
+   ],
+   [
+    "Jin",
+    "Yanlong"
+   ],
+   [
+    "Yang",
+    "Ping"
+   ]
+  ],
+  "journal": "New Phytologist",
+  "volume": "234",
+  "issue": "2",
+  "page": "340-344",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/nph.18331": {
+  "doi": "10.1111/nph.18331",
+  "title": "Sugar transporter TaSTP3 activation by TaWRKY19 /61/82 enhances stripe rust susceptibility in wheat",
+  "authors": [
+   [
+    "Huai",
+    "Baoyu"
+   ],
+   [
+    "Yuan",
+    "Pu"
+   ],
+   [
+    "Ma",
+    "Xiaoxuan"
+   ],
+   [
+    "Zhang",
+    "Xiurui"
+   ],
+   [
+    "Jiang",
+    "Lihua"
+   ],
+   [
+    "Zheng",
+    "Peijing"
+   ],
+   [
+    "Yao",
+    "Mohan"
+   ],
+   [
+    "Chen",
+    "Ziyu"
+   ],
+   [
+    "Chen",
+    "Liyang"
+   ],
+   [
+    "Shen",
+    "Qianhua"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Liu",
+    "Jie"
+   ]
+  ],
+  "journal": "New Phytologist",
+  "volume": "236",
+  "issue": "1",
+  "page": "266-282",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/pbi.14002": {
+  "doi": "10.1111/pbi.14002",
+  "title": "CRISPR /Cas9‐guided knockout of eIF4E improves Wheat yellow mosaic virus resistance without yield penalty",
+  "authors": [
+   [
+    "Kan",
+    "Jinhong"
+   ],
+   [
+    "Cai",
+    "Yu"
+   ],
+   [
+    "Cheng",
+    "Chunyuan"
+   ],
+   [
+    "Chen",
+    "Shiqiang"
+   ],
+   [
+    "Jiang",
+    "Congcong"
+   ],
+   [
+    "He",
+    "Zhentian"
+   ],
+   [
+    "Yang",
+    "Ping"
+   ]
+  ],
+  "journal": "Plant Biotechnology Journal",
+  "volume": "21",
+  "issue": "5",
+  "page": "893-895",
+  "year": 2023,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/pbi.14204": {
+  "doi": "10.1111/pbi.14204",
+  "title": "Appropriate reduction of importin‐α gene expression enhances yellow dwarf disease resistance in common wheat",
+  "authors": [
+   [
+    "Wang",
+    "Lina"
+   ],
+   [
+    "Zhang",
+    "Kunpu"
+   ],
+   [
+    "Wang",
+    "Zhaohui"
+   ],
+   [
+    "Yang",
+    "Jin"
+   ],
+   [
+    "Kang",
+    "Guozhang"
+   ],
+   [
+    "Liu",
+    "Yan"
+   ],
+   [
+    "You",
+    "Liyuan"
+   ],
+   [
+    "Wang",
+    "Xifeng"
+   ],
+   [
+    "Jin",
+    "Huaibing"
+   ],
+   [
+    "Wang",
+    "Daowen"
+   ],
+   [
+    "Guo",
+    "Tiancai"
+   ]
+  ],
+  "journal": "Plant Biotechnology Journal",
+  "volume": "22",
+  "issue": "3",
+  "page": "572-586",
+  "year": 2024,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/pbi.14312": {
+  "doi": "10.1111/pbi.14312",
+  "title": "CRISPR ‐targeted mutagenesis of mitogen‐activated protein kinase phosphatase 1 improves both immunity and yield in wheat",
+  "authors": [
+   [
+    "Liu",
+    "Saifei"
+   ],
+   [
+    "Zhang",
+    "Fengfeng"
+   ],
+   [
+    "Su",
+    "Jiaxuan"
+   ],
+   [
+    "Fang",
+    "Anfei"
+   ],
+   [
+    "Tian",
+    "Binnian"
+   ],
+   [
+    "Yu",
+    "Yang"
+   ],
+   [
+    "Bi",
+    "Chaowei"
+   ],
+   [
+    "Ma",
+    "Dongfang"
+   ],
+   [
+    "Xiao",
+    "Shunyuan"
+   ],
+   [
+    "Yang",
+    "Yuheng"
+   ]
+  ],
+  "journal": "Plant Biotechnology Journal",
+  "volume": "22",
+  "issue": "7",
+  "page": "1929-1941",
+  "year": 2024,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/pbi.14536": {
+  "doi": "10.1111/pbi.14536",
+  "title": "The E3 ubiquitin ligase TaGW2 facilitates TaSnRK1γ and TaVPS24 degradation to enhance stripe rust susceptibility in wheat",
+  "authors": [
+   [
+    "Li",
+    "Shumin"
+   ],
+   [
+    "Li",
+    "Tian"
+   ],
+   [
+    "Zhang",
+    "Peiyin"
+   ],
+   [
+    "Wang",
+    "Xuemin"
+   ],
+   [
+    "Feng",
+    "Wenxuan"
+   ],
+   [
+    "Zhang",
+    "Yifang"
+   ],
+   [
+    "Chen",
+    "Bin"
+   ],
+   [
+    "Liu",
+    "Yuling"
+   ],
+   [
+    "Zhan",
+    "Gangming"
+   ],
+   [
+    "Hao",
+    "Chenyang"
+   ],
+   [
+    "Zhang",
+    "Xueyong"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Mao",
+    "Hude"
+   ]
+  ],
+  "journal": "Plant Biotechnology Journal",
+  "volume": "23",
+  "issue": "3",
+  "page": "750-765",
+  "year": 2025,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/pbi.70601": {
+  "doi": "10.1111/pbi.70601",
+  "title": "The miR171a ‐ TaSCL6‐1 Module Acts Downstream of miR164 ‐Targeted TaNAC21/22 to Regulate Leaf Rust Resistance in Wheat",
+  "authors": [
+   [
+    "Guo",
+    "Mengjiao"
+   ],
+   [
+    "Liu",
+    "Shujuan"
+   ],
+   [
+    "Pan",
+    "Yuxue"
+   ],
+   [
+    "Huang",
+    "Yilin"
+   ],
+   [
+    "Kong",
+    "Lingqi"
+   ],
+   [
+    "Zhang",
+    "Yinhui"
+   ],
+   [
+    "Liu",
+    "Haixia"
+   ],
+   [
+    "Hou",
+    "Jian"
+   ],
+   [
+    "Liu",
+    "Hongxia"
+   ],
+   [
+    "Zhang",
+    "Xiaoyu"
+   ],
+   [
+    "Zhang",
+    "Xueyong"
+   ],
+   [
+    "Hao",
+    "Chenyang"
+   ],
+   [
+    "Li",
+    "Tian"
+   ]
+  ],
+  "journal": "Plant Biotechnology Journal",
+  "volume": "24",
+  "issue": "6",
+  "page": "3723-3738",
+  "year": 2026,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/pce.15172": {
+  "doi": "10.1111/pce.15172",
+  "title": "Inactivation of a Wheat Ribosomal Silencing Factor Gene TaRsfS Confers Resistance to Both Powdery Mildew and Stripe Rust",
+  "authors": [
+   [
+    "Li",
+    "Ruobing"
+   ],
+   [
+    "Tang",
+    "Yaqi"
+   ],
+   [
+    "Wang",
+    "Qiao"
+   ],
+   [
+    "Zhao",
+    "Bingjie"
+   ],
+   [
+    "Su",
+    "Wenwen"
+   ],
+   [
+    "Wang",
+    "Baotong"
+   ],
+   [
+    "Li",
+    "Qiang"
+   ]
+  ],
+  "journal": "Plant, Cell &amp; Environment",
+  "volume": "48",
+  "issue": "1",
+  "page": "711-727",
+  "year": 2025,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/ppl.12355": {
+  "doi": "10.1111/ppl.12355",
+  "title": "TaMDAR6 acts as a negative regulator of plant cell death and participates indirectly in stomatal regulation during the wheat stripe rust–fungus interaction",
+  "authors": [
+   [
+    "Abou‐Attia",
+    "Mohamed Awaad"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Nashaat Al‐Attala",
+    "Mohamed"
+   ],
+   [
+    "Xu",
+    "Qiang"
+   ],
+   [
+    "Zhan",
+    "Gangming"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ]
+  ],
+  "journal": "Physiologia Plantarum",
+  "volume": "156",
+  "issue": "3",
+  "page": "262-277",
+  "year": 2016,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1111/tpj.13599": {
+  "doi": "10.1111/tpj.13599",
+  "title": "Simultaneous modification of three homoeologs of Ta EDR 1 by genome editing enhances powdery mildew resistance in wheat",
+  "authors": [
+   [
+    "Zhang",
+    "Yunwei"
+   ],
+   [
+    "Bai",
+    "Yang"
+   ],
+   [
+    "Wu",
+    "Guangheng"
+   ],
+   [
+    "Zou",
+    "Shenghao"
+   ],
+   [
+    "Chen",
+    "Yongfang"
+   ],
+   [
+    "Gao",
+    "Caixia"
+   ],
+   [
+    "Tang",
+    "Dingzhong"
+   ]
+  ],
+  "journal": "The Plant Journal",
+  "volume": "91",
+  "issue": "4",
+  "page": "714-724",
+  "year": 2017,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1126/sciadv.adv1760": {
+  "doi": "10.1126/sciadv.adv1760",
+  "title": "Stripe rust fungi hijack a host transcriptional repressor to induce TaSWEET14d for enhanced sugar uptake in wheat",
+  "authors": [
+   [
+    "Zheng",
+    "Peijing"
+   ],
+   [
+    "Yuan",
+    "Pu"
+   ],
+   [
+    "Fang",
+    "Nannan"
+   ],
+   [
+    "Ma",
+    "Xiaoxuan"
+   ],
+   [
+    "Jiang",
+    "Lihua"
+   ],
+   [
+    "Zeng",
+    "Qingdong"
+   ],
+   [
+    "Han",
+    "Dejun"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Liu",
+    "Jie"
+   ]
+  ],
+  "journal": "Science Advances",
+  "volume": "11",
+  "issue": "28",
+  "page": "eadv1760",
+  "year": 2025,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1186/s12870-020-02762-0": {
+  "doi": "10.1186/s12870-020-02762-0",
+  "title": "TaClpS1, negatively regulates wheat resistance against Puccinia striiformis f. sp. tritici",
+  "authors": [
+   [
+    "Yang",
+    "Qian"
+   ],
+   [
+    "Islam",
+    "Md Ashraful"
+   ],
+   [
+    "Cai",
+    "Kunyan"
+   ],
+   [
+    "Tian",
+    "Shuxin"
+   ],
+   [
+    "Liu",
+    "Yan"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ],
+   [
+    "Guo",
+    "Jun"
+   ]
+  ],
+  "journal": "BMC Plant Biology",
+  "volume": "20",
+  "issue": "1",
+  "page": "555",
+  "year": 2020,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1186/s12870-023-04140-y": {
+  "doi": "10.1186/s12870-023-04140-y",
+  "title": "Silencing of the calcium-dependent protein kinase TaCDPK27 improves wheat resistance to powdery mildew",
+  "authors": [
+   [
+    "Yue",
+    "Jie-yu"
+   ],
+   [
+    "Jiao",
+    "Jin-lan"
+   ],
+   [
+    "Wang",
+    "Wen-wen"
+   ],
+   [
+    "Jie",
+    "Xin-rui"
+   ],
+   [
+    "Wang",
+    "Hua-zhong"
+   ]
+  ],
+  "journal": "BMC Plant Biology",
+  "volume": "23",
+  "issue": "1",
+  "page": "134",
+  "year": 2023,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.1186/s12870-024-05843-6": {
+  "doi": "10.1186/s12870-024-05843-6",
+  "title": "A C2H2-type zinc finger protein TaZFP8-5B negatively regulates disease resistance",
+  "authors": [
+   [
+    "Huang",
+    "Lin"
+   ],
+   [
+    "Xie",
+    "Ruijie"
+   ],
+   [
+    "Hu",
+    "Yanling"
+   ],
+   [
+    "Du",
+    "Lilin"
+   ],
+   [
+    "Wang",
+    "Fang"
+   ],
+   [
+    "Zhao",
+    "Xueer"
+   ],
+   [
+    "Huang",
+    "Yanyan"
+   ],
+   [
+    "Chen",
+    "Xuejiao"
+   ],
+   [
+    "Hao",
+    "Ming"
+   ],
+   [
+    "Xu",
+    "Qiang"
+   ],
+   [
+    "Feng",
+    "Lihua"
+   ],
+   [
+    "Wu",
+    "Bihua"
+   ],
+   [
+    "Wei",
+    "Zhenzhen"
+   ],
+   [
+    "Zhang",
+    "Lianquan"
+   ],
+   [
+    "Liu",
+    "Dengcai"
+   ]
+  ],
+  "journal": "BMC Plant Biology",
+  "volume": "24",
+  "issue": "1",
+  "page": "1116",
+  "year": 2024,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.15252/embj.2021110521": {
+  "doi": "10.15252/embj.2021110521",
+  "title": "Barley GRIK1‐SnRK1 kinases subvert a viral virulence protein to upregulate antiviral RNAi and inhibit infection",
+  "authors": [
+   [
+    "Jin",
+    "Huaibing"
+   ],
+   [
+    "Han",
+    "Xinyun"
+   ],
+   [
+    "Wang",
+    "Zhaohui"
+   ],
+   [
+    "Xie",
+    "Yilin"
+   ],
+   [
+    "Zhang",
+    "Kunpu"
+   ],
+   [
+    "Zhao",
+    "Xiaoge"
+   ],
+   [
+    "Wang",
+    "Lina"
+   ],
+   [
+    "Yang",
+    "Jin"
+   ],
+   [
+    "Liu",
+    "Huiyun"
+   ],
+   [
+    "Ji",
+    "Xiang"
+   ],
+   [
+    "Dong",
+    "Lingli"
+   ],
+   [
+    "Zheng",
+    "Hongyuan"
+   ],
+   [
+    "Hu",
+    "Weijuan"
+   ],
+   [
+    "Liu",
+    "Yan"
+   ],
+   [
+    "Wang",
+    "Xifeng"
+   ],
+   [
+    "Zhou",
+    "Xueping"
+   ],
+   [
+    "Zhang",
+    "Yijing"
+   ],
+   [
+    "Qian",
+    "Weiqiang"
+   ],
+   [
+    "Zheng",
+    "Wenming"
+   ],
+   [
+    "Shen",
+    "Qianhua"
+   ],
+   [
+    "Gou",
+    "Mingyue"
+   ],
+   [
+    "Wang",
+    "Daowen"
+   ]
+  ],
+  "journal": "The EMBO Journal",
+  "volume": "41",
+  "issue": "18",
+  "page": "EMBJ2021110521",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3389/fpls.2015.00108": {
+  "doi": "10.3389/fpls.2015.00108",
+  "title": "TaNAC1 acts as a negative regulator of stripe rust resistance in wheat, enhances susceptibility to Pseudomonas syringae, and promotes lateral root development in transgenic Arabidopsis thaliana",
+  "authors": [
+   [
+    "Wang",
+    "Fengtao"
+   ],
+   [
+    "Lin",
+    "Ruiming"
+   ],
+   [
+    "Feng",
+    "Jing"
+   ],
+   [
+    "Chen",
+    "Wanquan"
+   ],
+   [
+    "Qiu",
+    "Dewen"
+   ],
+   [
+    "Xu",
+    "Shichang"
+   ]
+  ],
+  "journal": "Frontiers in Plant Science",
+  "volume": "6",
+  "issue": null,
+  "page": null,
+  "year": 2015,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3389/fpls.2015.01214": {
+  "doi": "10.3389/fpls.2015.01214",
+  "title": "TaADF3, an Actin-Depolymerizing Factor, Negatively Modulates Wheat Resistance Against Puccinia striiformis",
+  "authors": [
+   [
+    "Tang",
+    "Chunlei"
+   ],
+   [
+    "Deng",
+    "Lin"
+   ],
+   [
+    "Chang",
+    "Dan"
+   ],
+   [
+    "Chen",
+    "Shuntao"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ]
+  ],
+  "journal": "Frontiers in Plant Science",
+  "volume": "6",
+  "issue": null,
+  "page": null,
+  "year": 2016,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3389/fpls.2017.00521": {
+  "doi": "10.3389/fpls.2017.00521",
+  "title": "TaDIR1-2, a Wheat Ortholog of Lipid Transfer Protein AtDIR1 Contributes to Negative Regulation of Wheat Resistance against Puccinia striiformis f. sp. tritici",
+  "authors": [
+   [
+    "Ahmed",
+    "Soyed M."
+   ],
+   [
+    "Liu",
+    "Peng"
+   ],
+   [
+    "Xue",
+    "Qinghe"
+   ],
+   [
+    "Ji",
+    "Changan"
+   ],
+   [
+    "Qi",
+    "Tuo"
+   ],
+   [
+    "Guo",
+    "Jia"
+   ],
+   [
+    "Guo",
+    "Jun"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ]
+  ],
+  "journal": "Frontiers in Plant Science",
+  "volume": "8",
+  "issue": null,
+  "page": null,
+  "year": 2017,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3389/fpls.2018.01437": {
+  "doi": "10.3389/fpls.2018.01437",
+  "title": "Silencing of the Wheat Protein Phosphatase 2A Catalytic Subunit TaPP2Ac Enhances Host Resistance to the Necrotrophic Pathogen Rhizoctonia cerealis",
+  "authors": [
+   [
+    "Zhu",
+    "Xiuliang"
+   ],
+   [
+    "Wang",
+    "Yuanyuan"
+   ],
+   [
+    "Su",
+    "Zhenqi"
+   ],
+   [
+    "Lv",
+    "Liangjie"
+   ],
+   [
+    "Zhang",
+    "Zengyan"
+   ]
+  ],
+  "journal": "Frontiers in Plant Science",
+  "volume": "9",
+  "issue": null,
+  "page": "1437",
+  "year": 2018,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3389/fpls.2020.00716": {
+  "doi": "10.3389/fpls.2020.00716",
+  "title": "TaRac6 Is a Potential Susceptibility Factor by Regulating the ROS Burst Negatively in the Wheat–Puccinia striiformis f. sp. tritici Interaction",
+  "authors": [
+   [
+    "Zhang",
+    "Qiong"
+   ],
+   [
+    "Zhang",
+    "Xinmei"
+   ],
+   [
+    "Zhuang",
+    "Rui"
+   ],
+   [
+    "Wei",
+    "Zetong"
+   ],
+   [
+    "Shu",
+    "Weixue"
+   ],
+   [
+    "Wang",
+    "Xiaojie"
+   ],
+   [
+    "Kang",
+    "Zhensheng"
+   ]
+  ],
+  "journal": "Frontiers in Plant Science",
+  "volume": "11",
+  "issue": null,
+  "page": "716",
+  "year": 2020,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3389/fpls.2022.962973": {
+  "doi": "10.3389/fpls.2022.962973",
+  "title": "A transcriptomic-guided strategy used in identification of a wheat rust pathogen target and modification of the target enhanced host resistance to rust pathogens",
+  "authors": [
+   [
+    "Nyamesorto",
+    "Bernard"
+   ],
+   [
+    "Zhang",
+    "Hongtao"
+   ],
+   [
+    "Rouse",
+    "Matthew"
+   ],
+   [
+    "Wang",
+    "Meinan"
+   ],
+   [
+    "Chen",
+    "Xianming"
+   ],
+   [
+    "Huang",
+    "Li"
+   ]
+  ],
+  "journal": "Frontiers in Plant Science",
+  "volume": "13",
+  "issue": null,
+  "page": "962973",
+  "year": 2022,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3389/fpls.2024.1452281": {
+  "doi": "10.3389/fpls.2024.1452281",
+  "title": "A newly identified photosystem II Subunit P gene TaPsbP4A-1 in Triticeae species negatively regulates wheat powdery mildew resistance",
+  "authors": [
+   [
+    "Xu",
+    "Jun"
+   ],
+   [
+    "Wang",
+    "Mengfei"
+   ],
+   [
+    "Ren",
+    "Yueming"
+   ],
+   [
+    "Luo",
+    "Wanglong"
+   ],
+   [
+    "Zhang",
+    "Lu"
+   ],
+   [
+    "Liu",
+    "Shuangwei"
+   ],
+   [
+    "Hu",
+    "Ping"
+   ]
+  ],
+  "journal": "Frontiers in Plant Science",
+  "volume": "15",
+  "issue": null,
+  "page": "1452281",
+  "year": 2024,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3390/ijms21072640": {
+  "doi": "10.3390/ijms21072640",
+  "title": "Histone Deacetylase TaHDT701 Functions in TaHDA6-TaHOS15 Complex to Regulate Wheat Defense Responses to Blumeria graminis f.sp. tritici",
+  "authors": [
+   [
+    "Zhi",
+    "Pengfei"
+   ],
+   [
+    "Kong",
+    "Lingyao"
+   ],
+   [
+    "Liu",
+    "Jiao"
+   ],
+   [
+    "Zhang",
+    "Xiaona"
+   ],
+   [
+    "Wang",
+    "Xiaoyu"
+   ],
+   [
+    "Li",
+    "Haoyu"
+   ],
+   [
+    "Sun",
+    "Maokai"
+   ],
+   [
+    "Li",
+    "Yan"
+   ],
+   [
+    "Chang",
+    "Cheng"
+   ]
+  ],
+  "journal": "International Journal of Molecular Sciences",
+  "volume": "21",
+  "issue": "7",
+  "page": "2640",
+  "year": 2020,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3390/ijms241210224": {
+  "doi": "10.3390/ijms241210224",
+  "title": "Wheat Susceptibility Genes TaCAMTA2 and TaCAMTA3 Negatively Regulate Post-Penetration Resistance against Blumeria graminis forma specialis tritici",
+  "authors": [
+   [
+    "Li",
+    "Mengmeng"
+   ],
+   [
+    "Yang",
+    "Zige"
+   ],
+   [
+    "Liu",
+    "Jiao"
+   ],
+   [
+    "Chang",
+    "Cheng"
+   ]
+  ],
+  "journal": "International Journal of Molecular Sciences",
+  "volume": "24",
+  "issue": "12",
+  "page": "10224",
+  "year": 2023,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3390/ijms25031695": {
+  "doi": "10.3390/ijms25031695",
+  "title": "Wheat Transcriptional Corepressor TaTPR1 Suppresses Susceptibility Genes TaDND1/2 and Potentiates Post-Penetration Resistance against Blumeria graminis forma specialis tritici",
+  "authors": [
+   [
+    "Zhi",
+    "Pengfei"
+   ],
+   [
+    "Gao",
+    "Rongxin"
+   ],
+   [
+    "Chen",
+    "Wanzhen"
+   ],
+   [
+    "Chang",
+    "Cheng"
+   ]
+  ],
+  "journal": "International Journal of Molecular Sciences",
+  "volume": "25",
+  "issue": "3",
+  "page": "1695",
+  "year": 2024,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3390/jof11120876": {
+  "doi": "10.3390/jof11120876",
+  "title": "Wheat DNA Methyltransferase TaMET1 Negatively Regulates Salicylic Acid Biosynthesis to Facilitate Powdery Mildew Susceptibility",
+  "authors": [
+   [
+    "Ge",
+    "Pengkun"
+   ],
+   [
+    "Chen",
+    "Wanzhen"
+   ],
+   [
+    "Liu",
+    "Jiao"
+   ],
+   [
+    "Wang",
+    "Xiaoyu"
+   ],
+   [
+    "Chang",
+    "Cheng"
+   ]
+  ],
+  "journal": "Journal of Fungi",
+  "volume": "11",
+  "issue": "12",
+  "page": "876",
+  "year": 2025,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3390/jof12010068": {
+  "doi": "10.3390/jof12010068",
+  "title": "Wheat SWI3B Subunit of SWI/SNF Chromatin Remodeling Complex Governs Powdery Mildew Susceptibility by Suppressing Salicylic Acid Biosynthesis",
+  "authors": [
+   [
+    "Chen",
+    "Wanzhen"
+   ],
+   [
+    "Fu",
+    "Yixian"
+   ],
+   [
+    "Zhang",
+    "Mengdi"
+   ],
+   [
+    "Zhao",
+    "Wenrui"
+   ],
+   [
+    "Zhi",
+    "Pengfei"
+   ],
+   [
+    "Chang",
+    "Cheng"
+   ]
+  ],
+  "journal": "Journal of Fungi",
+  "volume": "12",
+  "issue": "1",
+  "page": "68",
+  "year": 2026,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3390/microorganisms13122779": {
+  "doi": "10.3390/microorganisms13122779",
+  "title": "Chromatin Remodeler TaSWI3D Controls Wheat Susceptibility to Pathogenic Fungus Blumeria graminis forma specialis tritici",
+  "authors": [
+   [
+    "Fu",
+    "Yixian"
+   ],
+   [
+    "Chen",
+    "Wanzhen"
+   ],
+   [
+    "Zhang",
+    "Mengdi"
+   ],
+   [
+    "Wang",
+    "Xiaoyu"
+   ],
+   [
+    "Chang",
+    "Cheng"
+   ]
+  ],
+  "journal": "Microorganisms",
+  "volume": "13",
+  "issue": "12",
+  "page": "2779",
+  "year": 2025,
+  "type": "journal-article",
+  "updated_by": []
+ },
+ "10.3390/plants12173096": {
+  "doi": "10.3390/plants12173096",
+  "title": "Tae-miR397 Negatively Regulates Wheat Resistance to Blumeria graminis",
+  "authors": [
+   [
+    "Guan",
+    "Yuanyuan"
+   ],
+   [
+    "Wei",
+    "Zhiyuan"
+   ],
+   [
+    "Zhou",
+    "Luyi"
+   ],
+   [
+    "Wang",
+    "Kaige"
+   ],
+   [
+    "Zhang",
+    "Meng"
+   ],
+   [
+    "Song",
+    "Puwen"
+   ],
+   [
+    "Hu",
+    "Ping"
+   ],
+   [
+    "Hu",
+    "Haiyan"
+   ],
+   [
+    "Li",
+    "Chengwei"
+   ]
+  ],
+  "journal": "Plants",
+  "volume": "12",
+  "issue": "17",
+  "page": "3096",
+  "year": 2023,
+  "type": "journal-article",
+  "updated_by": []
+ }
+}

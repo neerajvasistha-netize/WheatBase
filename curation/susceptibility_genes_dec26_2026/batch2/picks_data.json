@@ -1,0 +1,615 @@
+{
+ "10.1007/s00299-013-1501-7": {
+  "doi": "10.1007/s00299-013-1501-7",
+  "pmid": "24013794",
+  "pmcid": null,
+  "title": "Wheat gene TaS3 contributes to powdery mildew susceptibility.",
+  "journal": "Plant Cell Rep",
+  "year": "2013",
+  "abstract": "Identification of TaS3 as a potential susceptibility gene encoding a protein homologous to ULP1 protease in wheat, which may regulate SUMO function facilitating powdery mildew attack. Some plant genes that are required for susceptibilities to certain pathogens are known as susceptibility genes or susceptibility factors, whose loss-of-function mutations can confer the plants resistances. To identify potential susceptibility genes to powdery mildew in wheat, differentially expressed genes in compatible and incompatible interactions between wheat and powdery mildew were examined by the cDNA chip assay. The genes exclusively expressed in the susceptible cultivar were interfered using biolistic transient transformation in wheat epidermal cells. The suppression of gene TaS3 (Triticum aestivum susceptibility) decreased the pathogen penetration by 19%, and its over-expression increased the disease susceptibility. The deduced protein from TaS3 belongs to the putative ubiquitin-like protease 1 peptidase domain family. Subcellular localization studies revealed that its protein was accumulated in the nucleus. Quantitative real-time polymerase chain reaction analysis revealed that TaS3 transcript was significantly induced in the compatible host. This suggests that TaS3 is a potential susceptible gene and its function may be related to regulate SUMO functions."
+ },
+ "10.1007/s00438-020-01746-x": {
+  "doi": "10.1007/s00438-020-01746-x",
+  "pmid": "33245431",
+  "pmcid": null,
+  "title": "TaNAC35 acts as a negative regulator for leaf rust resistance in a compatible interaction between common wheat and Puccinia triticina.",
+  "journal": "Mol Genet Genomics",
+  "year": "2021",
+  "abstract": "NAC (NAM, AFAT1/2, and CUC2) transcription factors play important roles in plant growth and in resistance to abiotic and biotic stresses. Here, we show that the TaNAC35 gene negatively regulates leaf rust resistance in the wheat line Thatcher\u2009+\u2009Lr14b (TcLr14b) when challenged with a virulent isolate of Puccinia triticina (Pt). The TaNAC35 gene was cloned from this line, and blastp results showed that its open reading frame (ORF) was 96.16% identical to the NAC35-like sequence reported from Aegilops tauschii, and that it encoded a protein with 387 amino acids (aa) including a conserved NAM domain with 145\u00a0aa at the N-terminal alongside the transcriptional activation domain with 220\u00a0aa in the C-terminal. Yeast-one-hybrid analysis proved that the C-terminal of the TaNAC35 protein was responsible for transcriptional activation. A 250-bp fragment from the 3'-end of this target gene was introduced to a BSMV-VIGS vector and used to infect the wheat line Thatcher\u2009+\u2009Lr14b (TcLr14b). The BSMV-VIGS/TaNAC35-infected plant material showed enhanced resistance (infection type \"1\") to Pt pathotype THTT, which was fully virulent (infection type \"4\") on BSMV-VIGS only infected TcLr14b plants. Histological studies showed that inhibition of TaNAC35 reduced the formation of haustorial mother cells (HMC) and mycelial growth, implying that the TaNAC35 gene plays a negative role in the response of TcLr14b to Pt pathotype THTT. These results provide molecular insight into the interaction between Pt and its wheat host, and identify a potential target for engineering resistance in wheat to this damaging pathogen."
+ },
+ "10.1007/s10142-025-01751-6": {
+  "doi": "10.1007/s10142-025-01751-6",
+  "pmid": "41219611",
+  "pmcid": null,
+  "title": "CRISPR-Cas9 based editing of the susceptibility allele TaLr34 enhances leaf rust resistance in bread wheat without yield penalty.",
+  "journal": "Funct Integr Genomics",
+  "year": "2025",
+  "abstract": "Wheat (Triticum aestivum L.) is widely grown and consumed cereal crop around the world, but most wheat-producing regions suffer from rust diseases, especially stripe and leaf rust, which has caused a devastating global pandemic and severely reduced grain yields. The most effective way to control rust problem in wheat is to sow and breed durable, rust resistant wheat varieties. Conventional breeding for disease-resistant crops primarily relies on resistance (R) genes; however, the effectiveness of R gene-mediated resistance is often compromised by mutations in the pathogen. In this study, we employed CRISPR-Cas9-based genome editing as an advanced breeding tool to enhance rust resistance in the bread wheat cultivar Galaxy-13 by knocking out the homologs of the susceptibility allele TaLr34, specifically targeting the conserved regions within exon 11. Out of 21 transformed plants, five carried successful editing and exhibited resistance to moderate resistance against leaf rust. The TaLr34 mutants were evaluated for leaf rust resistance under both glasshouse and field conditions over three consecutive growing seasons at multiple geographical locations. Our results demonstrate that CRISPR-Cas9-mediated knockout of TaLr34 provides a robust strategy for achieving durable leaf rust resistance in the high-yielding elite wheat cultivar Galaxy-13 without compromising grain yield and agronomic performance."
+ },
+ "10.1007/s44154-025-00244-7": {
+  "doi": "10.1007/s44154-025-00244-7",
+  "pmid": "40522535",
+  "pmcid": "PMC12170496",
+  "title": "Cellulose synthase TaCESA7 negatively regulates wheat resistance to stripe rust by reducing cell wall lignification.",
+  "journal": "Stress Biol",
+  "year": "2025",
+  "abstract": "Cellulose is synthesized by cellulose synthases (CESAs) in plasma membrane-localized complexes, which act as a central component of the cell wall and influence plant growth and defense responses. Puccinia striiformis f. sp. tritici (Pst) is an airborne fungus that causes stripe rust to seriously endanger wheat production. In this study, a CESA gene, TaCESA7, was identified to be significantly up-regulated during Pst infection in wheat (Triticum aestivum L.). TaCESA7 was localized on the plasma membrane in dimeric form, and the dimers interact to assemble into CESA complexes. Stable overexpression of TaCESA7 weakened the resistance of wheat to Pst. Knockdown of TaCESA7 by RNA interference (RNAi) and virus-induced gene silencing led to restricted hyphal spread, increased necrotic area, and simultaneously promotes reactive oxygen species (ROS) accumulation and the expression of pathogenesis-related (PR) genes. Transcriptome analysis of TaCESA7-RNAi plants revealed that the up-regulated genes were significantly enriched in the phenylpropanoid biosynthesis and plant-pathogen interaction pathways. Moreover, silencing TaCESA7 promoted the deposition of lignin and the expression of genes related to lignin synthesis. CRISPR-Cas9-mediated inactivation of TaCESA7 in wheat could confer broad-spectrum resistance against Pst without affecting agronomic traits. These findings provide valuable candidate gene resources and guidance for molecular breeding to improve the resistance of wheat to fungal disease.",
+  "fulltext_len": 63581
+ },
+ "10.1016/j.cell.2022.06.027": {
+  "doi": "10.1016/j.cell.2022.06.027",
+  "pmid": "35839760",
+  "pmcid": null,
+  "title": "Inactivation of a wheat protein kinase gene confers broad-spectrum resistance to rust fungi.",
+  "journal": "Cell",
+  "year": "2022",
+  "abstract": "Wheat crops are frequently devastated by pandemic stripe rust caused by Puccinia striiformis f. sp. tritici (Pst). Here, we identify and characterize a wheat receptor-like cytoplasmic kinase gene, TaPsIPK1, that confers susceptibility to this pathogen. PsSpg1, a secreted fungal effector vital for Pst virulence, can bind TaPsIPK1, enhance its kinase activity, and promote its nuclear localization, where it phosphorylates the transcription factor TaCBF1d for gene regulation. The phosphorylation of TaCBF1d switches its transcriptional activity on the downstream genes. CRISPR-Cas9 inactivation of TaPsIPK1 in wheat confers broad-spectrum resistance against Pst without impacting important agronomic traits in two years of field tests. The disruption of TaPsIPK1 leads to immune priming without constitutive activation of defense responses. Taken together, TaPsIPK1 is a susceptibility gene known to be targeted by rust effectors, and it has great potential for developing durable resistance against rust by genetic modifications."
+ },
+ "10.1016/j.chom.2024.04.002": {
+  "doi": "10.1016/j.chom.2024.04.002",
+  "pmid": "38657607",
+  "pmcid": null,
+  "title": "A phase-separated protein hub modulates resistance to Fusarium head blight in wheat.",
+  "journal": "Cell Host Microbe",
+  "year": "2024",
+  "abstract": "Fusarium head blight (FHB) is a devastating wheat disease. Fhb1, the most widely applied genetic locus for FHB resistance, is conferred by TaHRC of an unknown mode of action. Here, we show that TaHRC alleles distinctly drive liquid-liquid phase separation (LLPS) within a proteinaceous complex, determining FHB susceptibility or resistance. TaHRC-S (susceptible) exhibits stronger LLPS ability than TaHRC-R (resistant), and this distinction is further intensified by fungal mycotoxin deoxynivalenol, leading to opposing FHB symptoms. TaHRC recruits a protein class with intrinsic LLPS potentials, referred to as an \"HRC-containing hub.\" TaHRC-S drives condensation of hub components, while TaHRC-R comparatively suppresses hub condensate formation. The function of TaSR45a splicing factor, a hub member, depends on TaHRC-driven condensate state, which in turn differentially directs alternative splicing, switching between susceptibility and resistance to wheat FHB. These findings reveal a mechanism for FHB spread within a spike and shed light on the roles of complex condensates in controlling plant disease."
+ },
+ "10.1016/j.plantsci.2021.110937": {
+  "doi": "10.1016/j.plantsci.2021.110937",
+  "pmid": "34134844",
+  "pmcid": null,
+  "title": "The small GTP-binding protein TaRop10 interacts with TaTrxh9 and functions as a negative regulator of wheat resistance against the stripe rust.",
+  "journal": "Plant Sci",
+  "year": "2021",
+  "abstract": "Small GTP-binding proteins, also known as ROPs (Rho of Plants), are a subfamily of the Ras superfamily of signaling G-proteins and are required for numerous signaling processes, ranging from growth and development to biotic and abiotic signaling. In this study, we cloned and characterized wheat TaRop10, a homolog of Arabidopsis ROP10 and member of the class II ROP, and uncovered a role for TaRop10 in wheat response to Puccinia striiformis f. sp. tritici (Pst). TaRop10 was downregulated by actin depolymerization and was observed to be differentially induced by abiotic stress and the perception of plant hormones. A combination of yeast two-hybrid and bimolecular fluorescence complementation assays revealed that TaRop10 interacted with a h-type thioredoxin (TaTrxh9). Knocking-down of TaRop10 and TaTrxh9 was performed using the BSMV-VIGS (barley stripe mosaic virus-based virus-induced gene silencing) technique and revealed that TaRop10 and TaTrxh9 play a role in the negative regulation of defense signaling in response to Pst infection. In total, the data presented herein further illuminate our understanding of how intact plant cells accommodate fungal infection structures, and furthermore, support the function of TaRop10 and TaTrxh9 in negative modulation of defense signaling in response to stripe rust infection."
+ },
+ "10.1016/j.plantsci.2025.112758": {
+  "doi": "10.1016/j.plantsci.2025.112758",
+  "pmid": "40939867",
+  "pmcid": null,
+  "title": "Genome-wide identification of TGA transcription factors in wheat and the TaTGA13 negatively modulates stripe rust resistance.",
+  "journal": "Plant Sci",
+  "year": "2026",
+  "abstract": "TGA transcription factors are critical regulators of plant disease resistance, primarily through reactive oxygen species signaling. While extensively studied in model plants, the evolutionary relationships and functional roles of TGA TFs in hexaploid wheat (Triticum aestivum), particularly concerning pathogen resistance, remain poorly characterized. This study conducted a genome-wide identification of wheat TGA genes, identifying 38 TaTGAs phylogenetically classified into four groups. Analyses revealed conserved chromosomal locations, gene structures, motifs, and promoter cis-elements linked to hormones/stress. Expression profiling under Puccinia striiformis f. sp. tritici (Pst) infection identified 12 differentially expressed TaTGAs, with TaTGA13 significantly upregulated. Functional validation using virus-induced gene silencing (VIGS) demonstrated that TaTGA13 knockdown enhanced stripe rust resistance, identifying it as a negative regulator. This role was further supported by polymorphism and haplotype analysis of genome-wide association study (GWAS) data. Yeast two-hybrid (Y2H) assay confirmed specific protein interactions for TaTGA13. Our findings provide the first comprehensive analysis of the TGA family in wheat, revealing evolutionary conservation and establishing TaTGA13 as a susceptibility factor. This work offers a novel target for breeding resistant cultivars and a foundation for mining wheat resistance genes."
+ },
+ "10.1016/j.plaphy.2013.07.009": {
+  "doi": "10.1016/j.plaphy.2013.07.009",
+  "pmid": "23933226",
+  "pmcid": null,
+  "title": "Wheat zinc finger protein TaLSD1, a negative regulator of programmed cell death, is involved in wheat resistance against stripe rust fungus.",
+  "journal": "Plant Physiol Biochem",
+  "year": "2013",
+  "abstract": "Genetic characterization of the Arabidopsis lesion simulating disease 1 (lsd1) mutant, a lesion mimic mutant (LMM), has revealed the essential role of AtLSD1 in the negative regulation of cell death and disease resistance. The three zinc-finger motifs found in AtLSD1 revealed a novel plant-specific gene family, whose members are significantly related to programmed cell death (PCD). In this study, we characterized a functional homologue to AtLSD1, TaLSD1, in the wheat-stripe rust fungus pathosystem. The expression of TaLSD1 was differentially induced during incompatible and compatible interactions between wheat and Puccinia striiformis f. sp. tritici (Pst) and was up-regulated by oxidative stress generated by methyl viologen (MV). TaLSD1 was found to be predominately localized in the nucleus of onion epidermal cell. Transient overexpression assays in Nicotiana benthamiana demonstrated that TaLSD1 partially inhibited programmed cell death triggered by a mouse Bax protein, whereas expression of TaLSD1 alone had no influence on the phenotype of tobacco. Knocking down the expression of TaLSD1 through virus-induced gene silencing (VIGS) increased wheat resistance against Pst accompanied by an enhanced hypersensitive response (HR), an increase in PR1 gene expression and a reduction in Pst hyphal growth. Our results suggest that TaLSD1 functions negatively in regulating the plant hypersensitive cell death and is involved in disease resistance of wheat against the stripe rust pathogen."
+ },
+ "10.1016/j.plaphy.2013.12.015": {
+  "doi": "10.1016/j.plaphy.2013.12.015",
+  "pmid": "24448320",
+  "pmcid": null,
+  "title": "TaMDHAR4, a monodehydroascorbate reductase gene participates in the interactions between wheat and Puccinia striiformis f. sp. tritici.",
+  "journal": "Plant Physiol Biochem",
+  "year": "2014",
+  "abstract": "Reactive oxygen species (ROS) in plants are induced in various cellular compartments upon pathogen infection and act as an early signal during plant-pathogen interactions. Monodehydroascorbate reductase (MDHAR) is involved in plant disease resistance through the regulation of the ROS level via the ascorbate-glutathione (AsA-GSH) cycle. In this study, TaMDHAR4 was firstly isolated from wheat cultivar Suwon 11, and this protein exhibits high similarity to MDHAR proteins from other plant species. Bioinformatics analyses indicated that TaMDHAR4 contains typical structural features, such as mPTS-like sequences in the C-terminal extension and trans-membrane domain followed by five basic arginine residues (-RKRRR), which predicted that this protein may be localized in the peroxisome. qRT-PCR analyses demonstrated that TaMDHAR4 could be induced by various exogenous hormones, such as ABA, MeJA, and ETH. TaMDHAR4 is sharply down-regulated at 12 and 18 hpi only in wheat leaves challenged with Puccinia striiformis f. sp. tritici (Pst) race CYR23 and induced at 48 hpi with both Pst races CYR23 and CYR31. SOD and APX injection analyses demonstrated that TaMDHAR4 may be involved in the interaction between wheat and Pst through the regulation of its expression. Moreover, the knockdown of TaMDHAR4 through virus-induced gene silencing (VIGS) enhanced the wheat resistance to Pst by inhibiting sporulation in the compatible interaction. Histological observations also demonstrated that silenced wheat resulted in an increased proportion of necrotic area at the infection sites and suppressed Pst hypha elongation. The study provided novel insights into the molecular functions of TaMDHAR4 during plant-pathogen interactions."
+ },
+ "10.1021/acs.jafc.6c05000": {
+  "doi": "10.1021/acs.jafc.6c05000",
+  "pmid": "42269141",
+  "pmcid": null,
+  "title": "Cross-Talk Between a Nematode Effector-Targeted Metabolic Enzyme and a Lectin Receptor Kinase Regulates Wheat Immunity.",
+  "journal": "J Agric Food Chem",
+  "year": "2026",
+  "abstract": "The cereal cyst nematode (Heterodera avenae) is an obligate plant parasite that severely threatens wheat production. Previous studies have shown that its secreted effector HaGLAND5, suppresses host immunity and promotes nematode parasitism by enhancing acetylation at lysine 39 of TaEMB3003, the E2 subunit of the wheat pyruvate dehydrogenase complex. However, how this molecular interaction precisely regulates the immune response remains unclear. In this study, we identified a wheat L-type lectin receptor kinase, TaLecRK-S.4, and demonstrated its interaction with TaEMB3003. Genetic analyses showed that overexpression of TaLecRK-S.4 enhanced wheat resistance to H. avenae, whereas knockdown of its expression increased susceptibility. Notably, HaGLAND5-triggered acetylation of TaEMB3003 induced a significant decrease in the protein accumulation of both TaEMB3003 and TaLecRK-S.4. Our findings suggest a potential reciprocal regulatory model driven by the TaEMB3003-TaLecRK-S.4 interaction, elucidating how nematode effector reprograms host signaling networks to transmit metabolic perturbation into sustained suppression of PTI. This work provides new insights into plant interactions with obligate parasitic nematodes."
+ },
+ "10.1038/ncomms3070": {
+  "doi": "10.1038/ncomms3070",
+  "pmid": "23792912",
+  "pmcid": null,
+  "title": "Wheat Mds-1 encodes a heat-shock protein and governs susceptibility towards the Hessian fly gall midge.",
+  "journal": "Nat Commun",
+  "year": "2013",
+  "abstract": "Gall midges induce formation of host nutritive cells and alter plant metabolism to utilize host resources. Here we show that the gene Mayetiola destructor susceptibility-1 on wheat chromosome 3AS encodes a small heat-shock protein and is a major susceptibility gene for infestation of wheat by the gall midge M. destructor, commonly known as the Hessian fly. Transcription of Mayetiola destructor susceptibility-1 and its homoeologs increases upon insect infestation. Ectopic expression of Mayetiola destructor susceptibility-1 or induction by heat shock suppresses resistance of wheat mediated by the resistance gene H13 to Hessian fly. Silencing of Mayetiola destructor susceptibility-1 by RNA interference confers immunity to all Hessian fly biotypes on normally susceptible wheat genotypes. Mayetiola destructor susceptibility-1-silenced plants also show reduced lesion formation due to infection by the powdery mildew fungus Blumeria graminis f. sp. tritici. Modification of susceptibility genes may provide broad and durable sources of resistance to Hessian fly, B. graminis f. sp. tritici, and other pests."
+ },
+ "10.1038/s41477-026-02324-6": {
+  "doi": "10.1038/s41477-026-02324-6",
+  "pmid": "42362774",
+  "pmcid": null,
+  "title": "N-myristoylation-mediated shuttling of TaMP from plasma membrane to chloroplasts increases wheat susceptibility to rust fungi.",
+  "journal": "Nat Plants",
+  "year": "2026",
+  "abstract": "Chloroplasts are significant generators of reactive oxygen species and are crucial for plant immunity. However, how these subcellular organelles detect external stimuli and initiate specific immune responses remains largely unknown. Here we identified a plasma membrane (PM)-anchored N-myristoylated protein, TaMP, which detaches from the PM and relocalizes to chloroplasts upon exposure to pathogen-associated molecular patterns. We also uncovered a secreted protease from the rust fungus, Puccinia striiformis f. sp. tritici, that hijacks and promotes TaMP relocalization, increasing wheat susceptibility to rust fungus. In chloroplasts, TaMP interacts with TaClpS1, an adaptor subunit of the Clp protease complex. TaMP-TaClpS1 interaction enhances TaClpS1 binding to TaGluTR, promoting its degradation. Critically, TaGluTR positively regulates wheat stripe rust resistance by increasing accumulation of tetrapyrrole intermediates and enhancing retrograde signalling. However, TaMP attenuates TaGluTR function by promoting its degradation, ultimately impairing wheat resistance to pathogens. Overall, this study reveals a novel and specific susceptibility mechanism in which a rust fungus effector triggers the relocalization of a host protein from the PM to the chloroplasts to suppress organellar immune functions."
+ },
+ "10.1038/s41588-019-0425-8": {
+  "doi": "10.1038/s41588-019-0425-8",
+  "pmid": "31182809",
+  "pmcid": null,
+  "title": "A deletion mutation in TaHRC confers Fhb1 resistance to Fusarium head blight in wheat.",
+  "journal": "Nat Genet",
+  "year": "2019",
+  "abstract": "Fusarium head blight (FHB), which is mainly caused by Fusarium graminearum, is a destructive wheat disease that threatens global wheat production. Fhb1, a quantitative trait locus discovered in Chinese germplasm, provides the most stable and the largest effect on FHB resistance in wheat. Here we show that TaHRC, a gene that encodes a putative histidine-rich calcium-binding protein, is the key determinant of Fhb1-mediated resistance to FHB. We demonstrate that TaHRC encodes a nuclear protein conferring FHB susceptibility and that a deletion spanning the start codon of this gene results in FHB resistance. Identical sequences of the TaHRC-R allele in diverse accessions indicate that Fhb1 had a single origin, and phylogenetic and haplotype analyses suggest that the TaHRC-R allele most likely originated from a line carrying the Dahongpao haplotype. This discovery opens a new avenue to improve FHB resistance in wheat, and possibly in other cereal crops, by manipulating TaHRC sequence through bioengineering approaches."
+ },
+ "10.1038/s41598-018-36385-1": {
+  "doi": "10.1038/s41598-018-36385-1",
+  "pmid": "30679453",
+  "pmcid": "PMC6345913",
+  "title": "TaCAMTA4, a Calmodulin-Interacting Protein, Involved in Defense Response of Wheat to Puccinia triticina.",
+  "journal": "Sci Rep",
+  "year": "2019",
+  "abstract": "Leaf rust caused by Puccinia triticina is one of the main diseases affecting wheat (Triticum aestivum) production worldwide. Calmodulin (CaM) was found involved in the early stage of signal transduction pathway in response to P. triticina in wheat. To study the function and molecular mechanism of calmodulin (CaM) in signal transduction of wheat against P. triticina, we cloned a putative calmodulin-binding transcription activator (TaCAMTA4), and characterized its molecular structure and functions by using the CaM-encoding gene (TaCaM4-1) as a bait to screen the cDNA library from P. triticina infected wheat leaves. The open reading frame of TaCAMTA4 was 2505\u2009bp encoding a protein of 834 aa, which contained all the four conserved domains of family (CG-1 domain, TIG domain, ANK repeats and CaM-binding domain). TaCaM4-1 bound to TaCAMTA4 by the C-terminal CaM-binding domain in Ca2+-dependent manner in the electrophoretic mobility shift assay (EMSA). Bimolecular fluorescence complementation (BiFC) analysis indicated that the interaction of TaCAMTA4 and TaCaM4-1 took place in the cytoplasm and nucleus of epidermal leaf cells in N. benthamiana. The expression level of TaCAMTA4 genes was down-regulated in incompatible combination after P. triticina infection. Furthermore, virus-induced gene silencing (VIGS)-based knockdown of TaCAMTA4 and disease assays verified that silencing of TaCAMTA4 resulted in enhanced resistance to P. triticina race 165. These results suggested that TaCAMTA4 function as negative regulator of defense response against P. triticina.",
+  "fulltext_len": 31608
+ },
+ "10.1038/srep26946": {
+  "doi": "10.1038/srep26946",
+  "pmid": "27230563",
+  "pmcid": "PMC4882554",
+  "title": "TaMCA1, a regulator of cell death, is important for the interaction between wheat and Puccinia striiformis.",
+  "journal": "Sci Rep",
+  "year": "2016",
+  "abstract": "Metacaspase orthologs are conserved in fungi, protozoa and plants, however, their roles in plant disease resistance are largely unknown. In this study, we identified a Triticum aestivum metacaspase gene, TaMCA1, with three copies located on chromosomes 1A, 1B and 1D. The TaMCA1 protein contained typical structural features of type I metacaspases domains, including an N-terminal pro-domain. Transient expression analyses indicated that TaMCA1 was localized in cytosol and mitochondria. TaMCA1 exhibited no caspase-1 activity in vitro, but was able to inhibit cell death in tobacco and wheat leaves induced by the mouse Bax gene. In addition, the expression level of TaMCA1 was up-regulated following challenge with the Puccinia striiformis f. sp. tritici (Pst). Knockdown of TaMCA1 via virus-induced gene silencing (VIGS) enhanced plant disease resistance to Pst, and the accumulation of hydrogen peroxide (H2O2). Further study showed that TaMCA1 decreased yeast cell resistance similar to the function of yeast metacaspase, and there was no interaction between TaMCA1 and TaLSD1. Based on these combined results, we speculate that TaMCA1, a regulator of cell death, is important during the compatible interaction of wheat and Pst.",
+  "fulltext_len": 34905
+ },
+ "10.1093/plcell/koab049": {
+  "doi": "10.1093/plcell/koab049",
+  "pmid": "33565586",
+  "pmcid": "PMC8254495",
+  "title": "The branched-chain amino acid aminotransferase TaBCAT1 modulates amino acid metabolism and positively regulates wheat rust susceptibility.",
+  "journal": "Plant Cell",
+  "year": "2021",
+  "abstract": "Plant pathogens suppress defense responses to evade recognition and promote successful colonization. Although identifying the genes essential for pathogen ingress has traditionally relied on screening mutant populations, the post-genomic era provides an opportunity to develop novel approaches that accelerate identification. Here, RNA-seq analysis of 68 pathogen-infected bread wheat (Triticum aestivum) varieties, including three (Oakley, Solstice and Santiago) with variable levels of susceptibility, uncovered a branched-chain amino acid aminotransferase (termed TaBCAT1) as a positive regulator of wheat rust susceptibility. We show that TaBCAT1 is required for yellow and stem rust infection and likely functions in branched-chain amino acid (BCAA) metabolism, as TaBCAT1 disruption mutants had elevated BCAA levels. TaBCAT1 mutants also exhibited increased levels of salicylic acid (SA) and enhanced expression of associated defense genes, indicating that BCAA regulation, via TaBCAT1, has a key role in SA-dependent defense activation. We also identified an association between the levels of BCAAs and resistance to yellow rust infection in wheat. These findings provide insight into SA-mediated defense responses in wheat and highlight the role of BCAA metabolism in the defense response. Furthermore, TaBCAT1 could be manipulated to potentially provide resistance to two of the most economically damaging diseases of wheat worldwide.",
+  "fulltext_len": 72179
+ },
+ "10.1093/plcell/koac001": {
+  "doi": "10.1093/plcell/koac001",
+  "pmid": "34999846",
+  "pmcid": "PMC9048928",
+  "title": "Transcriptional repression of TaNOX10 by TaWRKY19 compromises ROS generation and enhances wheat susceptibility to stripe rust.",
+  "journal": "Plant Cell",
+  "year": "2022",
+  "abstract": "Reactive oxygen species (ROS) are vital for plant immunity and regulation of their production is crucial for plant health. While the mechanisms that elicit ROS production have been relatively well studied, those that repress ROS generation are less well understood. Here, via screening Brachypodium distachyon RNA interference mutants, we identified BdWRKY19 as a negative regulator of ROS generation whose knockdown confers elevated resistance to the rust fungus Puccinia brachypodii. The three wheat paralogous genes TaWRKY19 are induced during infection by virulent P. striiformis f. sp. tritici (Pst) and have partially redundant roles in resistance. The stable overexpression of TaWRKY19 in wheat increased susceptibility to an avirulent Pst race, while mutations in all three TaWRKY19 copies conferred strong resistance to Pst by enhancing host plant ROS accumulation. We show that TaWRKY19 is a transcriptional repressor that binds to a W-box element in the promoter of TaNOX10, which encodes an NADPH oxidase and is required for ROS generation and host resistance to Pst. Collectively, our findings reveal that TaWRKY19 compromises wheat resistance to the fungal pathogen and suggest TaWRKY19 as a potential target to improve wheat resistance to the commercially important wheat stripe rust fungus.",
+  "fulltext_len": 1467
+ },
+ "10.1093/plcell/koag021": {
+  "doi": "10.1093/plcell/koag021",
+  "pmid": "41637569",
+  "pmcid": null,
+  "title": "The rust effector PstCFEM2 manipulates TaHA2- and TaCIPK9-mediated apoplastic acidification to promote wheat susceptibility.",
+  "journal": "Plant Cell",
+  "year": "2026",
+  "abstract": "Apoplastic acidification represents a pivotal mechanism in the co-evolutionary dynamics between plants and pathogens. However, the mechanisms underlying this process remain largely uncharacterized. In this study, we unveil a mechanism by which the stripe rust fungal (Puccinia striiformis f. sp. tritici; Pst) effector manipulates plasma membrane (PM) H+-ATPases to promote apoplastic acidification and attenuate host immune responses. We identified a wheat (Triticum aestivum) PM H+-ATPase (TaHA2) as a key regulator of apoplastic pH and defense responses to Pst infection. The overexpression of TaHA2 exacerbated apoplastic acidification and Pst susceptibility, whereas the CRISPR-Cas9-mediated inactivation of TaHA2 in wheat conferred broad-spectrum resistance against multiple rust pathogens without compromising agronomic traits. Mechanistically, we found that the wheat calcineurin B-like interacting protein kinase 9 (TaCIPK9) phosphorylates TaHA2 at Ser-933, triggering intramolecular interactions between its C-terminal autoinhibitory domain and the central loop, thereby suppressing TaHA2 activity. Conversely, the CFEM (common in fungal extracellular membrane)-containing Pst effector PstCFEM2 competitively binds to the C-terminus of TaHA2, disrupting TaCIPK9-mediated phosphorylation and relieving autoinhibition. This effector-driven activation of TaHA2 amplifies apoplastic acidification and stomatal opening, ultimately dampening plant immunity. Our findings reveal a mechanism by which pathogens promote infection by subverting host pH regulation and provide a theoretical framework for engineering disease resistance through the manipulation of susceptibility genes."
+ },
+ "10.1093/plphys/kiac112": {
+  "doi": "10.1093/plphys/kiac112",
+  "pmid": "35285499",
+  "pmcid": "PMC9237720",
+  "title": "TaBln1, a member of the Blufensin family, negatively regulates wheat resistance to stripe rust by reducing Ca2+ influx.",
+  "journal": "Plant Physiol",
+  "year": "2022",
+  "abstract": "Blufensin1 (Bln1) has been identified as a susceptibility factor of basal defense mechanisms which is unique to the cereal grain crops barley (Hordeum vulgare), wheat (Triticum aestivum), rice (Oryza sativa), and rye (Secale cereale). However, the molecular mechanisms through which Bln1 regulates the wheat immune response are poorly understood. In this study, we found that TaBln1 was significantly induced by Puccinia striiformis f. sp. tritici (Pst) virulent race CYR31 infection. Knockdown of TaBln1 expression by virus-induced gene silencing reduced Pst growth and development, and enhanced the host defense response. In addition, TaBln1 was found to physically interact with a calmodulin, TaCaM3, on the plasma membrane. Silencing TaCaM3 with virus-induced gene silencing increased fungal infection areas and sporulation and reduced wheat resistance to the Pst avirulent race CYR23 (incompatible interaction) and virulent race CYR31 (compatible interaction). Moreover, we found that the accumulation of TaCaM3 transcripts could be induced by treatment with chitin but not flg22. Silencing TaCaM3 decreased the calcium (Ca2+) influx induced by chitin, but silencing TaBln1 increased the Ca2+ influx in vivo using a noninvasive micro-test technique. Taken together, we identified the wheat susceptibility factor TaBln1, which interacts with TaCaM3 to impair Ca2+ influx and inhibit plant defenses.",
+  "fulltext_len": 57871
+ },
+ "10.1093/plphys/kiac352": {
+  "doi": "10.1093/plphys/kiac352",
+  "pmid": "35900181",
+  "pmcid": "PMC9614457",
+  "title": "TaHRC suppresses the calcium-mediated immune response and triggers wheat Fusarium head blight susceptibility.",
+  "journal": "Plant Physiol",
+  "year": "2022",
+  "abstract": "A wild-type allele of TaHRC suppresses the calcium-mediated immune response to Fusarium graminearum infection and facilitates the spread of Fusarium head blight disease symptoms within a wheat spike.",
+  "fulltext_len": 314
+ },
+ "10.1093/plphys/kiae443": {
+  "doi": "10.1093/plphys/kiae443",
+  "pmid": "39189546",
+  "pmcid": null,
+  "title": "TaCAMTA4 negatively regulates H2O2-dependent wheat leaf rust resistance by activating catalase 1 expression.",
+  "journal": "Plant Physiol",
+  "year": "2024",
+  "abstract": "Leaf rust, caused by Puccinia triticina Erikss. (Pt), is a serious disease threatening wheat (Triticum aestivum L.) production worldwide. Hydrogen peroxide (H2O2) triggered by Pt infection in resistant wheat cultivars cause oxidative damage directly to biomolecules or is activated by calcium signaling and mediates the hypersensitive response. Calmodulin-binding transcriptional activator 4 (TaCAMTA4) has been reported to negatively regulate wheat resistance to Pt. In this study, we found that TaCAMTA4 was induced by Pt race 165 in its compatible host harboring the Pt-resistant locus Lr26, TcLr26, and silencing of TaCAMTA4 increased local H2O2 accumulation and Pt resistance. Subcellular localization and autoactivation tests revealed that TaCAMTA4 is a nucleus-localized transcriptional activator. Furthermore, 4 DNA motifs recognized by TaCAMTA4 were identified by transcription factor-centered Y1H. Through analyzing the transcriptome database, 4 gene clusters were identified, each containing a different DNA motif on each promoter. Among them, the expression of catalase 1 (TaCAT1) with motif-1 was highly induced in the compatible interaction and was decreased when TaCAMTA4 was silenced. The results of electrophoretic mobility shift assay, ChIP-qPCR, and RT-qPCR further showed that TaCAMTA4 directly bound motif-1 in the TaCAT1 promoter. Furthermore, silencing of TaCAT1 resulted in enhanced resistance to Pt and increased local H2O2 accumulation in wheat, which is consistent with that of TaCAMTA4. Since calmodulin-binding transcription activators are Ca2+ sensors and catalases catalyze the decomposition of H2O2, we hypothesize that Ca2+ regulates the plant immune networks that are controlled by H2O2 and implicate a potential mechanism for Pt to suppress resistance by inducing the expression of the TaCAMTA4-TaCAT1 module, which consequently enhances H2O2 scavenging and attenuates H2O2-dependent resistance."
+ },
+ "10.1093/plphys/kiaf257": {
+  "doi": "10.1093/plphys/kiaf257",
+  "pmid": "40516102",
+  "pmcid": null,
+  "title": "The transcription factor TaWRKY27 confers enhanced stripe rust susceptibility by facilitating auxin accumulation in wheat.",
+  "journal": "Plant Physiol",
+  "year": "2025",
+  "abstract": "Many pathogens exploit host susceptibility genes to facilitate their colonization. The disruption of these susceptibility genes holds the potential to confer broad-spectrum and robust disease resistance, offering a promising crop improvement strategy. However, little is known about the molecular mechanisms by which susceptibility genes suppress host immunity. In this study, we identified a transcription factor in wheat (Triticum aestivum L.), TaWRKY27, that was substantially induced during Puccinia striiformis f. sp. tritici (Pst) infection. TaWRKY27 is a nucleus-localized transcriptional activator. TaWRKY27 downregulation in wheat conferred increased Pst resistance, while TaWRKY27 overexpression substantially decreased Pst resistance and increased auxin accumulation. Notably, auxin application to wheat leaves suppressed the expression of defense-related genes. Additionally, integrated DNA affinity purification sequencing (DAP-seq) and RNA-seq analyses demonstrated that TaWRKY27 directly activates the transcription of two 2-oxoglutarate-dependent dioxygenase superfamily members, aminocyclopropane carboxylate oxidase protein TaACO3 and senescence-related protein TaSRG1, a finding confirmed through yeast 1-hybrid and dual-luciferase reporter assays. Notably, both TaACO3 and TaSRG1 negatively regulated wheat resistance to Pst. Taken together, our findings reveal that TaWRKY27 responds to Pst infection and contributes to wheat stripe rust susceptibility by facilitating TaACO3/TaSRG1-mediated auxin accumulation. These results highlight TaWRKY27 as a potential target for engineering enhanced stripe rust resistance in wheat."
+ },
+ "10.1094/MPMI-06-10-0131": {
+  "doi": "10.1094/MPMI-06-10-0131",
+  "pmid": "20795855",
+  "pmcid": null,
+  "title": "TaDAD2, a negative regulator of programmed cell death, is important for the interaction between wheat and the stripe rust fungus.",
+  "journal": "Mol Plant Microbe Interact",
+  "year": "2011",
+  "abstract": "Defender against cell death (DAD) genes are known to function as negative regulators of cell death in animals. In plants, DAD orthologs are conserved but their role in cell death regulation is not well understood. Here, we report the characterization of the TaDAD2 gene in wheat. The predicted amino acid sequence of TaDAD2 contains typical structural features of DAD proteins, including a signal peptide, three transmembrane regions, and a subunit of oligosaccharyltransferase. Transcripts of TaDAD2 were detected in wheat leaves, culms, roots, florets, and spikelets. The expression level of TaDAD2 was reduced in the initial contact with the stripe rust fungus, subsequently induced and peaked at 18 h postinoculation (hpi), gradually reduced at 24 to 48 hpi, and restored to control level at 72 to 120 hpi. In addition, TaDAD2 exhibited positive transcriptional responses to abiotic stresses after the initial reduction at 1 hpi. Overexpression of TaDAD2 in tobacco leaves inhibited cell death. Furthermore, knocking down TaDAD2 expression by virus-induced gene silencing enhanced the susceptibility of wheat cv. Suwon11 to avirulent race CYR23 and reduced necrotic area at the infection sites. These results indicate that TaDAD2 may function as a suppressor of cell death in the early stages of wheat-stripe rust fungus interaction. However, it is dispensable for or plays an opposite role in hypersensitive response or cell death triggered by an avirulent race of stripe rust fungus at late-infection stages."
+ },
+ "10.1094/MPMI-11-19-0332-R": {
+  "doi": "10.1094/MPMI-11-19-0332-R",
+  "pmid": "31790345",
+  "pmcid": null,
+  "title": "Genome Editing of a Deoxynivalenol-Induced Transcription Factor Confers Resistance to Fusarium graminearum in Wheat.",
+  "journal": "Mol Plant Microbe Interact",
+  "year": "2020",
+  "abstract": "Deoxynivalenol (DON) is a mycotoxin virulence factor that promotes growth of the Fusarium graminearum fungus in wheat floral tissues. To further our understanding of the effects of DON exposure on plant cell function, we characterized DON-induced transcriptional changes in wheat spikelets. Four hundred wheat genes were differentially expressed during infection with wild-type F. graminearum as compared with a \u0394tri5 mutant strain that is unable to produce DON. Most of these genes were more induced by the DON-producing strain and included genes involved in secondary metabolism, signaling, transport, and stress responses. DON induction was confirmed for a subset of the genes, including TaNFXL1, by treating tissues with DON directly. Previous work indicates that the NFXL1 ortholog represses trichothecene-induced defense responses and bacterial resistance in Arabidopsis, but the role of the NFXL family has not been studied in wheat. We observed greater DON-induced TaNFXL1 gene expression in a susceptible wheat genotype relative to the F. graminearum-resistant genotype Wuhan 1. Functional testing using both virus-induced gene silencing and CRISPR-mediated genome editing indicated that TaNFXL1 represses F. graminearum resistance. Together, this suggests that targeting the TaNFXL1 gene may help to develop disease resistance in cultivated wheat."
+ },
+ "10.1094/PHYTO-01-23-0001-FI": {
+  "doi": "10.1094/PHYTO-01-23-0001-FI",
+  "pmid": "36812407",
+  "pmcid": null,
+  "title": "Wheat Class III Peroxidase TaPOD70 Is a Potential Susceptibility Factor Negatively Regulating Wheat Resistance to Blumeria graminis f. sp. tritici.",
+  "journal": "Phytopathology",
+  "year": "2023",
+  "abstract": "Powdery mildew, caused by Blumeria graminis f. sp. tritici (Bgt), is one of the most important diseases on wheat worldwide and can lead to a large reduction in wheat production. Class III peroxidases (PODs), a kind of secretory enzyme and members of a multigene family in higher plants, have been linked to various plant physiological functions and defensive responses. However, the role of PODs in wheat resistance to Bgt remains unclear. TaPOD70, a class III POD gene, was identified from the proteomics sequencing of the incompatible interaction between wheat (Triticum aestivum) cultivar Xingmin 318 and Bgt isolate E09. After transient expression of the TaPOD70-GFP fusion protein in Nicotiana benthamiana leaves, TaPOD70 was located in the membrane region. Yeast secretion assay showed that TaPOD70 was a secretory protein. Furthermore, Bax-induced programmed cell death was inhibited by transient expression of TaPOD70 in N. benthamiana. The transcript expression level of TaPOD70 was significantly upregulated in the wheat-Bgt compatible interaction. More crucially, knocking down TaPOD70 using virus-induced gene silencing increased wheat resistance to Bgt compared with the control plants. In response to Bgt, histological analyses indicated that hyphal development of Bgt was significantly reduced, whereas H2O2 production was enhanced in TaPOD70-silenced leaves. These findings imply that TaPOD70 may act as a susceptibility factor, adversely regulating wheat resistance to Bgt."
+ },
+ "10.1094/PHYTO-02-23-0058-FI": {
+  "doi": "10.1094/PHYTO-02-23-0058-FI",
+  "pmid": "38394356",
+  "pmcid": null,
+  "title": "TaVQ22 Interacts with TaWRKY19-2B to Negatively Regulate Wheat Resistance to Sheath Blight.",
+  "journal": "Phytopathology",
+  "year": "2024",
+  "abstract": "Wheat sheath blight caused by the necrotic fungal pathogen Rhizoctonia cerealis is responsible for severe damage to bread wheat. Reactive oxygen species (ROS) are vital for stress resistance by plants and their homeostasis plays an important role in wheat resistance to sheath blight. Valine-glutamine (VQ) proteins play important roles in plant growth and development, and responses to biotic and abiotic stresses. However, the functional mechanism mediated by wheat VQ protein in response to sheath blight via ROS homeostasis regulation is unclear. In this study, we identified TaVQ22 protein containing the VQ motif and clarified the functional mechanisms involved in the defense of wheat against R. cerealis. TaVQ22 silencing reduced the accumulation of ROS and enhanced the resistance of wheat to R. cerealis. In addition, we showed that TaVQ22 regulated ROS generation by interacting with the WRKY transcription factor TaWRKY19-2B, thereby indicating that TaVQ22 and TaWRKY19-2B formed complexes in the plant cell nucleus. Yeast two-hybrid analysis showed that the VQ motif in TaVQ22 is crucial for the interaction, where it inhibits the transcriptional activation function of TaWRKY19-2B. In summary, TaVQ22 interacts with TaWRKY19-2B to regulate ROS homeostasis and negatively regulate the defense response to R. cerealis infection. This study provides novel insights into the mechanism that allows VQ protein to mediate the immune response in plants."
+ },
+ "10.1104/pp.15.01784": {
+  "doi": "10.1104/pp.15.01784",
+  "pmid": "26813794",
+  "pmcid": "PMC4775135",
+  "title": "The Wheat Mediator Subunit TaMED25 Interacts with the Transcription Factor TaEIL1 to Negatively Regulate Disease Resistance against Powdery Mildew.",
+  "journal": "Plant Physiol",
+  "year": "2016",
+  "abstract": "Powdery mildew, caused by the biotrophic fungal pathogen Blumeria graminis f. sp. tritici, is a major limitation for the production of bread wheat (Triticum aestivum). However, to date, the transcriptional regulation of bread wheat defense against powdery mildew remains largely unknown. Here, we report the function and molecular mechanism of the bread wheat Mediator subunit 25 (TaMED25) in regulating the bread wheat immune response signaling pathway. Three homoalleles of TaMED25 from bread wheat were identified and mapped to chromosomes 5A, 5B, and 5D, respectively. We show that knockdown of TaMED25 by barley stripe mosaic virus-induced gene silencing reduced bread wheat susceptibility to the powdery mildew fungus during the compatible plant-pathogen interaction. Moreover, our results indicate that MED25 may play a conserved role in regulating bread wheat and barley (Hordeum vulgare) susceptibility to powdery mildew. Similarly, bread wheat ETHYLENE INSENSITIVE3-LIKE1 (TaEIL1), an ortholog of Arabidopsis (Arabidopsis thaliana) ETHYLENE INSENSITIVE3, negatively regulates bread wheat resistance against powdery mildew. Using various approaches, we demonstrate that the conserved activator-interacting domain of TaMED25 interacts physically with the separate amino- and carboxyl-terminal regions of TaEIL1, contributing to the transcriptional activation activity of TaEIL1. Furthermore, we show that TaMED25 and TaEIL1 synergistically activate ETHYLENE RESPONSE FACTOR1 (TaERF1) transcription to modulate bread wheat basal disease resistance to B. graminis f. sp. tritici by repressing the expression of pathogenesis-related genes and deterring the accumulation of reactive oxygen species. Collectively, we identify the TaMED25-TaEIL1-TaERF1 signaling module as a negative regulator of bread wheat resistance to powdery mildew.",
+  "fulltext_len": 3261
+ },
+ "10.1104/pp.19.00632": {
+  "doi": "10.1104/pp.19.00632",
+  "pmid": "31540949",
+  "pmcid": "PMC6836835",
+  "title": "ABA-Induced Sugar Transporter TaSTP6 Promotes Wheat Susceptibility to Stripe Rust.",
+  "journal": "Plant Physiol",
+  "year": "2019",
+  "abstract": "Biotrophic pathogens, such as wheat rust fungi, survive on nutrients derived from host cells. Sugar appears to be the major carbon source transferred from host cells to various fungal pathogens; however, the molecular mechanism by which host sugar transporters are manipulated by fungal pathogens for nutrient uptake is poorly understood. TaSTP6, a sugar transporter protein in wheat (Triticum aestivum), was previously shown to exhibit enhanced expression in leaves upon infection by Puccinia striiformis f. sp. tritici (Pst), the causal agent of wheat stripe rust. In this study, we found that Pst infection caused increased accumulation of abscisic acid (ABA) and that application of exogenous ABA significantly enhanced TaSTP6 expression. Moreover, knockdown of TaSTP6 expression by barley stripe mosaic virus-induced gene silencing reduced wheat susceptibility to the Pst pathotype CYR31, suggesting that TaSTP6 expression upregulation contributes to Pst host sugar acquisition. Consistent with this, TaSTP6 overexpression in Arabidopsis (Arabidopsis thaliana) promoted plant susceptibility to powdery mildew and led to increased Glc accumulation in the leaves. Functional complementation assays in Saccharomyces cerevisiae showed that TaSTP6 has broad substrate specificity, indicating that TaSTP6 is an active sugar transporter. Subcellular localization analysis indicated that TaSTP6 localizes to the plasma membrane. Yeast two-hybrid and bimolecular fluorescence complementation experiments revealed that TaSTP6 undergoes oligomerization. Taken together, our results suggest that Pst stimulates ABA biosynthesis in host cells and thereby upregulates TaSTP6 expression, which increases sugar supply and promotes fungal infection.",
+  "fulltext_len": 2432
+ },
+ "10.1111/jipb.12627": {
+  "doi": "10.1111/jipb.12627",
+  "pmid": "29251427",
+  "pmcid": null,
+  "title": "A novel wheat NAC transcription factor, TaNAC30, negatively regulates resistance of wheat to stripe rust.",
+  "journal": "J Integr Plant Biol",
+  "year": "2018",
+  "abstract": "NAC transcription factors are widespread in the plant kingdom and play essential roles in the transcriptional regulation of defense responses. In this study, we isolated a novel NAC transcription factor gene, TaNAC30, from a cDNA library constructed from wheat (Triticum aestivum) plants inoculated with the stripe rust pathogen Puccinia striiformis f. sp. tritici (Pst). TaNAC30 contains a typical NAM domain and localizes to the nucleus. Yeast one-hybrid assays revealed that TaNAC30 exhibits transcriptional activity and that its C-terminus is necessary for the activation of transcription. Expression of TaNAC30 increased when host plants were infected with a virulent race (CYR31) of the rust fungus Pst. Silencing of TaNAC30 by virus-induced gene silencing inhibited colonization of the virulent Pst isolate CYR31. Moreover, detailed histological analyses showed that silencing of TaNAC30 enhanced resistance to Pst by inducing a significant increase in the accumulation of H2 O2 . Finally, we overexpressed TaNAC30 in fission yeast and determined that cell viability was severely reduced in TaNAC30-transformed cells grown on medium containing H2 O2 . These results suggest that TaNAC30 negatively regulates plant resistance in a compatible wheat-Pst interaction."
+ },
+ "10.1111/jipb.12992": {
+  "doi": "10.1111/jipb.12992",
+  "pmid": "32678930",
+  "pmcid": null,
+  "title": "Integrated metabolo-transcriptomics and functional characterization reveals that the wheat auxin receptor TIR1 negatively regulates defense against Fusarium graminearum.",
+  "journal": "J Integr Plant Biol",
+  "year": "2021",
+  "abstract": "Fusarium head blight (FHB) caused by Fusarium graminearum Schwabe (teleomorph Gibberella zeae (Schw.) Perch) results in large yield losses in annual global wheat production. Although studies have identified a number of wheat FHB resistance genes, a deeper understanding of the mechanisms underlying host plant resistance to F. graminearum is required for the control of FHB. Here, an integrated metabolomics and transcriptomics analysis of infected wheat plants (Triticum aestivum L.) enabled identification of 789 differentially accumulated metabolites, including flavonoids, phenolamides, tryptamine derivatives, and phytohormones, and revealed altered expression of more than 100 genes that function in the biosynthesis or regulation of these pathways. Our data regarding the effects of F. graminearum infection on flavonoids and auxin signaling led to follow-up experiments that showed that exogenous kaempferide and apigenin application on spikes increased wheat resistance to FHB, while exogenous auxin treatment increased FHB susceptibility. RNAi-mediated knockdown of the gene encoding the auxin receptor, TaTIR1, increased FHB resistance. Our data supported the use of TaTIR1 knockdown in controlling FHB. Our study provides insights on the wheat response to F. graminearum infection and its FHB resistance mechanisms while illustrating the potential of TaTIR1 knockdown in increasing FHB resistance during crop improvement programs."
+ },
+ "10.1111/mpp.12089": {
+  "doi": "10.1111/mpp.12089",
+  "pmid": "24128392",
+  "pmcid": "PMC6638668",
+  "title": "The target gene of tae-miR164, a novel NAC transcription factor from the NAM subfamily, negatively regulates resistance of wheat to stripe rust.",
+  "journal": "Mol Plant Pathol",
+  "year": "2014",
+  "abstract": "microRNA (miRNA) participates in various physiological and biochemical processes in plants by regulating corresponding target genes. NAC [NAM (no apical meristem), ATAF (Arabidopsis transcription activation factor) and CUC (cup-shaped cotyledon)] transcription factors, usually as the targets of miR164, play important roles in the regulation of plant development and responses to abiotic and biotic stresses. In a previous study, the target gene of tae-miR164 in wheat was sequenced through degradome sequencing. In this study, we isolated the full-length cDNA of the candidate target gene, which is a NAC transcription factor gene in the NAM subfamily, and designated it as TaNAC21/22 after bioinformatics analysis. The interaction between TaNAC21/22 and tae-miR164 was confirmed experimentally through co-transformation of both genes in tobacco leaves. Transcript accumulation of TaNAC21/22 and tae-miR164 showed contrasting divergent expression patterns in wheat response to Puccinia striiformis f. sp. tritici (Pst). TaNAC21/22 was confirmed to be located in the nucleus and could function as a transcriptional activator. Silencing of the individual gene showed that TaNAC21/22 negatively regulates resistance to stripe rust. These results indicate that the target of tae-miR164, a novel NAC transcription factor from the NAM subfamily of wheat, plays an important role in regulating the resistance of host plants to stripe rust.",
+  "fulltext_len": 1434
+ },
+ "10.1111/mpp.12467": {
+  "doi": "10.1111/mpp.12467",
+  "pmid": "27581057",
+  "pmcid": "PMC6638245",
+  "title": "A wheat COP9 subunit 5-like gene is negatively involved in host response to leaf rust.",
+  "journal": "Mol Plant Pathol",
+  "year": "2017",
+  "abstract": "The COP9 (constitutive photomorphogenesis 9) signalosome (CSN) is a protein complex involved in the ubiquitin proteasome system and a common host target of diverse pathogens in Arabidopsis. The known derubylation function of the COP9 complex is carried out by subunit 5 encoded by AtCSN5A or AtCSN5B in Arabidopsis. A single CSN5-like gene (designated as TaCSN5) with three homeologues was identified on the long arms of wheat (Triticum aestivum L.) group 2 chromosomes. In this study, we identified and characterized the function of TaCSN5 in response to infection by the leaf rust pathogen. Down-regulation of all three TaCSN5 homeologues or mutations in the homeologues on chromosomes 2A or 2D resulted in significantly enhanced resistance to leaf rust. Enhanced leaf rust resistance corresponded to a seven-fold increase in PR1 (pathogenesis-related gene 1) expression. Collectively, the data indicate that the wheat COP9 subunit 5-like gene acts as a negative regulator of wheat leaf rust resistance.",
+  "fulltext_len": 35225
+ },
+ "10.1111/mpp.13034": {
+  "doi": "10.1111/mpp.13034",
+  "pmid": "33486803",
+  "pmcid": "PMC7938628",
+  "title": "RNAi-mediated stable silencing of TaCSN5 confers broad-spectrum resistance to Puccinia striiformis f. sp. tritici.",
+  "journal": "Mol Plant Pathol",
+  "year": "2021",
+  "abstract": "The constitutive photomorphogenesis 9 (COP9) signalosome (CSN) is a versatile regulator of plant growth, development, and response to diverse pathogens. However, little research has been done to understand the function of those CSN genes in broad-spectrum resistance to pathogens. In this study, we found that the transcript levels of wheat TaCSN5 were induced in response to inoculation with Puccinia striiformis f. sp. tritici (Pst) and treatment with salicylic acid (SA). Overexpression of TaCSN5 in Arabidopsis resulted in increased susceptibility to Pseudomonas syringae pv. tomato DC3000 infection accompanied by down-regulation of AtPR1 expression. Overexpression of TaCSN5 in wheat lines significantly increased susceptibility to Pst accompanied by decreased SA accumulation, whereas TaCSN5-RNAi wheat lines exhibited opposite trends. Moreover, we found that TaCSN5 negatively regulated TaG3NPR1 genes involved in the SA signalling pathway. In addition, TaCSN5-RNAi lines showed increased resistance to multiple races of Pst. Taken together, we demonstrate that TaCSN5 contributes to negative regulation of wheat resistance to Pst in an SA-dependent manner.",
+  "fulltext_len": 36528
+ },
+ "10.1111/mpp.13364": {
+  "doi": "10.1111/mpp.13364",
+  "pmid": "37306522",
+  "pmcid": "PMC10502812",
+  "title": "TaRBP1 stabilizes TaGLTP and negatively regulates stripe rust resistance in wheat.",
+  "journal": "Mol Plant Pathol",
+  "year": "2023",
+  "abstract": "The dynamic balance and distribution of sphingolipid metabolites modulate the level of programmed cell death and plant defence. However, current knowledge is still limited regarding the molecular mechanism underlying the relationship between sphingolipid metabolism and plant defence. In this study, we identified a wheat RNA-binding protein 1 (TaRBP1) and TaRBP1 mRNA accumulation significantly decreased in wheat after infection by Puccinia striiformis f. sp. tritici (Pst). Knockdown of TaRBP1 via virus-induced gene silencing conferred strong resistance to Pst by enhancing host plant reactive oxygen species (ROS) accumulation and cell death, indicating that TaRBP1 may act as a negative regulator in response to Pst. TaRBP1 formed a homopolymer and interacted with TaRBP1 C-terminus in plants. Additionally, TaRBP1 physically interacted with TaGLTP, a sphingosine transfer protein. Knockdown of TaGLTP enhanced wheat resistance to the virulent Pst CYR31. Sphingolipid metabolites showed a significant accumulation in TaGLTP-silenced wheat and TaRBP1-silenced wheat, respectively. In the presence of the TaRBP1 protein, TaGLTP failed to be degraded in a 26S proteasome-dependent manner in plants. Our results reveal a novel susceptible mechanism by which a plant fine-tunes its defence responses by stabilizing TaGLTP accumulation to suppress ROS and sphingolipid accumulation during Pst infection.",
+  "fulltext_len": 56047
+ },
+ "10.1111/mpp.70225": {
+  "doi": "10.1111/mpp.70225",
+  "pmid": "41687022",
+  "pmcid": "PMC12904607",
+  "title": "TaELP2 Interacts With TaDCL1 and Negatively Regulates Wheat Resistance Against Stripe Rust.",
+  "journal": "Mol Plant Pathol",
+  "year": "2026",
+  "abstract": "Wheat (Triticum aestivum) is an important staple food crop worldwide, playing a fundamental role in global food security. Wheat stripe rust, caused by Puccinia striiformis f. sp. tritici (Pst), is a highly destructive disease affecting this crop. The Elongator complex is known to be a key regulator of plant responses to stress; however, little is known about the function of its subunit 2, encoded by the TaELP2 gene, in the wheat-Pst interaction. In this study, we investigated the role of TaELP2 in the susceptibility of wheat to Pst. We found that the transient silencing of TaELP2 using a virus-induced gene silencing (VIGS) system markedly increased wheat resistance to the pathogen, whereas its overexpression exerted the opposite effect. Subsequently, yeast two-hybrid (Y2H), luciferase complementation imaging (LCI), pull-down and co-immunoprecipitation (Co-IP) assays demonstrated that TaELP2 directly interacts with DICER-LIKE (DCL1) protein. Notably, the knockdown of TaDCL1 expression greatly enhanced wheat resistance to stripe rust. Furthermore, Y2H and LCI assays indicated that TaELP2 also interacts with TaELP3. RNA-sequencing analysis revealed that TaELP2 overexpression downregulates NB-ARC genes and compromises disease resistance in wheat. Based on these findings, we propose that TaELP2 acts as a negative regulator of wheat stripe rust resistance, probably by interacting with TaDCL1 to modulate the transcription of key disease resistance genes.",
+  "fulltext_len": 47046
+ },
+ "10.1111/nph.16748": {
+  "doi": "10.1111/nph.16748",
+  "pmid": "32544264",
+  "pmcid": "PMC7589253",
+  "title": "A new mode of NPR1 action via an NB-ARC-NPR1 fusion protein negatively regulates the defence response in wheat to stem rust pathogen.",
+  "journal": "New Phytol",
+  "year": "2020",
+  "abstract": "NPR1 has been found to be a key transcriptional regulator in some plant defence responses. There are nine NPR1 homologues (TaNPR1) in wheat, but little research has been done to understand the function of those NPR1-like genes in the wheat defence response against stem rust (Puccinia graminis f. sp. tritici) pathogens. We used bioinformatics and reverse genetics approaches to study the expression and function of each TaNPR1. We found six members of TaNPR1 located on homoeologous group 3 chromosomes (designated as TaG3NPR1) and three on homoeologous group 7 chromosomes (designated as TaG7NPR1). The group 3 NPR1 proteins regulate transcription of SA-responsive PR genes. Downregulation of all the TaNPR1 homologues via virus-induced gene co-silencing resulted in enhanced resistance to stem rust. More specifically downregulating TaG7NPR1 homeologues or Ta7ANPR1 expression resulted in stem rust resistance phenotype. By contrast, knocking down TaG3NPR1 alone did not show visible phenotypic changes in response to the rust pathogen. Knocking out Ta7ANPR1 enhanced resistance to stem rust. The Ta7ANPR1 locus is alternatively spliced under pathogen inoculated conditions. We discovered a new mode of NPR1 action in wheat at the Ta7ANPR1 locus through an NB-ARC-NPR1 fusion protein negatively regulating the defence to stem rust infection.",
+  "fulltext_len": 59930
+ },
+ "10.1111/nph.18002": {
+  "doi": "10.1111/nph.18002",
+  "pmid": "35092005",
+  "pmcid": null,
+  "title": "Simultaneous editing of host factor gene TaPDIL5-1 homoeoalleles confers wheat yellow mosaic virus resistance in hexaploid wheat.",
+  "journal": "New Phytol",
+  "year": "2022",
+  "abstract": ""
+ },
+ "10.1111/nph.18331": {
+  "doi": "10.1111/nph.18331",
+  "pmid": "35729085",
+  "pmcid": null,
+  "title": "Sugar transporter TaSTP3 activation by TaWRKY19/61/82 enhances stripe rust susceptibility in wheat.",
+  "journal": "New Phytol",
+  "year": "2022",
+  "abstract": "Sugar efflux from host plants is essential for pathogen survival and proliferation. Sugar transporter-mediated redistribution of host sugar contributes to the outcomes of plant-pathogen interactions. However, few studies have focused on how sugar translocation is strategically manipulated during host colonization. To elucidate this question, the wheat sugar transport protein (STP) TaSTP3 responding to Puccinia striiformis f. sp. tritici (Pst) infection was characterized for sugar transport properties in Saccharomyces cerevisiae and its potential role during Pst infection by RNA interference and overexpression in wheat. In addition, the transcription factors regulating TaSTP3 expression were further determined. The results showed that TaSTP3 is localized to the plasma membrane and functions as a sugar transporter of hexose and sucrose. TaSTP3 confers enhanced wheat susceptibility to Pst, and overexpression of TaSTP3 resulted in increased sucrose accumulation and transcriptional suppression of defense-related genes. Furthermore, TaWRKY19, TaWRKY61 and TaWRKY82 were identified as positive transcriptional regulators of TaSTP3 expression. Our findings reveal that the Pst-induced sugar transporter TaSTP3 is transcriptionally activated by TaWRKY19/61/82 and facilitates wheat susceptibility to stripe rust possibly through elevated sucrose concentration, and suggest TaSTP3 as a strong target for engineering wheat resistance to stripe rust."
+ },
+ "10.1111/pbi.14002": {
+  "doi": "10.1111/pbi.14002",
+  "pmid": "36628413",
+  "pmcid": "PMC10106853",
+  "title": "CRISPR/Cas9-guided knockout of eIF4E improves Wheat yellow mosaic virus resistance without yield penalty.",
+  "journal": "Plant Biotechnol J",
+  "year": "2023",
+  "abstract": "",
+  "fulltext_len": 9919
+ },
+ "10.1111/pbi.14312": {
+  "doi": "10.1111/pbi.14312",
+  "pmid": "38366355",
+  "pmcid": "PMC11182583",
+  "title": "CRISPR-targeted mutagenesis of mitogen-activated protein kinase phosphatase 1 improves both immunity and yield in wheat.",
+  "journal": "Plant Biotechnol J",
+  "year": "2024",
+  "abstract": "Plants have evolved a sophisticated immunity system for specific detection of pathogens and rapid induction of measured defences. Over- or constitutive activation of defences would negatively affect plant growth and development. Hence, the plant immune system is under tight positive and negative regulation. MAP kinase phosphatase1 (MKP1) has been identified as a negative regulator of plant immunity in model plant Arabidopsis. However, the molecular mechanisms by which MKP1 regulates immune signalling in wheat (Triticum aestivum) are poorly understood. In this study, we investigated the role of TaMKP1 in wheat defence against two devastating fungal pathogens and determined its subcellular localization. We demonstrated that knock-down of TaMKP1 by CRISPR/Cas9 in wheat resulted in enhanced resistance to rust caused by Puccinia striiformis f. sp. tritici (Pst) and powdery mildew caused by Blumeria graminis f. sp. tritici (Bgt), indicating that TaMKP1 negatively regulates disease resistance in wheat. Unexpectedly, while Tamkp1 mutant plants showed increased resistance to the two tested fungal pathogens they also had higher yield compared with wild-type control plants without infection. Our results suggested that TaMKP1 interacts directly with dephosphorylated and activated TaMPK3/4/6, and TaMPK4 interacts directly with TaPAL. Taken together, we demonstrated TaMKP1 exert negative modulating roles in the activation of TaMPK3/4/6, which are required for MAPK-mediated defence signalling. This facilitates our understanding of the important roles of MAP kinase phosphatases and MAPK cascades in plant immunity and production, and provides germplasm resources for breeding for high resistance and high yield.",
+  "fulltext_len": 44591
+ },
+ "10.1111/pbi.14536": {
+  "doi": "10.1111/pbi.14536",
+  "pmid": "39625738",
+  "pmcid": "PMC11869196",
+  "title": "The E3 ubiquitin ligase TaGW2 facilitates TaSnRK1\u03b3 and TaVPS24 degradation to enhance stripe rust susceptibility in wheat.",
+  "journal": "Plant Biotechnol J",
+  "year": "2025",
+  "abstract": "Wheat stripe rust, caused by the fungal pathogen Puccinia striiformis f. sp. tritici (Pst), threatens global wheat production, and therefore discovering genes involved in stripe rust susceptibility is essential for balancing yield with disease resistance in sustainable breeding strategies. Although TaGW2 is well known to negatively regulate wheat kernel size and weight, its role in stress response remains unclear. Here, we found that TaGW2 transcription levels increased following inoculation with Pst or treatment with flg22 or chitin. TaGW2 knockdown lines showed enhanced resistance to multiple Pst races, while TaGW2 overexpression reduced host defence response, promoted Pst growth and development and increased wheat susceptibility to Pst. Additionally, TaGW2 could mediate the ubiquitination and degradation of both TaSnRK1\u03b3 and TaVPS24 via the 26S proteasome pathway. Silencing TaSnRK1\u03b3 or TaVPS24 in wheat increased sensitivity to Pst, whereas overexpressing either gene enhanced wheat defence response, indicating that TaSnRK1\u03b3 and TaVPS24 act as positive regulators of Pst resistance. This study reveals a previously unrecognized mechanism inhibiting plant immunity to Pst through TaGW2-mediated ubiquitination and degradation of TaSnRK1\u03b3 and TaVPS24. This work also provides crucial genetic resources for breeding high-yield, stripe rust-resistant wheat varieties.",
+  "fulltext_len": 58853
+ },
+ "10.1111/pbi.70601": {
+  "doi": "10.1111/pbi.70601",
+  "pmid": "41714859",
+  "pmcid": "PMC13205594",
+  "title": "The miR171a-TaSCL6-1 Module Acts Downstream of miR164-Targeted TaNAC21/22 to Regulate Leaf Rust Resistance in Wheat.",
+  "journal": "Plant Biotechnol J",
+  "year": "2026",
+  "abstract": "Wheat leaf rust, caused by Puccinia triticina, poses a significant threat to global wheat production. MicroRNAs (miRNAs) are critical regulators of plant growth, development and stress responses; however, their role in wheat resistance to leaf rust remains poorly understood. In this study, we identified the miR171a-TaSCL6-1 module as a key regulator of leaf rust resistance in wheat. Expression of miR171a was upregulated in wheat seedlings following pathogen inoculation. Transgenic assays, including overexpression and short tandem target mimic approaches, demonstrated that miR171a negatively regulates resistance to leaf rust. Degradome sequencing confirmed TaSCL6-1 as the primary target of miR171a, and both overexpression and knockout of TaSCL6-1 established its role as a positive regulator of resistance. Transcriptome analysis revealed that TaSCL6-1 upregulates defence-related genes encoding peroxidases and transcription factors. TaSCL6-1 can activate the transcription of downstream genes by binding to the GAA motif in the promoters, and silencing of downstream genes (TaPOD2, TaPOD35 and TaERF114) increased wheat susceptibility to leaf rust. Furthermore, miR164-targeted TaNAC21/22 acts as an upstream regulator of MIR171a by binding to its promoter and activating its expression. Overexpression of TaNAC21/22 increased susceptibility to leaf rust, whereas transient silencing of TaNAC21/22 or overexpression of miR164 enhanced seedling resistance to leaf rust. Our findings elucidate the role of the miR171a-TaSCL6-1 module in regulating wheat defence against leaf rust, providing potential genetic targets for breeding resistant wheat varieties.",
+  "fulltext_len": 48881
+ },
+ "10.1111/pce.15172": {
+  "doi": "10.1111/pce.15172",
+  "pmid": "39323023",
+  "pmcid": null,
+  "title": "Inactivation of a Wheat Ribosomal Silencing Factor Gene TaRsfS Confers Resistance to Both Powdery Mildew and Stripe Rust.",
+  "journal": "Plant Cell Environ",
+  "year": "2025",
+  "abstract": "Powdery mildew and stripe rust are major diseases on wheat worldwide that cause significant reductions in wheat production. The ribosomal silencing factor (RsfS) has been proven to regulate protein biosynthesis by inhibiting the translation process in bacterial response to stress. However, the role of RsfS in plant resistance to biotic stresses remains unclear. In this study, the RsfS homolog, TaRsfS was isolated from wheat. Overexpression of TaRsfS (TaRsfS-OE) reduces wheat resistance to powdery mildew and stripe rust and TaRsfS knockout (TaRsfS-KO) increases wheat resistance to both diseases without affecting key agronomic traits. The interaction protein of TaRsfS, 12-oxo-phytodienoic acid reductase 1 (TaOPR1), a key enzyme in the biosynthesis of jasmonic acid (JA), was screened and identified. Knocking-down and overexpression of TaOPR1 indicated that TaOPR1 positively regulates wheat resistance to powdery mildew and stripe rust. TaRsfS may regulate TaOPR1 at upstream, bind to the enzyme activity pocket of TaOPR1 and affect TaOPR1 enzyme activity, resulting in a reduced JA biosynthesis and wheat susceptible to powdery mildew and stripe rust. Collectively, TaRsfS is a susceptibility gene and negatively regulates wheat resistance to powdery mildew and stripe rust, and it has good potential for improving wheat resistance by genetic modifications."
+ },
+ "10.1111/ppl.12355": {
+  "doi": "10.1111/ppl.12355",
+  "pmid": "26074061",
+  "pmcid": null,
+  "title": "TaMDAR6 acts as a negative regulator of plant cell death and participates indirectly in stomatal regulation during the wheat stripe rust-fungus interaction.",
+  "journal": "Physiol Plant",
+  "year": "2016",
+  "abstract": "We identified a new monodehydroascorbate reductase (MDAR) gene from wheat, designated TaMDAR6, which is differentially affected by wheat-Puccinia striiformis f. sp. tritici (Pst) interactions. TaMDAR6 is a negative regulator of plant cell death (PCD) triggered by the Bax gene and Pst. Transcript levels of TaMDAR6 are significantly upregulated during a compatible wheat-Pst interaction, indicating that TaMDAR6 may contribute to plant susceptibility. In addition, H2 O2 production and PCD are significantly induced and initial pathogen development is significantly reduced in the TaMDAR6 knocked-down plants upon Pst infection. Thus, the suppression of TaMDAR6 enhances wheat resistance to Pst. Besides, the suppression of TaMDAR6 during an incompatible interaction induces a change in the morphology of stomata, which leads to poor stoma recognition and as a consequence to reduced infection efficiency. The percentage of infection sites that develop substomatal vesicles decreases in the TaMDAR6 knocked-down plants during the incompatible interaction presumably due to the increase in ROS accumulation, which is likely to activate other resistance mechanisms that have a negative effect on substomatal vesicle formation. TaMDAR6 can therefore be considered a negative regulator of PCD and of wheat defense to Pst."
+ },
+ "10.1111/tpj.13599": {
+  "doi": "10.1111/tpj.13599",
+  "pmid": "28502081",
+  "pmcid": null,
+  "title": "Simultaneous modification of three homoeologs of TaEDR1 by genome editing enhances powdery mildew resistance in wheat.",
+  "journal": "Plant J",
+  "year": "2017",
+  "abstract": "Wheat (Triticum aestivum L.) incurs significant yield losses from powdery mildew, a major fungal disease caused by Blumeria graminis f. sp. tritici (Bgt). enhanced disease resistance1 (EDR1) plays a negative role in the defense response against powdery mildew in Arabidopsis thaliana; however, the edr1 mutant does not show constitutively activated defense responses. This makes EDR1 an ideal target for approaches using new genome-editing tools to improve resistance to powdery mildew. We cloned TaEDR1 from hexaploid wheat and found high similarity among the three homoeologs of EDR1. Knock-down of TaEDR1 by virus-induced gene silencing or RNA interference enhanced resistance to powdery mildew, indicating that TaEDR1 negatively regulates powdery mildew resistance in wheat. We used CRISPR/Cas9 technology to generate Taedr1 wheat plants by simultaneous modification of the three homoeologs of wheat EDR1. No off-target mutations were detected in the Taedr1 mutant plants. The Taedr1 plants were resistant to powdery mildew and did not show mildew-induced cell death. Our study represents the successful generation of a potentially valuable trait using genome-editing technology in wheat and provides germplasm for disease resistance breeding."
+ },
+ "10.1126/sciadv.adv1760": {
+  "doi": "10.1126/sciadv.adv1760",
+  "pmid": "40644531",
+  "pmcid": "PMC12248296",
+  "title": "Stripe rust fungi hijack a host transcriptional repressor to induce TaSWEET14d for enhanced sugar uptake in wheat.",
+  "journal": "Sci Adv",
+  "year": "2025",
+  "abstract": "Biotrophic pathogens rely on host plants for carbon acquisition, making plant sugar transporters, such as Sugars Will Eventually be Exported Transporters (SWEETs), key targets in sugar competition between plants and pathogens. In this study, we identified TaSWEET14d as a Puccinia striiformis f. sp. tritici (Pst)-induced, secretory vesicle-localized SWEET family member that facilitates hexose and sucrose translocation in wheat. Knockout of TaSWEET14d led to enhanced wheat resistance to Pst, while overexpressing TaSWEET14d promoted susceptibility to stripe rust and sugar accumulation in wheat leaves. In addition, wheat transcription factor TaMYB50 contributed to stripe rust resistance by suppressing TaSWEET14d expression through binding directly to the TA-box motif in the promoter region. Furthermore, we found that effector protein Pst15882, required for Pst infection and pathogenicity, interacted with TaMYB50 to prevent this repression, thus revealing a distinctive regulation strategy by Pst to exploit host sugars for fungal invasion.",
+  "fulltext_len": 57527
+ },
+ "10.1186/s12870-020-02762-0": {
+  "doi": "10.1186/s12870-020-02762-0",
+  "pmid": "33302867",
+  "pmcid": "PMC7730799",
+  "title": "TaClpS1, negatively regulates wheat resistance against Puccinia striiformis f. sp. tritici.",
+  "journal": "BMC Plant Biol",
+  "year": "2020",
+  "abstract": "The degradation of intracellular proteins plays an essential role in plant responses to stressful environments. ClpS1 and E3 ubiquitin ligase function as adaptors for selecting target substrates in caseinolytic peptidase (Clp) proteases pathways and the 26S proteasome system, respectively. Currently, the role of E3 ubiquitin ligase in the plant immune response to pathogens is well defined. However, the role of ClpS1 in the plant immune response to pathogens remains unknown. Here, wheat (Triticum aestivum) ClpS1 (TaClpS1) was studied and resulted to encode 161 amino acids, containing a conserved ClpS domain and a chloroplast transit peptide (1-32 aa). TaClpS1 was found to be specifically localized in the chloroplast when expressed transiently in wheat protoplasts. The transcript level of TaClpS1 in wheat was significantly induced during infection by Puccinia striiformis f. sp. tritici (Pst). Knockdown of TaClpS1 via virus-induced gene silencing (VIGS) resulted in an increase in wheat resistance against Pst, accompanied by an increase in the hypersensitive response (HR), accumulation of reactive oxygen species (ROS) and expression of TaPR1 and TaPR2, and a reduction in the number of haustoria, length of infection hypha and infection area of Pst. Furthermore, heterologous expression of TaClpS1 in Nicotiana benthamiana enhanced the infection by Phytophthora parasitica. These results suggest that TaClpS1 negatively regulates the resistance of wheat to Pst.",
+  "fulltext_len": 44719
+ },
+ "10.1186/s12870-023-04140-y": {
+  "doi": "10.1186/s12870-023-04140-y",
+  "pmid": "36882703",
+  "pmcid": "PMC9993671",
+  "title": "Silencing of the calcium-dependent protein kinase TaCDPK27 improves wheat resistance to powdery mildew.",
+  "journal": "BMC Plant Biol",
+  "year": "2023",
+  "abstract": "Calcium ions (Ca2+), secondary messengers, are crucial for the signal transduction process of the interaction between plants and pathogens. Ca2+ signaling also regulates autophagy. As plant calcium signal-decoding proteins, calcium-dependent protein kinases (CDPKs) have been found to be involved in biotic and abiotic stress responses. However, information on their functions in response to powdery mildew attack in wheat crops is limited. In the present study, the expression levels of TaCDPK27, four essential autophagy-related genes (ATGs) (TaATG5, TaATG7, TaATG8, and TaATG10), and two major metacaspase genes, namely, TaMCA1 and TaMCA9, were increased by powdery mildew (Blumeria graminis f. sp. tritici, Bgt) infection in wheat seedling leaves. Silencing TaCDPK27 improves wheat seedling resistance to powdery mildew, with fewer Bgt hyphae occurring on TaCDPK27-silenced wheat seedling leaves than on normal seedlings. In wheat seedling leaves under powdery mildew infection, silencing TaCDPK27 induced excess contents of reactive oxygen species (ROS); decreased the activities of superoxide dismutase (SOD), peroxidase (POD) and catalase (CAT); and led to an increase in programmed cell death (PCD). Silencing TaCDPK27 also inhibited autophagy in wheat seedling leaves, and silencing TaATG7 also enhanced wheat seedling resistance to powdery mildew infection. TaCDPK27-mCherry and GFP-TaATG8h colocalized in wheat protoplasts. Overexpressed TaCDPK27-mCherry fusions required enhanced autophagy activity in wheat protoplast under carbon starvation. These results suggested that TaCDPK27 negatively regulates wheat resistance to PW infection, and functionally links with autophagy in wheat.",
+  "fulltext_len": 35838
+ },
+ "10.1186/s12870-024-05843-6": {
+  "doi": "10.1186/s12870-024-05843-6",
+  "pmid": "39578730",
+  "pmcid": "PMC11585113",
+  "title": "A C2H2-type zinc finger protein TaZFP8-5B negatively regulates disease resistance.",
+  "journal": "BMC Plant Biol",
+  "year": "2024",
+  "abstract": "Zinc finger proteins (ZFPs) are important regulators in abiotic and biotic stress tolerance in plants. However, the role of the ZFPs in wheat responding to pathogen infection is poorly understood. In this study, we found TaZFP8-5B was down-regulated by Puccinia striiformis f. sp. tritici (Pst) infection. TaZFP8-5B possesses a single C2H2-type zinc finger domain with a plant-specific QALGGH motif, and an EAR motif (LxLxL) at the C-terminus. The EAR motif represses the trans-activation ability of TaZFP8-5B. Knocking down the expression of TaZFP8 by virus-induced gene silencing increased wheat resistance to Pst, whereas TaZFP8-5B-overexpressing reduced wheat resistance to stripe rust and rice resistance to Magnaporthe oryzae, suggesting that TaZFP8-5B plays a negative role in the modulation of plant immunity. Using bimolecular fluorescence complementation, split-luciferase, and yeast two-hybrid assays, we showed that TaZFP8-5B interacted with a wheat calmodulin-like protein TaCML21. Knock-down of TaCML21 reduced wheat resistance to Pst. This study characterized the function of TaZFP8-5B and its interacting protein TaCML21. Our findings provide a new perspective on a regulatory module made up of TaCML21-TaZFP8-5B in plant immunity.",
+  "fulltext_len": 43658
+ },
+ "10.3389/fpls.2015.00108": {
+  "doi": "10.3389/fpls.2015.00108",
+  "pmid": "25774162",
+  "pmcid": "PMC4342887",
+  "title": "TaNAC1 acts as a negative regulator of stripe rust resistance in wheat, enhances susceptibility to Pseudomonas syringae, and promotes lateral root development in transgenic Arabidopsis thaliana.",
+  "journal": "Front Plant Sci",
+  "year": "2015",
+  "abstract": "Plant-specific NAC transcription factors (TFs) constitute a large family and play important roles in regulating plant developmental processes and responses to environmental stresses, but only some of them have been investigated for effects on disease reaction in cereal crops. Virus-induced gene silencing (VIGS) is an effective strategy for rapid functional analysis of genes in plant tissues. In this study, TaNAC1, encoding a new member of the NAC1 subgroup, was cloned from bread wheat and characterized. It is a TF localized in the cell nucleus, and contains an activation domain in its C-terminal. TaNAC1 was strongly expressed in wheat roots and was involved in responses to infection by the obligate pathogen Puccinia striiformis f. sp. tritici and defense-related hormone treatments such as salicylic acid (SA), methyl jasmonate, and ethylene. Knockdown of TaNAC1 with barley stripe mosaic virus-induced gene silencing (BSMV-VIGS) enhanced stripe rust resistance. TaNAC1-overexpression in Arabidopsis thaliana plants gave enhanced susceptibility, attenuated systemic-acquired resistance to Pseudomonas syringae DC3000, and promoted lateral root development. Jasmonic acid-signaling pathway genes PDF1.2 and ORA59 were constitutively expressed in transgenic plants. TaNAC1 overexpression suppressed the expression levels of resistance-related genes PR1 and PR2 involved in SA signaling and AtWRKY70, which functions as a connection node between the JA- and SA-signaling pathways. Collectively, TaNAC1 is a novel NAC member of the NAC1 subgroup, negatively regulates plant disease resistance, and may modulate plant JA- and SA-signaling defense cascades.",
+  "fulltext_len": 50386
+ },
+ "10.3389/fpls.2015.01214": {
+  "doi": "10.3389/fpls.2015.01214",
+  "pmid": "26834758",
+  "pmcid": "PMC4716666",
+  "title": "TaADF3, an Actin-Depolymerizing Factor, Negatively Modulates Wheat Resistance Against Puccinia striiformis.",
+  "journal": "Front Plant Sci",
+  "year": "2015",
+  "abstract": "The actin cytoskeleton has been implicated in plant defense against pathogenic fungi, oomycetes, and bacteria. Actin depolymerizing factors (ADFs) are stimulus responsive actin cytoskeleton modulators. However, there is limited evidence linking ADFs with plant defense against pathogens. In this study, we have isolated and functionally characterized a stress-responsive ADF gene (TaADF3) from wheat, which was detectable in all examined wheat tissues. TaADF3 is a three-copy gene located on chromosomes 5AL, 5BL, and 5DL. A particle bombardment assay in onion epidermal cells revealed the cytoplasmic and nuclear localization of TaADF3. The expression of TaADF3 was inducible by abscisic acid (ABA), as well as various abiotic stresses (drought and cold) and virulent Puccinia striiformis f. sp. tritici (Pst) but was down regulated in response to avirulent Pst. Virus-induced silencing of TaADF3 copies enhanced wheat resistance to avirulent Pst, with decreased reactive oxygen species (ROS) accumulation and hypersensitive response (HR). Upon treatment with virulent Pst, TaADF3-knockdown plants exhibited reduced susceptibility, which was accompanied by increased ROS production and HR. Interestingly, the silencing of TaADF3 resulted in hindered pathogen penetration and haustoria formation for both avirulent and virulent Pst. Moreover, the array and distribution of actin filaments was transformed in TaADF3-knockdown epidermal cells, which possibly facilitated attenuating the fungus penetration. Thus, our findings suggest that TaADF3 positively regulates wheat tolerance to abiotic stresses and negatively regulates wheat resistance to Pst in an ROS-dependent manner, possibly underlying the mechanism of impeding fungal penetration dependent on the actin architecture dynamics.",
+  "fulltext_len": 52673
+ },
+ "10.3389/fpls.2017.00521": {
+  "doi": "10.3389/fpls.2017.00521",
+  "pmid": "28443114",
+  "pmcid": "PMC5387106",
+  "title": "TaDIR1-2, a Wheat Ortholog of Lipid Transfer Protein AtDIR1 Contributes to Negative Regulation of Wheat Resistance against Puccinia striiformis f. sp. tritici.",
+  "journal": "Front Plant Sci",
+  "year": "2017",
+  "abstract": "Very few LTPs have been shown to act through plasma membrane receptors or to be involved in the hypersensitive response (HR). DIR1, a new type of plant LTP interacts with lipids in vitro, moves to distant tissues during systemic acquired resistance (SAR) and therefore is thought to be involved in long-distance signaling during SAR. However, the exact functions of DIR1 orthologs in cereal species under biotic and abiotic stresses have not been thoroughly defined. In this study, a novel wheat ortholog of the DIR1 gene, TaDIR1-2, was isolated from Suwon11, a Chinese cultivar of wheat and functionally characterized. Phylogenetic analysis indicated that TaDIR1-2 is clustered within the nsLTP-Type II group and shows a closer relationship with DIR1 orthologs from monocots than from eudicots. TaDIR1-2 was localized in the cytoplasm and the cell membrane of wheat mesophyll protoplast. Transcription of TaDIR1-2 was detected in wheat roots, stems and leaves. TaDIR1-2 transcript was significantly induced during the compatible interaction of wheat with the stripe rust pathogen, Puccinia striiformis f. sp. tritici (Pst). Treatments with salicylic acid (SA) and low temperature significantly up-regulated the expression of TaDIR1-2. Transient overexpression of TaDIR1-2 did not induce cell death or suppress Bax-induced cell death in tobacco leaves. Knocking down the expression of TaDIR1-2 through virus-induced gene silencing increased wheat resistance to Pst accompanied by HR, increased accumulation of H2O2 and SA, increased expression of TaPR1, TaPR2, TaPAL, and TaNOX, and decreased expression of two reactive oxygen species (ROS) scavenging genes TaCAT and TaSOD. Our results suggest that TaDIR1-2 acts as a negative regulator in wheat resistance to Pst by modulating ROS and/or SA-induced signaling.",
+  "fulltext_len": 60253
+ },
+ "10.3389/fpls.2018.01437": {
+  "doi": "10.3389/fpls.2018.01437",
+  "pmid": "30429858",
+  "pmcid": "PMC6220131",
+  "title": "Silencing of the Wheat Protein Phosphatase 2A Catalytic Subunit TaPP2Ac Enhances Host Resistance to the Necrotrophic Pathogen Rhizoctonia cerealis.",
+  "journal": "Front Plant Sci",
+  "year": "2018",
+  "abstract": "Eukaryotic type 2A protein phosphatases (protein phosphatase 2A, PP2A) consist of a scaffold subunit A, a regulatory subunit B, and a catalytic subunit C. Little is known about the roles of PP2Ac proteins that are involved in plant responses to necrotrophic fungal pathogens. Sharp eyespot, caused by the necrotrophic fungus Rhizoctonia cerealis, is a destructive disease of wheat (Triticum aestivum), an important staple food crop. Here, we isolated TaPP2Ac-4D from wheat, which encodes a catalytic subunit of the heterotrimeric PP2A, and characterized its properties and role in plant defense response to R. cerealis. Based on the sequence alignment of TaPP2Ac-4D with the draft sequences of wheat chromosomes from the International Wheat Genome Sequencing Consortium (IWGSC), it was found that TaPP2Ac-4D gene is located on the long arm of the wheat chromosome 4D and has two homologs assigned on wheat chromosomes 4A and 4B. Sequence and phylogenetic tree analyses revealed that the TaPP2Ac protein is a typical member of the PP2Ac family and belongs to the subfamily II. TaPP2Ac-4B and TaPP2Ac-4D displayed higher transcriptional levels in the R. cerealis-susceptible wheat cultivar Wenmai 6 than those seen in the resistant wheat line CI12633. The transcriptional levels of TaPP2Ac-4B and TaPP2Ac-4D were significantly elevated in wheat R. cerealis after infection and upon H2O2 treatment. Virus-induced gene silencing results revealed that the transcriptional knockdown of TaPP2Ac-4D and TaPP2Ac-4B significantly increased wheat resistance to R. cerealis infection. Meanwhile, the transcriptional levels of certain pathogenesis-related (PR) and reactive oxygen species (ROS)-scavenging enzyme encoding genes were increased in TaPP2Ac-silenced wheat plants. These results suggest that TaPP2Ac-4B and TaPP2Ac-4D negatively regulate defense response to R. cerealis infection possibly through modulation of the expression of certain PR and ROS-scavenging enzyme genes in wheat. This study reveals a novel function of the plant PP2Ac genes in plant immune responses.",
+  "fulltext_len": 42563
+ },
+ "10.3389/fpls.2020.00716": {
+  "doi": "10.3389/fpls.2020.00716",
+  "pmid": "32695124",
+  "pmcid": "PMC7338558",
+  "title": "TaRac6 Is a Potential Susceptibility Factor by Regulating the ROS Burst Negatively in the Wheat-Puccinia striiformis f. sp. tritici Interaction.",
+  "journal": "Front Plant Sci",
+  "year": "2020",
+  "abstract": "Rac/Rop proteins play important roles in the regulation of cell growth and plant defense responses. However, the function of Rac/Rop proteins in wheat remains largely unknown. In this study, a small G protein gene, designated as TaRac6, was characterized from wheat (Triticum aestivum) in response to Puccinia striiformis f. sp. tritici (Pst) and was found to be highly homologous to the Rac proteins identified in other plant species. Transient expression analyses of the TaRac6-GFP fusion protein in Nicotiana benthamiana leaves showed that TaRac6 was localized in the whole cell. Furthermore, transient expression of TaRac6 inhibited Bax-triggered plant cell death (PCD) in N. benthamiana. Transcript accumulation of TaRac6 was increased at 24 h post-inoculation (hpi) in the compatible interaction between wheat and Pst, while it was not induced in an incompatible interaction. More importantly, silencing of TaRac6 by virus induced gene silencing (VIGS) enhanced the resistance of wheat (Suwon 11) to Pst (CYR31) by producing fewer uredinia. Histological observations revealed that the hypha growth of Pst was markedly inhibited along with more H2O2 generated in the TaRac6-silenced leaves in response to Pst. Moreover, transcript levels of TaCAT were significantly down-regulated, while those of TaSOD and TaNOX were significantly up-regulated. These results suggest that TaRac6 functions as a potential susceptibility factor, which negatively regulate the reactive oxygen species (ROS) burst in the wheat-Pst interaction.",
+  "fulltext_len": 37511
+ },
+ "10.3389/fpls.2022.962973": {
+  "doi": "10.3389/fpls.2022.962973",
+  "pmid": "36119617",
+  "pmcid": "PMC9478542",
+  "title": "A transcriptomic-guided strategy used in identification of a wheat rust pathogen target and modification of the target enhanced host resistance to rust pathogens.",
+  "journal": "Front Plant Sci",
+  "year": "2022",
+  "abstract": "Transcriptional reprogramming is an essential feature of plant immunity and is governed by transcription factors (TFs) and co-regulatory proteins associated with discrete transcriptional complexes. On the other hand, effector proteins from pathogens have been shown to hijack these vast repertoires of plant TFs. Our current knowledge of host genes' role (including TFs) involved in pathogen colonization is based on research employing model plants such as Arabidopsis and rice with minimal efforts in wheat rust interactions. In this study, we begun the research by identifying wheat genes that benefit rust pathogens during infection and editing those genes to provide wheat with passive resistance to rust. We identified the wheat MYC4 transcription factor (TF) located on chromosome 1B (TaMYC4-1B) as a rust pathogen target. The gene was upregulated only in susceptible lines in the presence of the pathogens. Down-regulation of TaMYC4-1B using barley stripe mosaic virus-induced gene silencing (BSMV-VIGS) in the susceptible cultivar Chinese Spring enhanced its resistance to the stem rust pathogen. Knockout of the TaMYC4-1BL in Cadenza rendered new resistance to races of stem, leaf, and stripe rust pathogens. We developed new germplasm in wheat via modifications of the wheat TaMYC4-1BL transcription factor.",
+  "fulltext_len": 46408
+ },
+ "10.3389/fpls.2024.1452281": {
+  "doi": "10.3389/fpls.2024.1452281",
+  "pmid": "39582632",
+  "pmcid": "PMC11581894",
+  "title": "A newly identified photosystem II Subunit P gene TaPsbP4A-1 in Triticeae species negatively regulates wheat powdery mildew resistance.",
+  "journal": "Front Plant Sci",
+  "year": "2024",
+  "abstract": "The photosystem II (PSII) Subunit P (PsbP) protein is a component of its oxygen-evolving complex, which can oxidize water to produce oxygen using light energy and is critical to the core components and stability of PSII. Using the whole-genome information, the PsbP genes of 10 plant species were comprehensively identified. The expression patterns of wheat PsbPs under Blumeria graminis f. sp. tritici (Bgt) infection were assessed using qRT-PCR, and the functions of TaPsbPs in wheat powdery mildew resistance were studied using barley stripe mosaic virus-induced gene silencing. In total, 122 PsbP genes were divided into 8 classes with similar gene structures. No tandem repeat events were identified in wheat PsbP, suggesting that the PsbP genes in common wheat were donated by its diploid progenitor species. The expression levels of TaPsbP2A-1, TaPsbP3A-1, TaPsbP4A-1, TaPsbP4A-2, and TaPsbP7A-2 were induced by Bgt. The silencing of TaPsbP4A-1 increased the resistance of common wheat 'Bainong AK58' to Bgt. This study provides valuable information for functional and evolutionary research on the PsbP gene family.",
+  "fulltext_len": 35251
+ },
+ "10.3390/ijms21072640": {
+  "doi": "10.3390/ijms21072640",
+  "pmid": "32290114",
+  "pmcid": "PMC7178159",
+  "title": "Histone Deacetylase TaHDT701 Functions in TaHDA6-TaHOS15 Complex to Regulate Wheat Defense Responses to Blumeria graminis f.sp. tritici.",
+  "journal": "Int J Mol Sci",
+  "year": "2020",
+  "abstract": "Powdery mildew disease caused by Blumeria graminis f.sp. tritici (Bgt) leads to severe economic losses in bread wheat (Triticum aestivum L.). To date, only a few epigenetic modulators have been revealed to regulate wheat powdery mildew resistance. In this study, the histone deacetylase 2 (HD2) type histone deacetylase TaHDT701 was identified as a negative regulator of wheat defense responses to Bgt. Using multiple approaches, we demonstrated that TaHDT701 associates with the RPD3 type histone deacetylase TaHDA6 and the WD40-repeat protein TaHOS15 to constitute a histone deacetylase complex, in which TaHDT701 could stabilize the TaHDA6-TaHOS15 association. Furthermore, knockdown of TaHDT701, TaHDA6, and TaHOS15 resulted in enhanced wheat powdery mildew resistance, suggesting that the TaHDT701-TaHDA6-TaHOS15 histone deacetylase complex negatively regulates wheat defense responses to Bgt. Moreover, chromatin immunoprecipitation assays revealed that TaHDT701 could function in concert with TaHOS15 to recruit TaHDA6 to the promoters of defense-related genes such as TaPR1, TaPR2, TaPR5, and TaWRKY45. In addition, silencing of TaHDT701, TaHDA6, and TaHOS15 resulted in the up-regulation of TaPR1, TaPR2, TaPR5, and TaWRKY45 accompanied with increased histone acetylation and methylation, as well as reduced nucleosome occupancy, at their promoters, suggesting that the TaHDT701-TaHDA6-TaHOS15 histone deacetylase complex suppresses wheat powdery mildew resistance by modulating chromatin state at defense-related genes.",
+  "fulltext_len": 39714
+ },
+ "10.3390/ijms241210224": {
+  "doi": "10.3390/ijms241210224",
+  "pmid": "37373370",
+  "pmcid": "PMC10299498",
+  "title": "Wheat Susceptibility Genes TaCAMTA2 and TaCAMTA3 Negatively Regulate Post-Penetration Resistance against Blumeria graminis forma specialis tritici.",
+  "journal": "Int J Mol Sci",
+  "year": "2023",
+  "abstract": "Blumeria graminis forma specialis tritici (B.g. tritici) is the airborne fungal pathogen that causes powdery mildew disease on hexaploid bread wheat. Calmodulin-binding transcription activators (CAMTAs) regulate plant responses to environments, but their potential functions in the regulation of wheat-B.g. tritici interaction remain unknown. In this study, the wheat CAMTA transcription factors TaCAMTA2 and TaCAMTA3 were identified as suppressors of wheat post-penetration resistance against powdery mildew. Transient overexpression of TaCAMTA2 and TaCAMTA3 enhanced the post-penetration susceptibility of wheat to B.g. tritici, while knockdown of TaCAMTA2 and TaCAMTA3 expression using transient- or virus-induced gene silencing compromised wheat post-penetration susceptibility to B.g. tritici. In addition, TaSARD1 and TaEDS1 were characterized as positive regulators of wheat post-penetration resistance against powdery mildew. Overexpressing TaSARD1 and TaEDS1 confers wheat post-penetration resistance against B.g. tritici, while silencing TaSARD1 and TaEDS1 enhances wheat post-penetration susceptibility to B.g. tritici. Importantly, we showed that expressions of TaSARD1 and TaEDS1 were potentiated by silencing of TaCAMTA2 and TaCAMTA3. Collectively, these results implicated that the Susceptibility genes TaCAMTA2 and TaCAMTA3 contribute to the wheat-B.g. tritici compatibility might via negative regulation of TaSARD1 and TaEDS1 expression.",
+  "fulltext_len": 34248
+ },
+ "10.3390/ijms25031695": {
+  "doi": "10.3390/ijms25031695",
+  "pmid": "38338970",
+  "pmcid": "PMC10855895",
+  "title": "Wheat Transcriptional Corepressor TaTPR1 Suppresses Susceptibility Genes TaDND1/2 and Potentiates Post-Penetration Resistance against Blumeria graminis forma specialis tritici.",
+  "journal": "Int J Mol Sci",
+  "year": "2024",
+  "abstract": "The obligate biotrophic fungal pathogen Blumeria graminis forma specialis tritici (B.g. tritici) is the causal agent of wheat powdery mildew disease. The TOPLESS-related 1 (TPR1) corepressor regulates plant immunity, but its role in regulating wheat resistance against powdery mildew remains to be disclosed. Herein, TaTPR1 was identified as a positive regulator of wheat post-penetration resistance against powdery mildew disease. The transient overexpression of TaTPR1.1 or TaTPR1.2 confers wheat post-penetration resistance powdery mildew, while the silencing of TaTPR1.1 and TaTPR1.2 results in an enhanced wheat susceptibility to B.g. tritici. Furthermore, Defense no Death 1 (TaDND1) and Defense no Death 2 (TaDND2) were identified as wheat susceptibility (S) genes facilitating a B.g. tritici infection. The overexpression of TaDND1 and TaDND2 leads to an enhanced wheat susceptibility to B.g. tritici, while the silencing of wheat TaDND1 and TaDND2 leads to a compromised susceptibility to powdery mildew. In addition, we demonstrated that the expression of TaDND1 and TaDND2 is negatively regulated by the wheat transcriptional corepressor TaTPR1. Collectively, these results implicate that TaTPR1 positively regulates wheat post-penetration resistance against powdery mildew probably via suppressing the S genes TaDND1 and TaDND2.",
+  "fulltext_len": 34274
+ },
+ "10.3390/jof11120876": {
+  "doi": "10.3390/jof11120876",
+  "pmid": "41440701",
+  "pmcid": "PMC12734202",
+  "title": "Wheat DNA Methyltransferase TaMET1 Negatively Regulates Salicylic Acid Biosynthesis to Facilitate Powdery Mildew Susceptibility.",
+  "journal": "J Fungi (Basel)",
+  "year": "2025",
+  "abstract": "Powdery mildew disease caused by the obligate biotrophic fungus Blumeria graminis forma specialis tritici (B.g. tritici) severely affects grain yields and end-use quality of bread wheat (Triticum aestivum L.). Uncovering the mechanism underlying the wheat susceptibility to B.g. tritici pathogen could contribute to the wheat breeding against powdery mildew disease. Herein, we revealed that the wheat DNA methyltransferase TaMET1 negatively regulates biosynthesis of defense hormone salicylic acid (SA) to promote powdery mildew susceptibility. Overexpression of TaMET1 compromised wheat resistance against B.g. tritici pathogen, while silencing of TaMET1 led to the SA overaccumulation and enhanced powdery mildew resistance. TaMET1 directly targets the SA biosynthesis activator gene TaSARD1. Decreased DNA methylation, increased histone acetylation, and reduced nucleosome occupancy at TaSARD1 promoter regions were observed in the TaMET1-silenced wheat plants, which is associated with activated TaSARD1 gene transcription. Silencing of the TaSARD1 and TaICS1 genes resulted in attenuated SA biosynthesis and dampened powdery mildew resistance in the TaMET1-silenced wheat plants. These results implied that DNA methyltransferase TaMET1 epigenetically suppresses the SA biosynthesis activator gene TaSARD1 by modulating DNA methylation, histone acetylation and nucleosome occupancy, thereby negatively regulating SA biosynthesis and facilitating the powdery mildew susceptibility.",
+  "fulltext_len": 31179
+ },
+ "10.3390/jof12010068": {
+  "doi": "10.3390/jof12010068",
+  "pmid": "41590480",
+  "pmcid": "PMC12842968",
+  "title": "Wheat SWI3B Subunit of SWI/SNF Chromatin Remodeling Complex Governs Powdery Mildew Susceptibility by Suppressing Salicylic Acid Biosynthesis.",
+  "journal": "J Fungi (Basel)",
+  "year": "2026",
+  "abstract": "The fungal pathogen Blumeria graminis forma specialis tritici (B.g. tritici) infects bread wheat (Triticum aestivum L.) to cause wheat powdery mildew disease. Elucidating the molecular mechanism underlying wheat susceptibility to the pathogenic fungus B.g. tritici could facilitate wheat genetic improvement. In this study, we identified the wheat TaSWI3B gene as a novel Susceptibility gene positively regulating wheat susceptibility to B.g. tritici. The TaSWI3B gene encodes the SWI3B subunit of the SWI/SNF chromatin remodeling complex. The overexpression of the TaSWI3B gene enhances wheat powdery mildew susceptibility, whereas TaSWI3B silencing results in attenuated wheat powdery mildew susceptibility. Importantly, we found that TaSWI3B could be enriched at the promoter regions of the salicylic acid (SA) biosynthesis activator gene TaSARD1, facilitating nucleosome occupancy and thereby suppressing TaSARD1 transcription and inhibiting SA biosynthesis. Silencing of TaSARD1 and TaICS1 encoding a key enzyme in SA biosynthesis could attenuate the SA biosynthesis and powdery mildew resistance potentiated by knockdown of TaSWI3B expression. Collectively, these results suggest that the SWI3B subunit of the wheat SWI/SNF chromatin remodeling complex negatively regulates SA biosynthesis by suppressing TaSARD1 transcription at the epigenetic level and thus facilitates wheat powdery mildew susceptibility.",
+  "fulltext_len": 34084
+ },
+ "10.3390/microorganisms13122779": {
+  "doi": "10.3390/microorganisms13122779",
+  "pmid": "41471982",
+  "pmcid": "PMC12735867",
+  "title": "Chromatin Remodeler TaSWI3D Controls Wheat Susceptibility to Pathogenic Fungus Blumeria graminis forma specialis tritici.",
+  "journal": "Microorganisms",
+  "year": "2025",
+  "abstract": "Pathogenic fungus Blumeria graminisforma specialistritici (B.g. tritici) is the causal agent of the devastating wheat powdery mildew disease. Identifying the key regulators governing wheat susceptibility to the B.g. tritici pathogen is essential for developing wheat varieties with improved powdery mildew resistance. In this study, we demonstrated that the wheat chromatin remodeler TaSWI3D positively regulates wheat susceptibility to B.g. tritici. Overexpression of TaSWI3D gene attenuates wheat resistance against B.g. tritici, while silencing of TaSWI3D gene potentiates wheat powdery mildew resistance. TaSWI3D protein was found to be enriched at the promoter regions of the TaSARD1 gene encoding the salicylic acid (SA) biosynthesis activator, and silencing of TaSWI3D resulted in decreased nucleosome occupancy at the TaSARD1 promoter regions. Activated TaSARD1 transcription and increased SA accumulation were observed in the TaSWI3D-silenced wheat plants. Silencing of TaSARD1 and the SA biosynthesis gene TaICS1 resulted in attenuated SA biosynthesis and decreased powdery mildew resistance in the TaSWI3D-silenced wheat plants. These findings support that the chromatin remodeler TaSWI3D maintains epigenetic suppression of the SA biosynthesis activator gene TaSARD1 and negatively regulates SA biosynthesis, thereby positively contributing to wheat powdery mildew susceptibility.",
+  "fulltext_len": 27642
+ },
+ "10.3390/plants12173096": {
+  "doi": "10.3390/plants12173096",
+  "pmid": "37687344",
+  "pmcid": "PMC10489981",
+  "title": "Tae-miR397 Negatively Regulates Wheat Resistance to Blumeria graminis.",
+  "journal": "Plants (Basel)",
+  "year": "2023",
+  "abstract": "MicroRNA (miRNA) plays a crucial role in the interactions between plants and pathogens, and identifying disease-related miRNAs could help us understand the mechanisms underlying plant disease pathogenesis and breed resistant varieties. However, the role of miRNA in wheat defense responses remains largely unexplored. The miR397 family is highly conserved in plants and involved in plant development and defense response. Therefore, the purpose of this study was to investigate the function of tae-miR397 in wheat resistance to powdery mildew. The expression pattern analysis revealed that tae-miR397 expression was higher in young leaves than in other tissues and was significantly decreased in wheat Bainong207 leaves after Blumeria graminis (Bgt) infection and chitin treatment. Additionally, the expression of tae-miR397 was significantly down-regulated by salicylic acid and induced under jasmonate treatment. The overexpression of tae-miR397 in common wheat Bainong207 enhanced the wheat's susceptibility to powdery mildew in the seedling and adult stages. The rate of Bgt spore germination and mycelial growth in transgenic wheat plants overexpressing tae-miR397 was faster than in the untransformed wild-type plants. The target gene of tae-miR397 was predicted to be a wound-induced protein (Tae-WIP), and the function was investigated. We demonstrated that silencing of Tae-WIP via barley-stripe-mosaic-virus-induced gene silencing enhanced wheat's susceptibility to powdery mildew. qRT-PCR indicated that tae-miR397 regulated wheat immunity by controlling pathogenesis-related gene expressions. Moreover, the transgenic plants overexpressing tae-miR397 exhibited more tillers than the wild-type plants. This work suggests that tae-miR397 is a negative regulator of resistance against powdery mildew and has great potential for breeding disease-resistant cultivars.",
+  "fulltext_len": 35098
+ }
+}

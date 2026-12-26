@@ -34,3 +34,39 @@ Grade for `SU`: A = loss-of-function mutant, TILLING, TALEN or CRISPR line shown
 
 ## Tools and versions (accessed 26 Dec 2026)
 Python 3.13.18; Playwright for Python 1.63.0 with Chromium 158.0.8127.88 (page tests and bundle dump); Crossref REST API; NCBI E-utilities (PubMed, PMC, Gene); Ensembl REST; Europe PMC; git 2.43.0.
+
+# Batch 2 (26 Dec 2026): owner's list of susceptibility genes, searched in the literature
+
+Owner's request: add the susceptibility genes of the pasted list (powdery mildew, the three rusts, Fusarium head blight, viruses and
+other pests), searching the literature online, and give a reference list for the papers still needed.
+
+## What was done
+- Literature search: NCBI E-utilities (PubMed esearch, esummary, efetch; PMC efetch for open full texts), Europe PMC REST, OpenAlex, and the
+  open review Waites et al. 2025 (Front Genome Ed, PMC11893844) for the virus genes. One primary paper per gene and disease was chosen (`batch2/picks.py`).
+  Abstracts and open full texts were read (`batch2/fetch_picks.py` -> `picks_data.json`); every evidence sentence in the records comes from them.
+- Citations: all 66 DOIs resolved and compared with Crossref (`batch2/crossref_check_batch2.py` -> `crossref_meta_batch2.json`).
+- `batch2/add_susceptibility_genes_batch2.py` creates `web/seed_mg05.json` (118 records, `SU-0014` to `SU-0131`), 61 `PA_SU_*` entries in `seed_ab01.json`,
+  registers the seed file and extends `suBase` (copy suffix needs a hyphen or space and may be `-4A`, `-2D`; gene names ending in D1 or A1 are kept) and
+  `suStatus` (loss-of-function wording) in `web/index.html`.
+- Grade A = knockout, CRISPR, TILLING, deletion or edited mutant shown to give resistance in wheat (37 records); B = knockdown only, by VIGS, RNAi or transient silencing (79);
+  C = reported as a susceptibility factor with no loss-of-function test seen (2: tae-miR397 by overexpression, TaHRC Plant Physiol 2022 highlight only).
+- Positions: 45 records name the IWGSC gene model (TraesCS..02G) and a chromosome that agrees with it, so they sit at that gene model (RefSeq v1.0 from the v1.1 gene cache, RefSeq v2.1 converted,
+  the 13 cultivar assemblies by `curation/pangenome_anchors_dec2026/relift.py`). 36 records have a chromosome from the paper only; 37 have no chromosome because the paper (or its abstract) gives none. Nothing was inferred.
+- Bundles rebuilt with `curation/fastload_dec2026/build_core.py` from a seed-file dump (160,307 records); headless page test: Major genes explorer shows 64 susceptibility related genes from 131 records
+  (batch 1 and 2) and still 17 sensitivity genes from 36 records; Meta-QTL pane loads; no page errors.
+
+## Genes in the list not added as records
+| Gene | Reason |
+|---|---|
+| TaDAD2 | Wang et al. 2011 (MPMI): knockdown enhanced susceptibility to an avirulent race, the opposite direction |
+| TaMP | Yang et al. 2026 (Nat Plants): the abstract shows no loss-of-function test that raises resistance |
+| TaEMB3003 | Li et al. 2026 (J Agric Food Chem): effector-targeted enzyme; the abstract shows no silencing result that raises resistance |
+| TaMLO, TaCIPK14, TaSTP13 | already in the atlas from batch 1 |
+| TaNAC21/22 (leaf rust) | the leaf rust paper (Guo et al. 2026) is about a downstream module, not a loss-of-function test of the gene; the stripe rust record is in the atlas |
+
+## Corrections and notes
+TaELP2 (Li et al. 2026, mpp.70225) has a published Correction (10.1111/mpp.70262); TaTIR1 (Su et al. 2021) has a Correction (10.1111/jipb.13870); both are flagged in the record notes.
+Reference list for the papers that would settle chromosomes, gene IDs or missing evidence: `batch2/remaining_papers.csv` and `batch2/remaining_papers.bib`.
+
+## Tools and versions (accessed 26 Dec 2026)
+Python 3.13.18; Playwright for Python 1.63.0 with Chromium 158.0.8127.88; NCBI E-utilities; Europe PMC REST; Crossref REST; OpenAlex; git 2.43.0.

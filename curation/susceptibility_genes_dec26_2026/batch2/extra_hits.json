@@ -1,0 +1,166 @@
+{
+ "TaSDN1": [
+  {
+   "pmid": "35929182",
+   "doi": "10.15252/embj.2021110521",
+   "pmcid": "PMC9475517",
+   "title": "Barley GRIK1-SnRK1 kinases subvert a viral virulence protein to upregulate antiviral RNAi and inhibit infection.",
+   "journal": "EMBO J",
+   "year": "2022"
+  }
+ ],
+ "TaIMP-a": [
+  {
+   "pmid": "26089830",
+   "doi": "10.3389/fpls.2015.00409",
+   "pmcid": "PMC4454880",
+   "title": "The knottin-like Blufensin family regulates genes involved in nuclear import and the secretory pathway in barley-powdery mildew interactions.",
+   "journal": "Front Plant Sci",
+   "year": "2015"
+  }
+ ],
+ "TaMYC4": [
+  {
+   "pmid": "36119617",
+   "doi": "10.3389/fpls.2022.962973",
+   "pmcid": "PMC9478542",
+   "title": "A transcriptomic-guided strategy used in identification of a wheat rust pathogen target and modification of the target enhanced host resistance to rust pathogens.",
+   "journal": "Front Plant Sci",
+   "year": "2022"
+  }
+ ],
+ "TaTGA13": [
+  {
+   "pmid": "40939867",
+   "doi": "10.1016/j.plantsci.2025.112758",
+   "pmcid": null,
+   "title": "Genome-wide identification of TGA transcription factors in wheat and the TaTGA13 negatively modulates stripe rust resistance.",
+   "journal": "Plant Sci",
+   "year": "2026"
+  }
+ ],
+ "TaEMB3003": [
+  {
+   "pmid": "33529065",
+   "doi": "10.1094/PDIS-08-20-1851-RE",
+   "pmcid": null,
+   "title": "Wheat Root Protection From Cereal Cyst Nematode (Heterodera avenae) by Fluopyram Seed Treatment.",
+   "journal": "Plant Dis",
+   "year": "2021"
+  },
+  {
+   "pmid": "40976926",
+   "doi": "10.1021/acs.jafc.5c07603",
+   "pmcid": null,
+   "title": "Heterodera avenae Effector HaGLAND5 Promotes Nematode Parasitism by Suppressing Wheat Immunity through Enhancing Acetylation of Susceptibility Gene TaEMB3003.",
+   "journal": "J Agric Food Chem",
+   "year": "2025"
+  },
+  {
+   "pmid": "31433275",
+   "doi": "10.1094/PHYTO-04-19-0135-R",
+   "pmcid": null,
+   "title": "Resistance to Heterodera filipjevi and H. avenae in Winter Wheat is Conferred by Different QTL.",
+   "journal": "Phytopathology",
+   "year": "2020"
+  },
+  {
+   "pmid": "36884084",
+   "doi": "10.1007/s00438-023-01996-5",
+   "pmcid": null,
+   "title": "GWAS scans of cereal cyst nematode (Heterodera avenae) resistance in Indian wheat germplasm.",
+   "journal": "Mol Genet Genomics",
+   "year": "2023"
+  },
+  {
+   "pmid": "32702002",
+   "doi": "10.1371/journal.pone.0236317",
+   "pmcid": "PMC7377440",
+   "title": "Dihydroxyacetone of wheat root exudates serves as an attractant for Heterodera avenae.",
+   "journal": "PLoS One",
+   "year": "2020"
+  },
+  {
+   "pmid": "36774578",
+   "doi": "10.1094/PDIS-08-22-1820-RE",
+   "pmcid": null,
+   "title": "Resistance and Tolerance Screening of Spring Wheat Cultivars to Cereal Cyst Nematode (Heterodera avenae) in Southeastern Idaho.",
+   "journal": "Plant Dis",
+   "year": "2023"
+  }
+ ],
+ "TaNPR1_stem": [],
+ "TaSDN1b": [
+  {
+   "pmid": "40666620",
+   "doi": "10.3389/fgeed.2025.1579165",
+   "pmcid": "PMC12259558",
+   "title": "Comprehensive approaches to design efficient gRNA for SDN1-CRISPR/Cas9 genome editing in wheat.",
+   "journal": "Front Genome Ed",
+   "year": "2025"
+  },
+  {
+   "pmid": "35712601",
+   "doi": "10.3389/fpls.2022.889995",
+   "pmcid": "PMC9196881",
+   "title": "Gene Editing to Accelerate Crop Breeding.",
+   "journal": "Front Plant Sci",
+   "year": "2022"
+  },
+  {
+   "pmid": "37915126",
+   "doi": "10.1080/07388551.2023.2270581",
+   "pmcid": null,
+   "title": "Evidence and opportunities for developing non-transgenic genome edited crops using site-directed nuclease 1 approach.",
+   "journal": "Crit Rev Biotechnol",
+   "year": "2024"
+  },
+  {
+   "pmid": "35929182",
+   "doi": "10.15252/embj.2021110521",
+   "pmcid": "PMC9475517",
+   "title": "Barley GRIK1-SnRK1 kinases subvert a viral virulence protein to upregulate antiviral RNAi and inhibit infection.",
+   "journal": "EMBO J",
+   "year": "2022"
+  }
+ ],
+ "TaHRC_Su": [
+  {
+   "pmid": "31182809",
+   "doi": "10.1038/s41588-019-0425-8",
+   "pmcid": null,
+   "title": "A deletion mutation in TaHRC confers Fhb1 resistance to Fusarium head blight in wheat.",
+   "journal": "Nat Genet",
+   "year": "2019"
+  },
+  {
+   "pmid": "30136107",
+   "doi": "10.1007/s00122-018-3159-6",
+   "pmcid": null,
+   "title": "Development and validation of diagnostic markers for Fhb1 region, a major QTL for Fusarium head blight resistance in wheat.",
+   "journal": "Theor Appl Genet",
+   "year": "2018"
+  }
+ ],
+ "TaMP": [
+  {
+   "pmid": "42362774",
+   "doi": "10.1038/s41477-026-02324-6",
+   "pmcid": null,
+   "title": "N-myristoylation-mediated shuttling of TaMP from plasma membrane to chloroplasts increases wheat susceptibility to rust fungi.",
+   "journal": "Nat Plants",
+   "year": "2026"
+  }
+ ],
+ "Mds1": [
+  {
+   "pmid": "23792912",
+   "doi": "10.1038/ncomms3070",
+   "pmcid": null,
+   "title": "Wheat Mds-1 encodes a heat-shock protein and governs susceptibility towards the Hessian fly gall midge.",
+   "journal": "Nat Commun",
+   "year": "2013"
+  }
+ ],
+ "TaLr34s": []
+}
