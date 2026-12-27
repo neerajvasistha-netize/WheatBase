@@ -1393,7 +1393,16 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 .mgside>.mgres{flex:1 1 auto}
 /*home-balance2*/
 .mgcard.rose>#mgTrait{flex:1 1 auto;display:flex;flex-direction:column}
-.mgcard.rose>#mgTrait>.mgleg{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-between}
+.mgcard.rose>#mgTrait>.mgleg{flex:0 0 auto;display:flex;flex-direction:column;justify-content:flex-start;gap:0;margin:0}
+/*home-trait-card*/
+.mgcard.rose .mgbar{height:14px;margin:8px 0 6px}
+.mgcard.rose .mgleg>div{align-items:flex-start;gap:10px;padding:9px 2px;line-height:1.35;font-size:13.5px;border-bottom:1px solid color-mix(in srgb,var(--mgred) 13%,transparent)}
+.mgcard.rose .mgleg>div:last-child{border-bottom:0}
+.mgcard.rose .mgleg em{width:11px;height:11px;margin-top:.32em}
+.mgcard.rose .mgleg b{padding-left:14px;white-space:nowrap;font-size:14px;font-weight:800}
+.mgcard.rose .mgsubh{margin:14px 0 2px;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--mgred) 22%,transparent);font-size:11.5px;letter-spacing:.07em;opacity:.75}
+.mgcard.rose>.btn{margin-top:auto;align-self:flex-start}
+.mgcard.rose>#mgTrait{margin-bottom:14px}
 /*home-fit*/
 .mgnews li.fit-off{display:none!important}
 .mgside>.mgres{display:flex;flex-direction:column}
@@ -1615,7 +1624,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
     if(busy)return;busy=true;
     try{
       if(!main.getClientRects().length)return;
-      if(!two()){show(lis.length);return;}
+      if(!two()){show(Math.min(lis.length,window.matchMedia("(min-width:701px)").matches?3:5));return;}
       main.classList.add("fit-m");
       var best=lis.length,bs=1e9,k,s;
       for(k=lis.length;k>=3;k--){show(k);s=score();if(s<bs-2){bs=s;best=k;}if(s<=2)break;}
