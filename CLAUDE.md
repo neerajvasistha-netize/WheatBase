@@ -94,6 +94,7 @@ repository under `curation/` (one subfolder per module, e.g. `curation/biotroph_
 whenever a list or tracker changes; never commit PDFs of papers.
 
 ## Consortium contributions (Dec 2026)
+The consortium is named **International Wheat Trait Discovery Consortium** (27 Dec 2026); use this exact name wherever the member group is mentioned on the page.
 Members add or edit records through the Contribute form with proof; the owner approves on the Claude page; approved changes reach
 the website through `web/fast/community.json` (an overlay read at start-up, no bundle rebuild). The scheduled sync, the database
 collections (`submissions`, `approved`) and the test are described in `curation/consortium/README.md`. When the owner supplies new

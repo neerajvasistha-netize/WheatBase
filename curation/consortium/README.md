@@ -1,5 +1,9 @@
 # WheatBase consortium contributions (Dec 2026)
 
+The consortium is named **International Wheat Trait Discovery Consortium** (named 27 Dec 2026; before that the page called it "the WheatBase group"). The name appears on the page in the
+Contribute dialog (tab "Join the consortium"), About (Consortium, Contribute to WheatBase, Consortium members), the footer and the Home news.
+The database collection and the submission type keep their old internal names (`members`, `join`).
+
 Members add or edit records through **Contribute** on the atlas. Every addition and every edit needs proof (DOI, the table or
 figure, and an uploaded file). The curator approves; nothing changes before that. Members cannot delete records.
 
