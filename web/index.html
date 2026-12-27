@@ -1529,6 +1529,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
 <div class="mgcard green">
         <h3>WheatBase news</h3>
         <ul class="mgnews">
+          <li><time>27 Dec 2026</time><b>A Contact us button now sits at the bottom right of every page, and the floating Search WheatBase button is gone (search with the box at the top). A question such as “Which genes for Fusarium head blight are cloned?” no longer opens the Cloning insert design tool.</b></li>
           <li><time>27 Dec 2026</time><b>The Coordinate converter is now the Coordinate and Gene ID Convertor (Genomic tools). Besides positions, it converts old v1.0 and v1.1 gene IDs (TraesCS…01G, TraesCS…02G) to the current v2.1 IDs (TraesCS…03G), and v2.1 IDs back to v1.1 and v1.0, from a table of 106,914 high-confidence genes.</b></li>
           <li><time>27 Dec 2026</time><b>Wording: the curation label now reads Manually curated and the search buttons now read Find. The About page credits the genome assemblies to their authors.</b></li>
           <li><time>27 Dec 2026</time><b>New Cloning insert design tool (Genomic tools, after the Promoter finder): primers for Gateway attB sites, directional TOPO, restriction enzymes, Golden Gate and Gibson, NEBuilder HiFi or In-Fusion assembly. PCR primer design has a new qPCR type that is exon, intron and copy aware, so a pair can be intron spanning, cross a splice junction, and detect one homoeolog or all copies.</b></li>
@@ -1645,7 +1646,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
     else if(a==="notice"){var b=document.getElementById("cnOpen");if(b)b.click();}
     else if(a==="tour"){assistant(function(){var x=document.getElementById("asTour");if(x)x.click();});}}
   function assistant(cb){var pn=document.getElementById("asPanel");
-    if(!pn||pn.hidden){var f=document.querySelector(".as-fab");if(f)f.click();}
+    if(!pn||pn.hidden){if(window.WTM_assist)window.WTM_assist();}
     setTimeout(cb,120);}
   function go(code){
     var p=String(code||"").split(":");
@@ -6393,7 +6394,7 @@ const AS_TOOLS=[
  ["kasp","Kompetitive Allele-Specific PCR (KASP) compatible primer design",/\bkasp\b/],
  ["dual_gear","Dual Gel-based Endpoint Allele Recognition (Dual-GEAR) primer design",/dual[\s-]*gear/],
  ["gear","Gel-based Endpoint Allele Recognition (GEAR) primer design",/\bgear\b/],
- ["cloning_design","Cloning insert design (Gateway, TOPO, restriction, Golden Gate, Gibson, In-Fusion)",/clon(e|ing)|gateway|\battb|golden[\s-]*gate|gibson|in-?fusion|nebuilder|topo/],
+ ["cloning_design","Cloning insert design (Gateway, TOPO, restriction, Golden Gate, Gibson, In-Fusion)",/clon(e|ing)\s+(a\s+|the\s+|an\s+|my\s+)?(insert|primers?|design|vector|gene|cds|into)|gateway|\battb|golden[\s-]*gate|gibson|in-?fusion|nebuilder|topo/],
  ["qpcr","qPCR primer design (exon, intron and homoeolog copy aware)",/q[\s-]*pcr|real[\s-]*time|\brt[\s-]*pcr/],
  ["primer_design","Primer design",/primer|\bpcr\b/],
  ["caps","CAPS marker design",/\bd?caps\b/,1],
@@ -6510,7 +6511,7 @@ const TOUR=[
  ["#genetic","[data-gid='pmg']","Meta-GWAS combines published marker-trait associations into regions supported by independent studies."],
  ["#genetic","[data-gid='pmi']","The Mega locus explorer shows where meta-QTL and meta-GWAS agree: the strongest regions for breeding, ranked by priority."],
  ["#genomic","[data-gid='sequence']","Genomic tools: the genome browser and BLAST, gene lists, primer design (Standard, Kompetitive Allele-Specific PCR (KASP) compatible, Allele-Specific PCR (AS-PCR) compatible, Gel-based Endpoint Allele Recognition (GEAR) and Dual Gel-based Endpoint Allele Recognition (Dual-GEAR)), enrichment, expression, miRNA and promoter analysis."],
- ["#browse","#ctbNav","Contribute new records or corrections, or join the WheatBase group. Every submission is checked by the curator. Search anything with the Search WheatBase button."]];
+ ["#browse","#ctbNav","Contribute new records or corrections, or join the WheatBase group. Every submission is checked by the curator. Search anything with the search box at the top."]];
 const TT={i:0,auto:false,timer:null,tts:null};
 function webTTS(){const S=window.speechSynthesis;if(!S||typeof SpeechSynthesisUtterance==="undefined")return null;let vs=[];const pick=()=>{vs=S.getVoices()||[];};pick();try{S.addEventListener("voiceschanged",pick);}catch(e){}
   const voice=()=>vs.find(v=>/^en(-|_)(IN|GB|US)/i.test(v.lang)&&/natural|google|samantha|daniel|rishi|veena/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang))||null;
@@ -6531,6 +6532,7 @@ function tourShow(){clearTimeout(TT.timer);const [h,sel,txt]=TOUR[TT.i];if(locat
       if(TT.auto){if(TT.tts){const me=TT.i;TT.tts.speak(txt).then(()=>{if(TT.i===me)TT.timer=setTimeout(adv,700);}).catch(e=>{if(TT.i===me&&!(e&&e.code==="viewer_stopped"))TT.timer=setTimeout(adv,6500);});}else TT.timer=setTimeout(adv,Math.max(5000,txt.length*55));}},350);},250);}
 /* ---------- styles and wiring ---------- */
 function css(){const st_=document.createElement("style");st_.textContent=`.as-fab{position:fixed;right:18px;bottom:18px;z-index:60;border-radius:24px;padding:10px 16px;background:#1f5c3f;color:#fff;border:0;box-shadow:0 6px 18px rgba(0,0,0,.2);font-weight:600;cursor:pointer}
+html body .as-fab3{text-decoration:none}html body .as-fab3::before{-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='m3 7 9 6 9-6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='m3 7 9 6 9-6'/%3E%3C/svg%3E") center/contain no-repeat}
 .as-panel{position:fixed;right:18px;bottom:72px;z-index:61;width:min(380px,calc(100vw - 32px));height:min(520px,70vh);background:var(--card,#fff);border:1px solid var(--line,#ddd);border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.22);display:flex;flex-direction:column}
 .as-panel[hidden]{display:none}.as-head{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line,#eee)}.as-log{flex:1;overflow:auto;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
 .as-m{padding:8px 10px;border-radius:10px;max-width:90%;white-space:pre-wrap;font-size:14px;line-height:1.4}.as-a{background:#eef4f0;align-self:flex-start}.as-u{background:#1f5c3f;color:#fff;align-self:flex-end}.as-f{display:flex;gap:6px;padding:10px;border-top:1px solid var(--line,#eee)}.as-f input{flex:1;padding:8px;border:1px solid var(--line,#ccc);border-radius:8px}
@@ -6538,9 +6540,9 @@ function css(){const st_=document.createElement("style");st_.textContent=`.as-fa
 nav.tabs a{padding:8px 11px}.wtm-join{margin-left:8px}`;document.head.appendChild(st_);}
 function init(){css();
   $("#prmGo").onclick=promo;$("#prmEx").onclick=()=>{$("#prmQ").value="TraesCS5B02G059000\nTraesCS3B02G137000\nTraesCS7D02G080300";promo();};
-  const fab=document.createElement("button");fab.type="button";fab.className="as-fab";fab.textContent="Search WheatBase";fab.onclick=asOpen;document.body.appendChild(fab);
+  const fab=document.createElement("a");fab.className="as-fab as-fab3";fab.id="contactFab";fab.textContent="Contact us";fab.href="mailto:neeraj.vasistha@rgu.ac.in?subject=WheatBase";fab.setAttribute("aria-label","Contact us by email");document.body.appendChild(fab);
   if(!$("#tourFab")){const tf=document.createElement("button");tf.type="button";tf.id="tourFab";tf.className="as-fab as-fab2";tf.textContent="Take WheatBase tour";tf.onclick=startTour;document.body.insertBefore(tf,fab);const pos=()=>{tf.style.right=(18+fab.offsetWidth+10)+"px";};pos();addEventListener("resize",pos);}
-  window.WTM_tour=startTour;}
+  window.WTM_tour=startTour;window.WTM_assist=asOpen;}
 document.readyState==="loading"?document.addEventListener("DOMContentLoaded",init):init();
 })();
 </script>
@@ -6994,7 +6996,7 @@ html body #hsRes[hidden]{display:none}
     if(location.hash!=="#locus")location.hash="#locus";setTimeout(function(){window.scrollTo(0,0);},60);}
   function openGenome(q){location.hash="#sequence";var n=0;(function t(){var i=document.getElementById("gbQ"),b=document.getElementById("gbFind");if(i&&b&&i.offsetParent){i.value=q;b.click();window.scrollTo(0,0);return;}if(n++<40)setTimeout(t,60);})();}
   function openPapers(q){var p=document.getElementById("pq");if(p){p.value=q;p.dispatchEvent(new Event("input",{bubbles:true}));}location.hash="#papers";setTimeout(function(){window.scrollTo(0,0);},60);}
-  function ask(q){var fab=document.getElementById("asPanel");if(!fab||fab.hidden){var f=document.querySelector(".as-fab");if(f)f.click();}
+  function ask(q){var fab=document.getElementById("asPanel");if(!fab||fab.hidden){if(window.WTM_assist)window.WTM_assist();}
     setTimeout(function(){var i=document.getElementById("asIn"),f=document.getElementById("asF");if(i&&f){i.value=q;if(f.requestSubmit)f.requestSubmit();else f.dispatchEvent(new Event("submit",{cancelable:true,bubbles:true}));}},140);}
   function act(k,v){hide();
     if(k==="tool"){if(window.WTM_go){if(v==="v:browse"){location.hash="#browse";window.scrollTo(0,0);}else window.WTM_go(v);}}
