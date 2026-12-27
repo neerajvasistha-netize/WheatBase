@@ -14,7 +14,7 @@ ORCID [0000-0001-5527-340X](https://orcid.org/0000-0001-5527-340X).
 
 ## What this is
 
-A single curated table of wheat disease resistance loci placed on the IWGSC RefSeq assemblies,
+A single curated table of wheat disease resistance loci placed on the Chinese Spring reference assemblies (v1.0 and v2.1),
 with a self-contained web interface for browsing and analysing them. Loci are drawn from the
 published QTL mapping, GWAS, meta-analysis and gene-cloning literature.
 
@@ -94,7 +94,7 @@ and QTL annotation, coordinate conversion and a sequence toolkit.
 
 ## Data sources
 
-Positions come from the IWGSC RefSeq v1.0 and v2.1 assemblies. Marker positions are compiled from
+Positions come from the Chinese Spring reference assemblies v1.0 (International Wheat Genome Sequencing Consortium 2018, Science 361: eaar7191) and v2.1 (Zhu et al. 2021, Plant J, doi:10.1111/tpj.15289). Marker positions are compiled from
 Sun et al. (2020, *Plant Biotechnol J*) for the Axiom 35K, 55K and 660K arrays, Hu et al. (2022)
 for the 90K array on v2.1, Zhao et al. (2019) for SSRs, and in-house BLAST and in-silico PCR of
 DArT tag and primer sequences. Every locus record names its source study, with a full citation in
