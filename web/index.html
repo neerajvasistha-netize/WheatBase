@@ -1520,13 +1520,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
 <div class="mgtiles" data-pane="task" hidden><a class="mgtile c-tsk" role="link" tabindex="0" data-go="v:locus"><span class="mgic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mgi-map"/></svg></span><span>Find loci for a trait</span></a><a class="mgtile c-tsk" role="link" tabindex="0" data-go="v:sequence"><span class="mgic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mgi-search"/></svg></span><span>Find a gene, marker or region</span></a><a class="mgtile c-tsk" role="link" tabindex="0" data-go="v:region"><span class="mgic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mgi-ruler"/></svg></span><span>See what lies in a region</span></a><a class="mgtile c-tsk" role="link" tabindex="0" data-go="t:genetic:pmq"><span class="mgic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mgi-mqtl"/></svg></span><span>Combine QTL into meta-QTL</span></a><a class="mgtile c-tsk" role="link" tabindex="0" data-go="t:genetic:anno"><span class="mgic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mgi-tag"/></svg></span><span>Annotate my GWAS hits</span></a><a class="mgtile c-tsk" role="link" tabindex="0" data-go="v:finemap"><span class="mgic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mgi-cand"/></svg></span><span>Pick candidate genes</span></a><a class="mgtile c-tsk" role="link" tabindex="0" data-go="t:genomic:pcr"><span class="mgic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mgi-pcr"/></svg></span><span>Design primers</span></a><a class="mgtile c-tsk" role="link" tabindex="0" data-go="v:locus"><span class="mgic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mgi-table"/></svg></span><span>Browse a table of records</span></a></div>
 <div class="mgcards">
         <div class="mgcol">
-<div class="mgcard gold">
-        <h3>Reference assembly</h3>
-        <div class="mgbig">Chinese Spring v2.1</div>
-        <p class="mgsub">Reference genome. Positions can also be shown on RefSeq v1.0 and on 13 other wheat cultivar genomes.</p>
-        <div class="mglk"><a data-go="v:locus" role="link" tabindex="0">Map explorer</a><a data-go="v:sequence" role="link" tabindex="0">Genome browser</a><a data-go="t:genomic:conv" role="link" tabindex="0">Coordinate converter</a></div>
-      </div>
-      <div class="mgcard rose">
+<div class="mgcard rose">
         <h3>Records by trait group</h3>
         <div id="mgTrait" aria-live="polite"></div>
         <button class="btn" type="button" data-go="v:locus">Open the Map explorer</button>
@@ -1535,7 +1529,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
 <div class="mgcard green">
         <h3>WheatBase news</h3>
         <ul class="mgnews">
-          <li><time>27 Dec 2026</time><b>Wording: the curation label now reads Manually curated, search buttons now read Find, and the page names the reference genome as Chinese Spring v2.1 (v1.0 for the older assembly). The About page credits the genome assemblies to their authors.</b></li>
+          <li><time>27 Dec 2026</time><b>Wording: the curation label now reads Manually curated and the search buttons now read Find. The About page credits the genome assemblies to their authors.</b></li>
           <li><time>27 Dec 2026</time><b>New Cloning insert design tool (Genomic tools, after the Promoter finder): primers for Gateway attB sites, directional TOPO, restriction enzymes, Golden Gate and Gibson, NEBuilder HiFi or In-Fusion assembly. PCR primer design has a new qPCR type that is exon, intron and copy aware, so a pair can be intron spanning, cross a splice junction, and detect one homoeolog or all copies.</b></li>
           <li><time>27 Dec 2026</time><b>Marker mapping is now Marker info and mapping: each marker has buttons to show it in the Map explorer and in the Genome browser, and the Primers / SNP sequence column comes last. The CRISPR site finder now offers OpenCRISPR-1 (NGG PAM) as a nuclease.</b></li>
           <li><time>27 Dec 2026</time><b>The Map viewer is now the Map explorer and the Mega locus viewer is now the Mega locus explorer. In the Genetic tools the Major genes explorer now comes right after the Map explorer. The Contribute form has an Other choice in its trait list for adding a new trait.</b></li>
@@ -1598,7 +1592,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
   
 
   <div class="mgstats" id="stats"></div>
-  <p class="mgrel">Release <b>v1.0 · November 2026</b> · Reference assembly Chinese Spring v2.1</p>
+  <p class="mgrel">Release <b>v1.0 · November 2026</b></p>
 </div>
 <!-- mghome:end -->
 <script id="home-fit-js">
@@ -2073,7 +2067,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
     <div>
       <h4>Data use</h4>
       <p class="small">WheatBase is free to use for academic and non-commercial research, provided both the atlas and the original studies are cited. Positions are compiled from published studies and converted between genome assemblies, so please check them against the original publication before using them in breeding or gene-cloning decisions. For commercial use of any locus, please contact the authors of the original study.</p>
-      <p class="small muted">Release v1.0 · November 2026 · Reference assembly Chinese Spring v2.1</p>
+      <p class="small muted">Release v1.0 · November 2026</p>
     </div>
   </div>
   <p class="foot-base small">Copyright © 2026 Plant Informatics, Department of Genetics and Plant Breeding, Rajiv Gandhi University, Itanagar, Arunachal Pradesh, India. All rights reserved.</p>
@@ -2388,7 +2382,7 @@ function renderStats(){const all=Object.values(st.reports);const loci=computeLoc
   const nf=n=>Number(n).toLocaleString("en-US");
   const papers=studies+Object.values(st.papers).filter(p=>/^(No positions available|Not relevant)$/.test(p.status||"")).length;
   const items=[[all.length,"Reports","Published QTL, marker–trait associations and genes","#1d6b45"],
-   [anch,"With a physical position","Placed on Chinese Spring v2.1 and v1.0","#9a6b00"],
+   [anch,"With a physical position","Placed on the physical map of the wheat genome","#9a6b00"],
    [loci.length,"Merged loci","Overlapping reports of one trait on one chromosome","#1f6f84"],
    [papers,"Papers reviewed","Sources behind the records","#a63d2a"],
    [new Set(all.map(r=>r.disease)).size,"Traits","Each class names one trait","#6b4e9e"],
