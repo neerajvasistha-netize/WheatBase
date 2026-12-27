@@ -54,7 +54,7 @@ Update every part of the atlas in the same change, not only the records:
 3. Traits: map to existing DIS traits; add a DIS entry only when nothing fits.
 4. Papers list: one `PA_` entry per new source in `seed_ab01.json`, citation checked against Crossref.
 5. Tools and analyses read st.reports live (home statistics, trait menu, map, records table, Meta-QTL, Meta-GWAS, Mega locus explorer,
-   Genomic interval search, Candidate gene mapping, Marker mapping, Annotate hits, Major genes explorer, CSV): after the import,
+   Genomic interval search, Candidate gene mapping, Marker info and mapping, Annotate hits, Major genes explorer, CSV): after the import,
    load the page headless and confirm the new records appear in the statistics, the trait menu and a Meta-QTL/Meta-GWAS run.
 6. Curation note and scripts under `curation/<module>/`; check the artifact size before publishing.
 
