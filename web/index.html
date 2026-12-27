@@ -2565,7 +2565,7 @@ function openForm(r){const isNew=!r;r=r||{disease:"",chr:"",cls:"QTL",ref:"RefSe
   <form class="form" id="recForm" novalidate>
    <label class="w2" for="f_name">Locus or gene name *<input id="f_name" required value="${esc(r.name)}"></label>
    <label for="f_cls">Class *<select id="f_cls">${CLASSES.map(c=>`<option${r.cls===c?" selected":""}>${c}</option>`).join("")}</select></label>
-   <label for="f_dis">Trait/Character *<select id="f_dis"><option value=""></option>${DIS.map(d=>`<option${r.disease===d[0]?" selected":""}>${d[0]}</option>`).join("")}</select></label>
+   <label for="f_dis">Trait/Character *<select id="f_dis"><option value=""></option><option value="__other">Other: my trait is not in this list (add a new trait)</option>${DIS.map(d=>`<option${r.disease===d[0]?" selected":""}>${d[0]}</option>`).join("")}</select></label>
    <label for="f_chr">Chromosome *<select id="f_chr"><option value=""></option>${CHRS.map(c=>`<option${r.chr===c?" selected":""}>${c}</option>`).join("")}</select></label>
    <label for="f_start">Start (Mb)<input id="f_start" type="number" step="0.001" value="${esc(r.start??"")}"></label>
    <label for="f_end">End (Mb)<input id="f_end" type="number" step="0.001" value="${esc(r.end??"")}"></label>
@@ -2584,7 +2584,7 @@ function openForm(r){const isNew=!r;r=r||{disease:"",chr:"",cls:"QTL",ref:"RefSe
    <div class="w4 row" style="justify-content:flex-end"><button class="btn" type="button" id="fCancel">Cancel</button><button class="btn primary" type="submit" id="fSave">${isNew?"Add record":"Save changes"}</button></div>
    <div class="w4 msg" id="fMsg" role="status"></div></form>`;
   $("#modal").classList.add("on");$("#f_name").focus();
-  const toggle=()=>document.querySelectorAll(".newsrc").forEach(e=>e.hidden=$("#f_src").value!=="__new");$("#f_src").onchange=toggle;
+  const toggle=()=>document.querySelectorAll(".newsrc").forEach(e=>e.hidden=$("#f_src").value!=="__new");$("#f_src").onchange=toggle;$("#f_dis").onchange=()=>{if($("#f_dis").value!=="__other")return;$("#modal").classList.remove("on");if(typeof window.WTM_contribute==="function")window.WTM_contribute(isNew?"new":"edit",isNew?null:r,{other:true});};
   $("#fCancel").onclick=()=>$("#modal").classList.remove("on");
   $("#recForm").onsubmit=async e=>{e.preventDefault();const g=id=>$(id).value.trim();const m=$("#fMsg");m.className="w4 msg err";
     const rec={name:g("#f_name"),cls:g("#f_cls"),disease:g("#f_dis"),chr:g("#f_chr"),start:num(g("#f_start")),end:num(g("#f_end")),peak:num(g("#f_peak")),ref:g("#f_ref"),grade:g("#f_grade"),pve:g("#f_pve"),stat:g("#f_stat"),marker:g("#f_marker"),donor:g("#f_donor"),country:g("#f_country"),note:g("#f_note"),source:g("#f_src")};
@@ -5178,7 +5178,7 @@ const bindOther=(p)=>{const s=$$("#"+p+"disease"),w=$$("#"+p+"otherw");if(!(s&&w
   if(tg){tg.addEventListener("mousedown",e=>e.preventDefault());tg.addEventListener("click",()=>{if(isOpen)close();else{typed=false;q.focus();if(!isOpen)show();}});}
   if(to)to.addEventListener("input",()=>{if(s.value===NEWT)q.value=to.value.trim()?to.value:"Other";hint();});
   if(nb)nb.onclick=()=>choose({nw:(s.value&&s.value!==NEWT)?"":(s.value===NEWT?q.value:q.value.trim())});
-  s.setAttribute("aria-label","Trait (set by the box above)");hint();};
+  s.setAttribute("aria-label","Trait (set by the box above)");hint();(window.__wtmOther=window.__wtmOther||{})[p]=()=>choose({nw:""});};
 const newTraitOf=p=>({name:g(p+"trait_other"),group:g(p+"trait_group"),like:g(p+"trait_like"),def:g(p+"trait_def")});
 /* ---- the three forms ---- */
 function newForm(v){v=v||{};return `<div class="ctb-grid">
@@ -5226,8 +5226,8 @@ function modal(){let m=$$("#ctbModal");if(m)return m;m=document.createElement("d
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden)close();});return m;}
 function close(){const m=$$("#ctbModal");if(m)m.hidden=true;}
 let CUR={tab:"new",rec:null,bulk:[]};
-function open(tab,rec){const m=modal();m.hidden=false;m.querySelector(".ctb-tabs").hidden=false;$$("#ctbTitle").textContent="Contribute to WheatBase";if(tab==="fix")tab="edit";CUR.rec=rec||null;
-  if(rec&&window.__FAST){try{ensureRecord(rec.id);}catch(e){}}show(tab||"new");setTimeout(()=>{const f=m.querySelector("#ctbBody input,#ctbBody select,#ctbBody textarea");f&&f.focus();},30);}
+function open(tab,rec,opt){const m=modal();m.hidden=false;m.querySelector(".ctb-tabs").hidden=false;$$("#ctbTitle").textContent="Contribute to WheatBase";if(tab==="fix")tab="edit";CUR.rec=rec||null;
+  if(rec&&window.__FAST){try{ensureRecord(rec.id);}catch(e){}}show(tab||"new");setTimeout(()=>{const f=m.querySelector("#ctbBody input,#ctbBody select,#ctbBody textarea");f&&f.focus();},30);if(opt&&opt.other){const fn=(window.__wtmOther||{})[CUR.tab==="edit"?"ef_":"cf_"];if(fn)setTimeout(fn,60);}}
 function show(tab){CUR.tab=tab;document.querySelectorAll("#ctbModal [data-ct]").forEach(b=>b.classList.toggle("on",b.dataset.ct===tab));const B=$$("#ctbBody");
   if(tab==="new"){B.innerHTML=`<p class="small">Add a locus, gene, QTL, MTA or QTN that is not in the atlas yet. Items marked <b class="req">*</b> are required.</p>${newForm(CUR.prefill)}${proofBox()}${who()}${submitBar()}`;bindOther("cf_");}
   if(tab==="edit"){const r=CUR.rec;
@@ -5237,7 +5237,7 @@ function show(tab){CUR.tab=tab;document.querySelectorAll("#ctbModal [data-ct]").
     else{B.innerHTML=`<p class="small">Change what is wrong, then give the proof. Only the fields you change are sent. <a href="#" id="cx_other">Choose another record</a></p>${editForm(r)}${proofBox(evFor(r))}${who()}${submitBar()}`;
       $$("#cx_other").onclick=e=>{e.preventDefault();CUR.rec=null;show("edit");};bindOther("ef_");
       const upd=()=>showDiff(r);B.querySelectorAll('[id^="ef_"]').forEach(x=>{x.oninput=upd;x.onchange=upd;});upd();}}
-  if(tab==="bulk"){B.innerHTML=`<p class="small">For many records at once: download the template, fill one row per record (keep the column names), save as CSV and upload it here. Each row needs a DOI and the table or figure.</p>
+  if(tab==="bulk"){B.innerHTML=`<p class="small">For many records at once: download the template, fill one row per record (keep the column names), save as CSV and upload it here. Each row needs a DOI and the table or figure. A trait that is not in the atlas: type its name in the trait column and give its group in trait_group; it is read as a new trait.</p>
     <div class="row" style="gap:8px;margin:8px 0"><button type="button" class="btn" id="cbTpl">Download template (CSV)</button><button type="button" class="btn" id="cbGuide">Download field guide</button><label class="btn" style="cursor:pointer">Upload filled CSV<input type="file" id="cbFile" accept=".csv,text/csv" hidden></label></div>
     <div id="cbOut"></div><fieldset class="ctb-who"><legend>Proof (required)</legend><div class="ctb-grid">${fileBox()}</div></fieldset>${who()}${submitBar()}`;bulkHooks();}
   if(tab==="join"){B.innerHTML=`<p class="small">The International Wheat Trait Discovery Consortium brings together researchers who check and extend WheatBase. Members are credited on the atlas and in its publications.</p>
