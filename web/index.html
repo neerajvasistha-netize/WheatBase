@@ -4629,7 +4629,7 @@ function init(){CHRS.forEach(c=>{$("#fChr").insertAdjacentHTML("beforeend",`<opt
     if((st.papers[id][f]||"")===v)return;el.disabled=true;
     try{await st.db.doc("papers/"+id).update({[f]:v,updated_by:st.uid,updated_at:new Date().toISOString()});st.papers[id][f]=v;if(f==="status")logChange("set status of",`${st.papers[id].authors.split(",")[0]} → ${v}`,id);}
     catch(err){alertMsg("Could not save this change. You may need Contributor access.");el.value=st.papers[id][f]||"";}el.disabled=false;if(f==="status")renderPapers();});
-  $("#addBtn").onclick=()=>openForm(null);
+  $("#addBtn").onclick=()=>{if(typeof window.WTM_contribute==="function")window.WTM_contribute("new");else openForm(null);};
   $("#dlCsv").onclick=async()=>{const ok=await saveText("WheatBase_Atlas_selection.csv",csv());if(!ok)$("#countLine").textContent+=" Download is not available here; the CSV was copied to the clipboard.";};
   $("#modal").addEventListener("click",e=>{if(e.target.id==="modal")$("#modal").classList.remove("on");});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#modal").classList.remove("on");$("#drawer").classList.remove("on");}});
