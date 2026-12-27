@@ -1403,6 +1403,17 @@ html body .palmenu .sw-rose{background:linear-gradient(135deg,#db2777,#fb923c)}
 .mgcard.rose .mgsubh{margin:14px 0 2px;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--mgred) 22%,transparent);font-size:11.5px;letter-spacing:.07em;opacity:.75}
 .mgcard.rose>.btn{margin-top:auto;align-self:flex-start}
 .mgcard.rose>#mgTrait{margin-bottom:14px}
+/*home-fill*/
+.mgcard.rose .mgfill{flex:1 1 0;min-height:0;overflow:hidden;display:block;margin-top:2px}
+.mgfill .mgfi.fit-off{display:none!important}
+.mgcard.rose .mgfill .mgsubh{margin:12px 0 4px;padding-top:12px}
+.mgfill .mgfr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:4px;align-items:baseline;padding:5px 2px 6px;font-size:13px;line-height:1.3}
+.mgfill .mgfr b{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mgfill .mgfr small{margin-left:8px;font-size:11px;font-weight:600;color:var(--muted);display:inline-block;min-width:38px;text-align:right}
+.mgfill .mgfr i{grid-column:1/-1;display:block;height:5px;border-radius:3px;background:color-mix(in srgb,var(--mgred) 11%,transparent);position:relative;overflow:hidden}
+.mgfill .mgfr i::after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--w);min-width:2px;background:var(--c);border-radius:3px}
+.mgfill .mgsp{font-style:italic}
+@media (max-width:700px){.mgcard.rose .mgfill{flex:0 0 auto;overflow:visible}}
 /*home-fit*/
 .mgnews li.fit-off{display:none!important}
 .mgside>.mgres{display:flex;flex-direction:column}
@@ -1629,7 +1640,13 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
       var best=lis.length,bs=1e9,k,s;
       for(k=lis.length;k>=3;k--){show(k);s=score();if(s<bs-2){bs=s;best=k;}if(s<=2)break;}
       main.classList.remove("fit-m");show(best);
-    }finally{main.classList.remove("fit-m");busy=false;}}
+    }finally{main.classList.remove("fit-m");busy=false;trimFill();}}
+  function trimFill(){var f=document.getElementById("mgFill");if(!f)return;var it=[].slice.call(f.children);
+    it.forEach(function(e){e.classList.remove("fit-off");});
+    if(window.matchMedia("(max-width:700px)").matches){it.forEach(function(e,i){if(i>=11)e.classList.add("fit-off");});return;}
+    var n=it.length;while(n>0&&f.scrollHeight>f.clientHeight+1){n--;it[n].classList.add("fit-off");}
+    for(var j=n-1;j>=0&&it[j].classList.contains("mgsubh");j--){it[j].classList.add("fit-off");}
+    for(var q=0;q<n-1;q++){if(it[q].classList.contains("mgsubh")&&it[q+1].classList.contains("mgsubh")){it[q].classList.add("fit-off");}}}
   function later(ms){clearTimeout(timer);timer=setTimeout(fit,ms||120);}
   if(window.ResizeObserver)new ResizeObserver(function(){var w=Math.round(main.getBoundingClientRect().width);if(w!==lastW){lastW=w;later(120);}}).observe(main);
   else window.addEventListener("resize",function(){later(150);});
@@ -2410,7 +2427,17 @@ function renderHomeTraits(all){const el=$("#mgTrait");if(!el)return;
    `<div class="mgleg">${names.map(n=>`<div><em style="background:${cols[n]}"></em>${n}<b>${(cnt[n]||0).toLocaleString("en-US")}</b></div>`).join("")}</div>`+
    /*home-types*/(()=>{const k={};all.forEach(r=>{k[r.cls]=(k[r.cls]||0)+1;});const s=(...a)=>a.reduce((t,c)=>t+(k[c]||0),0);
     const rows=[["QTL, meta-QTL and BSA regions",s("QTL","MQTL","BSA"),"#6b4e9e"],["Marker–trait associations (GWAS MTA, QTN)",s("MTA","QTN"),"#9a6b00"],["Named genes (cloned, designated, sensitivity, susceptibility)",s("CG","DG","SG","SU"),"#1d6b45"],["Trait-linked gene models (ID only)",s("TG"),"#7d7a6a"]];
-    return `<h4 class="mgsubh">Records by type</h4><div class="mgleg">${rows.map(([n,v,c])=>`<div><em style="background:${c}"></em>${n}<b>${v.toLocaleString("en-US")}</b></div>`).join("")}</div>`;})();}
+    return `<h4 class="mgsubh">Records by type</h4><div class="mgleg">${rows.map(([n,v,c])=>`<div><em style="background:${c}"></em>${n}<b>${v.toLocaleString("en-US")}</b></div>`).join("")}</div>`;})()+
+   /*home-fill*/(()=>{const N=all.length||1,fmt=v=>v.toLocaleString("en-US"),pct=v=>(100*v/N).toFixed(1)+"%";
+    const blk=(title,rows,col)=>{const mx=Math.max(1,...rows.map(r=>r[1]));
+     return `<h4 class="mgsubh mgfi">${title}</h4>`+rows.map(([n,v,c])=>`<div class="mgfi mgfr" style="--w:${(100*v/mx).toFixed(1)}%;--c:${c||col}"><span>${n}</span><b>${fmt(v)}<small>${pct(v)}</small></b><i></i></div>`).join("");};
+    const sg={A:0,B:0,D:0,x:0};all.forEach(r=>{const m=/^[1-7]([ABD])$/.exec(r.chr||"");sg[m?m[1]:"x"]++;});
+    const tc={};all.forEach(r=>{const d=r.disease;if(d&&!MAPSKIP.test(d)&&!/^other\b/i.test(d))tc[d]=(tc[d]||0)+1;});
+    const tt=Object.entries(tc).sort((a,b)=>b[1]-a[1]).slice(0,8);
+    const sc={};all.forEach(r=>{const v=r.species||"";if(!v||v.includes(";"))return;const m=/\(([^)]+)\)/.exec(v);const t=m?m[1].charAt(0).toUpperCase()+m[1].slice(1):`<span class="mgsp">${esc(v)}</span>`;sc[t]=(sc[t]||0)+1;});
+    const sp=Object.entries(sc).sort((a,b)=>b[1]-a[1]).slice(0,5);
+    return `<div class="mgfill" id="mgFill">`+blk("Records by subgenome",[["A subgenome",sg.A,"#2f7d5b"],["B subgenome",sg.B,"#9a6b00"],["D subgenome",sg.D,"#6b4e9e"],["Other or unplaced",sg.x,"#7d7a6a"]],"#2f7d5b")+
+     blk("Most-studied traits",tt.map(([n,v])=>[esc(n),v]),"#2c6e6f")+blk("Records by species",sp,"#7d7a6a")+`</div>`;})();}
 const TRAIT_TREE=[["Biotic stress",[["Diseases caused by necrotrophic fungi",["Necrotroph"]],["Diseases caused by hemibiotrophic fungi",["Hemibiotroph"]],["Diseases caused by biotrophic fungi",["Biotroph"]],["Viral diseases",["Virus"]],["Bacterial diseases",["Bacterium"]],["Diseases caused by nematodes",["Nematode"]],["Insect pests",["Insect"]]]],["Abiotic stress",[["Abiotic stresses",["Abiotic"]]]],["Other traits",[["Phenology",["Phenology"]],["Plant height, tillering and canopy",["Agronomic"]],["Spike traits",["Spike"]],["Grain traits",["Grain"]],["Yield and biomass",["Yield"]],["Grain quality and pre-harvest sprouting",["Quality"]],["Micronutrients",["Micronutrient"]],["Macronutrients",["Macronutrient"]],["Roots",["Root"]],["Pigmentation",["Pigmentation"]],["Resource use efficiency",["Use efficiency"]],["Physiology",["Physiology"]],["Herbicide resistance and tolerance",["Herbicide"]],["Biotechnology",["Biotechnology"]],["Hybridisation and fertility",["Hybridization"]],["Recombination and meiosis",["Recombination"]]]]];
 const BIOTIC=new Set(DIS.filter(d=>["Necrotroph","Hemibiotroph","Biotroph","Virus","Bacterium","Nematode","Insect"].includes(d[2])).map(d=>d[0]));const trFam=d=>BIOTIC.has(d)?"biotic":d;
 const TR_OPEN=new Set(TRAIT_TREE.flatMap(([top,cats])=>[top,...cats.map(c=>c[0])]));
