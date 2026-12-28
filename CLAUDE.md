@@ -31,9 +31,11 @@ loads, so updates stay small and can be synced.
   cache, v1.1 to v2.1 ID map) and `curation/pangenome_anchors_dec2026/` (anchors for the 13 cultivar assemblies,
   `relift.py`). Work from a clone of this repo; nothing should depend on files on the owner's Mac. When a session
   needs data, take it from here first.
-- The Claude artifact can hold at most 256 MiB in one version (web/ is already about 240 MB) and the page cannot
-  fetch anything from other sites at run time, GitHub included. Before publishing new data files to the artifact,
-  check the size of `web/`. If a feature's data does not fit, keep it on GitHub/the website only and make the Claude
+- The Claude artifact can hold at most 256 MiB in one version and the page cannot fetch anything from other sites at
+  run time, GitHub included. Since the packing of 28 Dec 2026 (see "Packed data files" below) the artifact holds about
+  163 MiB, so about 93 MiB are free; `web/` as a whole is about 760 MiB and GitHub Pages sites may be no larger than
+  1 GB, so the website has the next limit (the 153 `seed_*.json` files are 527 MiB of it). Before publishing new data
+  files to the artifact, add up the sizes of the files it carries (`list_files`). If a feature's data does not fit, keep it on GitHub/the website only and make the Claude
   page fall back gracefully (as the primer tool does: 20 kb from NCBI on the website, the stored 6 kb copy in
   `web/seq/` on the Claude page).
 - Kept on GitHub/the website only (removed from the Claude artifact, Dec 2026): `web/gb/prom_*.txt` (promoter sequences, ~72 MB).
@@ -62,13 +64,27 @@ Update every part of the atlas in the same change, not only the records:
 ## How the page loads (since December 2026): fast bundles
 `web/fast/` holds the page's load path, built by `curation/fastload_dec2026/build_core.py` from a dump of
 `st.reports` taken from the live page (see that folder's README):
-- `fast/core01..08.json` - columnar core: every field needed to draw, filter and analyse, with RefSeq v1.0/v2.1
-  positions. Read synchronously at startup (about 22 MB, ~4 MB on the wire).
+- `fast/core01..09.json.gz.txt` - columnar core: every field needed to draw, filter and analyse, with RefSeq v1.0/v2.1
+  positions. Read synchronously at startup (about 29 MiB unpacked, 5.8 MiB on the wire).
 - `fast/pa.json`, `fast/rare.json`, `fast/sources.json`, `fast/papers.json` - paper entries, rare fields, sources.
-- `fast/det01..20.json` - note and evidence, fetched in parallel in the background after first paint.
-- `fast/asmc_<assembly>_NN.json` - the 13 cultivar assemblies, fetched per record when a drawer or a download
+- `fast/det01..26.json.gz.txt` - note and evidence, fetched in parallel in the background after first paint.
+- `fast/asmc_<assembly>_NN.json.gz.txt` - the 13 cultivar assemblies, fetched per record when a drawer or a download
   needs them (`ensureRecord`, `ensureAsmAll`).
 - `fast/manifest.json` - the file list, with the id range of every det and asmc shard.
+
+### Packed data files (since 28 Dec 2026)
+core, det and asmc are stored as gzip + base64 text: `core01.json.gz.txt` is the gzip of `core01.json` written as one line
+of base64 (166 MiB of JSON became 25 MiB). This is what lets the Claude page stay under its 256 MiB cap. The page reads a file
+whose name ends in `.gz.txt` with `FUNPACK` in index.html (base64, then `__gunzip`, the decompression routine of fflate 0.8.4, MIT
+licence, bundled with esbuild 0.28.2: `curation/fastload_dec2026/gunzip_entry.js`, `gunzip.min.js`, `LICENSE-fflate.txt`); any other
+name is read as plain JSON, and `manifest.json`, `community.json`, `pa.json`, `rare.json`, `sources.json` and `papers.json` stay
+plain. `build_core.py` packs at the end (`pack_fast.py`, which unpacks and compares every file byte for byte before it deletes
+the plain one). Never edit a packed file by hand: unpack with `python3 -I curation/fastload_dec2026/pack_fast.py --unpack
+web/fast <outdir>`. Scripts that read the bundles use `curation/fastload_dec2026/fastio.py` (`files`, `load`). When publishing to the
+artifact, send the `.gz.txt` files and list the old plain `core*.json` and `det*.json` under `remove` in the same
+`publish_files` call (the artifact must not hold both). Checked on 28 Dec 2026: the page dump from the packed bundles was
+byte-identical to the dump from the plain bundles (35 files, 160,024 records, all 13 cultivar assemblies), the same Meta-QTL
+(1,030 clusters from 12,899 loci) and Meta-GWAS (1,628 regions) results, and start-up time on localhost unchanged.
 
 `web/seed_*.json` (and `web/seed_base.json`, the records that used to be inline in index.html) remain the
 **source of truth**: new loci are still added there, exactly as before. They are no longer fetched by the page
@@ -78,15 +94,14 @@ when the bundles are present; the seed-file path stays in index.html as the fall
 **After changing any seed file, rebuild the bundles and verify, or the page will still show the old data:**
 1. serve `web/` and dump the records: see `curation/fastload_dec2026/README.md` (Playwright, with the bundles
    disabled, so the dump comes from the seed files);
-2. `python3 -I curation/fastload_dec2026/build_core.py`;
+2. `python3 -I curation/fastload_dec2026/build_core.py` (it also packs the files, see above);
 3. load the page headless and check the record count, the trait menu and a Meta-QTL/Meta-GWAS run;
 4. commit, push, and republish `index.html` plus the changed `fast/` files to the artifact.
 
-The artifact carries `index.html`, `fast/core*`, `fast/det*` and the small `fast/` files (since 25 Dec 2026 not `seed_base.json` either: the artifact was within 400 KB of its cap, and that file is read only when `fast/manifest.json` is missing).
-Website-only, because the artifact is near its 256 MiB cap: all `web/seed_*.json` including `seed_base.json` (the build input) and
-`fast/asmc_*` (cultivar positions, about 49 MB). When a cultivar shard is not served the page marks that
-assembly unavailable (`__FAST.noasm`) and leaves it out of the assembly list, so the Claude page shows every
-record on RefSeq v2.1/v1.0 with its notes, and the website shows the 13 cultivar assemblies as well.
+The artifact carries `index.html`, `fast/core*`, `fast/det*`, `fast/asmc_*` (all packed) and the small `fast/` files (not `seed_base.json`: that file is read only when `fast/manifest.json` is missing).
+Website-only: all `web/seed_*.json` including `seed_base.json` (the build input, 527 MiB in all) and `gb/prom_*.txt`. When a cultivar shard is not
+served the page marks that assembly unavailable (`__FAST.noasm`) and leaves it out of the assembly list; since 28 Dec 2026 the
+cultivar shards are on the Claude page again, so both places show the 13 cultivar assemblies.
 
 ## Curation files
 All atlas-making material (paper lists, screening decisions, download trackers, curation notes) is kept in this

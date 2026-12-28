@@ -44,8 +44,9 @@ def cite(k):
 # ---- page bundles: which records the page shows, and the 1-50 kb group as the page holds it
 cols = collections.defaultdict(list)
 tab = None
-for f in sorted(glob.glob(W + 'fast/core0*.json')):
-    d = json.load(open(f, encoding='utf-8'))
+import sys; sys.path.insert(0, W + '../curation/fastload_dec2026'); import fastio  # the bundles are packed (.json.gz.txt)
+for f in fastio.files(W + 'fast', 'core0*.json'):
+    d = fastio.load(f)
     if 'tab' in d:  # the lookup tables are stored in the first shard
         tab = d['tab']
     for k in ('id', 'name', 'cls', 'dis', 'chr', 'ref', 'src', 'start', 'end', 'peak', 'marker'):

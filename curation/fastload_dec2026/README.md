@@ -11,6 +11,32 @@ synchronous XMLHttpRequest - 207 MB and 129 requests before anything was shown. 
 | notes and evidence | in the same blocking load | background, ready a few seconds later |
 | cultivar positions | always loaded | per record, when a drawer or download needs them |
 
+## Packed files (28 December 2026)
+
+core, det and asmc are stored as gzip + base64 text (`core01.json.gz.txt`), 166.0 MiB of JSON as 25.0 MiB, so that the
+Claude page stays under its 256 MiB cap (it held 248.3 MiB; it now holds about 163 MiB with the cultivar shards back on it)
+and the website stays under GitHub Pages' 1 GB limit (`web/` went from 899.9 MiB to 758.9 MiB).
+
+| | plain | packed |
+|---|---|---|
+| core01..09 | 28.7 MiB (4.4 MiB gzipped by a server) | 5.8 MiB |
+| det01..26 | 81.9 MiB (4.2 MiB gzipped by a server) | 5.3 MiB |
+| asmc, 13 cultivars | 55.3 MiB | 13.8 MiB |
+| page load event, localhost, median of 3 | 1.52 s | 1.55 s |
+| notes and evidence ready, localhost, median of 3 | 6.57 s | 6.74 s |
+
+- `pack_fast.py` packs (and unpacks with `--unpack`); every file is unpacked again and compared byte for byte with its source
+  before the plain file is deleted; gzip level 9 with mtime 0, so a rebuild gives identical bytes.
+- `build_core.py` calls it at the end (`--no-pack` as a third argument keeps plain JSON).
+- The page reads a name ending in `.gz.txt` with `FUNPACK` (index.html): base64 decode, then `__gunzip` from fflate 0.8.4
+  (`gunzip_entry.js` bundled with esbuild 0.28.2 into `gunzip.min.js`; licence in `LICENSE-fflate.txt`, also quoted in index.html).
+  Decompression is synchronous because the page builds `st` synchronously; the browser's own `DecompressionStream` is
+  asynchronous only. Any other name is read as plain JSON, so plain bundles still work.
+- `fastio.py` reads either form for scripts (`files`, `load`).
+- Checked: the page dump from the packed bundles (35 files, 160,024 records, all 13 cultivar assemblies loaded) is
+  byte-identical (sha256) to the dump from the plain bundles; Meta-QTL 1,030 clusters from 12,899 loci, Meta-GWAS 1,628
+  regions, no page errors.
+
 ## Rebuilding after the seeds change
 
 1. Serve `web/` (`python3 -m http.server 8765`) and dump the records **from the seed files**, so the dump is
@@ -31,7 +57,7 @@ synchronous XMLHttpRequest - 207 MB and 129 requests before anything was shown. 
            open(f'dump/{name}.json','w').write(pg.evaluate(f"()=>JSON.stringify({expr})"))
    ```
 
-2. `python3 -I build_core.py <dump dir> <web/fast>` (defaults: `/home/claude/work/d1/dump`, `web/fast`).
+2. `python3 -I build_core.py <dump dir> <web/fast>` (defaults: `/home/claude/work/d1/dump`, `web/fast`); it packs the files at the end.
 3. Check the bundles reproduce the records: dump again from the rebuilt page and diff the two dumps field by
    field (ids, every scalar, every assembly entry). The December 2026 build was verified this way - no
    mismatches across 154,709 records - and the analyses returned the same counts as the seed path
@@ -45,4 +71,5 @@ synchronous XMLHttpRequest - 207 MB and 129 requests before anything was shown. 
 - Positions must stay at 6 dp: rounding to 3 dp shifted cluster membership and changed the Meta-QTL count
   from 977 to 967.
 - `index.html` reads the bundles with synchronous XHR (the atlas builds `st` synchronously), then loads
-  `det*.json` with `fetch`, four at a time, on the window load event.
+  `det*.json.gz.txt` with `fetch`, four at a time, on the window load event.
+- The table at the top and the file names in step 1 describe the first build (December 2026, before the packing).

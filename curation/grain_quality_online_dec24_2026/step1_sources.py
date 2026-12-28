@@ -2,10 +2,11 @@
 Reads web/fast/core*.json (what the page shows) and web/seed_*.json (record fields and source metadata, merged by id)."""
 import json, glob, sys, re, collections, os
 HERE=os.path.dirname(os.path.abspath(__file__)); WEB=os.path.abspath(os.path.join(HERE,'..','..','web'))+'/'
-tab=json.load(open(WEB+'fast/core01.json'))['tab']; dis=tab['disease']
+sys.path.insert(0,os.path.join(HERE,'..','fastload_dec2026')); import fastio  # the bundles are packed (.json.gz.txt)
+tab=fastio.load(WEB+'fast/core01.json')['tab']; dis=tab['disease']
 ids=[]
-for f in sorted(glob.glob(WEB+'fast/core0*.json')):
-    d=json.load(open(f)); ids+= [d['id'][i] for i in range(len(d['id'])) if dis[d['dis'][i]]=='Grain quality']
+for f in fastio.files(WEB+'fast','core0*.json'):
+    d=fastio.load(f); ids+= [d['id'][i] for i in range(len(d['id'])) if dis[d['dis'][i]]=='Grain quality']
 cur={}; meta={}
 for f in sorted(glob.glob(WEB+'seed_*.json')):
     d=json.load(open(f,encoding='utf-8')); rr=d['reports'] if isinstance(d,dict) else d

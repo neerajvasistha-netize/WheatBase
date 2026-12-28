@@ -7,12 +7,14 @@ fast/rare.json        rarely used fields (arm, primers, snpseq, effect_unit, gen
 fast/sources.json     st.sources ; fast/papers.json  st.papers
 fast/det##.json       note and evidence - loaded in the background after first paint
 fast/asmc_<asm>##.json cultivar-assembly positions - fetched when that assembly is selected
+
+At the end core, det and asmc are packed (pack_fast.py): core01.json becomes core01.json.gz.txt (gzip, base64).
 """
 import json,glob,os,sys,collections,re
 DUMP=sys.argv[1] if len(sys.argv)>1 else '/home/claude/work/d1/dump'
 OUT=sys.argv[2] if len(sys.argv)>2 else '/home/claude/wheatnhr-atlas/web/fast'
 os.makedirs(OUT,exist_ok=True)
-for f in glob.glob(OUT+'/*.json'):
+for f in glob.glob(OUT+'/*.json')+glob.glob(OUT+'/*.json.gz.txt'):
     if os.path.basename(f)!='community.json': os.remove(f)  # community.json is the consortium overlay, not a bundle
 REF={'RefSeq v1.0','RefSeq v2.1'}
 RARE=('arm','primers','snpseq','effect_unit','gene','race','effector','copies','product')
@@ -117,3 +119,6 @@ mb=lambda fs: round(sum(os.path.getsize(OUT+'/'+f) for f in fs)/2**20,1)
 print('core',len(corefiles),mb(corefiles),'MB | pa+rare+src+papers',
       mb(['pa.json','rare.json','sources.json','papers.json']),'MB | det',len(detfiles),mb(detfiles),
       'MB | asmc',sum(len(v) for v in asmfiles.values()),mb([f for v in asmfiles.values() for f in v]),'MB')
+# pack core, det and asmc as gzip+base64 text (see pack_fast.py); pass --no-pack as a third argument to keep plain JSON
+if '--no-pack' not in sys.argv:
+    sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import pack_fast;pack_fast.pack_dir(OUT)

@@ -52,8 +52,9 @@ rows=list(csv.DictReader(open('curation/trait_elaboration_dec2026/harvest.tsv'),
 # per-record environment label (holds the trait code for Ren 2025)
 envof={}
 ids=set(r['id'] for r in rows)
-for f in sorted(glob.glob('web/fast/det*.json')):
-    D=json.load(open(f))
+import sys; sys.path.insert(0,'curation/fastload_dec2026'); import fastio  # the bundles are packed (.json.gz.txt)
+for f in fastio.files('web/fast','det*.json'):
+    D=fastio.load(f)
     for k,v in D.items():
         if k in ids:
             m=re.search(r'environments:\s*([^;]+)',v.get('evidence') or '')
