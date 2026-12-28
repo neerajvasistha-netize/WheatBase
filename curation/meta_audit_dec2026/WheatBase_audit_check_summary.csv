@@ -1,0 +1,17 @@
+check,tested_on,n_tested,n_flagged,percent_flagged
+Name token vs chromosome,records with one chromosome token in name,36126,47,0.13
+Reported bp (note) vs stored coordinate,"records with ""Position as reported"" in note",53496,765,1.43
+Chromosome end,records with RefSeq v2.1 position,120210,0,0.0
+Negative coordinate,all records,160333,8,0.0
+Start after end,records with start and end,16406,1,0.01
+Peak outside own interval,"records with start, end and peak",4983,271,5.44
+Interval longer than 60 Mb,records with start and end,16406,618,3.77
+PVE above 100 or negative,records with PVE,83160,0,0.0
+PVE exactly 100 (placeholder-like),records with PVE,83160,414,0.5
+PVE above 60 and below 100,records with PVE,83160,658,0.79
+Duplicate record (same fields and note text),all records,160333,251,0.16
+Liftover residual above 10 Mb from local median,records with v1.0 and v2.1 positions on the same chromosome,99532,200,0.2
+Peak marker text differs from marker field,records with both,83533,2961,3.54
+v1.0 vs v2.1 chromosome conflict,records with a chromosome in both RefSeq v1.0 and v2.1,99534,1,0.0
+Chromosome missing in one assembly entry,records with both RefSeq v1.0 and v2.1 entries,99563,29,0.03
+Peak more than 1 Mb outside own interval,"records with start, end and peak",4983,75,1.51

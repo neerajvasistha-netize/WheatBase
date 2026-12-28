@@ -1,0 +1,13 @@
+{
+ "records_total": 160333,
+ "records_physical_used": 112899,
+ "studies": 1966,
+ "traits": 469,
+ "units": 46094,
+ "perms": 1000,
+ "T95": 76,
+ "hotspot_bins": 47,
+ "hotspot_regions": 13,
+ "bins_q05": 977,
+ "nbins": 14235
+}

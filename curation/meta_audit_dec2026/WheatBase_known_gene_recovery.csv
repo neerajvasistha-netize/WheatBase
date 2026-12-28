@@ -1,0 +1,865 @@
+id,name,class,trait,chrom_v2.1,position_Mb_v2.1,grade,source,held_out_trait_locus_within_0Mb,independent_studies_within_0Mb,held_out_trait_locus_within_1Mb,independent_studies_within_1Mb,held_out_trait_locus_within_2.5Mb,independent_studies_within_2.5Mb,held_out_trait_locus_within_5Mb,independent_studies_within_5Mb,in_hotspot_bin
+R036,Stb6,CG,Septoria tritici blotch,3A,26.825,B,Saintenac2018,True,10,True,10,True,10,True,10,False
+R037,Stb16q,CG,Septoria tritici blotch,3D,590.538,B,SHW_STB2025,False,0,True,1,True,1,True,3,False
+R038,Stb15,CG,Septoria tritici blotch,6A,51.456,B,Hafeez2025,True,1,True,1,True,1,True,1,False
+R039,Fhb1 (TaHRC),CG,Fusarium head blight,3B,13.641,A,Su2019,True,70,True,75,True,77,True,85,True
+R077,Rmg8,CG,Wheat blast,2B,810.076,B,Asuke2024,False,0,True,1,True,1,True,1,False
+R078,Rmg7 (=Pm4 allele),CG,Wheat blast,2A,785.463,B,Asuke2024,True,2,True,2,True,2,True,2,False
+R086,TaSTT3b-2B,CG,Sharp eyespot,2B,784.161,A,H83_2022,False,0,False,0,False,0,False,0,False
+R153,TaDIR-B1,CG,Fusarium crown rot,4B,664.204,B,Yang2021DIR,True,1,True,1,True,1,True,2,False
+R0634,GENE-3324_338 (TraesCS5B01G005000),CG,Septoria nodorum blotch,5B,6.704,B,A_SNB_005,True,7,True,10,True,11,True,11,False
+R0913,candidate gene TraesCS5A02G386500,CG,Fusarium head blight,5A,585.92,B,A_FHB_038,True,4,True,5,True,6,True,7,False
+R0914,IAAV9150 (TraesCS6A02G013800),CG,Fusarium head blight,6A,8.025,B,A_FHB_039,True,4,True,4,True,5,True,7,False
+R0915,Excalibur_c20597_509 (TraesCS6A02G013600),CG,Fusarium head blight,6A,8.008,B,A_FHB_039,True,4,True,4,True,5,True,7,False
+R0916,BS00025286_51 (TraesCS7B02G370700),CG,Fusarium head blight,7B,642.313,B,A_FHB_039,False,0,False,0,True,1,True,2,False
+R0917,RAC875_c5646_774 (TraesCS7B02G340100),CG,Fusarium head blight,7B,599.096,B,A_FHB_039,True,2,True,2,True,2,True,2,False
+R0920,candidate gene TraesCS3B02G024900,CG,Fusarium head blight,3B,15.822,B,A_FHB_041,True,35,True,42,True,79,True,85,True
+R0921,Qfhb.spa-3B.1 (TraesCS3B02G014900),CG,Fusarium head blight,3B,6.377,B,A_FHB_048,True,25,True,26,True,29,True,37,True
+R0922,Qfhb.spa-5A.1 (TraesCS5A02G506500),CG,Fusarium head blight,5A,672.921,B,A_FHB_048,True,7,True,7,True,9,True,9,False
+R0923,Qfhb.gaas.2D.1 (TraesCS2D02G084600),CG,Fusarium head blight,2D,38.895,B,A_FHB_050,True,3,True,6,True,7,True,10,False
+R0924,QFhb.haas-2DL (TraesCS2D01G375300),CG,Fusarium head blight,2D,481.418,B,A_FHB_052,True,1,True,1,True,2,True,3,False
+R0926,QFhb.haas-2DL (TraesCS2D01G382500),CG,Fusarium head blight,2D,488.589,B,A_FHB_052,True,1,True,1,True,1,True,1,False
+R0928,QFhb.haas-3BL (TraesCS3B01G358200),CG,Fusarium head blight,3B,586.173,B,A_FHB_052,False,0,False,0,False,0,True,1,False
+R0930,QFhb.haas-3BL (TraesCS3B01G363100),CG,Fusarium head blight,3B,589.834,B,A_FHB_052,False,0,True,1,True,1,True,2,False
+V3527,Pm4a (= Rmg7),CG,Powdery mildew,2A,785.463,B,Asuke2024,True,3,True,3,True,4,True,4,False
+V3528,Pm4b,CG,Powdery mildew,2A,785.463,B,Asuke2024,True,3,True,3,True,4,True,4,False
+V3529,Pm4d,CG,Powdery mildew,2A,785.463,C,Asuke2024,True,3,True,3,True,4,True,4,False
+V3530,Pm4b,CG,Wheat blast,2A,785.463,B,Asuke2024,True,2,True,2,True,2,True,2,False
+V3531,Pm4d,CG,Wheat blast,2A,785.463,C,Asuke2024,True,2,True,2,True,2,True,2,False
+S159-001,"Fhb1 = PFT (pore-forming toxin-like gene, Sumai 3)",CG,Fusarium head blight,3B,13.641,C,Rawat2016NG,True,70,True,75,True,77,True,85,True
+S171-001,Fhb1 (TaHRC diagnostic markers),CG,Fusarium head blight,3B,13.641,C,Su2018TAG,True,70,True,75,True,77,True,85,True
+S172-001,Dicer1 (DCL1) FHB association,CG,Fusarium head blight,5A,681.456,C,Slominska2020TAG,True,8,True,8,True,9,True,9,False
+S172-002,Ara6 (Rab5-like GTPase) FHB association,CG,Fusarium head blight,4D,439.35450000000003,C,Slominska2020TAG,False,0,False,0,False,0,False,0,False
+S192-001,Fhb1 = HisR/TaHRC (PFT not required),CG,Fusarium head blight,3B,13.641,C,WangH2025NG,True,70,True,75,True,77,True,85,True
+MG-0001,Rht-B1,CG,Plant height,4B,33.616,A,MG_Peng1999,True,15,True,20,True,22,True,26,False
+MG-0002,Rht-D1,CG,Plant height,4D,19.191,A,MG_Peng1999,True,8,True,10,True,12,True,13,False
+MG-0003,Ppd-A1,CG,Photoperiod response,2A,41.521,A,MG_Wilhelm2009,True,1,True,1,True,1,True,1,False
+MG-0004,Ppd-D1,CG,Photoperiod response,2D,36.207,A,MG_Beales2007,False,0,False,0,False,0,False,0,False
+MG-0005,Vrn-A1,CG,Vernalization response,5A,589.265,A,MG_Yan2003,False,0,False,0,False,0,False,0,True
+MG-0006,Vrn-B1,CG,Vernalization response,5B,577.015,A,MG_Fu2005,False,0,False,0,False,0,False,0,False
+MG-0007,Vrn-D1,CG,Vernalization response,5D,470.046,A,MG_Fu2005,False,0,False,0,False,0,False,0,False
+MG-0008,Vrn-B3 (TaFT1-B),CG,Vernalization response,7B,10.073,A,MG_Yan2006,False,0,False,0,False,0,False,0,False
+MG-0009,FT-A1 (Vrn-A3),CG,Vernalization response,7A,74.955,A,MG_Yan2006,False,0,False,0,False,0,False,0,False
+MG-0010,Q (AP2L-5A),CG,Threshability,5A,651.816,A,MG_Simons2006,False,0,False,0,False,0,False,0,False
+MG-0011,Pina-D1,CG,Grain hardness,5D,3.605,A,MG_Giroux1998,True,4,True,4,True,5,True,5,False
+MG-0012,Pinb-D1,CG,Grain hardness,5D,3.623,A,MG_Giroux1998,True,4,True,4,True,5,True,5,False
+MG-0013,Wx-A1,CG,Amylose content,7A,38.011,A,MG_Nakamura1995,False,0,False,0,False,0,False,0,False
+MG-0014,Wx-B1,CG,Amylose content,4A,690.268,A,MG_Nakamura1995,False,0,False,0,False,0,False,0,False
+MG-0015,Wx-D1,CG,Amylose content,7D,37.361,A,MG_Nakamura1995,False,0,False,0,False,0,False,0,False
+MG-0016,TaGW2-6A,CG,Thousand grain weight,6A,240.316,A,MG_Su2011,True,1,True,1,True,1,True,3,False
+MG-0017,TaHKT1;5-D (Kna1),CG,Salinity stress,4D,508.073,A,MG_Byrt2007,False,0,False,0,False,0,False,0,False
+MG-0018,TaALMT1,CG,Aluminium toxicity,4D,455.547,A,MG_Sasaki2004,False,0,False,0,True,1,True,2,False
+MG-0019,TaMFT-3A,CG,Seed dormancy,3A,7.365,A,MG_Nakamura2011,False,0,False,0,False,0,False,0,False
+MG-0020,Glu-A1 (HMW glutenin 1A),CG,Gluten strength,1A,510.221,A,MG_Payne1987,False,0,True,1,True,1,True,1,False
+MG-0021,Glu-B1 (HMW glutenin 1B),CG,Gluten strength,1B,562.492,A,MG_Payne1987,False,0,False,0,False,0,False,0,False
+MG-0022,Glu-D1 (HMW glutenin 1D),CG,Gluten strength,1D,414.62800000000004,A,MG_Payne1987,False,0,False,0,False,0,False,0,False
+MG-0023,Ppd-B1,CG,Photoperiod response,2B,63.367999999999995,A,MG_Diaz2012,False,0,False,0,False,0,False,0,False
+MG-0024,TaMATE1B,CG,Aluminium toxicity,4B,505.3135,A,MG_Tovkach2013,False,0,False,0,False,0,False,0,False
+MG-0028,NAM-B1 (Gpc-B1),CG,Grain protein content,6B,140.4795,A,MG_Uauy2006,False,0,False,0,False,0,True,1,False
+MG-0029,Rht24 (TaGA2ox-A9),CG,Plant height,6A,416.2305,A,MG_Tian2022,True,3,True,4,True,5,True,5,False
+MG-0030,WAPO-A1,CG,Spikelet number per spike,7A,678.681,A,MG_Kuzay2019,True,7,True,9,True,10,True,10,False
+MG-0031,NAM-A1,CG,Grain protein content,6A,80.07,A,MG_Uauy2006,True,2,True,2,True,3,True,5,False
+MG-0032,Rht-A1,CG,Plant height,4A,581.3975,A,MG_Peng1999,True,2,True,2,True,3,True,4,False
+MG-0033,Rht18 (GA2oxA9),CG,Plant height,6A,416.23,A,MG_Ford2018,True,2,True,3,True,4,True,4,False
+MG-0034,Rht25 (TaPLATZ-A1),CG,Plant height,6A,148.393,A,MG_Zhang2023,True,1,True,1,True,3,True,3,False
+MG-0035,TaGS5-3A,CG,Kernel size,3A,395.308,A,MG_Ma2016,False,0,False,0,False,0,False,0,False
+MG-0036,TaGS3-4A,CG,Thousand grain weight,4A,742.448,A,MG_Yang2019,True,2,True,3,True,3,True,4,False
+MG-0037,TaGS3-7A,CG,Thousand grain weight,7A,8.081,A,MG_Yang2019,True,2,True,4,True,4,True,6,False
+MG-0038,TaGS3-7D,CG,Thousand grain weight,7D,6.833,A,MG_Yang2019,True,1,True,2,True,2,True,4,False
+MG-0039,TaGW8-B1,CG,Kernel size,7B,227.781,A,MG_Yan2019,False,0,False,0,False,0,False,0,False
+MG-0040,TaCKX6-D1,CG,Thousand grain weight,3D,107.235,A,MG_Zhang2012,False,0,True,1,True,1,True,1,False
+MG-0041,TaSus1-7A,CG,Thousand grain weight,7A,118.8885,A,MG_Hou2014,True,1,True,2,True,3,True,4,False
+MG-0042,TaSus1-7B,CG,Thousand grain weight,7B,71.51050000000001,A,MG_Hou2014,False,0,False,0,False,0,True,2,False
+MG-0043,TaSus2-2A,CG,Thousand grain weight,2A,125.766,A,MG_Jiang2011,False,0,False,0,False,0,True,1,False
+MG-0044,TaSus2-2B,CG,Thousand grain weight,2B,179.147,A,MG_Jiang2011,True,1,True,1,True,1,True,2,False
+MG-0045,TaSus2-2D,CG,Thousand grain weight,2D,121.4175,A,MG_Jiang2011,False,0,False,0,False,0,False,0,False
+MG-0046,TaGW2-6B,CG,Kernel size,6B,299.901,A,MG_Bednarek2012,False,0,False,0,False,0,False,0,False
+MG-0047,TaGW2-6D,CG,Kernel size,6D,197.2735,A,MG_Bednarek2012,False,0,False,0,False,0,False,0,False
+MG-0048,TaDA1-A,CG,Kernel size,2A,8.324,A,MG_Liu2020DA1,False,0,False,0,False,0,False,0,False
+MG-0053,Psy1-A1,CG,Yellow pigment content,7A,735.8885,A,MG_He2008,True,1,True,1,True,1,True,1,False
+MG-0054,SBEIIa-A,CG,Amylose content,2A,508.1065,A,MG_Slade2012,False,0,False,0,False,0,False,0,False
+MG-0055,SBEIIa-B,CG,Amylose content,2B,451.02549999999997,A,MG_Slade2012,False,0,False,0,False,0,False,0,False
+MG-0056,SBEIIa-D,CG,Amylose content,2D,375.32349999999997,A,MG_Slade2012,False,0,False,0,False,0,False,0,False
+MG-0057,Vp-1B,CG,Pre-harvest sprouting,3B,708.2650000000001,A,MG_Yang2007,False,0,False,0,False,0,True,1,False
+MG-0058,TaTPP-7A,CG,Thousand grain weight,7A,138.61450000000002,A,MG_Liu2023TPP,True,2,True,2,True,2,True,2,False
+MG-0059,TaFT-D1,CG,Thousand grain weight,7D,70.122,A,MG_Zhang2025,True,2,True,2,True,2,True,2,False
+MG-0060,TaSPL17-A,CG,Grain number per spike,7A,230.289,A,MG_Liu2023SPL,False,0,False,0,False,0,False,0,False
+MG-0061,TaSPL17-A,CG,Thousand grain weight,7A,230.289,A,MG_Liu2023SPL,False,0,True,1,True,1,True,2,False
+MG-0062,TaNAC019-A,CG,Grain gluten content,3A,50.7455,A,MG_Gao2021,False,0,False,0,False,0,False,0,False
+MG-0063,TaNAC019-B,CG,Grain gluten content,3B,72.89,A,MG_Gao2021,False,0,False,0,False,0,False,0,False
+MG-0064,TaNAC019-D,CG,Grain gluten content,3D,39.1145,A,MG_Gao2021,False,0,False,0,False,0,False,0,False
+MG-0065,TaMYB44-A,CG,Amylose content,4A,3.7824999999999998,A,MG_Li2025,False,0,False,0,False,0,False,0,False
+MG-0066,TaMYB44-B,CG,Amylose content,4B,584.0655,A,MG_Li2025,False,0,False,0,False,0,False,0,False
+MG-0067,TaMYB44-D,CG,Amylose content,4D,467.3895,A,MG_Li2025,False,0,False,0,False,0,False,0,False
+MG-0069,RNHL-A1,CG,Plant height,2A,30.8985,A,MG_Chai2022,True,1,True,2,True,4,True,8,False
+MG-0070,RNHL-B1,CG,Plant height,2B,44.941,A,MG_Chai2022,True,4,True,4,True,7,True,8,False
+MG-0073,Rht12,CG,Plant height,5A,701.184,A,MG_Buss2020,True,2,True,3,True,3,True,5,False
+MG-0075,Rht13,CG,Plant height,7B,724.322,A,MG_Borrill2022,True,4,True,7,True,9,True,12,False
+MG-0079,TB-B1,CG,Plant height,4B,33.1215,A,MG_Dixon2020,True,12,True,20,True,22,True,27,False
+MG-0089,TaGW7-A1,CG,Grain width,2A,139.7435,A,MG_Wang2019,False,0,False,0,False,0,False,0,False
+MG-0090,TaGW7-A1,CG,Grain length,2A,139.7435,A,MG_Wang2019,False,0,False,0,False,0,False,0,False
+MG-0091,TaGW7-A1,CG,Thousand grain weight,2A,139.7435,A,MG_Wang2019,True,1,True,1,True,1,True,1,False
+MG-0092,TaGW7-B1,CG,Grain width,2B,190.0745,A,MG_Wang2019,False,0,False,0,True,1,True,1,False
+MG-0093,TaGW7-B1,CG,Grain length,2B,190.0745,A,MG_Wang2019,False,0,False,0,False,0,False,0,False
+MG-0094,TaGW7-B1,CG,Thousand grain weight,2B,190.0745,A,MG_Wang2019,True,1,True,1,True,1,True,2,False
+MG-0095,TaGW7-D1,CG,Grain width,2D,130.7165,A,MG_Wang2019,False,0,False,0,False,0,False,0,False
+MG-0096,TaGW7-D1,CG,Grain length,2D,130.7165,A,MG_Wang2019,False,0,False,0,False,0,False,0,False
+MG-0097,TaGW7-D1,CG,Thousand grain weight,2D,130.7165,A,MG_Wang2019,False,0,False,0,False,0,False,0,False
+MG-0098,TaTON1b-5A,CG,Grain length,5A,336.12649999999996,A,MG_DAttilia2026,False,0,False,0,False,0,False,0,False
+MG-0099,TaTON1b-5A,CG,Thousand grain weight,5A,336.12649999999996,A,MG_DAttilia2026,False,0,False,0,True,1,True,2,False
+MG-0100,TaTON1b-5B,CG,Grain length,5B,288.5815,A,MG_DAttilia2026,True,1,True,1,True,2,True,2,False
+MG-0101,TaTON1b-5B,CG,Thousand grain weight,5B,288.5815,A,MG_DAttilia2026,False,0,False,0,False,0,True,1,False
+MG-0102,TaTON1b-5D,CG,Grain length,5D,255.98950000000002,A,MG_DAttilia2026,False,0,False,0,False,0,False,0,False
+MG-0103,TaTON1b-5D,CG,Thousand grain weight,5D,255.98950000000002,A,MG_DAttilia2026,False,0,False,0,False,0,False,0,False
+MG-0109,TaCol-B5,CG,Spikelet number per spike,7B,673.9895,A,MG_Zhang2022,False,0,False,0,False,0,False,0,False
+MG-0110,TaCol-B5,CG,Tiller number,7B,673.9895,A,MG_Zhang2022,False,0,False,0,False,0,False,0,False
+RGC-031,Fhb9,CG,Fusarium head blight,2D,564.211,C,RGCAT_2026,True,5,True,5,True,5,True,5,False
+R042,Fhb2,DG,Fusarium head blight,6B,234.75799999999998,A,ML2023FHB,True,2,True,2,True,3,True,3,False
+R043,Fhb5 (Xgwm304-Xgwm415),DG,Fusarium head blight,5A,161.30349999999999,B,Hubei2020FHB,False,0,False,0,False,0,False,0,False
+R047,Fhb4,DG,Fusarium head blight,4B,543.782,C,Hubei2020FHB,True,1,True,1,True,1,True,1,False
+R076,2NS/2AS translocation,DG,Wheat blast,2A,15.153500000000001,A,He2021Her,True,1,True,1,True,1,True,3,False
+R079,Pch1,DG,Eyespot,7D,635.465,C,Leach2008,False,0,True,1,True,1,True,1,False
+R080,Pch2,DG,Eyespot,7A,721.2645,C,Burt2016,True,3,True,3,True,3,True,3,False
+R121,Stb1,DG,Septoria tritici blotch,5B,421.696,C,Adhikari2004,False,0,False,0,False,0,True,1,False
+Z020,Stb8,DG,Septoria tritici blotch,7B,737.134,C,A_STB_022,True,1,True,1,True,1,True,2,False
+Z021,Stb1,DG,Septoria tritici blotch,5B,421.697,B,A_STB_041,False,0,False,0,False,0,True,1,False
+Z023,Stb3 (reported on 6DS; re-located to 7AS),DG,Septoria tritici blotch,6D,15.33,C,A_STB_043,True,1,True,1,True,1,True,1,False
+Z024,Stb2 (reported on 3BS; re-located to 1BS),DG,Septoria tritici blotch,3B,19.258,C,A_STB_043,True,2,True,2,True,2,True,4,True
+Z026,Stb12 (IPO87019),DG,Septoria tritici blotch,4A,748.44,C,A_STB_044,True,3,True,3,True,3,True,4,False
+Z047,"Stb6 (Xgwm369, 2 cM)",DG,Septoria tritici blotch,3A,25.994,C,A_STB_012,True,9,True,10,True,10,True,10,False
+Z048,Stb6 (linked Xgwm369),DG,Septoria tritici blotch,3A,25.994,C,A_STB_016,True,9,True,10,True,10,True,10,False
+Z049,Stb6 (IPO323; closest Xgwm369),DG,Septoria tritici blotch,3A,25.994,C,A_STB_044,True,9,True,10,True,10,True,10,False
+Z051,Fhb2,DG,Fusarium head blight,6B,228.71,B,A_FHB_010,False,0,False,0,True,3,True,5,False
+H005,Fhb4 (Qfhi.nau-4B),DG,Fusarium head blight,4B,525.985,C,A_FHB_012,False,0,False,0,False,0,False,0,False
+H006,Fhb5 (Qfhi.nau-5A),DG,Fusarium head blight,5A,161.30349999999999,C,A_FHB_013,False,0,False,0,False,0,False,0,False
+H027,Stb5,DG,Septoria tritici blotch,7D,98.247,C,A_STB_001,True,2,True,2,True,2,True,2,False
+H028,"tsn3 cluster (tsn3a, Tsn3b, tsn3c)",DG,Tan spot,3D,110.041,C,A_Tan_spot_023,False,0,False,0,False,0,False,0,False
+V1658,Lr55,DG,Leaf rust,1B,5.5748,B,OS_Pietrusiska2021,True,2,True,3,True,4,True,8,False
+V1660,Lr33,DG,Leaf rust,1B,78.8796,B,OS_Che2019,True,2,True,3,True,5,True,5,False
+V1661,Lr44,DG,Leaf rust,1B,78.8796,B,OS_Dyck1994,True,2,True,3,True,5,True,5,False
+V1665,Lr71,DG,Leaf rust,1B,228.6796,B,PX_fd09a8b1b6,True,2,True,2,True,2,True,3,False
+V1667,Lr75,DG,Leaf rust,1B,228.6796,B,CGS_11053,True,2,True,2,True,2,True,3,False
+V1676,Lr46-Yr29-Sr58,DG,Multiple rusts,1B,661.855,B,OA_Li2020genome,False,0,False,0,False,0,False,0,False
+V1694,Lr21,DG,Leaf rust,1D,0.44,B,PX_67fc84db45,True,3,True,4,True,5,True,7,False
+V1702,Lr42,DG,Leaf rust,1D,8.28,B,Lin2022TAG,True,2,True,3,True,7,True,10,True
+V1706,Lr65,DG,Leaf rust,2A,1.6398,B,PZ_ae213f298c,True,4,True,7,True,8,True,11,False
+V1715,Lr45,DG,Leaf rust,2A,583.0207,B,P95_s1103201502344,False,0,False,0,False,0,False,0,False
+V1729,Lr48,DG,Leaf rust,2B,81.1656,B,CGS_10565,False,0,True,1,True,2,True,3,False
+V1736,Lr13-Ne2,DG,Leaf rust,2B,165.68,B,OS_Hewitt2021,True,7,True,7,True,8,True,8,False
+V1748,Lr80,DG,Leaf rust,2D,6.8427,B,P95_0706066120201843073,True,4,True,6,True,7,True,8,False
+V1749,Lr39-41,DG,Leaf rust,2D,6.8427,B,OS_Singh2004,True,4,True,6,True,7,True,8,False
+V1753,Lr22a,DG,Leaf rust,2D,16.73,B,OS_Thind2017,True,4,True,6,True,9,True,11,False
+V1767,Lr54,DG,Leaf rust,2D,654.5396,B,OS_Heyns2011,False,0,False,0,True,1,True,2,False
+V1769,Lr15,DG,Leaf rust,2D,74.81,C,Tong2024TAG,True,3,True,3,True,4,True,5,False
+V1771,Lr63,DG,Leaf rust,3A,10.4694,B,CGS_10875,False,0,False,0,False,0,False,0,False
+V1781,Sr2-Lr27-Yr30,DG,Multiple rusts,3B,1.17,B,CGS_10632,False,0,False,0,False,0,False,0,True
+V1808,Lr28,DG,Leaf rust,4A,748.4401,B,OS_Bipinraj2011,True,2,True,2,True,2,True,4,False
+V1815,Lr12-Lr31,DG,Leaf rust,4B,543.7813,B,Zhang2017IJMS,True,4,True,5,True,5,True,5,False
+V1817,Lr49,DG,Leaf rust,4B,607.1348,B,CGS_10565,False,0,False,0,False,0,True,1,False
+V1825,Lr67-Yr46-Sr55,DG,Multiple rusts,4D,405.67,B,CGS_11070,False,0,False,0,False,0,False,0,False
+V1839,Lr52,DG,Leaf rust,5B,8.2493,B,CGS_10035,True,2,True,3,True,4,True,4,False
+V1844,Lr18,DG,Leaf rust,5B,576.2934,B,OS_Sadeghabad2017,False,0,False,0,False,0,False,0,False
+V1850,Lr70,DG,Leaf rust,5D,5.3109,B,CGS_10904,False,0,False,0,False,0,True,2,False
+V1851,Lr76,DG,Leaf rust,5D,8.8648,B,OS_Bansal2017,False,0,False,0,False,0,False,0,False
+V1854,Lr78,DG,Leaf rust,5D,39.3525,B,PX_8d0f5a9804,False,0,False,0,False,0,True,1,False
+V1861,Lr1,DG,Leaf rust,5D,568.85,B,CGS_10561,True,2,True,2,True,2,True,3,False
+V1863,Lr62,DG,Leaf rust,6A,10.564,B,P95_s1068100999739,False,0,True,2,True,4,True,6,False
+V1868,Lr56,DG,Leaf rust,6A,142.0,B,OS_Marais2010,True,1,True,1,True,1,True,1,False
+V1872,Lr64,DG,Leaf rust,6A,617.1602,B,OS_Kolmer2019,True,2,True,2,True,3,True,7,False
+V1876,Lr53,DG,Leaf rust,6B,40.4782,B,CGS_10780,True,2,True,2,True,2,True,2,False
+V1880,Lr9,DG,Leaf rust,6B,402.87,B,P95_jcj202309006,False,0,False,0,False,0,False,0,False
+V1881,Lr36,DG,Leaf rust,6B,438.4106,B,OS_Pourkhorshid2022,False,0,False,0,False,0,False,0,False
+V1888,Lr3,DG,Leaf rust,6B,721.5616,B,P2_103201502749,True,3,True,4,True,5,True,9,False
+V1892,Lr38,DG,Leaf rust,6D,398.3508,B,OS_Mebrate2008,False,0,False,0,False,0,False,0,False
+V1894,Lr47,DG,Leaf rust,7A,57.9225,B,OS_Helguera2000,False,0,False,0,False,0,True,2,False
+V1904,Lr72,DG,Leaf rust,7B,10.4834,B,OS_HerreraFoessel2014,False,0,False,0,True,1,True,2,False
+V1925,Lr14a,DG,Leaf rust,7B,753.2566,B,OS_Kolodziej2021,True,4,True,7,True,10,True,10,False
+V1926,Lr68,DG,Leaf rust,7B,753.2566,B,OS_HerreraFoessel2012,True,4,True,7,True,10,True,10,False
+V1932,Lr34-Yr18-Sr57,DG,Multiple rusts,7D,48.94,B,CGS_10648,False,0,False,0,False,0,False,0,False
+V1942,Lr19,DG,Leaf rust,7D,565.1475,B,OS_Gupta2006,False,0,False,0,False,0,False,0,False
+V1961,Yr84,DG,Stripe rust,1B,10.0076,B,OS_Klymiuk2022,True,3,True,5,True,10,True,11,False
+V1964,Yr85,DG,Stripe rust,1B,40.6183,B,P95_pdis11222600re,True,2,True,2,True,3,True,4,False
+V1965,Yr15,DG,Stripe rust,1B,68.21,B,OS_Klymiuk2018,True,2,True,2,True,2,True,5,False
+V1969,Yr65,DG,Stripe rust,1B,225.2828,B,CGS_11030,True,1,True,1,True,1,True,1,False
+V1978,Lr46-Yr29-Sr58,DG,Multiple rusts,1B,661.855,B,OA_Li2020genome,False,0,False,0,False,0,False,0,False
+V2014,Yr17,DG,Stripe rust,2A,1.6398,B,K8_012201218858,True,7,True,10,True,12,True,19,False
+V2037,Yr32,DG,Stripe rust,2A,535.0268,B,OS_Eriksen2004,True,1,True,2,True,2,True,2,False
+V2073,Yr31,DG,Stripe rust,2B,195.6487,B,K8_012201320878,True,1,True,3,True,3,True,3,False
+V2088,Yr53,DG,Stripe rust,2B,605.8444,B,OS_Xu2013,False,0,True,1,True,3,True,3,False
+V2095,Yr7,DG,Stripe rust,2B,693.31,B,OS_Marchal2018,True,5,True,6,True,7,True,8,False
+V2115,Yr54,DG,Stripe rust,2D,654.3459,B,OS_Basnet2014,True,3,True,3,True,3,True,6,False
+V2137,Sr2-Lr27-Yr30,DG,Multiple rusts,3B,1.17,B,CGS_10632,False,0,False,0,False,0,False,0,True
+V2138,Yr57,DG,Stripe rust,3B,2.5065,B,CGS_10963,True,16,True,18,True,20,True,25,True
+V2162,Yr82,DG,Stripe rust,3B,757.2954,B,OS_Pakeerathan2019,True,3,True,5,True,6,True,8,False
+V2164,Yr66,DG,Stripe rust,3D,0.9344,B,Tong2024TAG,True,1,True,2,True,2,True,2,False
+V2165,Yr49,DG,Stripe rust,3D,7.0929,B,Tong2024TAG,False,0,False,0,True,1,True,3,False
+V2175,Yr71,DG,Stripe rust,3D,606.9292,B,OS_Bariana2016,True,2,True,2,True,3,True,4,False
+V2190,Yr60,DG,Stripe rust,4A,744.7239,B,OS_HerreraFoessel2015,True,3,True,4,True,6,True,6,False
+V2198,Yr50,DG,Stripe rust,4B,296.6046,B,P95_s0012201320446,False,0,False,0,False,0,False,0,False
+V2208,Yr68,DG,Stripe rust,4B,599.6128,B,Tong2024TAG,True,3,True,3,True,3,True,4,False
+V2217,Yr28,DG,Stripe rust,4D,1.69,B,PZ_2d851a921f,True,2,True,4,True,5,True,5,False
+V2220,Lr67-Yr46-Sr55,DG,Multiple rusts,4D,405.67,B,CGS_11070,False,0,False,0,False,0,False,0,False
+V2244,Yr48,DG,Stripe rust,5A,700.4865,B,K8_012201115730,True,3,True,4,True,5,True,7,False
+V2248,Yr47,DG,Stripe rust,5B,8.2493,B,CGS_10679,True,4,True,4,True,5,True,5,False
+V2278,Yr70,DG,Stripe rust,5D,8.8648,B,OS_Bansal2017,True,4,True,4,True,4,True,4,False
+V2282,Yr81,DG,Stripe rust,6A,8.0896,B,OS_Gessese2019,True,6,True,6,True,7,True,8,False
+V2301,Yr35,DG,Stripe rust,6B,25.9865,B,P95_j14390523200501116x,True,1,True,2,True,2,True,6,False
+V2311,Yr78,DG,Stripe rust,6B,160.3757,B,PX_c60688f247,True,1,True,4,True,4,True,4,False
+V2328,Yr77,DG,Stripe rust,6D,154.7342,B,Tong2024TAG,False,0,False,0,False,0,False,0,False
+V2338,Yr75,DG,Stripe rust,7A,445.7806,B,Tong2024TAG,True,1,True,2,True,2,True,5,False
+V2342,Yr63,DG,Stripe rust,7B,1.065,B,Tong2024TAG,True,3,True,3,True,3,True,4,False
+V2355,Yr67,DG,Stripe rust,7B,677.4922,B,Tong2024TAG,True,3,True,4,True,5,True,5,False
+V2370,Lr34-Yr18,DG,Stripe rust,7D,27.9609,B,OS_Prins2011,False,0,True,1,True,2,True,3,False
+V2371,Lr34-Yr18-Sr57,DG,Multiple rusts,7D,48.94,B,CGS_10648,False,0,False,0,False,0,False,0,False
+V2398,Lr46-Yr29-Sr58,DG,Multiple rusts,1B,661.855,B,OA_Li2020genome,False,0,False,0,False,0,False,0,False
+V2401,Sr50,DG,Stem rust,1D,11.58,B,OS_Mago2015,True,2,True,2,True,3,True,3,True
+V2402,Sr33,DG,Stem rust,1D,11.86,B,P95_science1239028,True,2,True,2,True,2,True,3,True
+V2405,Sr45,DG,Stem rust,1D,20.89,B,OS_Steuernagel2016,False,0,True,2,True,2,True,3,False
+V2434,Sr9h,DG,Stem rust,2B,675.5476,B,P95_phyto08160294r,False,0,True,1,True,2,True,2,False
+V2437,Sr28,DG,Stem rust,2B,759.5674,B,OS_Babiker2017,False,0,False,0,False,0,True,1,False
+V2440,Sr46,DG,Stem rust,2D,8.16,B,OS_Arora2019,True,2,True,2,True,4,True,4,False
+V2450,Sr35,DG,Stem rust,3A,711.42,B,CGS_11140,False,0,False,0,False,0,False,0,False
+V2453,Sr2-Lr27-Yr30,DG,Multiple rusts,3B,1.17,B,CGS_10632,False,0,False,0,False,0,False,0,True
+V2465,Sr12,DG,Stem rust,3B,517.8599,B,CGS_11010,False,0,False,0,False,0,True,1,False
+V2469,Sr24,DG,Stem rust,3D,593.2066,B,OS_Zwart2008,True,1,True,1,True,1,True,1,False
+V2494,Lr67-Yr46-Sr55,DG,Multiple rusts,4D,405.67,B,CGS_11070,False,0,False,0,False,0,False,0,False
+V2496,Sr60 (WKS2),DG,Stem rust,5A,4.29,B,EX_10_1007_S42976_020_00019_Y,False,0,False,0,False,0,False,0,False
+V2531,Sr26,DG,Stem rust,6A,613.68,B,P95_jcj202009012,True,4,True,5,True,7,True,8,True
+V2533,Sr13,DG,Stem rust,6A,618.03,B,Zhang2017IJMS,True,5,True,5,True,8,True,8,False
+V2555,Sr22,DG,Stem rust,7A,694.67,B,OS_Steuernagel2016,True,4,True,4,True,4,True,4,False
+V2563,Lr34-Yr18-Sr57,DG,Multiple rusts,7D,48.94,B,CGS_10648,False,0,False,0,False,0,False,0,False
+V2564,Sr43,DG,Stem rust,7D,618.49,B,EX_10_1134_S1022795423010039,False,0,False,0,False,0,True,1,False
+V3174,Cre5,DG,Cereal cyst nematode,2A,35.4855,C,Pundir2023BMC,False,0,True,1,True,1,True,1,True
+V3229,Bt11,DG,Common bunt,6D,492.6,A,Lunzer2023TAG,False,0,False,0,False,0,False,0,False
+V3261,Wsm2,DG,Wheat streak mosaic virus,3B,23.5775,A,Xie2022FPS,False,0,False,0,False,0,False,0,False
+V3318,Ym1,DG,Wheat yellow mosaic virus,2D,605.829,B,Chen2025NC,False,0,False,0,False,0,False,0,False
+V3562,Fhb1,DG,Fusarium head blight,3B,13.641,C,Z_1104,True,69,True,74,True,76,True,84,True
+K0001,Pm24,DG,Powdery mildew,1D,61.523,C,CGS_10109,False,0,False,0,False,0,False,0,False
+K0032,Cre3,DG,Cereal cyst nematode,2D,564.211,C,CGS_10013,False,0,False,0,False,0,False,0,False
+K0034,Stb6 (Senat),DG,Septoria tritici blotch,3A,26.825,C,V_Eriksen2003,True,10,True,10,True,10,True,10,False
+K0047,Sr2,DG,Stem rust,3B,1.17,C,CGSW_2004,True,2,True,2,True,3,True,7,True
+K0050,Yr15,DG,Stripe rust,1B,68.21,C,CGS_10112,True,2,True,2,True,2,True,5,False
+K0051,Yr24,DG,Stripe rust,1B,221.966,C,CGS_10112,True,1,True,1,True,2,True,2,False
+K0052,Yr17,DG,Stripe rust,2A,1.6398,C,CGS_10073,True,8,True,11,True,13,True,20,False
+K0064,Lr3,DG,Leaf rust,6B,721.5616,C,CGS_10058,True,3,True,4,True,5,True,9,False
+K0073,Pch1,DG,Eyespot,7D,637.665,C,CGS_10070,True,1,True,1,True,1,True,1,False
+K0076,Pm3i,DG,Powdery mildew,1A,13.193,C,CGS_10199,True,3,True,3,True,4,True,5,True
+K0078,Pm4a,DG,Powdery mildew,2A,782.4363,C,CGS_10176,True,3,True,3,True,3,True,4,False
+K0081,mlRD30,DG,Powdery mildew,7A,733.909,C,CGS_10175,True,2,True,2,True,2,True,2,False
+K0097,Yr32 (Tres),DG,Stripe rust,2A,535.0268,C,CGS_10016,True,1,True,2,True,2,True,2,False
+K0098,Yr35,DG,Stripe rust,6B,25.9865,C,CGS_10203,True,1,True,2,True,2,True,6,False
+K0106,Lr1,DG,Leaf rust,5D,568.85,C,CGS_10191,True,2,True,2,True,2,True,3,False
+K0107,Lr16,DG,Leaf rust,2B,5.0812,C,CGS_10170,True,3,True,6,True,8,True,12,False
+K0109,Lr50,DG,Leaf rust,2B,798.655,B,CGS_0221,True,1,True,3,True,4,True,4,False
+K0110,Lr53,DG,Leaf rust,6B,40.4782,C,CGS_10203,True,2,True,2,True,2,True,2,False
+K0111,Lr54,DG,Leaf rust,2D,654.5396,C,CGS_10139,False,0,False,0,True,1,True,2,False
+K0112,Lr55,DG,Leaf rust,1B,5.5748,C,CGS_10180,True,2,True,3,True,4,True,8,False
+K0117,Sbm1,DG,Soil-borne cereal mosaic virus,5D,532.696,C,CGS_10132,False,0,False,0,False,0,False,0,False
+K0119,Pm16,DG,Powdery mildew,5B,86.33,C,CGS_10217,False,0,True,2,True,2,True,2,False
+K0120,Pm33 (map),DG,Powdery mildew,2B,794.367,C,CGS_10205,True,1,True,1,True,1,True,1,False
+K0121,Pm34,DG,Powdery mildew,5D,555.1759999999999,B,CGS_10241,False,0,False,0,False,0,False,0,False
+K0123,PmPS5A,DG,Powdery mildew,2A,782.4363,C,CGS_10205,True,3,True,3,True,3,True,4,False
+K0124,MlZec1,DG,Powdery mildew,2B,808.095,C,CGS_10227,False,0,False,0,True,1,True,1,False
+K0145,Stb7,DG,Septoria tritici blotch,4A,748.44,C,CGS_10011,True,3,True,3,True,3,True,5,False
+K0147,Stb11,DG,Septoria tritici blotch,1B,46.741,C,CGS_10012,True,1,True,1,True,1,True,1,False
+K0148,Stb12,DG,Septoria tritici blotch,4A,741.348,C,CGS_10011,True,4,True,4,True,5,True,7,False
+K0153,Sr22,DG,Stem rust,7A,694.67,C,CGS_10263,True,4,True,4,True,4,True,4,False
+K0154,Yr18,DG,Stripe rust,7D,55.217,C,CGS_10259,True,6,True,7,True,11,True,15,False
+K0155,Yr29,DG,Stripe rust,1B,682.4125,B,CGS_10281,True,17,True,24,True,26,True,40,False
+K0159,YrCN19,DG,Stripe rust,2B,102.937,C,CGS_10228,True,2,True,2,True,3,True,7,False
+K0169,Lr19,DG,Leaf rust,7D,565.1475,C,CGS_10255,False,0,False,0,False,0,False,0,False
+K0171,Lr34,DG,Leaf rust,7D,55.217,C,CGS_10259,True,5,True,5,True,6,True,9,False
+K0172,Lr46,DG,Leaf rust,1B,682.4125,B,CGS_10281,True,7,True,10,True,14,True,17,False
+K0173,Lr52 (map),DG,Leaf rust,5B,8.2493,C,CGS_10035,True,2,True,3,True,4,True,4,False
+K0174,Lr56,DG,Leaf rust,6A,142.0,C,CGS_10224,True,1,True,1,True,1,True,1,False
+K0175,Lr 5BS (PI 289824),DG,Leaf rust,5B,8.249,C,CGS_10253,True,2,True,3,True,4,True,4,False
+K0177,YmYF,DG,Wheat yellow mosaic virus,2D,632.628,C,CGS_10258,False,0,False,0,False,0,False,0,False
+K0178,Pm2,DG,Powdery mildew,5D,44.835,C,CGS_10366,False,0,False,0,False,0,True,2,False
+K0179,Pm35,DG,Powdery mildew,5D,437.086,C,CGS_10342,True,1,True,1,True,1,True,1,False
+K0181,Mlm2033,DG,Powdery mildew,7A,733.909,C,CGS_10393,True,2,True,2,True,2,True,2,False
+K0182,Mlm80,DG,Powdery mildew,7A,733.909,C,CGS_10393,True,2,True,2,True,2,True,2,False
+K0202,Cre5 (Trident x Molineux),DG,Cereal cyst nematode,2A,35.4855,B,CGS_10343,False,0,True,1,True,1,True,1,True
+K0203,Cre8 (Trident x Molineux),DG,Cereal cyst nematode,6B,714.776,C,CGS_10343,False,0,False,0,True,1,True,1,False
+K0205,Stb13,DG,Septoria tritici blotch,7B,551.545,C,CGS_10347,True,2,True,2,True,2,True,2,False
+K0206,Stb14,DG,Septoria tritici blotch,3B,34.348,C,CGS_10348,True,2,True,2,True,2,True,3,False
+K0210,Yr3a,DG,Stripe rust,2B,808.095,C,CGS_10370,False,0,True,2,True,4,True,4,False
+K0211,Yr7,DG,Stripe rust,2B,693.31,C,CGS_10371,True,5,True,6,True,7,True,8,False
+K0212,Yr9 (map),DG,Stripe rust,1B,2.818,C,CGS_10365,True,1,True,5,True,6,True,7,False
+K0213,Yr24/Yr26,DG,Stripe rust,1B,361.053,C,CGS_10339,True,1,True,1,True,1,True,4,False
+K0216,Yr40,DG,Stripe rust,5D,7.633,C,CGS_10328,True,2,True,3,True,4,True,4,False
+K0217,YrAlp,DG,Stripe rust,1B,225.3245,B,CGS_10416,True,1,True,1,True,1,True,1,False
+K0219,YrZH84,DG,Stripe rust,7B,728.071,C,CGS_10331,True,6,True,7,True,9,True,14,False
+K0220,Yrns-B1,DG,Stripe rust,3B,19.258,C,CGS_10383,True,6,True,10,True,14,True,26,True
+K0226,Lr1 (candidate),DG,Leaf rust,5D,568.85,C,CGS_10408,True,2,True,2,True,2,True,3,False
+K0227,Lr21,DG,Leaf rust,1D,0.44,C,CGS_10420,True,3,True,4,True,5,True,7,False
+K0228,Lr22a,DG,Leaf rust,2D,16.73,C,CGS_10446,True,4,True,6,True,9,True,11,False
+K0229,Lr34 (map),DG,Leaf rust,7D,48.953,C,CGS_10387,True,5,True,5,True,8,True,16,False
+K0230,Lr57,DG,Leaf rust,5D,349.6445,C,CGS_10328,False,0,False,0,False,0,False,0,False
+K0238,tsn2,DG,Tan spot,3B,304.2975,B,CGS_10344,False,0,False,0,False,0,False,0,False
+K0239,tsn3,DG,Tan spot,3D,110.041,C,A_Tan_spot_023,False,0,False,0,False,0,False,0,False
+K0241,Bdv2,DG,Barley yellow dwarf virus,7D,627.588,C,CGS_10491,False,0,False,0,False,0,True,1,False
+K0243,Pm37 (map),DG,Powdery mildew,7A,686.015,C,CGS_10372,False,0,True,1,True,1,True,1,False
+K0244,Pm39,DG,Powdery mildew,1B,673.075,C,CGS_10481,True,2,True,3,True,4,True,6,False
+K0246,PmLK906,DG,Powdery mildew,2A,763.871,C,CGS_10476,False,0,True,1,True,1,True,2,False
+K0263,Rmg1,DG,Wheat blast,1D,9.462,C,CGS_10462,True,1,True,1,True,1,True,1,True
+K0277,Tsr5,DG,Tan spot,3B,284.304,C,Singh2008MB,False,0,False,0,False,0,False,0,False
+K0279,Sr9a,DG,Stem rust,2B,686.1904999999999,B,CGS_10472,False,0,False,0,False,0,True,3,False
+K0282,Yr41,DG,Stripe rust,2B,102.937,C,CGS_10502,True,2,True,2,True,3,True,7,False
+K0285,Lr3 (Storlom),DG,Leaf rust,6B,721.5616,C,CGS_10469,True,3,True,4,True,5,True,9,False
+K0286,Lr14a,DG,Leaf rust,7B,753.2566,C,CGSW_2008,True,4,True,7,True,10,True,10,False
+K0287,Lr13,DG,Leaf rust,2B,451.298,C,CGS_10463,False,0,False,0,False,0,True,1,False
+K0288,Lr22a (map),DG,Leaf rust,2D,16.993000000000002,B,CGS_10467,True,5,True,6,True,9,True,11,False
+K0289,Lr61,DG,Leaf rust,6B,40.4782,C,CGS_10485,True,2,True,2,True,2,True,2,False
+K0297,Pm5d,DG,Powdery mildew,7B,716.3140000000001,B,CGS_10542,True,1,True,1,True,1,True,2,False
+K0298,Pm6,DG,Powdery mildew,2B,731.822,C,CGS_10576,True,1,True,1,True,1,True,1,False
+K0299,Pm36 (map),DG,Powdery mildew,5B,565.733,C,CGS_10356,False,0,False,0,False,0,False,0,False
+K0300,Pm41,DG,Powdery mildew,3B,795.244,C,CGS_10551,False,0,False,0,False,0,False,0,False
+K0301,Pm42,DG,Powdery mildew,2B,108.459,C,CGS_10559,True,2,True,2,True,2,True,2,False
+K0302,Pm43,DG,Powdery mildew,2D,580.673,C,CGS_10560,False,0,False,0,False,0,False,0,False
+K0303,MlIw72,DG,Powdery mildew,7A,733.909,C,CGS_0908,True,2,True,2,True,2,True,2,False
+K0305,Pm2026,DG,Powdery mildew,5A,672.923,C,CGS_10604,True,2,True,2,True,3,True,4,False
+K0316,Stb3 (7AS),DG,Septoria tritici blotch,7A,101.803,C,CGS_10556,False,0,False,0,False,0,False,0,False
+K0319,Sr8b,DG,Stem rust,6A,10.564,C,CGS_10607,True,4,True,7,True,7,True,9,False
+K0320,Sr9e,DG,Stem rust,2B,693.8,C,CGS_10607,False,0,True,1,True,2,True,4,False
+K0321,Sr13,DG,Stem rust,6A,618.03,C,CGS_10607,True,5,True,5,True,8,True,8,False
+K0322,Sr17,DG,Stem rust,7B,728.071,B,CGS_10565,False,0,True,1,True,3,True,4,False
+K0323,Sr36,DG,Stem rust,2B,315.797,C,CGS_10609,False,0,False,0,False,0,False,0,False
+K0331,Yr26,DG,Stripe rust,1B,56.303,C,CGS_10544,False,0,True,1,True,1,True,1,False
+K0332,Yr33,DG,Stripe rust,7D,334.8438,C,CGS_10039,False,0,False,0,False,0,False,0,False
+K0333,Yr36 (WKS1),DG,Stripe rust,6B,157.452,C,CGS_10649,True,4,True,5,True,5,True,7,False
+K0336,YrC591,DG,Stripe rust,7B,728.071,C,CGS_10606,True,6,True,7,True,9,True,14,False
+K0338,YrExp2,DG,Stripe rust,5B,507.263,C,CGS_10601,True,2,True,2,True,5,True,7,False
+K0340,YrS2199,DG,Stripe rust,2B,623.523,B,CGS_10618,False,0,True,2,True,2,True,4,False
+K0350,Lr1 (cloned),DG,Leaf rust,5D,568.85,C,CGS_10561,True,2,True,2,True,2,True,3,False
+K0351,Lr13 (map),DG,Leaf rust,2B,172.659,C,CGS_0329,True,2,True,2,True,2,True,6,False
+K0352,Lr17a,DG,Leaf rust,2A,5.8818,C,CGS_10572,True,6,True,8,True,10,True,13,False
+K0354,Lr34 (cloned),DG,Leaf rust,7D,48.953,C,CGS_10648,True,5,True,5,True,8,True,16,False
+K0355,Lr48,DG,Leaf rust,2B,81.1656,C,CGS_0329,False,0,True,1,True,2,True,3,False
+K0356,Lr49,DG,Leaf rust,4B,607.1348,C,CGS_0329,False,0,False,0,False,0,True,1,False
+K0357,Lr60 (map),DG,Leaf rust,1D,4.3593,C,CGS_10400,True,3,True,6,True,7,True,9,False
+K0358,Lr62,DG,Leaf rust,6A,10.564,C,CGS_10537,False,0,True,2,True,4,True,6,False
+K0359,Lr63,DG,Leaf rust,3A,10.4694,C,CGS_10550,False,0,False,0,False,0,False,0,False
+K0360,Lr64,DG,Leaf rust,6A,615.1865,B,CGS_10550,True,2,True,3,True,6,True,8,True
+K0361,Lr66,DG,Leaf rust,3A,226.035,C,CGS_10591,False,0,False,0,False,0,False,0,False
+K0362,LrZH84,DG,Leaf rust,1B,24.7795,B,CGS_10581,False,0,False,0,True,1,True,1,False
+K0367,Sbm1 (map),DG,Soil-borne cereal mosaic virus,5D,555.406,B,CGS_10614,False,0,False,0,False,0,False,0,False
+K0372,Pm40 (map),DG,Powdery mildew,7B,238.555,C,CGS_10539,False,0,False,0,False,0,False,0,False
+K0374,PmHNK,DG,Powdery mildew,3B,753.626,C,CGS_10706,True,1,True,1,True,2,True,2,False
+K0385,Sr35,DG,Stem rust,3A,711.42,C,CGS_10712,False,0,False,0,False,0,False,0,False
+K0386,Yr4 (YrRub),DG,Stripe rust,3B,4.886,B,CGS_10720,True,9,True,15,True,25,True,28,True
+K0387,Yr43,DG,Stripe rust,2B,680.093,C,CGS_10673,True,6,True,8,True,9,True,9,False
+K0388,Yr44,DG,Stripe rust,2B,680.093,C,CGS_10674,True,6,True,8,True,9,True,9,False
+K0389,Yr45,DG,Stripe rust,3D,281.69449999999995,C,CGS_10677,True,1,True,1,True,1,True,1,False
+K0390,Yr46,DG,Stripe rust,4D,290.7685,B,CGS_10678,True,2,True,2,True,2,True,2,False
+K0391,YrC142,DG,Stripe rust,1B,218.645,C,CGS_10667,True,1,True,1,True,2,True,3,False
+K0393,YrP81,DG,Stripe rust,2B,88.8055,B,CGS_10696,True,3,True,3,True,3,True,3,False
+K0414,SBWMV (Ae. tauschii TA2397),DG,Soil-borne cereal mosaic virus,5D,550.2735,B,CGS_10685,False,0,False,0,False,0,False,0,False
+K0415,Bt10,DG,Common bunt,6D,17.258,C,CGS_10721,False,0,False,0,False,0,False,0,False
+K0416,Utd1,DG,Loose smut,5B,8.249,C,CGS_10684,False,0,False,0,False,0,False,0,False
+K0431,Sr2 (csSr2),DG,Stem rust,3B,1.17,C,CGS_10786,True,2,True,2,True,3,True,7,True
+K0432,Sr13 (map),DG,Stem rust,6A,618.03,C,CGS_10777,True,5,True,5,True,8,True,8,False
+K0433,Sr22 (bin),DG,Stem rust,7A,694.67,C,CGS_10772,True,4,True,4,True,4,True,4,False
+K0435,Sr50,DG,Stem rust,1D,11.58,C,CGS_10745,True,2,True,2,True,3,True,3,True
+K0439,SrCad,DG,Stem rust,6D,1.758,C,CGS_10733,False,0,True,2,True,4,True,8,False
+K0440,Yr35/Lr53 (map),DG,Stripe rust,6B,25.9865,C,CGS_10780,True,1,True,2,True,2,True,6,False
+K0441,Yr46/Lr67,DG,Stripe rust,4D,509.40099999999995,C,CGS_10678,False,0,True,1,True,1,True,1,False
+K0442,Yr49,DG,Stripe rust,3D,7.0929,C,CGS_10746,False,0,False,0,True,1,True,3,False
+K0457,Lr17a (map),DG,Leaf rust,2A,5.8818,C,CGS_10795,True,6,True,8,True,10,True,13,False
+K0459,Lr39,DG,Leaf rust,2D,10.008,B,CGS_10731,True,5,True,5,True,6,True,12,False
+K0461,LrAlt,DG,Leaf rust,2A,4.272,B,CGS_10739,True,5,True,8,True,10,True,12,False
+K0462,LrWo,DG,Leaf rust,5B,8.249,C,CGS_10747,True,2,True,3,True,4,True,4,False
+K0473,Wsm1,DG,Wheat streak mosaic virus,4D,227.39,C,CGS_10788,False,0,False,0,False,0,False,0,False
+K0474,Wsm2,DG,Wheat streak mosaic virus,3B,23.5775,C,CGS_10802,False,0,False,0,False,0,False,0,False
+K0476,YmIb,DG,Wheat yellow mosaic virus,2D,580.673,C,CGS_10750,True,1,True,1,True,1,True,1,False
+K0479,Pm46,DG,Powdery mildew,4D,412.61,C,CGSW_2012,True,2,True,2,True,2,True,2,False
+K0480,Pm47,DG,Powdery mildew,7B,171.733,C,CGS_10912,False,0,False,0,False,0,True,1,False
+K0481,PmG16,DG,Powdery mildew,7A,733.909,C,CGS_10886,True,2,True,2,True,2,True,2,False
+K0482,PmHNK54,DG,Powdery mildew,2A,460.317,C,CGS_10897,False,0,False,0,False,0,False,0,False
+K0483,Ml3D232,DG,Powdery mildew,5B,510.984,C,CGS_10892,False,0,False,0,False,0,True,1,False
+K0484,MlAB10,DG,Powdery mildew,2B,810.075,C,CGS_10873,False,0,False,0,False,0,True,1,False
+K0508,Sr6 (map),DG,Stem rust,2D,74.81,C,CGS_10870,False,0,False,0,False,0,False,0,False
+K0509,Sr24,DG,Stem rust,3D,593.2066,C,CGS_10845,True,1,True,1,True,1,True,1,False
+K0510,Sr30,DG,Stem rust,5D,459.4785,B,CGS_10858,True,1,True,1,True,1,True,1,False
+K0511,Sr35 (map),DG,Stem rust,3A,711.42,C,CGS_10876,False,0,False,0,False,0,False,0,False
+K0512,Sr36 (map),DG,Stem rust,2B,198.4815,C,CGS_10824,False,0,False,0,False,0,False,0,False
+K0513,Sr40,DG,Stem rust,2B,160.66400000000002,C,CGS_10825,False,0,False,0,False,0,True,1,False
+K0514,Sr47 (map),DG,Stem rust,2B,693.8,C,CGS_10872,False,0,True,1,True,2,True,4,False
+K0515,Sr55,DG,Stem rust,4D,412.61,C,CGSW_2012,False,0,False,0,False,0,False,0,False
+K0518,SrWeb,DG,Stem rust,2B,720.765,B,CGS_10858,False,0,False,0,True,1,True,1,False
+K0521,Yr5 (map),DG,Stripe rust,2B,678.581,C,CGS_10826,True,7,True,7,True,8,True,10,False
+K0522,Yr15 (map),DG,Stripe rust,1B,68.21,C,CGS_10826,True,2,True,2,True,2,True,5,False
+K0523,Yr47 (map),DG,Stripe rust,5B,8.2493,C,CGS_10679,True,4,True,4,True,5,True,5,False
+K0524,Yr48 (map),DG,Stripe rust,5A,692.591,B,CGS_10705,False,0,True,2,True,2,True,3,False
+K0525,Yr50,DG,Stripe rust,4B,296.6046,C,CGS_10849,False,0,False,0,False,0,False,0,False
+K0527,Yr53,DG,Stripe rust,2B,605.8444,C,CGS_10854,False,0,True,1,True,3,True,3,False
+K0528,YrAS2388,DG,Stripe rust,4D,2.226,C,CGS_10822,True,4,True,4,True,5,True,6,False
+K0529,YrR61,DG,Stripe rust,2A,32.705,C,CGS_10914,True,10,True,11,True,14,True,16,False
+K0531,Yrxy1,DG,Stripe rust,7A,632.265,C,CGS_10829,True,2,True,2,True,2,True,3,False
+K0532,Yrxy2,DG,Stripe rust,2A,678.081,B,CGS_10829,True,3,True,4,True,4,True,6,False
+K0536,Lr32,DG,Leaf rust,3D,25.3481,C,CGS_10874,True,1,True,1,True,2,True,2,False
+K0537,Lr42,DG,Leaf rust,1D,8.28,C,CGS_10840,True,2,True,3,True,7,True,10,True
+K0538,Lr48 (2BS),DG,Leaf rust,2B,713.1555000000001,B,CGS_10842,True,2,True,2,True,2,True,3,False
+K0539,Lr63 (map),DG,Leaf rust,3A,10.4694,C,CGS_10875,False,0,False,0,False,0,False,0,False
+K0540,Lr65,DG,Leaf rust,2A,4.272,B,CGS_10848,True,5,True,8,True,10,True,12,False
+K0541,Lr67 (map),DG,Leaf rust,4D,324.614,C,CGS_10675,False,0,False,0,False,0,False,0,False
+K0543,Lr71,DG,Leaf rust,1B,228.6796,C,CGS_10911,True,2,True,2,True,2,True,3,False
+K0544,Wsm2 (map),DG,Wheat streak mosaic virus,3B,45.223,B,CGS_10898,False,0,False,0,False,0,False,0,False
+K0545,Pm24b,DG,Powdery mildew,1D,61.523,C,CGS_10994,False,0,False,0,False,0,False,0,False
+K0546,Pm48,DG,Powdery mildew,5D,34.414,C,CGS_10935,False,0,False,0,True,2,True,2,False
+K0548,Pm50,DG,Powdery mildew,2A,720.431,C,CGS_10942,False,0,False,0,False,0,False,0,False
+K0549,Pm52,DG,Powdery mildew,2B,636.611,B,CGS_11028,False,0,False,0,False,0,False,0,False
+K0550,Pm53,DG,Powdery mildew,5B,530.526,B,CGS_11045,False,0,False,0,False,0,False,0,False
+K0551,MlIw170,DG,Powdery mildew,2B,30.918,B,CGS_10921,False,0,True,2,True,3,True,3,False
+K0552,MlNCD1,DG,Powdery mildew,7D,17.848,C,CGS_11004,False,0,True,1,True,1,True,1,False
+K0554,PmTm4,DG,Powdery mildew,7B,721.9045000000001,B,CGS_10961,False,0,True,2,True,2,True,2,False
+K0555,Pmx,DG,Powdery mildew,2A,775.135,C,CGS_11009,False,0,True,2,True,3,True,3,False
+K0569,Rmg6,DG,Wheat blast,1D,18.376,C,CGS_10948,False,0,False,0,False,0,True,1,False
+K0577,Sr33,DG,Stem rust,1D,14.731000000000002,B,CGS_11012,True,1,True,2,True,2,True,3,False
+K0578,Sr35 (cloned),DG,Stem rust,3A,711.42,C,CGS_10988,False,0,False,0,False,0,False,0,False
+K0579,Sr42,DG,Stem rust,6D,3.3965,B,CGS_10952,True,2,True,4,True,6,True,8,False
+K0580,Sr54 (map),DG,Stem rust,2D,635.125,C,CGS_10816,False,0,False,0,False,0,False,0,False
+K0582,SrTA1662,DG,Stem rust,1D,18.376,C,CGS_11012,False,0,True,1,True,2,True,4,False
+K0583,SrTA10171,DG,Stem rust,7D,34.335,C,CGS_10936,False,0,True,1,True,1,True,1,False
+K0584,SrTA10187,DG,Stem rust,6D,1.758,C,CGS_10936,False,0,True,2,True,4,True,8,False
+K0591,Yr54,DG,Stripe rust,2D,654.3459,C,CGS_10944,True,3,True,3,True,4,True,7,False
+K0593,Yr56,DG,Stripe rust,2A,8.3905,B,CGSW_2013,True,12,True,16,True,17,True,21,False
+K0594,Yr59,DG,Stripe rust,7B,739.132,C,CGS_10966,True,6,True,6,True,8,True,9,False
+K0595,Yr60,DG,Stripe rust,4A,744.724,B,CGS_10968,True,3,True,4,True,6,True,6,False
+K0597,Yr62,DG,Stripe rust,4B,504.5965,C,CGS_11023,True,2,True,2,True,2,True,4,False
+K0598,Yr63,DG,Stripe rust,7B,1.065,C,CGS_11027,True,3,True,3,True,3,True,4,False
+K0599,Yr64,DG,Stripe rust,1B,78.8796,C,CGS_11030,True,1,True,3,True,3,True,4,False
+K0600,Yr65,DG,Stripe rust,1B,225.3245,B,CGS_11030,True,1,True,1,True,1,True,1,False
+K0601,Yr66,DG,Stripe rust,3D,0.9344,C,CGSW_2013,True,1,True,2,True,2,True,2,False
+K0602,Yr67,DG,Stripe rust,7B,677.4922,C,CGSW_2013,True,3,True,4,True,5,True,5,False
+K0603,YrH9020,DG,Stripe rust,2D,18.168999999999997,B,CGS_10979,True,6,True,7,True,9,True,14,False
+K0604,YrKK,DG,Stripe rust,2B,144.6255,B,CGS_11034,True,4,True,4,True,7,True,7,False
+K0616,Lr12,DG,Leaf rust,4B,555.7255,B,CGS_10951,True,3,True,3,True,3,True,5,False
+K0617,Lr14a (durum map),DG,Leaf rust,7B,753.2566,C,CGS_11015,True,4,True,7,True,10,True,10,False
+K0618,Lr68 (map),DG,Leaf rust,7B,753.2566,C,CGS_10817,True,4,True,7,True,10,True,10,False
+K0619,Lr72,DG,Leaf rust,7B,10.4834,C,CGS_10947,False,0,False,0,True,1,True,2,False
+K0620,Lr73,DG,Leaf rust,2B,804.752,C,CGS_10969,True,1,True,2,True,2,True,4,False
+K0621,LrBi16,DG,Leaf rust,7B,741.4425,C,CGS_11042,True,4,True,5,True,6,True,8,False
+K0622,LrFun,DG,Leaf rust,7B,757.458,C,CGS_11038,True,7,True,7,True,8,True,10,False
+K0623,LrGam6,DG,Leaf rust,2B,798.655,B,CGS_10929,True,1,True,3,True,4,True,4,False
+K0624,LrNJ97,DG,Leaf rust,2B,801.231,B,CGS_11043,True,1,True,3,True,3,True,5,False
+K0625,LrSV1,DG,Leaf rust,2D,19.247,B,CGS_10929,True,3,True,4,True,7,True,10,True
+K0626,LrSV2,DG,Leaf rust,3B,10.356,B,CGS_10929,True,4,True,5,True,6,True,11,False
+K0630,Ut5,DG,Loose smut,5B,623.791,C,CGS_10940,False,0,False,0,False,0,False,0,False
+K0631,Wsm2 (map 2013),DG,Wheat streak mosaic virus,3B,23.5775,C,CGS_10982,False,0,False,0,False,0,False,0,False
+K0632,Pm2b,DG,Powdery mildew,5D,44.835,C,CGS_11049,False,0,False,0,False,0,True,2,False
+K0633,Pm2c,DG,Powdery mildew,5D,108.151,C,CGS_11061,False,0,False,0,False,0,False,0,False
+K0635,Pm51 (corrected),DG,Powdery mildew,2B,747.73,C,CGS_11026,False,0,False,0,True,1,True,3,False
+K0636,Pm54,DG,Powdery mildew,6B,706.716,C,CGS_11050,True,2,True,2,True,2,True,2,False
+K0639,PmSE5785,DG,Powdery mildew,2D,652.6044999999999,C,CGS_11084,True,1,True,2,True,3,True,3,False
+K0641,Fhb7,DG,Fusarium head blight,7D,642.596,C,CGS_11060,True,1,True,2,True,2,True,2,False
+K0645,Sr9h (DArT),DG,Stem rust,2B,675.5476,C,CGS_11010,False,0,True,1,True,2,True,2,False
+K0646,Sr12,DG,Stem rust,3B,517.8599,C,CGS_11104,False,0,False,0,False,0,True,1,False
+K0647,Sr21,DG,Stem rust,2A,712.796,C,CGS_11110,False,0,False,0,False,0,False,0,False
+K0648,Sr42 (haplotypes),DG,Stem rust,6D,1.758,C,CGS_11087,False,0,True,2,True,4,True,8,False
+K0649,Sr43,DG,Stem rust,7D,618.49,C,CGS_11076,False,0,False,0,False,0,True,1,False
+K0650,Sr49 (map),DG,Stem rust,5B,706.274,C,CGS_10704,False,0,False,0,False,0,False,0,False
+K0652,SrND643,DG,Stem rust,4A,744.899,B,CGS_11092,True,1,True,3,True,4,True,5,False
+K0653,SrTm4,DG,Stem rust,2A,763.871,C,CGS_11111,False,0,True,1,True,2,True,3,False
+K0655,Yr51 (map),DG,Stripe rust,4A,726.443,C,CGS_10850,True,1,True,1,True,2,True,3,False
+K0656,Yr57 (corrected),DG,Stripe rust,3B,2.5065,C,CGS_10963,True,16,True,18,True,20,True,25,True
+K0658,Yr68,DG,Stripe rust,4B,599.6128,C,CGS_11051,True,3,True,3,True,3,True,4,False
+K0659,Yr69,DG,Stripe rust,2A,23.785,C,CGS_11052,True,9,True,12,True,16,True,19,False
+K0660,Yr70,DG,Stripe rust,5D,8.8648,C,CGS_11055,True,4,True,4,True,4,True,4,False
+K0661,Yr71,DG,Stripe rust,3D,606.9292,C,CGS_11056,True,2,True,2,True,3,True,4,False
+K0665,Yr75,DG,Stripe rust,7A,445.7806,C,CGSW_2015,True,1,True,2,True,2,True,5,False
+K0667,YrC591 (map),DG,Stripe rust,7B,744.212,B,CGS_11099,True,5,True,5,True,7,True,8,False
+K0668,YrHA,DG,Stripe rust,1A,553.041,C,CGS_11100,True,2,True,3,True,5,True,8,False
+K0669,YrSD,DG,Stripe rust,5B,671.554,B,CGS_11085,True,2,True,2,True,3,True,3,False
+K0670,YrSP (map),DG,Stripe rust,2B,747.73,C,CGS_11091,True,3,True,3,True,4,True,5,False
+K0672,Lr11,DG,Leaf rust,2D,43.3635,C,CGS_11074,True,1,True,2,True,2,True,4,False
+K0673,Lr13 (Ne2),DG,Leaf rust,2B,141.409,B,CGS_11068,True,2,True,2,True,2,True,3,False
+K0674,Lr28,DG,Leaf rust,4A,719.6165,B,CGS_11069,True,2,True,2,True,2,True,3,False
+K0675,Lr48 (SNP),DG,Leaf rust,2B,81.1656,C,CGS_11112,False,0,True,1,True,2,True,3,False
+K0677,Lr76,DG,Leaf rust,5D,8.8648,C,CGS_11055,False,0,False,0,False,0,False,0,False
+K0678,LrBi16 (map),DG,Leaf rust,7B,741.4425,C,CGS_11082,True,4,True,5,True,6,True,8,False
+K0685,Pm58,DG,Powdery mildew,2D,14.57,C,CGS_11171,False,0,False,0,True,3,True,4,False
+K0689,PmTb7A.1,DG,Powdery mildew,7A,693.652,C,CGS_11130,False,0,False,0,True,1,True,1,False
+K0690,PmTb7A.2,DG,Powdery mildew,7A,730.508,C,CGS_11130,True,2,True,2,True,2,True,2,False
+K0691,PmWE99,DG,Powdery mildew,2B,108.459,C,CGS_11166,True,2,True,2,True,2,True,2,False
+K0697,2NS head blast resistance,DG,Wheat blast,2A,15.153500000000001,C,CGS_11127,True,2,True,2,True,2,True,4,False
+K0698,Sr11,DG,Stem rust,6B,718.949,C,CGS_11177,True,1,True,1,True,1,True,2,False
+K0699,Sr13 (durum markers),DG,Stem rust,6A,618.03,C,CGS_11146,True,5,True,5,True,8,True,8,False
+K0700,Sr28,DG,Stem rust,2B,759.5674,C,CGS_11148,False,0,False,0,False,0,True,1,False
+K0701,Sr35 (3AmL),DG,Stem rust,3A,711.42,C,CGS_11140,False,0,False,0,False,0,False,0,False
+K0702,Sr45,DG,Stem rust,1D,20.89,C,CGS_11134,False,0,True,2,True,2,True,3,False
+K0706,Yr5 (Affymetrix),DG,Stripe rust,2B,678.581,C,CGS_11153,True,7,True,7,True,8,True,10,False
+K0707,Yr6,DG,Stripe rust,7B,721.008,C,CGS_11187,True,11,True,12,True,15,True,17,False
+K0708,Yr7 (Cadenza),DG,Stripe rust,2B,693.31,C,CGS_11187,True,5,True,6,True,7,True,8,False
+K0710,Yr15 (2017),DG,Stripe rust,1B,62.812,B,CGS_11173,True,3,True,4,True,4,True,5,False
+K0711,Yr47 (fine map),DG,Stripe rust,5B,8.2493,C,CGS_11200,True,4,True,4,True,5,True,5,False
+K0712,Yr77,DG,Stripe rust,6D,154.7342,C,CGS_11174,False,0,False,0,False,0,False,0,False
+K0713,Yr78,DG,Stripe rust,6B,160.3757,C,CGS_11174,True,1,True,5,True,5,True,5,False
+K0716,Yrwh2,DG,Stripe rust,3B,88.992,C,CGS_11150,True,1,True,1,True,1,True,1,False
+K0723,Lr70 (map),DG,Leaf rust,5D,4.4755,B,CGS_10904,False,0,False,0,True,1,True,2,False
+K0724,Lr75 (map),DG,Leaf rust,1B,225.3245,B,CGS_11053,False,0,True,3,True,3,True,3,False
+K0725,Lr77,DG,Leaf rust,3B,769.566,C,CGSW_2017,False,0,False,0,False,0,True,3,False
+K0726,LrK1,DG,Leaf rust,5B,8.249,C,CGS_10904,True,2,True,3,True,4,True,4,False
+K0727,Sbm1 (2017),DG,Soil-borne cereal mosaic virus,5D,551.907,C,CGS_11138,False,0,False,0,False,0,False,0,False
+K0729,Ut6,DG,Loose smut,5B,623.791,C,CGS_11169,False,0,False,0,False,0,False,0,False
+OA0121,Lr77,DG,Leaf rust,3B,769.566206,A,OA_Lakkakula2025identi,False,0,False,0,False,0,True,2,False
+OA0128,Lr21,DG,Leaf rust,1D,0.44,A,OA_Lakkakula2025identi,True,3,True,4,True,5,True,7,False
+OA0148,Lr24,DG,Leaf rust,3D,605.325616,A,OA_Lakkakula2025identi,True,4,True,4,True,5,True,6,False
+OA0175,Lr68,DG,Leaf rust,7B,753.26,A,OA_Lakkakula2025identi,True,4,True,7,True,10,True,10,False
+OA0182,Lr34,DG,Leaf rust,7D,53.696607,A,OA_Lakkakula2025identi,True,5,True,5,True,7,True,11,False
+OA0188,Yr15,DG,Stripe rust,1B,73.459,A,OA_Sharma2025genome,True,1,True,1,True,2,True,4,False
+OA0221,Yr17,DG,Stripe rust,2A,5.81479,A,OA_Sharma2025genome,True,11,True,15,True,18,True,23,False
+OA0490,Yr48-5AL,DG,Stripe rust,5A,675.164,B,OA_Lan2017charac,True,1,True,1,True,4,True,8,False
+NK0001,Yr34,DG,Stripe rust,5A,707.0765,B,Bariana2006TAG,True,1,True,3,True,5,True,8,False
+PX0076,PmHHM,DG,Powdery mildew,4A,737.4415,C,PX_56da8e94c8,True,1,True,1,True,1,True,1,False
+PX0077,LrOft,DG,Leaf rust,2A,697.939,C,PX_c595222fc1,False,0,False,0,False,0,False,0,False
+PX0093,LrN3B,DG,Leaf rust,3B,6.377,C,PX_181c7538f8,True,4,True,4,True,6,True,13,True
+PX0104,YrZM103,DG,Stripe rust,7B,724.5395000000001,C,PX_2d96228197,True,4,True,7,True,10,True,17,False
+PX0130,PmCAHM,DG,Powdery mildew,1B,220.38049999999998,C,PX_d939bdc0a2,False,0,False,0,False,0,False,0,False
+PX0163,Sr31,DG,Stem rust,1B,10.086,C,PX_b64a4a79c7,True,3,True,4,True,5,True,5,False
+PX0178,Pm68,DG,Powdery mildew,2B,25.2635,C,PX_ff5a147509,False,0,False,0,False,0,True,2,False
+PX0179,PmAF7DS,DG,Powdery mildew,7D,24.1245,C,PX_e511b3d79d,False,0,False,0,False,0,False,0,False
+PX0182,Pm5e,DG,Powdery mildew,7B,171.733,C,PX_67fc84db45,False,0,False,0,False,0,True,1,False
+PX0183,Pm3,DG,Powdery mildew,1A,7.706,C,PX_dc07d63898,True,3,True,7,True,9,True,9,True
+PX0188,YrTZH,DG,Stripe rust,1B,359.7,C,PX_ab6e09cd10,False,0,True,1,True,2,True,4,False
+PX0204,Sr67,DG,Stem rust,6A,609.8445,C,PX_ba3a6a9aa4,True,5,True,5,True,6,True,7,False
+PX0208,MlRE,DG,Powdery mildew,6A,608.2435,C,PX_0988113564,True,2,True,2,True,3,True,3,False
+PX0214,Pm4,DG,Powdery mildew,2A,763.87,C,PX_7907ca4f24,False,0,True,1,True,1,True,2,False
+PX0337,LrYang16G216,DG,Leaf rust,6B,722.537,C,PX_650d4556a9,True,4,True,5,True,7,True,9,False
+PZ0001,YrH52,DG,Stripe rust,1B,641.1005,C,PZ_9a0a71cbfa,True,2,True,3,True,3,True,4,False
+PZ0002,Pm30,DG,Powdery mildew,5B,86.325,C,PZ_9341156be3,False,0,True,2,True,2,True,2,False
+PZ0003,Lr41,DG,Leaf rust,2D,9.7085,C,PZ_910c85642f,True,5,True,5,True,6,True,12,False
+PZ0007,PmG3M,DG,Powdery mildew,6B,685.596,C,PZ_ecfb1cf932,True,1,True,1,True,3,True,3,False
+PZ0010,Sr32,DG,Stem rust,2B,680.093,C,PZ_6f1dd760fa,True,1,True,2,True,2,True,2,False
+PZ0013,MlHLT,DG,Powdery mildew,1D,143.1,C,PZ_e26c8c6d18,False,0,False,0,False,0,False,0,False
+PZ0017,YrSM139,DG,Stripe rust,1B,218.876,C,PZ_c992064a4d,True,1,True,1,True,2,True,3,False
+PZ0018,PmWFJ,DG,Powdery mildew,5D,271.123,C,PZ_12fc754822,False,0,False,0,False,0,False,0,False
+PZ0019,LrZH22,DG,Leaf rust,2B,141.409,C,PZ_c98a3437c1,True,2,True,2,True,2,True,3,False
+PZ0020,YrHu,DG,Stripe rust,3A,60.581,C,PZ_c239c35be5,True,2,True,2,True,4,True,5,False
+PZ0021,Pm59,DG,Powdery mildew,7A,730.46,C,PZ_2729e1e56a,True,2,True,2,True,2,True,2,False
+PZ0022,Pm61,DG,Powdery mildew,4A,730.287,C,PZ_95a203a34f,False,0,False,0,True,2,True,2,False
+PZ0023,Pm63,DG,Powdery mildew,2B,725.2735,C,PZ_320987648d,True,2,True,3,True,3,True,3,False
+PZ0024,Pm4e,DG,Powdery mildew,2A,763.87,C,PZ_a618af0763,False,0,True,1,True,1,True,2,False
+PZ0045,MlIW39,DG,Powdery mildew,2B,21.1995,C,PZ_92d7214b11,False,0,False,0,False,0,False,0,False
+PZ0047,YrPak,DG,Stripe rust,5B,187.4635,C,PZ_403dacc5e1,False,0,False,0,False,0,False,0,False
+PZ0048,PmDM8,DG,Powdery mildew,6B,706.716,C,PZ_18767a97e6,True,2,True,2,True,2,True,2,False
+PZ0052,YrH8,DG,Stripe rust,7B,708.8295,C,PZ_8be1d958fd,True,5,True,9,True,10,True,11,False
+PY0001,YrSN104,DG,Stripe rust,1B,223.77949999999998,C,PY_ea9764aaae,True,1,True,1,True,1,True,2,False
+PY0006,YrShan515,DG,Stripe rust,7B,381.393,C,PY_c343e4c538,True,1,True,1,True,1,True,2,False
+R98-004,Lr66,DG,Leaf rust,3A,226.035,C,Tong2024TAG,False,0,False,0,False,0,False,0,False
+R98-009,Lr25,DG,Leaf rust,4B,567.67,C,Tong2024TAG,True,3,True,4,True,5,True,5,False
+R98-018,Yr41,DG,Stripe rust,2B,102.937,C,Tong2024TAG,True,2,True,2,True,3,True,7,False
+R98-022,Yr62,DG,Stripe rust,4B,567.67,C,Tong2024TAG,True,2,True,2,True,4,True,7,False
+R98-027,Yr46,DG,Stripe rust,4D,509.40099999999995,B,Tong2024TAG,False,0,True,1,True,1,True,1,False
+S106-001,Tsn1 (SNB-susceptible US winter wheats),DG,Septoria nodorum blotch,5B,549.8605,C,Bertucci2014,True,17,True,18,True,18,True,19,False
+S106-002,Snn3-B1 (SNB-susceptible US winter wheats),DG,Septoria nodorum blotch,5B,6.8685,C,Bertucci2014,True,9,True,11,True,12,True,12,False
+S113-001,Tsn1 (ToxA1 of Bipolaris sorokiniana),DG,Spot blotch,5B,549.8605,C,Chaubey2023pre,True,3,True,3,True,3,True,3,False
+S114-001,Tsn1 (Iranian and world cultivars),DG,Septoria nodorum blotch,5B,549.8605,C,Choupannejad2023pre,True,17,True,18,True,18,True,19,False
+S114-002,Snn1 (Iranian and world cultivars),DG,Septoria nodorum blotch,1B,2.3825000000000003,C,Choupannejad2023pre,True,8,True,9,True,10,True,10,False
+S114-003,Snn3-B1 (Iranian and world cultivars),DG,Septoria nodorum blotch,5B,6.8685,C,Choupannejad2023pre,True,9,True,11,True,12,True,12,False
+S122-001,"tsc2 (Ptr ToxB insensitivity, ITMI)",DG,Tan spot,2B,27.586,C,Friesen2004TAG,True,6,True,7,True,7,True,7,False
+S130-001,Sr2 (STM markers at Xgwm533),DG,Stem rust,3B,1.17,C,Hayden2004TAG,True,2,True,2,True,3,True,7,True
+S137-001,"Rmg11 (St19, T. dicoccum)",DG,Wheat blast,7A,5.5,C,Islam2024Rmg11,False,0,False,0,False,0,False,0,False
+S141-001,Pch1 (Polish breeding lines),DG,Eyespot,7D,637.665,C,Kwiatek2015CRC,True,1,True,1,True,1,True,1,False
+S142-001,Stb2 (reported on 3BS; re-located to 1BS) (VIR spring wheat collection),DG,Septoria tritici blotch,3B,1.454,C,Kharina2025,True,2,True,3,True,4,True,5,True
+S142-002,Stb9 (VIR spring wheat collection),DG,Septoria tritici blotch,2B,794.367,C,Kharina2025,True,1,True,1,True,2,True,4,False
+S142-003,Stb11 (VIR spring wheat collection),DG,Septoria tritici blotch,1B,46.741,C,Kharina2025,True,1,True,1,True,1,True,1,False
+S142-004,Stb13 (VIR spring wheat collection),DG,Septoria tritici blotch,7B,551.545,C,Kharina2025,True,2,True,2,True,2,True,2,False
+S143-001,Pch1 (134 Polish breeding lines),DG,Eyespot,7D,637.665,C,Kwiatek2012JPPR,True,1,True,1,True,1,True,1,False
+S144-001,Pch1 / Ep-D1 (Coda x Brundage),DG,Eyespot,7D,637.4855,B,Leonard2008TAG,True,1,True,1,True,1,True,1,False
+S146-001,SbWE35,DG,Spot blotch,4B,580.6949999999999,A,Li2026TAG,False,0,False,0,False,0,False,0,False
+S146-002,Sb3 (WE35),DG,Spot blotch,3B,6.394500000000001,C,Li2026TAG,True,4,True,4,True,4,True,4,True
+S149-001,Stb7 (ST6),DG,Septoria tritici blotch,4A,748.44,C,McCartney2003TAG,True,3,True,3,True,3,True,5,False
+S153-001,Pch1 (German DH populations and cultivars),DG,Eyespot,7D,637.664,B,Meyer2011Euph,True,1,True,1,True,1,True,1,False
+S166-001,Stb5 (Ae. tauschii 7D introgression lines),DG,Septoria tritici blotch,7D,98.247,C,Simon2007Euph,True,2,True,2,True,2,True,2,False
+S175-001,Tsr1 (ND 735; race 2 necrosis insensitivity),DG,Tan spot,5B,549.8605,C,Singh2010MB,True,8,True,8,True,8,True,8,False
+S175-002,Tsr6 (ND 735; race 5 chlorosis insensitivity),DG,Tan spot,2B,27.586,C,Singh2010MB,True,6,True,7,True,7,True,7,False
+S178-001,tsr4 (Red Chief),DG,Tan spot,3A,60.581,C,Tadesse2010JAG,False,0,False,0,False,0,True,1,False
+S181-001,Rmg10 (Ae. tauschii KU-2097),DG,Wheat blast,2D,15.745000000000001,C,Yoshioka2024Phyto,False,0,False,0,False,0,False,0,False
+S182-001,Rmg7 (T. dicoccum St24; original report),DG,Wheat blast,2A,785.463,C,Tagle2015Phyto,True,2,True,2,True,2,True,2,False
+S183-001,Fhb8 / Qfdk.nau-7D (Wangshuibai),DG,Fusarium head blight,7D,95.2,A,Wang2024PB,True,1,True,2,True,2,True,2,False
+S185-001,Pch1 (European winter wheat; fine-mapping),DG,Eyespot,7D,637.665,C,Zanke2017TAG,True,1,True,1,True,1,True,1,False
+S19-051,Sb2,DG,Spot blotch,5B,507.263,C,Kumar2015MB,True,3,True,4,True,4,True,4,False
+S19-053,Sb1 (Lr34 locus),DG,Spot blotch,7D,48.955,B,Lillemo2013TAG,True,2,True,2,True,2,True,2,False
+S19-057,Sb3,DG,Spot blotch,3B,6.358,B,Lu2016,True,4,True,4,True,4,True,4,True
+S19-116,Sb4,DG,Spot blotch,4B,580.649,A,Zhang2020TAG,False,0,False,0,False,0,False,0,False
+S190-002,Sr2 (combined with Fhb1),DG,Stem rust,3B,1.17,C,ZhangX2016MB,True,2,True,2,True,3,True,7,True
+S44-001,Stb4,DG,Septoria tritici blotch,7D,14.014,C,A_STB_042,True,2,True,3,True,3,True,3,False
+S44-003,Stb15 (Arraiano 2007),DG,Septoria tritici blotch,6A,51.456,C,Arraiano2007PP,True,1,True,1,True,1,True,1,False
+S44-005,Stb6 (Arina; Chartrain 2004),DG,Septoria tritici blotch,3A,26.825,C,Chartrain2004Phyto,True,10,True,10,True,10,True,10,False
+S44-006,Stb11 (TE 9111),DG,Septoria tritici blotch,1B,46.741,C,A_STB_045,True,1,True,1,True,1,True,1,False
+S44-007,Stb6 (TE 9111),DG,Septoria tritici blotch,3A,26.825,C,A_STB_045,True,10,True,10,True,10,True,10,False
+S44-008,Stb7 (probable; TE 9111),DG,Septoria tritici blotch,4A,748.44,C,A_STB_045,True,3,True,3,True,3,True,5,False
+S44-009,Stb9,DG,Septoria tritici blotch,2B,794.367,C,A_STB_003,True,1,True,1,True,2,True,4,False
+S44-027,Stb18,DG,Septoria tritici blotch,6D,25.130499999999998,C,Ghaffary2011TAG,False,0,False,0,False,0,False,0,False
+S44-028,Stb6 (Balance),DG,Septoria tritici blotch,3A,26.825,C,Ghaffary2011TAG,True,10,True,10,True,10,True,10,False
+S44-032,Stb16q,DG,Septoria tritici blotch,3D,590.538,C,Ghaffary2012TAG,False,0,True,1,True,1,True,3,False
+S44-033,Stb17,DG,Septoria tritici blotch,5A,531.963,C,Ghaffary2012TAG,False,0,False,0,False,0,False,0,False
+S44-034,Stb3,DG,Septoria tritici blotch,7A,101.803,C,Goodwin2015CS,False,0,False,0,False,0,False,0,False
+S44-070,Stb2,DG,Septoria tritici blotch,1B,44.8445,B,Liu2013Eu,True,1,True,1,True,1,True,1,False
+S44-108,"StbWW (WW2449, WW1842, WW2451)",DG,Septoria tritici blotch,1B,52.6265,B,Raman2009MB,False,0,True,1,True,1,True,3,False
+S52-001,Tsc2 (Abeysekara 2010),DG,Tan spot,2B,27.134,B,Abeysekara2010PG,True,7,True,7,True,7,True,7,False
+S52-025,Tsc1 (Effertz 2002),DG,Tan spot,1A,5.727,C,Effertz2002Phyto,True,8,True,11,True,14,True,17,False
+S52-038,Tsr7,DG,Tan spot,3B,481.2585,B,Faris2020TAG,True,1,True,2,True,2,True,2,False
+S52-103,tsn5 (Tsr5),DG,Tan spot,3B,284.304,C,Singh2008MB,False,0,False,0,False,0,False,0,False
+S52-104,tsn2 (Tsr2; Singh 2008),DG,Tan spot,3B,284.304,C,Singh2008MB,False,0,False,0,False,0,False,0,False
+E7-041,Stb8,DG,Septoria tritici blotch,7B,756.681,C,E7_0039391158,False,0,True,1,True,1,True,1,False
+E7-042,Snn6,DG,Septoria nodorum blotch,6A,557.212,C,E7_i12140396r,True,1,True,1,True,1,True,1,False
+NP0009,Lr38,DG,Leaf rust,6D,398.351,C,PZ_17b326e165,False,0,False,0,False,0,False,0,False
+Y6-013,YrCH806,DG,Stripe rust,4A,544.2819999999999,B,Y26_agronomy16030397,True,1,True,1,True,1,True,2,False
+Y6-033,YrBK,DG,Stripe rust,1B,268.57,B,Y26_jcj202510008,False,0,False,0,False,0,True,1,False
+Y6-034,Pm40,DG,Powdery mildew,7B,379.298,B,Y26_s00122026053600,False,0,False,0,False,0,False,0,False
+Y6-045,YrJ262,DG,Stripe rust,3B,42.9065,B,Y26_s0012202605274x,True,1,True,3,True,5,True,6,False
+Y6-053,Lr30,DG,Leaf rust,4A,537.236,B,Y26_0706066120252598395,False,0,False,0,False,0,False,0,False
+Y6-054,PmXP544,DG,Powdery mildew,4A,739.25,B,Y26_s12870026103458,False,0,True,1,True,1,True,1,False
+YP6-049,Yr52 (fine map),DG,Stripe rust,7B,717.542043,B,Y26_s00122026052698,True,8,True,12,True,16,True,18,False
+PD6-033,"Yr (T. turgidum, 1BS)",DG,Stripe rust,1B,225.284,C,P94_bf02886157,True,1,True,1,True,1,True,1,False
+PD6-036,Pm6,DG,Powdery mildew,2B,738.2149999999999,C,P94_s001229900096,True,2,True,3,True,3,True,3,False
+PD6-037,YrH52,DG,Stripe rust,1B,78.883,C,P94_a1017573726512,True,1,True,3,True,3,True,4,False
+PD6-040,Sr30,DG,Stem rust,5D,456.877,C,P94_ar01040,False,0,True,1,True,1,True,1,False
+PD6-046,Lr21 (cloned),DG,Leaf rust,1D,0.44,C,P94_genetics1642655,True,3,True,4,True,5,True,7,False
+PD6-052,"Pm31 (MlG, 6AL)",DG,Powdery mildew,6A,449.57,C,P94_s0012200210221,False,0,False,0,False,0,False,0,False
+PD6-056,Pm31,DG,Powdery mildew,6A,57.908,C,P94_j14390523200300940x,True,1,True,1,True,1,True,2,False
+PD6-063,YrCN19,DG,Stripe rust,2B,102.935,C,P94_phyto951266,True,2,True,2,True,3,True,7,False
+PD6-065,Lr16,DG,Leaf rust,2B,7.3255,C,P94_s1103200459487,True,5,True,8,True,9,True,12,False
+PD6-073,Bt10,DG,Common bunt,6D,17.258,C,P94_p06106,False,0,False,0,False,0,False,0,False
+PD6-077,Mlm2033 / Mlm80,DG,Powdery mildew,7A,733.91,C,P94_s0012200604384,True,2,True,2,True,2,True,2,False
+PD6-082,"Yr (Chike, 1BL)",DG,Stripe rust,1B,675.816,C,P94_s1673852707601283,True,10,True,17,True,27,True,43,False
+PD6-083,"Pm (NCA6, T. monococcum)",DG,Powdery mildew,7A,615.535,C,P94_cropsci2007010053,False,0,False,0,False,0,False,0,False
+PD6-097,Lr17a,DG,Leaf rust,2A,9.499,C,P94_cropsci2007070379,True,4,True,5,True,7,True,10,False
+PD6-098,YrAm,DG,Stripe rust,3B,226.334,C,P94_s1671292708600656,False,0,False,0,False,0,True,2,False
+PD6-102,Lr60,DG,Leaf rust,1D,4.358,C,P94_cropsci2007080480,True,3,True,6,True,7,True,9,False
+PD6-107,PmLK906,DG,Powdery mildew,2A,763.87,C,P94_j14390523200701480x,False,0,True,1,True,1,True,2,False
+PD6-113,pm2026,DG,Powdery mildew,5A,667.832,C,P94_s0012200807916,True,1,True,1,True,1,True,4,False
+PD6-114,Yr88375,DG,Stripe rust,5B,622.108,C,P94_s1671292708601285,True,3,True,3,True,3,True,3,False
+PD6-115,"Sr (mutant D51, 5DS)",DG,Stem rust,5D,8.866,C,P94_s1170300800404,False,0,False,0,False,0,False,0,False
+PD6-116,LrZH84,DG,Leaf rust,1B,350.961,B,P94_s0012200808459,False,0,False,0,False,0,False,0,False
+PD6-117,Pm40,DG,Powdery mildew,7B,249.33100000000002,C,P94_s0012200909620,False,0,False,0,False,0,False,0,False
+PD6-125,YrZak,DG,Stripe rust,2B,680.093,C,P94_phyto99101209,True,6,True,8,True,9,True,9,False
+PD6-126,"Bt (Blizzard, 1BS)",DG,Common bunt,1B,16.3655,C,P94_s0012200910639,True,5,True,5,True,5,True,7,False
+PD6-127,Sr40,DG,Stem rust,2B,177.162,C,P94_cropsci2008110666,False,0,False,0,True,1,True,2,False
+PD6-128,mlxbd,DG,Powdery mildew,7B,721.008,C,P94_s1875278008601091,True,1,True,1,True,2,True,2,False
+PD6-129,Lr63,DG,Leaf rust,3A,11.863,C,P94_cropsci2010010005,False,0,False,0,False,0,False,0,True
+PD6-130,YrP81,DG,Stripe rust,2B,88.8055,C,P94_j14390523200901649x,True,3,True,3,True,3,True,3,False
+PD6-133,Lr48,DG,Leaf rust,2B,747.73,C,P94_j14390523201001820x,True,1,True,1,True,1,True,2,False
+PD6-134,LrWo,DG,Leaf rust,5B,8.25,C,P94_s106810100179y,True,2,True,3,True,4,True,4,False
+PD6-135,Lr12,DG,Leaf rust,4B,555.726,C,P94_s1103201094674,True,3,True,3,True,3,True,5,False
+PD6-138,LrAlt,DG,Leaf rust,2A,2.0115,C,P94_s106810100134y,True,4,True,7,True,9,True,11,False
+PD6-139,YrM8003,DG,Stripe rust,7D,41.18,C,P94_s1875278009600900,True,4,True,5,True,5,True,8,False
+PD6-140,YrP138,DG,Stripe rust,1B,563.806,C,P94_s1671292709602182,False,0,False,0,False,0,False,0,False
+PD6-142,LrBi16,DG,Leaf rust,7B,741.4425,C,P94_s1103201095016,True,4,True,5,True,6,True,8,False
+PD6-144,MlIW170,DG,Powdery mildew,2B,30.918,C,P94_s0012201117675,False,0,True,2,True,3,True,3,False
+PD6-145,"Pm (5DS, Ma 2011)",DG,Powdery mildew,5D,34.415,C,P94_s0012201116513,False,0,False,0,True,2,True,2,False
+PD6-149,PmHNK54,DG,Powdery mildew,2A,678.081,C,P94_j14390523201101882x,False,0,False,0,False,0,False,0,False
+PD6-157,Yrzhong21,DG,Stripe rust,5A,464.084,C,P94_s1875278011600552,True,2,True,2,True,2,True,4,False
+PD6-160,LrLB88,DG,Leaf rust,5D,558.905,C,P94_22015cjgpb,True,2,True,2,True,3,True,3,False
+PD6-162,"Bt (Ae. cylindrica, 1BL)",DG,Common bunt,1B,680.882,C,P94_6234cjgpb,False,0,False,0,False,0,False,0,False
+PE6-012,"Lr (Ae. triuncialis, 4BS)",DG,Leaf rust,4B,62.711,C,P95_j14390523200100598x,True,5,True,5,True,6,True,6,False
+PE6-014,YrY206,DG,Stripe rust,3D,7.159,C,P95_spj1145200900044,False,0,False,0,True,1,True,3,False
+PE6-015,PmCH7124,DG,Powdery mildew,2B,680.093,C,P95_spj1006201500049,True,2,True,2,True,2,True,3,False
+PE6-016,MlUM15,DG,Powdery mildew,7A,729.5405,C,P95_cropsci2013090634,True,2,True,2,True,2,True,3,False
+PE6-045,YrHua,DG,Stripe rust,6A,598.221,C,P95_jplantsci200802007,True,5,True,6,True,8,True,10,False
+PE6-053,YrV3,DG,Stripe rust,1B,646.296,C,P95_s2095311913602932,True,2,True,4,True,7,True,7,False
+PE6-059,Pm12,DG,Powdery mildew,6B,558.5815,C,P95_s001220050163,False,0,False,0,False,0,False,0,False
+PE6-060,"Lr (T. timopheevii, line 842)",DG,Leaf rust,2A,163.378,C,P95_j01799541200300906x,False,0,False,0,False,0,False,0,False
+PE6-062,YrH9020,DG,Stripe rust,2D,18.1695,C,P95_pdis03110204re,True,6,True,7,True,9,True,14,False
+PE6-065,PmPB74,DG,Powdery mildew,5D,44.835,C,P95_s004250162538y,False,0,False,0,False,0,True,2,False
+PE6-066,PmWE99,DG,Powdery mildew,2B,108.459,C,P95_pdis11151352re,True,2,True,2,True,2,True,2,False
+PE6-089,LrM,DG,Leaf rust,2A,19.746,C,P95_s0012202003625w,True,2,True,2,True,4,True,5,False
+PE6-094,Lr45,DG,Leaf rust,2A,207.838,C,P95_s1103201502344,False,0,False,0,False,0,False,0,False
+PE6-095,"Lr (Ae. tauschii, WH542, 2DS)",DG,Leaf rust,2D,9.7085,C,P95_s1479262116000460,True,5,True,5,True,6,True,12,False
+PE6-098,Yr5,DG,Stripe rust,2B,680.093,C,P95_j14390523200200754x,True,6,True,8,True,9,True,9,False
+PE6-099,PmY201,DG,Powdery mildew,5D,434.73,C,P95_j17447909200600328x,True,1,True,1,True,1,True,1,False
+PE6-100,PmY212,DG,Powdery mildew,5D,442.003,C,P95_j17447909200600328x,False,0,False,0,True,1,True,2,False
+PE6-103,Lr28,DG,Leaf rust,4A,726.443,C,P95_bf03263190,True,3,True,3,True,3,True,3,False
+PE6-115,Yr041133,DG,Stripe rust,7B,614.097,B,P95_jcj202106009,True,2,True,3,True,3,True,3,False
+PE6-118,YrAS1676,DG,Stripe rust,1A,489.312,B,P95_jcj202304011,False,0,True,1,True,2,True,2,False
+PE6-119,YrAYH,DG,Stripe rust,5B,531.741,B,P95_jcj202403009,True,2,True,4,True,5,True,7,False
+PE6-127,YrC271,DG,Stripe rust,3B,9.6705,B,P95_spj1006202211039,True,9,True,13,True,19,True,27,False
+PE6-137,"Lr (durum Trinakria, 5BS)",DG,Leaf rust,5B,8.25,C,P95_j09756906741002,True,2,True,3,True,4,True,4,False
+PE6-138,Sr8155B1,DG,Stem rust,6A,6.2165,B,P95_jcj202309006,True,5,True,7,True,10,True,14,False
+PE6-151,YrVL,DG,Stripe rust,2B,783.621,B,P95_pbr13021,True,4,True,4,True,4,True,6,False
+PE6-163,PmAL11,DG,Powdery mildew,7B,722.434,B,P95_pdis07221545re,True,1,True,1,True,2,True,2,False
+PE6-169,YrM488,DG,Stripe rust,2D,591.258,B,P95_pdis10232037re,True,2,True,2,True,3,True,4,False
+PE6-170,YrCf75,DG,Stripe rust,2A,611.367,B,P95_pdis11212564re,True,3,True,3,True,4,True,5,False
+PE6-172,YrFL,DG,Stripe rust,5A,55.746500000000005,B,P95_pdis11222683re,False,0,False,0,True,1,True,2,False
+PE6-174,YrXk,DG,Stripe rust,1B,309.74199999999996,B,P95_pdis12202648re,True,2,True,3,True,3,True,4,False
+PE6-188,"Sr (Ug99 seedling, 2BL)",DG,Stem rust,2B,759.982,C,P95_phyto08160294r,False,0,False,0,False,0,True,1,False
+PE6-189,"Sr (Ug99 seedling, 6DS)",DG,Stem rust,6D,4.6615,C,P95_phyto08160294r,True,3,True,5,True,7,True,7,False
+PE6-194,YrM8664-3,DG,Stripe rust,4A,455.424,C,P95_pdis05170671re,False,0,False,0,False,0,False,0,False
+PE6-195,PmTx45,DG,Powdery mildew,4B,542.4159999999999,B,P95_phyto03180092r,True,1,True,1,True,2,True,2,False
+PE6-206,LrSel212,DG,Leaf rust,2B,180.792,C,P95_ijgpb7911,False,0,False,0,True,1,True,2,False
+PE6-207,SrSel212,DG,Stem rust,2B,180.792,C,P95_ijgpb7911,True,1,True,1,True,1,True,1,False
+PE6-215,PmQ,DG,Powdery mildew,2B,729.121,B,P95_pdis08191745re,True,1,True,1,True,1,True,3,False
+PE6-229,Yrzhong12-1,DG,Stripe rust,7A,615.535,C,P95_jph12284,False,0,False,0,True,1,True,1,False
+PE6-231,Yrzhong16-1,DG,Stripe rust,2A,1.64,C,P95_jcropro201504006,True,8,True,11,True,13,True,20,False
+PE6-232,Yrcen,DG,Stripe rust,1D,11.156500000000001,B,P95_s1103201909916,True,6,True,12,True,16,True,18,True
+PE6-233,LrP / YrP (Ae. peregrina),DG,Leaf rust,5D,8.082,A,P95_s00122019032935,False,0,False,0,False,0,False,0,False
+PE6-244,pmDHT,DG,Powdery mildew,7B,710.301,C,P95_pdis02190401re,True,2,True,4,True,4,True,4,False
+PE6-245,Lr79,DG,Leaf rust,3B,555.409,C,P95_s0012201830603,False,0,False,0,False,0,True,2,False
+PE6-253,LrA2K,DG,Leaf rust,2B,106.69,B,P95_s1103201809098,False,0,True,1,True,1,True,4,False
+PE6-255,"Lr (Xgwm382/Xgwm311, group 2)",DG,Leaf rust,2A,774.342,C,P95_s120410130254y,True,1,True,1,True,1,True,1,False
+PE6-260,Lr71 (LrARK12c),DG,Leaf rust,1B,223.8005,C,P95_s106810120786x,True,2,True,2,True,3,True,3,False
+PE6-261,"Lr (T. timopheevii, 3BL)",DG,Leaf rust,3B,847.658,C,P95_s1204101707604,True,1,True,2,True,3,True,4,False
+PE6-263,Bt9,DG,Common bunt,6D,3.334,C,P95_s0012201728686,True,1,True,2,True,3,True,4,False
+PE6-271,Yr10,DG,Stripe rust,1B,5.593,C,P95_a1015689817857,True,5,True,6,True,6,True,10,False
+PE6-274,YrMM58 / YrHY1,DG,Stripe rust,2A,9.533000000000001,B,P95_jcj201703002,True,11,True,13,True,17,True,22,False
+PE6-284,Yr76 (YrTye),DG,Stripe rust,3A,16.781,C,P95_phyto01160045fi,True,2,True,5,True,7,True,13,False
+PE6-289,pmYBL,DG,Powdery mildew,7B,714.0735,B,P95_pdis01200118re,True,1,True,2,True,2,True,4,False
+PE6-290,Pm58,DG,Powdery mildew,2D,18.7,B,P95_s00122022040618,False,0,True,2,True,3,True,3,False
+SH-1472,Lr3bg,DG,Leaf rust,6B,713.954,C,PZ_1dd097f2d3,True,2,True,2,True,3,True,3,False
+SH-1475,Sr5,DG,Stem rust,6D,2.8945,C,PZ_1dd097f2d3,True,2,True,2,True,6,True,8,False
+SH-1470,Lr34,DG,Leaf rust,7D,27.961,C,PZ_1dd097f2d3,False,0,False,0,False,0,True,1,False
+SH-1474,Sr26,DG,Stem rust,6A,547.558,C,PZ_1dd097f2d3,False,0,False,0,False,0,False,0,False
+SH-1178,Sr2,DG,Stem rust,3B,6.098,C,P95_csc221445,True,4,True,5,True,6,True,9,True
+SH-1183,Lr67,DG,Leaf rust,4D,412.603,C,PX_0c1e1850b5,False,0,False,0,False,0,False,0,False
+SH-1181,Lr46,DG,Leaf rust,1B,444.936,C,PX_0c1e1850b5,True,1,True,1,True,1,True,1,False
+SH-1184,Yr46,DG,Stripe rust,4D,412.603,C,PX_0c1e1850b5,False,0,False,0,False,0,True,1,False
+SH-1182,Yr29,DG,Stripe rust,1B,444.936,C,PX_0c1e1850b5,True,1,True,1,True,1,True,1,False
+SH-1179,Sr7,DG,Stem rust,4A,748.058,C,P95_csc221445,True,1,True,2,True,2,True,4,False
+SH-0064,Fhb1,DG,Fusarium head blight,3B,10.356,C,OA_Bokore2020mappin,True,26,True,32,True,51,True,82,False
+SH-0066,Fhb5,DG,Fusarium head blight,5A,107.104,C,OA_Bokore2020mappin,True,12,True,14,True,15,True,15,False
+SH-0074,Fhb1,DG,Fusarium head blight,3B,10.356,C,PX_22f00c1cc3,True,26,True,32,True,51,True,82,False
+SH-0077,Fhb5,DG,Fusarium head blight,5A,107.104,C,PX_22f00c1cc3,True,12,True,14,True,15,True,15,False
+SH-0194,Snn3-B1,DG,Septoria nodorum blotch,5B,7.031,C,P95_ppa12580,True,9,True,11,True,12,True,12,False
+SH-1226,Tsn1,DG,Tan spot,5B,548.6025,B,A_SNB_007,True,4,True,7,True,8,True,8,False
+SH-1327,Stb1,DG,Septoria tritici blotch,5B,405.757,C,Z_1283,False,0,False,0,False,0,True,1,False
+SH-1329,Stb3,DG,Septoria tritici blotch,7A,93.728,C,Z_1283,False,0,True,1,True,1,True,1,False
+SH-1330,Stb4,DG,Septoria tritici blotch,7D,14.014,C,Z_1283,True,2,True,3,True,3,True,3,False
+SH-1331,Stb5,DG,Septoria tritici blotch,7D,98.247,C,Z_1283,True,2,True,2,True,2,True,2,False
+SH-1332,Stb6,DG,Septoria tritici blotch,3A,25.994,C,Z_1283,True,9,True,10,True,10,True,10,False
+SH-1333,Stb12,DG,Septoria tritici blotch,4A,741.348,C,Z_1283,True,4,True,4,True,5,True,6,False
+SH-1334,Stb8,DG,Septoria tritici blotch,7B,756.682,C,Z_1283,False,0,True,1,True,1,True,1,False
+SH-1336,Stb14,DG,Septoria tritici blotch,3B,38.3165,C,Z_1283,True,2,True,3,True,3,True,3,False
+SH-1339,Stb18,DG,Septoria tritici blotch,6D,27.505,C,Z_1283,False,0,False,0,False,0,True,1,False
+SH-1412,Tsn1,DG,Tan spot,5B,549.921,C,Navathe2023,True,8,True,8,True,8,True,8,False
+SH-1413,Snn3,DG,Septoria nodorum blotch,5B,6.595,C,Navathe2023,True,8,True,10,True,11,True,11,False
+MG-0074,Rht12,DG,Plant height,5A,701.184,B,MG_Sun2019,True,2,True,3,True,3,True,5,False
+MG-0087,"Eps-D1 (TaELF3-D1, candidate)",DG,Earliness per se,1D,496.599,B,MG_Zikhali2016,False,0,True,1,True,1,True,1,False
+MG-0111,Ppo-D1,DG,Grain polyphenol oxidase activity,2D,575.9225,B,MG_Nakamaru2025,False,0,False,0,True,1,True,1,False
+EXB084944,Dn0,DG,English grain aphid,7D,14.014,B,EX_10_1007_S00122_011_1704_7,False,0,False,0,False,0,False,0,False
+EXB085513,Rht29,DG,Other agronomic traits,2B,3.9,B,EX_10_1007_S00122_026_05299_2,True,1,True,1,True,2,True,2,False
+EXB084865,Rht18,DG,Plant height,6A,413.093,C,EX_10_1007_S10142_021_00825_5,True,1,True,2,True,3,True,5,False
+EXB084959,ftin,DG,Grain yield,1A,8.574,C,EX_10_1007_S11032_012_9801_0,True,2,True,4,True,4,True,5,True
+EXB084960,ftin,DG,Grain yield,1A,7.612,B,EX_10_1007_S11032_012_9801_0,True,1,True,4,True,5,True,5,True
+EXB084889,Rht4,DG,Plant height,2B,789.016,C,EX_10_1007_S11738_015_1775_1,True,4,True,7,True,8,True,11,False
+EXB084903,Rht14,DG,Other agronomic traits,6A,88.2,B,EX_10_1556_CRC_39_2011_2_1,True,2,True,2,True,3,True,3,False
+EXB085497,Rht1,DG,Grain number per spike,4D,18.878,B,EX_10_1590_1984,False,0,False,0,False,0,True,1,False
+EXB085498,TaPIL1,DG,Grain yield,5A,597.221,B,EX_10_1590_1984,True,1,True,1,True,1,True,3,False
+EXB085499,TaPIN1-6D,DG,Tiller number,6D,24.795,B,EX_10_1590_1984,False,0,False,0,False,0,False,0,False
+EXB085488,TaACR11,DG,Nitrogen use efficiency,1B,4.517,C,EX_10_3389_FPLS_2025_1603577,False,0,True,1,True,2,True,2,False
+EXB085486,TaNAR1,DG,Nitrogen use efficiency,5A,640.88,C,EX_10_3389_FPLS_2025_1603577,False,0,False,0,False,0,False,0,False
+EXB085490,TaAPY6,DG,Nitrogen use efficiency,7B,284.546,C,EX_10_3389_FPLS_2025_1603577,False,0,False,0,False,0,False,0,False
+EXB084867,Rht18,DG,Other agronomic traits,6A,413.093,C,EX_10_3390_PLANTS7030058,False,0,False,0,False,0,False,0,False
+EXB089687,Lr57,DG,Leaf rust,5D,6.399,C,EX_10_1007_S00122_021_03851_W,False,0,False,0,False,0,True,2,False
+EXB089688,Yr40,DG,Stripe rust,5D,8.4215,C,EX_10_1007_S00122_021_03851_W,True,3,True,4,True,4,True,4,False
+EXB089689,ds,DG,Spike density,2B,770.073,C,EX_10_3390_PLANTS15162470,False,0,False,0,False,0,False,0,False
+RGC-001,Lr23,DG,Leaf rust,2B,223.226,C,RGCAT_2026,False,0,False,0,False,0,False,0,False
+RGC-005,Lr74,DG,Leaf rust,3B,4.886,C,RGCAT_2026,True,3,True,4,True,9,True,11,True
+RGC-009,Yr2,DG,Stripe rust,7B,379.298,C,RGCAT_2026,True,1,True,1,True,1,True,1,False
+RGC-011,Yr4,DG,Stripe rust,3B,4.886,C,RGCAT_2026,True,9,True,15,True,25,True,28,True
+RGC-012,Yr8,DG,Stripe rust,2D,14.57,C,RGCAT_2026,True,9,True,9,True,9,True,14,False
+RGC-014,Yr80,DG,Stripe rust,3B,799.289,C,RGCAT_2026,True,1,True,3,True,3,True,3,False
+RGC-026,Pm37,DG,Powdery mildew,7A,722.928,A,RGCAT_2026,True,1,True,2,True,2,True,3,False
+RGC-032,Stb19,DG,Septoria tritici blotch,1D,9.462,C,RGCAT_2026,True,2,True,2,True,2,True,2,True
+RGC-039,Tsr5 (= tsn5),DG,Tan spot,3B,634.814,C,RGCAT_2026,False,0,False,0,False,0,False,0,False
+RGC-042,RmgGR119,DG,Wheat blast,2B,747.73,C,RGCAT_2026,False,0,False,0,False,0,False,0,False
+RGC-044,Bt12,DG,Common bunt,7D,265.019,C,RGCAT_2026,False,0,False,0,False,0,False,0,False
+RGC-050,Ym2,DG,Wheat yellow mosaic virus,3B,4.886,C,RGCAT_2026,False,0,False,0,False,0,False,0,True
+R051,Tsn1,SG,Septoria nodorum blotch,5B,549.091,A,AlTameemi2021,True,12,True,17,True,17,True,18,False
+R053,Snn3-B1,SG,Septoria nodorum blotch,5B,6.8685,A,Downie2018,True,8,True,10,True,11,True,11,False
+R054,Snn3-B1 (MTA),SG,Septoria nodorum blotch,5B,6.711,A,Lin2021SciRep,True,9,True,11,True,12,True,12,False
+R055,Snn3-D1,SG,Septoria nodorum blotch,5D,6.769,A,Lin2021SciRep,True,2,True,2,True,2,True,2,False
+R056,Snn2 (QSnb.sdsu-2D),SG,Septoria nodorum blotch,2D,9.179,B,AlTameemi2021,False,0,False,0,True,1,True,2,False
+R057,SnTox3 sensitivity (5BS),SG,Septoria nodorum blotch,5B,3.41,B,AlTameemi2021,True,1,True,5,True,9,True,11,False
+R058,Snn1,SG,Septoria nodorum blotch,1B,2.382,B,Shi2016,True,8,True,9,True,10,True,10,False
+R059,Tsn1-B2,SG,Tan spot,2B,19.825,A,Tsn1B2_2025,True,1,True,1,True,1,True,2,False
+R064,Tsc2,SG,Tan spot,2B,27.135,B,Kokhmetova2021,True,6,True,7,True,7,True,7,False
+R103,Tsc1,SG,Tan spot,1A,4.68,A,Running2022,True,7,True,10,True,11,True,15,False
+H031,Snn4 / QSnb.fcu-1A,SG,Septoria nodorum blotch,1A,6.059,B,Abeysekara2009,True,1,True,1,True,3,True,3,False
+V1639,Snn5-B1,SG,Septoria nodorum blotch,4B,636.082,B,A_SNB_016,True,2,True,2,True,3,True,4,False
+V1640,Snn6,SG,Septoria nodorum blotch,6A,602.9245000000001,D,Gao2015MPMI,False,0,True,1,True,1,True,2,False
+V1641,Snn7,SG,Septoria nodorum blotch,2D,611.573,B,Shi2015PG,True,2,True,2,True,2,True,2,False
+V1642,Snn1-B2,SG,Septoria nodorum blotch,1B,2.406,D,Seneviratne2024,True,8,True,9,True,10,True,10,False
+V1643,Snn3-B2,SG,Septoria nodorum blotch,5B,6.09,C,Zhang2025MPMI,True,9,True,10,True,12,True,12,False
+V1645,Snn3-B1,SG,Septoria nodorum blotch,5B,7.09145,A,Zhang2025MPMI,True,9,True,11,True,12,True,12,False
+V1646,Snn5-B1,SG,Septoria nodorum blotch,4B,603.1285,B,Friesen2012MPP,False,0,False,0,False,0,True,1,False
+K0046,Snn1,SG,Septoria nodorum blotch,1B,1.409,C,CGS_10009,True,4,True,8,True,9,True,10,False
+K0115,tsn1 (Fcg markers),SG,Tan spot,5B,549.8605,C,CGS_10207,True,8,True,8,True,8,True,8,False
+K0208,Snn1 (map),SG,Septoria nodorum blotch,1B,1.409,C,CGS_10008,True,4,True,8,True,9,True,10,False
+K0237,Tsn1 (fine map),SG,Tan spot,5B,549.8605,C,CGS_10413,True,8,True,8,True,8,True,8,False
+K0275,Snn2,SG,Septoria nodorum blotch,2D,9.179,C,CGS_10507,True,1,True,1,True,2,True,3,False
+K0276,Tsc1,SG,Tan spot,1A,4.68,C,CGSW_2008,True,8,True,11,True,12,True,16,False
+K0383,Tsn1 (tetraploid),SG,Septoria nodorum blotch,5B,549.8605,C,CGS_10688,True,17,True,18,True,18,True,19,False
+K0428,Tsn1 (cloned),SG,Septoria nodorum blotch,5B,549.8605,C,Faris2010,True,17,True,18,True,18,True,19,False
+K0575,Snn5,SG,Septoria nodorum blotch,4B,639.939,C,Friesen2012MPP,True,1,True,2,True,2,True,5,False
+S194-001,Snn3-D1 (cloned; protein kinase-major sperm protein),SG,Septoria nodorum blotch,5D,5.213,C,ZhangZ2021PJ,True,2,True,2,True,2,True,2,False
+S26-180,Snn2 (Zhang 2009),SG,Septoria nodorum blotch,2D,9.4785,B,Zhang2009MB,True,1,True,2,True,2,True,2,False
+S26-181,Tsn1 (Zhang 2009 markers),SG,Septoria nodorum blotch,5B,549.8605,B,Zhang2009MB,True,17,True,18,True,18,True,19,False
+S26-182,Snn3-B1 (Shi 2016 high-resolution map),SG,Septoria nodorum blotch,5B,6.8685,B,Shi2016MGG,True,9,True,11,True,12,True,12,False
+S31-001,Snn1 (QSnn.niab-1B; Cockram 2015),SG,Septoria nodorum blotch,1B,1.409,B,Cockram2015G3,True,4,True,8,True,9,True,10,False
+S31-003,Snn1 (Reddy 2008 high-resolution map),SG,Septoria nodorum blotch,1B,2.3825000000000003,B,Reddy2008PG,True,8,True,9,True,10,True,10,False
+SU-0019,TaCAMTA2-4A,SU,Powdery mildew,4A,681.925,B,SU_Li2023b,False,0,False,0,False,0,False,0,False
+SU-0020,TaCAMTA2-4B,SU,Powdery mildew,4B,594.262,B,SU_Li2023b,False,0,True,1,True,1,True,1,False
+SU-0021,TaCAMTA2-4D,SU,Powdery mildew,4D,473.078,B,SU_Li2023b,False,0,False,0,False,0,False,0,False
+SU-0022,TaCAMTA3-2A,SU,Powdery mildew,2A,120.067,B,SU_Li2023b,False,0,True,1,True,1,True,1,False
+SU-0023,TaCAMTA3-2B,SU,Powdery mildew,2B,172.383,B,SU_Li2023b,False,0,False,0,False,0,False,0,False
+SU-0024,TaCAMTA3-2D,SU,Powdery mildew,2D,116.267,B,SU_Li2023b,False,0,False,0,False,0,False,0,False
+SU-0025,TaDND1-5A,SU,Powdery mildew,5A,592.501,B,SU_Zhi2024,True,1,True,1,True,1,True,1,False
+SU-0026,TaDND1-5B,SU,Powdery mildew,5B,580.801,B,SU_Zhi2024,False,0,False,0,False,0,False,0,False
+SU-0027,TaDND1-5D,SU,Powdery mildew,5D,472.567,B,SU_Zhi2024,False,0,False,0,True,1,True,2,False
+SU-0028,TaDND2.1-3A,SU,Powdery mildew,3A,567.602,B,SU_Zhi2024,False,0,False,0,False,0,False,0,False
+SU-0029,TaDND2.1-3B,SU,Powdery mildew,3B,575.813,B,SU_Zhi2024,False,0,False,0,False,0,True,2,False
+SU-0030,TaDND2.1-3D,SU,Powdery mildew,3D,429.701,B,SU_Zhi2024,False,0,False,0,False,0,False,0,False
+SU-0031,TaDND2.2-1A,SU,Powdery mildew,1A,514.11,B,SU_Zhi2024,False,0,False,0,False,0,True,1,False
+SU-0032,TaDND2.2-1B,SU,Powdery mildew,1B,568.194,B,SU_Zhi2024,True,2,True,2,True,2,True,2,False
+SU-0033,TaDND2.2-1D,SU,Powdery mildew,1D,417.707,B,SU_Zhi2024,True,2,True,2,True,3,True,5,False
+SU-0039,TaMET1-2A,SU,Powdery mildew,2A,304.096,B,SU_Ge2025,False,0,False,0,False,0,False,0,False
+SU-0040,TaMET1-2B,SU,Powdery mildew,2B,343.952,B,SU_Ge2025,False,0,False,0,False,0,False,0,False
+SU-0041,TaMET1-2D,SU,Powdery mildew,2D,270.274,B,SU_Ge2025,False,0,False,0,False,0,False,0,False
+SU-0042,TaSWI3B-6A,SU,Powdery mildew,6A,174.691,B,SU_Chen2026,False,0,False,0,False,0,False,0,False
+SU-0043,TaSWI3B-6B,SU,Powdery mildew,6B,237.414,B,SU_Chen2026,True,1,True,1,True,1,True,1,False
+SU-0044,TaSWI3B-6D,SU,Powdery mildew,6D,154.687,B,SU_Chen2026,False,0,False,0,False,0,False,0,False
+SU-0045,TaSWI3D-4A,SU,Powdery mildew,4A,572.829,B,SU_Fu2025,False,0,False,0,False,0,False,0,False
+SU-0046,TaSWI3D-4B,SU,Powdery mildew,4B,44.558,B,SU_Fu2025,False,0,False,0,False,0,True,1,False
+SU-0047,TaSWI3D-4D,SU,Powdery mildew,4D,29.968,B,SU_Fu2025,True,1,True,1,True,1,True,1,False
+SU-0048,TaPsbP4A-1,SU,Powdery mildew,4A,113.767,B,SU_Xu2024,True,1,True,1,True,1,True,1,False
+SU-0050,TaMKP1 (1A copy),SU,Powdery mildew,1A,29.103,A,SU_Liu2024,True,1,True,1,True,1,True,2,False
+SU-0051,TaMKP1 (1B copy),SU,Powdery mildew,1B,45.449,A,SU_Liu2024,False,0,False,0,False,0,False,0,False
+SU-0052,TaMKP1 (1D copy),SU,Powdery mildew,1D,27.978,A,SU_Liu2024,False,0,False,0,False,0,False,0,False
+SU-0056,TaWRKY27-3A,SU,Stripe rust,3A,596.901,B,SU_Yao2025,False,0,False,0,True,1,True,1,False
+SU-0140,TaWRKY27-3B,SU,Stripe rust,3B,612.133,B,SU_Yao2025,False,0,False,0,False,0,False,0,False
+SU-0141,TaWRKY27-3D,SU,Stripe rust,3D,455.355,B,SU_Yao2025,False,0,True,2,True,2,True,3,False
+SU-0057,TaSTP3-2A,SU,Stripe rust,2A,411.878,B,SU_Huai2022,False,0,False,0,False,0,False,0,False
+SU-0142,TaSTP3-2B,SU,Stripe rust,2B,399.54,B,SU_Huai2022,False,0,False,0,False,0,True,2,False
+SU-0143,TaSTP3-2D,SU,Stripe rust,2D,325.588,B,SU_Huai2022,False,0,False,0,False,0,False,0,False
+SU-0058,TaSTP6-2A,SU,Stripe rust,2A,188.153,B,SU_Huai2019,False,0,False,0,False,0,False,0,False
+SU-0144,TaSTP6-2B,SU,Stripe rust,2B,239.169,B,SU_Huai2019,False,0,True,2,True,2,True,2,False
+SU-0059,TaSWEET14d,SU,Stripe rust,1D,36.097,A,SU_Zheng2025,False,0,True,2,True,2,True,3,False
+SU-0060,TaBCAT1 (4A copy),SU,Stripe rust,4A,56.23,A,SU_CorredorMoreno2021,True,2,True,2,True,2,True,4,False
+SU-0061,TaBCAT1 (4B copy),SU,Stripe rust,4B,490.937,A,SU_CorredorMoreno2021,True,2,True,2,True,2,True,2,False
+SU-0062,TaBCAT1 (4D copy),SU,Stripe rust,4D,398.823,A,SU_CorredorMoreno2021,False,0,False,0,False,0,True,1,False
+SU-0074,TaTGA13,SU,Stripe rust,3A,250.455,A,SU_Liu2026,True,1,True,1,True,1,True,1,False
+SU-0075,TaELP2 (1A copy),SU,Stripe rust,1A,102.146,B,SU_Li2026a,False,0,True,1,True,2,True,2,False
+SU-0076,TaELP2 (1B copy),SU,Stripe rust,1B,143.003,B,SU_Li2026a,True,2,True,3,True,4,True,5,False
+SU-0077,TaELP2 (1D copy),SU,Stripe rust,1D,86.903,B,SU_Li2026a,False,0,False,0,True,1,True,1,False
+SU-0078,TaCESA7 (3A copy),SU,Stripe rust,3A,530.224,A,SU_Zhang2025,True,1,True,1,True,2,True,2,False
+SU-0079,TaCESA7 (3B copy),SU,Stripe rust,3B,540.866,A,SU_Zhang2025,False,0,True,1,True,2,True,2,False
+SU-0080,TaCESA7 (3D copy),SU,Stripe rust,3D,400.884,A,SU_Zhang2025,False,0,False,0,True,1,True,1,False
+SU-0091,TaClpS1 (2A copy),SU,Stripe rust,2A,13.324,B,SU_Yang2020,True,9,True,13,True,16,True,23,False
+SU-0097,TaZFP8-5B,SU,Stripe rust,5B,409.836,B,SU_Huang2024,True,1,True,2,True,2,True,3,False
+SU-0099,TaCSN5-2A,SU,Stripe rust,2A,737.365,B,SU_Bai2021,True,4,True,5,True,6,True,8,False
+SU-0147,TaCSN5-2D,SU,Stripe rust,2D,602.24,B,SU_Bai2021,True,1,True,1,True,2,True,3,False
+SU-0100,TaMKP1 (1A copy),SU,Stripe rust,1A,29.103,A,SU_Liu2024,True,2,True,2,True,5,True,6,False
+SU-0101,TaMKP1 (1B copy),SU,Stripe rust,1B,45.449,A,SU_Liu2024,True,3,True,3,True,3,True,4,False
+SU-0102,TaMKP1 (1D copy),SU,Stripe rust,1D,27.978,A,SU_Liu2024,False,0,False,0,False,0,True,2,False
+SU-0105,TaBCAT1 (4A copy),SU,Stem rust,4A,56.23,A,SU_CorredorMoreno2021,False,0,False,0,False,0,False,0,False
+SU-0106,TaBCAT1 (4B copy),SU,Stem rust,4B,490.937,A,SU_CorredorMoreno2021,False,0,False,0,False,0,False,0,False
+SU-0107,TaBCAT1 (4D copy),SU,Stem rust,4D,398.823,A,SU_CorredorMoreno2021,False,0,False,0,False,0,False,0,False
+SU-0116,TaCAMTA4,SU,Leaf rust,3A,674.918,B,SU_Sun2024,False,0,False,0,False,0,False,0,False
+SU-0122,TaeIF4E (3A copy),SU,Wheat yellow mosaic virus,3A,739.885,A,SU_Kan2023,False,0,False,0,False,0,False,0,False
+SU-0123,TaeIF4E (3B copy),SU,Wheat yellow mosaic virus,3B,835.495,A,SU_Kan2023,False,0,False,0,False,0,False,0,False
+SU-0124,TaeIF4E (3D copy),SU,Wheat yellow mosaic virus,3D,610.175,A,SU_Kan2023,False,0,False,0,False,0,False,0,False
+SU-0125,TaPDIL5-1-4A,SU,Wheat yellow mosaic virus,4A,124.911,A,SU_Kan2022,False,0,False,0,False,0,False,0,False
+SU-0152,TaPDIL5-1-4B,SU,Wheat yellow mosaic virus,4B,422.827,A,SU_Kan2022,False,0,False,0,False,0,False,0,False
+SU-0153,TaPDIL5-1-4D,SU,Wheat yellow mosaic virus,4D,341.787,A,SU_Kan2022,False,0,False,0,False,0,False,0,False
+SU-0130,TaVQ22,SU,Sharp eyespot,7D,422.85,B,SU_Gao2024,False,0,False,0,False,0,False,0,False
