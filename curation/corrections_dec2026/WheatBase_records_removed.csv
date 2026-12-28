@@ -1,0 +1,30 @@
+record_id,record_name,source,reason,kept_record
+DX-07769,Excalibur_c4709_576,DX_WB_B28_1368,chromosome of the record contradicts the locus name in the paper (Ji et al. 2021); not recoverable from the source,
+DX-07771,BS00000020_51,DX_WB_B28_1368,chromosome of the record contradicts the locus name in the paper (Ji et al. 2021); not recoverable from the source,
+EXB031337,wPt-2766,EX_10_3390_IJMS19092666,"same DOI as V_ErginbasOrakci2018 (V0455, V0456)","V0455, V0456"
+EXB031338,wPt-669517,EX_10_3390_IJMS19092666,"same DOI as V_ErginbasOrakci2018 (V0455, V0456)","V0455, V0456"
+R0898,S2B_725552556,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0899,S4B_40315424,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0900,S3B_773516625,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0901,S3B_768314878,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0902,S5A_619020400,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0903,S6B_718194425,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0904,S7B_707550430,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0905,S4B_647586119,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0906,S2A_722857568,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0907,S7A_48708273,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0908,S6B_320696398,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0909,S6D_110313864,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+R0910,S7A_713432647,A_FHB_035,"same DOI as EX_10_3389_FPLS_2022_946700, whose records EXB012418 to EXB012431 carry fuller evidence",EXB012418-EXB012431
+S4-068,IWB22408 (black point),S4_P033,same DOI as a richer source already in the atlas (Liu et al. 2017 BMC record); grade C duplicate removed,record of source Liu2017BMC
+S4-069,PPO-A1 (black point),S4_P033,same DOI as a richer source already in the atlas (Liu et al. 2017 BMC record); grade C duplicate removed,record of source Liu2017BMC
+S4-077,IWB8709 (black point),S4_P033,same DOI as a richer source already in the atlas (Liu et al. 2017 BMC record); grade C duplicate removed,record of source Liu2017BMC
+S4-080,IWA5214 (black point),S4_P033,same DOI as a richer source already in the atlas (Liu et al. 2017 BMC record); grade C duplicate removed,record of source Liu2017BMC
+V1978,Lr46-Yr29-Sr58,OA_Li2020genome,"identical copy of a pleiotropic-gene record (same gene, trait, source and positions); one copy kept","V1676, V1781, V1825 or V1932 (the retained copy of its group)"
+V2137,Sr2-Lr27-Yr30,CGS_10632,"identical copy of a pleiotropic-gene record (same gene, trait, source and positions); one copy kept","V1676, V1781, V1825 or V1932 (the retained copy of its group)"
+V2220,Lr67-Yr46-Sr55,CGS_11070,"identical copy of a pleiotropic-gene record (same gene, trait, source and positions); one copy kept","V1676, V1781, V1825 or V1932 (the retained copy of its group)"
+V2371,Lr34-Yr18-Sr57,CGS_10648,"identical copy of a pleiotropic-gene record (same gene, trait, source and positions); one copy kept","V1676, V1781, V1825 or V1932 (the retained copy of its group)"
+V2398,Lr46-Yr29-Sr58,OA_Li2020genome,"identical copy of a pleiotropic-gene record (same gene, trait, source and positions); one copy kept","V1676, V1781, V1825 or V1932 (the retained copy of its group)"
+V2453,Sr2-Lr27-Yr30,CGS_10632,"identical copy of a pleiotropic-gene record (same gene, trait, source and positions); one copy kept","V1676, V1781, V1825 or V1932 (the retained copy of its group)"
+V2494,Lr67-Yr46-Sr55,CGS_11070,"identical copy of a pleiotropic-gene record (same gene, trait, source and positions); one copy kept","V1676, V1781, V1825 or V1932 (the retained copy of its group)"
+V2563,Lr34-Yr18-Sr57,CGS_10648,"identical copy of a pleiotropic-gene record (same gene, trait, source and positions); one copy kept","V1676, V1781, V1825 or V1932 (the retained copy of its group)"
