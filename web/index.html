@@ -370,6 +370,7 @@ td.num{font-size:13px}
 .prose h2{font:700 20px/1.25 var(--display)}
 @media (max-width:600px){.hero-in{padding:20px 16px 22px}.hero .brand p{font-size:15px}.panel{padding:14px}.filters{padding:12px}.filters label{flex:1 1 140px}.filters input[type=search]{width:100%}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .extabs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.extab{border:1px solid var(--chrom-edge);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer}.extab.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.gvstyle{display:flex;gap:8px;align-items:center;margin:4px 0 6px}.gvstyle .btn{padding:4px 12px;font-size:12.5px}.gvstyle .btn.on{background:var(--brand,#1f5a3a);border-color:var(--brand,#1f5a3a);color:#fff}
 .gvtog{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:4px 0 8px;padding:8px 10px;background:var(--field,#f4f7f5);border-radius:8px}.gvtog label{display:inline-flex;align-items:center;gap:4px;cursor:pointer}.gvtog .sw{width:10px;height:10px;border-radius:2px;display:inline-block}
 .trsel{position:relative;display:inline-block;margin-left:10px;vertical-align:middle}
 .trw .trsel{display:block;margin:0}
@@ -1549,6 +1550,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
 <div class="mgcard green">
         <h3>WheatBase news</h3>
         <ul class="mgnews">
+          <li><time>28 Dec 2026</time><b>The gene structure figure now opens in the style of the Ensembl gene diagram (filled boxes for coding sequence, empty boxes for UTRs, introns as lines, blue contig bar with ruler and strand). The earlier figure with all components is under the Style buttons.</b></li>
           <li><time>28 Dec 2026</time><b>In the Genetic tools the Mega locus explorer now comes right after Meta-GWAS, and the Genes tool in the Genomic tools is now called Find Genes.</b></li>
           <li><time>27 Dec 2026</time><b>The Cite WheatBase and Contact us links are no longer in the welcome box. The page footer now has a Contact us block under the citation, with the Plant Informatics lab address and email.</b></li>
           <li><time>27 Dec 2026</time><b>A Contact us button now sits at the bottom right of every page, and the floating Search WheatBase button is gone (search with the box at the top). A question such as “Which genes for Fusarium head blight are cloned?” no longer opens the Cloning insert design tool.</b></li>
@@ -3424,14 +3426,58 @@ function gvDiagram(gen,tr,cds,mrna,fl,hide,opt){hide=hide||new Set();opt=opt||{}
   return html;
 }
 
+/* Ensembl-style gene diagram (Dec 2026): exons as boxes (filled = coding sequence, empty = UTR), introns as lines with a peak, drawn on a blue contig bar with the ruler and strand like the Ensembl gene and transcript images. Forward strand transcripts sit above the bar, reverse strand transcripts below it; a reverse strand gene is drawn in genomic orientation (5' end on the right). */
+const ENSC={cod:"#A00000",nc:"#2b4fb8",bar:"#2c4a9a"};
+function gvEnsembl(gen,tr,cds,mrna,fl,opt){opt=opt||{};
+  const ex=tr.exons.map(x=>({s:x.start,e:x.end})).sort((a,b)=>a.s-b.s),L=gen.length,tes=ex[ex.length-1].e;
+  const m2g=p=>{let acc=0;for(const x of ex){const len=x.e-x.s+1;if(p<=acc+len)return x.s+(p-acc-1);acc+=len;}return tes;};
+  const hasCds=!!(tr.cds&&cds),cs=hasCds?m2g(tr.cds.start):null,ce=hasCds?m2g(tr.cds.end):null;
+  const rev=opt.strand<0,abs=opt.start!=null,b0=abs?opt.start:1;
+  const gp=p=>rev?b0+L-p:b0+p-1,iv=(a,b)=>{const u=gp(a),v=gp(b);return u<=v?[u,v]:[v,u];};
+  const pad=Math.max(40,Math.round(L*0.04)),lo=b0-pad,hi=b0+L-1+pad;
+  const W=760,PL=18,PR=118,X=v=>PL+(v-lo)/(hi-lo+1)*(W-PL-PR);
+  const col=hasCds?ENSC.cod:ENSC.nc,BH=14,hat=8;
+  const trY=rev?58:22,labY=rev?50:14,barY=rev?28:44,cy=trY+BH/2;
+  const tickTop=rev?barY-5:barY+6,tickLab=rev?barY-9:barY+19;
+  const g=[];
+  // contig bar with the ruler
+  g.push(`<rect x="${X(lo).toFixed(1)}" y="${barY}" width="${(X(hi+1)-X(lo)).toFixed(1)}" height="6" rx="1" fill="${ENSC.bar}"/>`);
+  const span=hi-lo+1,step=[50,100,200,500,1000,2000,5000,10000,20000,50000,100000].find(q=>span/q<=6)||200000;
+  for(let v=Math.ceil(lo/step)*step;v<=hi;v+=step){const x=X(v);g.push(`<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${rev?barY-4:barY+6}" y2="${rev?barY:barY+10}" stroke="#6b7280"/><text x="${x.toFixed(1)}" y="${tickLab}" font-size="9" text-anchor="middle" fill="#6b7280">${v.toLocaleString("en-US")}</text>`);}
+  g.push(`<text x="${W-PR+8}" y="${barY+7}" font-size="9.5" fill="${ENSC.bar}" font-weight="600">${rev?"\u2190 Reverse strand":"Forward strand \u2192"}</text>`);
+  // introns, then exon outlines, then the coding parts
+  for(let i=0;i+1<ex.length;i++){const a=ex[i].e+1,b=ex[i+1].s-1;if(b<a)continue;const [u,v]=iv(a,b),x1=X(u),x2=X(v+1),mid=(x1+x2)/2,h=Math.min(hat,Math.max(2.5,(x2-x1)/3));
+    g.push(`<polyline points="${x1.toFixed(1)},${cy} ${mid.toFixed(1)},${(cy-h).toFixed(1)} ${x2.toFixed(1)},${cy}" fill="none" stroke="${col}" stroke-width="1.2" stroke-linejoin="round"/>`);}
+  ex.forEach(x=>{const [u,v]=iv(x.s,x.e),x1=X(u),w=Math.max(1.5,X(v+1)-x1);
+    g.push(`<rect x="${x1.toFixed(2)}" y="${trY}" width="${w.toFixed(2)}" height="${BH}" fill="${hasCds?"var(--surface,#fff)":col}" stroke="${col}" stroke-width="1"/>`);
+    if(hasCds){const a=Math.max(x.s,cs),b=Math.min(x.e,ce);if(a<=b){const [p,q]=iv(a,b),c1=X(p);g.push(`<rect x="${c1.toFixed(2)}" y="${trY}" width="${Math.max(1.5,X(q+1)-c1).toFixed(2)}" height="${BH}" fill="${col}" stroke="${col}" stroke-width="1"/>`);}}});
+  // label
+  const lab=opt.id||tr.id||"Predicted gene",bio=String(opt.biotype||"").replace(/_/g," ");
+  g.push(`<text x="${PL}" y="${labY}" font-size="10.5" font-weight="700" fill="${col}">${esc(lab)}</text>`+(bio?`<text x="${PL+lab.length*6.2+8}" y="${labY}" font-size="10" fill="currentColor">${esc(bio)}</text>`:""));
+  // key
+  const kY=(rev?trY+BH+22:tickLab+22),items=[];
+  if(hasCds){items.push(["cds","Coding sequence"]);if(ex.some(x=>x.s<cs||x.e>ce))items.push(["utr","Untranslated region (UTR)"]);}else items.push(["cds","Exon of a non-coding transcript"]);
+  if(ex.length>1)items.push(["intron","Intron"]);
+  let lx=PL;items.forEach(([k,t])=>{g.push(k==="intron"?`<polyline points="${lx},${kY} ${lx+6},${kY-6} ${lx+12},${kY}" fill="none" stroke="${col}" stroke-width="1.2"/>`:`<rect x="${lx}" y="${kY-9}" width="12" height="10" fill="${k==="cds"?col:"var(--surface,#fff)"}" stroke="${col}"/>`,`<text x="${lx+17}" y="${kY}" font-size="9.5" fill="currentColor">${t}</text>`);lx+=t.length*5.2+34;});
+  const H=kY+8;
+  const svg=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:${W}px;height:auto;color:var(--ink)" role="img" aria-label="Gene structure in the style of the Ensembl gene diagram">${g.join("")}</svg>`;
+  const nI=Math.max(0,ex.length-1),fiveU=hasCds?tr.cds.start-1:0,threeU=hasCds?mrna.length-tr.cds.end:0;
+  const parts=[`${ex.length} exon${ex.length>1?"s":""}, ${nI} intron${nI===1?"":"s"}`,
+    hasCds?`5\u2032 UTR ${fiveU.toLocaleString()} bp, CDS ${cds.length.toLocaleString()} bp, 3\u2032 UTR ${threeU.toLocaleString()} bp`:"non-coding transcript",
+    abs&&opt.chr?`chr${esc(opt.chr)}:${opt.start.toLocaleString()}\u2013${(opt.start+L-1).toLocaleString()} (${rev?"reverse":"forward"} strand, RefSeq v1.0)`:null].filter(Boolean);
+  return `${svg}<p class="small">${parts.join(" \u00b7 ")}.</p><p class="small muted">${opt.note?esc(String(opt.note).replace(/[;\s]+$/,""))+". ":""}Drawn like the Ensembl gene diagram: filled boxes are coding sequence, empty boxes are untranslated regions, lines with a peak are introns, and a gene on the reverse strand is shown below the blue bar with its 5\u2032 end on the right. Choose All components for the start and stop codons, splice sites, promoter motifs and poly(A) signal.</p>`;
+}
+
 const GV_PARTS=[["up","Upstream"],["caat","CAAT box"],["tata","TATA box"],["tss","TSS"],["u5","5′ UTR"],["atg","Start codon"],["cds","CDS exons"],["num","Exon numbers"],["intron","Introns"],["donor","Splice donor"],["acc","Splice acceptor"],["stop","Stop codon"],["u3","3′ UTR"],["pas","Poly(A) signal"],["tail","Poly(A) tail"],["down","Downstream"],["labels","Labels"],["scale","Scale"],["legend","Legend"]];
-function gvDiagramUI(args,opt){GV.diag={args,opt:opt||{},hide:GV.diag&&GV.diag.hide?GV.diag.hide:new Set()};
+function gvDraw(){const d=GV.diag;return d.style==="full"?gvDiagram(...d.args,d.hide,d.opt):gvEnsembl(...d.args,d.opt);}
+function gvDiagramUI(args,opt){const ph=GV.diag&&GV.diag.hide?GV.diag.hide:new Set(),ps=GV.diag&&GV.diag.style?GV.diag.style:"ens";GV.diag={args,opt:opt||{},hide:ph,style:ps};
   const sw=k=>GVC[k]?`<span class="sw" style="background:${GVC[k]}"></span>`:"";
-  const fig=gvDiagram(...args,GV.diag.hide,GV.diag.opt),pr=GV.present||{};
-  return `<div id="gvDiag"><div class="gvtog small" role="group" aria-label="Show or hide gene components"><b>Show:</b> ${GV_PARTS.map(([k,l])=>pr[k]===false?`<label class="muted" title="Not present in this gene"><input type="checkbox" disabled>${sw(k)}${l} (not found)</label>`:`<label><input type="checkbox" data-gvp="${k}"${GV.diag.hide.has(k)?"":" checked"}>${sw(k)}${l}</label>`).join("")}<button type="button" class="cnlink" data-gvall="1">All</button><button type="button" class="cnlink" data-gvall="0">None</button></div><div id="gvSvgWrap">${fig}</div></div>`;}
-function gvRedraw(){const md=document.getElementById("modal"),root=md&&md.classList.contains("on")?document.getElementById("mBox"):document,w=root.querySelector("#gvSvgWrap");if(!w||!GV.diag)return;const html=gvDiagram(...GV.diag.args,GV.diag.hide,GV.diag.opt);w.innerHTML=html;}
+  gvDiagram(...args,GV.diag.hide,GV.diag.opt);const pr=GV.present||{},fig=gvDraw(),full=ps==="full";
+  return `<div id="gvDiag"><div class="gvstyle small" role="group" aria-label="Figure style"><b>Style:</b><button type="button" class="btn${full?"":" on"}" data-gvstyle="ens">Ensembl style</button><button type="button" class="btn${full?" on":""}" data-gvstyle="full">All components</button></div><div class="gvtog small" role="group" aria-label="Show or hide gene components"${full?"":' style="display:none"'}><b>Show:</b> ${GV_PARTS.map(([k,l])=>pr[k]===false?`<label class="muted" title="Not present in this gene"><input type="checkbox" disabled>${sw(k)}${l} (not found)</label>`:`<label><input type="checkbox" data-gvp="${k}"${GV.diag.hide.has(k)?"":" checked"}>${sw(k)}${l}</label>`).join("")}<button type="button" class="cnlink" data-gvall="1">All</button><button type="button" class="cnlink" data-gvall="0">None</button></div><div id="gvSvgWrap">${fig}</div></div>`;}
+function gvRedraw(){const md=document.getElementById("modal"),root=md&&md.classList.contains("on")?document.getElementById("mBox"):document,w=root.querySelector("#gvSvgWrap");if(!w||!GV.diag)return;w.innerHTML=gvDraw();}
 document.addEventListener("change",e=>{const c=e.target;if(!c.matches||!c.matches("#gvDiag [data-gvp]"))return;c.checked?GV.diag.hide.delete(c.dataset.gvp):GV.diag.hide.add(c.dataset.gvp);gvRedraw();});
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("#gvDiag [data-gvall]");if(!b)return;const all=b.dataset.gvall==="1";GV.diag.hide=all?new Set():new Set(GV_PARTS.map(p=>p[0]));document.querySelectorAll("#gvDiag [data-gvp]").forEach(x=>x.checked=all);gvRedraw();});
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("#gvDiag [data-gvstyle]");if(!b||!GV.diag)return;GV.diag.style=b.dataset.gvstyle;const root=b.closest("#gvDiag");root.querySelectorAll("[data-gvstyle]").forEach(x=>x.classList.toggle("on",x===b));const tg=root.querySelector(".gvtog");if(tg)tg.style.display=GV.diag.style==="full"?"":"none";gvRedraw();});
 function gvDomBlock(tr,plen){if(!tr||!tr.domains||!tr.domains.length)return `<p class="small muted" style="margin-top:10px">No InterPro domain annotation for this protein.</p>`;
   return gvProtFig(plen||Math.max(...tr.domains.map(d=>d.end)),tr.domains)+`<details style="margin-top:4px"><summary class="small">Table of all ${tr.domains.length} entries</summary><div class="tscroll"><table class="tbl"><thead><tr><th>Type</th><th>Database</th><th>Entry</th><th>InterPro</th><th>Description</th><th>aa</th></tr></thead><tbody>${tr.domains.map(d=>`<tr><td>${esc(d.tname)}</td><td>${esc(d.db)}</td><td class="mono">${esc(d.name)}</td><td class="mono">${esc(d.ipr)}</td><td>${esc(d.desc||"")}</td><td class="num">${d.start}–${d.end}</td></tr>`).join("")}</tbody></table></div></details>`;}
 /* highly similar genes in the wheat genome: precomputed all-against-all CDS comparison of the 106,795 RefSeq v1.1 HC genes */
@@ -3459,7 +3505,7 @@ async function gvOpen(id){
         if(prot[0]!=="M"||prot.indexOf("*")>=0)warn="The CDS translated here does not start with M or contains a stop codon; the annotation and the sequence record may differ at this locus.";}}
     GV.cur={m,mrna,cds,prot};
     let fl=null;try{const g1=await gvGenomic(m,1000),u=m.start-g1.s,dn=g1.e-m.end,a=m.strand<0?dn:u,b=m.strand<0?u:dn;fl={up:g1.sq.slice(0,a),down:b?g1.sq.slice(g1.sq.length-b):""};}catch(e){fl=null;}
-    if(GV.diag)GV.diag.hide=new Set();const svg=tr&&tr.exons.length?gvDiagramUI([gen,tr,cds,mrna,fl]):"";
+    if(GV.diag)GV.diag.hide=new Set();const svg=tr&&tr.exons.length?gvDiagramUI([gen,tr,cds,mrna,fl],{chr:m.chr,start:m.start,strand:m.strand,id:tr.id,biotype:m.biotype}):"";
     const ginfo=(typeof genesAll==="function")?(()=>{const G=genesAll();for(const c of Object.keys(G.g||{}))for(const r of G.g[c])if(gidOf(c,r[1])===id)return {c,r,d:G.d[r[3]]||"",v21:gid21(c,r)};return null;})():null;
     $("#gvBox").innerHTML=`<h2 style="font:700 18px var(--display);margin:0 0 4px">${esc(id)}</h2>
       <p class="small">${ginfo&&ginfo.v21?`v2.1 ID ${esc(ginfo.v21)} · `:""}chr${esc(m.chr)}:${m.start.toLocaleString()}–${m.end.toLocaleString()} (${m.strand<0?"−":"+"} strand, RefSeq v1.0)${ginfo?` · ${ginfo.r[0].toFixed(3)} Mb on RefSeq v2.1`:""}<br>${esc((ginfo&&ginfo.d)||m.desc||"")}</p>
