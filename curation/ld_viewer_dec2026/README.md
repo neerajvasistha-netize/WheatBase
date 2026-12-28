@@ -17,3 +17,6 @@ Haploview itself was not run, so agreement with Haploview output is not verified
 
 Method references: Barrett et al. 2005, Bioinformatics 21(2):263-265 (doi 10.1093/bioinformatics/bth457); Gabriel et al. 2002, Science 296(5576):2225-2229.
 Heterozygous calls are set to missing (inbred lines assumed). The multi-locus test uses 2,000 shuffles of each marker across lines, seed 12345.
+
+## Chromosome and interval (28 Dec 2026)
+The chromosome menu always lists all 21 wheat chromosomes (with the marker count, or "none in this file"). Any interval can be typed, "Whole chromosome" fills From and To with the first and last marker, and a chromosome with no markers in the file gives a plain message. The simulated example now carries 96 markers on each of the 21 chromosomes.
