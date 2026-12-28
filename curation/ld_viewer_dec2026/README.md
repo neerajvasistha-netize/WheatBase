@@ -20,3 +20,13 @@ Heterozygous calls are set to missing (inbred lines assumed). The multi-locus te
 
 ## Chromosome and interval (28 Dec 2026)
 The chromosome menu always lists all 21 wheat chromosomes (with the marker count, or "none in this file"). Any interval can be typed, "Whole chromosome" fills From and To with the first and last marker, and a chromosome with no markers in the file gives a plain message. The simulated example now carries 96 markers on each of the 21 chromosomes.
+
+## Dense whole-chromosome example and automatic redraw (28 Dec 2026)
+- The simulated example (`ldExampleText`) now covers every one of the 21 chromosomes in full: 120 inbred lines, about 3 markers per Mb
+  (more towards the chromosome ends, fewer around the simulated centromere; 42,199 markers in all, about 1,400 to 2,500 per chromosome).
+  Linkage is strong around the centromere (recombination rate about 0.012 per Mb) and breaks into short blocks towards the ends (about 0.16 per Mb),
+  with a founder haplotype model per block, so a different interval gives a different picture. Missing calls 0.6%, genotyping error 0.4%.
+- The window shown first is the region of 24 Mb around the middle atlas locus of the chromosome with most atlas loci (the simulated centromere of that chromosome is placed away from it).
+- Chromosome, From/To (Enter or leaving the box), the filters, the marker cap and the assembly now redraw the picture by themselves (350 ms after the last change).
+- New overview strip (`#ldOvw`, `ldOvwDraw`, `ldOvwBind`): marker density (grey), atlas loci (red, RefSeq v2.1 only) and the chosen interval (violet);
+  dragging across it chooses a new interval, a click moves the current window.
