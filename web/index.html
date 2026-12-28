@@ -1550,6 +1550,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
 <div class="mgcard green">
         <h3>WheatBase news</h3>
         <ul class="mgnews">
+          <li><time>28 Dec 2026</time><b>The Contact us button at the bottom right now takes you down to the Contact us block at the bottom of the page (lab address and email), instead of opening an email.</b></li>
           <li><time>28 Dec 2026</time><b>LD and haplotype viewer: the simulated example now covers all 21 chromosomes completely (about 2,000 markers each, 42,199 in all, with strong linkage around the centromere and short blocks towards the ends), the picture updates as soon as you change the chromosome, interval or a filter, and a strip above the picture shows the marker density and atlas loci along the chromosome so you can drag out any interval.</b></li>
           <li><time>28 Dec 2026</time><b>The gene structure figure (Find Genes and the gene structure prediction) now opens as a textbook-style diagram: 5′ DNA 3′ strand, regulatory region with CAAT and TATA boxes, transcription initiation, exons, introns, termination region and coding region, with every component of the earlier figure kept and each one still switchable. The Ensembl-style view and the to-scale figure with all components are under the Style buttons.</b></li>
           <li><time>28 Dec 2026</time><b>New tool in the Genetic tools: LD and haplotype viewer. Load your own genotype file (VCF, HapMap or a table), choose a window, and get a Haploview-style triangle of pairwise linkage (D′, LOD, r² and significance), haplotype blocks, haplotype tables and a test of whether two or more loci are in LD together, with the atlas loci of the window drawn above the triangle.</b></li>
@@ -7231,7 +7232,10 @@ html body .as-fab3{text-decoration:none}html body .as-fab3::before{-webkit-mask:
 nav.tabs a{padding:8px 11px}.wtm-join{margin-left:8px}`;document.head.appendChild(st_);}
 function init(){css();
   $("#prmGo").onclick=promo;$("#prmEx").onclick=()=>{$("#prmQ").value="TraesCS5B02G059000\nTraesCS3B02G137000\nTraesCS7D02G080300";promo();};
-  const fab=document.createElement("a");fab.className="as-fab as-fab3";fab.id="contactFab";fab.textContent="Contact us";fab.href="mailto:neeraj.vasistha@rgu.ac.in?subject=WheatBase";fab.setAttribute("aria-label","Contact us by email");document.body.appendChild(fab);
+  const fab=document.createElement("a");fab.className="as-fab as-fab3";fab.id="contactFab";fab.textContent="Contact us";fab.href="mailto:neeraj.vasistha@rgu.ac.in?subject=WheatBase";fab.setAttribute("aria-label","Go to the Contact us block at the bottom of the page");fab.title="Go to Contact us";
+  /* tap or click: scroll to the Contact us block in the footer (the mailto link above is only the fallback if the block is missing) */
+  fab.addEventListener("click",function(e){const h=document.getElementById("contactUs");if(!h)return;e.preventDefault();const blk=h.parentElement||h;blk.scrollIntoView({behavior:"smooth",block:"center"});blk.classList.remove("flash");void blk.offsetWidth;blk.classList.add("flash");});
+  document.body.appendChild(fab);
   if(!$("#tourFab")){const tf=document.createElement("button");tf.type="button";tf.id="tourFab";tf.className="as-fab as-fab2";tf.textContent="Take WheatBase tour";tf.onclick=startTour;document.body.insertBefore(tf,fab);const pos=()=>{tf.style.right=(18+fab.offsetWidth+10)+"px";};pos();addEventListener("resize",pos);}
   window.WTM_tour=startTour;window.WTM_assist=asOpen;}
 document.readyState==="loading"?document.addEventListener("DOMContentLoaded",init):init();
