@@ -10,9 +10,10 @@ transcription initiation, exons, introns, termination region (3' UTR), coding re
   TATA, TSS, 5' UTR, start codon, CDS exons, exon numbers, introns, splice donor/acceptor, stop codon, 3' UTR,
   poly(A) signal, poly(A) tail, downstream, labels, scale, legend.
 - Widths are schematic (not to scale); bp lengths are printed under every box; the to-scale drawing is under All components.
-- Display width (28 Dec 2026, owner request: 40% narrower): the figure is drawn in a 456-unit wide viewBox (was 760) and shown at
-  most 456 px wide, so its text stays at the same pixel size; box widths, label sizes and the legend were re-fitted for it.
-  The Ensembl style and the to-scale figure keep their own widths.
+- Size (28 Dec 2026, owner request: keep the width, make it 40% lower): the figure keeps its 760-unit wide viewBox and is now about
+  40% lower (for example 148 instead of 260 units for a gene with promoter motifs, UTRs and 6 exons; 125 instead of 216 for a
+  predicted gene without flanks). Done by a thinner strand box (22), 11-unit label rows, brackets and bp lengths packed closer, and a
+  two-row legend (item widths are measured with a canvas, shorter legend wording). The Ensembl style and the to-scale figure keep their own size.
 - Label arrows are placed by a small search (rows 1 to 14, three horizontal offsets per label): a label may not cover another
   label or the arrow of a label in a higher row, arrows closer than 5.8 px are moved apart (at most 4 px), and the layout with
   the fewest rows is kept.
