@@ -1,0 +1,22 @@
+Source,Trait as stated in the record,New one-trait class(es),Records
+AB_Maccaferri2016,Shoot length,Shoot length,33
+EX_10_1002_FES3_70289,Germination Rate,Germination rate,234
+EX_10_1007_S00299_026_04014_1,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),10
+EX_10_1007_S00299_026_04014_1,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),49
+EX_10_1007_S00299_026_04014_1,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),49
+EX_10_1007_S10142_017_0563_Y,"Coleoptile length, plant height",Coleoptile length + Plant height,7
+EX_10_1007_S10142_017_0563_Y,"Coleoptile length, plant height, lodging",Coleoptile length + Plant height + Lodging resistance,4
+EX_10_1007_S10681_021_02778_Z,Coleoptile length qCL,Coleoptile length,4
+EX_10_1007_S42976_026_00842_9,Germination percentage,Germination percentage,9
+EX_10_3390_IJMS21072372,Germination under control conditions,Germination percentage,6
+EX_10_3390_IJMS21072372,Germination under drought,Germination percentage under drought,5
+EX_10_3390_IJMS21072372,Relative germination,Relative germination (drought to control),3
+GM_Genome2026b,Shoot length (coleoptile length),Shoot length,3
+GM_Genome2026b,Shoot length and primary root length (shared),Shoot length + Primary root length,1
+SX_034,Multi-trait association (COM),Seedling emergence from deep sowing + Coleoptile length,8
+SX_034,Multi-trait association (FULL),Seedling emergence from deep sowing + Coleoptile length,5
+SX_034,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing + Coleoptile length,65
+SX_034,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing + Coleoptile length,67
+SX_034,Seedling emergence from deep planting,Seedling emergence from deep sowing,66
+SX_034,Seedling emergence from deep sowing,Seedling emergence from deep sowing,41
+SX_034,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,16

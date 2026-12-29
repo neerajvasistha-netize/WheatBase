@@ -1,0 +1,847 @@
+Atlas id,Source,Locus,Trait as stated in the record,New one-trait class,Trait label
+AB-01079,AB_Maccaferri2016,wPt-0497,Shoot length,Shoot length,Shoot length
+AB-01080,AB_Maccaferri2016,IWB72109,Shoot length,Shoot length,Shoot length
+AB-01081,AB_Maccaferri2016,IWB9029,Shoot length,Shoot length,Shoot length
+AB-01082,AB_Maccaferri2016,IWB70113,Shoot length,Shoot length,Shoot length
+AB-01083,AB_Maccaferri2016,IWB44999,Shoot length,Shoot length,Shoot length
+AB-01084,AB_Maccaferri2016,IWB7407,Shoot length,Shoot length,Shoot length
+AB-01085,AB_Maccaferri2016,IWB14305,Shoot length,Shoot length,Shoot length
+AB-01086,AB_Maccaferri2016,IWB52090,Shoot length,Shoot length,Shoot length
+AB-01087,AB_Maccaferri2016,IWB11317,Shoot length,Shoot length,Shoot length
+AB-01088,AB_Maccaferri2016,IWB43503,Shoot length,Shoot length,Shoot length
+AB-01089,AB_Maccaferri2016,IWB74163,Shoot length,Shoot length,Shoot length
+AB-01090,AB_Maccaferri2016,IWB23940,Shoot length,Shoot length,Shoot length
+AB-01091,AB_Maccaferri2016,IWB57148,Shoot length,Shoot length,Shoot length
+AB-01092,AB_Maccaferri2016,wPt-5514-5B,Shoot length,Shoot length,Shoot length
+AB-01093,AB_Maccaferri2016,IWB7206,Shoot length,Shoot length,Shoot length
+AB-01094,AB_Maccaferri2016,IWB49321,Shoot length,Shoot length,Shoot length
+AB-01095,AB_Maccaferri2016,IWA1671,Shoot length,Shoot length,Shoot length
+AB-01096,AB_Maccaferri2016,IWB5019,Shoot length,Shoot length,Shoot length
+AB-01097,AB_Maccaferri2016,IWB27763,Shoot length,Shoot length,Shoot length
+AB-01098,AB_Maccaferri2016,IWB12596,Shoot length,Shoot length,Shoot length
+AB-01099,AB_Maccaferri2016,IWB34651,Shoot length,Shoot length,Shoot length
+AB-01100,AB_Maccaferri2016,IWA7046,Shoot length,Shoot length,Shoot length
+AB-01101,AB_Maccaferri2016,IWB63652,Shoot length,Shoot length,Shoot length
+AB-01169,AB_Maccaferri2016,QSl. ubo-1B,Shoot length,Shoot length,Shoot length
+AB-01203,AB_Maccaferri2016,QSl. ubo-5A.2,Shoot length,Shoot length,Shoot length
+AB-01204,AB_Maccaferri2016,QSl.6 ubo-6A,Shoot length,Shoot length,Shoot length
+AB-01208,AB_Maccaferri2016,QSl. ubo-6B,Shoot length,Shoot length,Shoot length
+AB-01233,AB_Maccaferri2016,QSl.ubo-2B,Shoot length,Shoot length,Shoot length
+AB-01237,AB_Maccaferri2016,QSl.ubo-3A2,Shoot length,Shoot length,Shoot length
+AB-01250,AB_Maccaferri2016,QSl.ubo-4B,Shoot length,Shoot length,Shoot length
+AB-01268,AB_Maccaferri2016,QSl.ubo-5B4,Shoot length,Shoot length,Shoot length
+AB-01290,AB_Maccaferri2016,QSl.ubo-7A2,Shoot length,Shoot length,Shoot length
+AB-01291,AB_Maccaferri2016,QSl.ubo-7A2,Shoot length,Shoot length,Shoot length
+EXB040911,EX_10_1002_FES3_70289,1A_476480576,Germination Rate,Germination rate,Germination rate
+EXB040912,EX_10_1002_FES3_70289,1A_569539022,Germination Rate,Germination rate,Germination rate
+EXB040913,EX_10_1002_FES3_70289,1A_589050816,Germination Rate,Germination rate,Germination rate
+EXB040914,EX_10_1002_FES3_70289,1B_24998586,Germination Rate,Germination rate,Germination rate
+EXB040915,EX_10_1002_FES3_70289,1B_408078767,Germination Rate,Germination rate,Germination rate
+EXB040916,EX_10_1002_FES3_70289,1B_570924762,Germination Rate,Germination rate,Germination rate
+EXB040917,EX_10_1002_FES3_70289,1D_5576058,Germination Rate,Germination rate,Germination rate
+EXB040918,EX_10_1002_FES3_70289,1D_24108938,Germination Rate,Germination rate,Germination rate
+EXB040919,EX_10_1002_FES3_70289,1D_214080340,Germination Rate,Germination rate,Germination rate
+EXB040920,EX_10_1002_FES3_70289,1D_421455564,Germination Rate,Germination rate,Germination rate
+EXB040921,EX_10_1002_FES3_70289,1D_421455656,Germination Rate,Germination rate,Germination rate
+EXB040922,EX_10_1002_FES3_70289,2A_19227413,Germination Rate,Germination rate,Germination rate
+EXB040923,EX_10_1002_FES3_70289,2A_442342821,Germination Rate,Germination rate,Germination rate
+EXB040924,EX_10_1002_FES3_70289,2A_744081032,Germination Rate,Germination rate,Germination rate
+EXB040925,EX_10_1002_FES3_70289,2A_764628286,Germination Rate,Germination rate,Germination rate
+EXB040926,EX_10_1002_FES3_70289,2A_764628328,Germination Rate,Germination rate,Germination rate
+EXB040927,EX_10_1002_FES3_70289,2A_764628349,Germination Rate,Germination rate,Germination rate
+EXB040928,EX_10_1002_FES3_70289,2A_764628361,Germination Rate,Germination rate,Germination rate
+EXB040929,EX_10_1002_FES3_70289,2B_49513391,Germination Rate,Germination rate,Germination rate
+EXB040930,EX_10_1002_FES3_70289,2B_49513484,Germination Rate,Germination rate,Germination rate
+EXB040931,EX_10_1002_FES3_70289,2B_49513532,Germination Rate,Germination rate,Germination rate
+EXB040932,EX_10_1002_FES3_70289,2B_49850787,Germination Rate,Germination rate,Germination rate
+EXB040933,EX_10_1002_FES3_70289,2B_50634973,Germination Rate,Germination rate,Germination rate
+EXB040934,EX_10_1002_FES3_70289,2B_50635078,Germination Rate,Germination rate,Germination rate
+EXB040935,EX_10_1002_FES3_70289,2B_50635116,Germination Rate,Germination rate,Germination rate
+EXB040936,EX_10_1002_FES3_70289,2B_145785078,Germination Rate,Germination rate,Germination rate
+EXB040937,EX_10_1002_FES3_70289,2B_203030275,Germination Rate,Germination rate,Germination rate
+EXB040938,EX_10_1002_FES3_70289,2B_491592111,Germination Rate,Germination rate,Germination rate
+EXB040939,EX_10_1002_FES3_70289,2B_647020633,Germination Rate,Germination rate,Germination rate
+EXB040940,EX_10_1002_FES3_70289,2B_647056504,Germination Rate,Germination rate,Germination rate
+EXB040941,EX_10_1002_FES3_70289,2B_670605692,Germination Rate,Germination rate,Germination rate
+EXB040942,EX_10_1002_FES3_70289,2B_747283928,Germination Rate,Germination rate,Germination rate
+EXB040943,EX_10_1002_FES3_70289,2B_758752185,Germination Rate,Germination rate,Germination rate
+EXB040944,EX_10_1002_FES3_70289,2B_758752200,Germination Rate,Germination rate,Germination rate
+EXB040945,EX_10_1002_FES3_70289,2B_759623080,Germination Rate,Germination rate,Germination rate
+EXB040946,EX_10_1002_FES3_70289,2B_759623171,Germination Rate,Germination rate,Germination rate
+EXB040947,EX_10_1002_FES3_70289,2B_774668710,Germination Rate,Germination rate,Germination rate
+EXB040948,EX_10_1002_FES3_70289,2B_785978678,Germination Rate,Germination rate,Germination rate
+EXB040949,EX_10_1002_FES3_70289,2B_810603603,Germination Rate,Germination rate,Germination rate
+EXB040950,EX_10_1002_FES3_70289,2D_119578636,Germination Rate,Germination rate,Germination rate
+EXB040951,EX_10_1002_FES3_70289,2D_601951580,Germination Rate,Germination rate,Germination rate
+EXB040952,EX_10_1002_FES3_70289,2D_626323901,Germination Rate,Germination rate,Germination rate
+EXB040953,EX_10_1002_FES3_70289,2D_636322004,Germination Rate,Germination rate,Germination rate
+EXB040954,EX_10_1002_FES3_70289,3A_7364304,Germination Rate,Germination rate,Germination rate
+EXB040955,EX_10_1002_FES3_70289,3A_7364324,Germination Rate,Germination rate,Germination rate
+EXB040956,EX_10_1002_FES3_70289,3A_7714629,Germination Rate,Germination rate,Germination rate
+EXB040957,EX_10_1002_FES3_70289,3A_7714633,Germination Rate,Germination rate,Germination rate
+EXB040958,EX_10_1002_FES3_70289,3A_7714662,Germination Rate,Germination rate,Germination rate
+EXB040959,EX_10_1002_FES3_70289,3A_7981121,Germination Rate,Germination rate,Germination rate
+EXB040960,EX_10_1002_FES3_70289,3A_7981149,Germination Rate,Germination rate,Germination rate
+EXB040961,EX_10_1002_FES3_70289,3A_7981162,Germination Rate,Germination rate,Germination rate
+EXB040962,EX_10_1002_FES3_70289,3A_7981208,Germination Rate,Germination rate,Germination rate
+EXB040963,EX_10_1002_FES3_70289,3A_7981230,Germination Rate,Germination rate,Germination rate
+EXB040964,EX_10_1002_FES3_70289,3A_7981353,Germination Rate,Germination rate,Germination rate
+EXB040965,EX_10_1002_FES3_70289,3A_8348210,Germination Rate,Germination rate,Germination rate
+EXB040966,EX_10_1002_FES3_70289,3A_8348362,Germination Rate,Germination rate,Germination rate
+EXB040967,EX_10_1002_FES3_70289,3A_8348365,Germination Rate,Germination rate,Germination rate
+EXB040968,EX_10_1002_FES3_70289,3A_8348367,Germination Rate,Germination rate,Germination rate
+EXB040969,EX_10_1002_FES3_70289,3A_8348368,Germination Rate,Germination rate,Germination rate
+EXB040970,EX_10_1002_FES3_70289,3A_8764924,Germination Rate,Germination rate,Germination rate
+EXB040971,EX_10_1002_FES3_70289,3A_8765065,Germination Rate,Germination rate,Germination rate
+EXB040972,EX_10_1002_FES3_70289,3A_8765074,Germination Rate,Germination rate,Germination rate
+EXB040973,EX_10_1002_FES3_70289,3A_8765131,Germination Rate,Germination rate,Germination rate
+EXB040974,EX_10_1002_FES3_70289,3A_8765209,Germination Rate,Germination rate,Germination rate
+EXB040975,EX_10_1002_FES3_70289,3A_8941243,Germination Rate,Germination rate,Germination rate
+EXB040976,EX_10_1002_FES3_70289,3A_9263973,Germination Rate,Germination rate,Germination rate
+EXB040977,EX_10_1002_FES3_70289,3A_9538971,Germination Rate,Germination rate,Germination rate
+EXB040978,EX_10_1002_FES3_70289,3A_9538990,Germination Rate,Germination rate,Germination rate
+EXB040979,EX_10_1002_FES3_70289,3A_9618398,Germination Rate,Germination rate,Germination rate
+EXB040980,EX_10_1002_FES3_70289,3A_9618600,Germination Rate,Germination rate,Germination rate
+EXB040981,EX_10_1002_FES3_70289,3A_11953877,Germination Rate,Germination rate,Germination rate
+EXB040982,EX_10_1002_FES3_70289,3A_11953969,Germination Rate,Germination rate,Germination rate
+EXB040983,EX_10_1002_FES3_70289,3A_11954021,Germination Rate,Germination rate,Germination rate
+EXB040984,EX_10_1002_FES3_70289,3A_11954028,Germination Rate,Germination rate,Germination rate
+EXB040985,EX_10_1002_FES3_70289,3A_539175771,Germination Rate,Germination rate,Germination rate
+EXB040986,EX_10_1002_FES3_70289,3B_6375327,Germination Rate,Germination rate,Germination rate
+EXB040987,EX_10_1002_FES3_70289,3B_12350985,Germination Rate,Germination rate,Germination rate
+EXB040988,EX_10_1002_FES3_70289,3B_122609973,Germination Rate,Germination rate,Germination rate
+EXB040989,EX_10_1002_FES3_70289,3B_456341249,Germination Rate,Germination rate,Germination rate
+EXB040990,EX_10_1002_FES3_70289,3B_495025989,Germination Rate,Germination rate,Germination rate
+EXB040991,EX_10_1002_FES3_70289,3B_516514063,Germination Rate,Germination rate,Germination rate
+EXB040992,EX_10_1002_FES3_70289,3B_517978080,Germination Rate,Germination rate,Germination rate
+EXB040993,EX_10_1002_FES3_70289,3B_518279169,Germination Rate,Germination rate,Germination rate
+EXB040994,EX_10_1002_FES3_70289,3B_560183030,Germination Rate,Germination rate,Germination rate
+EXB040995,EX_10_1002_FES3_70289,3B_561373051,Germination Rate,Germination rate,Germination rate
+EXB040996,EX_10_1002_FES3_70289,3B_732963285,Germination Rate,Germination rate,Germination rate
+EXB040997,EX_10_1002_FES3_70289,3B_743915744,Germination Rate,Germination rate,Germination rate
+EXB040998,EX_10_1002_FES3_70289,3B_743915832,Germination Rate,Germination rate,Germination rate
+EXB040999,EX_10_1002_FES3_70289,3B_744139736,Germination Rate,Germination rate,Germination rate
+EXB041000,EX_10_1002_FES3_70289,3B_744969441,Germination Rate,Germination rate,Germination rate
+EXB041001,EX_10_1002_FES3_70289,3D_6975319,Germination Rate,Germination rate,Germination rate
+EXB041002,EX_10_1002_FES3_70289,3D_9726176,Germination Rate,Germination rate,Germination rate
+EXB041003,EX_10_1002_FES3_70289,3D_34452731,Germination Rate,Germination rate,Germination rate
+EXB041004,EX_10_1002_FES3_70289,3D_79813091,Germination Rate,Germination rate,Germination rate
+EXB041005,EX_10_1002_FES3_70289,3D_280621020,Germination Rate,Germination rate,Germination rate
+EXB041006,EX_10_1002_FES3_70289,4A_742742517,Germination Rate,Germination rate,Germination rate
+EXB041007,EX_10_1002_FES3_70289,4B_2972656,Germination Rate,Germination rate,Germination rate
+EXB041008,EX_10_1002_FES3_70289,4B_391606722,Germination Rate,Germination rate,Germination rate
+EXB041009,EX_10_1002_FES3_70289,4B_515613419,Germination Rate,Germination rate,Germination rate
+EXB041010,EX_10_1002_FES3_70289,4D_2424271,Germination Rate,Germination rate,Germination rate
+EXB041011,EX_10_1002_FES3_70289,4D_98884158,Germination Rate,Germination rate,Germination rate
+EXB041012,EX_10_1002_FES3_70289,4D_99510248,Germination Rate,Germination rate,Germination rate
+EXB041013,EX_10_1002_FES3_70289,4D_101108799,Germination Rate,Germination rate,Germination rate
+EXB041014,EX_10_1002_FES3_70289,4D_102919277,Germination Rate,Germination rate,Germination rate
+EXB041015,EX_10_1002_FES3_70289,4D_108507438,Germination Rate,Germination rate,Germination rate
+EXB041016,EX_10_1002_FES3_70289,4D_309939147,Germination Rate,Germination rate,Germination rate
+EXB041017,EX_10_1002_FES3_70289,4D_327396586,Germination Rate,Germination rate,Germination rate
+EXB041018,EX_10_1002_FES3_70289,4D_511396243,Germination Rate,Germination rate,Germination rate
+EXB041019,EX_10_1002_FES3_70289,4D_511396267,Germination Rate,Germination rate,Germination rate
+EXB041020,EX_10_1002_FES3_70289,4D_511396273,Germination Rate,Germination rate,Germination rate
+EXB041021,EX_10_1002_FES3_70289,4D_511396283,Germination Rate,Germination rate,Germination rate
+EXB041022,EX_10_1002_FES3_70289,4D_511396296,Germination Rate,Germination rate,Germination rate
+EXB041023,EX_10_1002_FES3_70289,5A_17668095,Germination Rate,Germination rate,Germination rate
+EXB041024,EX_10_1002_FES3_70289,5A_286206281,Germination Rate,Germination rate,Germination rate
+EXB041025,EX_10_1002_FES3_70289,5A_286206289,Germination Rate,Germination rate,Germination rate
+EXB041026,EX_10_1002_FES3_70289,5A_505499078,Germination Rate,Germination rate,Germination rate
+EXB041027,EX_10_1002_FES3_70289,5A_537628947,Germination Rate,Germination rate,Germination rate
+EXB041028,EX_10_1002_FES3_70289,5A_537659151,Germination Rate,Germination rate,Germination rate
+EXB041029,EX_10_1002_FES3_70289,5A_537749538,Germination Rate,Germination rate,Germination rate
+EXB041030,EX_10_1002_FES3_70289,5A_537749632,Germination Rate,Germination rate,Germination rate
+EXB041031,EX_10_1002_FES3_70289,5A_622858755,Germination Rate,Germination rate,Germination rate
+EXB041032,EX_10_1002_FES3_70289,5B_275265991,Germination Rate,Germination rate,Germination rate
+EXB041033,EX_10_1002_FES3_70289,5B_420588915,Germination Rate,Germination rate,Germination rate
+EXB041034,EX_10_1002_FES3_70289,5B_435014037,Germination Rate,Germination rate,Germination rate
+EXB041035,EX_10_1002_FES3_70289,5B_435020350,Germination Rate,Germination rate,Germination rate
+EXB041036,EX_10_1002_FES3_70289,5B_435020412,Germination Rate,Germination rate,Germination rate
+EXB041037,EX_10_1002_FES3_70289,5B_437270242,Germination Rate,Germination rate,Germination rate
+EXB041038,EX_10_1002_FES3_70289,5B_523707297,Germination Rate,Germination rate,Germination rate
+EXB041039,EX_10_1002_FES3_70289,5B_564003200,Germination Rate,Germination rate,Germination rate
+EXB041040,EX_10_1002_FES3_70289,5B_689303376,Germination Rate,Germination rate,Germination rate
+EXB041041,EX_10_1002_FES3_70289,5D_319429784,Germination Rate,Germination rate,Germination rate
+EXB041042,EX_10_1002_FES3_70289,5D_325621621,Germination Rate,Germination rate,Germination rate
+EXB041043,EX_10_1002_FES3_70289,5D_427469148,Germination Rate,Germination rate,Germination rate
+EXB041044,EX_10_1002_FES3_70289,5D_506466993,Germination Rate,Germination rate,Germination rate
+EXB041045,EX_10_1002_FES3_70289,5D_558931360,Germination Rate,Germination rate,Germination rate
+EXB041046,EX_10_1002_FES3_70289,5D_558933112,Germination Rate,Germination rate,Germination rate
+EXB041047,EX_10_1002_FES3_70289,5D_558933235,Germination Rate,Germination rate,Germination rate
+EXB041048,EX_10_1002_FES3_70289,5D_558933289,Germination Rate,Germination rate,Germination rate
+EXB041049,EX_10_1002_FES3_70289,5D_558949338,Germination Rate,Germination rate,Germination rate
+EXB041050,EX_10_1002_FES3_70289,5D_558950419,Germination Rate,Germination rate,Germination rate
+EXB041051,EX_10_1002_FES3_70289,6A_6629832,Germination Rate,Germination rate,Germination rate
+EXB041052,EX_10_1002_FES3_70289,6A_7322821,Germination Rate,Germination rate,Germination rate
+EXB041053,EX_10_1002_FES3_70289,6A_7322823,Germination Rate,Germination rate,Germination rate
+EXB041054,EX_10_1002_FES3_70289,6A_7322824,Germination Rate,Germination rate,Germination rate
+EXB041055,EX_10_1002_FES3_70289,6A_7322838,Germination Rate,Germination rate,Germination rate
+EXB041056,EX_10_1002_FES3_70289,6A_7322842,Germination Rate,Germination rate,Germination rate
+EXB041057,EX_10_1002_FES3_70289,6A_7322847,Germination Rate,Germination rate,Germination rate
+EXB041058,EX_10_1002_FES3_70289,6A_7322864,Germination Rate,Germination rate,Germination rate
+EXB041059,EX_10_1002_FES3_70289,6A_7322868,Germination Rate,Germination rate,Germination rate
+EXB041060,EX_10_1002_FES3_70289,6A_7322880,Germination Rate,Germination rate,Germination rate
+EXB041061,EX_10_1002_FES3_70289,6A_7322886,Germination Rate,Germination rate,Germination rate
+EXB041062,EX_10_1002_FES3_70289,6A_7322896,Germination Rate,Germination rate,Germination rate
+EXB041063,EX_10_1002_FES3_70289,6A_7322917,Germination Rate,Germination rate,Germination rate
+EXB041064,EX_10_1002_FES3_70289,6A_8010105,Germination Rate,Germination rate,Germination rate
+EXB041065,EX_10_1002_FES3_70289,6A_8017664,Germination Rate,Germination rate,Germination rate
+EXB041066,EX_10_1002_FES3_70289,6A_8118093,Germination Rate,Germination rate,Germination rate
+EXB041067,EX_10_1002_FES3_70289,6A_36533003,Germination Rate,Germination rate,Germination rate
+EXB041068,EX_10_1002_FES3_70289,6B_24937301,Germination Rate,Germination rate,Germination rate
+EXB041069,EX_10_1002_FES3_70289,6B_74181339,Germination Rate,Germination rate,Germination rate
+EXB041070,EX_10_1002_FES3_70289,6B_84360349,Germination Rate,Germination rate,Germination rate
+EXB041071,EX_10_1002_FES3_70289,6B_92319985,Germination Rate,Germination rate,Germination rate
+EXB041072,EX_10_1002_FES3_70289,6B_106055457,Germination Rate,Germination rate,Germination rate
+EXB041073,EX_10_1002_FES3_70289,6B_106055458,Germination Rate,Germination rate,Germination rate
+EXB041074,EX_10_1002_FES3_70289,6B_107784871,Germination Rate,Germination rate,Germination rate
+EXB041075,EX_10_1002_FES3_70289,6B_112245730,Germination Rate,Germination rate,Germination rate
+EXB041076,EX_10_1002_FES3_70289,6B_113948240,Germination Rate,Germination rate,Germination rate
+EXB041077,EX_10_1002_FES3_70289,6B_121287960,Germination Rate,Germination rate,Germination rate
+EXB041078,EX_10_1002_FES3_70289,6B_148707008,Germination Rate,Germination rate,Germination rate
+EXB041079,EX_10_1002_FES3_70289,6B_157995484,Germination Rate,Germination rate,Germination rate
+EXB041080,EX_10_1002_FES3_70289,6B_158662814,Germination Rate,Germination rate,Germination rate
+EXB041081,EX_10_1002_FES3_70289,6B_197099429,Germination Rate,Germination rate,Germination rate
+EXB041082,EX_10_1002_FES3_70289,6B_199091650,Germination Rate,Germination rate,Germination rate
+EXB041083,EX_10_1002_FES3_70289,6B_301305788,Germination Rate,Germination rate,Germination rate
+EXB041084,EX_10_1002_FES3_70289,6B_501450188,Germination Rate,Germination rate,Germination rate
+EXB041085,EX_10_1002_FES3_70289,6B_578248770,Germination Rate,Germination rate,Germination rate
+EXB041086,EX_10_1002_FES3_70289,6B_578808655,Germination Rate,Germination rate,Germination rate
+EXB041087,EX_10_1002_FES3_70289,6B_579029310,Germination Rate,Germination rate,Germination rate
+EXB041088,EX_10_1002_FES3_70289,6B_579500999,Germination Rate,Germination rate,Germination rate
+EXB041089,EX_10_1002_FES3_70289,6B_579501072,Germination Rate,Germination rate,Germination rate
+EXB041090,EX_10_1002_FES3_70289,6B_579523689,Germination Rate,Germination rate,Germination rate
+EXB041091,EX_10_1002_FES3_70289,6B_580364373,Germination Rate,Germination rate,Germination rate
+EXB041092,EX_10_1002_FES3_70289,6B_580912342,Germination Rate,Germination rate,Germination rate
+EXB041093,EX_10_1002_FES3_70289,6B_580912371,Germination Rate,Germination rate,Germination rate
+EXB041094,EX_10_1002_FES3_70289,6B_580912521,Germination Rate,Germination rate,Germination rate
+EXB041095,EX_10_1002_FES3_70289,6B_581839753,Germination Rate,Germination rate,Germination rate
+EXB041096,EX_10_1002_FES3_70289,6B_581847245,Germination Rate,Germination rate,Germination rate
+EXB041097,EX_10_1002_FES3_70289,6B_581847277,Germination Rate,Germination rate,Germination rate
+EXB041098,EX_10_1002_FES3_70289,6B_581864792,Germination Rate,Germination rate,Germination rate
+EXB041099,EX_10_1002_FES3_70289,6B_581907715,Germination Rate,Germination rate,Germination rate
+EXB041100,EX_10_1002_FES3_70289,6B_581985507,Germination Rate,Germination rate,Germination rate
+EXB041101,EX_10_1002_FES3_70289,6B_581985556,Germination Rate,Germination rate,Germination rate
+EXB041102,EX_10_1002_FES3_70289,6B_635804070,Germination Rate,Germination rate,Germination rate
+EXB041103,EX_10_1002_FES3_70289,6B_635804087,Germination Rate,Germination rate,Germination rate
+EXB041104,EX_10_1002_FES3_70289,6D_52125808,Germination Rate,Germination rate,Germination rate
+EXB041105,EX_10_1002_FES3_70289,6D_111037418,Germination Rate,Germination rate,Germination rate
+EXB041106,EX_10_1002_FES3_70289,6D_172816280,Germination Rate,Germination rate,Germination rate
+EXB041107,EX_10_1002_FES3_70289,6D_245909255,Germination Rate,Germination rate,Germination rate
+EXB041108,EX_10_1002_FES3_70289,6D_394396912,Germination Rate,Germination rate,Germination rate
+EXB041109,EX_10_1002_FES3_70289,6D_394396961,Germination Rate,Germination rate,Germination rate
+EXB041110,EX_10_1002_FES3_70289,6D_394396967,Germination Rate,Germination rate,Germination rate
+EXB041111,EX_10_1002_FES3_70289,6D_394396982,Germination Rate,Germination rate,Germination rate
+EXB041112,EX_10_1002_FES3_70289,7A_35470427,Germination Rate,Germination rate,Germination rate
+EXB041113,EX_10_1002_FES3_70289,7A_50164249,Germination Rate,Germination rate,Germination rate
+EXB041114,EX_10_1002_FES3_70289,7A_101810063,Germination Rate,Germination rate,Germination rate
+EXB041115,EX_10_1002_FES3_70289,7A_523206927,Germination Rate,Germination rate,Germination rate
+EXB041116,EX_10_1002_FES3_70289,7A_552530707,Germination Rate,Germination rate,Germination rate
+EXB041117,EX_10_1002_FES3_70289,7A_554251863,Germination Rate,Germination rate,Germination rate
+EXB041118,EX_10_1002_FES3_70289,7A_556459920,Germination Rate,Germination rate,Germination rate
+EXB041119,EX_10_1002_FES3_70289,7A_556969284,Germination Rate,Germination rate,Germination rate
+EXB041120,EX_10_1002_FES3_70289,7A_567121971,Germination Rate,Germination rate,Germination rate
+EXB041121,EX_10_1002_FES3_70289,7A_569897679,Germination Rate,Germination rate,Germination rate
+EXB041122,EX_10_1002_FES3_70289,7A_630939877,Germination Rate,Germination rate,Germination rate
+EXB041123,EX_10_1002_FES3_70289,7A_631207354,Germination Rate,Germination rate,Germination rate
+EXB041124,EX_10_1002_FES3_70289,7A_631387261,Germination Rate,Germination rate,Germination rate
+EXB041125,EX_10_1002_FES3_70289,7A_631638136,Germination Rate,Germination rate,Germination rate
+EXB041126,EX_10_1002_FES3_70289,7A_631988459,Germination Rate,Germination rate,Germination rate
+EXB041127,EX_10_1002_FES3_70289,7A_632212173,Germination Rate,Germination rate,Germination rate
+EXB041128,EX_10_1002_FES3_70289,7A_632212243,Germination Rate,Germination rate,Germination rate
+EXB041129,EX_10_1002_FES3_70289,7A_686589978,Germination Rate,Germination rate,Germination rate
+EXB041130,EX_10_1002_FES3_70289,7A_701201292,Germination Rate,Germination rate,Germination rate
+EXB041131,EX_10_1002_FES3_70289,7A_732938686,Germination Rate,Germination rate,Germination rate
+EXB041132,EX_10_1002_FES3_70289,7B_714195323,Germination Rate,Germination rate,Germination rate
+EXB041133,EX_10_1002_FES3_70289,7B_742364916,Germination Rate,Germination rate,Germination rate
+EXB041134,EX_10_1002_FES3_70289,7D_2842096,Germination Rate,Germination rate,Germination rate
+EXB041135,EX_10_1002_FES3_70289,7D_17911574,Germination Rate,Germination rate,Germination rate
+EXB041136,EX_10_1002_FES3_70289,7D_132577352,Germination Rate,Germination rate,Germination rate
+EXB041137,EX_10_1002_FES3_70289,7D_414187263,Germination Rate,Germination rate,Germination rate
+EXB041138,EX_10_1002_FES3_70289,7D_414187268,Germination Rate,Germination rate,Germination rate
+EXB041139,EX_10_1002_FES3_70289,7D_414187343,Germination Rate,Germination rate,Germination rate
+EXB041140,EX_10_1002_FES3_70289,7D_533020804,Germination Rate,Germination rate,Germination rate
+EXB041141,EX_10_1002_FES3_70289,7D_610172768,Germination Rate,Germination rate,Germination rate
+EXB041142,EX_10_1002_FES3_70289,7D_610172919,Germination Rate,Germination rate,Germination rate
+EXB041143,EX_10_1002_FES3_70289,7D_617905760,Germination Rate,Germination rate,Germination rate
+EXB041144,EX_10_1002_FES3_70289,7D_622044124,Germination Rate,Germination rate,Germination rate
+EXB009257,EX_10_1007_S00299_026_04014_1,AX-111473135,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),"Germination potential, drought resistance coefficient (GP-DRC)"
+EXB009281,EX_10_1007_S00299_026_04014_1,qDT-G4B.1,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009282,EX_10_1007_S00299_026_04014_1,AX-110012402,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009283,EX_10_1007_S00299_026_04014_1,AX-111699160,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009284,EX_10_1007_S00299_026_04014_1,AX-108933931,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009285,EX_10_1007_S00299_026_04014_1,AX-109018561,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009286,EX_10_1007_S00299_026_04014_1,AX-111497231,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009287,EX_10_1007_S00299_026_04014_1,AX-108764012,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009288,EX_10_1007_S00299_026_04014_1,AX-111167499,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009289,EX_10_1007_S00299_026_04014_1,AX-108819679,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009290,EX_10_1007_S00299_026_04014_1,AX-110467406,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009291,EX_10_1007_S00299_026_04014_1,AX-109003890,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009293,EX_10_1007_S00299_026_04014_1,AX-108998678,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009294,EX_10_1007_S00299_026_04014_1,AX-111099476,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009295,EX_10_1007_S00299_026_04014_1,AX-109303522,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009307,EX_10_1007_S00299_026_04014_1,AX-111289684,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),"Germination potential, drought resistance coefficient (GP-DRC)"
+EXB009308,EX_10_1007_S00299_026_04014_1,AX-109725811,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009309,EX_10_1007_S00299_026_04014_1,AX-111289684,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009310,EX_10_1007_S00299_026_04014_1,AX-111155692,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009311,EX_10_1007_S00299_026_04014_1,AX-111289684,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009312,EX_10_1007_S00299_026_04014_1,AX-111155692,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009313,EX_10_1007_S00299_026_04014_1,AX-111289684,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009314,EX_10_1007_S00299_026_04014_1,AX-111289684,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009315,EX_10_1007_S00299_026_04014_1,AX-109725811,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009316,EX_10_1007_S00299_026_04014_1,AX-110994460,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009317,EX_10_1007_S00299_026_04014_1,AX-109985361,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009318,EX_10_1007_S00299_026_04014_1,AX-111616351,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009319,EX_10_1007_S00299_026_04014_1,AX-111289684,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009320,EX_10_1007_S00299_026_04014_1,AX-111155692,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009339,EX_10_1007_S00299_026_04014_1,AX-111835857,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),"Germination potential, drought resistance coefficient (GP-DRC)"
+EXB009340,EX_10_1007_S00299_026_04014_1,AX-110044925,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),"Germination potential, drought resistance coefficient (GP-DRC)"
+EXB009341,EX_10_1007_S00299_026_04014_1,AX-111835857,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),"Germination potential, drought resistance coefficient (GP-DRC)"
+EXB009342,EX_10_1007_S00299_026_04014_1,AX-110044925,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),"Germination potential, drought resistance coefficient (GP-DRC)"
+EXB009343,EX_10_1007_S00299_026_04014_1,AX-110668007,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),"Germination potential, drought resistance coefficient (GP-DRC)"
+EXB009344,EX_10_1007_S00299_026_04014_1,AX-109323729,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),"Germination potential, drought resistance coefficient (GP-DRC)"
+EXB009345,EX_10_1007_S00299_026_04014_1,AX-111471260,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),"Germination potential, drought resistance coefficient (GP-DRC)"
+EXB009346,EX_10_1007_S00299_026_04014_1,AX-111835857,"Germination potential, drought resistance coefficient (GP-DRC)",Germination potential (drought coefficient),"Germination potential, drought resistance coefficient (GP-DRC)"
+EXB009347,EX_10_1007_S00299_026_04014_1,AX-109337137,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009348,EX_10_1007_S00299_026_04014_1,AX-111560296,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009349,EX_10_1007_S00299_026_04014_1,AX-110044925,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009350,EX_10_1007_S00299_026_04014_1,AX-109323729,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009351,EX_10_1007_S00299_026_04014_1,AX-111471260,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009352,EX_10_1007_S00299_026_04014_1,AX-109337137,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009353,EX_10_1007_S00299_026_04014_1,AX-110044925,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009354,EX_10_1007_S00299_026_04014_1,AX-109323729,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009355,EX_10_1007_S00299_026_04014_1,AX-111471260,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009356,EX_10_1007_S00299_026_04014_1,AX-109337137,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009357,EX_10_1007_S00299_026_04014_1,AX-111560296,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009358,EX_10_1007_S00299_026_04014_1,AX-111835857,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009359,EX_10_1007_S00299_026_04014_1,AX-110044925,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009360,EX_10_1007_S00299_026_04014_1,AX-110668007,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009361,EX_10_1007_S00299_026_04014_1,AX-109323729,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009362,EX_10_1007_S00299_026_04014_1,AX-111471260,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009402,EX_10_1007_S00299_026_04014_1,qDT-G6A,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009403,EX_10_1007_S00299_026_04014_1,AX-111172951,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009404,EX_10_1007_S00299_026_04014_1,AX-111172951,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009405,EX_10_1007_S00299_026_04014_1,AX-111611816,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009406,EX_10_1007_S00299_026_04014_1,AX-111529732,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009407,EX_10_1007_S00299_026_04014_1,AX-111529732,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009408,EX_10_1007_S00299_026_04014_1,AX-111529732,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009409,EX_10_1007_S00299_026_04014_1,AX-109337565,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009410,EX_10_1007_S00299_026_04014_1,AX-110611990,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009411,EX_10_1007_S00299_026_04014_1,AX-110611990,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009412,EX_10_1007_S00299_026_04014_1,AX-108967200,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009413,EX_10_1007_S00299_026_04014_1,AX-108967200,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009414,EX_10_1007_S00299_026_04014_1,AX-110961601,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009415,EX_10_1007_S00299_026_04014_1,AX-110961601,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009416,EX_10_1007_S00299_026_04014_1,AX-110961601,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009417,EX_10_1007_S00299_026_04014_1,AX-110012594,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009418,EX_10_1007_S00299_026_04014_1,AX-110089977,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009419,EX_10_1007_S00299_026_04014_1,AX-109981422,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009420,EX_10_1007_S00299_026_04014_1,AX-108996055,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009421,EX_10_1007_S00299_026_04014_1,AX-109302448,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009422,EX_10_1007_S00299_026_04014_1,AX-109302448,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009423,EX_10_1007_S00299_026_04014_1,AX-108780959,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009424,EX_10_1007_S00299_026_04014_1,AX-108780959,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009425,EX_10_1007_S00299_026_04014_1,AX-108780959,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009426,EX_10_1007_S00299_026_04014_1,AX-108878492,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009427,EX_10_1007_S00299_026_04014_1,AX-108878492,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009428,EX_10_1007_S00299_026_04014_1,AX-108878492,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009429,EX_10_1007_S00299_026_04014_1,AX-111167855,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009430,EX_10_1007_S00299_026_04014_1,AX-89497434,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009431,EX_10_1007_S00299_026_04014_1,AX-89497434,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009432,EX_10_1007_S00299_026_04014_1,AX-89497434,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009433,EX_10_1007_S00299_026_04014_1,AX-110591570,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009434,EX_10_1007_S00299_026_04014_1,AX-86173103,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009435,EX_10_1007_S00299_026_04014_1,AX-110992859,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009436,EX_10_1007_S00299_026_04014_1,AX-110992859,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009437,EX_10_1007_S00299_026_04014_1,AX-111172175,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009438,EX_10_1007_S00299_026_04014_1,AX-110949152,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009439,EX_10_1007_S00299_026_04014_1,AX-110391896,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009440,EX_10_1007_S00299_026_04014_1,AX-110948370,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009441,EX_10_1007_S00299_026_04014_1,AX-110505412,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009442,EX_10_1007_S00299_026_04014_1,AX-111727964,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009443,EX_10_1007_S00299_026_04014_1,AX-109378246,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009444,EX_10_1007_S00299_026_04014_1,AX-109320814,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009445,EX_10_1007_S00299_026_04014_1,AX-111509828,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009446,EX_10_1007_S00299_026_04014_1,AX-110367238,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009447,EX_10_1007_S00299_026_04014_1,AX-111258817,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009448,EX_10_1007_S00299_026_04014_1,AX-111067503,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009449,EX_10_1007_S00299_026_04014_1,AX-89742089,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009450,EX_10_1007_S00299_026_04014_1,AX-111455271,"Shoot length, drought resistance coefficient (SL-DRC)",Shoot length (drought coefficient),"Shoot length, drought resistance coefficient (SL-DRC)"
+EXB009456,EX_10_1007_S00299_026_04014_1,AX-111553486,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009457,EX_10_1007_S00299_026_04014_1,AX-109331583,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009458,EX_10_1007_S00299_026_04014_1,AX-110379151,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009459,EX_10_1007_S00299_026_04014_1,qDT-G6D.2,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009460,EX_10_1007_S00299_026_04014_1,AX-111038802,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB009461,EX_10_1007_S00299_026_04014_1,AX-109284437,"Germination rate, drought resistance coefficient (GR-DRC)",Germination rate (drought coefficient),"Germination rate, drought resistance coefficient (GR-DRC)"
+EXB089134,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Coleoptile length,Coleoptile length
+EXB089134,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Plant height,Plant height
+EXB089136,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Coleoptile length,Coleoptile length
+EXB089136,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Plant height,Plant height
+EXB089138,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Coleoptile length,Coleoptile length
+EXB089138,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Plant height,Plant height
+EXB089140,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Coleoptile length,Coleoptile length
+EXB089140,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Plant height,Plant height
+EXB089142,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Coleoptile length,Coleoptile length
+EXB089142,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Plant height,Plant height
+EXB089144,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Coleoptile length,Coleoptile length
+EXB089144,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Plant height,Plant height
+EXB089146,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Coleoptile length,Coleoptile length
+EXB089146,EX_10_1007_S10142_017_0563_Y,Cln-q1,"Coleoptile length, plant height",Plant height,Plant height
+EXB089122,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Coleoptile length,Coleoptile length
+EXB089122,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Plant height,Plant height
+EXB089122,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Lodging resistance,Lodging
+EXB089125,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Coleoptile length,Coleoptile length
+EXB089125,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Plant height,Plant height
+EXB089125,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Lodging resistance,Lodging
+EXB089128,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Coleoptile length,Coleoptile length
+EXB089128,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Plant height,Plant height
+EXB089128,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Lodging resistance,Lodging
+EXB089131,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Coleoptile length,Coleoptile length
+EXB089131,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Plant height,Plant height
+EXB089131,EX_10_1007_S10142_017_0563_Y,Rht-B1,"Coleoptile length, plant height, lodging",Lodging resistance,Lodging
+EXB084056,EX_10_1007_S10681_021_02778_Z,3A,Coleoptile length qCL,Coleoptile length,Coleoptile length
+EXB084053,EX_10_1007_S10681_021_02778_Z,qSE-3,Coleoptile length qCL,Coleoptile length,Coleoptile length
+EXB084054,EX_10_1007_S10681_021_02778_Z,qSE-4,Coleoptile length qCL,Coleoptile length,Coleoptile length
+EXB084055,EX_10_1007_S10681_021_02778_Z,7D,Coleoptile length qCL,Coleoptile length,Coleoptile length
+EXB019114,EX_10_1007_S42976_026_00842_9,T3_5050383,Germination percentage,Germination percentage,Germination percentage
+EXB019110,EX_10_1007_S42976_026_00842_9,T4_3022857,Germination percentage,Germination percentage,Germination percentage
+EXB019150,EX_10_1007_S42976_026_00842_9,T4_3022857,Germination percentage,Germination percentage,Germination percentage
+EXB019111,EX_10_1007_S42976_026_00842_9,T5_101439365,Germination percentage,Germination percentage,Germination percentage
+EXB019115,EX_10_1007_S42976_026_00842_9,T5_2281354,Germination percentage,Germination percentage,Germination percentage
+EXB019151,EX_10_1007_S42976_026_00842_9,T5_1229803,Germination percentage,Germination percentage,Germination percentage
+EXB019112,EX_10_1007_S42976_026_00842_9,T7_1112653,Germination percentage,Germination percentage,Germination percentage
+EXB019113,EX_10_1007_S42976_026_00842_9,T7_2257876,Germination percentage,Germination percentage,Germination percentage
+EXB019152,EX_10_1007_S42976_026_00842_9,T7_101276598,Germination percentage,Germination percentage,Germination percentage
+EXB035845,EX_10_3390_IJMS21072372,QGr_S2.NIAB-1B.2,Germination under control conditions,Germination percentage,Germination percentage under control conditions
+EXB035848,EX_10_3390_IJMS21072372,QGrD_S1.NIAB-4Baa,Germination under drought,Germination percentage under drought,Germination percentage under drought
+EXB035849,EX_10_3390_IJMS21072372,QGr_S1.NIAB-5A.1,Germination under control conditions,Germination percentage,Germination percentage under control conditions
+EXB035850,EX_10_3390_IJMS21072372,QGr_S1.NIAB-5A.2hh,Germination under control conditions,Germination percentage,Germination percentage under control conditions
+EXB035851,EX_10_3390_IJMS21072372,QGrD_S1.NIAB-5B,Germination under drought,Germination percentage under drought,Germination percentage under drought
+EXB035852,EX_10_3390_IJMS21072372,QGrD_S2.NIAB-5B.1nn,Germination under drought,Germination percentage under drought,Germination percentage under drought
+EXB035853,EX_10_3390_IJMS21072372,QRGr_S2.NIAB-5B.1nn,Relative germination,Relative germination (drought to control),Relative germination
+EXB035854,EX_10_3390_IJMS21072372,QGrD_S2.NIAB-5B.2,Germination under drought,Germination percentage under drought,Germination percentage under drought
+EXB035855,EX_10_3390_IJMS21072372,QGrD_S2.NIAB-5B.3pp,Germination under drought,Germination percentage under drought,Germination percentage under drought
+EXB035856,EX_10_3390_IJMS21072372,QRGr_S2.NIAB-5B.2pp,Relative germination,Relative germination (drought to control),Relative germination
+EXB035857,EX_10_3390_IJMS21072372,QGr_S2.NIAB-6B,Germination under control conditions,Germination percentage,Germination percentage under control conditions
+EXB035858,EX_10_3390_IJMS21072372,QGr_S1.NIAB-6B.1rr,Germination under control conditions,Germination percentage,Germination percentage under control conditions
+EXB035859,EX_10_3390_IJMS21072372,QGr_S1.NIAB-6B.2,Germination under control conditions,Germination percentage,Germination percentage under control conditions
+EXB035860,EX_10_3390_IJMS21072372,QRGr_S1.NIAB-7B,Relative germination,Relative germination (drought to control),Relative germination
+GM-00934,GM_Genome2026b,Peak SNP AX-94434302 (SL),Shoot length (coleoptile length),Shoot length,Shoot length (coleoptile length)
+GM-00936,GM_Genome2026b,SL LD Block 1,Shoot length (coleoptile length),Shoot length,Shoot length (coleoptile length)
+GM-00937,GM_Genome2026b,SL LD Block 2,Shoot length (coleoptile length),Shoot length,Shoot length (coleoptile length)
+GM-00938,GM_Genome2026b,Shared SL + RL core LD block,Shoot length and primary root length (shared),Shoot length,Shoot length
+GM-00938,GM_Genome2026b,Shared SL + RL core LD block,Shoot length and primary root length (shared),Primary root length,Primary root length
+SX-04055,SX_034,S1A_297737912,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04056,SX_034,S1A_38715697,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04057,SX_034,S1A_535882220,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04058,SX_034,S1A_539602166,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04059,SX_034,S1B_629844888,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04060,SX_034,S1B_679383883,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04061,SX_034,S1D_50023619,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04062,SX_034,S1D_68886298,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04063,SX_034,S2A_102050091,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04064,SX_034,S2A_540049238,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04065,SX_034,S2A_605310547,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04066,SX_034,S2A_605598902,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04067,SX_034,S2A_705340949,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04068,SX_034,S2A_711856698,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04069,SX_034,S2A_719360738,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04070,SX_034,S2A_748461724,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04071,SX_034,S2A_751097199,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04072,SX_034,S2A_759822998,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04073,SX_034,S2B_13271813,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04074,SX_034,S2B_301162652,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04075,SX_034,S2B_403420819,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04076,SX_034,S2B_706703362,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04077,SX_034,S2B_789673174,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04078,SX_034,S2B_789673192,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04079,SX_034,S2D_533165857,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04080,SX_034,S3A_15958858,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04081,SX_034,S3A_625236844,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04082,SX_034,S3A_737479165,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04083,SX_034,S3B_683046369,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04084,SX_034,S3B_696329092,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04085,SX_034,S3B_707906604,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04086,SX_034,S3B_713887179,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04087,SX_034,S3B_752000980,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04088,SX_034,S3B_787474076,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04089,SX_034,S3D_551271772,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04090,SX_034,S4D_310458858,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04091,SX_034,S4D_453332016,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04092,SX_034,S5A_20846922,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04093,SX_034,S5A_30842348,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04094,SX_034,S5A_473306956,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04095,SX_034,S5A_473308494,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04096,SX_034,S5A_473321220,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04097,SX_034,S5A_473407357,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04098,SX_034,S5A_473644518,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04099,SX_034,S5A_512259045,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04100,SX_034,S5A_512394193,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04101,SX_034,S5A_512394234,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04102,SX_034,S5A_512599946,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04103,SX_034,S5A_512767007,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04104,SX_034,S5A_513404692,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04105,SX_034,S5A_514092714,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04106,SX_034,S5A_514260464,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04107,SX_034,S5A_514279902,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04108,SX_034,S5A_514279958,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04109,SX_034,S5A_514296253,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04110,SX_034,S5A_514296259,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04111,SX_034,S5A_514296299,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04112,SX_034,S5A_514408271,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04113,SX_034,S5A_519892082,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04114,SX_034,S5A_520532187,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04115,SX_034,S5A_522153944,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04116,SX_034,S5A_522153953,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04117,SX_034,S5A_523025549,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04118,SX_034,S5A_523147137,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04119,SX_034,S5A_523760201,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04120,SX_034,S5A_535147597,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04121,SX_034,S5A_537252134,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04122,SX_034,S5A_55384623,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04123,SX_034,S5A_567120912,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04124,SX_034,S5A_698370154,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04125,SX_034,S5A_708289985,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04126,SX_034,S5B_38519185,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04127,SX_034,S5B_491273019,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04128,SX_034,S5B_564205236,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04129,SX_034,S5B_688707978,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04130,SX_034,S5B_712437309,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04131,SX_034,S5D_424319010,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04132,SX_034,S5D_431971681,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04133,SX_034,S6A_3238494,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04134,SX_034,S6A_595578858,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04135,SX_034,S6B_198974721,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04136,SX_034,S6B_313149333,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04137,SX_034,S6B_422353914,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04138,SX_034,S6B_567777220,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04139,SX_034,S6B_646439562,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04140,SX_034,S6B_658652657,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04141,SX_034,S6B_669882558,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04142,SX_034,S6B_710149895,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04143,SX_034,S6B_715854351,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04144,SX_034,S6D_450973138,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04145,SX_034,S6D_460859615,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04146,SX_034,S7A_200608115,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04147,SX_034,S7A_39140977,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04148,SX_034,S7A_82946533,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04149,SX_034,S7B_109677520,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04150,SX_034,S7B_33921423,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04151,SX_034,S7B_636429099,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04152,SX_034,S7B_663828256,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04153,SX_034,S7B_663828309,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04154,SX_034,S7B_663828323,Seedling emergence from deep sowing,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04155,SX_034,S7B_665706657,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04156,SX_034,S7D_104575972,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04157,SX_034,S7D_2880806,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-04159,SX_034,S1A_38715697,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04159,SX_034,S1A_38715697,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04160,SX_034,S1A_469500178,Multi-trait association (COM),Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04160,SX_034,S1A_469500178,Multi-trait association (COM),Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04161,SX_034,S1A_535882220,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04161,SX_034,S1A_535882220,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04162,SX_034,S1D_374470611,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04162,SX_034,S1D_374470611,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04163,SX_034,S1D_374470611,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04163,SX_034,S1D_374470611,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04164,SX_034,S2A_605310547,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04164,SX_034,S2A_605310547,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04165,SX_034,S2A_605310547,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04165,SX_034,S2A_605310547,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04166,SX_034,S2A_706756678,Multi-trait association (FULL),Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04166,SX_034,S2A_706756678,Multi-trait association (FULL),Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04167,SX_034,S2B_236592800,Multi-trait association (FULL),Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04167,SX_034,S2B_236592800,Multi-trait association (FULL),Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04168,SX_034,S2B_244937325,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04168,SX_034,S2B_244937325,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04169,SX_034,S2B_244937325,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04169,SX_034,S2B_244937325,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04170,SX_034,S2B_245172701,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04170,SX_034,S2B_245172701,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04171,SX_034,S2B_245172701,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04171,SX_034,S2B_245172701,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04172,SX_034,S2B_249191773,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04172,SX_034,S2B_249191773,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04173,SX_034,S2B_249191773,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04173,SX_034,S2B_249191773,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04174,SX_034,S2B_301162652,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04174,SX_034,S2B_301162652,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04175,SX_034,S2B_301162652,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04176,SX_034,S2B_301162652,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04176,SX_034,S2B_301162652,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04177,SX_034,S2B_789673174,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04177,SX_034,S2B_789673174,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04178,SX_034,S2B_789673174,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04178,SX_034,S2B_789673174,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04179,SX_034,S2B_789673192,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04179,SX_034,S2B_789673192,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04180,SX_034,S2B_789673192,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04180,SX_034,S2B_789673192,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04181,SX_034,S4A_494037299,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04181,SX_034,S4A_494037299,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04182,SX_034,S4A_494037299,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04182,SX_034,S4A_494037299,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04183,SX_034,S4D_506349417,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04183,SX_034,S4D_506349417,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04184,SX_034,S4D_506349417,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04184,SX_034,S4D_506349417,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04185,SX_034,S4D_506383558,Multi-trait association (COM),Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04185,SX_034,S4D_506383558,Multi-trait association (COM),Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04186,SX_034,S5A_20188656,Multi-trait association (COM),Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04186,SX_034,S5A_20188656,Multi-trait association (COM),Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04187,SX_034,S5A_20846922,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04187,SX_034,S5A_20846922,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04188,SX_034,S5A_20846922,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04188,SX_034,S5A_20846922,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04189,SX_034,S5A_20994201,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04189,SX_034,S5A_20994201,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04190,SX_034,S5A_20994201,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04190,SX_034,S5A_20994201,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04191,SX_034,S5A_20994259,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04191,SX_034,S5A_20994259,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04192,SX_034,S5A_20994259,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04192,SX_034,S5A_20994259,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04193,SX_034,S5A_22606162,Multi-trait association (COM),Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04193,SX_034,S5A_22606162,Multi-trait association (COM),Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04194,SX_034,S5A_27235188,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04194,SX_034,S5A_27235188,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04195,SX_034,S5A_27235188,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04195,SX_034,S5A_27235188,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04196,SX_034,S5A_27509872,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04196,SX_034,S5A_27509872,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04197,SX_034,S5A_27509872,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04197,SX_034,S5A_27509872,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04198,SX_034,S5A_27916538,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04198,SX_034,S5A_27916538,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04199,SX_034,S5A_27916538,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04199,SX_034,S5A_27916538,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04200,SX_034,S5A_28286256,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04200,SX_034,S5A_28286256,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04201,SX_034,S5A_28286256,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04201,SX_034,S5A_28286256,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04202,SX_034,S5A_34107500,Multi-trait association (FULL),Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04202,SX_034,S5A_34107500,Multi-trait association (FULL),Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04203,SX_034,S5A_463766599,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04203,SX_034,S5A_463766599,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04204,SX_034,S5A_463766599,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04204,SX_034,S5A_463766599,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04205,SX_034,S5A_466575972,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04205,SX_034,S5A_466575972,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04206,SX_034,S5A_466575972,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04206,SX_034,S5A_466575972,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04207,SX_034,S5A_471467164,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04207,SX_034,S5A_471467164,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04208,SX_034,S5A_471467164,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04208,SX_034,S5A_471467164,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04209,SX_034,S5A_473306956,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04209,SX_034,S5A_473306956,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04210,SX_034,S5A_473306956,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04210,SX_034,S5A_473306956,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04211,SX_034,S5A_473308494,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04211,SX_034,S5A_473308494,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04212,SX_034,S5A_473308494,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04212,SX_034,S5A_473308494,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04213,SX_034,S5A_473321220,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04213,SX_034,S5A_473321220,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04214,SX_034,S5A_473321220,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04214,SX_034,S5A_473321220,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04215,SX_034,S5A_473407357,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04215,SX_034,S5A_473407357,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04216,SX_034,S5A_473407357,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04216,SX_034,S5A_473407357,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04217,SX_034,S5A_473644518,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04217,SX_034,S5A_473644518,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04218,SX_034,S5A_473644518,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04218,SX_034,S5A_473644518,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04219,SX_034,S5A_503231244,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04219,SX_034,S5A_503231244,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04220,SX_034,S5A_503231244,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04220,SX_034,S5A_503231244,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04221,SX_034,S5A_503873008,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04221,SX_034,S5A_503873008,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04222,SX_034,S5A_503873008,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04222,SX_034,S5A_503873008,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04223,SX_034,S5A_511959063,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04223,SX_034,S5A_511959063,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04224,SX_034,S5A_511959063,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04224,SX_034,S5A_511959063,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04225,SX_034,S5A_511963647,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04225,SX_034,S5A_511963647,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04226,SX_034,S5A_511963647,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04226,SX_034,S5A_511963647,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04227,SX_034,S5A_512259045,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04227,SX_034,S5A_512259045,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04228,SX_034,S5A_512259045,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04229,SX_034,S5A_512259045,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04229,SX_034,S5A_512259045,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04230,SX_034,S5A_512394193,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04230,SX_034,S5A_512394193,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04231,SX_034,S5A_512394193,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04231,SX_034,S5A_512394193,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04232,SX_034,S5A_512394234,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04232,SX_034,S5A_512394234,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04233,SX_034,S5A_512394234,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04233,SX_034,S5A_512394234,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04234,SX_034,S5A_512599946,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04234,SX_034,S5A_512599946,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04235,SX_034,S5A_512599946,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04235,SX_034,S5A_512599946,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04236,SX_034,S5A_512767007,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04236,SX_034,S5A_512767007,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04237,SX_034,S5A_512767007,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04238,SX_034,S5A_512767007,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04238,SX_034,S5A_512767007,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04239,SX_034,S5A_513404692,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04239,SX_034,S5A_513404692,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04240,SX_034,S5A_513404692,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04241,SX_034,S5A_513404692,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04241,SX_034,S5A_513404692,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04242,SX_034,S5A_514092714,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04242,SX_034,S5A_514092714,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04243,SX_034,S5A_514092714,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04244,SX_034,S5A_514092714,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04244,SX_034,S5A_514092714,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04245,SX_034,S5A_514260464,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04245,SX_034,S5A_514260464,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04246,SX_034,S5A_514260464,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04247,SX_034,S5A_514260464,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04247,SX_034,S5A_514260464,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04248,SX_034,S5A_514279902,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04248,SX_034,S5A_514279902,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04249,SX_034,S5A_514279902,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04250,SX_034,S5A_514279902,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04250,SX_034,S5A_514279902,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04251,SX_034,S5A_514279958,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04251,SX_034,S5A_514279958,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04252,SX_034,S5A_514279958,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04253,SX_034,S5A_514279958,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04253,SX_034,S5A_514279958,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04254,SX_034,S5A_514296253,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04254,SX_034,S5A_514296253,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04255,SX_034,S5A_514296253,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04256,SX_034,S5A_514296253,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04256,SX_034,S5A_514296253,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04257,SX_034,S5A_514296259,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04257,SX_034,S5A_514296259,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04258,SX_034,S5A_514296259,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04259,SX_034,S5A_514296259,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04259,SX_034,S5A_514296259,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04260,SX_034,S5A_514296299,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04260,SX_034,S5A_514296299,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04261,SX_034,S5A_514296299,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04261,SX_034,S5A_514296299,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04262,SX_034,S5A_514408271,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04262,SX_034,S5A_514408271,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04263,SX_034,S5A_514408271,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04264,SX_034,S5A_514408271,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04264,SX_034,S5A_514408271,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04265,SX_034,S5A_517250500,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04265,SX_034,S5A_517250500,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04266,SX_034,S5A_517250500,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04266,SX_034,S5A_517250500,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04267,SX_034,S5A_519892082,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04267,SX_034,S5A_519892082,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04268,SX_034,S5A_519892082,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04269,SX_034,S5A_519892082,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04269,SX_034,S5A_519892082,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04270,SX_034,S5A_520532187,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04270,SX_034,S5A_520532187,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04271,SX_034,S5A_520532187,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04272,SX_034,S5A_520532187,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04272,SX_034,S5A_520532187,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04273,SX_034,S5A_521475401,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04273,SX_034,S5A_521475401,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04274,SX_034,S5A_521475401,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04274,SX_034,S5A_521475401,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04275,SX_034,S5A_522153944,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04275,SX_034,S5A_522153944,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04276,SX_034,S5A_522153944,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04277,SX_034,S5A_522153944,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04277,SX_034,S5A_522153944,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04278,SX_034,S5A_522153953,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04278,SX_034,S5A_522153953,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04279,SX_034,S5A_522153953,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04280,SX_034,S5A_522153953,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04280,SX_034,S5A_522153953,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04281,SX_034,S5A_523025549,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04281,SX_034,S5A_523025549,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04282,SX_034,S5A_523025549,"Seedling emergence, trait-specific effect in the multi-trait model (EM)",Seedling emergence from deep sowing,"Seedling emergence, trait-specific effect in the multi-trait model (EM)"
+SX-04283,SX_034,S5A_523025549,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04283,SX_034,S5A_523025549,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04284,SX_034,S5A_523147137,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04284,SX_034,S5A_523147137,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04285,SX_034,S5A_523147137,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04285,SX_034,S5A_523147137,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04286,SX_034,S5A_523760201,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04286,SX_034,S5A_523760201,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04287,SX_034,S5A_523760201,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04287,SX_034,S5A_523760201,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04288,SX_034,S5A_529809841,Multi-trait association (FULL),Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04288,SX_034,S5A_529809841,Multi-trait association (FULL),Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04289,SX_034,S5A_535147597,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04289,SX_034,S5A_535147597,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04290,SX_034,S5A_535147597,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04290,SX_034,S5A_535147597,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04291,SX_034,S5A_537252134,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04291,SX_034,S5A_537252134,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04292,SX_034,S5A_537252134,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04292,SX_034,S5A_537252134,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04293,SX_034,S5A_567120912,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04293,SX_034,S5A_567120912,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04294,SX_034,S5A_567120912,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04294,SX_034,S5A_567120912,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04295,SX_034,S5B_304818833,Multi-trait association (COM),Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04295,SX_034,S5B_304818833,Multi-trait association (COM),Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04296,SX_034,S5B_491273019,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04296,SX_034,S5B_491273019,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04297,SX_034,S5B_491273019,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04297,SX_034,S5B_491273019,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04298,SX_034,S5B_696647050,Multi-trait association (FULL),Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04298,SX_034,S5B_696647050,Multi-trait association (FULL),Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04300,SX_034,S6B_715854351,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04300,SX_034,S6B_715854351,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04301,SX_034,S6B_715854351,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04301,SX_034,S6B_715854351,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04302,SX_034,S6D_417061667,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04302,SX_034,S6D_417061667,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04303,SX_034,S6D_417061667,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04303,SX_034,S6D_417061667,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04304,SX_034,S7A_707979819,Multi-trait association (COM),Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04304,SX_034,S7A_707979819,Multi-trait association (COM),Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04305,SX_034,S7A_707979822,Multi-trait association (COM),Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04305,SX_034,S7A_707979822,Multi-trait association (COM),Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04306,SX_034,S7A_709788830,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04306,SX_034,S7A_709788830,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04307,SX_034,S7A_709788830,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04307,SX_034,S7A_709788830,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04308,SX_034,S7A_709788853,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04308,SX_034,S7A_709788853,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04309,SX_034,S7A_709788853,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04309,SX_034,S7A_709788853,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04310,SX_034,S7A_709788859,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04310,SX_034,S7A_709788859,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04311,SX_034,S7A_709788859,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04311,SX_034,S7A_709788859,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04312,SX_034,S7B_584644006,Multi-trait association (COM),Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04312,SX_034,S7B_584644006,Multi-trait association (COM),Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04313,SX_034,S7B_663828256,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04313,SX_034,S7B_663828256,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04314,SX_034,S7B_663828256,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04314,SX_034,S7B_663828256,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04315,SX_034,S7B_663828309,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04315,SX_034,S7B_663828309,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04316,SX_034,S7B_663828309,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04316,SX_034,S7B_663828309,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04317,SX_034,S7B_663828323,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04317,SX_034,S7B_663828323,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04318,SX_034,S7B_663828323,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04318,SX_034,S7B_663828323,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-04319,SX_034,S7D_484721428,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait common-effect test (COM)"
+SX-04319,SX_034,S7D_484721428,"Seedling emergence and coleoptile length, multi-trait common-effect test (COM)",Coleoptile length,"Coleoptile length, multi-trait common-effect test (COM)"
+SX-04320,SX_034,S7D_484721428,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Seedling emergence from deep sowing,"Seedling emergence, multi-trait full-model test (FULL)"
+SX-04320,SX_034,S7D_484721428,"Seedling emergence and coleoptile length, multi-trait full-model test (FULL)",Coleoptile length,"Coleoptile length, multi-trait full-model test (FULL)"
+SX-060001,SX_034,SUN_30130492,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-060002,SX_034,SUN_30130534,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-060003,SX_034,SUN_30130578,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
+SX-060004,SX_034,SUN_84017696,Seedling emergence from deep planting,Seedling emergence from deep sowing,Seedling emergence from deep sowing
