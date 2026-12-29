@@ -14,7 +14,7 @@ Method (same rules as rounds 1-3): the one trait each paper states for a locus; 
 4. Fast bundles rebuilt from a seed-path dump (`curation/fastload_dec2026/`), page verified: 160,024 records, Meta-QTL 1,030 clusters
    from 12,899 loci and Meta-GWAS 1,628 regions (both unchanged), no page errors.
 
-Result: 625 records specified (batch 1: 373 in 14 papers; batch 2: 252 in 31 papers), 61 new one-trait classes (44 + 17), no records
+Result: 625 records specified (batch 1: 373 in 14 papers; batch 2: 252 in 24 papers), 61 new one-trait classes (44 + 17), no records
 added or removed. Records still in the five classes: 5,257 (`records_still_general_after_r4.csv`), of which about 1,000 have coded
 names whose paper has no definition we could read (no text on the Mac, or abbreviations the paper does not define) and the rest are
 marker-named GWAS rows whose trait is in a table that has to be read paper by paper.
