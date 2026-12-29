@@ -1,266 +1,308 @@
 Atlas id,Locus,Source,Atlas class,Trait as read,Second check
-DX-03510,QBran.mna-1B.1,DX_WB_B22_1075,Bran weight,weight of bran,locus name carries the code Bran
-DX-03511,QBran.mna-1B.2,DX_WB_B22_1075,Bran weight,weight of bran,locus name carries the code Bran
-DX-03512,QBran.mna-2D,DX_WB_B22_1075,Bran weight,weight of bran,locus name carries the code Bran
-DX-03513,QBran.mna-5B,DX_WB_B22_1075,Bran weight,weight of bran,locus name carries the code Bran
-DX-03514,QBran.mna-5D,DX_WB_B22_1075,Bran weight,weight of bran,locus name carries the code Bran
-DX-03515,QShorts.mna-5B,DX_WB_B22_1075,Shorts weight,weight of shorts,locus name carries the code Shorts
-DX-03517,QFyld.mna-5B,DX_WB_B22_1075,Flour yield,flour yield (Fyld),locus name carries the code Fyld
-DX-03518,QFyld.mna-5D,DX_WB_B22_1075,Flour yield,flour yield (Fyld),locus name carries the code Fyld
-DX-03520,QFpc.mna-2B,DX_WB_B22_1075,Flour protein content,flour protein content (Fpc),locus name carries the code Fpc
-DX-03521,QFpc.mna-5A,DX_WB_B22_1075,Flour protein content,flour protein content (Fpc),locus name carries the code Fpc
-DX-03522,QFpc.mna-6D,DX_WB_B22_1075,Flour protein content,flour protein content (Fpc),locus name carries the code Fpc
-DX-03524,QFash.mna-4A,DX_WB_B22_1075,Flour ash content,flour ash content (Fash),locus name carries the code Fash
-DX-03525,QFash.mna-4B,DX_WB_B22_1075,Flour ash content,flour ash content (Fash),locus name carries the code Fash
-DX-03526,QFash.mna-5A,DX_WB_B22_1075,Flour ash content,flour ash content (Fash),locus name carries the code Fash
-DX-03527,QFash.mna-5D,DX_WB_B22_1075,Flour ash content,flour ash content (Fash),locus name carries the code Fash
-DX-03528,QFash.mna-7B,DX_WB_B22_1075,Flour ash content,flour ash content (Fash),locus name carries the code Fash
-DX-03746,QGft.crc-2D,DX_WB_B23_1116,Grain filling period,grain filling time (Gft),locus name carries the code Gft
-DX-03747,QGft.crc-3A,DX_WB_B23_1116,Grain filling period,grain filling time (Gft),locus name carries the code Gft
-DX-03748,QGft.crc-5A,DX_WB_B23_1116,Grain filling period,grain filling time (Gft),locus name carries the code Gft
-DX-03749,QGft.crc-5B,DX_WB_B23_1116,Grain filling period,grain filling time (Gft),locus name carries the code Gft
-DX-03750,QHdg.crc-1B,DX_WB_B23_1116,Days to heading,days to heading (Hdg),locus name carries the code Hdg
-DX-03751,QHdg.crc-2D,DX_WB_B23_1116,Days to heading,days to heading (Hdg),locus name carries the code Hdg
-DX-03752,QHdg.crc-3A,DX_WB_B23_1116,Days to heading,days to heading (Hdg),locus name carries the code Hdg
-DX-03753,QHdg.crc-5A,DX_WB_B23_1116,Days to heading,days to heading (Hdg),locus name carries the code Hdg
-DX-03754,QHdg.crc-6B,DX_WB_B23_1116,Days to heading,days to heading (Hdg),locus name carries the code Hdg
-DX-03755,QHdg.crc-7B,DX_WB_B23_1116,Days to heading,days to heading (Hdg),locus name carries the code Hdg
-DX-03756,QHdg.crc-7D,DX_WB_B23_1116,Days to heading,days to heading (Hdg),locus name carries the code Hdg
-DX-03868,QGC-W.caas-7AL,DX_WB_B26_1240,Crop ground cover,ground cover (GC),locus name carries the code GC
-DX-03869,QGC-W.caas-2BL,DX_WB_B26_1240,Crop ground cover,ground cover (GC),locus name carries the code GC
-DX-03870,QGC-S.caas-3AS,DX_WB_B26_1240,Crop ground cover,ground cover (GC),locus name carries the code GC
-DX-03872,QGC-W.caas-7AL,DX_WB_B26_1240,Crop ground cover,ground cover (GC),locus name carries the code GC
-DX-03873,QGC-W.caas-3DL,DX_WB_B26_1240,Crop ground cover,ground cover (GC),locus name carries the code GC
-DX-03874,QGC-S.caas-3AS,DX_WB_B26_1240,Crop ground cover,ground cover (GC),locus name carries the code GC
-DX-03875,QGC-S.caas-7AS,DX_WB_B26_1240,Crop ground cover,ground cover (GC),locus name carries the code GC
-DX-03876,QGC-S.caas-1BS,DX_WB_B26_1240,Crop ground cover,ground cover (GC),locus name carries the code GC
-DX-03886,QCTD-A.caas-2AL,DX_WB_B26_1240,Canopy temperature depression,canopy temperature depression (CTD),locus name carries the code CTD
-DX-03887,QCTD-A.caas-3BL,DX_WB_B26_1240,Canopy temperature depression,canopy temperature depression (CTD),locus name carries the code CTD
-DX-03888,QCTD-A.caas-5BS,DX_WB_B26_1240,Canopy temperature depression,canopy temperature depression (CTD),locus name carries the code CTD
-DX-03889,QCTD-A.caas-6BL,DX_WB_B26_1240,Canopy temperature depression,canopy temperature depression (CTD),locus name carries the code CTD
-DX-03891,QCTD-10.caas-4AS,DX_WB_B26_1240,Canopy temperature depression,canopy temperature depression (CTD),locus name carries the code CTD
-DX-03892,QCTD-10.caas-5BS,DX_WB_B26_1240,Canopy temperature depression,canopy temperature depression (CTD),locus name carries the code CTD
+DX-12054,QTOT-AX.caas-1B,DX_WB_B18_0882,Total grain arabinoxylan content,total arabinoxylans (TOT-AX) in grain,locus name carries the code TOT
+DX-12055,QTOT-AX.caas-4B,DX_WB_B18_0882,Total grain arabinoxylan content,total arabinoxylans (TOT-AX) in grain,locus name carries the code TOT
+DX-12056,QTOT-AX.caas-5B,DX_WB_B18_0882,Total grain arabinoxylan content,total arabinoxylans (TOT-AX) in grain,locus name carries the code TOT
+DX-12057,QTOT-AX.caas-5D,DX_WB_B18_0882,Total grain arabinoxylan content,total arabinoxylans (TOT-AX) in grain,locus name carries the code TOT
+DX-12058,QTOT-AX.caas-6B,DX_WB_B18_0882,Total grain arabinoxylan content,total arabinoxylans (TOT-AX) in grain,locus name carries the code TOT
+DX-12059,QWEAX.caas-1A,DX_WB_B18_0882,Water-extractable grain arabinoxylan content,water-extractable arabinoxylans (WE-AX) in grain,locus name carries the code WEAX
+DX-12060,QWEAX.caas-1B,DX_WB_B18_0882,Water-extractable grain arabinoxylan content,water-extractable arabinoxylans (WE-AX) in grain,locus name carries the code WEAX
+DX-12061,QWEAX.caas-5B,DX_WB_B18_0882,Water-extractable grain arabinoxylan content,water-extractable arabinoxylans (WE-AX) in grain,locus name carries the code WEAX
+DX-12062,QWEAX.caas-6B,DX_WB_B18_0882,Water-extractable grain arabinoxylan content,water-extractable arabinoxylans (WE-AX) in grain,locus name carries the code WEAX
+DX-12063,QWEAX.caas-7A,DX_WB_B18_0882,Water-extractable grain arabinoxylan content,water-extractable arabinoxylans (WE-AX) in grain,locus name carries the code WEAX
+DX-12064,QWE-AX.caas-1A,DX_WB_B18_0882,Water-extractable grain arabinoxylan content,water-extractable arabinoxylans (WE-AX) in grain,locus name carries the code WE
+DX-12065,QWE-AX.caas-1B,DX_WB_B18_0882,Water-extractable grain arabinoxylan content,water-extractable arabinoxylans (WE-AX) in grain,locus name carries the code WE
+DX-12066,QWE-AX.caas-7A,DX_WB_B18_0882,Water-extractable grain arabinoxylan content,water-extractable arabinoxylans (WE-AX) in grain,locus name carries the code WE
+DX-12192,QLng.ipk-2A,DX_WB_B19_0922,Seed longevity,seed longevity (QLng),locus name carries the code Lng
+DX-12193,QLng.ipk-2D,DX_WB_B19_0922,Seed longevity,seed longevity (QLng),locus name carries the code Lng
+DX-12194,QLng.ipk-1D.1,DX_WB_B19_0922,Seed longevity,seed longevity (QLng),locus name carries the code Lng
+DX-12195,QLng.ipk-3B,DX_WB_B19_0922,Seed longevity,seed longevity (QLng),locus name carries the code Lng
+DX-12196,QLng.ipk-7A,DX_WB_B19_0922,Seed longevity,seed longevity (QLng),locus name carries the code Lng
+DX-12197,QLng.ipk-1A,DX_WB_B19_0922,Seed longevity,seed longevity (QLng),locus name carries the code Lng
+DX-12198,QLng.ipk-3D,DX_WB_B19_0922,Seed longevity,seed longevity (QLng),locus name carries the code Lng
+DX-12199,QLng.ipk-1D.3,DX_WB_B19_0922,Seed longevity,seed longevity (QLng),locus name carries the code Lng
+DX-12200,QLng.ipk-6B,DX_WB_B19_0922,Seed longevity,seed longevity (QLng),locus name carries the code Lng
+DX-02089,QGs.uga-1A.4,DX_WB_B1_0003,Zadoks growth stage at forage harvest,Zadoks growth stage at forage harvest (GS),locus name carries the code Gs
+DX-02090,QGs.uga-1B,DX_WB_B1_0003,Zadoks growth stage at forage harvest,Zadoks growth stage at forage harvest (GS),locus name carries the code Gs
+DX-02091,QG.uga-1B.5,DX_WB_B1_0003,Germination count,germination counts (G),locus name carries the code G
+DX-02092,QFht.uga-7A,DX_WB_B1_0003,Plant height at forage harvest,plant height at forage harvest (FHt),locus name carries the code Fht
+DX-02093,QFwt.uga-1B.2,DX_WB_B1_0003,Fresh forage weight,fresh forage weight (FWt),locus name carries the code Fwt
+DX-02094,QFwt.uga-1B.3,DX_WB_B1_0003,Fresh forage weight,fresh forage weight (FWt),locus name carries the code Fwt
+DX-02095,QDwt.uga-1D,DX_WB_B1_0003,Dry forage weight,dry forage weight (DWt),locus name carries the code Dwt
+DX-02097,QFht.uga-4A,DX_WB_B1_0003,Plant height at forage harvest,plant height at forage harvest (FHt),locus name carries the code Fht
+DX-02098,QGs.uga-7B,DX_WB_B1_0003,Zadoks growth stage at forage harvest,Zadoks growth stage at forage harvest (GS),locus name carries the code Gs
+DX-03620,QYddv-1A.2,DX_WB_B23_1112,Yield per plant difference between high and low nitrogen,yield difference between the value under high N and under low N (YDDV),locus name carries the code Yddv
+DX-03623,QYddv-2A.1,DX_WB_B23_1112,Yield per plant difference between high and low nitrogen,yield difference between the value under high N and under low N (YDDV),locus name carries the code Yddv
+DX-03624,QYddv-2B,DX_WB_B23_1112,Yield per plant difference between high and low nitrogen,yield difference between the value under high N and under low N (YDDV),locus name carries the code Yddv
+DX-03626,QYddv-2D.1,DX_WB_B23_1112,Yield per plant difference between high and low nitrogen,yield difference between the value under high N and under low N (YDDV),locus name carries the code Yddv
+DX-03630,QYddv-3D,DX_WB_B23_1112,Yield per plant difference between high and low nitrogen,yield difference between the value under high N and under low N (YDDV),locus name carries the code Yddv
+DX-03633,QYddv-4B,DX_WB_B23_1112,Yield per plant difference between high and low nitrogen,yield difference between the value under high N and under low N (YDDV),locus name carries the code Yddv
+DX-03635,QYddv-5B.2,DX_WB_B23_1112,Yield per plant difference between high and low nitrogen,yield difference between the value under high N and under low N (YDDV),locus name carries the code Yddv
+DX-03637,QYddv-6A,DX_WB_B23_1112,Yield per plant difference between high and low nitrogen,yield difference between the value under high N and under low N (YDDV),locus name carries the code Yddv
+DX-03639,QYddv-7A.2,DX_WB_B23_1112,Yield per plant difference between high and low nitrogen,yield difference between the value under high N and under low N (YDDV),locus name carries the code Yddv
 DX-03894,BS00036104_51,DX_WB_B26_1240,Crop ground cover,ground cover (GC),NOT TRACEABLE TO THE LOCUS NAME
 DX-03898,BS00098496_51,DX_WB_B26_1240,Crop ground cover,ground cover (GC),NOT TRACEABLE TO THE LOCUS NAME
 DX-03899,BS00093891_51,DX_WB_B26_1240,Canopy temperature depression,canopy temperature depression (CTD),NOT TRACEABLE TO THE LOCUS NAME
 DX-03902,RFL_Contig854_2357,DX_WB_B26_1240,Crop ground cover,ground cover (GC),NOT TRACEABLE TO THE LOCUS NAME
-DX-03960,QArn-1B.1,DX_WB_B27_1283,Axial root number,numbers of axial roots (ARN),locus name carries the code Arn
-DX-03961,QArn-4B,DX_WB_B27_1283,Axial root number,numbers of axial roots (ARN),locus name carries the code Arn
-DX-03962,QArn-7A,DX_WB_B27_1283,Axial root number,numbers of axial roots (ARN),locus name carries the code Arn
-DX-03963,QSh-2B.2,DX_WB_B27_1283,Shoot height,shoot height per plant (SH),locus name carries the code Sh
-DX-03964,QSh-4B,DX_WB_B27_1283,Shoot height,shoot height per plant (SH),locus name carries the code Sh
-DX-03965,QSh-6D,DX_WB_B27_1283,Shoot height,shoot height per plant (SH),locus name carries the code Sh
-DX-03966,QSh-7A.3,DX_WB_B27_1283,Shoot height,shoot height per plant (SH),locus name carries the code Sh
-DX-03968,QRdw-4A,DX_WB_B27_1283,Root dry weight,root dry weight (RDW),locus name carries the code Rdw
-DX-03970,QSdw-1B,DX_WB_B27_1283,Shoot dry weight,shoot dry weight (SDW),locus name carries the code Sdw
-DX-03971,QSdw-1D,DX_WB_B27_1283,Shoot dry weight,shoot dry weight (SDW),locus name carries the code Sdw
-DX-03973,QTdw-1D,DX_WB_B27_1283,Total dry weight,total dry weight per plant (TDW),locus name carries the code Tdw
-DX-03974,QRnc-1B.2,DX_WB_B27_1283,Root nitrogen content per plant,root N content per plant (RNC),locus name carries the code Rnc
-DX-03975,QRnc-4A.3,DX_WB_B27_1283,Root nitrogen content per plant,root N content per plant (RNC),locus name carries the code Rnc
-DX-03976,QSnc-1B,DX_WB_B27_1283,Shoot nitrogen content per plant,shoot N content per plant (SNC),locus name carries the code Snc
-DX-03977,QTnc-1B,DX_WB_B27_1283,Total nitrogen content per plant,total N content per plant (TNC),locus name carries the code Tnc
-DX-03978,QRpc-1B.1,DX_WB_B27_1283,Root phosphorus content per plant,root P content per plant (RPC),locus name carries the code Rpc
-DX-03979,QRpc-4A.2,DX_WB_B27_1283,Root phosphorus content per plant,root P content per plant (RPC),locus name carries the code Rpc
-DX-03980,QSpc-1B.1,DX_WB_B27_1283,Shoot phosphorus content per plant,shoot P content per plant (SPC),locus name carries the code Spc
-DX-03981,QSpc-1D,DX_WB_B27_1283,Shoot phosphorus content per plant,shoot P content per plant (SPC),locus name carries the code Spc
-DX-03982,QTpc-1B.1,DX_WB_B27_1283,Total phosphorus content per plant,total P content per plant (TPC),locus name carries the code Tpc
-DX-03983,QRkc-1B.1,DX_WB_B27_1283,Root potassium content per plant,root K content per plant (RKC),locus name carries the code Rkc
-DX-03984,QRkc-4A,DX_WB_B27_1283,Root potassium content per plant,root K content per plant (RKC),locus name carries the code Rkc
-DX-03985,QSkc-1B.1,DX_WB_B27_1283,Shoot potassium content per plant,shoot K content per plant (SKC),locus name carries the code Skc
-DX-03986,QTkc-1B.1,DX_WB_B27_1283,Total potassium content per plant,total K content per plant (TKC),locus name carries the code Tkc
-DX-12579,QGwe.ipk-3B.1,DX_WB_B28_1338,Grain weight per spike,grain weight per ear (GWE),locus name carries the code Gwe
-DX-12580,QGwe.ipk-3B.2,DX_WB_B28_1338,Grain weight per spike,grain weight per ear (GWE),locus name carries the code Gwe
-DX-12581,QGwe.ipk-6A,DX_WB_B28_1338,Grain weight per spike,grain weight per ear (GWE),locus name carries the code Gwe
-DX-12582,QGwe.ipk-6D,DX_WB_B28_1338,Grain weight per spike,grain weight per ear (GWE),locus name carries the code Gwe
-DX-12583,QGwe.ipk-7D,DX_WB_B28_1338,Grain weight per spike,grain weight per ear (GWE),locus name carries the code Gwe
-DX-04418,QBy.ccsu-2B.3,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-04419,QBy.ccsu-4A.2,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-04448,QBy.ccsu-1A.1,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-04449,QBy.ccsu-2A.2,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-04450,QBy.ccsu-2B.1,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-04451,QBy.ccsu-3B.1,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-04452,QBy.ccsu-6D.1,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-04453,QBy.ccsu-7A.1,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-04489,QBy.ccsu-7A.2,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-04501,QBy.ccsu-1A.2,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-04502,QBy.ccsu-4B.2,DX_WB_B30_1434,Biological yield,Biological yield,locus name carries the code By
-DX-00397,QFspn.nau-7D,DX_WB_B31_1523,Fertile spikelet number,fertile spikelet number (FSPN),locus name carries the code Fspn
-DX-00398,QFspn.nau-2D,DX_WB_B31_1523,Fertile spikelet number,fertile spikelet number (FSPN),locus name carries the code Fspn
-DX-00399,QFspn.nau-6A,DX_WB_B31_1523,Fertile spikelet number,fertile spikelet number (FSPN),locus name carries the code Fspn
-DX-00400,QFspn.nau-7A,DX_WB_B31_1523,Fertile spikelet number,fertile spikelet number (FSPN),locus name carries the code Fspn
-DX-00401,QSspn.nau-1B,DX_WB_B31_1523,Sterile spikelet number,sterile spikelet number (SSPN),locus name carries the code Sspn
-DX-00402,QSspn.nau-4A,DX_WB_B31_1523,Sterile spikelet number,sterile spikelet number (SSPN),locus name carries the code Sspn
-DX-00403,QSspn.nau-5A,DX_WB_B31_1523,Sterile spikelet number,sterile spikelet number (SSPN),locus name carries the code Sspn
-DX-00475,QKer.macs-2B,DX_WB_B33_1592,Grain number per spike,kernels per spike (KER),locus name carries the code Ker
-DX-00476,QKer.macs-4A,DX_WB_B33_1592,Grain number per spike,kernels per spike (KER),locus name carries the code Ker
-DX-00477,QKer.macs-5B,DX_WB_B33_1592,Grain number per spike,kernels per spike (KER),locus name carries the code Ker
-DX-00478,QKer.macs-2A,DX_WB_B33_1592,Grain number per spike,kernels per spike (KER),locus name carries the code Ker
-DX-00490,QKer.macs-1A,DX_WB_B33_1592,Grain number per spike,kernels per spike (KER),locus name carries the code Ker
-DX-05337,QPt-4B,DX_WB_B36_1727,Plant structure type,plant structure type (PT),locus name carries the code Pt
+DX-01688,QLd.crc-3D,DX_WB_B32_1540,Lodging resistance,"lodging severity (Ld), scale 1 erect to 9 flat",locus name carries the code Ld
+DX-01689,QLd.crc-4B,DX_WB_B32_1540,Lodging resistance,"lodging severity (Ld), scale 1 erect to 9 flat",locus name carries the code Ld
+DX-01690,QLd.crc-4D,DX_WB_B32_1540,Lodging resistance,"lodging severity (Ld), scale 1 erect to 9 flat",locus name carries the code Ld
+DX-01706,QGwt.crc-2A,DX_WB_B32_1540,Thousand grain weight,1000-grain weight (Gwt),locus name carries the code Gwt
+DX-01707,QGwt.crc-3D,DX_WB_B32_1540,Thousand grain weight,1000-grain weight (Gwt),locus name carries the code Gwt
+DX-01708,QGwt.crc-4A,DX_WB_B32_1540,Thousand grain weight,1000-grain weight (Gwt),locus name carries the code Gwt
+DX-01709,QGwt.crc-4B,DX_WB_B32_1540,Thousand grain weight,1000-grain weight (Gwt),locus name carries the code Gwt
+DX-01710,QGwt.crc-4D,DX_WB_B32_1540,Thousand grain weight,1000-grain weight (Gwt),locus name carries the code Gwt
+DX-01711,QGwt.crc-6D,DX_WB_B32_1540,Thousand grain weight,1000-grain weight (Gwt),locus name carries the code Gwt
 DX-05340,AX-95176803,DX_WB_B36_1727,Plant structure type,plant structure type (PT),NOT TRACEABLE TO THE LOCUS NAME
-DX-05341,QPt-4D,DX_WB_B36_1727,Plant structure type,plant structure type (PT),locus name carries the code Pt
-DX-05343,QSnl-4D,DX_WB_B36_1727,Length of spike neck,spike neck length (SNL),locus name carries the code Snl
-DX-05345,QSnl-6B,DX_WB_B36_1727,Length of spike neck,spike neck length (SNL),locus name carries the code Snl
 DX-05346,AX-108890366,DX_WB_B36_1727,Length of spike neck,spike neck length (SNL),NOT TRACEABLE TO THE LOCUS NAME
-DX-05347,QKw-5D,DX_WB_B36_1727,Grain width,kernel width (KW),locus name carries the code Kw
 DX-05348,AX-110220844,DX_WB_B36_1727,Grain width,kernel width (KW),NOT TRACEABLE TO THE LOCUS NAME
-DX-05349,QKw-5D,DX_WB_B36_1727,Grain width,kernel width (KW),locus name carries the code Kw
 DX-05350,AX-108827297,DX_WB_B36_1727,Grain width,kernel width (KW),NOT TRACEABLE TO THE LOCUS NAME
-DX-05351,QKw-5D,DX_WB_B36_1727,Grain width,kernel width (KW),locus name carries the code Kw
 DX-05352,AX-111496494,DX_WB_B36_1727,Grain width,kernel width (KW),NOT TRACEABLE TO THE LOCUS NAME
-DX-05353,QPt-4D,DX_WB_B36_1727,Plant structure type,plant structure type (PT),locus name carries the code Pt
-DX-05356,QSnl-4D,DX_WB_B36_1727,Length of spike neck,spike neck length (SNL),locus name carries the code Snl
-DX-05370,QSnl-6B,DX_WB_B36_1727,Length of spike neck,spike neck length (SNL),locus name carries the code Snl
-DX-05371,QKw-5D,DX_WB_B36_1727,Grain width,kernel width (KW),locus name carries the code Kw
-DX-05433,QGsp.czm-2A,DX_WB_B36_1751,Grain number per spikelet,grains per spikelet (GSP),locus name carries the code Gsp
-DX-05434,QGsp.czm-3B,DX_WB_B36_1751,Grain number per spikelet,grains per spikelet (GSP),locus name carries the code Gsp
-DX-05435,QGsp.czm-5B,DX_WB_B36_1751,Grain number per spikelet,grains per spikelet (GSP),locus name carries the code Gsp
-DX-05436,QGsp.czm-2D,DX_WB_B36_1751,Grain number per spikelet,grains per spikelet (GSP),locus name carries the code Gsp
-DX-05437,QGsp.czm-3D,DX_WB_B36_1751,Grain number per spikelet,grains per spikelet (GSP),locus name carries the code Gsp
-DX-01841,QEW.sicau-2SY-7B,DX_WB_B37_1802,Embryo width,embryo width (EW),locus name carries the code EW
-DX-01843,QEW.sicau-2SY-7B,DX_WB_B37_1802,Embryo width,embryo width (EW),locus name carries the code EW
-DX-01847,QEA.sicau-2SY-4A,DX_WB_B37_1802,Embryo area,embryo area (EA),locus name carries the code EA
-DX-01848,QEA.sicau-2SY-7B,DX_WB_B37_1802,Embryo area,embryo area (EA),locus name carries the code EA
-DX-01849,QEA.sicau-2SY-7B,DX_WB_B37_1802,Embryo area,embryo area (EA),locus name carries the code EA
-DX-13297,QPod.caas-3AL,DX_WB_B37_1812,Grain peroxidase activity,peroxidase (POD) activity in grain,locus name carries the code Pod
-DX-13298,QPod.caas-5AS,DX_WB_B37_1812,Grain peroxidase activity,peroxidase (POD) activity in grain,locus name carries the code Pod
-DX-13299,QPod.caas-4BS,DX_WB_B37_1812,Grain peroxidase activity,peroxidase (POD) activity in grain,locus name carries the code Pod
-DX-13300,QPod.caas-5AS,DX_WB_B37_1812,Grain peroxidase activity,peroxidase (POD) activity in grain,locus name carries the code Pod
-DX-13301,QPod.caas-3AL,DX_WB_B37_1812,Grain peroxidase activity,peroxidase (POD) activity in grain,locus name carries the code Pod
-DX-13302,QPod.caas-4BS,DX_WB_B37_1812,Grain peroxidase activity,peroxidase (POD) activity in grain,locus name carries the code Pod
-DX-11065,QSlu.sicau-2B,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),locus name carries the code Slu
-DX-11066,QSlu.sicau-1B,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),locus name carries the code Slu
-DX-11067,QSlu.sicau-2B,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),locus name carries the code Slu
-DX-11068,QSlu.sicau-2D,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),locus name carries the code Slu
-DX-11069,QSlu.sicau-1B,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),locus name carries the code Slu
+DX-13359,QCo-1D,DX_WB_B39_1886,Steamed bread cohesiveness,cohesiveness of northern-style Chinese steamed bread,locus name carries the code Co
+DX-13360,QCo-3A,DX_WB_B39_1886,Steamed bread cohesiveness,cohesiveness of northern-style Chinese steamed bread,locus name carries the code Co
+DX-13361,QCo-6A,DX_WB_B39_1886,Steamed bread cohesiveness,cohesiveness of northern-style Chinese steamed bread,locus name carries the code Co
+DX-13362,QRe-2D,DX_WB_B39_1886,Steamed bread resilience,resilience of northern-style Chinese steamed bread,locus name carries the code Re
+DX-13363,QRe-1B,DX_WB_B39_1886,Steamed bread resilience,resilience of northern-style Chinese steamed bread,locus name carries the code Re
+DX-13364,QRe-2A,DX_WB_B39_1886,Steamed bread resilience,resilience of northern-style Chinese steamed bread,locus name carries the code Re
+DX-13366,QSp-3B,DX_WB_B39_1886,Steamed bread springiness,springiness of northern-style Chinese steamed bread,locus name carries the code Sp
+DX-13367,QSp-4B,DX_WB_B39_1886,Steamed bread springiness,springiness of northern-style Chinese steamed bread,locus name carries the code Sp
+DX-13368,QSp-5B,DX_WB_B39_1886,Steamed bread springiness,springiness of northern-style Chinese steamed bread,locus name carries the code Sp
+DX-13369,QCo-2B.1,DX_WB_B39_1886,Steamed bread cohesiveness,cohesiveness of northern-style Chinese steamed bread,locus name carries the code Co
+DX-13370,QCo-2B.2,DX_WB_B39_1886,Steamed bread cohesiveness,cohesiveness of northern-style Chinese steamed bread,locus name carries the code Co
+DX-13371,QCo-7B.1,DX_WB_B39_1886,Steamed bread cohesiveness,cohesiveness of northern-style Chinese steamed bread,locus name carries the code Co
+DX-13372,QCo-7B.2,DX_WB_B39_1886,Steamed bread cohesiveness,cohesiveness of northern-style Chinese steamed bread,locus name carries the code Co
+DX-13373,QRe-7D,DX_WB_B39_1886,Steamed bread resilience,resilience of northern-style Chinese steamed bread,locus name carries the code Re
+DX-13374,QGu-3B,DX_WB_B39_1886,Steamed bread gumminess,gumminess of northern-style Chinese steamed bread,locus name carries the code Gu
+DX-13375,QGu-6B,DX_WB_B39_1886,Steamed bread gumminess,gumminess of northern-style Chinese steamed bread,locus name carries the code Gu
+DX-13376,QCh-7D,DX_WB_B39_1886,Steamed bread chewiness,chewiness of northern-style Chinese steamed bread,locus name carries the code Ch
 DX-11070,AX-109490843,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),NOT TRACEABLE TO THE LOCUS NAME
-DX-11071,QSlu.sicau-2B,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),locus name carries the code Slu
 DX-11072,AX-111487903,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),NOT TRACEABLE TO THE LOCUS NAME
 DX-11073,AX-108770043,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),NOT TRACEABLE TO THE LOCUS NAME
-DX-11074,QSlu.sicau-2D,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),locus name carries the code Slu
 DX-11076,AX-110554181,DX_WB_B4_0160,Spike-layer uniformity,spike-layer uniformity (SLU),NOT TRACEABLE TO THE LOCUS NAME
-DX-02677,QGpd.lfl-2A.1,DX_WB_B6_0271,Grain protein deviation,grain protein deviation (GPD),locus name carries the code Gpd
-DX-02678,QGpd.lfl-2A.2,DX_WB_B6_0271,Grain protein deviation,grain protein deviation (GPD),locus name carries the code Gpd
-DX-02679,QGpd.lfl-3A,DX_WB_B6_0271,Grain protein deviation,grain protein deviation (GPD),locus name carries the code Gpd
-DX-02680,QGpd.lfl-3B,DX_WB_B6_0271,Grain protein deviation,grain protein deviation (GPD),locus name carries the code Gpd
-DX-02681,QGpd.lfl-4D,DX_WB_B6_0271,Grain protein deviation,grain protein deviation (GPD),locus name carries the code Gpd
-DX-02682,QGpd.lfl-5B,DX_WB_B6_0271,Grain protein deviation,grain protein deviation (GPD),locus name carries the code Gpd
-DX-02683,QGpd.lfl-7A.1,DX_WB_B6_0271,Grain protein deviation,grain protein deviation (GPD),locus name carries the code Gpd
-DX-02684,QGpd.lfl-7A.2,DX_WB_B6_0271,Grain protein deviation,grain protein deviation (GPD),locus name carries the code Gpd
-DX-02685,QGpd.lfl-7A.3,DX_WB_B6_0271,Grain protein deviation,grain protein deviation (GPD),locus name carries the code Gpd
-DX-02686,QGyd.lfl-1B,DX_WB_B6_0271,Grain yield deviation,grain yield deviation (GYD),locus name carries the code Gyd
-DX-02687,QGyd.lfl-2A,DX_WB_B6_0271,Grain yield deviation,grain yield deviation (GYD),locus name carries the code Gyd
-DX-02688,QGyd.lfl-4A,DX_WB_B6_0271,Grain yield deviation,grain yield deviation (GYD),locus name carries the code Gyd
-DX-02689,QGpy.lfl-1B,DX_WB_B6_0271,Grain protein yield,grain protein yield (GPY),locus name carries the code Gpy
-DX-02690,QEwpy.lfl-1B,DX_WB_B6_0271,Equal-weight index of grain yield and grain protein content,equal-weight protein yield index of GY and GPC (EWPY),locus name carries the code Ewpy
-DX-02691,QEwpy.lfl-2B,DX_WB_B6_0271,Equal-weight index of grain yield and grain protein content,equal-weight protein yield index of GY and GPC (EWPY),locus name carries the code Ewpy
-DX-02692,QEwpy.lfl-7A,DX_WB_B6_0271,Equal-weight index of grain yield and grain protein content,equal-weight protein yield index of GY and GPC (EWPY),locus name carries the code Ewpy
-EXB030111,QEw.uabcs-1B,EX_10_1007_S10681_011_0463_5,Spike weight,ear weight (Ew),locus name carries the code Ew
-EXB030140,QEw.uabcs-1B,EX_10_1007_S10681_011_0463_5,Spike weight,ear weight (Ew),locus name carries the code Ew
-EXB030131,QTn.uabcs-2A,EX_10_1007_S10681_011_0463_5,Tiller number,tillers per plant (Tn),locus name carries the code Tn
-EXB030107,QHt.uabcs-2B,EX_10_1007_S10681_011_0463_5,Plant height,plant height (Ht),locus name carries the code Ht
-EXB030113,QGnu.uabcs-2D,EX_10_1007_S10681_011_0463_5,Grain number per spike,number of grains per ear (Gnu),locus name carries the code Gnu
-EXB030134,QTn.uabcs-2D.3N,EX_10_1007_S10681_011_0463_5,Tiller number,tillers per plant (Tn),locus name carries the code Tn
-EXB030141,QEw.uabcs-4A,EX_10_1007_S10681_011_0463_5,Spike weight,ear weight (Ew),locus name carries the code Ew
-EXB030110,QTn.uabcs-4D,EX_10_1007_S10681_011_0463_5,Tiller number,tillers per plant (Tn),locus name carries the code Tn
-EXB030143,QSnu.uabcs-6A,EX_10_1007_S10681_011_0463_5,Spikelet number per spike,spikelet number (Snu),locus name carries the code Snu
-EXB030066,QRl-1B,EX_10_1007_S10681_012_0647_7,Maximum root length,maximum root length (RL),locus name carries the code Rl
-EXB030067,QRl-6A,EX_10_1007_S10681_012_0647_7,Maximum root length,maximum root length (RL),locus name carries the code Rl
-EXB030068,QRl-7B,EX_10_1007_S10681_012_0647_7,Maximum root length,maximum root length (RL),locus name carries the code Rl
-EXB029966,QFv/Fm.cgb-1A,EX_10_1007_S10681_014_1283_1,Maximum photochemical efficiency of PSII (Fv/Fm),"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",locus name carries the code Fv
-EXB029967,QFv/Fm.cgb-2A,EX_10_1007_S10681_014_1283_1,Maximum photochemical efficiency of PSII (Fv/Fm),"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",locus name carries the code Fv
-EXB029965,QFv/Fm.cgb-4A,EX_10_1007_S10681_014_1283_1,Maximum photochemical efficiency of PSII (Fv/Fm),"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",locus name carries the code Fv
-EXB029963,QFv/Fm.cgb-5B,EX_10_1007_S10681_014_1283_1,Maximum photochemical efficiency of PSII (Fv/Fm),"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",locus name carries the code Fv
-EXB029968,QFv/Fm.cgb-6B,EX_10_1007_S10681_014_1283_1,Maximum photochemical efficiency of PSII (Fv/Fm),"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",locus name carries the code Fv
-EXB029969,QFv/Fm.cgb-6B,EX_10_1007_S10681_014_1283_1,Maximum photochemical efficiency of PSII (Fv/Fm),"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",locus name carries the code Fv
-EXB029970,QFv/Fm.cgb-6B,EX_10_1007_S10681_014_1283_1,Maximum photochemical efficiency of PSII (Fv/Fm),"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",locus name carries the code Fv
-EXB029964,QFv/Fm.cgb-7A,EX_10_1007_S10681_014_1283_1,Maximum photochemical efficiency of PSII (Fv/Fm),"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",locus name carries the code Fv
-EXB030043,QRSDWR.WL.3B,EX_10_1007_S12041_013_0253_Z,Root to shoot dry weight ratio,root to shoot dry weight ratio (RSDWR),locus name carries the code Rsdwr
-EXB030044,QRSDWR.WL.4D1,EX_10_1007_S12041_013_0253_Z,Root to shoot dry weight ratio,root to shoot dry weight ratio (RSDWR),locus name carries the code Rsdwr
-EXB030045,QRSDWR.WL.5A,EX_10_1007_S12041_013_0253_Z,Root to shoot dry weight ratio,root to shoot dry weight ratio (RSDWR),locus name carries the code Rsdwr
-EXB030046,QRSDWR.WL.6A,EX_10_1007_S12041_013_0253_Z,Root to shoot dry weight ratio,root to shoot dry weight ratio (RSDWR),locus name carries the code Rsdwr
-EXB030047,QRSDWR,EX_10_1007_S12041_013_0253_Z,Root to shoot dry weight ratio,root to shoot dry weight ratio (RSDWR),locus name carries the code Rsdwr
-EXB030048,QRSDWR.WL.6D2,EX_10_1007_S12041_013_0253_Z,Root to shoot dry weight ratio,root to shoot dry weight ratio (RSDWR),locus name carries the code Rsdwr
-EXB030049,QRSDWR.WL.7A,EX_10_1007_S12041_013_0253_Z,Root to shoot dry weight ratio,root to shoot dry weight ratio (RSDWR),locus name carries the code Rsdwr
-EXB029305,Qlr.nhv-1B,EX_10_1038_S41598_020_75703_4,Leaf rolling,leaf rolling (LR),locus name carries the code lr
-EXB029304,Qlr.nhv-2A,EX_10_1038_S41598_020_75703_4,Leaf rolling,leaf rolling (LR),locus name carries the code lr
-EXB029306,Qlr.nhv-2B,EX_10_1038_S41598_020_75703_4,Leaf rolling,leaf rolling (LR),locus name carries the code lr
-EXB029307,Qlr.nhv-2D.1,EX_10_1038_S41598_020_75703_4,Leaf rolling,leaf rolling (LR),locus name carries the code lr
-EXB029308,Qlr.nhv-2D.2,EX_10_1038_S41598_020_75703_4,Leaf rolling,leaf rolling (LR),locus name carries the code lr
-EXB029309,Qlr.nhv-3A,EX_10_1038_S41598_020_75703_4,Leaf rolling,leaf rolling (LR),locus name carries the code lr
-EXB029310,Qlr.nhv-4A.1,EX_10_1038_S41598_020_75703_4,Leaf rolling,leaf rolling (LR),locus name carries the code lr
-EXB029311,Qlr.nhv-4B,EX_10_1038_S41598_020_75703_4,Leaf rolling,leaf rolling (LR),locus name carries the code lr
-EXB029312,Qlr.nhv-5D.1,EX_10_1038_S41598_020_75703_4,Leaf rolling,leaf rolling (LR),locus name carries the code lr
-EXB029313,Qlr.nhv-6B,EX_10_1038_S41598_020_75703_4,Leaf rolling,leaf rolling (LR),locus name carries the code lr
-EXB056446,QPhs.dpivic-3D.2,EX_10_1534_GENETICS_107_084939,Pre-harvest sprouting,pre-harvest sprouting (PHS),locus name carries the code Phs
-EXB056447,QPhs.dpivic-4A.1,EX_10_1534_GENETICS_107_084939,Pre-harvest sprouting,pre-harvest sprouting (PHS),locus name carries the code Phs
-EXB056448,QPhs.dpivic-4A.2,EX_10_1534_GENETICS_107_084939,Pre-harvest sprouting,pre-harvest sprouting (PHS),locus name carries the code Phs
-EXB056451,QPhs.dpivic-4A.1,EX_10_1534_GENETICS_107_084939,Pre-harvest sprouting,pre-harvest sprouting (PHS),locus name carries the code Phs
-EXB056452,QPhs.dpivic-4A.2,EX_10_1534_GENETICS_107_084939,Pre-harvest sprouting,pre-harvest sprouting (PHS),locus name carries the code Phs
-EXB084072,Qspad.acs-1A.1,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084073,Qspad.acs-1A.2,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084094,Qspad.acs-1A.6,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084074,Qspad.acs-1B.2,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084095,Qspad.acs-1B.2,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084075,Qspad.acs-2A.3,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084076,Qspad.acs-2A.4,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084077,Qspad.acs-2A.6,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084096,Qspad.acs-2A.8,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084078,Qspad.acs-2B.1,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084079,Qspad.acs-2B.2,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084080,Qspad.acs-2B.3,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084081,Qspad.acs-2B.4,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084082,Qspad.acs-3A.1,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084083,Qspad.acs-3A.2,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084084,Qspad.acs-3A.3,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084097,Qspad.acs-3A.5,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084085,Qspad.acs-3B.2,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084098,Qspad.acs-3B.9,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084086,Qspad.acs-4B.2,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084087,Qspad.acs-4B.3,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084088,Qspad.acs-5B.1,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084089,Qspad.acs-5B.4,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084090,Qspad.acs-6A.2,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084099,Qspad.acs-6A.1,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084091,Qspad.acs-6B.1,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084092,Qspad.acs-6B.2,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB084093,Qspad.acs-7A.1,EX_10_3389_FPLS_2016_00273,Chlorophyll content (SPAD),SPAD value (greenness),locus name carries the code spad
-EXB036563,QGp.cau-7D,EX_10_3389_FPLS_2017_01705,Grain perimeter,grain perimeter (GP),locus name carries the code Gp
-EXB036566,QGp.cau-7D,EX_10_3389_FPLS_2017_01705,Grain perimeter,grain perimeter (GP),locus name carries the code Gp
-EXB036569,QGp.cau-7D,EX_10_3389_FPLS_2017_01705,Grain perimeter,grain perimeter (GP),locus name carries the code Gp
-EXB036572,QGp.cau-7D,EX_10_3389_FPLS_2017_01705,Grain perimeter,grain perimeter (GP),locus name carries the code Gp
-EXB030964,qPDL-1B,EX_10_3390_BIOTECH11030032,Peduncle length,peduncle length (PDL),locus name carries the code Pdl
-EXB030965,qPDL-4A,EX_10_3390_BIOTECH11030032,Peduncle length,peduncle length (PDL),locus name carries the code Pdl
-EXB030966,qPDL-4B,EX_10_3390_BIOTECH11030032,Peduncle length,peduncle length (PDL),locus name carries the code Pdl
-SX-B0061,QGN.1A_wsnp_Ex_c33452_41938013-GENE-0069_468,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0062,QGN.1A_agg-cac-6-aca-cag-13,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0063,QGN.1Bb_act-ctc-7-agg-cat-11,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0064,QGN.1Bb_act-ctc-5-aac-ctg-4,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0065,QGN.1D_wPt-7038-wPt-5503,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0066,QGN.2A_1228172-999517,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0067,QGN.2B_aag-ctc-3-acc-ctc-2,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0068,QGN.3Aa_CAP7_c1467_220-wPt-398,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0069,QGN.3Bb_Ku_c24488_1050-RAC875_rep_c111781_179,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0070,QGN.4A_aca-ctg-7-BS00059454_51,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0071,QGN.4A_wmc048d-act-cag-3,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0072,QGN.4A_wmc048c-1089414,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0073,QGN.4A_1072050-Ra_c7973_1185,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0074,QGN.4B_RFL_Contig2277_1527-Tdurum_contig67399_676,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0075,QGN.4B_Tdurum_contig64772_417-Excalibur_c17607_542,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0076,QGN.4B_agc-cag-2-aag-cta-5,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0077,QGN.4Db_Kukri_c3474_395-Excalibur_c22632_576,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0078,QGN.5A_barc0360-barc040,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0079,QGN.6B_RAC875_c68525_284-Excalibur_c11823_1105,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0080,QGN.6B_acg-cta-5-acc-ctg-9,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0081,QGN.6B_aca-cta-3-aca-caa-7,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0082,QGN.6B_wPt-4924-barc0178,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0083,QGN.6Db_BS00094670_51-GENE-4153_101,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0084,QGN.7A_BobWhite_c25105_507-RAC875_rep_c69356_504,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0085,QGN.7A_wPt-4220-aag-cta-7,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0086,QGN.7Da_Excalibur_c55782_55-IAAV5917,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0127,QGN.1A_RAC875_c47930_448-RAC875_c7563_273,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0128,QGN.4A_aca-cta-8-aca-ctg-3,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0133,QGN.1Bb_agg-cat-11-wPt-2052,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0134,QGN.4A_1051389-1152450,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0135,QGN.6B_barc0178-Ku_c32100_105,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
-SX-B0136,QGN.7A_BS00066885_51-RFL_Contig854_2291,SX_LIU2019SB,Grain number per unit area,grain number (GN) per unit area,locus name carries the code GN
+DX-11077,QSDt-2A,DX_WB_B4_0166,Glume stomatal density,stomatal density on the top of the glume (SDt),locus name carries the code SDt
+DX-11078,QSLt-2D,DX_WB_B4_0166,Glume stomatal length,stomatal length on the top of the glume (SLt),locus name carries the code SLt
+DX-11079,QSLb-6A,DX_WB_B4_0166,Glume stomatal length,stomatal length on the base of the glume (SLb),locus name carries the code SLb
+DX-11080,QPCIb-6A,DX_WB_B4_0166,Glume stomatal potential conductance index,"potential conductance index of stomata, base of the glume (PCIb)",locus name carries the code PCIb
+DX-11081,QSRAb-6A,DX_WB_B4_0166,Glume stomatal relative area,"stomatal relative area, base of the glume (SRAb)",locus name carries the code SRAb
+DX-11082,QSDt-2A,DX_WB_B4_0166,Glume stomatal density,stomatal density on the top of the glume (SDt),locus name carries the code SDt
+DX-11083,QSDt-5A,DX_WB_B4_0166,Glume stomatal density,stomatal density on the top of the glume (SDt),locus name carries the code SDt
+DX-11084,QSDt-5D,DX_WB_B4_0166,Glume stomatal density,stomatal density on the top of the glume (SDt),locus name carries the code SDt
+DX-11085,QSDm-1A,DX_WB_B4_0166,Glume stomatal density,stomatal density on the middle of the glume (SDm),locus name carries the code SDm
+DX-11086,QSDm-5A,DX_WB_B4_0166,Glume stomatal density,stomatal density on the middle of the glume (SDm),locus name carries the code SDm
+DX-11087,QSDm-6B,DX_WB_B4_0166,Glume stomatal density,stomatal density on the middle of the glume (SDm),locus name carries the code SDm
+DX-11088,QSDm-7B,DX_WB_B4_0166,Glume stomatal density,stomatal density on the middle of the glume (SDm),locus name carries the code SDm
+DX-11089,QSDb-3A,DX_WB_B4_0166,Glume stomatal density,stomatal density on the base of the glume (SDb),locus name carries the code SDb
+DX-11090,QSDb-5A,DX_WB_B4_0166,Glume stomatal density,stomatal density on the base of the glume (SDb),locus name carries the code SDb
+DX-11091,QSDb-6A,DX_WB_B4_0166,Glume stomatal density,stomatal density on the base of the glume (SDb),locus name carries the code SDb
+DX-11092,QSLt-1A,DX_WB_B4_0166,Glume stomatal length,stomatal length on the top of the glume (SLt),locus name carries the code SLt
+DX-11093,QSLt-1D,DX_WB_B4_0166,Glume stomatal length,stomatal length on the top of the glume (SLt),locus name carries the code SLt
+DX-11094,QSLt-2D,DX_WB_B4_0166,Glume stomatal length,stomatal length on the top of the glume (SLt),locus name carries the code SLt
+DX-11095,QSLt-3A,DX_WB_B4_0166,Glume stomatal length,stomatal length on the top of the glume (SLt),locus name carries the code SLt
+DX-11096,QSLt-5A,DX_WB_B4_0166,Glume stomatal length,stomatal length on the top of the glume (SLt),locus name carries the code SLt
+DX-11097,QSLt-5D,DX_WB_B4_0166,Glume stomatal length,stomatal length on the top of the glume (SLt),locus name carries the code SLt
+DX-11103,QSLb-6A,DX_WB_B4_0166,Glume stomatal length,stomatal length on the base of the glume (SLb),locus name carries the code SLb
+DX-11104,QSLb-6A,DX_WB_B4_0166,Glume stomatal length,stomatal length on the base of the glume (SLb),locus name carries the code SLb
+DX-11113,QPCIm-1D,DX_WB_B4_0166,Glume stomatal potential conductance index,"potential conductance index of stomata, middle of the glume (PCIm)",locus name carries the code PCIm
+DX-11114,QPCIm-2B,DX_WB_B4_0166,Glume stomatal potential conductance index,"potential conductance index of stomata, middle of the glume (PCIm)",locus name carries the code PCIm
+DX-11115,QPCIm-5B,DX_WB_B4_0166,Glume stomatal potential conductance index,"potential conductance index of stomata, middle of the glume (PCIm)",locus name carries the code PCIm
+DX-11116,QPCIm-7B,DX_WB_B4_0166,Glume stomatal potential conductance index,"potential conductance index of stomata, middle of the glume (PCIm)",locus name carries the code PCIm
+EXB077518,QCstb.orz-2BL,EX_10_1007_S00122_014_2433_5,Cephalosporium stripe,disease response to Cephalosporium stripe,locus name carries the code Cstb
+EXB077511,QCstb.orz-3BS,EX_10_1007_S00122_014_2433_5,Cephalosporium stripe,disease response to Cephalosporium stripe,locus name carries the code Cstb
+EXB077516,QCsen.orz-4DS,EX_10_1007_S00122_014_2433_5,Cephalosporium stripe,disease response to Cephalosporium stripe,locus name carries the code Csen
+EXB077512,QCsns.orz-5AL.2,EX_10_1007_S00122_014_2433_5,Cephalosporium stripe,disease response to Cephalosporium stripe,locus name carries the code Csns
+EXB077514,QCsns.orz-5AL.1,EX_10_1007_S00122_014_2433_5,Cephalosporium stripe,disease response to Cephalosporium stripe,locus name carries the code Csns
+EXB077515,QCsen.orz-5AL.1,EX_10_1007_S00122_014_2433_5,Cephalosporium stripe,disease response to Cephalosporium stripe,locus name carries the code Csen
+EXB077517,QCsen.orz-5AL.2,EX_10_1007_S00122_014_2433_5,Cephalosporium stripe,disease response to Cephalosporium stripe,locus name carries the code Csen
+EXB077509,QCsns.orz-6BS,EX_10_1007_S00122_014_2433_5,Cephalosporium stripe,disease response to Cephalosporium stripe,locus name carries the code Csns
+EXB077510,QCsns.orz-5AL.1,EX_10_1007_S00122_014_2433_5,Cephalosporium stripe,disease response to Cephalosporium stripe,locus name carries the code Csns
+EXB077513,QCsns.orz-7BS,EX_10_1007_S00122_014_2433_5,Cephalosporium stripe,disease response to Cephalosporium stripe,locus name carries the code Csns
+EXB038738,QFhb.mbr-2B,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038593,QFhb.mcb-2D.1,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038608,QFhb.mcb-2D.2,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038756,QFhb.mbr-2D,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038613,QFhb.mcb-3B,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038767,QFhb.mbr-3B,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038626,QFhb.mcb-4A,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038774,QFhb.mbr-4B,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038629,QFhb.mcb-4D,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038664,QFhb.mcb-5A.1,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038670,QFhb.mcb-5A.2,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038783,QFhb.mbr-5A,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038678,QFhb.mcb-5B,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038807,QFhb.mbr-5B,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038685,QFhb.mcb-6B,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB038832,QFhb.mbr-7A,EX_10_1007_S00122_020_03631_Y,Fusarium head blight,FHB resistance,locus name carries the code Fhb
+EXB031188,QgTOT-AX.caas-1B,EX_10_1007_S10681_015_1576_Z,Total grain arabinoxylan content,total arabinoxylans (TOT-AX) in grain,locus name carries the code gTOT
+EXB031192,QgWU-AX.caas-1B,EX_10_1007_S10681_015_1576_Z,Water-unextractable grain arabinoxylan content,water-unextractable arabinoxylans (WU-AX) in grain,locus name carries the code gWU
+EXB031189,QgTOT-AX.caas-1D,EX_10_1007_S10681_015_1576_Z,Total grain arabinoxylan content,total arabinoxylans (TOT-AX) in grain,locus name carries the code gTOT
+EXB031190,QgTOT-AX.caas-3B,EX_10_1007_S10681_015_1576_Z,Total grain arabinoxylan content,total arabinoxylans (TOT-AX) in grain,locus name carries the code gTOT
+EXB031193,QgWU-AX.caas-3B,EX_10_1007_S10681_015_1576_Z,Water-unextractable grain arabinoxylan content,water-unextractable arabinoxylans (WU-AX) in grain,locus name carries the code gWU
+EXB031203,QgTOT-AX.caas-3B,EX_10_1007_S10681_015_1576_Z,Total grain arabinoxylan content,total arabinoxylans (TOT-AX) in grain,locus name carries the code gTOT
+EXB031204,QgWU-AX.caas-3B,EX_10_1007_S10681_015_1576_Z,Water-unextractable grain arabinoxylan content,water-unextractable arabinoxylans (WU-AX) in grain,locus name carries the code gWU
+EXB031191,QgTOT-AX.caas-5B,EX_10_1007_S10681_015_1576_Z,Total grain arabinoxylan content,total arabinoxylans (TOT-AX) in grain,locus name carries the code gTOT
+EXB056054,QNS.caas-1A,EX_10_1071_CP14236,Spike number per unit area,number of spikes per m2 (NS),locus name carries the code NS
+EXB056051,QNS.caas-2A.2,EX_10_1071_CP14236,Spike number per unit area,number of spikes per m2 (NS),locus name carries the code NS
+EXB056058,QNS.caas-2A.1,EX_10_1071_CP14236,Spike number per unit area,number of spikes per m2 (NS),locus name carries the code NS
+EXB056059,QNS.caas-2D,EX_10_1071_CP14236,Spike number per unit area,number of spikes per m2 (NS),locus name carries the code NS
+EXB056061,QNS.caas-2D,EX_10_1071_CP14236,Spike number per unit area,number of spikes per m2 (NS),locus name carries the code NS
+EXB056057,QNS.caas-4D,EX_10_1071_CP14236,Spike number per unit area,number of spikes per m2 (NS),locus name carries the code NS
+EXB056060,QNS.caas-4D,EX_10_1071_CP14236,Spike number per unit area,number of spikes per m2 (NS),locus name carries the code NS
+EXB056056,QNS.caas-5B,EX_10_1071_CP14236,Spike number per unit area,number of spikes per m2 (NS),locus name carries the code NS
+EXB056062,QNS.caas-6A,EX_10_1071_CP14236,Spike number per unit area,number of spikes per m2 (NS),locus name carries the code NS
+EXB083663,Q.CTg2.ui-1A,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the late grain-filling stage (CTg2),locus name carries the code CTg2
+EXB083644,Q.CTg1.ui-1B-1,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the mid grain-filling stage (CTg1),locus name carries the code CTg1
+EXB083652,Q.CTg2.ui-1B-1,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the late grain-filling stage (CTg2),locus name carries the code CTg2
+EXB083645,Q.CTg1.ui-2B-3,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the mid grain-filling stage (CTg1),locus name carries the code CTg1
+EXB083655,Q.CTg2.ui-2B-2,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the late grain-filling stage (CTg2),locus name carries the code CTg2
+EXB083660,Q.CTg2.ui-2D-1,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the late grain-filling stage (CTg2),locus name carries the code CTg2
+EXB083658,Q.CTg2.ui-3A-1,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the late grain-filling stage (CTg2),locus name carries the code CTg2
+EXB083638,Q.CTg1.ui-3D-1,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the mid grain-filling stage (CTg1),locus name carries the code CTg1
+EXB083656,Q.CTg2.ui-4B.1,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the late grain-filling stage (CTg2),locus name carries the code CTg2
+EXB083642,Q.CTg1.ui-5B-2.2,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the mid grain-filling stage (CTg1),locus name carries the code CTg1
+EXB083651,Q.CTg1.ui-5B-2.3,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the mid grain-filling stage (CTg1),locus name carries the code CTg1
+EXB083657,Q.CTg2.ui-5B-2,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the late grain-filling stage (CTg2),locus name carries the code CTg2
+EXB083668,QTL,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the late grain-filling stage (CTg2),NOT TRACEABLE TO THE LOCUS NAME
+EXB083648,Q.CTg1.ui-6B,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the mid grain-filling stage (CTg1),locus name carries the code CTg1
+EXB083662,Q.CTg2.ui-6B.2,EX_10_3390_AGRONOMY8050060,Canopy temperature,canopy temperature at the late grain-filling stage (CTg2),locus name carries the code CTg2
+EXB035959,QSpsD_S1.NIAB-1Aa,EX_10_3390_IJMS21072372,Grain number per spike under drought,seeds per spike under drought (SpsD),locus name carries the code SpsD
+EXB035844,QGr_S2.NIAB-1B.1,EX_10_3390_IJMS21072372,Germination percentage,"germination % (Gr), control",locus name carries the code Gr
+EXB035869,QPhD_S2.NIAB-2Ah,EX_10_3390_IJMS21072372,Plant height under drought,plant height under drought (PhD),locus name carries the code PhD
+EXB035847,QGrD_S2.NIAB-3Bt,EX_10_3390_IJMS21072372,Germination percentage under drought,germination % under drought (GrD),locus name carries the code GrD
+EXB035985,QRTkw_S1.NIAB-5Aﬀ,EX_10_3390_IJMS21072372,Relative thousand grain weight (drought to control),relative thousand kernel weight (RTkw),locus name carries the code RTkw
+EXB035986,QTkwD_S1.NIAB-5Aﬀ,EX_10_3390_IJMS21072372,Thousand grain weight under drought,thousand kernel weight under drought (TkwD),locus name carries the code TkwD
+EXB035866,QRHd_S1.NIAB-6B,EX_10_3390_IJMS21072372,Relative heading time (drought to control),relative heading time (RHd),locus name carries the code RHd
+EXB035958,QRSw_S1.NIAB-7Bww,EX_10_3390_IJMS21072372,Relative spike weight (drought to control),relative spike weight (RSw),locus name carries the code RSw
+SX-01207,QKWpur-1B.1,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01208,QKWpur-1B.2,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01209,QKWpur-2A,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01211,QKWpur-2D.2,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01212,QKWpur-2D.3,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01213,QKWpur-2D.4,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01215,QKWpur-3B.2,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01217,QKWpur-4A.1,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01222,QKWpur-5B.1,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01223,QKWpur-5B.2,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01225,QKWpur-7A.3,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01227,QKWpur-7B.2,SX_025,Hundred grain weight,"kernel weight (KW), weight of 100 kernels",locus name carries the code KWpur
+SX-01229,QKLpur-2A.1,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01231,QKLpur-2B.1,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01232,QKLpur-2D.2,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01236,QKLpur-3B,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01237,QKLpur-4D,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01239,QKLpur-6B,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01241,QKLpur-7A.1,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01242,QKLpur-7A.2,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01244,QKLpur-7B.1,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01245,QKLpur-7B.2,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01246,QKLpur-7B.3,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01247,QKLpur-7B.4,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01248,QKLpur-7B.5,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01249,QKLpur-7B.6,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01250,QKLpur-7D.1,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-01251,QKLpur-7D.2,SX_025,Grain length,kernel length (KL),locus name carries the code KLpur
+SX-05272,Qmlv.tamu.1B.24,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05273,Qmlv.tamu.2B.65,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05274,Qmlv.tamu.1D.190,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05275,Qmlv.tamu.2B.741,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05276,Qmlv.tamu.3D.503,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05277,Qmlv.tamu.3B.704,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05278,Qmlv.tamu.2B.23,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05279,Qmlv.tamu.3B.774,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05280,Qmlv.tamu.5A.566,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05281,Qmlv.tamu.2A.20,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05282,Qmlv.tamu.1B.676,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05283,Qmlv.tamu.6B.122,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05284,Qmlv.tamu.3A.715,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05285,Qmlv.tamu.5B.11,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05286,Qmlv.tamu.3B.14,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05287,Qmlv.tamu.2B.16,SX_046,Mixograph midline left-of-peak value,midline left value (MLV): mixograph value one minute before the peak (left of the peak),locus name carries the code mlv
+SX-05288,Qmlw.tamu.1B.593,SX_046,Mixograph midline left-of-peak width,midline left width (MLW): mixograph width one minute before the peak (left of the peak),locus name carries the code mlw
+SX-05289,Qmlw.tamu.2A.756,SX_046,Mixograph midline left-of-peak width,midline left width (MLW): mixograph width one minute before the peak (left of the peak),locus name carries the code mlw
+SX-05290,Qmlw.tamu.5B.655,SX_046,Mixograph midline left-of-peak width,midline left width (MLW): mixograph width one minute before the peak (left of the peak),locus name carries the code mlw
+SX-05291,Qmlw.tamu.1B.676,SX_046,Mixograph midline left-of-peak width,midline left width (MLW): mixograph width one minute before the peak (left of the peak),locus name carries the code mlw
+SX-05292,Qmlw.tamu.5A.680,SX_046,Mixograph midline left-of-peak width,midline left width (MLW): mixograph width one minute before the peak (left of the peak),locus name carries the code mlw
+SX-05293,Qmmst.tamu.1A.81,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05294,Qmmst.tamu.1D.80,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05295,Qmmst.tamu.1B.676,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05296,Qmmst.tamu.1D.12,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05297,Qmmst.tamu.2B.426,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05298,Qmmst.tamu.4D.455,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05299,Qmmst.tamu.5A.705,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05300,Qmmst.tamu.4D.425,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05301,Qmmst.tamu.5A.655,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05302,Qmmst.tamu.3D.566,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05303,Qmmst.tamu.3B.35,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05304,Qmmst.tamu.5B.619,SX_046,Mixograph midline mixing tolerance,midline mixing stability or tolerance (MMST),locus name carries the code mmst
+SX-05348,Qmri.tamu.2B.23,SX_046,Mixograph midline right integral,midline right integral (MRI),locus name carries the code mri
+SX-05349,Qmri.tamu.2B.695,SX_046,Mixograph midline right integral,midline right integral (MRI),locus name carries the code mri
+SX-05350,Qmri.tamu.5A.588,SX_046,Mixograph midline right integral,midline right integral (MRI),locus name carries the code mri
+SX-05351,Qmri.tamu.5A.571,SX_046,Mixograph midline right integral,midline right integral (MRI),locus name carries the code mri
+SX-05352,Qmri.tamu.5A.655,SX_046,Mixograph midline right integral,midline right integral (MRI),locus name carries the code mri
+SX-05353,Qmri.tamu.2B.778,SX_046,Mixograph midline right integral,midline right integral (MRI),locus name carries the code mri
+SX-05376,Qmrw.tamu.1B.2,SX_046,Mixograph midline right-of-peak width,midline right width (MRW): mixograph width two minutes after the peak (right of the peak),locus name carries the code mrw
+SX-05377,Qmrw.tamu.1D.12,SX_046,Mixograph midline right-of-peak width,midline right width (MRW): mixograph width two minutes after the peak (right of the peak),locus name carries the code mrw
+SX-05378,Qmrw.tamu.3B.758,SX_046,Mixograph midline right-of-peak width,midline right width (MRW): mixograph width two minutes after the peak (right of the peak),locus name carries the code mrw
+SX-05379,Qmrw.tamu.1D.50,SX_046,Mixograph midline right-of-peak width,midline right width (MRW): mixograph width two minutes after the peak (right of the peak),locus name carries the code mrw
+SX-05380,Qmrw.tamu.4D.425,SX_046,Mixograph midline right-of-peak width,midline right width (MRW): mixograph width two minutes after the peak (right of the peak),locus name carries the code mrw
+SX-05381,Qmrw.tamu.5A.701,SX_046,Mixograph midline right-of-peak width,midline right width (MRW): mixograph width two minutes after the peak (right of the peak),locus name carries the code mrw
+SX-05382,Qmrw.tamu.6A.102,SX_046,Mixograph midline right-of-peak width,midline right width (MRW): mixograph width two minutes after the peak (right of the peak),locus name carries the code mrw
+SX-05383,Qmti.tamu.1A.20,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05384,Qmti.tamu.1D.55,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05385,Qmti.tamu.2B.65,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05386,Qmti.tamu.3A.693,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05387,Qmti.tamu.1B.644,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05388,Qmti.tamu.3D.566,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05389,Qmti.tamu.3A.532,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05390,Qmti.tamu.2B.52,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05391,Qmti.tamu.5B.544,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05392,Qmti.tamu.2A.285,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05393,Qmti.tamu.5A.554,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05394,Qmti.tamu.3B.26,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05395,Qmti.tamu.1A.473,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05396,Qmti.tamu.3A.254,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05397,Qmti.tamu.4B.406,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05398,Qmti.tamu.3D.603,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05399,Qmti.tamu.5B.11,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05400,Qmti.tamu.6B.59,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05401,Qmti.tamu.7A.27,SX_046,Mixograph midline tail integral,midline tail integral (MTI),locus name carries the code mti
+SX-05402,Qmts.tamu.2A.729,SX_046,Mixograph midline tail slope,midline tail slope (MTS),locus name carries the code mts
+SX-05403,Qmts.tamu.1A.8,SX_046,Mixograph midline tail slope,midline tail slope (MTS),locus name carries the code mts
+SX-05404,Qmts.tamu.2A.719,SX_046,Mixograph midline tail slope,midline tail slope (MTS),locus name carries the code mts
+SX-05405,Qmts.tamu.2A.10,SX_046,Mixograph midline tail slope,midline tail slope (MTS),locus name carries the code mts
+SX-05406,Qmts.tamu.3B.46,SX_046,Mixograph midline tail slope,midline tail slope (MTS),locus name carries the code mts
+SX-05407,Qmts.tamu.1A.2,SX_046,Mixograph midline tail slope,midline tail slope (MTS),locus name carries the code mts
+SX-05408,Qmts.tamu.2A.51,SX_046,Mixograph midline tail slope,midline tail slope (MTS),locus name carries the code mts
+SX-05409,Qmts.tamu.5B.17,SX_046,Mixograph midline tail slope,midline tail slope (MTS),locus name carries the code mts
+SX-05410,Qmtv.tamu.2B.65,SX_046,Mixograph midline curve tail value,midline tail value (MTV): mixograph value at the tail (end of mixing),locus name carries the code mtv
+SX-05411,Qmtv.tamu.1D.266,SX_046,Mixograph midline curve tail value,midline tail value (MTV): mixograph value at the tail (end of mixing),locus name carries the code mtv
+SX-05412,Qmtv.tamu.3B.540,SX_046,Mixograph midline curve tail value,midline tail value (MTV): mixograph value at the tail (end of mixing),locus name carries the code mtv
+SX-05413,Qmtv.tamu.2A.729,SX_046,Mixograph midline curve tail value,midline tail value (MTV): mixograph value at the tail (end of mixing),locus name carries the code mtv
+SX-05414,Qmtv.tamu.5B.30,SX_046,Mixograph midline curve tail value,midline tail value (MTV): mixograph value at the tail (end of mixing),locus name carries the code mtv
+SX-05415,Qmtv.tamu.5B.532,SX_046,Mixograph midline curve tail value,midline tail value (MTV): mixograph value at the tail (end of mixing),locus name carries the code mtv
+SX-05416,Qmtv.tamu.3A.717,SX_046,Mixograph midline curve tail value,midline tail value (MTV): mixograph value at the tail (end of mixing),locus name carries the code mtv
+SX-05419,Qmtxi.tamu.1A.20,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05420,Qmtxi.tamu.1D.55,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05421,Qmtxi.tamu.2B.65,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05422,Qmtxi.tamu.3A.693,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05423,Qmtxi.tamu.1B.644,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05424,Qmtxi.tamu.3D.603,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05425,Qmtxi.tamu.3A.532,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05426,Qmtxi.tamu.2B.52,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05427,Qmtxi.tamu.1B.580,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05428,Qmtxi.tamu.2A.285,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05429,Qmtxi.tamu.5A.554,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05430,Qmtxi.tamu.3B.26,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05431,Qmtxi.tamu.1A.473,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05432,Qmtxi.tamu.3A.254,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05433,Qmtxi.tamu.4B.406,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05434,Qmtxi.tamu.5B.11,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05435,Qmtxi.tamu.6B.59,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05436,Qmtxi.tamu.7A.27,SX_046,Mixograph midline integral at eight minutes,"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",locus name carries the code mtxi
+SX-05437,Qmtxv.tamu.1D.266,SX_046,Mixograph midline value at eight minutes,midline time_X value (MTXV): mixograph value at time_X (the eight minutes of mixing),locus name carries the code mtxv
+SX-05438,Qmtxv.tamu.3D.613,SX_046,Mixograph midline value at eight minutes,midline time_X value (MTXV): mixograph value at time_X (the eight minutes of mixing),locus name carries the code mtxv
+SX-05439,Qmtxv.tamu.3B.540,SX_046,Mixograph midline value at eight minutes,midline time_X value (MTXV): mixograph value at time_X (the eight minutes of mixing),locus name carries the code mtxv
+SX-05440,Qmtxv.tamu.2A.729,SX_046,Mixograph midline value at eight minutes,midline time_X value (MTXV): mixograph value at time_X (the eight minutes of mixing),locus name carries the code mtxv
+SX-05441,Qmtxv.tamu.5B.30,SX_046,Mixograph midline value at eight minutes,midline time_X value (MTXV): mixograph value at time_X (the eight minutes of mixing),locus name carries the code mtxv
+SX-05442,Qmtxv.tamu.2B.26,SX_046,Mixograph midline value at eight minutes,midline time_X value (MTXV): mixograph value at time_X (the eight minutes of mixing),locus name carries the code mtxv
+SX-05443,Qmtxv.tamu.5B.532,SX_046,Mixograph midline value at eight minutes,midline time_X value (MTXV): mixograph value at time_X (the eight minutes of mixing),locus name carries the code mtxv
+SX-05444,Qmtxv.tamu.3A.717,SX_046,Mixograph midline value at eight minutes,midline time_X value (MTXV): mixograph value at time_X (the eight minutes of mixing),locus name carries the code mtxv
+SX-05445,Qmtxv.tamu.2D.398,SX_046,Mixograph midline value at eight minutes,midline time_X value (MTXV): mixograph value at time_X (the eight minutes of mixing),locus name carries the code mtxv

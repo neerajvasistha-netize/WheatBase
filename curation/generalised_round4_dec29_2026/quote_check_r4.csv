@@ -5,10 +5,22 @@ DX_WB_B15_0727,"SR, spike formation rate per unit area",exact
 DX_WB_B15_0727,"TNE, tiller number at early stage per unit area",exact
 DX_WB_B15_0727,"TNW, tiller number during pre-winter per unit area",exact
 DX_WB_B16_0781,Spike number per square meter (SSM),exact
+DX_WB_B18_0882,TOT-AX: total arabinoxylans; WE-AX: water-extractable arabinoxylans,exact
+DX_WB_B18_0882,Arabinoxylans (AX) are the hydrophilic nonstarch polysaccharides in wheat grain,exact
+DX_WB_B19_0922,Genetic studies of seed longevity in hexaploid wheat,exact
+DX_WB_B19_0922,one major QTL (QLng.ipk-2A) was identified,words within 400 characters
+DX_WB_B19_0922,three minor longevity QTL,exact
+DX_WB_B1_0003,germination counts (G),exact
+DX_WB_B1_0003,growth stages at forage harvest (GS),exact
+DX_WB_B1_0003,plant height at forage harvest in cm (FHt),exact
+DX_WB_B1_0003,"forage weight in kg/ha (FWt), and (DWt)",exact
+DX_WB_B1_0003,"fresh forage weight (FWt), and dry forage weight (DWt)",exact
 DX_WB_B22_1075,flour yield (Fyld),exact
 DX_WB_B22_1075,flour ash content (Fash),exact
 DX_WB_B22_1075,flour protein content (Fpc),exact
 DX_WB_B22_1075,"weight of the flour, shorts, and bran were recorded",exact
+DX_WB_B23_1112,yield difference between the value (YDDV) under HN and the value under LN,exact
+DX_WB_B23_1112,to measure the yield per plant (YD),words within 400 characters
 DX_WB_B23_1116,days to heading (Hdg),exact
 DX_WB_B23_1116,Grain filling time Gft,exact
 DX_WB_B26_1240,Ground cover at late spring (GC-S),exact
@@ -31,6 +43,8 @@ DX_WB_B30_1434,Biological yield,exact
 DX_WB_B30_1438,grain length-width ratio (GLWR),exact
 DX_WB_B30_1438,grain area size (GAS),exact
 DX_WB_B31_1523,"ber (FSPN), sterile spikelet number (SSPN)",exact
+DX_WB_B32_1540,"Lodging Ld B98, G98, M98, G99, M99, B00, G00, M00 Lodging severity, expressed on a scale of 1 (erect) to 9 (flat)",exact
+DX_WB_B32_1540,"1000-grain weight Gwt G99, M99, G00, M00 Mass of a 1000-kernel sample (g)",exact
 DX_WB_B33_1592,kernels per spike (KER),exact
 DX_WB_B35_1681,Gnfs Grain number per fertile spikelet,exact
 DX_WB_B35_1681,Sne Spikelet number per ear,exact
@@ -44,12 +58,26 @@ DX_WB_B36_1727,Kernel width (KW/mm),exact
 DX_WB_B36_1751,"GSP, grains per spikelet",exact
 DX_WB_B37_1802,"embryo width (EW), embryo area (EA)",exact
 DX_WB_B37_1812,Peroxidase (POD) activity in grain,exact
+DX_WB_B39_1886,textural property traits of northern-style Chinese steamed bread,exact
+DX_WB_B39_1886,"three QTLs for springiness (QSp-3B, QSp-4B, and QSp-5B)",exact
+DX_WB_B39_1886,"seven QTLs for cohesiveness (QCo-6A, QCo-7B.1, QCo-7B.2, QCo-3A, QCo-1D, QCo-2B.1, and QCo-2B.2)",exact
+DX_WB_B39_1886,"four QTLs for resilience (QRe-2D, QRe-2A, QRe-7D, and QRe-1B)",exact
+DX_WB_B39_1886,"two QTLs for gumminess (QGu-6B, and QGu-3B)",exact
+DX_WB_B39_1886,one QTL for chewiness (QCh-7D),exact
 DX_WB_B4_0160,Spike-layer uniformity (SLU),exact
+DX_WB_B4_0166,"Stomatal density (SD), stomatal length (SL), and stomatal width (SW) on the top, middle, and base of wheat glumes",exact
+DX_WB_B4_0166,"PCI, Potential conductance index; SA, Stomatal area; SRA, Stomatal relative area; t, top of glume; m, middle of glume; b, base of glume",exact
+DX_WB_B4_0166,Potential conductance index (PCI) = SL2,exact
+DX_WB_B4_0166,Stomatal relative area (SRA) = SD,exact
 DX_WB_B6_0271,grain protein deviation (GPD),exact
 DX_WB_B6_0271,grain yield deviation (GYD),exact
 DX_WB_B6_0271,grain protein yield (GPY),exact
 DX_WB_B6_0271,equal weights for GY and GPC (EWPY),exact
 DX_WB_B6_0287,volume (SSV),exact
+EX_10_1007_S00122_014_2433_5,associated with disease response to Cephalosporium stripe,exact
+EX_10_1007_S00122_014_2433_5,was visually scored as percent of prematurely ripening,exact
+EX_10_1007_S00122_020_03631_Y,FHB resistance QFhb.mcb-1B,exact
+EX_10_1007_S00122_020_03631_Y,FHB resistance QFhb.mbr-1B,exact
 EX_10_1007_S10681_011_0463_5,plant height (Ht),exact
 EX_10_1007_S10681_011_0463_5,"weight (Ew), spikelet number (Snu)",exact
 EX_10_1007_S10681_011_0463_5,per ear (Gnu),exact
@@ -74,12 +102,17 @@ EX_10_1007_S10681_014_1091_7,POD Peroxidase,exact
 EX_10_1007_S10681_014_1091_7,SOD Superoxide dismutase,exact
 EX_10_1007_S10681_014_1091_7,MDA Malondialdehyde,exact
 EX_10_1007_S10681_014_1283_1,variable fluorescence (Fv) to maximum fluorescence (Fm),exact
+EX_10_1007_S10681_015_1576_Z,TOT-AX Total arabinoxylans,exact
+EX_10_1007_S10681_015_1576_Z,WU-AX Water-unextractable arabinoxylans,exact
+EX_10_1007_S10681_015_1576_Z,WE-AX Water-extractable arabinoxylans,exact
+EX_10_1007_S10681_015_1576_Z,QTL mapping of grain arabinoxylan contents in common wheat,exact
 EX_10_1007_S10681_019_2426_1,plant height (PHT,exact
 EX_10_1007_S11105_014_0726_0,grain number per spike (Gnu),exact
 EX_10_1007_S12041_013_0253_Z,root to shoot dry weight ratio (RSDWR),exact
 EX_10_1016_J_PLANTSCI_2011_03_020,"Pal, palmitic acid; Ste, stearic acid; Ole, oleic acid; Lin, linoleic acid; Linn, linolenic acid",exact
 EX_10_1016_J_PLANTSCI_2011_03_020,QTL mapping for fatty acid content in grain,exact
 EX_10_1038_S41598_020_75703_4,Leaf Rolling (LR),exact
+EX_10_1071_CP14236,number of spikes per m2 (NS),exact
 EX_10_1093_JXB_ERW125,"NTIL, number of tillers",exact
 EX_10_1093_JXB_ERW125,"SDAB, abaxial stomata density",exact
 EX_10_1093_JXB_ERW125,"SDAD, adaxial stomata density",exact
@@ -107,5 +140,31 @@ EX_10_3390_AGRICULTURE13010210,phosphorus uptake (PUP),exact
 EX_10_3390_AGRICULTURE13010210,shoot dry weight (SDW),exact
 EX_10_3390_AGRONOMY11020227,"Brightness (L), redness (a)",exact
 EX_10_3390_AGRONOMY11020227,qCIE-a-3B-1,exact
+EX_10_3390_AGRONOMY8050060,"the mid grain-filling stage (CTg1 and CCIg1, respectively), and the late grain-filling stage (CTg2 and CCIg2, respectively)",exact
+EX_10_3390_AGRONOMY8050060,"canopy temperature and chlorophyll content index during anthesis (CTa and CCIa, respectively)",exact
 EX_10_3390_BIOTECH11030032,peduncle length (PDL),exact
+EX_10_3390_IJMS21072372,Gr = germination %,exact
+EX_10_3390_IJMS21072372,"Hd = heading time, Ph = plant height, Sl = spike length, Sw = spike weight, Sps = seeds per spike",exact
+EX_10_3390_IJMS21072372,Tkw = thousand kernel weight,exact
+EX_10_3390_IJMS21072372,"D = drought, R = relative",exact
+EX_10_3390_IJMS21072372,spike length was dropped to 7.13 ± 1.11 (SlD_S1) from 8.25 ± 0.96 (Sl_S1),exact
+SX_025,kernel weight (KW),exact
+SX_025,kernel length (KL),exact
+SX_025,weight of two replicates of 100 kernels,exact
+SX_025,expressed in milligram,exact
+SX_046,MLV midline left value,exact
+SX_046,MLW midline left width,exact
+SX_046,MMST midline mixing stability or tolerance,exact
+SX_046,MRI midline right integral,exact
+SX_046,MRW midline right width,exact
+SX_046,MTI midline tail integral,exact
+SX_046,MTS midline tail slope,exact
+SX_046,MTV midline tail value,exact
+SX_046,MTX midline time_X integral,exact
+SX_046,MTXV midline time _X value,exact
+SX_046,one minute before the peak (left of the peak),exact
+SX_046,two minutes after the peak (right of the peak),exact
+SX_046,tail (at the end of mixing),exact
+SX_046,time_X (at the eight minutes of mixing),exact
+SX_046,"MLS, MPV, MTI, MTXI, and MMST",exact
 SX_LIU2019SB,grain number (GN) per unit area of land,exact

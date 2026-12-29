@@ -21,7 +21,7 @@ DX-03902,RFL_Contig854_2357,DX_WB_B26_1240,Yield components (trait not stated),d
 DX-03987,QSnue-1D,DX_WB_B27_1283,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
 DX-03988,QRpue-1B.1,DX_WB_B27_1283,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
 DX-03989,QRkue-1B.1,DX_WB_B27_1283,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
-DX-03990,QSkue-1B,DX_WB_B27_1283,Yield components (trait not stated),"several traits in table rows: Root dry weight, Shoot height, Root phosphorus content per plant, Shoot dry weight | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
+DX-03990,QSkue-1B,DX_WB_B27_1283,Yield components (trait not stated),"several traits in table rows: Shoot dry weight, Root phosphorus content per plant, Root dry weight, Shoot height | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
 DX-03991,QTkue-1B,DX_WB_B27_1283,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
 DX-04415,QTp.ccsu-3A.1,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
 DX-04416,QTp.ccsu-7A.3,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
@@ -100,4 +100,5 @@ EXB031078,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found i
 EXB031079,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB031080,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
 EXB031081,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB083668,QTL,EX_10_3390_AGRONOMY8050060,Other agronomic traits,decision not traceable to the locus name (second check)
 EXB031024,qNSG-2A,EX_10_3390_BIOTECH11030032,Other agronomic traits,no trait found in paper text | caption names no known trait: QTLs identified using the F8 population derived from Gonbad × Kohdasht in 2021.

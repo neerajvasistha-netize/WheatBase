@@ -1,56 +1,51 @@
 Trait as read from the paper,Atlas class,Class status,Section (new classes),How read,Records
-numbers of axial roots (ARN),Axial root number,existing,,QTL name,3
-Biological yield,Biological yield,existing,,QTL name,11
-weight of bran,Bran weight,new,Quality,QTL name,5
-canopy temperature depression (CTD),Canopy temperature depression,new,Physiology,QTL name,6
-SPAD value (greenness),Chlorophyll content (SPAD),existing,,QTL name,28
-ground cover (GC),Crop ground cover,existing,,QTL name,8
-days to heading (Hdg),Days to heading,existing,,QTL name,7
-embryo area (EA),Embryo area,new,Grain,QTL name,3
-embryo width (EW),Embryo width,new,Grain,QTL name,2
-equal-weight protein yield index of GY and GPC (EWPY),Equal-weight index of grain yield and grain protein content,new,Quality,QTL name,3
-fertile spikelet number (FSPN),Fertile spikelet number,existing,,QTL name,4
-flour ash content (Fash),Flour ash content,existing,,QTL name,5
-flour protein content (Fpc),Flour protein content,existing,,QTL name,3
-flour yield (Fyld),Flour yield,existing,,QTL name,2
-grain filling time (Gft),Grain filling period,existing,,QTL name,4
-kernels per spike (KER),Grain number per spike,existing,,QTL name,5
-number of grains per ear (Gnu),Grain number per spike,existing,,QTL name,1
-grains per spikelet (GSP),Grain number per spikelet,existing,,QTL name,5
-grain number (GN) per unit area,Grain number per unit area,existing,,QTL name,32
-grain perimeter (GP),Grain perimeter,existing,,QTL name,4
-peroxidase (POD) activity in grain,Grain peroxidase activity,existing,,QTL name,6
-grain protein deviation (GPD),Grain protein deviation,existing,,QTL name,9
-grain protein yield (GPY),Grain protein yield,new,Quality,QTL name,1
-grain weight per ear (GWE),Grain weight per spike,existing,,QTL name,5
-kernel width (KW),Grain width,existing,,QTL name,4
-grain yield deviation (GYD),Grain yield deviation,new,Yield,QTL name,3
-leaf rolling (LR),Leaf rolling,existing,,QTL name,10
-spike neck length (SNL),Length of spike neck,existing,,QTL name,4
-"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",Maximum photochemical efficiency of PSII (Fv/Fm),existing,,QTL name,8
-maximum root length (RL),Maximum root length,existing,,QTL name,3
-peduncle length (PDL),Peduncle length,existing,,QTL name,3
-plant height (Ht),Plant height,existing,,QTL name,1
-plant structure type (PT),Plant structure type,new,Agronomic,QTL name,3
-pre-harvest sprouting (PHS),Pre-harvest sprouting,existing,,QTL name,5
-root dry weight (RDW),Root dry weight,existing,,QTL name,1
-root N content per plant (RNC),Root nitrogen content per plant,new,Macronutrient,QTL name,2
-root P content per plant (RPC),Root phosphorus content per plant,new,Macronutrient,QTL name,2
-root K content per plant (RKC),Root potassium content per plant,existing,,QTL name,2
-root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,existing,,QTL name,6
-root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,existing,,trait,1
-shoot dry weight (SDW),Shoot dry weight,existing,,QTL name,2
-shoot height per plant (SH),Shoot height,existing,,QTL name,4
-shoot N content per plant (SNC),Shoot nitrogen content per plant,new,Macronutrient,QTL name,1
-shoot P content per plant (SPC),Shoot phosphorus content per plant,new,Macronutrient,QTL name,2
-shoot K content per plant (SKC),Shoot potassium content per plant,existing,,QTL name,1
-weight of shorts,Shorts weight,new,Quality,QTL name,1
-ear weight (Ew),Spike weight,existing,,QTL name,3
-spike-layer uniformity (SLU),Spike-layer uniformity,new,Spike,QTL name,7
-spikelet number (Snu),Spikelet number per spike,existing,,QTL name,1
-sterile spikelet number (SSPN),Sterile spikelet number,existing,,QTL name,3
-tillers per plant (Tn),Tiller number,existing,,QTL name,3
-total dry weight per plant (TDW),Total dry weight,existing,,QTL name,1
-total N content per plant (TNC),Total nitrogen content per plant,new,Macronutrient,QTL name,1
-total P content per plant (TPC),Total phosphorus content per plant,new,Macronutrient,QTL name,1
-total K content per plant (TKC),Total potassium content per plant,new,Macronutrient,QTL name,1
+canopy temperature at the late grain-filling stage (CTg2),Canopy temperature,existing,,table row,8
+canopy temperature at the mid grain-filling stage (CTg1),Canopy temperature,existing,,table row,6
+disease response to Cephalosporium stripe,Cephalosporium stripe,existing,,QTL name,10
+dry forage weight (DWt),Dry forage weight,new,Agronomic,QTL name,1
+fresh forage weight (FWt),Fresh forage weight,new,Agronomic,QTL name,2
+FHB resistance,Fusarium head blight,existing,,QTL name,16
+germination counts (G),Germination count,new,Phenology,QTL name,1
+"germination % (Gr), control",Germination percentage,existing,,QTL name,1
+germination % under drought (GrD),Germination percentage under drought,existing,,QTL name,1
+stomatal density on the base of the glume (SDb),Glume stomatal density,new,Physiology,QTL name,3
+stomatal density on the middle of the glume (SDm),Glume stomatal density,new,Physiology,QTL name,4
+stomatal density on the top of the glume (SDt),Glume stomatal density,new,Physiology,QTL name,4
+stomatal length on the base of the glume (SLb),Glume stomatal length,new,Physiology,QTL name,3
+stomatal length on the top of the glume (SLt),Glume stomatal length,new,Physiology,QTL name,7
+"potential conductance index of stomata, base of the glume (PCIb)",Glume stomatal potential conductance index,new,Physiology,QTL name,1
+"potential conductance index of stomata, middle of the glume (PCIm)",Glume stomatal potential conductance index,new,Physiology,QTL name,4
+"stomatal relative area, base of the glume (SRAb)",Glume stomatal relative area,new,Physiology,QTL name,1
+kernel length (KL),Grain length,existing,,QTL name,16
+seeds per spike under drought (SpsD),Grain number per spike under drought,new,Grain,QTL name,1
+"kernel weight (KW), weight of 100 kernels",Hundred grain weight,existing,,QTL name,12
+"lodging severity (Ld), scale 1 erect to 9 flat",Lodging resistance,existing,,QTL name,3
+midline tail value (MTV): mixograph value at the tail (end of mixing),Mixograph midline curve tail value,existing,,QTL name,7
+"midline time_X integral (MTX, MTXI): mixograph integral at time_X (the eight minutes of mixing)",Mixograph midline integral at eight minutes,new,Quality,QTL name,18
+midline left value (MLV): mixograph value one minute before the peak (left of the peak),Mixograph midline left-of-peak value,existing,,QTL name,16
+midline left width (MLW): mixograph width one minute before the peak (left of the peak),Mixograph midline left-of-peak width,existing,,QTL name,5
+midline mixing stability or tolerance (MMST),Mixograph midline mixing tolerance,new,Quality,QTL name,12
+midline right integral (MRI),Mixograph midline right integral,existing,,QTL name,6
+midline right width (MRW): mixograph width two minutes after the peak (right of the peak),Mixograph midline right-of-peak width,existing,,QTL name,7
+midline tail integral (MTI),Mixograph midline tail integral,new,Quality,QTL name,19
+midline tail slope (MTS),Mixograph midline tail slope,new,Quality,QTL name,8
+midline time_X value (MTXV): mixograph value at time_X (the eight minutes of mixing),Mixograph midline value at eight minutes,existing,,QTL name,9
+plant height at forage harvest (FHt),Plant height at forage harvest,new,Agronomic,QTL name,2
+plant height under drought (PhD),Plant height under drought,new,Agronomic,QTL name,1
+relative heading time (RHd),Relative heading time (drought to control),new,Phenology,QTL name,1
+relative spike weight (RSw),Relative spike weight (drought to control),new,Spike,QTL name,1
+relative thousand kernel weight (RTkw),Relative thousand grain weight (drought to control),new,Grain,QTL name,1
+seed longevity (QLng),Seed longevity,existing,,QTL name,9
+number of spikes per m2 (NS),Spike number per unit area,existing,,QTL name,9
+chewiness of northern-style Chinese steamed bread,Steamed bread chewiness,new,Quality,QTL name,1
+cohesiveness of northern-style Chinese steamed bread,Steamed bread cohesiveness,new,Quality,QTL name,7
+gumminess of northern-style Chinese steamed bread,Steamed bread gumminess,new,Quality,QTL name,2
+resilience of northern-style Chinese steamed bread,Steamed bread resilience,new,Quality,QTL name,4
+springiness of northern-style Chinese steamed bread,Steamed bread springiness,new,Quality,QTL name,3
+1000-grain weight (Gwt),Thousand grain weight,existing,,QTL name,6
+thousand kernel weight under drought (TkwD),Thousand grain weight under drought,new,Grain,QTL name,1
+total arabinoxylans (TOT-AX) in grain,Total grain arabinoxylan content,existing,,QTL name,10
+water-extractable arabinoxylans (WE-AX) in grain,Water-extractable grain arabinoxylan content,existing,,QTL name,8
+water-unextractable arabinoxylans (WU-AX) in grain,Water-unextractable grain arabinoxylan content,new,Quality,QTL name,3
+yield difference between the value under high N and under low N (YDDV),Yield per plant difference between high and low nitrogen,new,Agronomic,QTL name,9
+Zadoks growth stage at forage harvest (GS),Zadoks growth stage at forage harvest,new,Phenology,QTL name,3
