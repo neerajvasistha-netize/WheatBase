@@ -1550,6 +1550,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
 <div class="mgcard green">
         <h3>WheatBase news</h3>
         <ul class="mgnews">
+          <li><time>29 Dec 2026</time><b>Genome view: every trait that has at least one record with a position on RefSeq v2.1 is now drawn (before, a trait needed two), so the Pigmentation group shows 13 traits instead of 12 and the whole atlas shows more traits. In the Trait/Character menu a trait or group with nothing to draw is greyed out and marked “none on map”, and a trait with some unpositioned records shows how many are on the map.</b></li>
           <li><time>29 Dec 2026</time><b>LD and haplotype viewer, audit corrections (version 1.1): the 90% interval of D′ now uses the Haploview and PLINK convention for its limits (they were one 0.01 step too narrow), so slightly more pairs are called strong and fewer are called recombinant; blocks follow Haploview's confidence-interval rule exactly, including its cut-offs inside two-, three- and four-marker blocks (without its 20 kb and 30 kb length limits); more than 95% of informative pairs must be strong (was at least 95%); a VCF indel is skipped as stated; nucleotide tables also accept A/G, A|G and IUPAC codes (heterozygous, set to missing); fractional dosages are set to missing and counted instead of being cut to 0; the black dots for significant pairs are drawn at every size.</b></li>
           <li><time>28 Dec 2026</time><b>The Contact us button at the bottom right now takes you down to the Contact us block at the bottom of the page (lab address and email), instead of opening an email.</b></li>
           <li><time>28 Dec 2026</time><b>LD and haplotype viewer: the simulated example now covers all 21 chromosomes completely (about 2,000 markers each, 42,199 in all, with strong linkage around the centromere and short blocks towards the ends), the picture updates as soon as you change the chromosome, interval or a filter, and a strip above the picture shows the marker density and atlas loci along the chromosome so you can drag out any interval.</b></li>
@@ -2504,20 +2505,21 @@ function traitNames(){if(!TRN){const c={};Object.values(st.reports).forEach(r=>{
   TRN=new Set(DIS.map(d=>d[0]).filter(n=>(c[n]||0)>0));}return TRN;}
 const trNames=ls=>DIS.filter(d=>ls.includes(d[2])&&traitNames().has(d[0])).map(d=>d[0]);
 function renderTraitMenu(){const m=$("#trMenu");if(!m)return;const cnt={};Object.values(st.reports).forEach(r=>cnt[r.disease]=(cnt[r.disease]||0)+1);
-  const state=names=>{const k=names.filter(n=>st.dOn.has(n)).length;return k===0?"none":k===names.length?"all":"some";};
-  const box=(names,key,label,total,level,open,hasKids)=>{const s=state(names);return `<div class="trrow lv${level}">${hasKids?`<button type="button" class="trcar" data-tropen="${esc(key)}" aria-expanded="${open}" aria-label="${open?"Collapse":"Expand"} ${esc(label)}">${open?"\u25BE":"\u25B8"}</button>`:`<span class="trcar"></span>`}<label><input type="checkbox" data-trnames="${esc(names.join("|"))}"${s==="all"?" checked":""}${s==="some"?' data-ind="1"':""}> ${label} <span class="muted">${total.toLocaleString()}</span></label></div>`;};
+  const mp=new Set(mapNames()),mc=MAPC;
+  const state=names=>{const d=names.filter(n=>mp.has(n)),k=d.filter(n=>st.dOn.has(n)).length;return k===0?"none":k===d.length?"all":"some";};
+  const box=(names,key,label,total,level,open,hasKids,mapped)=>{const d=names.filter(n=>mp.has(n)),s=state(names);const note=mapped!=null&&mapped<total?` <span class="muted" title="Records with a physical position on ${esc(st.asm)}; only these can be drawn">${mapped?"\u00B7 "+mapped+" on map":"\u00B7 none on map"}</span>`:"";return `<div class="trrow lv${level}">${hasKids?`<button type="button" class="trcar" data-tropen="${esc(key)}" aria-expanded="${open}" aria-label="${open?"Collapse":"Expand"} ${esc(label)}">${open?"\u25BE":"\u25B8"}</button>`:`<span class="trcar"></span>`}<label><input type="checkbox" data-trnames="${esc(d.join("|"))}"${s==="all"?" checked":""}${s==="some"?' data-ind="1"':""}${d.length?"":" disabled"}> ${label} <span class="muted">${total.toLocaleString()}</span>${note}</label></div>`;};
   let h=`<div class="trhead"><b>Show traits</b><span><button type="button" class="cnlink" data-trall="1">Select all</button> <button type="button" class="cnlink" data-trall="0">Clear</button></span></div>`;
   TRAIT_TREE.forEach(([top,cats])=>{const all=cats.flatMap(c=>trNames(c[1]));const o=TR_OPEN.has(top);
     h+=box(all,top,`<b>${esc(top)}</b>`,all.reduce((a,n)=>a+(cnt[n]||0),0),0,o,true);
     if(o)cats.forEach(([cat,ls])=>{const names=trNames(ls);if(!names.length)return;const oc=TR_OPEN.has(cat);
       h+=box(names,cat,esc(cat),names.reduce((a,n)=>a+(cnt[n]||0),0),1,oc,true);
-      if(oc)names.slice().sort().forEach(n=>{h+=box([n],n,`<span class="sw" style="background:${DCOL[n]}"></span>${esc(n)}`,cnt[n]||0,2,false,false);});});});
+      if(oc)names.slice().sort().forEach(n=>{h+=box([n],n,`<span class="sw" style="background:${DCOL[n]}"></span>${esc(n)}`,cnt[n]||0,2,false,false,mc[n]||0);});});});
   m.innerHTML=h;m.querySelectorAll("input[data-ind]").forEach(i=>i.indeterminate=true);
   const on=mapNames().filter(x=>st.dOn.has(x)),n=on.length,N=mapNames().length;const grp=n>1&&n<N?TRAIT_TREE.flatMap(t=>t[1]).find(c=>{const g=trNames(c[1]).filter(x=>mapNames().includes(x));return g.length===n&&g.every(x=>st.dOn.has(x));}):null;$("#trLab").textContent=n===N?"All traits":n===0?"None selected":n===1?on[0]:grp?`${grp[0]} (${n})`:`${n} traits`;$("#trBtn").classList.toggle("partial",n!==N);}
 const MAPSKIP=/^(multiple|mixed|several)\b|\bcomplex$/i;
 function mapCounts(list){const A=st.asm,c={};(list||filtered()).forEach(r=>{if(anchored(r,A)&&!MAPSKIP.test(r.disease||""))c[r.disease]=(c[r.disease]||0)+1;});return c;}
-const MAPMIN=2;
-let MAPN=null;TRN=null;function mapNames(){if(!MAPN){const A=st.asm,c={};Object.values(st.reports).forEach(r=>{if(anchored(r,A)&&!MAPSKIP.test(r.disease||""))c[r.disease]=(c[r.disease]||0)+1;});MAPN=DIS.map(d=>d[0]).filter(n=>(c[n]||0)>=MAPMIN).sort((a,b)=>c[b]-c[a]||a.localeCompare(b));}return MAPN;}
+const MAPMIN=1;
+let MAPN=null,MAPC={};TRN=null;function mapNames(){if(!MAPN){const A=st.asm,c={};Object.values(st.reports).forEach(r=>{if(anchored(r,A)&&!MAPSKIP.test(r.disease||""))c[r.disease]=(c[r.disease]||0)+1;});MAPC=c;MAPN=DIS.map(d=>d[0]).filter(n=>(c[n]||0)>=MAPMIN).sort((a,b)=>c[b]-c[a]||a.localeCompare(b));}return MAPN;}
 function mapDefault(){const n=mapNames();const pig=DIS.filter(d=>d[2]==="Pigmentation"&&n.includes(d[0])).map(d=>d[0]);st.dOn=new Set(pig.length?pig:n.includes("Stripe rust")?["Stripe rust"]:n.length?[n[0]]:[]);}
 function renderLegend(){renderMapLegend(filtered());renderTraitMenu();if(typeof plantSync==="function")plantSync();}
 function renderMapLegend(list){if(!st.dOnInit){st.dOnInit=true;mapDefault();}const c=mapCounts(list);
