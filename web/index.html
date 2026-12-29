@@ -1550,6 +1550,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
 <div class="mgcard green">
         <h3>WheatBase news</h3>
         <ul class="mgnews">
+          <li><time>29 Dec 2026</time><b>Sequence tools: Analyse and Gene structure prediction are now one button, “Analyse and predict gene structure”, with every earlier output kept. When the sequence name holds a gene ID (v1.1 TraesCS…02G… or v2.1 TraesCS…03G…), the annotated gene structure of Ensembl Plants is drawn first, exactly as in the gene viewer, and the ab initio prediction is shown beside it and compared with it (components, exact exon matches, shared coding bases). Gene structure components now agree with Ensembl Plants: the genome browser drew the transcript ending .1, but Ensembl Plants shows its canonical transcript, which is .2 or higher for 8,647 of 104,634 genes (exon, UTR or CDS counts changed for 5,543); the gene models are corrected and the gene viewer picks the canonical transcript by its transcript ID. v2.1 gene IDs now open the gene structure figure like v1.1 IDs (the v2.1 annotation is a projection of the v1.1 models, so the structure shown is that of the v1.1 gene, with a note).</b></li>
           <li><time>29 Dec 2026</time><b>The website address is now wheatbase.org. It is in the citation (About page and page footer), the PDF footers and the links that point from this page to the website; the GitHub Pages address keeps working as a mirror.</b></li>
           <li><time>29 Dec 2026</time><b>Genome view: every trait that has at least one record with a position on RefSeq v2.1 is now drawn (before, a trait needed two), so the Pigmentation group shows 13 traits instead of 12 and the whole atlas shows more traits. In the Trait/Character menu a trait or group with nothing to draw is greyed out and marked “none on map”, and a trait with some unpositioned records shows how many are on the map.</b></li>
           <li><time>29 Dec 2026</time><b>LD and haplotype viewer, audit corrections (version 1.1): the 90% interval of D′ now uses the Haploview and PLINK convention for its limits (they were one 0.01 step too narrow), so slightly more pairs are called strong and fewer are called recombinant; blocks follow Haploview's confidence-interval rule exactly, including its cut-offs inside two-, three- and four-marker blocks (without its 20 kb and 30 kb length limits); more than 95% of informative pairs must be strong (was at least 95%); a VCF indel is skipped as stated; nucleotide tables also accept A/G, A|G and IUPAC codes (heterozygous, set to missing); fractional dosages are set to missing and counted instead of being cut to 0; the black dots for significant pairs are drawn at every size.</b></li>
@@ -2031,8 +2032,8 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
     <div class="tpane" id="tp-conv" style="display:none"><p class="small muted" id="tcInfo">Convert positions between Chinese Spring v1.0 and v2.1 (one per line; bp or Mb; up to 5,000).</p>
       <textarea id="tcIn" rows="6" class="mono" style="width:100%" placeholder="5B 123456789&#10;chr2A:45.6&#10;S3B_7734567"></textarea>
       <div class="row tform"><label>Convert<br><select id="tcMode"><option value="pos">Genomic positions</option><option value="gene">Gene IDs (old to v2.1)</option></select></label><label id="tcDirW">Direction<br><select id="tcDir"><option value="10to21">v1.0 → v2.1</option><option value="21to10">v2.1 → v1.0</option></select></label><button class="btn primary" id="tcGo" type="button">Convert</button><button class="btn" id="tcEx" type="button">Load an example</button></div><div id="tcOut"></div></div>
-    <div class="tpane" id="tp-seqkit" style="display:none"><p class="small muted">Length, GC content, Tm (up to 60 nt), reverse complement, six-frame translation and gene structure prediction (exons, introns, CDS and protein).</p>
-      <textarea id="tqSeq" rows="4" class="mono" style="width:100%" placeholder="Paste a DNA sequence"></textarea><div class="row tform"><button class="btn primary" id="tqGo" type="button">Analyse</button><button class="btn primary" id="tqGene" type="button">Gene structure prediction</button><button class="btn" id="tqEx" type="button">Load an example</button></div><div id="tqOut"></div></div>
+    <div class="tpane" id="tp-seqkit" style="display:none"><p class="small muted">One run gives the length, GC content, Tm (up to 60 nt), the gene structure (exons, introns, UTRs, CDS and protein), the reverse complement and the six-frame translation. Put a gene ID in the sequence name (for example &gt;TraesCS3B02G086000) to see the annotated gene structure of Ensembl Plants beside the ab initio prediction.</p>
+      <textarea id="tqSeq" rows="4" class="mono" style="width:100%" placeholder="Paste a DNA sequence"></textarea><div class="row tform"><button class="btn primary" id="tqGo" type="button">Analyse and predict gene structure</button><button class="btn" id="tqEx" type="button">Load an example</button></div><div id="tqOut"></div></div>
   </div>
 </section>
 
@@ -3283,18 +3284,105 @@ function gpPredict(seq){
   const src=strand==="+"?s:rc;const cdsSeq=g.exons.map(([a,b])=>src.slice(a,b+1)).join("");
   return {strand,ex,cds:cdsSeq,n,score:g.score};
 }
-function runGenePred(){const raw=($("#tqSeq").value||""),o=$("#tqOut");
-  const s=raw.replace(/^>.*$/mg,"").toUpperCase().replace(/[^A-Z]/g,"");
-  if(!s){o.innerHTML=`<p class="small muted">Paste a genomic DNA sequence first.</p>`;return;}
-  if(s.length<300){o.innerHTML=`<p class="msg err">Gene structure prediction needs at least 300 bp of genomic sequence.</p>`;return;}
-  if(s.length>50000){o.innerHTML=`<p class="msg err">Please paste up to 50 kb (one gene region at a time).</p>`;return;}
-  o.innerHTML=`<p class="small muted">Predicting gene structure…</p>`;
-  setTimeout(()=>{let g=null;try{g=gpPredict(s);}catch(e){o.innerHTML=`<p class="msg err">Prediction failed: ${esc(String(e.message||e))}</p>`;return;}
-    if(!g){o.innerHTML=`<p class="small">No gene model with a coding sequence of at least ${GP.MIN_CDS} bp was found on either strand.</p>`;return;}
-    const CODE="FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",B="TCAG";
+/* ---- Gene structure in the toolkit: the annotated gene (Ensembl Plants canonical transcript) drawn first, the ab initio prediction beside it ---- */
+function gpC2G(exons,p){let acc=0;for(const x of exons){const l=x.end-x.start+1;if(p<=acc+l)return x.start+(p-acc-1);acc+=l;}return exons[exons.length-1].end;}
+/* annotated model from the genome-browser store (the Ensembl_canonical transcript), in the form the gene viewer draws; null when the gene is not in the store */
+async function gpStored(id0){
+  const R=await gvResolve(id0);if(R.miss)return null;
+  const m=R.id.match(/^TraesCS([1-7][ABD])02G(\d{6})$/i);if(!m)return null;
+  const c=m[1].toUpperCase(),n=+m[2];let gs;try{gs=await gbGenes(c);}catch(e){return null;}
+  const g=gs.find(x=>x.num===n);if(!g||!g.ex||!g.ex.length)return null;
+  const L=g.len,rev=g.str<0,pr=f=>{const a=[];for(let i=0;i+1<f.length;i+=2)a.push([f[i],f[i+1]]);return a;};
+  const cv=([a,b])=>rev?{start:L-b,end:L-a}:{start:a+1,end:b+1};
+  const exons=pr(g.ex).map(cv).sort((p,q)=>p.start-q.start),cs=(g.cds||[]).length?pr(g.cds).map(cv).sort((p,q)=>p.start-q.start):[];
+  let cds=null;if(cs.length){const g2c=p=>{let acc=0;for(const x of exons){if(p>=x.start&&p<=x.end)return acc+p-x.start+1;acc+=x.end-x.start+1;}return null;};const a=g2c(cs[0].start),b=g2c(cs[cs.length-1].end);if(a&&b)cds={start:a,end:b};}
+  const tid=`${R.id}.${g.tn||1}`;
+  return {id:R.id,v21:R.v21,chr:c,strand:rev?-1:1,len:L,biotype:cds?"protein_coding":"",desc:g.d||"",tr:{id:tid,pid:tid,exons,cds,domains:[]},src:"stored"};}
+/* pieces of every exon (gene-relative, transcript orientation): 5' UTR, CDS, 3' UTR */
+function gpParts(tr){const g0=tr.cds?gpC2G(tr.exons,tr.cds.start):null,g1=tr.cds?gpC2G(tr.exons,tr.cds.end):null,P=[];
+  for(const e of tr.exons){if(g0==null){P.push({a:e.start,b:e.end,k:"nc"});continue;}
+    if(e.start<=Math.min(e.end,g0-1))P.push({a:e.start,b:Math.min(e.end,g0-1),k:"u5"});
+    const a=Math.max(e.start,g0),b=Math.min(e.end,g1);if(a<=b)P.push({a,b,k:"cds"});
+    if(Math.max(e.start,g1+1)<=e.end)P.push({a:Math.max(e.start,g1+1),b:e.end,k:"u3"});}
+  return P;}
+/* the same component counts Ensembl Plants shows: exons, introns, exons with 5' UTR, with CDS, with 3' UTR */
+function gpCounts(tr,prot){const o={exons:tr.exons.length,introns:Math.max(0,tr.exons.length-1),u5:0,cds:0,u3:0,cdsbp:0,aa:prot?prot.length:0};
+  for(const p of gpParts(tr)){if(p.k==="u5")o.u5++;else if(p.k==="u3")o.u3++;else if(p.k==="cds"){o.cds++;o.cdsbp+=p.b-p.a+1;}}return o;}
+/* find the annotated gene inside the pasted sequence: either strand, any offset; most introns must read GT/GC..AG (a few annotated introns are non-canonical) and the CDS, exons joined at the annotated boundaries, must translate without a stop */
+function gpFit(s,M){const tr=M.tr,ex=tr.exons,L=M.len,n=s.length;if(!ex.length||!(L>0)||L>n)return null;
+  const I=[];for(let i=0;i+1<ex.length;i++)I.push([ex[i].end+1,ex[i+1].start-1]);
+  const cd=tr.cds,a0=cd?gpC2G(ex,cd.start):0,a1=cd?gpC2G(ex,cd.end):0,need=Math.ceil(I.length*(cd&&cd.end-cd.start>=450?0.5:0.8)),lim=I.length-need,STOP=x=>x==="TAA"||x==="TAG"||x==="TGA";
+  if(!cd&&!I.length)return null;
+  const cand=[];
+  for(const rev of [false,true]){const T=rev?revc(s):s;
+    for(let off=0;off+L<=n;off++){let ok=0,bad=0;
+      for(let k=0;k<I.length;k++){const d=T.substr(off+I[k][0]-1,2),e=T.substr(off+I[k][1]-2,2);if((d==="GT"||d==="GC")&&e==="AG")ok++;else if(++bad>lim)break;}
+      if(bad>lim)continue;
+      let sc=ok;if(cd){if(T.substr(off+a0-1,3)==="ATG")sc++;if(STOP(T.substr(off+a1-3,3))||STOP(T.substr(off+a1,3)))sc++;}
+      if(!I.length&&sc<2)continue;
+      cand.push({sc,rev,off});}}
+  cand.sort((p,q)=>q.sc-p.sc||p.off-q.off);
+  for(const c of cand.slice(0,400)){const T=c.rev?revc(s):s,gen=T.slice(c.off,c.off+L),mrna=ex.map(x=>gen.slice(x.start-1,x.end)).join("");
+    let cds="",prot="";if(cd){cds=mrna.slice(cd.start-1,cd.end);prot=gvTranslate(cds).replace(/\*$/,"");if(prot.indexOf("*")>=0)continue;if(prot.length<20)continue;}
+    return {rev:c.rev,off:c.off,gen,mrna,cds,prot,fl:{up:T.slice(Math.max(0,c.off-1000),c.off),down:T.slice(c.off+L,c.off+L+1000)},n};}
+  return null;}
+/* annotated gene in the coordinates of the pasted sequence (1-based, ascending) */
+function gpAnno(A,n){const M=A.M,F=A.F,tr=M.tr,toS=p=>F.rev?n-F.off-p+1:F.off+p,seg=(a,b)=>{const x=toS(a),y=toS(b);return x<y?[x,y]:[y,x];};
+  const g0=tr.cds?gpC2G(tr.exons,tr.cds.start):null,g1=tr.cds?gpC2G(tr.exons,tr.cds.end):null;
+  const parts=gpParts(tr).map(p=>{const q=seg(p.a,p.b);return {lo:q[0],hi:q[1],k:p.k};});
+  const exr=tr.exons.map((e,i)=>{const q=seg(e.start,e.end),k=[];
+    if(g0==null)k.push("non-coding");else{if(e.start<=Math.min(e.end,g0-1))k.push("5\u2032 UTR");if(Math.max(e.start,g0)<=Math.min(e.end,g1))k.push("CDS");if(Math.max(e.start,g1+1)<=e.end)k.push("3\u2032 UTR");}
+    return {n:i+1,lo:q[0],hi:q[1],len:e.end-e.start+1,kind:k.join(" + ")};});
+  const ex=exr.map(e=>[e.lo,e.hi]).sort((p,q)=>p[0]-q[0]),cds=parts.filter(p=>p.k==="cds").map(p=>[p.lo,p.hi]).sort((p,q)=>p[0]-q[0]);
+  return {parts,ex,exr,cds,strand:F.rev?"\u2212":"+",lo:ex[0][0],hi:ex[ex.length-1][1]};}
+/* coding bases shared between the annotated and the predicted gene */
+function gpCmp(A,P,n){const mk=segs=>{const u=new Uint8Array(n+2);for(const x of segs)for(let i=x[0];i<=x[1];i++)u[i]=1;return u;};
+  const ua=mk(A.cds),up=mk(P.cds);let ca=0,cp=0,sh=0;for(let i=1;i<=n;i++){if(ua[i])ca++;if(up[i])cp++;if(ua[i]&&up[i])sh++;}
+  const key=x=>x[0]+"-"+x[1],aset=new Set(A.cds.map(key));return {ca,cp,sh,exact:P.cds.filter(x=>aset.has(key(x))).length};}
+/* annotated and predicted gene on one shared axis (positions in the pasted sequence) */
+function gpCompareSvg(A,P,aName,pName){
+  const all=A.parts.concat(P.parts),lo=Math.min(...all.map(p=>p.lo)),hi=Math.max(...all.map(p=>p.hi)),W=760,X=v=>20+(v-lo)/Math.max(1,hi-lo)*(W-40);
+  const COL={cds:"#1f5a3a",u5:"#93c5fd",u3:"#fdba74",nc:"#9ca3af"},COLP="#b45309",LAB={cds:"Coding sequence",u5:"5\u2032 UTR",u3:"3\u2032 UTR",nc:"Non-coding exon"};
+  const track=(T,y,pred)=>{let s="";const ex=T.ex.slice().sort((p,q)=>p[0]-q[0]);
+    for(let i=0;i+1<ex.length;i++){const x1=X(ex[i][1]+1),x2=X(ex[i+1][0]),xm=(x1+x2)/2;s+=`<polyline points="${x1.toFixed(1)},${y} ${xm.toFixed(1)},${y-11} ${x2.toFixed(1)},${y}" fill="none" stroke="#777" stroke-width="1.2"/>`;}
+    for(const p of T.parts){const h=p.k==="cds"?16:8,w=Math.max(1.5,X(p.hi+1)-X(p.lo));s+=`<rect x="${X(p.lo).toFixed(1)}" y="${y-h/2}" width="${w.toFixed(1)}" height="${h}" fill="${pred?COLP:COL[p.k]}" stroke="${p.k==="cds"?"none":"#6b7280"}" stroke-width="0.6"><title>${pred?"Predicted coding exon":LAB[p.k]} ${p.lo.toLocaleString()}\u2013${p.hi.toLocaleString()} (${p.hi-p.lo+1} bp)</title></rect>`;}
+    return s;};
+  const ticks=[0,1,2,3,4].map(i=>{const v=Math.round(lo+(hi-lo)*i/4),x=X(v);return `<line x1="${x.toFixed(1)}" y1="118" x2="${x.toFixed(1)}" y2="123" stroke="#777"/><text x="${x.toFixed(1)}" y="136" font-size="11" fill="#555" text-anchor="${i===0?"start":i===4?"end":"middle"}">${v.toLocaleString()}</text>`;}).join("");
+  const key=(x,col,t,ol)=>`<rect x="${x}" y="158" width="12" height="10" fill="${col}" stroke="${ol?"#6b7280":"none"}" stroke-width="0.6"/><text x="${x+17}" y="167" font-size="11" fill="#444">${t}</text>`;
+  return `<svg viewBox="0 0 ${W} 178" style="width:100%;max-width:${W}px;height:auto" role="img" aria-label="Annotated and predicted gene structure compared">
+    <text x="20" y="13" font-size="11" fill="#333">${esc(aName)}</text>${track(A,36,false)}
+    <text x="20" y="64" font-size="11" fill="#333">${esc(pName)}</text>${track(P,88,true)}
+    <line x1="20" y1="118" x2="${W-20}" y2="118" stroke="#777"/>${ticks}
+    <text x="${W/2}" y="152" font-size="11" fill="#555" text-anchor="middle">position in the pasted sequence (bp)</text>
+    ${key(20,COL.u5,"5\u2032 UTR",true)}${key(110,COL.cds,"annotated coding sequence",false)}${key(300,COL.u3,"3\u2032 UTR",true)}${key(380,COLP,"ab initio coding sequence",false)}</svg>`;}
+const GPV={};
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-gpview]");if(!b||!GPV.v)return;const v=GPV.v[b.dataset.gpview],f=document.getElementById("gpFig");if(!v||!f)return;
+  b.parentNode.querySelectorAll("[data-gpview]").forEach(x=>x.classList.toggle("on",x===b));if(GV.diag)GV.diag.hide=new Set();f.innerHTML=gvDiagramUI(v.args,v.opt);});
+async function gpSection(raw,s,box){
+  if(s.length<300){box.innerHTML=`<p class="small muted">Gene structure needs at least 300 bp of genomic sequence; this sequence has ${s.length.toLocaleString()} bp, so only the analyses below are shown.</p>`;return;}
+  if(s.length>50000){box.innerHTML=`<p class="small muted">Gene structure is predicted for up to 50 kb (one gene region at a time); this sequence has ${s.length.toLocaleString()} bp, so only the analyses below are shown.</p>`;return;}
+  box.innerHTML=`<p class="small muted">Predicting gene structure…</p>`;
+  await new Promise(r=>setTimeout(r,20));
+  const n=s.length;let g=null,perr="";try{g=gpPredict(s);}catch(e){perr=String(e.message||e);}
+  /* the annotated gene named in the header line (v1.1 or v2.1 ID) */
+  const hdr=raw.split("\n").filter(l=>l[0]===">").join(" "),im=hdr.match(/TraesCS(?:[1-7][ABD]|U)0[23]G\d{6,7}(?:LC)?/i);let A=null,anote="";
+  if(im){try{let M=await gpStored(im[0]);
+      if(!M){const m=await gvModel(im[0]);M={id:m.id,v21:m.v21,chr:m.chr,strand:m.strand,len:m.end-m.start+1,biotype:m.biotype,desc:m.desc,tr:m.tr,src:"online"};}
+      const F=M.tr&&M.tr.exons&&M.tr.exons.length?gpFit(s,M):null;
+      if(F)A={M,F};else anote=`The sequence is named ${esc(im[0])}, but it does not contain the annotated gene model of ${esc(M.id)} (the exon boundaries, splice sites and reading frame do not fit), so only the ab initio prediction is shown. A sequence from another cultivar or genome assembly can differ from the Chinese Spring RefSeq v1.0 sequence the annotation was made on.`;
+    }catch(e){anote=`The annotated gene model of ${esc(im[0])} could not be loaded (${esc(String(e.message||e))}), so only the ab initio prediction is shown.`;}}
+  else anote=`Put the gene ID in the sequence name (the header line, for example >TraesCS3B02G086000) to draw the annotated gene structure of Ensembl Plants beside the prediction.`;
+  if(!g&&!A){box.innerHTML=`<h4 style="margin-top:6px">Gene structure</h4><p class="small">${perr?`Prediction failed: ${esc(perr)}`:`No gene model with a coding sequence of at least ${GP.MIN_CDS} bp was found on either strand.`}</p><p class="small muted">${anote}</p>`;return;}
+  /* annotated side */
+  let AN=null,acnt=null,aTitle="",aView=null;
+  if(A){AN=gpAnno(A,n);acnt=gpCounts(A.M.tr,A.F.prot);aTitle=A.M.tr.id;
+    aView={args:[A.F.gen,A.M.tr,A.F.cds,A.F.mrna,A.F.fl],opt:{strand:A.M.strand,id:A.M.tr.id,biotype:A.M.biotype,note:"Annotated gene model (Ensembl Plants canonical transcript) located in the pasted sequence; upstream and downstream are the pasted sequence around the gene;"}};}
+  /* predicted side (kept as before: table of exons and introns, protein, CDS, GFF3) */
+  let P=null,pView=null,ptxt="",ptabs="";
+  if(g){const CODE="FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",B="TCAG";
     let prot="";for(let i=0;i+2<g.cds.length;i+=3){const a=B.indexOf(g.cds[i]),b=B.indexOf(g.cds[i+1]),c=B.indexOf(g.cds[i+2]);prot+=(a<0||b<0||c<0)?"X":CODE[a*16+b*4+c];}
     prot=prot.replace(/\*$/,"");
-    const ex=g.ex,n=g.n,lo=Math.min(...ex.flat()),hi=Math.max(...ex.flat());
+    const ex=g.ex,lo=Math.min(...ex.flat()),hi=Math.max(...ex.flat());
     const introns=[];for(let i=0;i+1<ex.length;i++){const a=ex[i],b=ex[i+1];const s0=g.strand==="+"?a[1]+1:b[1]+1,e0=g.strand==="+"?b[0]-1:a[0]-1;introns.push([s0,e0]);}
     const W=760,X=v=>20+(v-1)/(n-1)*(W-40);
     const svg=`<svg viewBox="0 0 ${W} 70" style="width:100%;max-width:${W}px;height:auto" role="img" aria-label="Predicted gene structure">
@@ -3311,24 +3399,48 @@ function runGenePred(){const raw=($("#tqSeq").value||""),o=$("#tqOut");
     let gdiag="";try{const gen=g.strand==="+"?s.slice(lo-1,hi):rcs(s.slice(lo-1,hi));
       const exr=ex.map(([a,b])=>g.strand==="+"?{start:Math.min(a,b)-lo+1,end:Math.max(a,b)-lo+1}:{start:hi-Math.max(a,b)+1,end:hi-Math.min(a,b)+1}).sort((p,q)=>p.start-q.start);
       const mr=exr.map(x=>gen.slice(x.start-1,x.end)).join("");const fl=g.strand==="+"?{up:s.slice(Math.max(0,lo-1-1000),lo-1),down:s.slice(hi,hi+1000)}:{up:rcs(s.slice(hi,hi+1000)),down:rcs(s.slice(Math.max(0,lo-1-1000),lo-1))};
-      if(GV.diag)GV.diag.hide=new Set();
-      gdiag=gvDiagramUI([gen,{exons:exr,cds:{start:1,end:mr.length}},mr,mr,fl],{note:"Predicted ab initio from the pasted sequence (no UTRs are predicted, so the coding sequence starts at the first exon); upstream and downstream are the pasted sequence around the gene;"});}catch(e){gdiag=svg;}
-    const hid=(raw.match(/TraesCS[1-7U][ABDU]?02G\d{6}/)||[])[0];
-    o.innerHTML=`<h4 style="margin-top:6px">Predicted gene structure</h4>
-      <p class="small">${g.strand==="+"?"Forward":"Reverse"} strand · gene ${lo.toLocaleString()}–${hi.toLocaleString()} · ${ex.length} exon${ex.length>1?"s":""}, ${introns.length} intron${introns.length===1?"":"s"} · CDS ${g.cds.length.toLocaleString()} bp · protein ${prot.length.toLocaleString()} aa</p>
-      ${gdiag}<div id="gpDom"></div><div id="gvSim"></div>
-      <table class="tbl" style="margin-top:8px"><thead><tr><th>Exon</th><th>Type</th><th>Start</th><th>End</th><th>Length (bp)</th><th>Phase</th></tr></thead><tbody>${rows}</tbody></table>
+      pView={args:[gen,{exons:exr,cds:{start:1,end:mr.length}},mr,mr,fl],opt:{note:"Predicted ab initio from the pasted sequence (no UTRs are predicted, so the coding sequence starts at the first exon); upstream and downstream are the pasted sequence around the gene;"}};}catch(e){pView=null;}
+    P={g,ex,introns,prot,lo,hi,svg,pSeg:{ex:ex.map(([a,b])=>[Math.min(a,b),Math.max(a,b)]).sort((p,q)=>p[0]-q[0])}};
+    P.pSeg.cds=P.pSeg.ex;P.pSeg.parts=P.pSeg.ex.map(x=>({lo:x[0],hi:x[1],k:"cds"}));
+    ptxt=`${g.strand==="+"?"Forward":"Reverse"} strand · ${lo.toLocaleString()}–${hi.toLocaleString()} · ${ex.length} exon${ex.length>1?"s":""}, ${introns.length} intron${introns.length===1?"":"s"} · CDS ${g.cds.length.toLocaleString()} bp · protein ${prot.length.toLocaleString()} aa`;
+    ptabs=`<h4>Ab initio prediction: exons and introns</h4><table class="tbl" style="margin-top:8px"><thead><tr><th>Exon</th><th>Type</th><th>Start</th><th>End</th><th>Length (bp)</th><th>Phase</th></tr></thead><tbody>${rows}</tbody></table>
       ${introns.length?`<table class="tbl" style="margin-top:8px"><thead><tr><th>Intron</th><th>Start</th><th>End</th><th>Length (bp)</th></tr></thead><tbody>${irows}</tbody></table>`:""}
       <h4>Predicted protein</h4><div class="seqbox mono">${esc(prot)}</div>
       <h4>Coding sequence (CDS)</h4><div class="seqbox mono">${esc(g.cds)}</div>
-      <h4>GFF3</h4><div class="seqbox mono" style="white-space:pre">${esc(gff)}</div>
-      <p class="small muted">${hid?`Protein domains and similar genes above are those of the annotated gene ${esc(hid)} named in the sequence header. `:"Protein domains and similar genes are shown when the sequence header names an annotated gene (as when you send a gene here from the gene viewer). "}Ab initio prediction inside the atlas: plant splice-site weight matrices (GT…AG), start and stop codons, an open reading frame kept across exons, and the GC-rich exon / AT-rich intron composition typical of wheat genes. Coordinates are positions in the pasted sequence. It predicts one best gene model per sequence and can miss weak splice sites or alternative transcripts; check the model against the annotated gene models and RNA-seq evidence before using it.</p>`;
-    if(hid){gvSimilar(hid,o.querySelector("#gvSim"));gvModel(hid).then(m=>{const el=o.querySelector("#gpDom");if(el&&m&&m.tr)el.innerHTML=gvDomBlock(m.tr,0);}).catch(()=>{const el=o.querySelector("#gpDom");if(el)el.innerHTML=`<p class="small muted">Protein domains need the online gene service, which could not be reached here.</p>`;});}},20);}
+      <h4>GFF3</h4><div class="seqbox mono" style="white-space:pre">${esc(gff)}</div>`;}
+  /* the figure shown first: the annotated gene when it is found, else the prediction */
+  const first=aView||pView;let figHtml="";
+  if(GV.diag)GV.diag.hide=new Set();
+  if(first){try{figHtml=gvDiagramUI(first.args,first.opt);}catch(e){figHtml=P?P.svg:"";}}else if(P)figHtml=P.svg;
+  GPV.v={ann:aView,pred:pView};
+  /* comparison */
+  let cmp="";
+  if(AN&&P){const C=gpCmp(AN,P.pSeg,n),ps=g.strand==="+"?"+":"\u2212",same=AN.strand===ps,over=C.sh>0;
+    const row=(l,a,b)=>`<tr><td>${l}</td><td class="num">${a}</td><td class="num">${b}</td></tr>`;
+    const pn=P.ex.length;
+    cmp=`<h4>Annotated gene and ab initio prediction compared</h4>
+      ${gpCompareSvg({parts:AN.parts,ex:AN.ex},{parts:P.pSeg.parts,ex:P.pSeg.ex},`Annotated: ${aTitle} (Ensembl Plants canonical transcript), ${AN.strand==="+"?"forward strand \u2192":"\u2190 reverse strand"}`,`Ab initio prediction, ${g.strand==="+"?"forward strand \u2192":"\u2190 reverse strand"}`)}
+      <table class="tbl" style="margin-top:8px"><thead><tr><th>Component</th><th>Annotated (Ensembl Plants)</th><th>Ab initio prediction</th></tr></thead><tbody>
+      ${row("Strand",AN.strand,ps)}${row("Gene span in the pasted sequence (bp)",`${AN.lo.toLocaleString()}\u2013${AN.hi.toLocaleString()}`,`${P.lo.toLocaleString()}\u2013${P.hi.toLocaleString()}`)}
+      ${row("Exons",acnt.exons,pn)}${row("Introns",acnt.introns,pn-1)}${row("Exons with a 5\u2032 UTR",acnt.u5,"0 (UTRs are not predicted)")}${row("Exons with coding sequence",acnt.cds,pn)}${row("Exons with a 3\u2032 UTR",acnt.u3,"0 (UTRs are not predicted)")}
+      ${row("Coding sequence (bp)",acnt.cdsbp.toLocaleString(),g.cds.length.toLocaleString())}${row("Protein (aa)",acnt.aa.toLocaleString(),P.prot.length.toLocaleString())}</tbody></table>
+      <p class="small">${over&&same?`${C.exact} of the ${pn} predicted exons have exactly the same start and end as an annotated coding segment; ${(100*C.sh/Math.max(1,C.ca)).toFixed(1)}% of the annotated coding bases are in the prediction and ${(100*C.sh/Math.max(1,C.cp)).toFixed(1)}% of the predicted coding bases are annotated.`:over?`The prediction overlaps the annotated gene but lies on the opposite strand.`:`The predicted gene does not overlap the annotated gene (it is another gene or region in the pasted sequence).`} The annotated structure is the reference; the ab initio model is a computed guess from the sequence alone and is expected to differ, mainly in the UTRs, which it does not predict, and at weak splice sites.</p>`;}
+  const atab=A?`<details style="margin-top:8px"><summary class="small">Annotated exons, coding sequence and protein</summary><table class="tbl" style="margin-top:8px"><thead><tr><th>Exon</th><th>Part</th><th>Start</th><th>End</th><th>Length (bp)</th></tr></thead><tbody>${AN.exr.map(e=>`<tr><td>${e.n}</td><td>${e.kind}</td><td class="num">${e.lo.toLocaleString()}</td><td class="num">${e.hi.toLocaleString()}</td><td class="num">${e.len}</td></tr>`).join("")}</tbody></table><p class="small muted">Positions are in the pasted sequence; exons are numbered along the transcript.</p><h4>Annotated protein</h4><div class="seqbox mono">${esc(A.F.prot)}</div><h4>Annotated coding sequence (CDS)</h4><div class="seqbox mono">${esc(A.F.cds)}</div></details>`:"";
+  let hid=A?A.M.id:null;if(!hid&&im){try{const R=await gvResolve(im[0]);if(!R.miss&&/02G/i.test(R.id))hid=R.id;}catch(e){}}
+  box.innerHTML=`<h4 style="margin-top:6px">Gene structure${A?": annotated gene (Ensembl Plants)"+(P?" and ab initio prediction":""):": ab initio prediction"}</h4>
+    ${A?`<p class="small"><b>Annotated</b> ${esc(A.M.id)}${A.M.v21?` (v2.1 ${esc(A.M.v21)})`:""} · transcript ${esc(aTitle)} · ${AN.strand==="+"?"forward":"reverse"} strand · gene ${AN.lo.toLocaleString()}\u2013${AN.hi.toLocaleString()} in the pasted sequence · ${acnt.exons} exon${acnt.exons>1?"s":""}, ${acnt.introns} intron${acnt.introns===1?"":"s"} · 5\u2032 UTR in ${acnt.u5}, CDS in ${acnt.cds}, 3\u2032 UTR in ${acnt.u3} exon${acnt.exons>1?"s":""} · CDS ${acnt.cdsbp.toLocaleString()} bp · protein ${acnt.aa.toLocaleString()} aa</p>`:""}
+    ${P?`<p class="small"><b>Ab initio prediction</b> ${ptxt}</p>`:`<p class="small">No ab initio gene model with a coding sequence of at least ${GP.MIN_CDS} bp was found on either strand.</p>`}
+    ${A?"":`<p class="small muted">${anote}</p>`}
+    ${A&&pView?`<div class="gvstyle small" role="group" aria-label="Figure shown"><b>Figure:</b><button type="button" class="btn on" data-gpview="ann">Annotated gene (Ensembl Plants)</button><button type="button" class="btn" data-gpview="pred">Ab initio prediction</button></div>`:""}
+    <div id="gpFig">${figHtml}</div>${cmp}${atab}
+    <div id="gpDom"></div><div id="gvSim"></div>${ptabs}
+    <p class="small muted">${hid?`Protein domains and similar genes above are those of the annotated gene ${esc(hid)} named in the sequence header. `:"Protein domains and similar genes are shown when the sequence header names an annotated gene (as when you send a gene here from the gene viewer). "}The annotated structure is the Ensembl_canonical transcript of Ensembl Plants (release 63, IWGSC RefSeq v1.1 annotation), the same transcript the gene viewer and the genome browser draw. The ab initio prediction uses plant splice-site weight matrices (GT…AG), start and stop codons, an open reading frame kept across exons, and the GC-rich exon / AT-rich intron composition typical of wheat genes. Coordinates are positions in the pasted sequence. It predicts one best gene model per sequence and can miss weak splice sites or alternative transcripts; check it against the annotated gene model and RNA-seq evidence before using it.</p>`;
+  if(hid){gvSimilar(hid,box.querySelector("#gvSim"));gvModel(hid).then(m=>{const el=box.querySelector("#gpDom");if(el&&m&&m.tr)el.innerHTML=gvDomBlock(m.tr,0);}).catch(()=>{const el=box.querySelector("#gpDom");if(el)el.innerHTML=`<p class="small muted">Protein domains need the online gene service, which could not be reached here.</p>`;});}}
 /* ---- Gene sequence viewer: click any gene ID (TraesCS…02G…) ----
    Gene model (IWGSC RefSeq v1.1 annotation on RefSeq v1.0) from the Gramene gene service,
    genomic sequence from the INSDC chromosome records (NCBI), assembled here into mRNA, CDS and protein. */
 const GV={cache:{},flank:0};
-const GV_RX=/TraesCS[1-7U][ABDU]?02G\d{6}(?:LC)?/g;
+const GV_RX=/TraesCS[1-7U][ABDU]?(?:02G\d{6}(?!\d)|03G\d{7}(?!\d))(?:LC)?/g;
 function gvLinkify(root){
   const walk=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{
     const p=n.parentElement;if(!p||!n.nodeValue||n.nodeValue.indexOf("TraesCS")<0)return NodeFilter.FILTER_REJECT;
@@ -3370,15 +3482,24 @@ function gvProtFig(len,doms){if(!len||!doms||!doms.length)return "";
   const H=y+6;
   return `<h4 style="margin:12px 0 4px">Protein domains and sites</h4><svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:${W}px;height:auto" role="img" aria-label="Protein domains, families, repeats and sites">${g.join("")}</svg>
    <p class="small muted">All InterPro member-database entries annotated on this protein (Pfam, PROSITE, SMART, PANTHER, CDD, Gene3D, SUPERFAMILY and others), one track per feature type. Hover a box for its entry.</p>`;}
-async function gvModel(id){
+/* v2.1 (03G) gene IDs are projections of the v1.1 (02G) gene models, which are what Ensembl Plants and Gramene hold: resolve a 03G ID to its 02G ID first. */
+async function gvResolve(id0){const id=String(id0||"").trim().replace(/\.\d+$/,"");const m=id.match(/^TraesCS([1-7][ABD]|U)03G\d{7}(LC)?$/i);if(!m)return {id,v21:null,miss:false};
+  const key=id.toUpperCase();let k=null;try{k=v21map().get(key)||null;}catch(e){}
+  if(!k){try{const d=await idvLoad();k=d.b.get(key)||null;}catch(e){}}
+  const disp=key.replace(/^TRAESCS/,"TraesCS");if(!k)return {id,v21:disp,miss:true};const [c,n]=k.split(":");return {id:`TraesCS${c}02G${String(n).padStart(6,"0")}`,v21:disp,miss:false};}
+async function gvModel(id0){
+  const R=await gvResolve(id0);if(R.miss)throw new Error(R.v21+" is a v2.1 gene ID with no v1.1 gene model linked to it in the atlas, so no gene structure is available");
+  const id=R.id;
   if(GV.cache[id])return GV.cache[id];
   const r=await fetch("https://data.gramene.org/v67/genes?idList="+encodeURIComponent(id));if(!r.ok)throw new Error("gene service HTTP "+r.status);
   const j=(await r.json())[0];if(!j||!j.location)throw new Error("gene model not found for "+id);
   const gs=j.gene_structure||{},ex={};(gs.exons||[]).forEach(x=>ex[x.id]=x);
-  const trs=(gs.transcripts||[]).map(t=>({id:(t.translation&&t.translation.id)||t.id,exons:(t.exons||[]).map(k=>ex[k]).filter(Boolean),cds:t.cds||null,
+  /* id = transcript ID (as shown by Ensembl Plants), pid = translation ID */
+  const trs=(gs.transcripts||[]).map(t=>({id:t.id,pid:(t.translation&&t.translation.id)||t.id,exons:(t.exons||[]).map(k=>ex[k]).filter(Boolean),cds:t.cds||null,
     domains:gvDomains(t.translation&&t.translation.features)}));
-  const canon=gs.canonical_transcript;let tr=trs.find(t=>t.id===canon)||trs[0];
-  const m={id,chr:j.location.region,start:j.location.start,end:j.location.end,strand:j.location.strand,biotype:j.biotype,desc:j.description,tr,trs};
+  /* the canonical transcript is the one Ensembl Plants shows (tag Ensembl_canonical); match it by transcript ID, then by translation ID */
+  const canon=String(gs.canonical_transcript||"").replace(/\.$/,"");let tr=trs.find(t=>t.id===canon)||trs.find(t=>t.pid===canon)||trs[0];
+  const m={id,v21:R.v21,chr:j.location.region,start:j.location.start,end:j.location.end,strand:j.location.strand,biotype:j.biotype,desc:j.description,tr,trs};
   GV.cache[id]=m;return m;
 }
 async function gvGenomic(m,flank){
@@ -3702,10 +3823,11 @@ async function gvSimilar(id,el){if(!el)return;const m=String(id).match(/TraesCS(
      <p class="small muted">All 106,795 v1.1 high-confidence coding sequences compared with each other (minimap2, asm20; each sub-genome searched separately so homoeologs are not hidden by the gene itself). Listed: at least 85% nucleotide identity over at least half of both sequences, best 10. Homoeolog candidates are on the same chromosome group in another sub-genome; confirm by synteny.</p>`;}
   catch(e){el.innerHTML=`<p class="small muted">Similar genes could not be loaded (${esc(String(e.message||e))}).</p>`;}}
 async function gvOpen(id){
+  const want=String(id||"").trim();id=want;
   const box=$("#mBox");$("#modal").classList.add("on");
   box.innerHTML=`<div id="gvBox"><h2 style="font:700 18px var(--display);margin:0 0 6px">${esc(id)}</h2><p class="small muted">Loading the gene model and sequence…</p></div>`;
   try{
-    const m=await gvModel(id);const g0=await gvGenomic(m,0);
+    const m=await gvModel(want);id=m.id;const g0=await gvGenomic(m,0);
     const gen=g0.sq,tr=m.tr;let mrna="",cds="",prot="",warn="";
     if(tr&&tr.exons.length){mrna=tr.exons.map(x=>gen.slice(x.start-1,x.end)).join("");
       if(tr.cds){cds=mrna.slice(tr.cds.start-1,tr.cds.end);prot=gvTranslate(cds).replace(/\*$/,"");
@@ -3716,6 +3838,7 @@ async function gvOpen(id){
     const ginfo=(typeof genesAll==="function")?(()=>{const G=genesAll();for(const c of Object.keys(G.g||{}))for(const r of G.g[c])if(gidOf(c,r[1])===id)return {c,r,d:G.d[r[3]]||"",v21:gid21(c,r)};return null;})():null;
     $("#gvBox").innerHTML=`<h2 style="font:700 18px var(--display);margin:0 0 4px">${esc(id)}</h2>
       <p class="small">${ginfo&&ginfo.v21?`v2.1 ID ${esc(ginfo.v21)} · `:""}chr${esc(m.chr)}:${m.start.toLocaleString()}–${m.end.toLocaleString()} (${m.strand<0?"−":"+"} strand, RefSeq v1.0)${ginfo?` · ${ginfo.r[0].toFixed(3)} Mb on RefSeq v2.1`:""}<br>${esc((ginfo&&ginfo.d)||m.desc||"")}</p>
+      ${want.toUpperCase()!==id.toUpperCase()?`<p class="small">You opened the v2.1 gene ${esc(m.v21||want)}. The v2.1 annotation is a projection of the v1.1 gene models, so the structure shown is that of its v1.1 gene ${esc(id)}, the one Ensembl Plants displays.</p>`:""}
       <p class="small">${tr?`${tr.exons.length} exon${tr.exons.length>1?"s":""} · mRNA ${mrna.length.toLocaleString()} bp · CDS ${cds.length.toLocaleString()} bp · protein ${prot.length.toLocaleString()} aa · transcript ${esc(tr.id)}${m.trs.length>1?` (1 of ${m.trs.length})`:""}`:"No transcript structure is available for this gene."}</p>
       ${svg}
       <div class="gvtabs">${[["gen","Genomic"],["mrna","mRNA (cDNA)"],["cds","CDS"],["prot","Protein"]].map(([k,l],i)=>`<button class="btn${i===0?" on":""}" type="button" data-gv="${k}">${l}</button>`).join("")}
@@ -3740,24 +3863,26 @@ async function gvOpen(id){
     $("#gvCopy").onclick=async()=>{try{await navigator.clipboard.writeText(GV.shown.seq);$("#gvCopy").textContent="Copied";setTimeout(()=>$("#gvCopy").textContent="Copy",1500);}catch(e){}};
     $("#gvFa").onclick=()=>saveText(`${id}_${cur}.fasta`,`>${GV.shown.hdr}\n${gvWrap(GV.shown.seq.replace(/\s/g,""))}\n`);
     $("#gvPred").onclick=async()=>{const f=+$("#gvFlank").value,g=f?await gvGenomic(m,f):g0;$("#modal").classList.remove("on");location.hash="#tools";
-      setTimeout(()=>{if(typeof tTab==="function")tTab("seqkit");$("#tqSeq").value=`>${id} genomic${f?` ±${f} bp`:""}\n`+g.sq;runGenePred();$("#tqSeq").scrollIntoView({behavior:"smooth",block:"start"});},60);};
+      setTimeout(()=>{if(typeof tTab==="function")tTab("seqkit");$("#tqSeq").value=`>${id} genomic${f?` ±${f} bp`:""}\n`+g.sq;runSeqKit();$("#tqSeq").scrollIntoView({behavior:"smooth",block:"start"});},60);};
     $("#gvClose").onclick=()=>$("#modal").classList.remove("on");
     gvSimilar(id,document.querySelector("#gvBox #gvSim"));
     await show();
   }catch(err){const inClaude=!!(window.claude&&window.claude.use);
     $("#gvBox").innerHTML=`<h2 style="font:700 18px var(--display);margin:0 0 6px">${esc(id)}</h2>${inClaude?`<p>Gene sequences come from the gene model and chromosome records online, which this preview inside Claude cannot reach.</p><p><a class="btn primary" href="${GV_SITE}?gene=${encodeURIComponent(id)}" target="_blank" rel="noopener">Open ${esc(id)} on the WheatBase website</a></p>`:`<p class="msg err">Could not load this gene: ${esc(String(err.message||err))}. The gene and sequence services need an internet connection.</p>`}<div class="row"><button class="btn" type="button" onclick="document.getElementById('modal').classList.remove('on')">Close</button></div>`;}
 }
-function runSeqKit(){const s=($("#tqSeq").value||"").replace(/^>.*$/mg,"").toUpperCase().replace(/[^A-Z]/g,""),o=$("#tqOut");if(!s){o.innerHTML="";return;}
+function runSeqKit(){const raw=$("#tqSeq").value||"",s=raw.replace(/^>.*$/mg,"").toUpperCase().replace(/[^A-Z]/g,""),o=$("#tqOut");if(!s){o.innerHTML=`<p class="small muted">Paste a DNA sequence first.</p>`;return;}
   const CODE="FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",B="TCAG";const tr=x=>{let p="";for(let i=0;i+2<x.length;i+=3){const a=B.indexOf(x[i]),b=B.indexOf(x[i+1]),c=B.indexOf(x[i+2]);p+=(a<0||b<0||c<0)?"X":CODE[a*16+b*4+c];}return p;};
   const t=s.length<=60?tm(s):null;
   o.innerHTML=`<p class="small">${s.length.toLocaleString()} bp · GC ${gcp(s).toFixed(1)}%${t!=null?` · Tm ${t.toFixed(1)} °C`:""}</p>
+  <div id="gpBox"></div>
   <h4>Reverse complement</h4><div class="seqbox mono">${esc(revc(s))}</div>
-  <h4>Translation</h4>${[0,1,2].map(f=>`<div class="small muted">Frame +${f+1}</div><div class="seqbox mono">${esc(tr(s.slice(f)))}</div>`).join("")}${[0,1,2].map(f=>`<div class="small muted">Frame −${f+1}</div><div class="seqbox mono">${esc(tr(revc(s).slice(f)))}</div>`).join("")}`;}
+  <h4>Translation</h4>${[0,1,2].map(f=>`<div class="small muted">Frame +${f+1}</div><div class="seqbox mono">${esc(tr(s.slice(f)))}</div>`).join("")}${[0,1,2].map(f=>`<div class="small muted">Frame −${f+1}</div><div class="seqbox mono">${esc(tr(revc(s).slice(f)))}</div>`).join("")}`;
+  return gpSection(raw,s,o.querySelector("#gpBox"));}
 async function loadRegionSeq(c,f,t,ta,msg){if(t-f>0.02)t=f+0.02;msg.textContent="Loading sequence…";
   try{const R=await getSeq(c,f,t);ta.value=`>${R.id}\n`+R.sq;msg.textContent=`Loaded ${R.sq.length.toLocaleString()} bp, ${R.coord}${/stored/.test(R.coord)?"":" (up to 20 kb)"}.`;}
   catch(err){if(err.offline){const a=v21to10(c,f),b=v21to10(c,t);if(a!=null&&b!=null){const s0=Math.max(1,Math.round(Math.min(a,b)*1e6)),e0=Math.round(Math.max(a,b)*1e6);msg.innerHTML=`This region is not in the sequence stored with the atlas (6 kb at each record\u2019s position; open the tool from a record\u2019s \u201cDesign primers in this region\u201d), and this page cannot reach the genome services. <a href="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=${NCBIACC[c]}&rettype=fasta&seq_start=${s0}&seq_stop=${e0}" target="_blank" rel="noopener">open the FASTA (NCBI)</a>, copy it and paste it below.`;return;}}msg.innerHTML=esc(String(err.message||err));}}
 function toolsHook(){["tgChr","teChr","tpChr","crChr"].forEach(tSel);document.querySelectorAll(".ttab").forEach(b=>b.onclick=()=>tTab(b.dataset.t));
-  const on=(id,f)=>{const e=$("#"+id);if(e)e.onclick=f;};on("tgGo",runGenes);on("tsGo",runGeneSearch);on("teGo",runEnrich);on("tmGo",runMarkers);on("tpGo",runPCR);on("qpGo",runQPCR);on("qpEx",qpExample);on("qpGeneGo",qpLoadGene);on("qpHomGo",qpLoadHomo);on("clGo",runCloning);on("clEx",clExample);on("clGeneGo",clLoadGene);{const qc=$("#qpCopy");if(qc)qc.onchange=qpToggle;const cm=$("#clMethod");if(cm)cm.onchange=clToggle;}on("apGo",runASP);on("tkGo",runKASP);on("grGo",runGEAR);on("dgGo",runDGEAR);for(const p of ["gr","dg"]){const gt=$("#"+p+"Tail");if(gt&&!gt.value)gt.value=GEAR_TAIL_DEFAULT;on(p+"TailDef",()=>{const e=$("#"+p+"Tail");if(e)e.value=GEAR_TAIL_DEFAULT;});}{const pm=$("#ppMode");if(pm)pm.onchange=()=>ppMode(pm.value);}on("tqGo",runSeqKit);on("tqGene",runGenePred);hook2();hook3();hookPMQ();hookPMG();hookMetaFil();hookSG();hookNET();hookVC();
+  const on=(id,f)=>{const e=$("#"+id);if(e)e.onclick=f;};on("tgGo",runGenes);on("tsGo",runGeneSearch);on("teGo",runEnrich);on("tmGo",runMarkers);on("tpGo",runPCR);on("qpGo",runQPCR);on("qpEx",qpExample);on("qpGeneGo",qpLoadGene);on("qpHomGo",qpLoadHomo);on("clGo",runCloning);on("clEx",clExample);on("clGeneGo",clLoadGene);{const qc=$("#qpCopy");if(qc)qc.onchange=qpToggle;const cm=$("#clMethod");if(cm)cm.onchange=clToggle;}on("apGo",runASP);on("tkGo",runKASP);on("grGo",runGEAR);on("dgGo",runDGEAR);for(const p of ["gr","dg"]){const gt=$("#"+p+"Tail");if(gt&&!gt.value)gt.value=GEAR_TAIL_DEFAULT;on(p+"TailDef",()=>{const e=$("#"+p+"Tail");if(e)e.value=GEAR_TAIL_DEFAULT;});}{const pm=$("#ppMode");if(pm)pm.onchange=()=>ppMode(pm.value);}on("tqGo",runSeqKit);hook2();hook3();hookPMQ();hookPMG();hookMetaFil();hookSG();hookNET();hookVC();
   on("tpLoad",()=>loadRegionSeq($("#tpChr").value,num($("#tpFrom").value)??0,num($("#tpTo").value)??0,$("#tpSeq"),$("#tpMsg")));
   const g=$("#tgCls");if(g&&g.options.length<3)(genesAll().cl||[]).forEach(c=>c!=="other"&&g.insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
   window.__toolsGo=(k,c,f,t,extra)=>{if(location.hash!=="#tools")location.hash="#tools";else route();setTimeout(()=>{tTab(k);
@@ -4363,7 +4488,7 @@ VC.gene=async function(id){id=String(id||"").trim();if(!/^TraesCS/i.test(id))thr
   const m=await gvModel(id),g0=await gvGenomic(m,0),tr=m.tr;if(!tr||!tr.exons||!tr.exons.length)throw new Error("No transcript structure is available for this gene.");
   const gen=g0.sq,mrna=tr.exons.map(x=>gen.slice(x.start-1,x.end)).join(""),cds=tr.cds?mrna.slice(tr.cds.start-1,tr.cds.end):"";
   const arr=gen.toLowerCase().split("");tr.exons.forEach(x=>{for(let i=x.start-1;i<x.end&&i<arr.length;i++)arr[i]=gen[i];});
-  return {id,m,tr,mrna,cds,genomic:gen,genomicExons:arr.join("")};};
+  return {id:m.id,m,tr,mrna,cds,genomic:gen,genomicExons:arr.join("")};};
 VC.inClaude=()=>!!(window.claude&&window.claude.use);
 VC.fa=(name,seq,w=60)=>`>${name}\n${seq.replace(new RegExp(`(.{${w}})`,"g"),"$1\n").trim()}\n`;
 VC.msgErr=(el,err,id)=>{const web=typeof GV_SITE!=="undefined"?GV_SITE:"";
@@ -5795,7 +5920,7 @@ async function showSeq(c,s21,e21,el){
 const GB={c:"6A",s:29070000,e:29570000,genes:{},cds:{},lanesMax:14};
 const GBW=1000,GBL=118;
 async function gbGenes(c){if(GB.genes[c])return GB.genes[c];const r=await fetch("gb/genes_"+c+".json");if(!r.ok)throw new Error("gene models for "+c+" not available");
-  const a=await r.json(),G=genesAll(),rows=(G.g&&G.g[c])||[];GB.genes[c]=a.map((x,i)=>({num:x[0],s:x[1],len:x[2]||1000,str:x[3],ex:x[4],cds:x[5],cl:(rows[i]||[])[2]||0,d:G.d[(rows[i]||[])[3]]||""}));return GB.genes[c];}
+  const a=await r.json(),G=genesAll(),rows=(G.g&&G.g[c])||[];GB.genes[c]=a.map((x,i)=>({num:x[0],s:x[1],len:x[2]||1000,str:x[3],ex:x[4],cds:x[5],cl:(rows[i]||[])[2]||0,tn:x[6]||1,d:G.d[(rows[i]||[])[3]]||""}));return GB.genes[c];}
 function gbFmt(bp){const L=Math.abs(bp);return L>=1e6?(bp/1e6).toFixed(L>=1e7?2:3).replace(/\.?0+$/,"")+" Mb":L>=1e3?(bp/1e3).toFixed(L>=1e4?1:2).replace(/\.?0+$/,"")+" kb":Math.round(bp)+" bp";}
 function gbChrLen(c){const L=(typeof ALEN!=="undefined"&&ALEN["RefSeq v2.1"])||CHR;return Math.round((L[c]||CHR[c]||800)*1e6);}
 function gbClamp(){const L=gbChrLen(GB.c);let w=Math.max(200,GB.e-GB.s);w=Math.min(w,L);if(GB.s<1)GB.s=1;GB.e=GB.s+w;if(GB.e>L){GB.e=L;GB.s=Math.max(1,L-w);}}
