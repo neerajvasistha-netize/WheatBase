@@ -1,0 +1,253 @@
+Atlas id,Source,Locus,Trait as read,Atlas class,How read
+DX-03510,DX_WB_B22_1075,QBran.mna-1B.1,weight of bran,Bran weight,QTL name code
+DX-03511,DX_WB_B22_1075,QBran.mna-1B.2,weight of bran,Bran weight,QTL name code
+DX-03512,DX_WB_B22_1075,QBran.mna-2D,weight of bran,Bran weight,QTL name code
+DX-03513,DX_WB_B22_1075,QBran.mna-5B,weight of bran,Bran weight,QTL name code
+DX-03514,DX_WB_B22_1075,QBran.mna-5D,weight of bran,Bran weight,QTL name code
+DX-03515,DX_WB_B22_1075,QShorts.mna-5B,weight of shorts,Shorts weight,QTL name code
+DX-03517,DX_WB_B22_1075,QFyld.mna-5B,flour yield (Fyld),Flour yield,QTL name code
+DX-03518,DX_WB_B22_1075,QFyld.mna-5D,flour yield (Fyld),Flour yield,QTL name code
+DX-03520,DX_WB_B22_1075,QFpc.mna-2B,flour protein content (Fpc),Flour protein content,QTL name code
+DX-03521,DX_WB_B22_1075,QFpc.mna-5A,flour protein content (Fpc),Flour protein content,QTL name code
+DX-03522,DX_WB_B22_1075,QFpc.mna-6D,flour protein content (Fpc),Flour protein content,QTL name code
+DX-03524,DX_WB_B22_1075,QFash.mna-4A,flour ash content (Fash),Flour ash content,QTL name code
+DX-03525,DX_WB_B22_1075,QFash.mna-4B,flour ash content (Fash),Flour ash content,QTL name code
+DX-03526,DX_WB_B22_1075,QFash.mna-5A,flour ash content (Fash),Flour ash content,QTL name code
+DX-03527,DX_WB_B22_1075,QFash.mna-5D,flour ash content (Fash),Flour ash content,QTL name code
+DX-03528,DX_WB_B22_1075,QFash.mna-7B,flour ash content (Fash),Flour ash content,QTL name code
+DX-03746,DX_WB_B23_1116,QGft.crc-2D,grain filling time (Gft),Grain filling period,QTL name code
+DX-03747,DX_WB_B23_1116,QGft.crc-3A,grain filling time (Gft),Grain filling period,QTL name code
+DX-03748,DX_WB_B23_1116,QGft.crc-5A,grain filling time (Gft),Grain filling period,QTL name code
+DX-03749,DX_WB_B23_1116,QGft.crc-5B,grain filling time (Gft),Grain filling period,QTL name code
+DX-03750,DX_WB_B23_1116,QHdg.crc-1B,days to heading (Hdg),Days to heading,QTL name code
+DX-03751,DX_WB_B23_1116,QHdg.crc-2D,days to heading (Hdg),Days to heading,QTL name code
+DX-03752,DX_WB_B23_1116,QHdg.crc-3A,days to heading (Hdg),Days to heading,QTL name code
+DX-03753,DX_WB_B23_1116,QHdg.crc-5A,days to heading (Hdg),Days to heading,QTL name code
+DX-03754,DX_WB_B23_1116,QHdg.crc-6B,days to heading (Hdg),Days to heading,QTL name code
+DX-03755,DX_WB_B23_1116,QHdg.crc-7B,days to heading (Hdg),Days to heading,QTL name code
+DX-03756,DX_WB_B23_1116,QHdg.crc-7D,days to heading (Hdg),Days to heading,QTL name code
+DX-03868,DX_WB_B26_1240,QGC-W.caas-7AL,ground cover (GC),Crop ground cover,QTL name code
+DX-03869,DX_WB_B26_1240,QGC-W.caas-2BL,ground cover (GC),Crop ground cover,QTL name code
+DX-03870,DX_WB_B26_1240,QGC-S.caas-3AS,ground cover (GC),Crop ground cover,QTL name code
+DX-03872,DX_WB_B26_1240,QGC-W.caas-7AL,ground cover (GC),Crop ground cover,QTL name code
+DX-03873,DX_WB_B26_1240,QGC-W.caas-3DL,ground cover (GC),Crop ground cover,QTL name code
+DX-03874,DX_WB_B26_1240,QGC-S.caas-3AS,ground cover (GC),Crop ground cover,QTL name code
+DX-03875,DX_WB_B26_1240,QGC-S.caas-7AS,ground cover (GC),Crop ground cover,QTL name code
+DX-03876,DX_WB_B26_1240,QGC-S.caas-1BS,ground cover (GC),Crop ground cover,QTL name code
+DX-03886,DX_WB_B26_1240,QCTD-A.caas-2AL,canopy temperature depression (CTD),Canopy temperature depression,QTL name code
+DX-03887,DX_WB_B26_1240,QCTD-A.caas-3BL,canopy temperature depression (CTD),Canopy temperature depression,QTL name code
+DX-03888,DX_WB_B26_1240,QCTD-A.caas-5BS,canopy temperature depression (CTD),Canopy temperature depression,QTL name code
+DX-03889,DX_WB_B26_1240,QCTD-A.caas-6BL,canopy temperature depression (CTD),Canopy temperature depression,QTL name code
+DX-03891,DX_WB_B26_1240,QCTD-10.caas-4AS,canopy temperature depression (CTD),Canopy temperature depression,QTL name code
+DX-03892,DX_WB_B26_1240,QCTD-10.caas-5BS,canopy temperature depression (CTD),Canopy temperature depression,QTL name code
+DX-03960,DX_WB_B27_1283,QArn-1B.1,numbers of axial roots (ARN),Axial root number,QTL name code
+DX-03961,DX_WB_B27_1283,QArn-4B,numbers of axial roots (ARN),Axial root number,QTL name code
+DX-03962,DX_WB_B27_1283,QArn-7A,numbers of axial roots (ARN),Axial root number,QTL name code
+DX-03963,DX_WB_B27_1283,QSh-2B.2,shoot height per plant (SH),Shoot height,QTL name code
+DX-03964,DX_WB_B27_1283,QSh-4B,shoot height per plant (SH),Shoot height,QTL name code
+DX-03965,DX_WB_B27_1283,QSh-6D,shoot height per plant (SH),Shoot height,QTL name code
+DX-03966,DX_WB_B27_1283,QSh-7A.3,shoot height per plant (SH),Shoot height,QTL name code
+DX-03968,DX_WB_B27_1283,QRdw-4A,root dry weight (RDW),Root dry weight,QTL name code
+DX-03970,DX_WB_B27_1283,QSdw-1B,shoot dry weight (SDW),Shoot dry weight,QTL name code
+DX-03971,DX_WB_B27_1283,QSdw-1D,shoot dry weight (SDW),Shoot dry weight,QTL name code
+DX-03973,DX_WB_B27_1283,QTdw-1D,total dry weight per plant (TDW),Total dry weight,QTL name code
+DX-03974,DX_WB_B27_1283,QRnc-1B.2,root N content per plant (RNC),Root nitrogen content per plant,QTL name code
+DX-03975,DX_WB_B27_1283,QRnc-4A.3,root N content per plant (RNC),Root nitrogen content per plant,QTL name code
+DX-03976,DX_WB_B27_1283,QSnc-1B,shoot N content per plant (SNC),Shoot nitrogen content per plant,QTL name code
+DX-03977,DX_WB_B27_1283,QTnc-1B,total N content per plant (TNC),Total nitrogen content per plant,QTL name code
+DX-03978,DX_WB_B27_1283,QRpc-1B.1,root P content per plant (RPC),Root phosphorus content per plant,QTL name code
+DX-03979,DX_WB_B27_1283,QRpc-4A.2,root P content per plant (RPC),Root phosphorus content per plant,QTL name code
+DX-03980,DX_WB_B27_1283,QSpc-1B.1,shoot P content per plant (SPC),Shoot phosphorus content per plant,QTL name code
+DX-03981,DX_WB_B27_1283,QSpc-1D,shoot P content per plant (SPC),Shoot phosphorus content per plant,QTL name code
+DX-03982,DX_WB_B27_1283,QTpc-1B.1,total P content per plant (TPC),Total phosphorus content per plant,QTL name code
+DX-03983,DX_WB_B27_1283,QRkc-1B.1,root K content per plant (RKC),Root potassium content per plant,QTL name code
+DX-03984,DX_WB_B27_1283,QRkc-4A,root K content per plant (RKC),Root potassium content per plant,QTL name code
+DX-03985,DX_WB_B27_1283,QSkc-1B.1,shoot K content per plant (SKC),Shoot potassium content per plant,QTL name code
+DX-03986,DX_WB_B27_1283,QTkc-1B.1,total K content per plant (TKC),Total potassium content per plant,QTL name code
+DX-12579,DX_WB_B28_1338,QGwe.ipk-3B.1,grain weight per ear (GWE),Grain weight per spike,QTL name code
+DX-12580,DX_WB_B28_1338,QGwe.ipk-3B.2,grain weight per ear (GWE),Grain weight per spike,QTL name code
+DX-12581,DX_WB_B28_1338,QGwe.ipk-6A,grain weight per ear (GWE),Grain weight per spike,QTL name code
+DX-12582,DX_WB_B28_1338,QGwe.ipk-6D,grain weight per ear (GWE),Grain weight per spike,QTL name code
+DX-12583,DX_WB_B28_1338,QGwe.ipk-7D,grain weight per ear (GWE),Grain weight per spike,QTL name code
+DX-04418,DX_WB_B30_1434,QBy.ccsu-2B.3,Biological yield,Biological yield,QTL name code
+DX-04419,DX_WB_B30_1434,QBy.ccsu-4A.2,Biological yield,Biological yield,QTL name code
+DX-04448,DX_WB_B30_1434,QBy.ccsu-1A.1,Biological yield,Biological yield,QTL name code
+DX-04449,DX_WB_B30_1434,QBy.ccsu-2A.2,Biological yield,Biological yield,QTL name code
+DX-04450,DX_WB_B30_1434,QBy.ccsu-2B.1,Biological yield,Biological yield,QTL name code
+DX-04451,DX_WB_B30_1434,QBy.ccsu-3B.1,Biological yield,Biological yield,QTL name code
+DX-04452,DX_WB_B30_1434,QBy.ccsu-6D.1,Biological yield,Biological yield,QTL name code
+DX-04453,DX_WB_B30_1434,QBy.ccsu-7A.1,Biological yield,Biological yield,QTL name code
+DX-04489,DX_WB_B30_1434,QBy.ccsu-7A.2,Biological yield,Biological yield,QTL name code
+DX-04501,DX_WB_B30_1434,QBy.ccsu-1A.2,Biological yield,Biological yield,QTL name code
+DX-04502,DX_WB_B30_1434,QBy.ccsu-4B.2,Biological yield,Biological yield,QTL name code
+DX-00397,DX_WB_B31_1523,QFspn.nau-7D,fertile spikelet number (FSPN),Fertile spikelet number,QTL name code
+DX-00398,DX_WB_B31_1523,QFspn.nau-2D,fertile spikelet number (FSPN),Fertile spikelet number,QTL name code
+DX-00399,DX_WB_B31_1523,QFspn.nau-6A,fertile spikelet number (FSPN),Fertile spikelet number,QTL name code
+DX-00400,DX_WB_B31_1523,QFspn.nau-7A,fertile spikelet number (FSPN),Fertile spikelet number,QTL name code
+DX-00401,DX_WB_B31_1523,QSspn.nau-1B,sterile spikelet number (SSPN),Sterile spikelet number,QTL name code
+DX-00402,DX_WB_B31_1523,QSspn.nau-4A,sterile spikelet number (SSPN),Sterile spikelet number,QTL name code
+DX-00403,DX_WB_B31_1523,QSspn.nau-5A,sterile spikelet number (SSPN),Sterile spikelet number,QTL name code
+DX-00475,DX_WB_B33_1592,QKer.macs-2B,kernels per spike (KER),Grain number per spike,QTL name code
+DX-00476,DX_WB_B33_1592,QKer.macs-4A,kernels per spike (KER),Grain number per spike,QTL name code
+DX-00477,DX_WB_B33_1592,QKer.macs-5B,kernels per spike (KER),Grain number per spike,QTL name code
+DX-00478,DX_WB_B33_1592,QKer.macs-2A,kernels per spike (KER),Grain number per spike,QTL name code
+DX-00490,DX_WB_B33_1592,QKer.macs-1A,kernels per spike (KER),Grain number per spike,QTL name code
+DX-05337,DX_WB_B36_1727,QPt-4B,plant structure type (PT),Plant structure type,QTL name code
+DX-05341,DX_WB_B36_1727,QPt-4D,plant structure type (PT),Plant structure type,QTL name code
+DX-05343,DX_WB_B36_1727,QSnl-4D,spike neck length (SNL),Length of spike neck,QTL name code
+DX-05345,DX_WB_B36_1727,QSnl-6B,spike neck length (SNL),Length of spike neck,QTL name code
+DX-05347,DX_WB_B36_1727,QKw-5D,kernel width (KW),Grain width,QTL name code
+DX-05349,DX_WB_B36_1727,QKw-5D,kernel width (KW),Grain width,QTL name code
+DX-05351,DX_WB_B36_1727,QKw-5D,kernel width (KW),Grain width,QTL name code
+DX-05353,DX_WB_B36_1727,QPt-4D,plant structure type (PT),Plant structure type,QTL name code
+DX-05356,DX_WB_B36_1727,QSnl-4D,spike neck length (SNL),Length of spike neck,QTL name code
+DX-05370,DX_WB_B36_1727,QSnl-6B,spike neck length (SNL),Length of spike neck,QTL name code
+DX-05371,DX_WB_B36_1727,QKw-5D,kernel width (KW),Grain width,QTL name code
+DX-05433,DX_WB_B36_1751,QGsp.czm-2A,grains per spikelet (GSP),Grain number per spikelet,QTL name code
+DX-05434,DX_WB_B36_1751,QGsp.czm-3B,grains per spikelet (GSP),Grain number per spikelet,QTL name code
+DX-05435,DX_WB_B36_1751,QGsp.czm-5B,grains per spikelet (GSP),Grain number per spikelet,QTL name code
+DX-05436,DX_WB_B36_1751,QGsp.czm-2D,grains per spikelet (GSP),Grain number per spikelet,QTL name code
+DX-05437,DX_WB_B36_1751,QGsp.czm-3D,grains per spikelet (GSP),Grain number per spikelet,QTL name code
+DX-01841,DX_WB_B37_1802,QEW.sicau-2SY-7B,embryo width (EW),Embryo width,QTL name code
+DX-01843,DX_WB_B37_1802,QEW.sicau-2SY-7B,embryo width (EW),Embryo width,QTL name code
+DX-01847,DX_WB_B37_1802,QEA.sicau-2SY-4A,embryo area (EA),Embryo area,QTL name code
+DX-01848,DX_WB_B37_1802,QEA.sicau-2SY-7B,embryo area (EA),Embryo area,QTL name code
+DX-01849,DX_WB_B37_1802,QEA.sicau-2SY-7B,embryo area (EA),Embryo area,QTL name code
+DX-13297,DX_WB_B37_1812,QPod.caas-3AL,peroxidase (POD) activity in grain,Grain peroxidase activity,QTL name code
+DX-13298,DX_WB_B37_1812,QPod.caas-5AS,peroxidase (POD) activity in grain,Grain peroxidase activity,QTL name code
+DX-13299,DX_WB_B37_1812,QPod.caas-4BS,peroxidase (POD) activity in grain,Grain peroxidase activity,QTL name code
+DX-13300,DX_WB_B37_1812,QPod.caas-5AS,peroxidase (POD) activity in grain,Grain peroxidase activity,QTL name code
+DX-13301,DX_WB_B37_1812,QPod.caas-3AL,peroxidase (POD) activity in grain,Grain peroxidase activity,QTL name code
+DX-13302,DX_WB_B37_1812,QPod.caas-4BS,peroxidase (POD) activity in grain,Grain peroxidase activity,QTL name code
+DX-11065,DX_WB_B4_0160,QSlu.sicau-2B,spike-layer uniformity (SLU),Spike-layer uniformity,QTL name code
+DX-11066,DX_WB_B4_0160,QSlu.sicau-1B,spike-layer uniformity (SLU),Spike-layer uniformity,QTL name code
+DX-11067,DX_WB_B4_0160,QSlu.sicau-2B,spike-layer uniformity (SLU),Spike-layer uniformity,QTL name code
+DX-11068,DX_WB_B4_0160,QSlu.sicau-2D,spike-layer uniformity (SLU),Spike-layer uniformity,QTL name code
+DX-11069,DX_WB_B4_0160,QSlu.sicau-1B,spike-layer uniformity (SLU),Spike-layer uniformity,QTL name code
+DX-11071,DX_WB_B4_0160,QSlu.sicau-2B,spike-layer uniformity (SLU),Spike-layer uniformity,QTL name code
+DX-11074,DX_WB_B4_0160,QSlu.sicau-2D,spike-layer uniformity (SLU),Spike-layer uniformity,QTL name code
+DX-02677,DX_WB_B6_0271,QGpd.lfl-2A.1,grain protein deviation (GPD),Grain protein deviation,QTL name code
+DX-02678,DX_WB_B6_0271,QGpd.lfl-2A.2,grain protein deviation (GPD),Grain protein deviation,QTL name code
+DX-02679,DX_WB_B6_0271,QGpd.lfl-3A,grain protein deviation (GPD),Grain protein deviation,QTL name code
+DX-02680,DX_WB_B6_0271,QGpd.lfl-3B,grain protein deviation (GPD),Grain protein deviation,QTL name code
+DX-02681,DX_WB_B6_0271,QGpd.lfl-4D,grain protein deviation (GPD),Grain protein deviation,QTL name code
+DX-02682,DX_WB_B6_0271,QGpd.lfl-5B,grain protein deviation (GPD),Grain protein deviation,QTL name code
+DX-02683,DX_WB_B6_0271,QGpd.lfl-7A.1,grain protein deviation (GPD),Grain protein deviation,QTL name code
+DX-02684,DX_WB_B6_0271,QGpd.lfl-7A.2,grain protein deviation (GPD),Grain protein deviation,QTL name code
+DX-02685,DX_WB_B6_0271,QGpd.lfl-7A.3,grain protein deviation (GPD),Grain protein deviation,QTL name code
+DX-02686,DX_WB_B6_0271,QGyd.lfl-1B,grain yield deviation (GYD),Grain yield deviation,QTL name code
+DX-02687,DX_WB_B6_0271,QGyd.lfl-2A,grain yield deviation (GYD),Grain yield deviation,QTL name code
+DX-02688,DX_WB_B6_0271,QGyd.lfl-4A,grain yield deviation (GYD),Grain yield deviation,QTL name code
+DX-02689,DX_WB_B6_0271,QGpy.lfl-1B,grain protein yield (GPY),Grain protein yield,QTL name code
+DX-02690,DX_WB_B6_0271,QEwpy.lfl-1B,equal-weight protein yield index of GY and GPC (EWPY),Equal-weight index of grain yield and grain protein content,QTL name code
+DX-02691,DX_WB_B6_0271,QEwpy.lfl-2B,equal-weight protein yield index of GY and GPC (EWPY),Equal-weight index of grain yield and grain protein content,QTL name code
+DX-02692,DX_WB_B6_0271,QEwpy.lfl-7A,equal-weight protein yield index of GY and GPC (EWPY),Equal-weight index of grain yield and grain protein content,QTL name code
+EXB030111,EX_10_1007_S10681_011_0463_5,QEw.uabcs-1B,ear weight (Ew),Spike weight,QTL name code
+EXB030140,EX_10_1007_S10681_011_0463_5,QEw.uabcs-1B,ear weight (Ew),Spike weight,QTL name code
+EXB030131,EX_10_1007_S10681_011_0463_5,QTn.uabcs-2A,tillers per plant (Tn),Tiller number,QTL name code
+EXB030107,EX_10_1007_S10681_011_0463_5,QHt.uabcs-2B,plant height (Ht),Plant height,QTL name code
+EXB030113,EX_10_1007_S10681_011_0463_5,QGnu.uabcs-2D,number of grains per ear (Gnu),Grain number per spike,QTL name code
+EXB030134,EX_10_1007_S10681_011_0463_5,QTn.uabcs-2D.3N,tillers per plant (Tn),Tiller number,QTL name code
+EXB030141,EX_10_1007_S10681_011_0463_5,QEw.uabcs-4A,ear weight (Ew),Spike weight,QTL name code
+EXB030110,EX_10_1007_S10681_011_0463_5,QTn.uabcs-4D,tillers per plant (Tn),Tiller number,QTL name code
+EXB030143,EX_10_1007_S10681_011_0463_5,QSnu.uabcs-6A,spikelet number (Snu),Spikelet number per spike,QTL name code
+EXB030066,EX_10_1007_S10681_012_0647_7,QRl-1B,maximum root length (RL),Maximum root length,QTL name code
+EXB030067,EX_10_1007_S10681_012_0647_7,QRl-6A,maximum root length (RL),Maximum root length,QTL name code
+EXB030068,EX_10_1007_S10681_012_0647_7,QRl-7B,maximum root length (RL),Maximum root length,QTL name code
+EXB029966,EX_10_1007_S10681_014_1283_1,QFv/Fm.cgb-1A,"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",Maximum photochemical efficiency of PSII (Fv/Fm),QTL name code
+EXB029967,EX_10_1007_S10681_014_1283_1,QFv/Fm.cgb-2A,"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",Maximum photochemical efficiency of PSII (Fv/Fm),QTL name code
+EXB029965,EX_10_1007_S10681_014_1283_1,QFv/Fm.cgb-4A,"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",Maximum photochemical efficiency of PSII (Fv/Fm),QTL name code
+EXB029963,EX_10_1007_S10681_014_1283_1,QFv/Fm.cgb-5B,"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",Maximum photochemical efficiency of PSII (Fv/Fm),QTL name code
+EXB029968,EX_10_1007_S10681_014_1283_1,QFv/Fm.cgb-6B,"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",Maximum photochemical efficiency of PSII (Fv/Fm),QTL name code
+EXB029969,EX_10_1007_S10681_014_1283_1,QFv/Fm.cgb-6B,"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",Maximum photochemical efficiency of PSII (Fv/Fm),QTL name code
+EXB029970,EX_10_1007_S10681_014_1283_1,QFv/Fm.cgb-6B,"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",Maximum photochemical efficiency of PSII (Fv/Fm),QTL name code
+EXB029964,EX_10_1007_S10681_014_1283_1,QFv/Fm.cgb-7A,"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",Maximum photochemical efficiency of PSII (Fv/Fm),QTL name code
+EXB030043,EX_10_1007_S12041_013_0253_Z,QRSDWR.WL.3B,root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,QTL name code
+EXB030044,EX_10_1007_S12041_013_0253_Z,QRSDWR.WL.4D1,root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,QTL name code
+EXB030045,EX_10_1007_S12041_013_0253_Z,QRSDWR.WL.5A,root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,QTL name code
+EXB030046,EX_10_1007_S12041_013_0253_Z,QRSDWR.WL.6A,root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,QTL name code
+EXB030047,EX_10_1007_S12041_013_0253_Z,QRSDWR,root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,trait code at the start of the locus name
+EXB030048,EX_10_1007_S12041_013_0253_Z,QRSDWR.WL.6D2,root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,QTL name code
+EXB030049,EX_10_1007_S12041_013_0253_Z,QRSDWR.WL.7A,root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,QTL name code
+EXB029305,EX_10_1038_S41598_020_75703_4,Qlr.nhv-1B,leaf rolling (LR),Leaf rolling,QTL name code
+EXB029304,EX_10_1038_S41598_020_75703_4,Qlr.nhv-2A,leaf rolling (LR),Leaf rolling,QTL name code
+EXB029306,EX_10_1038_S41598_020_75703_4,Qlr.nhv-2B,leaf rolling (LR),Leaf rolling,QTL name code
+EXB029307,EX_10_1038_S41598_020_75703_4,Qlr.nhv-2D.1,leaf rolling (LR),Leaf rolling,QTL name code
+EXB029308,EX_10_1038_S41598_020_75703_4,Qlr.nhv-2D.2,leaf rolling (LR),Leaf rolling,QTL name code
+EXB029309,EX_10_1038_S41598_020_75703_4,Qlr.nhv-3A,leaf rolling (LR),Leaf rolling,QTL name code
+EXB029310,EX_10_1038_S41598_020_75703_4,Qlr.nhv-4A.1,leaf rolling (LR),Leaf rolling,QTL name code
+EXB029311,EX_10_1038_S41598_020_75703_4,Qlr.nhv-4B,leaf rolling (LR),Leaf rolling,QTL name code
+EXB029312,EX_10_1038_S41598_020_75703_4,Qlr.nhv-5D.1,leaf rolling (LR),Leaf rolling,QTL name code
+EXB029313,EX_10_1038_S41598_020_75703_4,Qlr.nhv-6B,leaf rolling (LR),Leaf rolling,QTL name code
+EXB056446,EX_10_1534_GENETICS_107_084939,QPhs.dpivic-3D.2,pre-harvest sprouting (PHS),Pre-harvest sprouting,QTL name code
+EXB056447,EX_10_1534_GENETICS_107_084939,QPhs.dpivic-4A.1,pre-harvest sprouting (PHS),Pre-harvest sprouting,QTL name code
+EXB056448,EX_10_1534_GENETICS_107_084939,QPhs.dpivic-4A.2,pre-harvest sprouting (PHS),Pre-harvest sprouting,QTL name code
+EXB056451,EX_10_1534_GENETICS_107_084939,QPhs.dpivic-4A.1,pre-harvest sprouting (PHS),Pre-harvest sprouting,QTL name code
+EXB056452,EX_10_1534_GENETICS_107_084939,QPhs.dpivic-4A.2,pre-harvest sprouting (PHS),Pre-harvest sprouting,QTL name code
+EXB084072,EX_10_3389_FPLS_2016_00273,Qspad.acs-1A.1,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084073,EX_10_3389_FPLS_2016_00273,Qspad.acs-1A.2,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084094,EX_10_3389_FPLS_2016_00273,Qspad.acs-1A.6,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084074,EX_10_3389_FPLS_2016_00273,Qspad.acs-1B.2,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084095,EX_10_3389_FPLS_2016_00273,Qspad.acs-1B.2,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084075,EX_10_3389_FPLS_2016_00273,Qspad.acs-2A.3,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084076,EX_10_3389_FPLS_2016_00273,Qspad.acs-2A.4,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084077,EX_10_3389_FPLS_2016_00273,Qspad.acs-2A.6,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084096,EX_10_3389_FPLS_2016_00273,Qspad.acs-2A.8,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084078,EX_10_3389_FPLS_2016_00273,Qspad.acs-2B.1,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084079,EX_10_3389_FPLS_2016_00273,Qspad.acs-2B.2,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084080,EX_10_3389_FPLS_2016_00273,Qspad.acs-2B.3,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084081,EX_10_3389_FPLS_2016_00273,Qspad.acs-2B.4,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084082,EX_10_3389_FPLS_2016_00273,Qspad.acs-3A.1,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084083,EX_10_3389_FPLS_2016_00273,Qspad.acs-3A.2,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084084,EX_10_3389_FPLS_2016_00273,Qspad.acs-3A.3,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084097,EX_10_3389_FPLS_2016_00273,Qspad.acs-3A.5,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084085,EX_10_3389_FPLS_2016_00273,Qspad.acs-3B.2,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084098,EX_10_3389_FPLS_2016_00273,Qspad.acs-3B.9,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084086,EX_10_3389_FPLS_2016_00273,Qspad.acs-4B.2,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084087,EX_10_3389_FPLS_2016_00273,Qspad.acs-4B.3,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084088,EX_10_3389_FPLS_2016_00273,Qspad.acs-5B.1,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084089,EX_10_3389_FPLS_2016_00273,Qspad.acs-5B.4,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084090,EX_10_3389_FPLS_2016_00273,Qspad.acs-6A.2,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084099,EX_10_3389_FPLS_2016_00273,Qspad.acs-6A.1,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084091,EX_10_3389_FPLS_2016_00273,Qspad.acs-6B.1,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084092,EX_10_3389_FPLS_2016_00273,Qspad.acs-6B.2,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB084093,EX_10_3389_FPLS_2016_00273,Qspad.acs-7A.1,SPAD value (greenness),Chlorophyll content (SPAD),QTL name code
+EXB036563,EX_10_3389_FPLS_2017_01705,QGp.cau-7D,grain perimeter (GP),Grain perimeter,QTL name code
+EXB036566,EX_10_3389_FPLS_2017_01705,QGp.cau-7D,grain perimeter (GP),Grain perimeter,QTL name code
+EXB036569,EX_10_3389_FPLS_2017_01705,QGp.cau-7D,grain perimeter (GP),Grain perimeter,QTL name code
+EXB036572,EX_10_3389_FPLS_2017_01705,QGp.cau-7D,grain perimeter (GP),Grain perimeter,QTL name code
+EXB030964,EX_10_3390_BIOTECH11030032,qPDL-1B,peduncle length (PDL),Peduncle length,QTL name code
+EXB030965,EX_10_3390_BIOTECH11030032,qPDL-4A,peduncle length (PDL),Peduncle length,QTL name code
+EXB030966,EX_10_3390_BIOTECH11030032,qPDL-4B,peduncle length (PDL),Peduncle length,QTL name code
+SX-B0061,SX_LIU2019SB,QGN.1A_wsnp_Ex_c33452_41938013-GENE-0069_468,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0062,SX_LIU2019SB,QGN.1A_agg-cac-6-aca-cag-13,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0063,SX_LIU2019SB,QGN.1Bb_act-ctc-7-agg-cat-11,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0064,SX_LIU2019SB,QGN.1Bb_act-ctc-5-aac-ctg-4,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0065,SX_LIU2019SB,QGN.1D_wPt-7038-wPt-5503,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0066,SX_LIU2019SB,QGN.2A_1228172-999517,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0067,SX_LIU2019SB,QGN.2B_aag-ctc-3-acc-ctc-2,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0068,SX_LIU2019SB,QGN.3Aa_CAP7_c1467_220-wPt-398,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0069,SX_LIU2019SB,QGN.3Bb_Ku_c24488_1050-RAC875_rep_c111781_179,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0070,SX_LIU2019SB,QGN.4A_aca-ctg-7-BS00059454_51,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0071,SX_LIU2019SB,QGN.4A_wmc048d-act-cag-3,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0072,SX_LIU2019SB,QGN.4A_wmc048c-1089414,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0073,SX_LIU2019SB,QGN.4A_1072050-Ra_c7973_1185,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0074,SX_LIU2019SB,QGN.4B_RFL_Contig2277_1527-Tdurum_contig67399_676,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0075,SX_LIU2019SB,QGN.4B_Tdurum_contig64772_417-Excalibur_c17607_542,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0076,SX_LIU2019SB,QGN.4B_agc-cag-2-aag-cta-5,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0077,SX_LIU2019SB,QGN.4Db_Kukri_c3474_395-Excalibur_c22632_576,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0078,SX_LIU2019SB,QGN.5A_barc0360-barc040,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0079,SX_LIU2019SB,QGN.6B_RAC875_c68525_284-Excalibur_c11823_1105,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0080,SX_LIU2019SB,QGN.6B_acg-cta-5-acc-ctg-9,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0081,SX_LIU2019SB,QGN.6B_aca-cta-3-aca-caa-7,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0082,SX_LIU2019SB,QGN.6B_wPt-4924-barc0178,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0083,SX_LIU2019SB,QGN.6Db_BS00094670_51-GENE-4153_101,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0084,SX_LIU2019SB,QGN.7A_BobWhite_c25105_507-RAC875_rep_c69356_504,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0085,SX_LIU2019SB,QGN.7A_wPt-4220-aag-cta-7,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0086,SX_LIU2019SB,QGN.7Da_Excalibur_c55782_55-IAAV5917,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0127,SX_LIU2019SB,QGN.1A_RAC875_c47930_448-RAC875_c7563_273,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0128,SX_LIU2019SB,QGN.4A_aca-cta-8-aca-ctg-3,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0133,SX_LIU2019SB,QGN.1Bb_agg-cat-11-wPt-2052,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0134,SX_LIU2019SB,QGN.4A_1051389-1152450,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0135,SX_LIU2019SB,QGN.6B_barc0178-Ku_c32100_105,grain number (GN) per unit area,Grain number per unit area,QTL name code
+SX-B0136,SX_LIU2019SB,QGN.7A_BS00066885_51-RFL_Contig854_2291,grain number (GN) per unit area,Grain number per unit area,QTL name code

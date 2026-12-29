@@ -1,0 +1,56 @@
+Trait as read from the paper,Atlas class,Class status,Section (new classes),How read,Records
+numbers of axial roots (ARN),Axial root number,existing,,QTL name,3
+Biological yield,Biological yield,existing,,QTL name,11
+weight of bran,Bran weight,new,Quality,QTL name,5
+canopy temperature depression (CTD),Canopy temperature depression,new,Physiology,QTL name,6
+SPAD value (greenness),Chlorophyll content (SPAD),existing,,QTL name,28
+ground cover (GC),Crop ground cover,existing,,QTL name,8
+days to heading (Hdg),Days to heading,existing,,QTL name,7
+embryo area (EA),Embryo area,new,Grain,QTL name,3
+embryo width (EW),Embryo width,new,Grain,QTL name,2
+equal-weight protein yield index of GY and GPC (EWPY),Equal-weight index of grain yield and grain protein content,new,Quality,QTL name,3
+fertile spikelet number (FSPN),Fertile spikelet number,existing,,QTL name,4
+flour ash content (Fash),Flour ash content,existing,,QTL name,5
+flour protein content (Fpc),Flour protein content,existing,,QTL name,3
+flour yield (Fyld),Flour yield,existing,,QTL name,2
+grain filling time (Gft),Grain filling period,existing,,QTL name,4
+kernels per spike (KER),Grain number per spike,existing,,QTL name,5
+number of grains per ear (Gnu),Grain number per spike,existing,,QTL name,1
+grains per spikelet (GSP),Grain number per spikelet,existing,,QTL name,5
+grain number (GN) per unit area,Grain number per unit area,existing,,QTL name,32
+grain perimeter (GP),Grain perimeter,existing,,QTL name,4
+peroxidase (POD) activity in grain,Grain peroxidase activity,existing,,QTL name,6
+grain protein deviation (GPD),Grain protein deviation,existing,,QTL name,9
+grain protein yield (GPY),Grain protein yield,new,Quality,QTL name,1
+grain weight per ear (GWE),Grain weight per spike,existing,,QTL name,5
+kernel width (KW),Grain width,existing,,QTL name,4
+grain yield deviation (GYD),Grain yield deviation,new,Yield,QTL name,3
+leaf rolling (LR),Leaf rolling,existing,,QTL name,10
+spike neck length (SNL),Length of spike neck,existing,,QTL name,4
+"ratio of variable (Fv) to maximum fluorescence (Fm), Fv/Fm",Maximum photochemical efficiency of PSII (Fv/Fm),existing,,QTL name,8
+maximum root length (RL),Maximum root length,existing,,QTL name,3
+peduncle length (PDL),Peduncle length,existing,,QTL name,3
+plant height (Ht),Plant height,existing,,QTL name,1
+plant structure type (PT),Plant structure type,new,Agronomic,QTL name,3
+pre-harvest sprouting (PHS),Pre-harvest sprouting,existing,,QTL name,5
+root dry weight (RDW),Root dry weight,existing,,QTL name,1
+root N content per plant (RNC),Root nitrogen content per plant,new,Macronutrient,QTL name,2
+root P content per plant (RPC),Root phosphorus content per plant,new,Macronutrient,QTL name,2
+root K content per plant (RKC),Root potassium content per plant,existing,,QTL name,2
+root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,existing,,QTL name,6
+root to shoot dry weight ratio (RSDWR),Root to shoot dry weight ratio,existing,,trait,1
+shoot dry weight (SDW),Shoot dry weight,existing,,QTL name,2
+shoot height per plant (SH),Shoot height,existing,,QTL name,4
+shoot N content per plant (SNC),Shoot nitrogen content per plant,new,Macronutrient,QTL name,1
+shoot P content per plant (SPC),Shoot phosphorus content per plant,new,Macronutrient,QTL name,2
+shoot K content per plant (SKC),Shoot potassium content per plant,existing,,QTL name,1
+weight of shorts,Shorts weight,new,Quality,QTL name,1
+ear weight (Ew),Spike weight,existing,,QTL name,3
+spike-layer uniformity (SLU),Spike-layer uniformity,new,Spike,QTL name,7
+spikelet number (Snu),Spikelet number per spike,existing,,QTL name,1
+sterile spikelet number (SSPN),Sterile spikelet number,existing,,QTL name,3
+tillers per plant (Tn),Tiller number,existing,,QTL name,3
+total dry weight per plant (TDW),Total dry weight,existing,,QTL name,1
+total N content per plant (TNC),Total nitrogen content per plant,new,Macronutrient,QTL name,1
+total P content per plant (TPC),Total phosphorus content per plant,new,Macronutrient,QTL name,1
+total K content per plant (TKC),Total potassium content per plant,new,Macronutrient,QTL name,1

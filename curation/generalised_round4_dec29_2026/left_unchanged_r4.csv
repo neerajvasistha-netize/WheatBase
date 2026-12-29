@@ -1,0 +1,103 @@
+Atlas id,Locus,Source,Atlas class (unchanged),Why not specified
+DX-11490,AX-108988107,DX_WB_B12_0596,Other agronomic traits,no trait found in paper text | caption names a group of traits
+DX-11515,AX-111799412,DX_WB_B12_0596,Other agronomic traits,no trait found in paper text | caption names a group of traits
+DX-11526,AX-110540586,DX_WB_B12_0596,Other agronomic traits,no trait found in paper text | caption names a group of traits
+DX-11528,AX-111024002,DX_WB_B12_0596,Other agronomic traits,no trait found in paper text | caption names a group of traits
+DX-11536,AX-110973841,DX_WB_B12_0596,Other agronomic traits,no trait found in paper text | caption names a group of traits
+DX-03724,QAsw.crc-1A,DX_WB_B23_1116,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-03725,QAsw.crc-3B,DX_WB_B23_1116,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-03726,QAsw.crc-5A.1,DX_WB_B23_1116,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-03727,QAsw.crc-5A.2,DX_WB_B23_1116,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-03728,QAsw.crc-5B,DX_WB_B23_1116,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-03729,QAsw.crc-5D,DX_WB_B23_1116,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-03730,QAsw.crc-7B,DX_WB_B23_1116,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-03894,BS00036104_51,DX_WB_B26_1240,Yield components (trait not stated),decision not traceable to the locus name (second check)
+DX-03895,Excalibur_c84687_162*IBV80,DX_WB_B26_1240,Yield components (trait not stated),no trait found in paper text | no locus-table caption found
+DX-03896,Excalibur_c19260_105*IACX8096,DX_WB_B26_1240,Yield components (trait not stated),no trait found in paper text | no locus-table caption found
+DX-03898,BS00098496_51,DX_WB_B26_1240,Yield components (trait not stated),decision not traceable to the locus name (second check)
+DX-03899,BS00093891_51,DX_WB_B26_1240,Yield components (trait not stated),decision not traceable to the locus name (second check)
+DX-03900,RAC875_c6749_954*BobWhite_c44691_648,DX_WB_B26_1240,Yield components (trait not stated),no trait found in paper text | no locus-table caption found
+DX-03902,RFL_Contig854_2357,DX_WB_B26_1240,Yield components (trait not stated),decision not traceable to the locus name (second check)
+DX-03987,QSnue-1D,DX_WB_B27_1283,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
+DX-03988,QRpue-1B.1,DX_WB_B27_1283,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
+DX-03989,QRkue-1B.1,DX_WB_B27_1283,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
+DX-03990,QSkue-1B,DX_WB_B27_1283,Yield components (trait not stated),"several traits in table rows: Root dry weight, Shoot height, Root phosphorus content per plant, Shoot dry weight | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
+DX-03991,QTkue-1B,DX_WB_B27_1283,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least"
+DX-04415,QTp.ccsu-3A.1,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04416,QTp.ccsu-7A.3,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04417,QTp.ccsu-7B.1,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04440,QTp.ccsu-1A.1,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04441,QTp.ccsu-1B.1,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04442,QTp.ccsu-3B.3,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04443,QTp.ccsu-3D.1,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04444,QTp.ccsu-4A.1,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04445,QTp.ccsu-4A.2,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04446,QTp.ccsu-6D.1,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04447,QTp.ccsu-7A.2,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04499,QTp.ccsu-3A.2,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-04500,QTp.ccsu-1D.2,DX_WB_B30_1434,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-00392,QCpt.nau-1A,DX_WB_B31_1523,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: QTLs for SPL, SPN and compactness detected with mapmaker/QTL"
+DX-00393,QCpt.nau-4A,DX_WB_B31_1523,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: QTLs for SPL, SPN and compactness detected with mapmaker/QTL"
+DX-00394,QCpt.nau-7D,DX_WB_B31_1523,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: QTLs for SPL, SPN and compactness detected with mapmaker/QTL"
+DX-00395,QCpt.nau-2D,DX_WB_B31_1523,Yield components (trait not stated),"no trait found in paper text | caption names no known trait: QTLs for SPL, SPN and compactness detected with mapmaker/QTL"
+DX-05182,QSf.cerz-5AL.2,DX_WB_B35_1681,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-05211,QSf.cerz-4AL.1,DX_WB_B35_1681,Yield components (trait not stated),no trait found in paper text | caption names a group of traits; caption names no known trait: QTL 9 environment interactions detected in the RIL population
+DX-05338,AX-95205059,DX_WB_B36_1727,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-05339,AX-111494900,DX_WB_B36_1727,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-05340,AX-95176803,DX_WB_B36_1727,Yield components (trait not stated),decision not traceable to the locus name (second check)
+DX-05342,AX-86173975,DX_WB_B36_1727,Yield components (trait not stated),"several traits in table row cells: Plant height, Length of spike neck, Grain length | caption names a group of traits"
+DX-05344,AX-109282550,DX_WB_B36_1727,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-05346,AX-108890366,DX_WB_B36_1727,Yield components (trait not stated),decision not traceable to the locus name (second check)
+DX-05348,AX-110220844,DX_WB_B36_1727,Yield components (trait not stated),decision not traceable to the locus name (second check)
+DX-05350,AX-108827297,DX_WB_B36_1727,Yield components (trait not stated),decision not traceable to the locus name (second check)
+DX-05352,AX-111496494,DX_WB_B36_1727,Yield components (trait not stated),decision not traceable to the locus name (second check)
+DX-05366,QGn.nau-4D,DX_WB_B36_1727,Yield components (trait not stated),no trait found in paper text | no locus-table caption found
+DX-05368,QSEL.sicau-2CN-4D,DX_WB_B36_1727,Yield components (trait not stated),no trait found in paper text | caption names a group of traits
+DX-05369,QSEL.sicau-2SY-4D.1,DX_WB_B36_1727,Yield components (trait not stated),no trait found in paper text | no locus-table caption found
+DX-11070,AX-109490843,DX_WB_B4_0160,Other agronomic traits,decision not traceable to the locus name (second check)
+DX-11072,AX-111487903,DX_WB_B4_0160,Other agronomic traits,decision not traceable to the locus name (second check)
+DX-11073,AX-108770043,DX_WB_B4_0160,Other agronomic traits,decision not traceable to the locus name (second check)
+DX-11075,AX-110440599,DX_WB_B4_0160,Other agronomic traits,no trait found in paper text | caption names no known trait: Quantitative trait loci for spike-layer uniformity that were identified in different envir; caption names a group of traits
+DX-11076,AX-110554181,DX_WB_B4_0160,Other agronomic traits,decision not traceable to the locus name (second check)
+EXB030129,QM.uabcs-2A,EX_10_1007_S10681_011_0463_5,Other agronomic traits,"several traits in table row cells: Days to maturity, Tiller number, Spike weight, Spikelet number per spike, Grain number per spike, Single grain weight, Spike length | no locus-table caption found"
+EXB030103,QSp.uabcs-2D,EX_10_1007_S10681_011_0463_5,Other agronomic traits,no trait found in paper text | caption names no known trait: QTL detected in the ITMI mapping population under both saline and non-saline conditions ov
+EXB030104,QB.uabcs-2D,EX_10_1007_S10681_011_0463_5,Other agronomic traits,no trait found in paper text | caption names no known trait: QTL detected in the ITMI mapping population under both saline and non-saline conditions ov
+EXB030123,QB.uabcs-2D,EX_10_1007_S10681_011_0463_5,Other agronomic traits,no trait found in paper text | caption names no known trait: QTL detected in the ITMI mapping population under both saline and non-saline conditions ov
+EXB030119,QSp.uabcs-4A,EX_10_1007_S10681_011_0463_5,Other agronomic traits,no trait found in paper text | caption names no known trait: QTL detected in the ITMI mapping population under both saline and non-saline conditions ov
+EXB030120,QSp.uabcs-4B,EX_10_1007_S10681_011_0463_5,Other agronomic traits,"several traits in table row cells: Days to maturity, Tiller number, Spike weight, Spikelet number per spike, Grain number per spike, Single grain weight, Spike length | no locus-table caption found"
+EXB030121,QSp.uabcs-6A,EX_10_1007_S10681_011_0463_5,Other agronomic traits,"several traits in table row cells: Days to maturity, Tiller number, Spike weight, Spikelet number per spike, Grain number per spike, Single grain weight, Spike length | no locus-table caption found"
+EXB030122,QSp.uabcs-7A,EX_10_1007_S10681_011_0463_5,Other agronomic traits,"several traits in table row cells: Days to maturity, Tiller number, Spike weight, Spikelet number per spike, Grain number per spike, Single grain weight, Spike length | no locus-table caption found"
+EXB031066,1D,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031039,2B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031041,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031042,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031043,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031045,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031046,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031047,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031048,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031049,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031050,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031051,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031053,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031054,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031055,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031056,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031057,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031058,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031059,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031060,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031061,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031062,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031070,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031072,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031073,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031074,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031075,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031076,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031077,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031078,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031079,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031080,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031081,3B,EX_10_3390_AGRONOMY11020227,Other agronomic traits,no trait found in paper text | no locus-table caption found
+EXB031024,qNSG-2A,EX_10_3390_BIOTECH11030032,Other agronomic traits,no trait found in paper text | caption names no known trait: QTLs identified using the F8 population derived from Gonbad × Kohdasht in 2021.

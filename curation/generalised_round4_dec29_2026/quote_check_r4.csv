@@ -1,0 +1,111 @@
+Source,Definition quoted,Result
+DX_WB_B12_0596,perimeter of grain (Peri),exact
+DX_WB_B12_0596,surface area of grains (Sur),exact
+DX_WB_B15_0727,"SR, spike formation rate per unit area",exact
+DX_WB_B15_0727,"TNE, tiller number at early stage per unit area",exact
+DX_WB_B15_0727,"TNW, tiller number during pre-winter per unit area",exact
+DX_WB_B16_0781,Spike number per square meter (SSM),exact
+DX_WB_B22_1075,flour yield (Fyld),exact
+DX_WB_B22_1075,flour ash content (Fash),exact
+DX_WB_B22_1075,flour protein content (Fpc),exact
+DX_WB_B22_1075,"weight of the flour, shorts, and bran were recorded",exact
+DX_WB_B23_1116,days to heading (Hdg),exact
+DX_WB_B23_1116,Grain filling time Gft,exact
+DX_WB_B26_1240,Ground cover at late spring (GC-S),exact
+DX_WB_B26_1240,canopy temperature depression,exact
+DX_WB_B27_1283,SH Shoot height per plant,exact
+DX_WB_B27_1283,ARN,exact
+DX_WB_B27_1283,root dry weight (RDW),exact
+DX_WB_B27_1283,TDW Total dry weight per plant,exact
+DX_WB_B27_1283,RNC Root N content per plant,exact
+DX_WB_B27_1283,SNC Shoot N content per plant,exact
+DX_WB_B27_1283,TNC Total N content per plant,exact
+DX_WB_B27_1283,RPC Root P content per plant,exact
+DX_WB_B27_1283,SPC Shoot P content per plant,exact
+DX_WB_B27_1283,TPC Total P content per plant,exact
+DX_WB_B27_1283,RKC Root K content per plant,exact
+DX_WB_B27_1283,SKC Shoot K content per plant,exact
+DX_WB_B27_1283,TKC Total K content per plant,exact
+DX_WB_B28_1338,weight per ear (GWE),exact
+DX_WB_B30_1434,Biological yield,exact
+DX_WB_B30_1438,grain length-width ratio (GLWR),exact
+DX_WB_B30_1438,grain area size (GAS),exact
+DX_WB_B31_1523,"ber (FSPN), sterile spikelet number (SSPN)",exact
+DX_WB_B33_1592,kernels per spike (KER),exact
+DX_WB_B35_1681,Gnfs Grain number per fertile spikelet,exact
+DX_WB_B35_1681,Sne Spikelet number per ear,exact
+DX_WB_B35_1681,Gnp Grain number per plant,exact
+DX_WB_B35_1681,Snp Spike number per plant,exact
+DX_WB_B35_1681,PdL Peduncle length,exact
+DX_WB_B35_1681,Gwp Grain weight per plant,exact
+DX_WB_B36_1727,Plant structure type (PT),exact
+DX_WB_B36_1727,spike neck length (SNL),exact
+DX_WB_B36_1727,Kernel width (KW/mm),exact
+DX_WB_B36_1751,"GSP, grains per spikelet",exact
+DX_WB_B37_1802,"embryo width (EW), embryo area (EA)",exact
+DX_WB_B37_1812,Peroxidase (POD) activity in grain,exact
+DX_WB_B4_0160,Spike-layer uniformity (SLU),exact
+DX_WB_B6_0271,grain protein deviation (GPD),exact
+DX_WB_B6_0271,grain yield deviation (GYD),exact
+DX_WB_B6_0271,grain protein yield (GPY),exact
+DX_WB_B6_0271,equal weights for GY and GPC (EWPY),exact
+DX_WB_B6_0287,volume (SSV),exact
+EX_10_1007_S10681_011_0463_5,plant height (Ht),exact
+EX_10_1007_S10681_011_0463_5,"weight (Ew), spikelet number (Snu)",exact
+EX_10_1007_S10681_011_0463_5,per ear (Gnu),exact
+EX_10_1007_S10681_011_0463_5,tillers per plant (Tn),exact
+EX_10_1007_S10681_012_0647_7,Maximum root length (RL),exact
+EX_10_1007_S10681_014_1091_7,SDW Shoot dry weight,exact
+EX_10_1007_S10681_014_1091_7,RDW Root dry weight,exact
+EX_10_1007_S10681_014_1091_7,TRV Total root volume,exact
+EX_10_1007_S10681_014_1091_7,TRL Total root length,exact
+EX_10_1007_S10681_014_1091_7,TRS Total root surface area,exact
+EX_10_1007_S10681_014_1091_7,RAD Root average diameter,exact
+EX_10_1007_S10681_014_1091_7,KCR Root K,exact
+EX_10_1007_S10681_014_1091_7,KCS Shoot K,exact
+EX_10_1007_S10681_014_1091_7,NCR Root Na,exact
+EX_10_1007_S10681_014_1091_7,NCS Shoot Na,exact
+EX_10_1007_S10681_014_1091_7,CCR Root Ca,exact
+EX_10_1007_S10681_014_1091_7,CCS Shoot Ca,exact
+EX_10_1007_S10681_014_1091_7,MCR Root Mg,exact
+EX_10_1007_S10681_014_1091_7,MCS Shoot Mg,exact
+EX_10_1007_S10681_014_1091_7,RA Root activity,exact
+EX_10_1007_S10681_014_1091_7,POD Peroxidase,exact
+EX_10_1007_S10681_014_1091_7,SOD Superoxide dismutase,exact
+EX_10_1007_S10681_014_1091_7,MDA Malondialdehyde,exact
+EX_10_1007_S10681_014_1283_1,variable fluorescence (Fv) to maximum fluorescence (Fm),exact
+EX_10_1007_S10681_019_2426_1,plant height (PHT,exact
+EX_10_1007_S11105_014_0726_0,grain number per spike (Gnu),exact
+EX_10_1007_S12041_013_0253_Z,root to shoot dry weight ratio (RSDWR),exact
+EX_10_1016_J_PLANTSCI_2011_03_020,"Pal, palmitic acid; Ste, stearic acid; Ole, oleic acid; Lin, linoleic acid; Linn, linolenic acid",exact
+EX_10_1016_J_PLANTSCI_2011_03_020,QTL mapping for fatty acid content in grain,exact
+EX_10_1038_S41598_020_75703_4,Leaf Rolling (LR),exact
+EX_10_1093_JXB_ERW125,"NTIL, number of tillers",exact
+EX_10_1093_JXB_ERW125,"SDAB, abaxial stomata density",exact
+EX_10_1093_JXB_ERW125,"SDAD, adaxial stomata density",exact
+EX_10_1093_JXB_ERW125,"SLP, slope of the linear regression linking daytime TR and VPD",exact
+EX_10_1093_JXB_ERW125,"TRN, night-time TR",exact
+EX_10_1093_JXB_ERW125,"WPLA, whole-plant leaf area",exact
+EX_10_1093_JXB_ERW125,"WPSLA, whole-plant specific leaf area",exact
+EX_10_1534_GENETICS_106_068361,"SWSCF, stem water-soluble carbohydrates at the flowering stage",exact
+EX_10_1534_GENETICS_106_068361,"SWSCG, stem water-soluble carbohydrates at the grain-filling stage",exact
+EX_10_1534_GENETICS_106_068361,"SWSCM, stem water-soluble carbohydrates at the maturity stage",exact
+EX_10_1534_GENETICS_106_068361,"AESWC, accumulation efficiency of stem water-soluble carbohydrates",words within 400 characters
+EX_10_1534_GENETICS_106_068361,"RESWC, remobilization efficiency of stem water-soluble carbohydrates",exact
+EX_10_1534_GENETICS_106_068361,"TGWG, thousand-grain weight at the grain-filling stage (14 DAF)",exact
+EX_10_1534_GENETICS_106_068361,"TGWM, thousand-grain weight at the maturity stage",exact
+EX_10_1534_GENETICS_106_068361,"GFEE, grain-filling efficiency at the early stage (before 14 DAF)",words within 400 characters
+EX_10_1534_GENETICS_106_068361,"GFEL, grain-filling efficiency at the late stage (from 14 DAF to grain maturity)",exact
+EX_10_1534_GENETICS_107_084939,PHS was assessed by way of three measures,exact
+EX_10_2135_CROPSCI2010_06_0359,"SPSM, spikes per square meter",exact
+EX_10_2135_CROPSCI2010_06_0359,"TKWT, 1000-kernel weight",exact
+EX_10_2135_CROPSCI2010_06_0359,"GVWT, grain volume weight",words within 400 characters
+EX_10_3389_FPLS_2016_00273,SPAD readings,exact
+EX_10_3389_FPLS_2017_01705,"GP, Grain perimeter",exact
+EX_10_3390_AGRICULTURE13010210,nitrogen uptake (NUP),exact
+EX_10_3390_AGRICULTURE13010210,phosphorus uptake (PUP),exact
+EX_10_3390_AGRICULTURE13010210,shoot dry weight (SDW),exact
+EX_10_3390_AGRONOMY11020227,"Brightness (L), redness (a)",exact
+EX_10_3390_AGRONOMY11020227,qCIE-a-3B-1,exact
+EX_10_3390_BIOTECH11030032,peduncle length (PDL),exact
+SX_LIU2019SB,grain number (GN) per unit area of land,exact
