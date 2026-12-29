@@ -38,8 +38,10 @@ Nothing about adding loci changes: edit the seed files, rebuild the bundles, pus
    - `CLOUDFLARE_ACCOUNT_ID` - Cloudflare dashboard -> Workers & Pages -> Account ID
 4. Run the workflow once from the Actions tab with **Reload every row into D1** ticked. It creates the
    database, loads the schema and every record, and deploys the site to `wheatbase.<your-subdomain>.workers.dev`.
-5. Optional: add a custom domain to the Worker in the Cloudflare dashboard (Workers & Pages -> wheatbase ->
-   Settings -> Domains & Routes).
+5. Add the custom domain **wheatbase.org** (the address used in the citation, README and page) to the Worker in the
+   Cloudflare dashboard (Workers & Pages -> wheatbase -> Settings -> Domains & Routes -> Add -> Custom domain). The
+   domain must be a zone in the same Cloudflare account. It is deliberately not written into `wrangler.toml`: a
+   `custom_domain` route for a zone that is not on the account makes `wrangler deploy` fail.
 
 After that, every push to `main` that touches `web/` updates only the rows whose content changed (the
 workflow reads the stored hashes from D1 first) and redeploys.

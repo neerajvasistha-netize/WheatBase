@@ -8,7 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-5527-340X"
     affiliation: "Plant Genomics Lab, Department of Genetics and Plant Breeding, Rajiv Gandhi University, Itanagar, India"
     email: neeraj.vasistha@rgu.ac.in
-url: "https://neerajvasistha-netize.github.io/WheatNHR-Atlas/"
-repository-code: "https://github.com/neerajvasistha-netize/WheatNHR-Atlas"
+url: "https://wheatbase.org/"
+repository-code: "https://github.com/neerajvasistha-netize/WheatBase"
 license: CC-BY-4.0
 keywords: [wheat, QTL, GWAS, disease resistance, genomic atlas, database]

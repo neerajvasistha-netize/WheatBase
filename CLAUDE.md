@@ -3,6 +3,9 @@
 The atlas lives in two places that must stay identical:
 - GitHub: the `web/` folder of this repo (neerajvasistha-netize/WheatBase, formerly WheatNHR-Atlas), published by GitHub Pages at
   https://neerajvasistha-netize.github.io/WheatBase/ (deploys automatically on every push to `web/`).
+- The public address of the website is **https://wheatbase.org/** (owner's decision, 29 Dec 2026). It is the Cloudflare Worker `wheatbase` (`cloudflare/`),
+  which serves the same `web/` folder; the GitHub Pages address above stays as a mirror. Use `wheatbase.org` in citations and text. Page code decides
+  "this is the website" by host name (`github.io`, `wheatbase.org`, `workers.dev`, `pages.dev`); add a new host to those tests if the address ever changes.
 - Claude: the private artifact "WheatRLA Database", slug `32c869ac-708e-4b31-90c1-b5907dd3ddc9`.
 
 ## Source of truth: this repo's `web/` folder

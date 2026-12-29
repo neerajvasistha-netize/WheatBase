@@ -2,7 +2,7 @@
 
 WheatBase: A Trait Discovery Atlas for Wheat. A physical genomic atlas and web database of wheat trait loci (formerly WheatTraitMap, WheatRLA and WheatNHR-Atlas).
 
-**Website:** https://neerajvasistha-netize.github.io/WheatBase/
+**Website:** https://wheatbase.org/ (mirror on GitHub Pages: https://neerajvasistha-netize.github.io/WheatBase/)
 
 Maintained by **Neeraj Kumar Vasistha**, Plant Informatics, Department of Genetics and
 Plant Breeding, Rajiv Gandhi University, Rono Hills, Itanagar, Arunachal Pradesh 791112, India.

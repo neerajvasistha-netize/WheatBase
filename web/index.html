@@ -18,7 +18,7 @@
 <link rel="preload" href="fast/papers.json" as="fetch" crossorigin="anonymous">
 
 <title>WheatBase</title>
-<link rel="canonical" href="https://neerajvasistha-netize.github.io/WheatBase/">
+<link rel="canonical" href="https://wheatbase.org/">
 <!-- seed files start downloading in parallel while the page loads -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1550,6 +1550,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
 <div class="mgcard green">
         <h3>WheatBase news</h3>
         <ul class="mgnews">
+          <li><time>29 Dec 2026</time><b>The website address is now wheatbase.org. It is in the citation (About page and page footer), the PDF footers and the links that point from this page to the website; the GitHub Pages address keeps working as a mirror.</b></li>
           <li><time>29 Dec 2026</time><b>Genome view: every trait that has at least one record with a position on RefSeq v2.1 is now drawn (before, a trait needed two), so the Pigmentation group shows 13 traits instead of 12 and the whole atlas shows more traits. In the Trait/Character menu a trait or group with nothing to draw is greyed out and marked “none on map”, and a trait with some unpositioned records shows how many are on the map.</b></li>
           <li><time>29 Dec 2026</time><b>LD and haplotype viewer, audit corrections (version 1.1): the 90% interval of D′ now uses the Haploview and PLINK convention for its limits (they were one 0.01 step too narrow), so slightly more pairs are called strong and fewer are called recombinant; blocks follow Haploview's confidence-interval rule exactly, including its cut-offs inside two-, three- and four-marker blocks (without its 20 kb and 30 kb length limits); more than 95% of informative pairs must be strong (was at least 95%); a VCF indel is skipped as stated; nucleotide tables also accept A/G, A|G and IUPAC codes (heterozygous, set to missing); fractional dosages are set to missing and counted instead of being cut to 0; the black dots for significant pairs are drawn at every size.</b></li>
           <li><time>28 Dec 2026</time><b>The Contact us button at the bottom right now takes you down to the Contact us block at the bottom of the page (lab address and email), instead of opening an email.</b></li>
@@ -2090,7 +2091,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
     <h2>Consortium</h2>
     <p>The <b>International Wheat Trait Discovery Consortium</b> is the group of researchers who check and extend WheatBase. To join, open <b>Contribute</b> and choose <b>Join the consortium</b>.</p>
     <h2>How to cite</h2>
-    <p>Vasistha NK et al. WheatBase: A Trait Discovery Atlas for Wheat (manuscript in preparation). Database release v1.0, December 2026.</p>
+    <p>Vasistha NK et al. WheatBase: A Trait Discovery Atlas for Wheat (manuscript in preparation). Database release v1.0, December 2026. https://wheatbase.org</p>
   </div>
   <div class="panel">
     <h2>Recent changes</h2>
@@ -2113,7 +2114,7 @@ html body #homeFilt label[for="q"] input{width:100%;min-width:230px}
   <div class="foot-grid">
     <div>
       <h4>How to cite</h4>
-      <p class="small cite" id="citeTxt">Vasistha NK et al. WheatBase: A Trait Discovery Atlas for Wheat (manuscript in preparation). Database release v1.0, December 2026.</p>
+      <p class="small cite" id="citeTxt">Vasistha NK et al. WheatBase: A Trait Discovery Atlas for Wheat (manuscript in preparation). Database release v1.0, December 2026. https://wheatbase.org</p>
       <button class="btn" type="button" id="citeCopy">Copy citation</button> <span class="small muted" id="citeMsg" aria-live="polite"></span>
     </div>
     <div>
@@ -3348,7 +3349,7 @@ function gvInit(){
   document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a.glink");if(!a)return;e.preventDefault();e.stopPropagation();gvOpen(a.dataset.gene);},true);
   try{const q=new URLSearchParams(location.search).get("gene");if(q&&/^TraesCS/.test(q))setTimeout(()=>gvOpen(q),300);}catch(e){}
 }
-const GV_SITE="https://neerajvasistha-netize.github.io/WheatBase/";
+const GV_SITE="https://wheatbase.org/";
 const GV_FT={domain:"Domain",family:"Family",homologous_superfamily:"Homologous superfamily",repeat:"Repeat",active_site:"Active site",binding_site:"Binding site",conserved_site:"Conserved site",ptm:"PTM site",site:"Site"};
 function gvDomains(f){const out=[];if(!f)return out;for(const [k,v] of Object.entries(f)){const es=(v&&v.entries)||[];es.forEach(d=>out.push({type:k,tname:GV_FT[k]||k.replace(/_/g," "),name:d.name,desc:d.description,db:d.db,ipr:d.interpro||"",start:+d.start,end:+d.end}));}
   return out.sort((a,b)=>a.start-b.start||b.end-a.end);}
@@ -6670,7 +6671,7 @@ async function exInit(){const s=$("#exSum");if(!s||s.dataset.ok)return;
 (function(){
   const $=q=>document.querySelector(q);
   const ATLAS="WheatBase: A Trait Discovery Atlas for Wheat",REL="Release v1.0",ASM="Chinese Spring v2.1";
-  const SITE="https://neerajvasistha-netize.github.io/WheatBase/";
+  const SITE="https://wheatbase.org/";
   const LAB="Plant Informatics, Department of Genetics and Plant Breeding, Rajiv Gandhi University, Itanagar, Arunachal Pradesh, India";
   const JSPDF="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js";
   const SVG2PDF="https://cdn.jsdelivr.net/npm/svg2pdf.js@2.2.3/dist/svg2pdf.umd.min.js";
@@ -7062,7 +7063,7 @@ const CRE=[["TATA-box","TATAAA","core","Core promoter"],["CAAT-box","CCAAT","cor
  ["GCN4 motif","TGAGTCA","tis","Endosperm expression"],["Prolamin box","TGCAAAG","tis","Seed storage protein"],["RY-element","CATGCATG","tis","Seed specific"],["Root motif","ATATT","tis","Root specific"]];
 const IUP={A:"A",C:"C",G:"G",T:"T",R:"[AG]",Y:"[CT]",N:"[ACGT]",W:"[AT]",S:"[CG]",K:"[GT]",M:"[AC]"};const RCm={A:"T",T:"A",C:"G",G:"C",R:"Y",Y:"R",N:"N",W:"W",S:"S",K:"M",M:"K"};
 const reOf=m=>new RegExp(m.split("").map(c=>IUP[c]).join(""),"g"),rcOf=m=>m.split("").reverse().map(c=>RCm[c]).join("");
-const PR={};async function promLoad(c){if(PR[c])return PR[c];const r=await fetch("gb/prom_"+c+".txt");if(!r.ok)throw new Error(/github\.io$/.test(location.hostname)?"promoter sequences for "+c+" are not available":"Promoter sequences are kept only on the WheatBase website to save space on this page. Open https://neerajvasistha-netize.github.io/WheatBase/ to run the promoter analysis.");const t=await r.text(),i=t.indexOf("\n");const Hd=JSON.parse(t.slice(0,i)),bin=atob(t.slice(i+1).trim()),u=new Uint8Array(bin.length);for(let k=0;k<bin.length;k++)u[k]=bin.charCodeAt(k);Hd.b=u;PR[c]=Hd;return Hd;}
+const PR={};async function promLoad(c){if(PR[c])return PR[c];const r=await fetch("gb/prom_"+c+".txt");if(!r.ok)throw new Error(/(github\.io|wheatbase\.org|workers\.dev|pages\.dev)$/.test(location.hostname)?"promoter sequences for "+c+" are not available":"Promoter sequences are kept only on the WheatBase website to save space on this page. Open https://wheatbase.org/ (or https://neerajvasistha-netize.github.io/WheatBase/) to run the promoter analysis.");const t=await r.text(),i=t.indexOf("\n");const Hd=JSON.parse(t.slice(0,i)),bin=atob(t.slice(i+1).trim()),u=new Uint8Array(bin.length);for(let k=0;k<bin.length;k++)u[k]=bin.charCodeAt(k);Hd.b=u;PR[c]=Hd;return Hd;}
 async function promo(){const out=$("#prmOut");const q=$("#prmQ").value;const ids=[];const re=/TraesCS(\d[ABD])0([23])G(\d+)/g;let m;const G=genesAll();
   while((m=re.exec(q))&&ids.length<20){if(m[2]==="2")ids.push([m[1],+m[3]]);else{const c=m[1];const g=(G.g[c]||[]).find(x=>gid21(c,x)===m[0]);if(g)ids.push([c,g[1]]);}}
   if(!ids.length){out.innerHTML=`<p class="msg err">Enter one or more gene IDs.</p>`;return;}const L=+$("#prmLen").value,grp=$("#prmGrp").value;const E=CRE.filter(e=>!grp||e[2]===grp||(grp==="def"&&e[2]==="def"));out.innerHTML=`<p class="small muted">Loading promoter sequences…</p>`;
@@ -7308,7 +7309,7 @@ document.readyState==="loading"?document.addEventListener("DOMContentLoaded",ini
 <style id="firstcol-nowrap">th:first-child,td:first-child{white-space:nowrap}td.wrap1,th.wrap1{white-space:normal;min-width:180px}</style>
 <script id="firstcol-js">(function(){let q=0;function run(){q=0;document.querySelectorAll("tr>td:first-child:not([data-fc]),tr>th:first-child:not([data-fc])").forEach(c=>{c.setAttribute("data-fc","1");if([...c.childNodes].filter(n=>!(n.nodeType===1&&n.style&&n.style.display==="none")).map(n=>n.textContent||"").join("").trim().length>40)c.classList.add("wrap1")})}new MutationObserver(()=>{if(!q)q=setTimeout(run,150)}).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener("DOMContentLoaded",run);})();</script>
 <style id="hm-hint-css">.hm-hint{display:inline-block;margin:6px 0 4px;padding:6px 10px;border-radius:8px;background:#fff7d6;border:1px solid #e6c65a;color:#4a3b00;font-size:13px}.hm-svg rect[data-k]:hover{stroke:#c9a227;stroke-width:2}</style>
-<script id="website-only-note">(function(){function show(){if(/github\.io$/.test(location.hostname))return;const m=(typeof SEED!=="undefined"&&SEED.missing)||[];if(!m.length||document.getElementById("woNote"))return;const d=document.createElement("div");d.id="woNote";d.style.cssText="margin:8px auto;max-width:1100px;padding:8px 12px;border-radius:8px;background:#fff7d6;border:1px solid #e6c65a;color:#4a3b00;font-size:13px";d.innerHTML="Some newer records are kept only on the WheatBase website because this page has reached its size limit. For the complete atlas open <b>https://neerajvasistha-netize.github.io/WheatBase/</b>.";const s=document.getElementById("stats");(s&&s.parentNode?s.parentNode:document.body).insertBefore(d,s||document.body.firstChild);}document.addEventListener("DOMContentLoaded",()=>setTimeout(show,1500));setTimeout(show,4000);})();</script>
+<script id="website-only-note">(function(){function show(){if(/(github\.io|wheatbase\.org|workers\.dev|pages\.dev)$/.test(location.hostname))return;const m=(typeof SEED!=="undefined"&&SEED.missing)||[];if(!m.length||document.getElementById("woNote"))return;const d=document.createElement("div");d.id="woNote";d.style.cssText="margin:8px auto;max-width:1100px;padding:8px 12px;border-radius:8px;background:#fff7d6;border:1px solid #e6c65a;color:#4a3b00;font-size:13px";d.innerHTML="Some newer records are kept only on the WheatBase website because this page has reached its size limit. For the complete atlas open <b>https://wheatbase.org/</b> (or <b>https://neerajvasistha-netize.github.io/WheatBase/</b>).";const s=document.getElementById("stats");(s&&s.parentNode?s.parentNode:document.body).insertBefore(d,s||document.body.firstChild);}document.addEventListener("DOMContentLoaded",()=>setTimeout(show,1500));setTimeout(show,4000);})();</script>
 <script id="plant-js">
 /* Home: wheat plant with hover panel. Each trait class is assigned to the plant part where it is mainly expressed or measured,
    so every locus is counted once. Rules: web/index.html, curation/home_plant_dec25_2026/README.md */

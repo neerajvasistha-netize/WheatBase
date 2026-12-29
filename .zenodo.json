@@ -14,6 +14,7 @@
   "access_right": "open",
   "language": "eng",
   "related_identifiers": [
-    {"identifier": "https://neerajvasistha-netize.github.io/WheatNHR-Atlas/", "relation": "isSupplementedBy", "resource_type": "other"}
+    {"identifier": "https://wheatbase.org/", "relation": "isSupplementedBy", "resource_type": "other"},
+    {"identifier": "https://neerajvasistha-netize.github.io/WheatBase/", "relation": "isSupplementedBy", "resource_type": "other"}
   ]
 }
