@@ -1,0 +1,187 @@
+id,source,group,table,gene,enzyme,isoform,snp,snp_id,alleles,chrom,durum,bread,freq_whole,freq_durum,name_is,t4,t4_have,expr,annot,was
+DX-08856,DX_WB_B22_1047,carotenoid,Table 2,PSY1,Phytoene synthase 1,,BS00022137_51,IWB6923,A/G,7AL,203.2,-,0.26–0.74,0.12–0.88,SNP name,"{""gene"": ""PSY1"", ""chrom"": ""7AL"", ""yi"": ""9.2***"", ""yi_r2"": ""16.8"", ""ypc"": ""5.2***"", ""ypc_r2"": ""9.9""}",Yellow index; Yellow pigment content,,,
+DX-08857,DX_WB_B22_1047,carotenoid,Table 2,PSY1,Phytoene synthase 1,,BobWhite_c4483_603,IWB3406,A/G,7AL,-,226.1,monomorphic,monomorphic,SNP name,,,,,
+DX-08858,DX_WB_B22_1047,carotenoid,Table 2,PSY1,Phytoene synthase 1,,CAP7_c12398_110,IWB13781,T/G,7BL,200.1,164.2,failed,failed,SNP name,,,,,
+DX-08859,DX_WB_B22_1047,carotenoid,Table 2,PSY1,Phytoene synthase 1,,BS00010747_51,IWB6281,T/G,7BL,200.1,164.2,failed,failed,SNP name,,,,,
+DX-08860,DX_WB_B22_1047,carotenoid,Table 2,PSY1,Phytoene synthase 1,,BS00084631_51,IWB11376,T/G,7DL,-,-,,,SNP name,,,,,
+DX-08861,DX_WB_B22_1047,carotenoid,Table 2,PSY2,Phytoene synthase 2,,BobWhite_c339_247,IWB2660,G/T,5AS,-,15.6,0.83–0.17,0.84–0.16,SNP name,"{""gene"": ""PSY2"", ""chrom"": ""5AS"", ""yi"": ""ns"", ""yi_r2"": """", ""ypc"": ""ns"", ""ypc_r2"": """"}",,,,
+DX-08862,DX_WB_B22_1047,carotenoid,Table 2,PSY2,Phytoene synthase 2,,RAC875_c51670_117,IWB58766,C/T,5AS,-,15.6,0.77–0.23,0.87–0.13,SNP name,"{""gene"": ""PSY2"", ""chrom"": ""5AS"", ""yi"": ""3.7**"", ""yi_r2"": ""5.9"", ""ypc"": ""ns"", ""ypc_r2"": """"}",Yellow index,,,
+DX-08863,DX_WB_B22_1047,carotenoid,Table 2,PSY2,Phytoene synthase 2,,Excalibur_c2922_3416,IWB24805a,C/T,5AS,46.6,15.6,monomorphic,monomorphic,SNP name,,,,,
+DX-08864,DX_WB_B22_1047,carotenoid,Table 2,PSY2,Phytoene synthase 2,,Excalibur_c30273_138,IWB24947,C/T,5BS,-,19.7,0.29–0.71,0.13–0.87,SNP name,"{""gene"": ""PSY2"", ""chrom"": ""5BS"", ""yi"": ""4.7***"", ""yi_r2"": ""7.9"", ""ypc"": ""ns"", ""ypc_r2"": """"}",Yellow index,,,
+DX-08867,DX_WB_B22_1047,carotenoid,Table 2,PSY2,Phytoene synthase 2,,GENE-3207_134,IWB33287,A/G,5BS,-,19.7,failed,failed,Illumina 90K SNP id,,,,,
+DX-08868,DX_WB_B22_1047,carotenoid,Table 2,PSY2,Phytoene synthase 2,,Excalibur_c3948_1315,IWB26051a,C/T,5BS,15.8,19.7,0.43–0.57,0.48–0.52,SNP name,,,,,
+DX-08869,DX_WB_B22_1047,carotenoid,Table 2,PSY2,Phytoene synthase 2,,GENE-3207_174,IWB33288,A/G,5DS,-,-,,,Illumina 90K SNP id,,,,,
+DX-08870,DX_WB_B22_1047,carotenoid,Table 2,PSY3,Phytoene synthase 3,,BS00077855_51,IWB10965a,C/T,5AL,126.8,82.0,0.74–0.26,0.88–0.12,SNP name,,,,,
+DX-08871,DX_WB_B22_1047,carotenoid,Table 2,PDS,Phytoene desaturase,,BobWhite_c3609_361,IWB2819,A/G,4AS,-,-,0.01-0.99,monomorphic,SNP name,,,,,
+DX-08872,DX_WB_B22_1047,carotenoid,Table 2,PDS,Phytoene desaturase,,Tdurum_contig11560_383,IWB67151,C/T,4BL,-,-,monomorphic,monomorphic,SNP name,,,,,
+DX-08873,DX_WB_B22_1047,carotenoid,Table 2,PDS,Phytoene desaturase,,IACX725,IWB36188,A/G,4BL,-,-,monomorphic,monomorphic,Illumina 90K SNP id,,,,,
+DX-08874,DX_WB_B22_1047,carotenoid,Table 2,PDS,Phytoene desaturase,,Ra_c72128_236,IWB52568,A/G,4DL,-,-,,,SNP name,,,,,
+DX-08875,DX_WB_B22_1047,carotenoid,Table 2,ZDS,Zeta-carotene desaturase,,CAP11_c754_335,IWB13046,A/G,2AS,-,-,monomorphic,monomorphic,SNP name,,,,,
+DX-08876,DX_WB_B22_1047,carotenoid,Table 2,ZDS,Zeta-carotene desaturase,,JD_c52783_234,IWB37604,C/T,2BS,-,-,monomorphic,monomorphic,Illumina 90K SNP id,,,,,
+DX-08877,DX_WB_B22_1047,carotenoid,Table 2,ZDS,Zeta-carotene desaturase,,Kukri_c23475_1485,IWB42817,A/G,2BS,-,-,monomorphic,monomorphic,Illumina 90K SNP id,,,,,
+DX-08878,DX_WB_B22_1047,carotenoid,Table 2,ZDS,Zeta-carotene desaturase,,RFL_Contig3540_283,IWB64386,A/C,2BS,-,-,monomorphic,monomorphic,SNP name,,,,,
+DX-08879,DX_WB_B22_1047,carotenoid,Table 2,ZDS,Zeta-carotene desaturase,,Ra_c5594_569,IWB52265,A/G,2DS,-,-,,,SNP name,,,,,
+DX-08880,DX_WB_B22_1047,carotenoid,Table 2,ZDS,Zeta-carotene desaturase,,D_contig22022_580,IWB16076,T/G,2DS,-,-,,,Illumina 90K SNP id,,,,,
+DX-08881,DX_WB_B22_1047,carotenoid,Table 2,CRTISO (CISO),Carotenoid isomerase,,IAAV5931,IWB35115,A/G,1AS,-,66.9,0.98–0.02,monomorphic,Illumina 90K SNP id,,,,,
+DX-08882,DX_WB_B22_1047,carotenoid,Table 2,LYCB (LCYB),Lycopene beta-cyclase,,Excalibur_c9273_1271,IWB29407a,T/C,6DS,-,-,,,SNP name,,,,,
+DX-08883,DX_WB_B22_1047,carotenoid,Table 2,LYCE (LCYE),Lycopene epsilon-cyclase,,wsnp_Ex_c48136_53140385,IWA4009,T/C,3AL,-,85.4,monomorphic,monomorphic,SNP name,,,,,
+DX-08884,DX_WB_B22_1047,carotenoid,Table 2,LYCE (LCYE),Lycopene epsilon-cyclase,,RAC875_c2375_132,IWB55558,A/G,3AL,-,-,monomorphic,,SNP name,,,,,
+DX-08885,DX_WB_B22_1047,carotenoid,Table 2,LYCE (LCYE),Lycopene epsilon-cyclase,,Excalibur_c34554_312,IWB25473a,C/T,3BL,67.2,64.4,0.31–0.69,0.16–0.84,SNP name,,,,,
+DX-08886,DX_WB_B22_1047,carotenoid,Table 2,LYCE (LCYE),Lycopene epsilon-cyclase,,D_contig37716_635,IWB16739,A/G,3DL,-,-,,,Illumina 90K SNP id,,,,,
+DX-08887,DX_WB_B22_1047,carotenoid,Table 2,LYCE (LCYE),Lycopene epsilon-cyclase,,Kukri_c196_184,IWB42160,AC,3DL,-,-,,,Illumina 90K SNP id,,,,,
+DX-08888,DX_WB_B22_1047,carotenoid,Table 2,"BCH1 (CHYB1, HYD1)",Carotenoid β-ring hydroxylase (β-hydroxylase 1),,BobWhite_c34273_67,IWB2683,A/nulli,2AL,133.3,-,0.81–0.19,monomorphic,SNP name,"{""gene"": ""BCH1"", ""chrom"": ""2AL"", ""yi"": ""9.6***"", ""yi_r2"": ""16.00"", ""ypc"": ""6.7***"", ""ypc_r2"": ""12.1""}",Yellow index; Yellow pigment content,,,
+DX-08889,DX_WB_B22_1047,carotenoid,Table 2,"BCH1 (CHYB1, HYD1)",Carotenoid β-ring hydroxylase (β-hydroxylase 1),,Tdurum_contig5114_319,IWB72154a,C/T,2AL,-,112.1,0.51–0.49,0.30–0.70,SNP name,,,,,
+DX-08890,DX_WB_B22_1047,carotenoid,Table 2,"BCH1 (CHYB1, HYD1)",Carotenoid β-ring hydroxylase (β-hydroxylase 1),,RFL_Contig329_957,IWB64290,T/nulli,2BL,-,-,0.90–0.10,monomorphic,SNP name,"{""gene"": ""BCH1"", ""chrom"": ""2BL"", ""yi"": ""ns"", ""yi_r2"": """", ""ypc"": ""4.2**"", ""ypc_r2"": ""7.4""}",Yellow pigment content,,,
+DX-08891,DX_WB_B22_1047,carotenoid,Table 2,"BCH1 (CHYB1, HYD1)",Carotenoid β-ring hydroxylase (β-hydroxylase 1),,RFL_Contig329_877,IWB64289,A/G,2BL,-,-,monomorphic,monomorphic,SNP name,,,,,
+DX-08892,DX_WB_B22_1047,carotenoid,Table 2,"BCH2 (CHYB2, HYD2)",Carotenoid β-ring hydroxylase (β-hydroxylase 2),,Tdurum_contig12547_293,IWB67643,T/C,"4BL, 4DL, 5AL",-,-,monomorphic,monomorphic,SNP name,,,,,
+DX-08893,DX_WB_B22_1047,carotenoid,Table 2,CYP97A3 (LUT5),Carotenoid β-ring hydroxylase (Cytochrome P450-type monooxygenase CYP97A3),,wsnp_JD_c7795_8868122,IWA6182,C/T,6AL,-,138.3,0.04–0.96,0.01–0.99,SNP name,,,,,
+DX-08894,DX_WB_B22_1047,carotenoid,Table 2,CYP97A3 (LUT5),Carotenoid β-ring hydroxylase (Cytochrome P450-type monooxygenase CYP97A3),,wsnp_BF291974A_Ta_2_1,IWA441a,C/T,6AL,122.7,138.0,0.58–0.42,0.55–0.45,SNP name,,,,,
+DX-08895,DX_WB_B22_1047,carotenoid,Table 2,CYP97A3 (LUT5),Carotenoid β-ring hydroxylase (Cytochrome P450-type monooxygenase CYP97A3),,Tdurum_contig569_263,IWB72540,A/G,6BL,145.3,108.9,0.77–0.23,0.75–0.25,SNP name,"{""gene"": ""CYP97A3"", ""chrom"": ""6BL"", ""yi"": ""ns"", ""yi_r2"": """", ""ypc"": ""ns"", ""ypc_r2"": """"}",,,,
+DX-08896,DX_WB_B22_1047,carotenoid,Table 2,CYP97A3 (LUT5),Carotenoid β-ring hydroxylase (Cytochrome P450-type monooxygenase CYP97A3),,CAP11_c816_470,IWB13062a,A/G,6BL,145.3,-,0.54–0.46,0.33–0.67,SNP name,,,,,
+DX-08897,DX_WB_B22_1047,carotenoid,Table 2,CYP97A3 (LUT5),Carotenoid β-ring hydroxylase (Cytochrome P450-type monooxygenase CYP97A3),,GENE-3988_631,IWB33711,A/G,6BL,145.8,-,0.04–0.96,monomorphic,Illumina 90K SNP id,,,,,
+DX-08898,DX_WB_B22_1047,carotenoid,Table 2,CYP97A3 (LUT5),Carotenoid β-ring hydroxylase (Cytochrome P450-type monooxygenase CYP97A3),,BobWhite_c12032_371,IWB293,T/C,6DL,-,133.54,,,SNP name,,,,,
+DX-08899,DX_WB_B22_1047,carotenoid,Table 2,CYP97C1 (LUT1),Carotenoid ε ring -hydroxylase (Cytochrome P450-type monooxygenase CYP97C1),,Kukri_rep_c111979_282,IWB49532,T/C,1AL,-,,,,Illumina 90K SNP id,,,,,
+DX-08900,DX_WB_B22_1047,carotenoid,Table 2,CYP97C1 (LUT1),Carotenoid ε ring -hydroxylase (Cytochrome P450-type monooxygenase CYP97C1),,Excalibur_c29401_543,IWB24832,A/G,1BL,-,,,,SNP name,,,,,
+DX-08901,DX_WB_B22_1047,carotenoid,Table 2,CCD1 (NC5),"(5,6) (5′,6′) (9,10) (9′,10′) carotenoid cleavage dioxygenase",,wsnp_Ex_c6209_10838456,IWB4445,A/G,5AS,-,-,,,SNP name,,,,,
+DX-08902,DX_WB_B22_1047,carotenoid,Table 2,CCD1 (NC5),"(5,6) (5′,6′) (9,10) (9′,10′) carotenoid cleavage dioxygenase",,CAP11_c2357_97,IWB12774,T/C,5BS,-,-,,,SNP name,,,,,
+DX-08903,DX_WB_B22_1047,carotenoid,Table 2,CCD1 (NC5),"(5,6) (5′,6′) (9,10) (9′,10′) carotenoid cleavage dioxygenase",,TA004832-0873,IWB65889,A/G,5BS,0.7,8.7,,,Illumina 90K SNP id,,,,,
+DX-08904,DX_WB_B22_1047,carotenoid,Table 2,CCD1 (NC5),"(5,6) (5′,6′) (9,10) (9′,10′) carotenoid cleavage dioxygenase",,BobWhite_rep_c53718_103,IWB5053,T/C,5DS,-,-,,,SNP name,,,,,
+DX-08905,DX_WB_B22_1047,carotenoid,Table 2,ZEP (ABA1),Zeaxanthin epoxidase,,RAC875_c856_92,IWB60810,A/C,2DL,-,-,,,SNP name,,,,,
+DX-08906,DX_WB_B22_1047,carotenoid,Table 2,ZEP (ABA1),Zeaxanthin epoxidase,,CAP7_c4349_243,IWB14103,A/G,2DL,-,-,,,SNP name,,,,,
+DX-08907,DX_WB_B22_1047,carotenoid,Table 2,ZEP (ABA1),Zeaxanthin epoxidase,,D_GBF1XID01ASYXD_209,IWB18346,A/G,2DL,-,-,,,Illumina 90K SNP id,,,,,
+DX-08908,DX_WB_B22_1047,carotenoid,Table 2,VDE,Violaxanthin de-epoxidase,,wsnp_Ex_c11728_18862431,IWA1533,A/G,2AL,-,-,0.87–0.13,monomorphic,SNP name,"{""gene"": ""VDE"", ""chrom"": ""2AL"", ""yi"": ""9.4***"", ""yi_r2"": ""15.8"", ""ypc"": ""6.7***"", ""ypc_r2"": ""12.1""}",Yellow index; Yellow pigment content,,,
+DX-08909,DX_WB_B22_1047,carotenoid,Table 2,VDE,Violaxanthin de-epoxidase,,wsnp_Ex_rep_c69465_68405569,IWA5610,C/T,2BL,-,99.8,0.08–0.92,0.02–0.98,SNP name,,,,,
+DX-08910,DX_WB_B22_1047,carotenoid,Table 2,VDE,Violaxanthin de-epoxidase,,wsnp_Ex_c39862_47046812,IWA3696,C/T,2BL,-,99.6,0.01–0.99,monomorphic,SNP name,,,,,
+DX-08911,DX_WB_B22_1047,carotenoid,Table 2,VDE,Violaxanthin de-epoxidase,,wsnp_Ex_c9805_16183499,IWA4965a,C/T,2BL,94.2,99.8,0.07–0.93,0.02–0.98,SNP name,,,,,
+DX-08912,DX_WB_B22_1047,carotenoid,Table 2,VDE,Violaxanthin de-epoxidase,,Kukri_c52435_163,IWB46254,A/G,2BL,-,-,monomorphic,monomorphic,Illumina 90K SNP id,,,,,
+DX-08913,DX_WB_B22_1047,carotenoid,Table 2,NCED4 (CCD4),9-cis-epoxycarotenoid dioxigenase 4,,wsnp_RFL_Contig4424_5193532,IWA8592a,C/T,6AL,62.8,82.4,0.24–0.76,0.07–0.93,SNP name,,,,,
+DX-08914,DX_WB_B22_1047,carotenoid,Table 2,NCED4 (CCD4),9-cis-epoxycarotenoid dioxigenase 4,,CAP11_c4654_171,IWB12893,A/G,6DL,-,-,,,SNP name,,,,,
+DX-08915,DX_WB_B22_1047,carotenoid,Table 2,NCED9 (NC2; CCD9),9-cis-epoxycarotenoid dioxigenase,,CAP11_c5699_107,IWB12966,T/C,6DL,-,-,,,SNP name,,,,,
+DX-08916,DX_WB_B22_1047,carotenoid,Table 2,NCED9 (NC2; CCD9),9-cis-epoxycarotenoid dioxigenase,,CAP7_c6372_329,IWB14194,A/G,6DL,-,-,,,SNP name,,,,,
+DX-08917,DX_WB_B22_1047,carotenoid,Table 2,ABA2 (SDR),Short-chain alcohol dehydrogenase,,Tdurum_contig13608_72,IWB68029,T/G,5AL,-,-,failed,failed,SNP name,,,,,
+DX-08918,DX_WB_B22_1047,carotenoid,Table 2,ABA2 (SDR),Short-chain alcohol dehydrogenase,,RFL_Contig4520_749,IWB64707,A/G,5BL,157.5,137.1,0.70–0.30,0.54–0.46,SNP name,"{""gene"": ""ABA2"", ""chrom"": ""5BL"", ""yi"": ""9.2***"", ""yi_r2"": ""16.3"", ""ypc"": ""7.7***"", ""ypc_r2"": ""14.8""}",Yellow index; Yellow pigment content,,,
+DX-08919,DX_WB_B22_1047,carotenoid,Table 2,ABA2 (SDR),Short-chain alcohol dehydrogenase,,Tdurum_contig13608_195,IWB68027,T/C,5DL,-,-,,,SNP name,,,,,
+DX-08920,DX_WB_B22_1047,carotenoid,Table 2,AAO3,Abscisic aldehyde oxidase,,RAC875_c64451_465,IWB59875,C/T,7AL,180.3,-,0.76–0.24,0.70–0.30,SNP name,"{""gene"": ""AAO3"", ""chrom"": ""7AL"", ""yi"": ""3.8**"", ""yi_r2"": ""6.5"", ""ypc"": ""ns"", ""ypc_r2"": """"}",Yellow index,,,
+DX-08921,DX_WB_B22_1047,carotenoid,Table 2,AAO3,Abscisic aldehyde oxidase,,Kukri_c5789_1029,IWB46699,T/C,7AL,180.3,-,failed,failed,Illumina 90K SNP id,,,,,
+DX-08922,DX_WB_B22_1047,carotenoid,Table 2,AAO3,Abscisic aldehyde oxidase,,Ku_c5789_1180,IWB39660,G/T,7BL,155.7,120.8,0.37–0.63,0.24–0.76,SNP name,"{""gene"": ""AAO3"", ""chrom"": ""7BL"", ""yi"": ""3.8**"", ""yi_r2"": ""6.4"", ""ypc"": ""ns"", ""ypc_r2"": """"}",Yellow index,,,
+DX-08923,DX_WB_B22_1047,carotenoid,Table 2,AAO3,Abscisic aldehyde oxidase,,Excalibur_rep_c112889_341,IWB30603,A/G,7DL,-,184.18,,,SNP name,,,,,
+DX-08925,DX_WB_B22_1047,carotenoid,Table 4,PSY2,Phytoene synthase 2,,BobWhite_c339_247,IWB2660,G/T,5AS,-,15.6,0.83–0.17,0.84–0.16,Illumina 90K SNP id,"{""gene"": ""PSY2"", ""chrom"": ""5AS"", ""yi"": ""ns"", ""yi_r2"": """", ""ypc"": ""ns"", ""ypc_r2"": """"}",,,,
+DX-08930,DX_WB_B22_1047,carotenoid,Table 4,CYP97A3 (LUT5),Carotenoid β-ring hydroxylase (Cytochrome P450-type monooxygenase CYP97A3),,Tdurum_contig569_263,IWB72540,A/G,6BL,145.3,108.9,0.77–0.23,0.75–0.25,Illumina 90K SNP id,"{""gene"": ""CYP97A3"", ""chrom"": ""6BL"", ""yi"": ""ns"", ""yi_r2"": """", ""ypc"": ""ns"", ""ypc_r2"": """"}",,,,
+EXB076395,EX_10_3389_FPLS_2016_01032,starch,Table S5,ADP-glucose pyrophosphorylase (AGPase),,AGPase LS,Kukri_rep_c97759_353,,,"1AL, 1BL, 1DL",,,,,marker,,,,,
+EXB076402,EX_10_3389_FPLS_2016_01032,starch,Table S5,Soluble starch synthase (SSS),,SS Ⅱ,Excalibur_rep_c109103_188,,,"1AL, 1BL, 1DL",,,,,marker,,,,,
+EXB076403,EX_10_3389_FPLS_2016_01032,starch,Table S5,Soluble starch synthase (SSS),,SS Ⅱ,Ex_c10469_1388,,,"1AL, 1BL, 1DL",,,,,marker,,,,,
+EXB076407,EX_10_3389_FPLS_2016_01032,starch,Table S5,Soluble starch synthase (SSS),,SS Ⅳ,RAC875_c24234_199,,,"1AL, 1BL, 1DL",,,,,marker,,,,,
+EXB076408,EX_10_3389_FPLS_2016_01032,starch,Table S5,Soluble starch synthase (SSS),,SS Ⅳ,Ra_c24234_181,,,"1AL, 1BL, 1DL",,,,,marker,,,,,
+EXB076422,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 2,Kukri_rep_c101946_496,,,"1AL, 1BL, 1DL",,,,,marker,,,,,
+EXB076423,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 2,JD_c4769_531,,,"1AL, 1BL, 1DL",,,,,marker,,,,,
+EXB076457,EX_10_3389_FPLS_2016_01032,starch,Table S5,Rice starch regulator (TaRSR1),,,RAC875_c89908_105,,,"1AS, 1BS, 1DS",,,,,gene name (first marker of the gene row),,,,,
+EXB076458,EX_10_3389_FPLS_2016_01032,starch,Table S5,Rice starch regulator (TaRSR1),,,Kukri_c40439_366,,,"1AS, 1BS, 1DS",,,,,marker,,,,,
+EXB076459,EX_10_3389_FPLS_2016_01032,starch,Table S5,SPA (OsbZIP58),,,BS00050882_51,,,"1AL, 1BL, 1DL",,,,,gene name (first marker of the gene row),,,,,
+EXB076396,EX_10_3389_FPLS_2016_01032,starch,Table S5,Granule-bound starch synthase (GBSS),,GBSS Ⅱ,Tdurum_contig44075_1141,,,"2AL, 2BL, 2DL",,,,,gene name (first marker of the gene row),,,,,
+EXB076397,EX_10_3389_FPLS_2016_01032,starch,Table S5,Granule-bound starch synthase (GBSS),,GBSS Ⅱ,RAC875_rep_c70705_84,,,"2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076398,EX_10_3389_FPLS_2016_01032,starch,Table S5,Granule-bound starch synthase (GBSS),,GBSS Ⅱ,RAC875_rep_c69892_151,,,"2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076404,EX_10_3389_FPLS_2016_01032,starch,Table S5,Soluble starch synthase (SSS),,SS Ⅲ,wsnp_Ex_rep_c69692_68647924,,,"2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076411,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅱ,wsnp_Ku_rep_c69876_69364477,,,"2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076412,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅱ,wsnp_Ex_rep_c68599_67447880,,,"2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076413,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅱ,IAAV5656,,,"2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076414,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅱ,wsnp_Ex_rep_c68599_67447926,,,"2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076415,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅱ,wsnp_Ex_rep_c66800_65171198,,,"2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076416,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅱ,IAAV5669,,,"2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076448,EX_10_3389_FPLS_2016_01032,starch,Table S5,Disproportionating enzyme (DPE),,,Kukri_rep_c101462_172,,,"2AS, 2BS, 2DS",,,,,gene name (first marker of the gene row),,,,,
+EXB076449,EX_10_3389_FPLS_2016_01032,starch,Table S5,Disproportionating enzyme (DPE),,,RAC875_c1220_153,,,"2AS, 2BS, 2DS",,,,,marker,,,,,
+EXB076450,EX_10_3389_FPLS_2016_01032,starch,Table S5,Disproportionating enzyme (DPE),,,RAC875_c57419_319,,,"2AS, 2BS, 2DS",,,,,marker,,,,,
+EXB076451,EX_10_3389_FPLS_2016_01032,starch,Table S5,β-Amylase (BMY),,,RAC875_c18908_144,,,"2AS, 2BS, 2DS",,,,,gene name (first marker of the gene row),,,,,
+EXB076452,EX_10_3389_FPLS_2016_01032,starch,Table S5,β-Amylase (BMY),,,Kukri_s117600_90,,,"2AS, 2BS, 2DS",,,,,marker,,,,,
+EXB076453,EX_10_3389_FPLS_2016_01032,starch,Table S5,β-Amylase (BMY),,,Excalibur_rep_c73324_369,,,"2AS, 2BS, 2DS",,,,,marker,,,,,
+EXB076445,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starh phosphorylase (Pho),,Pho 2,wsnp_Ra_c21364_30746475,,,"3AL, 3B, 3DL",,,,,marker,,,,,
+EXB076446,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starh phosphorylase (Pho),,Pho 2,RAC875_c83597_86,,,"3AL, 3B, 3DL",,,,,marker,,,,,
+EXB076447,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starh phosphorylase (Pho),,Pho 2,RAC875_c44986_1396,,,"3AL, 3B, 3DL",,,,,marker,,,,,
+EXB076454,EX_10_3389_FPLS_2016_01032,starch,Table S5,Triose phosphate translocator (TPT),,,IACX5725,,,"3AS, 3B, 3DS",,,,,gene name (first marker of the gene row),,,,,
+EXB076455,EX_10_3389_FPLS_2016_01032,starch,Table S5,Triose phosphate translocator (TPT),,,JD_c14897_71,,,"3AS, 3B, 3DS",,,,,marker,,,,,
+EXB076405,EX_10_3389_FPLS_2016_01032,starch,Table S5,Soluble starch synthase (SSS),,SS Ⅲ,wsnp_Ex_c12922_20472434,,,"3B, 2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076406,EX_10_3389_FPLS_2016_01032,starch,Table S5,Soluble starch synthase (SSS),,SS Ⅲ,wsnp_Ex_c12922_20473104,,,"3B, 2AL, 2BL, 2DL",,,,,marker,,,,,
+EXB076456,EX_10_3389_FPLS_2016_01032,starch,Table S5,Sucrose transporter (SUT),,,BobWhite_c22549_401,,,"4AS, 4BL, 4DL",,,,,gene name (first marker of the gene row),,,,,
+EXB076424,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 3,wsnp_Ex_rep_c66900_65313836,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076425,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 3,wsnp_Ex_rep_c66900_65314012,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076426,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 3,wsnp_Ra_c57838_59796310,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076427,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 3,wsnp_Ra_c57838_59796220,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076428,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 3,RAC875_rep_c113184_428,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076429,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 3,Ra_c66628_801,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076430,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 3,Kukri_rep_c80794_53,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076438,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starh phosphorylase (Pho),,Pho 1,wsnp_Ra_c20970_30293227,,,"5AL, 5BL, 5DL",,,,,gene name (first marker of the gene row),,,,,
+EXB076439,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starh phosphorylase (Pho),,Pho 1,IAAV8463,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076440,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starh phosphorylase (Pho),,Pho 1,wsnp_Ra_c20970_30293078,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076441,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starh phosphorylase (Pho),,Pho 1,wsnp_Ex_c12048_19288999,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076442,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starh phosphorylase (Pho),,Pho 1,IAAV2219,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076443,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starh phosphorylase (Pho),,Pho 1,IAAV2160,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076444,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starh phosphorylase (Pho),,Pho 1,RAC875_c50755_244,,,"5AL, 5BL, 5DL",,,,,marker,,,,,
+EXB076393,EX_10_3389_FPLS_2016_01032,starch,Table S5,ADP-glucose pyrophosphorylase (AGPase),,AGPase SS,Ra_c29510_956,,,"7AS, 7BS, 7DS",,,,,gene name (first marker of the gene row),,,,,
+EXB076394,EX_10_3389_FPLS_2016_01032,starch,Table S5,ADP-glucose pyrophosphorylase (AGPase),,AGPase SS,Kukri_c29654_420,,,"7AS, 7BS, 7DS",,,,,marker,,,,,
+EXB076399,EX_10_3389_FPLS_2016_01032,starch,Table S5,Soluble starch synthase (SSS),,SS Ⅰ,JD_c2395_759,,,"7AS, 7BS, 7DS",,,,,gene name (first marker of the gene row),,,,,
+EXB076400,EX_10_3389_FPLS_2016_01032,starch,Table S5,Soluble starch synthase (SSS),,SS Ⅰ,JG_c4828_358,,,"7AS, 7BS, 7DS",,,,,marker,,,,,
+EXB076401,EX_10_3389_FPLS_2016_01032,starch,Table S5,Soluble starch synthase (SSS),,SS Ⅰ,BS00091891_51,,,"7AS, 7BS, 7DS",,,,,marker,,,,,
+EXB076409,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅰ,wsnp_Ex_c16577_25095267,,,"7AL, 7BL, 7DL",,,,,gene name (first marker of the gene row),,,,,
+EXB076410,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅰ,IACX7421,,,"7AL, 7BL, 7DL",,,,,marker,,,,,
+EXB076417,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅲ,Ra_c17771_1740,,,"7AL, 7BL, 7DL",,,,,marker,,,,,
+EXB076418,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅲ,Ku_c11655_1866,,,"7AL, 7BL, 7DL",,,,,marker,,,,,
+EXB076419,EX_10_3389_FPLS_2016_01032,starch,Table S5,Starch-branching enzyme (SBE),,SBE Ⅲ,D_contig26339_350,,,"7AL, 7BL, 7DL",,,,,marker,,,,,
+EXB076420,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 1,RAC875_c1473_396,,,"7AS, 7BS, 7DS",,,,,gene name (first marker of the gene row),,,,,
+EXB076421,EX_10_3389_FPLS_2016_01032,starch,Table S5,Isoamylase (ISA),,ISA 1,JD_c27929_738,,,"7AS, 7BS, 7DS",,,,,marker,,,,,
+EXB076431,EX_10_3389_FPLS_2016_01032,starch,Table S5,Pulllulanase (PUL),,PUL,wsnp_Ex_c5939_10417052,,,"7AS, 7BS, 7DS",,,,,gene name (first marker of the gene row),,,,,
+EXB076432,EX_10_3389_FPLS_2016_01032,starch,Table S5,Pulllulanase (PUL),,PUL,wsnp_Ra_rep_c69620_67130107,,,"7AS, 7BS, 7DS",,,,,marker,,,,,
+EXB076433,EX_10_3389_FPLS_2016_01032,starch,Table S5,Pulllulanase (PUL),,PUL,wsnp_Ex_c24376_33619527,,,"7AS, 7BS, 7DS",,,,,marker,,,,,
+EXB076434,EX_10_3389_FPLS_2016_01032,starch,Table S5,Pulllulanase (PUL),,PUL,IACX8453,,,"7AS, 7BS, 7DS",,,,,marker,,,,,
+EXB076435,EX_10_3389_FPLS_2016_01032,starch,Table S5,Pulllulanase (PUL),,PUL,RAC875_c19943_2198,,,"7AS, 7BS, 7DS",,,,,marker,,,,,
+EXB076436,EX_10_3389_FPLS_2016_01032,starch,Table S5,Pulllulanase (PUL),,PUL,RAC875_c19943_2021,,,"7AS, 7BS, 7DS",,,,,marker,,,,,
+EXB076437,EX_10_3389_FPLS_2016_01032,starch,Table S5,Pulllulanase (PUL),,PUL,Ex_c7274_2114,,,"7AS, 7BS, 7DS",,,,,marker,,,,,
+EXB075879,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G009500,,,,,,,,,,,,,,"[""1.91579303359221"", ""0"", ""0"", ""0"", ""0.375611612393089""]",,Grain quality
+EXB075880,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G009800,,,,,,,,,,,,,,"[""0"", ""0"", ""0"", ""0.232242007505892"", ""0""]",,Grain quality
+EXB075881,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G009900,,,,,,,,,,,,,,"[""0"", ""0"", ""0"", ""0"", ""9.52665409313455""]",Low molecular weight glutenin subunit,GlutoPeak peak maximum time (PMT)
+EXB075882,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G010000,,,,,,,,,,,,,,"[""2.0728140053307"", ""2.39564506270052"", ""1.94045049959514"", ""2.6749513345115"", ""1.61331358203996""]",,Grain quality
+EXB075883,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G010200,,,,,,,,,,,,,,"[""1.01464213698804"", ""1.37121230469223"", ""0"", ""2.58114794582454"", ""1.43504046262434""]",,Grain quality
+EXB075884,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G010400,,,,,,,,,,,,,,"[""3.9492298649202"", ""3.39850246741045"", ""2.77457413108642"", ""3.79486290257335"", ""3.60637984423866""]",,Grain quality
+EXB075885,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G010500,,,,,,,,,,,,,,"[""4.70248763074383"", ""4.50304761218649"", ""3.5787443285328"", ""4.42061938448659"", ""3.91984743156408""]",,Grain quality
+EXB075886,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G010700,,,,,,,,,,,,,,"[""2.18944822331222"", ""2.1790566200061"", ""1.37270791457414"", ""2.63345446069271"", ""1.64070166672724""]",,Grain quality
+EXB075887,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G010800,,,,,,,,,,,,,,"[""3.51498004562064"", ""0.459473062735913"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075888,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G011100,,,,,,,,,,,,,,"[""3.12575027527206"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075889,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G011200,,,,,,,,,,,,,,"[""0.413422400149362"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075890,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G011400,,,,,,,,,,,,,,"[""0"", ""0"", ""0"", ""3.72765185237045"", ""0""]",,Grain quality
+EXB075891,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G011500,,,,,,,,,,,,,,"[""0"", ""0"", ""0"", ""3.97618947524778"", ""5.31081875805795""]",Isocitrate dehydrogenase subunit,Grain quality
+EXB075892,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G011600,,,,,,,,,,,,,,"[""0.648936293751288"", ""0.83311002947316"", ""0.497677080013507"", ""1.34076923510746"", ""0.42587497308469""]",,Grain quality
+EXB075893,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G011700,,,,,,,,,,,,,,"[""4.65692705541511"", ""3.65246165625692"", ""3.18755997787789"", ""2.82239351041648"", ""0.374045587885087""]",,Grain quality
+EXB075894,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G011800,,,,,,,,,,,,,,"[""0.260963052935157"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075895,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G011900,,,,,,,,,,,,,,"[""0"", ""0"", ""0"", ""0"", ""2.11589392963396""]",,Grain quality
+EXB075896,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G012000,,,,,,,,,,,,,,"[""2.52638728817854"", ""4.63527942114681"", ""2.54949450083033"", ""2.52745073235049"", ""5.02523806461935""]",Defensin,Grain quality
+EXB075897,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G012100,,,,,,,,,,,,,,"[""0"", ""0"", ""0"", ""0"", ""6.66484237895536""]",Defensin,Grain quality
+EXB075898,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G012300,,,,,,,,,,,,,,"[""0"", ""0"", ""0.769985659691518"", ""0"", ""0""]",,Grain quality
+EXB075899,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G012500,,,,,,,,,,,,,,"[""0"", ""0"", ""0.408988962276998"", ""0"", ""0""]",,Grain quality
+EXB075900,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G012600,,,,,,,,,,,,,,"[""1.14486931967366"", ""2.24455881373574"", ""3.13258369696311"", ""3.22301748810858"", ""1.67004681666422""]",,Grain quality
+EXB075901,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G013000,,,,,,,,,,,,,,"[""3.85646951951882"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075902,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G013100,,,,,,,,,,,,,,"[""2.62941218948504"", ""3.02523673554706"", ""1.66065203807138"", ""3.45630764570243"", ""2.12726535108052""]",,Grain quality
+EXB075903,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G013200,,,,,,,,,,,,,,"[""5.54541860744182"", ""5.06816847390361"", ""4.36925009806616"", ""4.93260060037037"", ""5.11492986052897""]",Ras-like protein,Grain quality
+EXB075904,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G013300,,,,,,,,,,,,,,"[""3.59966156331336"", ""2.88923859060476"", ""2.09164257648187"", ""3.47012380170166"", ""1.87430254259984""]",,Grain quality
+EXB075905,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G013500,,,,,,,,,,,,,,"[""1.81576599956919"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075906,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G013600,,,,,,,,,,,,,,"[""3.17475794073081"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075907,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G014500,,,,,,,,,,,,,,"[""0.170792708532448"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075908,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G014600,,,,,,,,,,,,,,"[""0"", ""0.255289223083684"", ""0"", ""0.933139512959675"", ""0""]",,Grain quality
+EXB075909,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G015100,,,,,,,,,,,,,,"[""0.781491840852653"", ""0"", ""0"", ""0"", ""10.822864787623""]",Low molecular weight glutenin subunit,Grain quality
+EXB075910,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G015400,,,,,,,,,,,,,,"[""0"", ""0"", ""2.38959067293376"", ""0.975640701690719"", ""0""]",,Grain quality
+EXB075911,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G015500,,,,,,,,,,,,,,"[""0.283739868693513"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075912,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G015800,,,,,,,,,,,,,,"[""0.600140799739355"", ""1.66215323045041"", ""0.717832787656789"", ""1.45779852568717"", ""0""]",,Grain quality
+EXB075913,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G015900,,,,,,,,,,,,,,"[""0"", ""1.40801778767026"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075914,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G016500,,,,,,,,,,,,,,"[""3.58750107234923"", ""3.54750597124722"", ""2.50759381152694"", ""3.75034209370003"", ""2.15460869890287""]",,Grain quality
+EXB075915,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G016600,,,,,,,,,,,,,,"[""1.95992881821616"", ""2.15793595347962"", ""1.45179939600865"", ""2.65339354921326"", ""1.23685674896191""]",,Grain quality
+EXB075916,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G016700,,,,,,,,,,,,,,"[""1.34877535820454"", ""2.25530131020847"", ""0.513551382984506"", ""0"", ""0""]",,Grain quality
+EXB075917,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G016900,,,,,,,,,,,,,,"[""1.30605123573919"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075918,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G017500,,,,,,,,,,,,,,"[""2.41006833456379"", ""2.80183189466138"", ""1.66950282168845"", ""0"", ""0""]",,Grain quality
+EXB075919,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G017600,,,,,,,,,,,,,,"[""1.45677636651177"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075920,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G017700,,,,,,,,,,,,,,"[""0"", ""0"", ""2.56050256924167"", ""0"", ""0""]",,Grain quality
+EXB075921,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G017800,,,,,,,,,,,,,,"[""0"", ""0"", ""1.75730565416338"", ""0"", ""0""]",,Grain quality
+EXB075922,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G017900,,,,,,,,,,,,,,"[""0"", ""0.780828284190205"", ""3.03518546321822"", ""0.337642594595237"", ""0""]",,Grain quality
+EXB075923,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G018000,,,,,,,,,,,,,,"[""0"", ""0"", ""0.865944343497845"", ""0"", ""0""]",,Grain quality
+EXB075924,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G018100,,,,,,,,,,,,,,"[""0"", ""0"", ""0"", ""2.85430101523799"", ""0""]",,Grain quality
+EXB075925,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G018200,,,,,,,,,,,,,,"[""2.08542239000044"", ""2.24610705097481"", ""1.77877769074598"", ""2.89092751089495"", ""2.33346810164043""]",,Grain quality
+EXB075926,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G018300,,,,,,,,,,,,,,"[""6.09778213457772"", ""6.41299430152121"", ""5.65522921340693"", ""5.98491246996593"", ""4.89528072542588""]",V-type proton ATPase proteolipid subunit,Grain quality
+EXB075927,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G018400,,,,,,,,,,,,,,"[""1.35423680285342"", ""1.42606790846174"", ""0.751999222838642"", ""1.5306267986519"", ""1.18499506345081""]",,Grain quality
+EXB075928,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G018700,,,,,,,,,,,,,,"[""2.79637279125532"", ""0"", ""0"", ""0"", ""0""]",,Grain quality
+EXB075929,EX_10_3389_FPLS_2020_611605,1ds,Supplementary Table 10,TraesCS1D02G019000,,,,,,,,,,,,,,"[""0"", ""0"", ""2.36061884457055"", ""0"", ""0""]",,Grain quality
