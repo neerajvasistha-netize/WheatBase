@@ -1,0 +1,554 @@
+Atlas id,Source,Locus,Class (unchanged),Why it stays
+DX-07100,DX_WB_B5_0222,AX-108,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+DX-07703,DX_WB_B25_1185,TraesCS1A02G212900,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07704,DX_WB_B25_1185,TraesCS1B02G226400,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07705,DX_WB_B25_1185,TraesCS2A02G525500,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07706,DX_WB_B25_1185,TraesCS2B02G333600,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07707,DX_WB_B25_1185,TraesCS2B02G555400,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07712,DX_WB_B25_1185,TraesCS4A02G009400,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07714,DX_WB_B25_1185,TraesCS4B02G037700,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07715,DX_WB_B25_1185,TraesCS4B02G037800,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07716,DX_WB_B25_1185,TraesCS4B02G037900,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07717,DX_WB_B25_1185,TraesCS4B02G295200,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07718,DX_WB_B25_1185,TraesCS4D02G035100,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07719,DX_WB_B25_1185,TraesCS4D02G294100,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07725,DX_WB_B25_1185,TraesCS5B02G006500,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07726,DX_WB_B25_1185,TraesCS5D02G041100,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07728,DX_WB_B25_1185,TraesCS5D02G513100,Grain quality,"the remaining 15 Lpx genes of Table 1 are family members found by annotation only (verification method Annotation), with no SNP or trait"
+DX-07769,DX_WB_B28_1368,Excalibur_c4709_576,Grain quality,"the flour whiteness and colour SNPs are shared by several traits (whiteness, L*, a*, b*, dough sheet colour) and the record carries no trait"
+DX-07770,DX_WB_B28_1368,BS00000020_51,Grain quality,"the flour whiteness and colour SNPs are shared by several traits (whiteness, L*, a*, b*, dough sheet colour) and the record carries no trait"
+DX-07771,DX_WB_B28_1368,BS00000020_51,Grain quality,"the flour whiteness and colour SNPs are shared by several traits (whiteness, L*, a*, b*, dough sheet colour) and the record carries no trait"
+DX-07772,DX_WB_B28_1368,TraesCS5D01G004300,Grain quality,"the flour whiteness and colour SNPs are shared by several traits (whiteness, L*, a*, b*, dough sheet colour) and the record carries no trait"
+DX-07773,DX_WB_B28_1368,Excalibur_c4709_576,Grain quality,"the flour whiteness and colour SNPs are shared by several traits (whiteness, L*, a*, b*, dough sheet colour) and the record carries no trait"
+DX-07775,DX_WB_B28_1368,TraesCS5A01G003800,Grain quality,"the flour whiteness and colour SNPs are shared by several traits (whiteness, L*, a*, b*, dough sheet colour) and the record carries no trait"
+DX-07776,DX_WB_B28_1368,TraesCS6A01G241200,Grain quality,"the flour whiteness and colour SNPs are shared by several traits (whiteness, L*, a*, b*, dough sheet colour) and the record carries no trait"
+DX-08158,DX_WB_B31_1483,AX-109,Grain quality,"record names are truncated marker prefixes (AX-109, AX-110, AX-111) with no PVE or table row to match, and the chromosomes do not agree with the QTL listed in the paper"
+DX-08162,DX_WB_B31_1483,AX-111,Grain quality,"record names are truncated marker prefixes (AX-109, AX-110, AX-111) with no PVE or table row to match, and the chromosomes do not agree with the QTL listed in the paper"
+DX-08164,DX_WB_B31_1483,AX-109,Grain quality,"record names are truncated marker prefixes (AX-109, AX-110, AX-111) with no PVE or table row to match, and the chromosomes do not agree with the QTL listed in the paper"
+DX-08167,DX_WB_B31_1483,AX-109,Grain quality,"record names are truncated marker prefixes (AX-109, AX-110, AX-111) with no PVE or table row to match, and the chromosomes do not agree with the QTL listed in the paper"
+DX-08169,DX_WB_B31_1483,AX-110,Grain quality,"record names are truncated marker prefixes (AX-109, AX-110, AX-111) with no PVE or table row to match, and the chromosomes do not agree with the QTL listed in the paper"
+DX-08181,DX_WB_B31_1483,AX-111,Grain quality,"record names are truncated marker prefixes (AX-109, AX-110, AX-111) with no PVE or table row to match, and the chromosomes do not agree with the QTL listed in the paper"
+DX-08195,DX_WB_B31_1483,AX-111,Grain quality,"record names are truncated marker prefixes (AX-109, AX-110, AX-111) with no PVE or table row to match, and the chromosomes do not agree with the QTL listed in the paper"
+DX-08201,DX_WB_B31_1483,AX-110,Grain quality,"record names are truncated marker prefixes (AX-109, AX-110, AX-111) with no PVE or table row to match, and the chromosomes do not agree with the QTL listed in the paper"
+DX-08202,DX_WB_B31_1483,AX-109,Grain quality,"record names are truncated marker prefixes (AX-109, AX-110, AX-111) with no PVE or table row to match, and the chromosomes do not agree with the QTL listed in the paper"
+DX-08671,DX_WB_B15_0724,TraesCS7B02G170900,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+DX-08726,DX_WB_B16_0756,Ra_c34214_1320,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08727,DX_WB_B16_0756,Excalibur_c34913_743,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08728,DX_WB_B16_0756,wsnp_Ex_rep_c105551_89940311,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08729,DX_WB_B16_0756,Excalibur_c114791_328,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08730,DX_WB_B16_0756,RAC875_c47463_231,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08731,DX_WB_B16_0756,RAC875_c47137_112,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08732,DX_WB_B16_0756,IWB65774,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08733,DX_WB_B16_0756,wsnp_BE445113A_Ta_2_2,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08734,DX_WB_B16_0756,RFL_Contig3919_1348,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08735,DX_WB_B16_0756,BobWhite_c43135_397,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08736,DX_WB_B16_0756,BobWhite_c43135_397,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08737,DX_WB_B16_0756,tplb0021f23_738,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08738,DX_WB_B16_0756,tplb0021f23_305,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08739,DX_WB_B16_0756,RFL_Contig3495_534,Grain quality,Table 2 SNPs in phenylpropanoid genes with no trait per record
+DX-08793,DX_WB_B16_0764,wsnp_Ex_c6209_10838456,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+DX-08856,DX_WB_B22_1047,BS00022137_51,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08857,DX_WB_B22_1047,BobWhite_c4483_603,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08858,DX_WB_B22_1047,CAP7_c12398_110,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08859,DX_WB_B22_1047,BS00010747_51,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08860,DX_WB_B22_1047,BS00084631_51,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08861,DX_WB_B22_1047,BobWhite_c339_247,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08862,DX_WB_B22_1047,RAC875_c51670_117,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08863,DX_WB_B22_1047,Excalibur_c2922_3416,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08864,DX_WB_B22_1047,Excalibur_c30273_138,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08867,DX_WB_B22_1047,IWB33287,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08868,DX_WB_B22_1047,Excalibur_c3948_1315,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08869,DX_WB_B22_1047,IWB33288,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08870,DX_WB_B22_1047,BS00077855_51,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08871,DX_WB_B22_1047,BobWhite_c3609_361,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08872,DX_WB_B22_1047,Tdurum_contig11560_383,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08873,DX_WB_B22_1047,IWB36188,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08874,DX_WB_B22_1047,Ra_c72128_236,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08875,DX_WB_B22_1047,CAP11_c754_335,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08876,DX_WB_B22_1047,IWB37604,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08877,DX_WB_B22_1047,IWB42817,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08878,DX_WB_B22_1047,RFL_Contig3540_283,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08879,DX_WB_B22_1047,Ra_c5594_569,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08880,DX_WB_B22_1047,IWB16076,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08881,DX_WB_B22_1047,IWB35115,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08882,DX_WB_B22_1047,Excalibur_c9273_1271,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08883,DX_WB_B22_1047,wsnp_Ex_c48136_53140385,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08884,DX_WB_B22_1047,RAC875_c2375_132,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08885,DX_WB_B22_1047,Excalibur_c34554_312,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08886,DX_WB_B22_1047,IWB16739,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08887,DX_WB_B22_1047,IWB42160,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08888,DX_WB_B22_1047,BobWhite_c34273_67,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08889,DX_WB_B22_1047,Tdurum_contig5114_319,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08890,DX_WB_B22_1047,RFL_Contig329_957,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08891,DX_WB_B22_1047,RFL_Contig329_877,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08892,DX_WB_B22_1047,Tdurum_contig12547_293,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08893,DX_WB_B22_1047,wsnp_JD_c7795_8868122,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08894,DX_WB_B22_1047,wsnp_BF291974A_Ta_2_1,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08895,DX_WB_B22_1047,Tdurum_contig569_263,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08896,DX_WB_B22_1047,CAP11_c816_470,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08897,DX_WB_B22_1047,IWB33711,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08898,DX_WB_B22_1047,BobWhite_c12032_371,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08899,DX_WB_B22_1047,IWB49532,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08900,DX_WB_B22_1047,Excalibur_c29401_543,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08901,DX_WB_B22_1047,wsnp_Ex_c6209_10838456,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08902,DX_WB_B22_1047,CAP11_c2357_97,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08903,DX_WB_B22_1047,IWB65889,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08904,DX_WB_B22_1047,BobWhite_rep_c53718_103,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08905,DX_WB_B22_1047,RAC875_c856_92,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08906,DX_WB_B22_1047,CAP7_c4349_243,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08907,DX_WB_B22_1047,IWB18346,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08908,DX_WB_B22_1047,wsnp_Ex_c11728_18862431,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08909,DX_WB_B22_1047,wsnp_Ex_rep_c69465_68405569,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08910,DX_WB_B22_1047,wsnp_Ex_c39862_47046812,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08911,DX_WB_B22_1047,wsnp_Ex_c9805_16183499,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08912,DX_WB_B22_1047,IWB46254,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08913,DX_WB_B22_1047,wsnp_RFL_Contig4424_5193532,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08914,DX_WB_B22_1047,CAP11_c4654_171,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08915,DX_WB_B22_1047,CAP11_c5699_107,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08916,DX_WB_B22_1047,CAP7_c6372_329,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08917,DX_WB_B22_1047,Tdurum_contig13608_72,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08918,DX_WB_B22_1047,RFL_Contig4520_749,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08919,DX_WB_B22_1047,Tdurum_contig13608_195,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08920,DX_WB_B22_1047,RAC875_c64451_465,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08921,DX_WB_B22_1047,IWB46699,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08922,DX_WB_B22_1047,Ku_c5789_1180,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08923,DX_WB_B22_1047,Excalibur_rep_c112889_341,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08925,DX_WB_B22_1047,IWB2660,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-08930,DX_WB_B22_1047,IWB72540,Grain quality,SNP listed in Table 2 (chromosome localisation of the carotenoid genes) with no trait; the two Table 4 SNPs IWB2660 and IWB72540 are not significant for either trait
+DX-11117,DX_WB_B4_0182,QKa.sau-6A.2,Grain area and shape,no source text on file; the QTL name QKa.sau-6A.2 gives no trait that the paper confirms
+EXB064627,EX_0299_MARKER_TRAIT_ASSOCIATION_ANALYSIS_FOR_HEADI,Xgwm194,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB064625,EX_0299_MARKER_TRAIT_ASSOCIATION_ANALYSIS_FOR_HEADI,6A,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB064626,EX_0299_MARKER_TRAIT_ASSOCIATION_ANALYSIS_FOR_HEADI,6A,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB064628,EX_0299_MARKER_TRAIT_ASSOCIATION_ANALYSIS_FOR_HEADI,6A,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072843,EX_0476_USE_OF_RECOMBINANT_SUBSTITUTION_LINES_FOR_G,1A,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072841,EX_0476_USE_OF_RECOMBINANT_SUBSTITUTION_LINES_FOR_G,1B,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072842,EX_0476_USE_OF_RECOMBINANT_SUBSTITUTION_LINES_FOR_G,1D,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB084952,EX_0548_GENETIC_MAPPING_OF_THE_GENE_AFFECTING_POLYP,Xgwm312,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072926,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,to,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072927,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,respectively,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072928,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,somes,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072931,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,on,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072933,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,Probe,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072929,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,total,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072932,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,"Previously,",Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB072930,EX_0567_SATURATION_MAPPING_OF_A_GENE_RICH_RECOMBINA,to,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB076614,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,4BL,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB076617,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,4BL,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB076612,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,4DL,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB076615,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,4DL,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB076618,EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,4DL,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB083540,EX_0975_QTL_ANALYSIS_OF_BREAD_MAKING_QUALITY_IN_WHE,3B,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB083541,EX_0975_QTL_ANALYSIS_OF_BREAD_MAKING_QUALITY_IN_WHE,6A,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB084826,EX_10_1002_AGG2_70299,S7B_693925926,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB084654,EX_10_1002_JSF2_192,QTLs,Grain quality,"EXB084654 is a text fragment of the extraction, not a locus of Table 2"
+EXB087035,EX_10_1002_TPG2_20492,TaSL1,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB081511,EX_10_1002_TPG2_20514,7D_625368658,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB077572,EX_10_1007_S00122_002_1044_8,Xgwm261*,Grain quality,the QTL are named by marker only and the table lists many traits; no single trait per record could be matched
+EXB077555,EX_10_1007_S00122_002_1044_8,Xglk556,Grain quality,the QTL are named by marker only and the table lists many traits; no single trait per record could be matched
+EXB077539,EX_10_1007_S00122_002_1044_8,XksuD2,Grain quality,the QTL are named by marker only and the table lists many traits; no single trait per record could be matched
+EXB080009,EX_10_1007_S00122_003_1411_0,amp45,Grain quality,"amphiphilic protein spots mapped to chromosomes (amp45, Q9ZS41); protein loci, not a quality trait"
+EXB080010,EX_10_1007_S00122_003_1411_0,Q9ZS41,Grain quality,"amphiphilic protein spots mapped to chromosomes (amp45, Q9ZS41); protein loci, not a quality trait"
+EXB080011,EX_10_1007_S00122_003_1411_0,precisely,Grain quality,"amphiphilic protein spots mapped to chromosomes (amp45, Q9ZS41); protein loci, not a quality trait"
+EXB080001,EX_10_1007_S00122_005_0073_5,1A,Grain quality,row of the map-construction table (number of alleles per chromosome); the paper prints no trait for it
+EXB080002,EX_10_1007_S00122_005_0073_5,1B,Grain quality,row of the map-construction table (number of alleles per chromosome); the paper prints no trait for it
+EXB080003,EX_10_1007_S00122_005_0073_5,1D,Grain quality,row of the map-construction table (number of alleles per chromosome); the paper prints no trait for it
+EXB080004,EX_10_1007_S00122_005_0073_5,5A,Grain quality,row of the map-construction table (number of alleles per chromosome); the paper prints no trait for it
+EXB080005,EX_10_1007_S00122_005_0073_5,5B,Grain quality,row of the map-construction table (number of alleles per chromosome); the paper prints no trait for it
+EXB080006,EX_10_1007_S00122_005_0073_5,5D,Grain quality,row of the map-construction table (number of alleles per chromosome); the paper prints no trait for it
+EXB076466,EX_10_1007_S00122_015_2580_3,4,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076485,EX_10_1007_S00122_015_2580_3,12,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076467,EX_10_1007_S00122_015_2580_3,7,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076475,EX_10_1007_S00122_015_2580_3,16,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076480,EX_10_1007_S00122_015_2580_3,10,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076468,EX_10_1007_S00122_015_2580_3,25,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076481,EX_10_1007_S00122_015_2580_3,4,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076486,EX_10_1007_S00122_015_2580_3,7,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076469,EX_10_1007_S00122_015_2580_3,5,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076476,EX_10_1007_S00122_015_2580_3,11,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076487,EX_10_1007_S00122_015_2580_3,4,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076488,EX_10_1007_S00122_015_2580_3,2,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076489,EX_10_1007_S00122_015_2580_3,6,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076470,EX_10_1007_S00122_015_2580_3,7,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076490,EX_10_1007_S00122_015_2580_3,5,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076477,EX_10_1007_S00122_015_2580_3,6,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076478,EX_10_1007_S00122_015_2580_3,14,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076471,EX_10_1007_S00122_015_2580_3,4,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076479,EX_10_1007_S00122_015_2580_3,11,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076482,EX_10_1007_S00122_015_2580_3,13,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076491,EX_10_1007_S00122_015_2580_3,4,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076472,EX_10_1007_S00122_015_2580_3,17,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076483,EX_10_1007_S00122_015_2580_3,8,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076473,EX_10_1007_S00122_015_2580_3,7,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076484,EX_10_1007_S00122_015_2580_3,4,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076492,EX_10_1007_S00122_015_2580_3,3,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076493,EX_10_1007_S00122_015_2580_3,9,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB076474,EX_10_1007_S00122_015_2580_3,3,Grain quality,"regions of skewed allele frequency (segregation distortion, MOESM3); not a trait locus"
+EXB063714,EX_10_1007_S10709_009_9351_5,tromeric,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB084976,EX_10_1007_S11032_011_9600_Z,Xwmc630b,Grain quality,record chromosomes do not match the marker intervals in the paper (Xwmc630b-Xwmc453 is on 2A); no trait per record
+EXB084975,EX_10_1007_S11032_011_9600_Z,Xwmc630b,Grain quality,record chromosomes do not match the marker intervals in the paper (Xwmc630b-Xwmc453 is on 2A); no trait per record
+EXB084974,EX_10_1007_S11032_011_9600_Z,Xwmc630b,Grain quality,record chromosomes do not match the marker intervals in the paper (Xwmc630b-Xwmc453 is on 2A); no trait per record
+EXB084977,EX_10_1007_S11032_011_9600_Z,Xgwm372c,Grain quality,record chromosomes do not match the marker intervals in the paper (Xwmc630b-Xwmc453 is on 2A); no trait per record
+EXB036666,EX_10_1007_S11032_012_9817_5,2D,Grain quality,meta-QTL clusters of two traits (grain protein concentration and grain yield) in Table 4; a locus is not one trait
+EXB036667,EX_10_1007_S11032_012_9817_5,wPt-5125;,Grain quality,meta-QTL clusters of two traits (grain protein concentration and grain yield) in Table 4; a locus is not one trait
+EXB036668,EX_10_1007_S11032_012_9817_5,wPt-7934;,Grain quality,meta-QTL clusters of two traits (grain protein concentration and grain yield) in Table 4; a locus is not one trait
+EXB036669,EX_10_1007_S11032_012_9817_5,wPt-3727,Grain quality,meta-QTL clusters of two traits (grain protein concentration and grain yield) in Table 4; a locus is not one trait
+EXB038867,EX_10_1007_S11033_022_08036_2,quality,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB084917,EX_10_1007_S11816_014_0337_0,Xwmc179,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB084918,EX_10_1007_S11816_014_0337_0,Xwmc505,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB085508,EX_10_1007_S12041_016_0731_1,Kukri_c47259_416,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB081463,EX_10_1016_J_CPB_2025_100483,AX−,Grain quality,"record names are broken table fragments (AX-, QTL), so rows could not be matched to protein or colour traits"
+EXB081467,EX_10_1016_J_CPB_2025_100483,AX−,Grain quality,"record names are broken table fragments (AX-, QTL), so rows could not be matched to protein or colour traits"
+EXB081472,EX_10_1016_J_CPB_2025_100483,"QTL),",Grain quality,"record names are broken table fragments (AX-, QTL), so rows could not be matched to protein or colour traits"
+EXB081476,EX_10_1016_J_CPB_2025_100483,A,Grain quality,"record names are broken table fragments (AX-, QTL), so rows could not be matched to protein or colour traits"
+EXB081474,EX_10_1016_J_CPB_2025_100483,"A,",Grain quality,"record names are broken table fragments (AX-, QTL), so rows could not be matched to protein or colour traits"
+EXB081477,EX_10_1016_J_CPB_2025_100483,on,Grain quality,"record names are broken table fragments (AX-, QTL), so rows could not be matched to protein or colour traits"
+EXB080880,EX_10_1016_J_ENVEXPBOT_2008_11_004,QCut.ipk-5B,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB074240,EX_10_1016_J_GENE_2024_148277,physical,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB074242,EX_10_1016_J_GENE_2024_148277,dv4,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB080947,EX_10_1016_J_JCS_2004_03_001,2001,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB080943,EX_10_1016_J_JCS_2004_03_001,2001,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB080948,EX_10_1016_J_JCS_2004_03_001,2001,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB080945,EX_10_1016_J_JCS_2004_03_001,2001,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB043690,EX_10_1016_J_JCS_2024_103956,1128213|F|0-15:A>G-15:A>G,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB084544,EX_10_1016_S1002_0160_21,qSC2D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB084548,EX_10_1016_S1002_0160_21,qWGC2D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB084541,EX_10_1016_S1002_0160_21,qGPC4D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB084542,EX_10_1016_S1002_0160_21,qGPC4D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB084545,EX_10_1016_S1002_0160_21,qSC4D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB084546,EX_10_1016_S1002_0160_21,qSC4D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB084549,EX_10_1016_S1002_0160_21,qWGC4D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB084550,EX_10_1016_S1002_0160_21,qWGC4D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB084543,EX_10_1016_S1002_0160_21,qGPC6D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB084547,EX_10_1016_S1002_0160_21,qSC6D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB084551,EX_10_1016_S1002_0160_21,qWGC6D,Grain quality,"truncated DOI points at an unrelated paper; the qSC, qWGC and qGPC loci could not be tied to a source text"
+EXB085274,EX_10_1017_S1479262116000265,Xgwm157,Grain quality,iron and zinc associations are merged under the same markers; the element per record could not be matched
+EXB085275,EX_10_1017_S1479262116000265,Xgwm102,Grain quality,iron and zinc associations are merged under the same markers; the element per record could not be matched
+EXB084059,EX_10_1017_S1479262120000192,2D,Grain quality,"root and day-length QTL paper; the record has a chromosome and a PVE only, so no trait could be matched"
+EXB084061,EX_10_1017_S1479262120000192,2D,Grain quality,"root and day-length QTL paper; the record has a chromosome and a PVE only, so no trait could be matched"
+EXB084063,EX_10_1017_S1479262120000192,2D,Grain quality,"root and day-length QTL paper; the record has a chromosome and a PVE only, so no trait could be matched"
+EXB084065,EX_10_1017_S1479262120000192,2D,Grain quality,"root and day-length QTL paper; the record has a chromosome and a PVE only, so no trait could be matched"
+EXB084069,EX_10_1017_S1479262120000192,2D,Grain quality,"root and day-length QTL paper; the record has a chromosome and a PVE only, so no trait could be matched"
+EXB081642,EX_10_1038_S41598_022_22607_0,rs52301,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB061805,EX_10_1038_S41598_024_66903_3,QCTTS.iari-,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB080962,EX_10_1111_J_1601_5223_1994_00131_X,6D,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB085505,EX_10_1111_PBI_13335,Excalibur_rep_c92684_578,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB080796,EX_10_1139_G2012_028,mosome,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB077519,EX_10_1146_ANNUREV_ARPLANT_56_032604_144301,0.01,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB077525,EX_10_1186_1471_2164_11_727,Region,Grain quality,regions of elevated FST overlapping flowering time QTL (Table 5); not a grain quality trait
+EXB077526,EX_10_1186_1471_2164_11_727,Region,Grain quality,regions of elevated FST overlapping flowering time QTL (Table 5); not a grain quality trait
+EXB077527,EX_10_1186_1471_2164_11_727,Region,Grain quality,regions of elevated FST overlapping flowering time QTL (Table 5); not a grain quality trait
+EXB077528,EX_10_1186_1471_2164_11_727,Region,Grain quality,regions of elevated FST overlapping flowering time QTL (Table 5); not a grain quality trait
+EXB077529,EX_10_1186_1471_2164_11_727,QTL,Grain quality,regions of elevated FST overlapping flowering time QTL (Table 5); not a grain quality trait
+EXB072883,EX_10_1186_GB_2013_14_6_R64,1BL11-0.23-0.32,Grain quality,"rows of the 1BL physical map (BAC contigs), not a trait"
+EXB072884,EX_10_1186_GB_2013_14_6_R64,1BL6-0.32-0.47,Grain quality,"rows of the 1BL physical map (BAC contigs), not a trait"
+EXB072885,EX_10_1186_GB_2013_14_6_R64,1BL14-0.61-0.69,Grain quality,"rows of the 1BL physical map (BAC contigs), not a trait"
+EXB072886,EX_10_1186_GB_2013_14_6_R64,1BL2-0.69-0.74,Grain quality,"rows of the 1BL physical map (BAC contigs), not a trait"
+EXB072887,EX_10_1186_GB_2013_14_6_R64,1BL8-0.74-0.85,Grain quality,"rows of the 1BL physical map (BAC contigs), not a trait"
+EXB072888,EX_10_1186_GB_2013_14_6_R64,1BL3-0.85-0.89,Grain quality,"rows of the 1BL physical map (BAC contigs), not a trait"
+EXB072889,EX_10_1186_GB_2013_14_6_R64,1BL4-0.89-1.00,Grain quality,"rows of the 1BL physical map (BAC contigs), not a trait"
+EXB076878,EX_10_1186_S12870_024_05005_8,mosomes,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB058974,EX_10_1186_S12870_026_08475_0,"35,725",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058975,EX_10_1186_S12870_026_08475_0,"41,050",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058976,EX_10_1186_S12870_026_08475_0,"36,450",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058977,EX_10_1186_S12870_026_08475_0,"44,350",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058978,EX_10_1186_S12870_026_08475_0,"30,300",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058979,EX_10_1186_S12870_026_08475_0,40950,Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058980,EX_10_1186_S12870_026_08475_0,"25,700",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058981,EX_10_1186_S12870_026_08475_0,"19,950",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058982,EX_10_1186_S12870_026_08475_0,"37,400",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058983,EX_10_1186_S12870_026_08475_0,"45,800",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058984,EX_10_1186_S12870_026_08475_0,"31,400",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058985,EX_10_1186_S12870_026_08475_0,"37,000",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058986,EX_10_1186_S12870_026_08475_0,"41,700",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB058987,EX_10_1186_S12870_026_08475_0,"30,950",Grain quality,"rows are SNP counts and lengths per chromosome, not trait loci"
+EXB009576,EX_10_1371_JOURNAL,wPt6122,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009577,EX_10_1371_JOURNAL,wPt2847,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009579,EX_10_1371_JOURNAL,wPt667984,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009580,EX_10_1371_JOURNAL,wPt4801,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009612,EX_10_1371_JOURNAL,wPt3177,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009588,EX_10_1371_JOURNAL,wPt733835,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009589,EX_10_1371_JOURNAL,wPt665749,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009603,EX_10_1371_JOURNAL,wPt733835,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009613,EX_10_1371_JOURNAL,wPt733835,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009590,EX_10_1371_JOURNAL,wPt744943,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009584,EX_10_1371_JOURNAL,wPt8072,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009585,EX_10_1371_JOURNAL,wPt7305,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009608,EX_10_1371_JOURNAL,wPt7305,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009591,EX_10_1371_JOURNAL,wPt668044,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009582,EX_10_1371_JOURNAL,wPt3327,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009592,EX_10_1371_JOURNAL,wPt743847,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009593,EX_10_1371_JOURNAL,wPt667746,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009594,EX_10_1371_JOURNAL,wPt5261,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009595,EX_10_1371_JOURNAL,wPt740798,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009609,EX_10_1371_JOURNAL,rPt7987,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009610,EX_10_1371_JOURNAL,wPt4487,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009583,EX_10_1371_JOURNAL,wPt2607,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009605,EX_10_1371_JOURNAL,wPt3076,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009611,EX_10_1371_JOURNAL,wPt3076,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009614,EX_10_1371_JOURNAL,wPt1482,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009586,EX_10_1371_JOURNAL,wPt667413,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009581,EX_10_1371_JOURNAL,wPt3524,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009596,EX_10_1371_JOURNAL,wPt734157,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009597,EX_10_1371_JOURNAL,wPt741290,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009598,EX_10_1371_JOURNAL,wPt0228,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009599,EX_10_1371_JOURNAL,wPt732125,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009587,EX_10_1371_JOURNAL,wPt6674,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009578,EX_10_1371_JOURNAL,wPt5892,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009600,EX_10_1371_JOURNAL,wPt2883,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009601,EX_10_1371_JOURNAL,wPt744866,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009602,EX_10_1371_JOURNAL,wPt663992,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009604,EX_10_1371_JOURNAL,wPt742908,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009606,EX_10_1371_JOURNAL,wPt742908,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB009607,EX_10_1371_JOURNAL,wPt744477,Grain quality,"the text on file for this truncated DOI is the brittle rachis paper, which does not contain these markers; the true source paper could not be identified"
+EXB081539,EX_10_1371_JOURNAL_PONE_0166577,on,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB030788,EX_10_2135_CROPSCI2001_4141275X,type,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB080875,EX_10_2135_CROPSCI2003_6440,1D,Grain quality,"the six records are chromosome rows of a table of tested and resistant lines for wheat curl mite resistance, not trait loci, and there is no wheat curl mite class"
+EXB080876,EX_10_2135_CROPSCI2003_6440,2D,Grain quality,"the six records are chromosome rows of a table of tested and resistant lines for wheat curl mite resistance, not trait loci, and there is no wheat curl mite class"
+EXB080877,EX_10_2135_CROPSCI2003_6440,4D,Grain quality,"the six records are chromosome rows of a table of tested and resistant lines for wheat curl mite resistance, not trait loci, and there is no wheat curl mite class"
+EXB080874,EX_10_2135_CROPSCI2003_6440,KS96WGRC40,Grain quality,"the six records are chromosome rows of a table of tested and resistant lines for wheat curl mite resistance, not trait loci, and there is no wheat curl mite class"
+EXB080878,EX_10_2135_CROPSCI2003_6440,6D,Grain quality,"the six records are chromosome rows of a table of tested and resistant lines for wheat curl mite resistance, not trait loci, and there is no wheat curl mite class"
+EXB080879,EX_10_2135_CROPSCI2003_6440,7D,Grain quality,"the six records are chromosome rows of a table of tested and resistant lines for wheat curl mite resistance, not trait loci, and there is no wheat curl mite class"
+EXB077435,EX_10_2135_CROPSCI2013_09_0601,4,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077436,EX_10_2135_CROPSCI2013_09_0601,3,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077437,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077438,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077439,EX_10_2135_CROPSCI2013_09_0601,2,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077440,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077441,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077442,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077443,EX_10_2135_CROPSCI2013_09_0601,3+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077444,EX_10_2135_CROPSCI2013_09_0601,10+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077445,EX_10_2135_CROPSCI2013_09_0601,2+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077446,EX_10_2135_CROPSCI2013_09_0601,3,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077447,EX_10_2135_CROPSCI2013_09_0601,2-,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077448,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077449,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077450,EX_10_2135_CROPSCI2013_09_0601,2,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077451,EX_10_2135_CROPSCI2013_09_0601,3,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077452,EX_10_2135_CROPSCI2013_09_0601,3,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077453,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077454,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077455,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077456,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077457,EX_10_2135_CROPSCI2013_09_0601,2,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077458,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077459,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077460,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077461,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077462,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077463,EX_10_2135_CROPSCI2013_09_0601,2,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077464,EX_10_2135_CROPSCI2013_09_0601,4+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077465,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077466,EX_10_2135_CROPSCI2013_09_0601,4,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077467,EX_10_2135_CROPSCI2013_09_0601,3,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077468,EX_10_2135_CROPSCI2013_09_0601,6,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077469,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077470,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077471,EX_10_2135_CROPSCI2013_09_0601,2,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077472,EX_10_2135_CROPSCI2013_09_0601,7,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077473,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077474,EX_10_2135_CROPSCI2013_09_0601,2+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077475,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077476,EX_10_2135_CROPSCI2013_09_0601,3,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077477,EX_10_2135_CROPSCI2013_09_0601,3+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077478,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077479,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077480,EX_10_2135_CROPSCI2013_09_0601,2,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077481,EX_10_2135_CROPSCI2013_09_0601,7,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077482,EX_10_2135_CROPSCI2013_09_0601,"1+,1-",Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077483,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077484,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077485,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077486,EX_10_2135_CROPSCI2013_09_0601,6,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077487,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077488,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077489,EX_10_2135_CROPSCI2013_09_0601,2,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077490,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077491,EX_10_2135_CROPSCI2013_09_0601,1,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB077492,EX_10_2135_CROPSCI2013_09_0601,1+,Grain quality,"regions with significant allele-frequency change 1808-1950 vs 1999 (Table S1); a selection signal, not a trait locus"
+EXB061899,EX_10_24925_TURJAF_V11I6_1148_1160_6088,wmc262-bp236,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB084852,EX_10_29252_JABR_05_03_02,Xbarc80,Grain quality,"markers only (Xbarc80, Xbarc200, Xgwm577); the trait per marker could not be matched"
+EXB084851,EX_10_29252_JABR_05_03_02,Xbarc200,Grain quality,"markers only (Xbarc80, Xbarc200, Xgwm577); the trait per marker could not be matched"
+EXB084853,EX_10_29252_JABR_05_03_02,Quality,Grain quality,"markers only (Xbarc80, Xbarc200, Xgwm577); the trait per marker could not be matched"
+EXB084850,EX_10_29252_JABR_05_03_02,Xgwm577,Grain quality,"markers only (Xbarc80, Xbarc200, Xgwm577); the trait per marker could not be matched"
+EXB083189,EX_10_3389_FPLS_2015_00743,IAAV1930,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB076395,EX_10_3389_FPLS_2016_01032,Kukri_rep_c97759_353,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076402,EX_10_3389_FPLS_2016_01032,Excalibur_rep_c109103_188,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076403,EX_10_3389_FPLS_2016_01032,Ex_c10469_1388,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076407,EX_10_3389_FPLS_2016_01032,RAC875_c24234_199,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076408,EX_10_3389_FPLS_2016_01032,Ra_c24234_181,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076422,EX_10_3389_FPLS_2016_01032,Kukri_rep_c101946_496,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076423,EX_10_3389_FPLS_2016_01032,JD_c4769_531,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076457,EX_10_3389_FPLS_2016_01032,Rice starch regulator (TaRSR1),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076458,EX_10_3389_FPLS_2016_01032,Kukri_c40439_366,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076459,EX_10_3389_FPLS_2016_01032,SPA (OsbZIP58),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076396,EX_10_3389_FPLS_2016_01032,Granule-bound starch synthase (GBSS),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076397,EX_10_3389_FPLS_2016_01032,RAC875_rep_c70705_84,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076398,EX_10_3389_FPLS_2016_01032,RAC875_rep_c69892_151,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076404,EX_10_3389_FPLS_2016_01032,wsnp_Ex_rep_c69692_68647924,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076411,EX_10_3389_FPLS_2016_01032,wsnp_Ku_rep_c69876_69364477,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076412,EX_10_3389_FPLS_2016_01032,wsnp_Ex_rep_c68599_67447880,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076413,EX_10_3389_FPLS_2016_01032,IAAV5656,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076414,EX_10_3389_FPLS_2016_01032,wsnp_Ex_rep_c68599_67447926,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076415,EX_10_3389_FPLS_2016_01032,wsnp_Ex_rep_c66800_65171198,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076416,EX_10_3389_FPLS_2016_01032,IAAV5669,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076448,EX_10_3389_FPLS_2016_01032,Disproportionating enzyme (DPE),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076449,EX_10_3389_FPLS_2016_01032,RAC875_c1220_153,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076450,EX_10_3389_FPLS_2016_01032,RAC875_c57419_319,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076451,EX_10_3389_FPLS_2016_01032,β-Amylase (BMY),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076452,EX_10_3389_FPLS_2016_01032,Kukri_s117600_90,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076453,EX_10_3389_FPLS_2016_01032,Excalibur_rep_c73324_369,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076445,EX_10_3389_FPLS_2016_01032,wsnp_Ra_c21364_30746475,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076446,EX_10_3389_FPLS_2016_01032,RAC875_c83597_86,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076447,EX_10_3389_FPLS_2016_01032,RAC875_c44986_1396,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076454,EX_10_3389_FPLS_2016_01032,Triose phosphate translocator (TPT),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076455,EX_10_3389_FPLS_2016_01032,JD_c14897_71,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076405,EX_10_3389_FPLS_2016_01032,wsnp_Ex_c12922_20472434,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076406,EX_10_3389_FPLS_2016_01032,wsnp_Ex_c12922_20473104,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076456,EX_10_3389_FPLS_2016_01032,Sucrose transporter (SUT),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076424,EX_10_3389_FPLS_2016_01032,wsnp_Ex_rep_c66900_65313836,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076425,EX_10_3389_FPLS_2016_01032,wsnp_Ex_rep_c66900_65314012,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076426,EX_10_3389_FPLS_2016_01032,wsnp_Ra_c57838_59796310,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076427,EX_10_3389_FPLS_2016_01032,wsnp_Ra_c57838_59796220,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076428,EX_10_3389_FPLS_2016_01032,RAC875_rep_c113184_428,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076429,EX_10_3389_FPLS_2016_01032,Ra_c66628_801,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076430,EX_10_3389_FPLS_2016_01032,Kukri_rep_c80794_53,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076438,EX_10_3389_FPLS_2016_01032,Starh phosphorylase (Pho),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076439,EX_10_3389_FPLS_2016_01032,IAAV8463,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076440,EX_10_3389_FPLS_2016_01032,wsnp_Ra_c20970_30293078,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076441,EX_10_3389_FPLS_2016_01032,wsnp_Ex_c12048_19288999,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076442,EX_10_3389_FPLS_2016_01032,IAAV2219,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076443,EX_10_3389_FPLS_2016_01032,IAAV2160,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076444,EX_10_3389_FPLS_2016_01032,RAC875_c50755_244,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076393,EX_10_3389_FPLS_2016_01032,ADP-glucose pyrophosphorylase (AGPase),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076394,EX_10_3389_FPLS_2016_01032,Kukri_c29654_420,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076399,EX_10_3389_FPLS_2016_01032,Soluble starch synthase (SSS),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076400,EX_10_3389_FPLS_2016_01032,JG_c4828_358,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076401,EX_10_3389_FPLS_2016_01032,BS00091891_51,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076409,EX_10_3389_FPLS_2016_01032,Starch-branching enzyme (SBE),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076410,EX_10_3389_FPLS_2016_01032,IACX7421,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076417,EX_10_3389_FPLS_2016_01032,Ra_c17771_1740,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076418,EX_10_3389_FPLS_2016_01032,Ku_c11655_1866,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076419,EX_10_3389_FPLS_2016_01032,D_contig26339_350,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076420,EX_10_3389_FPLS_2016_01032,Isoamylase (ISA),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076421,EX_10_3389_FPLS_2016_01032,JD_c27929_738,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076431,EX_10_3389_FPLS_2016_01032,Pulllulanase (PUL),Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076432,EX_10_3389_FPLS_2016_01032,wsnp_Ra_rep_c69620_67130107,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076433,EX_10_3389_FPLS_2016_01032,wsnp_Ex_c24376_33619527,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076434,EX_10_3389_FPLS_2016_01032,IACX8453,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076435,EX_10_3389_FPLS_2016_01032,RAC875_c19943_2198,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076436,EX_10_3389_FPLS_2016_01032,RAC875_c19943_2021,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB076437,EX_10_3389_FPLS_2016_01032,Ex_c7274_2114,Grain quality,"marker or gene of the starch-synthesis gene list (Table S5, SNP markers retrieved from functional genes); the paper attaches no trait to it"
+EXB081531,EX_10_3389_FPLS_2018_01136,D1a,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB075879,EX_10_3389_FPLS_2020_611605,TraesCS1D02G009500,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075880,EX_10_3389_FPLS_2020_611605,TraesCS1D02G009800,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075882,EX_10_3389_FPLS_2020_611605,TraesCS1D02G010000,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075883,EX_10_3389_FPLS_2020_611605,TraesCS1D02G010200,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075884,EX_10_3389_FPLS_2020_611605,TraesCS1D02G010400,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075885,EX_10_3389_FPLS_2020_611605,TraesCS1D02G010500,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075886,EX_10_3389_FPLS_2020_611605,TraesCS1D02G010700,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075887,EX_10_3389_FPLS_2020_611605,TraesCS1D02G010800,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075888,EX_10_3389_FPLS_2020_611605,TraesCS1D02G011100,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075889,EX_10_3389_FPLS_2020_611605,TraesCS1D02G011200,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075890,EX_10_3389_FPLS_2020_611605,TraesCS1D02G011400,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075891,EX_10_3389_FPLS_2020_611605,TraesCS1D02G011500,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075892,EX_10_3389_FPLS_2020_611605,TraesCS1D02G011600,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075893,EX_10_3389_FPLS_2020_611605,TraesCS1D02G011700,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075894,EX_10_3389_FPLS_2020_611605,TraesCS1D02G011800,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075895,EX_10_3389_FPLS_2020_611605,TraesCS1D02G011900,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075896,EX_10_3389_FPLS_2020_611605,TraesCS1D02G012000,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075897,EX_10_3389_FPLS_2020_611605,TraesCS1D02G012100,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075898,EX_10_3389_FPLS_2020_611605,TraesCS1D02G012300,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075899,EX_10_3389_FPLS_2020_611605,TraesCS1D02G012500,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075900,EX_10_3389_FPLS_2020_611605,TraesCS1D02G012600,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075901,EX_10_3389_FPLS_2020_611605,TraesCS1D02G013000,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075902,EX_10_3389_FPLS_2020_611605,TraesCS1D02G013100,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075903,EX_10_3389_FPLS_2020_611605,TraesCS1D02G013200,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075904,EX_10_3389_FPLS_2020_611605,TraesCS1D02G013300,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075905,EX_10_3389_FPLS_2020_611605,TraesCS1D02G013500,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075906,EX_10_3389_FPLS_2020_611605,TraesCS1D02G013600,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075907,EX_10_3389_FPLS_2020_611605,TraesCS1D02G014500,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075908,EX_10_3389_FPLS_2020_611605,TraesCS1D02G014600,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075909,EX_10_3389_FPLS_2020_611605,TraesCS1D02G015100,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075910,EX_10_3389_FPLS_2020_611605,TraesCS1D02G015400,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075911,EX_10_3389_FPLS_2020_611605,TraesCS1D02G015500,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075912,EX_10_3389_FPLS_2020_611605,TraesCS1D02G015800,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075913,EX_10_3389_FPLS_2020_611605,TraesCS1D02G015900,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075914,EX_10_3389_FPLS_2020_611605,TraesCS1D02G016500,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075915,EX_10_3389_FPLS_2020_611605,TraesCS1D02G016600,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075916,EX_10_3389_FPLS_2020_611605,TraesCS1D02G016700,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075917,EX_10_3389_FPLS_2020_611605,TraesCS1D02G016900,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075918,EX_10_3389_FPLS_2020_611605,TraesCS1D02G017500,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075919,EX_10_3389_FPLS_2020_611605,TraesCS1D02G017600,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075920,EX_10_3389_FPLS_2020_611605,TraesCS1D02G017700,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075921,EX_10_3389_FPLS_2020_611605,TraesCS1D02G017800,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075922,EX_10_3389_FPLS_2020_611605,TraesCS1D02G017900,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075923,EX_10_3389_FPLS_2020_611605,TraesCS1D02G018000,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075924,EX_10_3389_FPLS_2020_611605,TraesCS1D02G018100,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075925,EX_10_3389_FPLS_2020_611605,TraesCS1D02G018200,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075926,EX_10_3389_FPLS_2020_611605,TraesCS1D02G018300,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075927,EX_10_3389_FPLS_2020_611605,TraesCS1D02G018400,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075928,EX_10_3389_FPLS_2020_611605,TraesCS1D02G018700,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075929,EX_10_3389_FPLS_2020_611605,TraesCS1D02G019000,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB075930,EX_10_3389_FPLS_2020_611605,1DS,Grain quality,the 51 genes are candidate genes of a QTL cluster on 1DS from Supplementary Table 10; the table gives no single GlutoPeak trait for a gene
+EXB028697,EX_10_3389_FPLS_2021_738710,AX-94474729,Grain quality,"plant growth, yield and heavy metal markers in one GWAS table; the record does not carry the trait"
+EXB028699,EX_10_3389_FPLS_2021_738710,AX-94829391,Grain quality,"plant growth, yield and heavy metal markers in one GWAS table; the record does not carry the trait"
+EXB078657,EX_10_3389_FPLS_2022_1019012,QSg.sau-6A.2,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB074280,EX_10_3389_FPLS_2023_1173861,QDek.Caas-4AL,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB012843,EX_10_3389_FPLS_2023_1189887,involving,Grain quality,protein and starch QTL are grouped in one table; the record does not carry the trait
+EXB012828,EX_10_3389_FPLS_2023_1189887,6A,Grain quality,protein and starch QTL are grouped in one table; the record does not carry the trait
+EXB079549,EX_10_3389_FPLS_2023_1253385,﻿BE404912_6_B_Y_488,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB081515,EX_10_3390_AGRICULTURE14122317,SRC,Grain quality,record named SRC only; the paper pools several SRC traits and the row cannot be matched
+EXB081526,EX_10_3390_AGRICULTURE14122317,SRC,Grain quality,record named SRC only; the paper pools several SRC traits and the row cannot be matched
+EXB071862,EX_10_3390_AGRONOMY11081646,wsnp_Ku_c10292_17066821,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB071861,EX_10_3390_AGRONOMY11081646,wsnp_Ex_c5412_9564478,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB071868,EX_10_3390_AGRONOMY11081646,BS00026471_51,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB071856,EX_10_3390_AGRONOMY11081646,GENE-4367_562,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB071864,EX_10_3390_AGRONOMY11081646,Tdurum_contig46583_2203,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB071860,EX_10_3390_AGRONOMY11081646,Tdurum_contig10598_304,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB071896,EX_10_3390_AGRONOMY11081646,wsnp_Ex_c24766_34017588,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB071853,EX_10_3390_AGRONOMY11081646,BS00038787_51,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB071857,EX_10_3390_AGRONOMY11081646,BobWhite_c41815_145,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB071858,EX_10_3390_AGRONOMY11081646,wsnp_Ex_c24167_33416760,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB071895,EX_10_3390_AGRONOMY11081646,wsnp_Ex_c24167_33416760,Grain quality,"Table S3 pools the SNPs of six traits (flag leaf area, stomata size, stomata frequency, leaf venation, grains per spike, grain yield per plant) without a trait column"
+EXB080832,EX_10_4141_CJPS0820_TXT,QPv-1A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080841,EX_10_4141_CJPS0820_TXT,QFv-1A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080843,EX_10_4141_CJPS0820_TXT,QSb-1A.1,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080844,EX_10_4141_CJPS0820_TXT,QSb-1A.2,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080816,EX_10_4141_CJPS0820_TXT,QPv-1B,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080831,EX_10_4141_CJPS0820_TXT,QPt-1B,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080833,EX_10_4141_CJPS0820_TXT,QPv-1D,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080834,EX_10_4141_CJPS0820_TXT,QPv-1D,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080835,EX_10_4141_CJPS0820_TXT,QTv-1D,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080817,EX_10_4141_CJPS0820_TXT,QPv-2A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080819,EX_10_4141_CJPS0820_TXT,QTv-2A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080824,EX_10_4141_CJPS0820_TXT,QFv-2A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080827,EX_10_4141_CJPS0820_TXT,QSb-2A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080837,EX_10_4141_CJPS0820_TXT,QBd-2A.1,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080838,EX_10_4141_CJPS0820_TXT,QBd-2A.2,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080846,EX_10_4141_CJPS0820_TXT,QPt-2A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080836,EX_10_4141_CJPS0820_TXT,QTv-2B,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080842,EX_10_4141_CJPS0820_TXT,QFv-3A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080845,EX_10_4141_CJPS0820_TXT,QSb-3A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080847,EX_10_4141_CJPS0820_TXT,QPt-3A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080820,EX_10_4141_CJPS0820_TXT,QTv-4A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080822,EX_10_4141_CJPS0820_TXT,QBd-4A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080825,EX_10_4141_CJPS0820_TXT,QFv-4A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080828,EX_10_4141_CJPS0820_TXT,QSb-4A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080848,EX_10_4141_CJPS0820_TXT,QPt-5B,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080839,EX_10_4141_CJPS0820_TXT,QBd-5D.1,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080840,EX_10_4141_CJPS0820_TXT,QBd-5D.2,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080818,EX_10_4141_CJPS0820_TXT,QPv-6A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080821,EX_10_4141_CJPS0820_TXT,QTv-6A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080826,EX_10_4141_CJPS0820_TXT,QFv-6A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080829,EX_10_4141_CJPS0820_TXT,QSb-6A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080823,EX_10_4141_CJPS0820_TXT,QBd-7A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080849,EX_10_4141_CJPS0820_TXT,QPt-7A,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080830,EX_10_4141_CJPS0820_TXT,QSb-7D,Grain quality,"no source text on file and the QTL codes (QPv, QFv, QSb) could not be verified; a web search did not find the paper"
+EXB080516,EX_TRKULJA_ET_AL_2011_10_5937_RATPOV1101113T,Xgwm194,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB080514,EX_TRKULJA_ET_AL_2011_10_5937_RATPOV1101113T,6A,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB080515,EX_TRKULJA_ET_AL_2011_10_5937_RATPOV1101113T,6A,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+EXB080517,EX_TRKULJA_ET_AL_2011_10_5937_RATPOV1101113T,6A,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+SX-03429,SX_021,qhotspot4,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+SX-03446,SX_021,qhotspot21,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"
+SX-03513,SX_021,qhotspot88,Grain quality,"the paper states no single trait for this record (a marker or chromosome row, a pooled or multi-trait table, a gene list, or no source text on file)"

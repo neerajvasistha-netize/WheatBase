@@ -1,0 +1,88 @@
+Trait as read from the paper,Atlas class,Class status,Section (new classes),How read,Records
+Content of A-type starch granules,A-type starch granule content,new,Quality,"Table 3, QTL for content of A-type starch granules",1
+Content of A-type starch granules,A-type starch granule content,new,Quality,Table 3 of the paper: QTL for the content of A-type starch granules,3
+Aluminium content,Aluminium concentration,existing,,"Table 3, markers associated with aluminium content",2
+Aluminium tolerance (Qcec-4BL),Aluminium toxicity,existing,,title: novel genetic loci for aluminium tolerance (Qcec-4BL),1
+Brittle culm,Brittle culm,new,Agronomic,title: EMS-induced brittle culm mutants,1
+Cadmium tolerance,Cadmium Toxicity,existing,,title: major QTL for cadmium tolerance (QCd),1
+Crease depth (CD),Crease depth,new,Grain,trait named in the source file,298
+Dough strength,Dough strength,existing,,"Table 2, block heading",4
+Falling number,Falling number,existing,,"Table 1, title: QTL for falling number",4
+RVA final viscosity (FV),Final viscosity,existing,,"trait code in the QTL name, defined in the paper (Table 4 heading)",1
+Flag leaf starch content (FLSC),Flag leaf starch content,new,Physiology,title and QTL name: qFLS = QTL for flag leaf starch content,2
+"FY, flour yield",Flour yield,existing,,"supplement, trait column FY = flour yield",3
+"GE, germination energy",Germination energy,existing,,"Table 9, stable SNPs (chromosome and R2 range)",1
+"GP, germination percentage",Germination percentage,existing,,"Table 9, stable SNPs (chromosome and R2 range)",3
+"Glaucousness (Wax 1, W1 locus)",Glaucousness,existing,,"title and abstract: fine mapping of the Wax 1 (W1) locus, which controls glaucousness",1
+Grain area,Grain area,existing,,trait named in the source file,54
+Grain area,Grain area,existing,,trait named in the paper's supplementary table,9
+Grain area (GA),Grain area,existing,,QTL name code QGa; GA is grain area in the paper's trait list,8
+Grain area (GA),Grain area,existing,,"Table 2 of the paper: GA, grain area, QGa.cib-5A",1
+Grain area (GA),Grain area,existing,,QTL name code QGa (grain area),5
+Kernel area,Grain area,existing,,QTL name code QKa (kernel area),4
+Kernel area,Grain area,existing,,trait named in the source file,1
+Kernel area,Grain area,existing,,trait named in the source file (the co-located traits are kept in the note),11
+Kernel area (KA),Grain area,existing,,QTL name code QKa; KA is kernel area in the paper's trait list,6
+MARVIN grain area (mm2),Grain area,existing,,trait named in the source file,5
+Grain area ratio,Grain area ratio,new,Grain,trait named in the paper's supplementary table,85
+Grain circumference (GC),Grain circumference,new,Grain,trait named in the source table,44
+Grain diameter,Grain diameter,new,Grain,trait named in the source file (printed as Chinese plus Grain diameter),3
+Grain diameter,Grain diameter,new,Grain,trait named in the paper's supplementary table,10
+Grain diameter (GD),Grain diameter,new,Grain,trait named in the source table,71
+"KHA, kernel hardness",Grain hardness,existing,,"Table 2, trait code in the first column (KHA = kernel hardness, TWT = test weight)",2
+Kernel hardness,Grain hardness,existing,,"Table 2, block heading",2
+"GFeC, grain iron content",Grain iron (Fe),existing,,"Table 4, trait column GFeC = grain iron content",2
+Grain perimeter,Grain perimeter,existing,,trait named in the source file,1
+Grain perimeter,Grain perimeter,existing,,trait named in the paper's supplementary table,206
+Grain perimeter (mm),Grain perimeter,existing,,trait named in the source file,76
+Kernel perimeter,Grain perimeter,existing,,trait named in the source file,2
+Seed perimeter,Grain perimeter,existing,,trait named in the source file,2
+Grain protein content (QLGPC.cau-1B),Grain protein content,existing,,QTL name QLGPC = grain protein content,1
+Grain roundness,Grain roundness,existing,,trait named in the paper's supplementary table,803
+Grain roundness (GR),Grain roundness,existing,,trait named in the source table,66
+Kernel roundness,Grain roundness,existing,,trait named in the source file,2
+"SCR, percentage of shrivelled grains",Grain screenings,existing,,"Table 2, trait code printed above the row and defined in the paper",2
+Grain surface area (GA),Grain surface area,existing,,QTL name code QGa; the paper defines GA as grain surface area,4
+Grain surface area (GSA),Grain surface area,existing,,trait named in the source table,57
+Grain surface area (mm2),Grain surface area,existing,,trait named in the source file (the paper's own code is Area_mm2),19
+Kernel surface area (KA),Grain surface area,existing,,"QTL name code QKa and the trait list of the paper (KA, kernel surface area)",10
+Grain zinc concentration (QZn),Grain zinc (Zn),existing,,QTL name QZn = grain zinc concentration,1
+Zn concentration (mg/kg) in grain,Grain zinc (Zn),existing,,"Table 2, block Zn concentration (mg/kg)",2
+Zn content (ug/seed) in grain,Grain zinc amount per grain,existing,,"Table 2, block Zn content (ug/seed)",3
+Harvest_index_Y1_LP,Harvest index,existing,,"Table of MTAs, trait Harvest_index_Y1 (OP, LP = P regimes)",1
+Harvest_index_Y1_OP,Harvest index,existing,,"Table of MTAs, trait Harvest_index_Y1 (OP, LP = P regimes)",1
+Kernel diameter,Kernel diameter,existing,,"Table 1, block heading; row matched by chromosome arm and R2",2
+Kernel diameter,Kernel diameter,existing,,trait named in the source file,10
+Kernel diameter ratio (KDR = KL/KW),Kernel diameter ratio,existing,,QTL name code QKdr; KDR is defined in the paper as kernel length divided by kernel width,17
+Seed size,Kernel size,existing,,trait named in the source file (seed and kernel are the same organ in wheat),3
+Yellow leaf color,Leaf colour,existing,,title: yellow leaf color gene Y1718,1
+Lox activity,Lipoxygenase activity,new,Quality,"Table 1, verification method GWAS (SNP nearby, PVE printed); the GWAS trait is Lox activity",14
+"M x h8, mixograph height curve at 8 min",Mixograph curve height at 8 minutes,new,Quality,"QTL table, interval 6B Kukri_c35968_545-Kukri_c38460_366: M x h8",1
+"M x h, mixograph peak height",Mixograph peak height,existing,,"QTL table, interval 3B RAC875_c60010_259: M x h",1
+"M x t, mixograph peak time",Mixograph peak time,existing,,"QTL table, interval 2D Kukri_c30117_214-BS00010477_51: M x t",1
+"C3, Mixolab starch gelatinization peak torque",Mixolab starch gelatinization peak torque (C3),new,Quality,"trait code in the QTL name, defined in the paper (Table 4 heading)",1
+RVA peak time (PTI),Pasting peak time,existing,,"trait code in the QTL name, defined in the paper (Table 4 heading)",2
+Brittle rachis,Rachis fragility,existing,,"Table 3, QTL listed under the trait Brittle Rachis; Qbr = brittle rachis",7
+"EC, electrical conductivity",Seed electrical conductivity,new,Phenology,"Table 8, row for electrical conductivity (EC)",6
+Fe concentration of seedlings,Seedling iron concentration,new,Micronutrient,"Table 5, block Fe concentration (seedlings)",2
+Zn concentration of seedlings,Seedling zinc concentration,new,Micronutrient,"Table 5, block Zn concentration (seedlings)",2
+"SVI, simplified vitality index",Simplified vitality index,existing,,"Table 9, stable SNPs (chromosome and R2 range)",1
+"ASVI, simplified vitality index after accelerated aging",Simplified vitality index after accelerated aging,existing,,"Table 7, row for ASVI (chromosome and R2 range)",5
+Kernel weight,Single grain weight,existing,,"Table 1, block heading; row matched by chromosome arm and R2",2
+Kernel weight,Single grain weight,existing,,"Table 6, block Kernel weight (field-grown plants)",4
+Sodium carbonate SRC,Sodium carbonate solvent retention capacity,existing,,"Table 4, row Sodium carbonate SRC 2B-1 (wmc25)",1
+Sucrose SRC,Sucrose solvent retention capacity,existing,,"Table 4, row Sucrose SRC 3B (gwm566)",1
+"HLM, hectolitre mass (= test weight)",Test weight,existing,,"Table 2, trait code printed above the row and defined in the paper",1
+"TWT, test weight",Test weight,existing,,"Table 2, trait code in the first column (KHA = kernel hardness, TWT = test weight)",1
+Test weight,Test weight,existing,,"Table 1, block heading; row matched by chromosome arm and R2",2
+"1,000-kernel weight",Thousand grain weight,existing,,"Table 2, block heading 1,000-kernel weight",6
+Thousand-grain weight (TGW),Thousand grain weight,existing,,"Table 2, trait code printed above the row and defined in the paper",2
+Tiller inhibition gene tin3,Tiller inhibition,new,Agronomic,title: tiller inhibition gene tin3,1
+"AVI, vitality index after accelerated aging",Vitality index after accelerated aging,existing,,"Table 7, row for ASVI (chromosome and R2 range)",1
+"AVI, vitality index after accelerated aging",Vitality index after accelerated aging,existing,,"Table 7, row for AVI (chromosome and R2 range)",3
+Water SRC,Water solvent retention capacity,existing,,"Table 4, row Water SRC 3B (gwm566)",1
+Water-soluble oligosaccharide content of grain,Water-soluble oligosaccharide content,new,Quality,title: QTL for water-soluble oligosaccharide content of grain,1
+Orange wheat blossom midge resistance gene Sm1,Wheat blossom midge,existing,,title: orange wheat blossom midge resistance gene Sm1,1
+Yellow Index (YI),Yellow index,existing,,"Table 4, regression of the SNP on the trait",10
+Yellow Pigment Content (YPC),Yellow pigment content,existing,,"Table 4, regression of the SNP on the trait",6
+Zn deficiency score,Zinc deficiency score,new,Micronutrient,"Table 3, block Zn deficiency score",1
