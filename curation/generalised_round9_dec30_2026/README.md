@@ -1,8 +1,8 @@
 # Round 9 (30 Dec 2026): traits read from the downloaded papers
 
 The owner downloaded the papers behind the records that were still in umbrella trait classes (list: `WheatBase_unresolved_trait_references.xlsx`,
-papers in `~/Downloads/WheatBase_Papers_unresolved/<DOI with / as _>/Paper.pdf`). Text was extracted with poppler pdftotext 24.02.0 (`-layout`, run on the
-owner's Mac through Claude Science) and the loci tables were read by eye. A record gets the single trait that the paper prints for its table row or block
+papers in `~/Downloads/WheatBase_Papers_unresolved/<DOI with / as _>/Paper.pdf`). Text was extracted with poppler pdftotext 22.02.0 (`-layout`, run in the Claude Science VM on the
+owner's Mac) and the loci tables were read by eye. A record gets the single trait that the paper prints for its table row or block
 (same rule as round 5); where the table row holds several traits and the record's stored value is the cell of one of them, the cell was matched
 (Breseghello and Sorrells 2006 Tables 5 and 6; Bektas et al. 2020 Table 3), and the decision says so.
 
