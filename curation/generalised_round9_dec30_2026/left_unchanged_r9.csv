@@ -1,0 +1,8 @@
+Atlas id,Source,Why left as it is
+THV-00817,EX_10_1002_TPG2_70075,"TaTB1-4A, 4B, 4D: the paper gives inflorescence architecture as the gene function from the literature, not a trait mapped in this study"
+THV-00818,EX_10_1002_TPG2_70075,same
+THV-00819,EX_10_1002_TPG2_70075,same
+DX-03184,DX_WB_B16_0765,"marker IWB23253 sits in five QTL rows of Table 3 (GPC, GPC/GYS, GPC/TKW, GPC/HD, PH); the record does not say which one"
+DX-08726..DX-08739,DX_WB_B16_0756,"Nigro et al. 2017 Table 2: SNPs inside the candidate genes PAL1, PAL2, C4H, C3H, COMT1 and COMT2; the table gives no trait for the rows"
+EXB030788,EX_10_2135_CROPSCI2001_4141275X,the trait field is a sentence of the Results text (CC had 1% higher protein than NY18); no row of Table 1 has this locus
+(three papers),EX_10_1007_S00122_003_1411_0 (3 Grain quality records); 10.1146/annurev.arplant.56.032604.144301 (1 record); SX_GUAN2020 main PDF,PDF not downloaded yet; the Guan candidate-gene records were set from the supplement table and the abstract only

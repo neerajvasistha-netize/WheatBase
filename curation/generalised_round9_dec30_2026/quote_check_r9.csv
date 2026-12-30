@@ -1,0 +1,38 @@
+Source,Definition or term checked,Pattern,Result,Text file,Context
+DX_WB_B17_0838,root hair length (RHL),root hair length,found,DX_WB_B17_0838.txt, Genome-wide linkage mapping of QTL for root hair length in a Chinese common wheat population. T
+DX_WB_B17_0838,abbreviation RHL,\bRHL\b,found,DX_WB_B17_0838.txt,ived in revised form 15 January length (RHL) using 227 F8 recombinant inbred lines 
+DX_WB_B17_0838,QTL name QRhl,QRhl,found,DX_WB_B17_0838.txt,"HL of QTL on chromosomes 2D, 6B and 6D (QRhl. STARP marker cau-2D, qRhl.cau-6B, and "
+DX_WB_B17_0839,grain number per spikelet,grain number per spikelet,found,DX_WB_B17_0839.txt,Shifan Yu et al. (2021) QTL mapping for grain number per spikelet in wheat using a high-density genetic m
+DX_WB_B17_0839,abbreviation Gns / GNS,\bG[Nn][Ss]\b,found,DX_WB_B17_0839.txt,cle history: Grain number per spikelet (GNS) is a key determinant of grain yield in
+DX_WB_B18_0845,kernel length-width ratio (KLWR),kernel length[- ]width ratio,found,10.1016_j.cj.2023.05.001.txt,"rust-resistant (KL), kernel width (KW), kernel length-width ratio (KLWR), and Ae. tauschii accession and "
+DX_WB_B18_0845,abbreviation KLWR,\bKLWR\b,found,10.1016_j.cj.2023.05.001.txt," width (KW), kernel length-width ratio (KLWR), and Ae. tauschii accession and a stem"
+EX_10_1016_J_ENVEXPBOT_2008_11_004,Cu tolerance QTL QCut.ipk-5B,QCut\.ipk-5B,found,EX_10_1016_J_ENVEXPBOT_2008_11_004.txt, SCR lines. Left: QTL for Cu tolerance (QCut.ipk-5B) recently mapped on the ‘ITMI’ wheat ma
+EX_10_1016_J_ENVEXPBOT_2008_11_004,Cu tolerance,Cu tolerance,found,EX_10_1016_J_ENVEXPBOT_2008_11_004.txt,"s an essential micronutrient; affecting Cu tolerance in wheat. however, in larger quantities"
+EX_10_1016_J_JCS_2004_03_001,Table 1 protein column,%\s*protein,found,EX_10_1016_J_JCS_2004_03_001.txt,terval mapping techniques. Marker (cM) (%protein)a regression indicated the QTL around 1
+EX_10_1016_J_JCS_2004_03_001,grain texture,grain texture,found,EX_10_1016_J_JCS_2004_03_001.txt,New quantitative trait loci influencing grain texture and protein content in bread wheat. Jou
+DX_WB_B16_0764,ARs contents (ARC),ARs? contents? \(ARC\)|alkylresorcinol[s]? contents? \(ARC\)|\(ARC\),found,10.1016_j.jcs.2023.103679.txt,"alth. However, the natural variation of ARs contents (ARC) in bread wheat GWAS cultivars in China "
+EX_10_1017_S1479262116000265,Xgwm157,Xgwm157|gwm157,found,10.1017_s1479262116000265.txt,"content, whereas in with three markers (Xgwm157, Xwmc399 and Xwmc357), the second seaso"
+EX_10_1017_S1479262116000265,Xgwm102,Xgwm102|gwm102,found,10.1017_s1479262116000265.txt,ith two markers respectively (Fig. 3). (Xgwm102 and Xwmc357) in the first season and on
+DX_WB_B18_0856,grain gluten content,gluten,found,DX_WB_B18_0856.txt,st (39) and grain protein content (37). Gluten content and alveograph strength scored 
+DX_WB_B18_0856,Zeleny sedimentation,Zeleny,found,DX_WB_B18_0856.txt,scored for grain yield (50) followed by zeleny sedimentation test (39) and grain prote
+DX_WB_B18_0856,alveograph strength,alveograph,found,DX_WB_B18_0856.txt,"rotein content (37). Gluten content and alveograph strength scored 29 and 25 MTAs, respect"
+DX_WB_B4_0182,kernel area (KA),kernel area,found,10.3389_fpls.2021.713890.txt,1.713890 QTL Mapping and Validation for Kernel Area and Circumference in Common Wheat via H
+DX_WB_B5_0230,seed number per plant,seed number per plant|Seed No,found,10.3390_plants14040512.txt,ass 2021Wt growing b seasons ISW b Seed Seed No b HI c Anthesis (µg mg-1 (cm) (g) (g) (
+DX_WB_B31_1487,QGw.caas-3D,QGw\.caas-3D,found,10.3724_sp.j.1006.2008.01877.txt,"与其他产量性状基因的聚合。采用 混合线性模型作图法检测到 1 个千粒重 QTL(QGw.caas-3D), 该 QTL 与环境互作效应小, 而且与复合区间作图法在 3 个环境中都检测"
+DX_WB_B16_0771,kernels per square meter,kernels? per square meter|KPSM,found,10.1016_j.ygeno.2006.02.001.txt,"to agronomic performance of (SPSM), and kernels per square meter (KPSM) [1-4]. Some wheat (Triticum aest"
+DX_WB_B16_0771,spikes per square meter,spikes? per square meter|SPSM,found,10.1016_j.ygeno.2006.02.001.txt,"tudied (TKWT), kernels per spike (KPS), spikes per square meter and poorly understood trait related to "
+EX_10_1017_S1479262120000192,deep root weight,deep root weight|DRW,found,10.1017_s1479262120000192.txt,"NY. This population consists of weight (DRW), total root biomass (RM), total plant "
+EX_10_1017_S1479262120000192,shallow root weight,shallow root weight|SRW,found,10.1017_s1479262120000192.txt,"eding and Genetics, Shoot biomass (SM), shallow root weight (SRW), deep root Cornell University, It"
+EX_10_1017_S1479262120000192,days to anthesis,days to anthesis|DTA,found,10.1017_s1479262120000192.txt, There was a strong correlation between days to anthesis and root and shoot biomass accumulation
+EX_10_1534_GENETICS_105_044586,kernel weight (KW),kernel weight,found,10.1534_genetics.105.044586.txt,gov/ij). Kernel morphology traits were: kernel weight candidate locus is a fixed factor. (KW)
+EX_10_1534_GENETICS_105_044586,area of the projection of the kernel (AREA),area of the projection,found,10.1534_genetics.105.044586.txt, is a fixed factor. (KW) in milligrams; area of the projection of the kernel Polygenic effects can be 
+EX_10_1534_GENETICS_105_044586,friability (FRIA),friability,found,10.1534_genetics.105.044586.txt,"ts and multi-allelic mark- index (ESI), friability (FRIA) and break-flour yield (BFY). A e"
+EX_10_1534_GENETICS_105_044586,milling score,milling score,found,10.1534_genetics.105.044586.txt,e effect of population struc- composite milling score (MS) was derived (L. Andrews and C. Gai
+GM_Qaseem2019,plant above ground dry weight,above ground dry weight|aboveground dry weight,found,10.1371_journal.pone.0213407.txt,highest positive correlation with plant above ground dry weight (r = 0.58�� ) while under drought stres
+GM_Qaseem2019,grain yield (GY),grain yield,found,10.1371_journal.pone.0213407.txt,"S, Genome wide association studies; GY, grain yield, HI: Harvest index; LA, Leaf area; 7% o"
+EX_10_1016_J_STRESS_2026_101287,grain number on the main stem,main stem,found,10.1016_j.stress.2026.101287.txt,lerance tolerance during meiosis in the main stem spikes of two F2 populations derived fr
+EX_10_1016_J_STRESS_2026_101287,average individual grain weight,individual grain weight|grain weight,found,10.1016_j.stress.2026.101287.txt,"lation-GV grain number (GN) and average individual grain weight (GW; mg) F2:3 families, three were chos"
+SX_GUAN2020,TGW QTL on 4B,TGW|thousand[- ]grain weight,found,SX_GUAN2020.txt,validated a QTL cluster associated with thousand grain weight on chromo- some 4B using multiple near-
+EX_10_2135_CROPSCI2001_4141275X,Flour protein,[Ff]lour protein,found,10.2135_cropsci2001.4141275x.txt,"t and tolerance, respectively. QTLs for flour protein quantity were detected on chromosome 2B"
+EX_10_1016_J_JCS_2024_103956,Torque 15 s after BEM (PM),15 s after BEM,found,10.1016_j.jcs.2024.103956.txt,"ion Quantitative Trait Loci; PM, Torque 15 s after BEM; PMT, Peak maximum time; SD, Standard d"
+EX_10_1111_J_1601_5223_1994_00131_X,"gliadin polypeptides, chromosome 6D",gliadin,found,10.1111_j.1601-5223.1994.00131.x.txt, -137 (1994j Two-dimensional mapping of gliadins using biotypes and null mutants of com

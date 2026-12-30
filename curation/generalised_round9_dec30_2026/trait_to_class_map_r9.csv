@@ -1,0 +1,43 @@
+Trait as read from the paper,Atlas class,Class status,Section (new classes),How read,Records
+plant above ground dry weight (DW/Biomass),Aboveground biomass,existing,,"the trait field names DW, which the paper defines as plant above ground dry weight (DW/Biomass); control treatment [C]",13
+alveograph strength (W),Alveograph strength,new,Quality,"Table 2, the Trait column of the marker row",2
+alveograph strength (W),Alveograph strength,new,Quality,"Table 3, the traits listed for the marker row",5
+Cu tolerance (QCut.ipk-5B),Copper tolerance,new,Abiotic,"Fig. 3 of the paper maps QCut.ipk-5B, a QTL for Cu tolerance on chromosome 5B",1
+days to anthesis (DTA),Days to anthesis,existing,,the stored value 8.9389 is the 2013 chromosome 2D DTA row of Table 3,1
+deep root weight (DRW),Deep root weight,new,Root,the stored PVE 17.0202 is the 2013 chromosome 2D DRW row of Table 3,1
+deep root weight (DRWd),Deep root weight,new,Root,the stored LOD 3.1739 is the 2013 chromosome 2A DRW row of Table 3 (marker column DRWd),1
+Flour protein,Flour protein content,existing,,"row of Table 1 under the trait Flour protein (cdo1445b, LOD 5.2, R2 24)",1
+Flour protein,Flour protein content,existing,,"row of Table 1 under the trait Flour protein (bcd1688a, LOD 4.5, R2 22)",1
+Flour protein,Flour protein content,existing,,"row of Table 1 under the trait Flour protein (bcd1307a, LOD 4.0, R2 20)",1
+friability (FRIA),Friability,new,Quality,the stored P-value 0.006 is the friability cell of Table 6 for Xwmc181,1
+gliadin polypeptides controlled by chromosome 6D,Gliadin polypeptides,new,Quality,"row 6D of Table 2: gliadin polypeptides resolved by A-PAGE and A-PAGE x SDS-PAGE, controlled by chromosome 6D",1
+Torque 15 s after BEM (PM),GlutoPeak torque 15 s after maximum (PM),existing,,the paper defines PM as torque 15 s after BEM (maximum torque),1
+kernel area (AREA),Grain area,existing,,the stored P-value 0.012 is the AREA (NY) cell of Table 5 for Xcfd56,1
+kernel area (KA),Grain area,existing,,QTL QKa.sau-6A.2; the paper defines 'Ka' as the kernel area,1
+grain gluten content (GL),Grain gluten content,existing,,"Table 3, the traits listed for the marker row",7
+grain texture,Grain hardness,existing,,"row of Table 2, the table of grain texture",2
+grain Fe,Grain iron (Fe),existing,,the text lists Xgwm157 among the markers associated with Fe,1
+kernel length-width ratio (KLWR),Grain length-width ratio,existing,,QTL named QKlwr; the paper defines KLWR as kernel length-width ratio,1
+"grain number (GN, main stem)",Grain number per main spike,existing,,trait field Grain number; the paper defines GN as grain number on the main stem spike,10
+Seed No (seed number per plant),Grain number per plant,existing,,Table 4 trait Seed No for marker BS00110350_51; the paper gives seed number per plant,1
+grain number per spikelet (GNS),Grain number per spikelet,existing,,the paper defines 'Gns' as grain number per spikelet,3
+grain number per spikelet (GNS),Grain number per spikelet,existing,,QGns QTL; the paper defines 'Gns' as grain number per spikelet,5
+kernels per square meter (KPSM),Grain number per unit area,existing,,QKspm QTL; the table key defines KPSM as kernels per square meter,2
+(%protein),Grain protein content,existing,,"row of Table 1, the table of grain protein",4
+grain protein content (PR),Grain protein content,existing,,"Table 3, the traits listed for the marker row",10
+grain yield (GY),Grain yield,existing,,"the trait field names GY, which the paper defines as grain yield; control treatment [C]",11
+grain yield (YLD),Grain yield,existing,,"Table 2, the Trait column of the marker row",2
+grain Zn,Grain zinc (Zn),existing,,the text lists Xgwm102 among the markers associated with Zn,1
+milling score (MS),Milling score,existing,,the stored P-value 0.008 is the milling score cell of Table 6 for Xgwm261,1
+total root biomass (RM),Root biomass,existing,,the stored value 0.7685 is the 2013 chromosome 2D RM row of Table 3,1
+root hair length (RHL),Root hair length,new,Root,QTL named QRhl; the paper maps root hair length (RHL),10
+Zeleny sedimentation test (Z),Sedimentation value,existing,,"Table 2, the Trait column of the marker row",4
+Zeleny sedimentation test (Z),Sedimentation value,existing,,"Table 3, the traits listed for the marker row",1
+shallow root weight (SRW),Shallow root weight,existing,,the stored value 0.6161 is the 2013 chromosome 2D SRW row of Table 3,1
+shoot biomass (SM),Shoot biomass,existing,,the stored value 8.5153 is the 2013 chromosome 2D SM row of Table 3,1
+"average individual grain weight (GW, mg)",Single grain weight,existing,,trait field Grain weight; the paper defines GW as the average individual grain weight (mg),4
+"kernel weight (KW, mg)",Single grain weight,existing,,the stored P-value 0.007 is the KW (OH) cell of Table 5 for Xcfa2250,1
+spikes per square meter (SPSM),Spike number per unit area,existing,,QSpsm QTL; the table key defines SPSM as spikes per square meter,1
+thousand grain weight (QGw.caas-3D),Thousand grain weight,existing,,the paper (in Chinese and English abstract) detects the thousand grain weight QTL QGw.caas-3D,1
+"thousand grain weight (TGW), 4B QTL cluster",Thousand grain weight,existing,,"candidate gene of the 4B QTL cluster linked to Rht-B1, listed in Table S8; the abstract of the paper reports this cluster as a QTL for thousand grain weight (TGW) on chromosome 4B",9
+total ARC,Total alkylresorcinol content,existing,,"row of the ARC block of Table 4 (stable QTL for total alkylresorcinol content, ARC)",1
