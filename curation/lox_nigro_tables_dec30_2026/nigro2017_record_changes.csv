@@ -1,0 +1,23 @@
+Record id,Marker,Class,Arm,Map position cM,-log10(P),R2 %,Change
+DX-08740,IWB52651,p-Coumaric acid content,1AL,73.2,3.4,13.3,fields added
+DX-08741,IWB30243,Total soluble phenolic acid content,1BL,98.8,3.2,11.3,fields added
+DX-08742,IWB74467,p-Coumaric acid content,2AS,9.4,3.3,12.3,fields added
+DX-08743,IWB13648,Sinapic acid content,2AL,146.5,3.3,12.5,fields added
+DX-08744,IWB40211,p-Coumaric acid content,2BL,97.2,3.6,13.9,fields added
+DX-08745,IWB25841,Total soluble phenolic acid content,2BL,131.2,3.3,11.8,fields added
+DX-08746,IWB24230,p-Coumaric acid content,2BL,147.4,3.0,11.2,fields added
+DX-08746-t2,IWB24230,Ferulic acid content,2BL,148.0,3.0,11.0,fields added
+DX-08747,IWB66111,p-Coumaric acid content,3AS,51.5,3.1,11.5,fields added
+DX-08748,IWB48393,Ferulic acid content,3AS,68.0,4.0,15.9,fields added
+DX-08749,IWB59103,p-Coumaric acid content,3BL,82.5,3.3,12.6,fields added
+DX-08750,IWB49810,p-Coumaric acid content,3BL,181.2,3.0,11.2,fields added
+DX-08751,IWB69587,Sinapic acid content,4BS,28.5,3.0,11.8,fields added
+DX-08752,IWB9610,Ferulic acid content,4BS,37.7,3.2,12.3,fields added
+DX-08753,IWB12115,Total soluble phenolic acid content,5AL,91.4,3.0,10.6,fields added
+DX-08754,IWB43085,Total soluble phenolic acid content,5BS,15.8,3.5,12.6,fields added
+DX-08755,IWB35584,p-Coumaric acid content,5BL,44.0,3.1,11.6,fields added
+DX-08756,IWB49598,Ferulic acid content,5BL,107.6,3.1,12.1,fields added
+DX-08757,IWB36794,Ferulic acid content,6AL,72.6,3.3,12.5,fields added
+DX-08758,IWB73688,Total soluble phenolic acid content,7AS,61.6,3.0,10.8,fields added
+DX-08759,IWB34460,p-Coumaric acid content,7AL,123.1,3.3,12.2,fields added
+DX-NIG17-01,IWB9073,p-Coumaric acid content,2AL,131.7,2.9,10.5,"new record (PAL2 SNP, sub-threshold)"

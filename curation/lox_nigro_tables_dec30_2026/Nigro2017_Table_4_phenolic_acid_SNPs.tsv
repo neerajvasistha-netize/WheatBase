@@ -1,0 +1,23 @@
+SNP marker	Chrom. arm	Position (cM)	Trait	-log10(P)	R2 (%)	Note
+IWB52651	1AL	73.2	p-coumaric acid	3.4	13.3
+IWB30243	1BL	98.8	TSPC	3.2	11.3
+IWB74467	2AS	9.4	p-coumaric acid	3.3	12.3
+IWB9073	2AL	131.7	p-coumaric acid	2.9	10.5	SNP within the coding sequences of the gene PAL2, significantly associated at the sub-threshold -log10(p) = 2.9
+IWB13648	2AL	146.5	Sinapic acid	3.3	12.5
+IWB40211	2BL	97.2	p-coumaric acid	3.6	13.9
+IWB25841	2BL	131.2	TSPC	3.3	11.8
+IWB24230	2BL	147.4	p-coumaric acid	3.0	11.2
+IWB24230	2BL	148.0	Ferulic acid	3.0	11.0
+IWB66111	3AS	51.5	p-coumaric acid	3.1	11.5
+IWB48393	3AS	68.0	Ferulic acid	4.0	15.9
+IWB59103	3BL	82.5	p-coumaric acid	3.3	12.6
+IWB49810	3BL	181.2	p-coumaric acid	3.0	11.2
+IWB69587	4BS	28.5	Sinapic acid	3.0	11.8
+IWB9610	4BS	37.7	Ferulic acid	3.2	12.3
+IWB12115	5AL	91.4	TSPC	3.0	10.6
+IWB43085	5BS	15.8	TSPC	3.5	12.6
+IWB35584	5BL	44.0	p-coumaric acid	3.1	11.6
+IWB49598	5BL	107.6	Ferulic acid	3.1	12.1
+IWB36794	6AL	72.6	Ferulic acid	3.3	12.5
+IWB73688	7AS	61.6	TSPC	3.0	10.8
+IWB34460	7AL	123.1	p-coumaric acid	3.3	12.2
