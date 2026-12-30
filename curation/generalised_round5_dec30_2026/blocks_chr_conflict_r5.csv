@@ -1,0 +1,11 @@
+Atlas id,Source,Locus,Chromosome in the atlas,Trait printed with the locus,Line,Table row (chromosome differs)
+DX-05066,DX_WB_B32_1531,CAP12_c118_95,2A,"TKW, thousand-kernel weight",424,CAP12_c118_95 6A 84.11 7.94E-04 10.35 3.10
+DX-05067,DX_WB_B32_1531,Excalibur_c2834_397,2A,"TKW, thousand-kernel weight",426,Excalibur_c2834_397 6A 84.11 7.94E-04 10.35 3.10
+DX-05068,DX_WB_B32_1531,RFL_Contig6053_2072,2A,"TKW, thousand-kernel weight",433,RFL_Contig6053_2072 6A 126.17 8.38E-04 10.56 3.08
+DX-05069,DX_WB_B32_1531,Excalibur_c2311_1190,2A,"GL/GW, grain length/grain width",434,Excalibur_c2311_1190 2D 97.14 3.14E-04 12.03 3.50
+DX-05070,DX_WB_B32_1531,Excalibur_c7366_1475,2A,"GL/GW, grain length/grain width",436,Excalibur_c7366_1475 2D 97.14 3.14E-04 12.03 3.50
+DX-05072,DX_WB_B32_1531,BS00067163_51,2A,"GL, grain length",440,BS00067163_51 3D 130.08 2.85E-04 11.9 3.54
+DX-05074,DX_WB_B32_1531,Excalibur_c18966_804,2A,"GL/GW, grain length/grain width",444,Excalibur_c18966_804 2B 130.29 5.08E-04 11.09 3.29
+DX-05075,DX_WB_B32_1531,BS00066305_51,2A,"GL, grain length",445,BS00066305_51 1B 158.59 8.44E-04 9.98 3.07
+DX-05078,DX_WB_B32_1531,RAC875_c14066_452,3B,"GW, grain width",451,RAC875_c14066_452 1A 59.13 1.95E-04 12.07 3.71
+DX-05080,DX_WB_B32_1531,wsnp_Ku_c330_683203,1B,"GW, grain width",453,wsnp_Ku_c330_683203 1A 153.20 6.34E-04 10.04 3.20

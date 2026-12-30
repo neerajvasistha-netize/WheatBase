@@ -1,0 +1,3 @@
+Atlas id,Source,Locus,pve,Heading of the block,Line,Table row (its own trait code differs from the heading)
+EXB019059,EX_10_1007_S10681_020_02688_6,Xgwm268,8.78,Range temperature (d),460,Xgwm268 1B 64.0 ALCGTe.gwm268-1B 0.01 0.00 T 8.78 Y1
+EXB019062,EX_10_1007_S10681_020_02688_6,Xwmc398,4.34,Enthalpy (e),466,Xwmc398 6B 36.0 ALCGTr.wmc398-6B 0.10 0.01 F 4.34 Y1

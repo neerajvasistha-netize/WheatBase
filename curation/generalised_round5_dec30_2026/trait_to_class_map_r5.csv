@@ -1,0 +1,83 @@
+Trait as read from the paper,Atlas class,Class status,Section (new classes),How read,Records
+Conclusion temperature (c),Amylose–lipid complex gelatinization conclusion temperature,existing,,trait named in the table block (section II),4
+Enthalpy (e),Amylose–lipid complex gelatinization enthalpy,existing,,trait named in the table block (section II),1
+Onset temperature (a),Amylose–lipid complex gelatinization onset temperature,existing,,trait named in the table block (section II),2
+Peak temperature (b),Amylose–lipid complex gelatinization peak temperature,existing,,trait named in the table block (section II),1
+Range temperature (d),Amylose–lipid complex gelatinization temperature range,existing,,trait named in the table block (section II),2
+LnAwns: Length awns,Awn length,existing,,trait named in the table block,1
+"ZJ1, diameter of the basal first internode",Basal internode 1 diameter,existing,,trait named in the table block,7
+"CD1, length of the basal first internode",Basal internode 1 length,new,Agronomic,trait named in the table block,1
+"ZJ2, diameter of the basal second internode",Basal internode 2 diameter,existing,,trait named in the table block,6
+"CD2, length of the basal second internode",Basal internode 2 length,existing,,trait named in the table block,5
+"ZJ3, diameter of the basal third internode",Basal internode 3 diameter,new,Agronomic,trait named in the table block,1
+"CD3, length of the basal third internode",Basal internode 3 length,new,Agronomic,trait named in the table block,9
+Adhesiveness,Chinese white noodle adhesiveness,new,Quality,trait named in the table block,5
+Chewiness,Chinese white noodle chewiness,new,Quality,trait named in the table block,1
+Cohesiveness,Chinese white noodle cohesiveness,new,Quality,trait named in the table block,2
+Gumminess,Chinese white noodle gumminess,new,Quality,trait named in the table block,2
+Hardness,Chinese white noodle hardness,new,Quality,trait named in the table block,3
+Resilience,Chinese white noodle resilience,new,Quality,trait named in the table block,2
+Firmness,Chinese white noodle sensory firmness,new,Quality,trait named in the table block,7
+Springiness,Chinese white noodle springiness,new,Quality,trait named in the table block,13
+Peak force (g),Cooked noodle tensile peak force,new,Quality,trait named in the table block,5
+Travel (mm),Cooked noodle tensile travel,new,Quality,trait named in the table block,15
+DTA: Days from emergence to anthesis,Days to anthesis,existing,,trait named in the table block,2
+"HD, days to heading after sowing",Days to heading,existing,,trait named in the table block,15
+"HDD, days to heading",Days to heading,existing,,trait named in the table block,3
+"MAT, days to maturity",Days to maturity,existing,,trait named in the table block,1
+Breaking strength (g),Dried noodle breaking strength,new,Quality,trait named in the table block,13
+"FFE, fertile floret efficiency",Fertile floret efficiency,new,Spike,trait named in the table block,5
+"ID-5, the fifth internode diameter",Fifth internode diameter,new,Agronomic,trait named in the table block,7
+"ID-1, the first internode diameter (peduncle)",First internode diameter (peduncle),new,Agronomic,trait named in the table block,5
+flag leaf chlorophyll content QTL (Table 3),Flag leaf chlorophyll content,new,Physiology,trait named in the text introducing the table (flag leaf chlorophyll content QTL),9
+"FLG, flag leaf greenness",Flag leaf greenness,new,Agronomic,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value),6
+"FLW, flag leaf weight",Flag leaf weight,new,Agronomic,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value),7
+"ID-4, the fourth internode diameter",Fourth internode diameter,new,Agronomic,trait named in the table block,9
+"FE, fruiting efficiency",Fruiting efficiency,existing,,trait named in the table block,7
+FE: Fruiting Efficiency,Fruiting efficiency,existing,,trait named in the table block,2
+"FEm, fruiting efficiency at maturity",Fruiting efficiency at maturity,new,Spike,trait named in the table block,9
+KNPS: Kernel number per spike,Grain number per spike,existing,,trait named in the table block,2
+"KPS, kernels per spike",Grain number per spike,existing,,trait named in the table block,2
+grain number (m-2),Grain number per unit area,existing,,trait named in the table block,13
+"GWE, grain weight per ear",Grain weight per spike,existing,,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value),6
+"GWS, grain weight per spike",Grain weight per spike,existing,,trait named in the table block,18
+KWPS: Kernel weight per spike,Grain weight per spike,existing,,trait named in the table block,7
+KW: Kernel width,Grain width,existing,,trait named in the table block,1
+"GNY, grain yield",Grain yield,existing,,trait named in the table block,7
+"GY, grain yield",Grain yield,existing,,trait named in the table block,10
+GA: Green Area,Green area per shoot,new,Agronomic,trait named in the table block,6
+"HIN, harvest index",Harvest index,existing,,trait named in the table block,3
+IPP: Individual plant production,Individual plant production,new,Agronomic,trait named in the table block,1
+KS: Kernel size,Kernel size,existing,,trait named in the table block,1
+DM Lam: Dry weight lamina,Lamina dry weight per shoot,new,Agronomic,trait named in the table block,1
+LamPI: Lamina Partitioning Index,Lamina partitioning index,new,Agronomic,trait named in the table block,4
+LnPed: Length peduncle,Peduncle length,existing,,trait named in the table block,1
+"PDL, peduncle length",Peduncle length,existing,,trait named in the table block,4
+PH: Plant height,Plant height,existing,,trait named in the table block,7
+"PHT, plant height",Plant height,existing,,trait named in the table block,7
+"DMA, dry matter accumulation",Post-anthesis dry matter accumulation per culm,new,Agronomic,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value),8
+"ID-2, the second internode diameter",Second internode diameter,new,Agronomic,trait named in the table block,9
+"SDS, sodium dodecyl sulfate sedimentation",Sedimentation value,existing,,trait named in the table block,3
+"QSC, QTL for spike compactness (SC)",Spike compactness,existing,,trait named in the table block,8
+LnSpk (LSpk: Length Spike),Spike length,existing,,trait named in the table block,3
+"QSL, QTL for spike length (SL)",Spike length,existing,,trait named in the table block,7
+"SL (Spike length), trait name of the row",Spike length,existing,,trait named in the table block,6
+"SPL, spike length",Spike length,existing,,trait named in the table block,5
+SPLT: Spike length,Spike length,existing,,trait named in the table block,3
+SPI: Spike Partitioning Index,Spike partitioning index,new,Agronomic,trait named in the table block,1
+"SD (Spikelet Density), trait name of the row",Spikelet density,new,Spike,trait named in the table block,7
+"SKD, spikelets per head",Spikelet number per spike,existing,,trait named in the table block,3
+Spklspk: Spikelets per spike,Spikelet number per spike,existing,,trait named in the table block,4
+Conclusion temperature (c),Starch gelatinization conclusion temperature,existing,,trait named in the table block (section I),2
+Enthalpy (e),Starch gelatinization enthalpy,existing,,trait named in the table block (section I),4
+Peak temperature (b),Starch gelatinization peak temperature,existing,,trait named in the table block (section I),1
+Range temperature (d),Starch gelatinization temperature range,existing,,trait named in the table block (section I),3
+"SG, stay-green",Stay green,existing,,trait named in the table block,10
+DM Ste: Dry weight stem,Stem dry weight per shoot,new,Agronomic,trait named in the table block,3
+LnInt3: Length internode 3,Stem internode 3 length,new,Agronomic,trait named in the table block,1
+"SSD, stem solidness",Stem solidness,existing,,trait named in the table block,2
+"ID-3, the third internode diameter",Third internode diameter,new,Agronomic,trait named in the table block,8
+"TGW, thousand grain weight",Thousand grain weight,existing,,trait named in the table block,4
+"TKW, thousand-kernel weight",Thousand grain weight,existing,,trait named in the table block,1
+TKW: Thousand kernels weight,Thousand grain weight,existing,,trait named in the table block,2
+TPP: Tiller per plant,Tiller number per plant,new,Agronomic,trait named in the table block,1

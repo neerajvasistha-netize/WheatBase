@@ -1,0 +1,497 @@
+## EX_10_2135_CROPSCI2011_03_0172 | 108 recs | classes {'Other agronomi': 108} | e.g. Xbarc83
+   [49] L1079: Table 2. Loci screened to establish estimates of population structure (PS) and linkage disequilibrium (LD) and in association
+   [49] L268: Table 2. Loci screened to establish estimates of population structure (PS) and linkage disequilibrium (LD) and in association
+   [19] L1355: Figure 1. Linkage disequilibrium (LD) between markers for introduced genes inﬂuencing seed color, stem solidness, and plant height in
+## DX_WB_B30_1473 | 56 recs | classes {'Other agronomi': 56} | e.g. wsnp_Ex_rep_c80588_75758453
+   [23] L1156: Table 2 SNP markers Trait Marker Chr Pos En P value PVE (%)
+   [23] L373: Table 2 SNP markers Trait Marker Chr Pos En P value PVE (%)
+   [20] L1260: Table 4 SNP markers Trait Marker Chr Pos En P value PVE (%)
+## EX_10_1111_J_1744_7909_2010_00967_X | 54 recs | classes {'Other agronomi': 54} | e.g. cfa2226-wmc24
+   [43] L874: Table 3. Characteristics of detected meta-quantitative trait locus (MQTL)
+   [43] L208: Table 3. Characteristics of detected meta-quantitative trait locus (MQTL)
+   [15] L929: Table 3. Continued.
+## DX_WB_B26_1266 | 41 recs | classes {'Other agronomi': 41} | e.g. IWB22274
+   [27] L1374:  Table 4. Significant (p < 2.61  10 −6) marker-trait associations for the different phenotypic traits using the combined data
+   [27] L451:  Table 4. Significant (p < 2.61  10 −6) marker-trait associations for the different phenotypic traits using the combined data
+   [23] L1438:  Table 4. Continued.
+## DX_WB_B32_1531 | 35 recs | classes {'Yield componen': 35} | e.g. BS00090940_51
+   [17] L1355: Table 4 List of significant SNP marker (−log10[p-value] ≥ 3) associated with different kernel-related traits using the individual environment and mean
+   [17] L466: Table 4 List of significant SNP marker (−log10[p-value] ≥ 3) associated with different kernel-related traits using the individual environment and mean
+   [16] L1306:  Table 3 A compilation of significant SNP markers (−log10[p-value] ≥ 3) linked to various grain-related traits was generated using both individual env
+## DX_WB_B38_1859 | 32 recs | classes {'Yield componen': 32} | e.g. AX-108761864
+   [1] L1077: Table 3 Putative additive QTLs for IDs in KJ-RIL population among five environments and BLUP dataset
+   [1] L377: Table 3 Putative additive QTLs for IDs in KJ-RIL population among five environments and BLUP dataset
+## DX_WB_B35_1715 | 32 recs | classes {'Yield componen': 32} | e.g. AX-95087924
+   [15] L1709:  Table 2 (continued)
+   [15] L394:  Table 2 (continued)
+   [9] L1796:  Table 3 Putative candidate genes identified within the flanked regions for traits at GS65 + 7d
+## EX_10_1007_S10681_020_02688_6 | 32 recs | classes {'Other agronomi': 16, 'Grain quality': 16} | e.g. Xwmc51
+   [13] L20527: Table 1 SSRs marker identified for starch and amylose lipid complex gelatinization parameters
+   [13] L393: Table 1 SSRs marker identified for starch and amylose lipid complex gelatinization parameters
+   [12] L20580: Table 1 continued
+## DX_WB_B23_1093 | 31 recs | classes {'Yield componen': 31} | e.g. IWA4214
+   [31] L1947:  Table 4. Continued.
+   [31] L509:  Table 4. Continued.
+## DX_WB_B27_1294 | 29 recs | classes {'Other agronomi': 29} | e.g. AX-109898312
+   [29] L1135: Table 5 Candidate genes for wheat stem traits and their functional annotations
+   [29] L307: Table 5 Candidate genes for wheat stem traits and their functional annotations
+   [3] L1406: Fig. 11 KEGG enrichment of differentially expressed genes in extreme varieties for ZJ2 (TJX vs TJC) (up-regulated in the left fig-
+## EX_10_1007_S00122_015_2580_3 | 28 recs | classes {'Grain quality': 28} | e.g. 4
+   (no table block holds any record name)
+## EX_10_1111_J_1744_7909_2006_00252_X | 27 recs | classes {'Other agronomi': 27} | e.g. DMA
+   [20] L494: Table 3. Quantitative trait loci detected in the “Hanxuan 10 × Lumai 14” mapping population in the two field trials
+   [20] L141: Table 3. Quantitative trait loci detected in the “Hanxuan 10 × Lumai 14” mapping population in the two field trials
+   [1] L536: Figure 1. Distributions of 30 quantitative trait loci (QTL) on the genetic linkage maps of 10 chromosomes.
+## DX_WB_B36_1735 | 27 recs | classes {'Yield componen': 27} | e.g. RAC875_c1997_2590
+   [14] L1423: Table 4 Most significant SNP name SNP id Chr. Pos (cM) p value LRR2 Additive effect
+   [14] L1385: Table 3 Most significant Trait Marker SNP id Chr. Pos (cM) p value LRR2 Additive effect
+   [14] L397: Table 4 Most significant SNP name SNP id Chr. Pos (cM) p value LRR2 Additive effect
+## DX_WB_B20_0984 | 27 recs | classes {'Other agronomi': 27} | e.g. TraesCS2B02G001400
+   [27] L1204: Table 3 The gene ID, position, and annotation of 28 candidate genes
+   [27] L679: Supplementary Table 1 The gene ID, position and annotation of 58 candidate genes. 
+   [27] L326: Table 3 The gene ID, position, and annotation of 28 candidate genes
+## EX_10_1111_PPA_13278 | 24 recs | classes {'Other agronomi': 24} | e.g. 1A
+   (no table block holds any record name)
+## DX_WB_B35_1698 | 22 recs | classes {'Yield componen': 22} | e.g. QTs.ksu-1AS
+   [7] L3727:  Table 3 (continued)
+   [7] L833:  Table 3 (continued)
+   [6] L3676:  Table 3 (continued)
+## EX_10_1007_S11032_014_0116_1 | 19 recs | classes {'Other agronomi': 19} | e.g. 1A
+   (no table block holds any record name)
+## EX_10_3724_SP_J_1006_2023_21018 | 19 recs | classes {'Other agronomi': 19} | e.g. qHChlb2D
+   [10] L674: Table 3 Chlorophyll QTLs on chromosomes 2D, 4D, and 6A from previous studies
+   [10] L210: Table 3 Chlorophyll QTLs on chromosomes 2D, 4D, and 6A from previous studies
+   [1] L658: Fig. 2 Additive effects of Qchl.saw-2D.1, Qchl.saw-4D.2, and Qchl.saw-6A (A) and effect of Qchl.saw-2D.1 in DH population (B)
+## DX_WB_B18_0870 | 16 recs | classes {'Other agronomi': 16} | e.g. RAC875_c4602_886－BS00039187_51
+   [16] L866: Table 5 QTL detected in this study
+   [16] L278: Table 5 QTL detected in this study
+## EX_10_1270_JSBBS_57_39 | 15 recs | classes {'Other agronomi': 15} | e.g. Rachis-internode
+   [1] L581:  Table 3. QTLs on the linkage map of diploid wheat detected by composite interval mapping
+   [1] L445:  Table 1. Phenotypes of KT3-5 (Triticum monococcum) and KT1-1 (T. boeoticum) for three qualitative and nine quantitative traits
+   [1] L240:  Table 3. QTLs on the linkage map of diploid wheat detected by composite interval mapping
+## DX_WB_B34_1645 | 15 recs | classes {'Yield componen': 15} | e.g. RAC875_c54245_88
+   [15] L1331: Table 3 QTL identified for FFE, FE and FEm in the five tested environments
+   [15] L395: Table 3 QTL identified for FFE, FE and FEm in the five tested environments
+   [3] L1394: Fig. 2 Main QTL detected in the B19/B2002 DH mapping popula- the light green horizontal line indicating the threshold LOD (2.5).
+## EX_10_1111_NPH_14624 | 14 recs | classes {'Spike and grai': 14} | e.g. 2012
+   [14] L759:  Fig. S9 Expression analysis of genes in the fine mapped interval authors. Any queries (other than missing material) should be
+   [14] L318: Table 1 Mean thousand grain weight (TGW), yield and grain morphometric parameters of 5A near isogenic lines (NILs)
+   [11] L391:  Fig. 3 Distribution of grain length of wheat
+## EX_10_1007_S11032_026_01713_1 | 14 recs | classes {'Spike and grai': 14} | e.g. 4A_30317187
+   [14] L1405:  Table 2 Quantitative trait loci (QTL) for SD and SL identified from different environments in the RILs populations
+   [14] L400:  Table 2 Quantitative trait loci (QTL) for SD and SL identified from different environments in the RILs populations
+   [3] L1376: Fig. 2 Frequency distributions of SL(Spike Length) (A) SD (Spikelet Density) (B) FSNS (Fertile
+## DX_WB_B30_1468 | 13 recs | classes {'Yield componen': 13} | e.g. AX-109352933
+   [10] L1903: Table 2 Quantitative trait loci (QTL) for spike compactness (SC) and spike length (SL) identified from different environments in the CK1 and
+   [10] L700: Table 2 Quantitative trait loci (QTL) for spike compactness (SC) and spike length (SL) identified from different environments in the CK1 and
+   [4] L1962: Table 2 (continued)
+## DX_WB_B18_0862 | 13 recs | classes {'Other agronomi': 13} | e.g. TraesCS2D03G0129600
+   [13] L1419: Table 5 Prediction of candidate genes in stable QTL regions based on a wheat integrative gene regulatory network (wGRN) platform
+   [13] L518: Table 5 Prediction of candidate genes in stable QTL regions based on a wheat integrative gene regulatory network (wGRN) platform
+   [3] L1396: Fig. 4 Cumulative-effect analysis of stable QTL for plant height (A) and internode length (B–F) in the AK58/ZYM2-RIL population
+## DX_WB_B36_1727 | 12 recs | classes {'Yield componen': 12} | e.g. AX-95205059
+   [5] L1324: Table 3 QTL cluster on 4D chromosome
+   [5] L492: Table 3 QTL cluster on 4D chromosome
+   [4] L1107:  Table 2 Quantitative trait loci related to plant type and yield identified from different environments
+## DX_WB_B23_1086 | 11 recs | classes {'Other agronomi': 11} | e.g. wsnp_Ex_rep_c68623_67474935
+   [11] L1158: Table 3. Quantitative trait loci (QTL) conferring resistance to stem rust detected in the RB07/MN06113-8 population by compos-
+   [11] L369: Table 3. Quantitative trait loci (QTL) conferring resistance to stem rust detected in the RB07/MN06113-8 population by compos-
+   [2] L1245: Figure 3. Logarithm of odds (LOD) curves of quantitative trait loci (QTL) detected on a given chromosome in a dataset but absent in an-
+## DX_WB_B21_1013 | 11 recs | classes {'Spike and grai': 11} | e.g. RAC875_c17479_359
+   [9] L1003: Table 2 Multi-trait MTAs for TKW and related traits in four environments
+   [9] L358: Table 2 Multi-trait MTAs for TKW and related traits in four environments
+   [4] L973: Table 1 Highly significant (p \ 0.0001) or stable association MTAs and QTL reported in the literature in the same region for TKW
+## EX_10_1007_S00122_005_0190_1 | 11 recs | classes {'Grain quality': 11} | e.g. Xcfa2153
+   [6] L708: Table 2 Signiﬁcant marker–
+   [6] L657: Table 1 Number of SSR
+   [6] L285: Table 2 Signiﬁcant marker–
+## EX_10_1111_AAB_12018 | 10 recs | classes {'Other agronomi': 10} | e.g. wPt-0419-Gpw4098
+   [6] L2159: Table 5 Results of the QTL analysis for leaf porosity
+   [6] L879: Table 5 Results of the QTL analysis for leaf porosity
+   [4] L2188: Table 6 Results of the QTL analysis for chlorophyll content and CID
+## DX_WB_B36_1764 | 10 recs | classes {'Yield componen': 10} | e.g. IWB7440
+   [10] L1293: Table 1 Distinguishing pleiotropy from linkage. Putative QTL cause of the trait correlation (pleiotropy or linkage). The sum of the
+   [10] L423: Table 1 Distinguishing pleiotropy from linkage. Putative QTL cause of the trait correlation (pleiotropy or linkage). The sum of the
+## EX_10_1007_S11104_008_9704_3 | 9 recs | classes {'Grain quality': 9} | e.g. barc124-P40.M48.4
+   [3] L1879: Table 5 Putative QTL intervals the size of the effect and its significance for Zn and Fe concentrations of seedlings grown in a growth
+   [3] L679: Table 5 Putative QTL intervals the size of the effect and its significance for Zn and Fe concentrations of seedlings grown in a growth
+   [1] L1936: Table 6 Putative QTL intervals the size of the effect and its significance for kernel weight and grain Zn and Fe concentrations of
+## EX_10_1007_S11104_006_0030_3 | 9 recs | classes {'Other agronomi': 9} | e.g. TRVO
+   (no table block holds any record name)
+## DX_WB_B30_1437 | 8 recs | classes {'Yield componen': 8} | e.g. wsnp_Ra_c6586_11477949
+   [8] L2635: Table 3 Common MTAs among MTAs Chromosome Position (cM) Traits
+   [8] L612: Table 3 Common MTAs among MTAs Chromosome Position (cM) Traits
+   [5] L1614: --- SHEET supplementary Table S8 (39x8)
+## EX_10_1007_S00122_010_1406_6 | 7 recs | classes {'Spike and grai': 7} | e.g. 1B
+   [4] L1666: Table 5 QTL detected on the Arche 9 Récital DH population for the slope of factorial regression of TKW on environmental covariates
+   [4] L638: Table 5 QTL detected on the Arche 9 Récital DH population for the slope of factorial regression of TKW on environmental covariates
+   [2] L1594: Table 4 QTL detected on the
+## DX_WB_B26_1240 | 7 recs | classes {'Yield componen': 7} | e.g. BS00036104_51
+   [7] L1318: Table 4 Pleiotropic QTL detected in the Zhou 8425B/Chinese Spring population
+   [7] L574: Table 4 Pleiotropic QTL detected in the Zhou 8425B/Chinese Spring population
+   [2] L1256: Fig. 1 continued
+## DX_WB_B23_1116 | 7 recs | classes {'Yield componen': 7} | e.g. QAsw.crc-1A
+   [7] L1201: Table 5 Summary of QTL detected in the Superb/BW278 mapping population(178) for yield, yield components, and agronomic traits based on
+   [7] L430: Table 5 Summary of QTL detected in the Superb/BW278 mapping population(178) for yield, yield components, and agronomic traits based on
+## DX_WB_B18_0886 | 7 recs | classes {'Other agronomi': 7} | e.g. AX-95170863
+   [6] L917: Table 3 Annotation of genes in Loci20
+   [6] L294: Table 3 Annotation of genes in Loci20
+   [2] L545: Table S1 Significant associated loci for wheat root traits
+## DX_WB_B18_0874 | 7 recs | classes {'Other agronomi': 7} | e.g. QJS.nau-2D.1
+   [7] L797: Table 4 QTL clusters associated with two or more than two traits
+   [7] L744: Fig. 1 Phenotype of main phenology traits
+   [7] L258: Table 4 QTL clusters associated with two or more than two traits
+## EX_10_2135_CROPSCI2014_10_0711 | 6 recs | classes {'Other agronomi': 6} | e.g. QRkc-1A.2
+   [6] L944: Table 3. Quantitative trait loci (QTLs) detected at least in three treatments.
+   [6] L850: Table S4 ESM; Fig. 1). Of these QTLs, 35, 55, and 37 were
+   [6] L339: Table 3. Quantitative trait loci (QTLs) detected at least in three treatments.
+## EX_10_2135_CROPSCI2008_06_0329 | 6 recs | classes {'Spike and grai': 6} | e.g. Xbarc1064-Xbarc101
+   [6] L773: Table 3. Summary of QTLs for kernel shattering, glume strength and other traits identiﬁed in a recombinant inbred line popula-
+   [6] L282: Table 3. Summary of QTLs for kernel shattering, glume strength and other traits identiﬁed in a recombinant inbred line popula-
+## EX_10_2135_CROPSCI2003_6440 | 6 recs | classes {'Grain quality': 6} | e.g. 1D
+   [1] L755: Fig. 4. Polymorphism detected with a closely linked microsatellite marker GDM141 in hard winter wheat cultivars.
+   [1] L738: Fig. 3. Molecular markers closely linked to the Cmc4 locus in WGRC40. DNA polymorphisms as detected in WGRC40 (Cmc4), Wichita, TAM
+   [1] L668: Table 3. Response of F2 populations derived from monosomic
+## EX_10_1007_S00122_005_0073_5 | 6 recs | classes {'Grain quality': 6} | e.g. 1A
+   (no table block holds any record name)
+## EX_10_1002_JSF2_192 | 6 recs | classes {'Grain quality': 6} | e.g. 4B
+   [1] L787: TABLE 1 Summary of descriptive statistics for grain physical characteristics measured using traditional laboratory and digital image analysis
+   [1] L392: Figure 2). The QTL on chromosome 3A was located on the long arm
+   [1] L217: TABLE 1 Summary of descriptive statistics for grain physical characteristics measured using traditional laboratory and digital image analysis
+## DX_WB_B35_1711 | 6 recs | classes {'Yield componen': 6} | e.g. TraesCS7B02G317500
+   [6] L2304: Table 8 Details of 16 CGs showing putative associations with drought stress (resistance/tolerance/ susceptibility) in wheat and other plant species
+   [6] L1254: Supplementary Table S3. Summary of candidate genes showing p 
+   [6] L610: Table 8 Details of 16 CGs showing putative associations with drought stress (resistance/tolerance/ susceptibility) in wheat and other plant species
+## DX_WB_B31_1499 | 6 recs | classes {'Other agronomi': 6} | e.g. BS00065607_51
+   [6] L1700: Table 6 Loci associated with natural population panicle traits and the percentage of phenotypic variation explained (R2)
+   [6] L573: Table 6 Loci associated with natural population panicle traits and the percentage of phenotypic variation explained (R2)
+   [3] L1760: Table 6 (continued)
+## EX_10_29252_JABR_05_03_02 | 6 recs | classes {'Grain quality': 6} | e.g. Xbarc80
+   [4] L812: Table 4. Association of SSR Markers With Traits
+   [4] L286: Table 4. Association of SSR Markers With Traits
+   [1] L758: Table 2. Analysis of Variance for Seed Quality Traits
+## EX_10_1080_13102818_2022_2054728 | 5 recs | classes {'Other agronomi': 5} | e.g. E2
+   (no table block holds any record name)
+## DX_WB_B39_1881 | 5 recs | classes {'Spike and grai': 5} | e.g. AX-109775854
+   [5] L1081: Table 4 The superior allelic effect and superior allele frequency of significant loci associated with kernel traits
+   [5] L1032: Table 3 The repetitively detected MTA for kernel traits and their comparison to previous reports
+   [5] L330: Table 4 The superior allelic effect and superior allele frequency of significant loci associated with kernel traits
+## DX_WB_B37_1784 | 5 recs | classes {'Yield componen': 5} | e.g. QLsh.saas-4Dc
+   [4] L867: Table 2 QTLs detected in the Chuanmai 42 9 86-741 (C8) and Chuanmai 42 9 Chuannong 16 (CC) RIL populations
+   [4] L239: Table 2 QTLs detected in the Chuanmai 42 9 86-741 (C8) and Chuanmai 42 9 Chuannong 16 (CC) RIL populations
+   [1] L1036: Fig. 6 Comparative
+## DX_WB_B35_1690 | 5 recs | classes {'Other agronomi': 5} | e.g. BS00068239_51
+   [5] L5601: Table 3 QTL detected in the Simeto 9 Molise Colli segregating populations for traits related to kernel morphology and seed weight
+   [5] L519: Table 3 QTL detected in the Simeto 9 Molise Colli segregating populations for traits related to kernel morphology and seed weight
+   [2] L1082: --- SHEET SMC map (3999x8)
+## DX_WB_B30_1465 | 5 recs | classes {'Yield componen': 5} | e.g. AX-108988107
+   [1] L985: Table 4 QTL clusters for quality-related traits identified in Banmangzi/Jimai 22 RIL populations and their positions on the linkage
+   [1] L928: Table 3 The best combination of haplotypes for each QTL
+   [1] L867: Table 2 QTL for yield-related traits in the Banmangzi/Jimai 22 RIL population
+## DX_WB_B27_1283 | 5 recs | classes {'Yield componen': 5} | e.g. QSnue-1D
+   [5] L1126: Table 5 Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least four treatments
+   [5] L395: Table 5 Summary of relatively high frequency QTLs (RHF-QTLs), defined as QTLs detected in at least four treatments
+   [3] L1071: Fig. 1 continued
+## DX_WB_B18_0877 | 5 recs | classes {'Other agronomi': 5} | e.g. BS00064423_51
+   [5] L1245: Table 7 Identification and information of candidate genes
+   [5] L483: Table 7 Identification and information of candidate genes
+   [4] L1108: Table 4 Stable loci significantly associated with stomatal traits in wheat
+## EX_10_1007_S10681_015_1424_1 | 5 recs | classes {'Other agronomi': 5} | e.g. Xbarc124
+   [3] L855: Fig. 3 Linkage maps of trg Chromosome 3D Chromosome 2D Chromosome 2D
+   [3] L511: Fig. 5 Phenotypes heading and ligular regions of T. durum
+   [3] L248: Fig. 3 Linkage maps of trg Chromosome 3D Chromosome 2D Chromosome 2D
+## EX_10_1007_S11033_022_07720_7 | 4 recs | classes {'Other agronomi': 4} | e.g. wmc612-bp306
+   [4] L1679: Fig. 2 Manhattan plot showing the genome-wide scan of SSR markers associated with Platinum content. The red horizontal dashed line indicates
+   [4] L1645: Table 3 Markers list significantly associated with Pt contents using of this issue, no previous studies on Pt accumulation have
+   [4] L492: Fig. 2 Manhattan plot showing the genome-wide scan of SSR markers associated with Platinum content. The red horizontal dashed line indicates
+## EX_10_1007_S11032_021_01201_8 | 4 recs | classes {'Other agronomi': 4} | e.g. 3rd
+   [3] L676: Table 1 QTL for trichome length and density identified in the population of EGA Wylie/Sumai 3
+   [3] L459: --- TABLE 1
+   [3] L206: Table 1 QTL for trichome length and density identified in the population of EGA Wylie/Sumai 3
+## EX_10_1007_S11032_011_9600_Z | 4 recs | classes {'Grain quality': 4} | e.g. Xwmc630b
+   [4] L1741: Fig. 1. Only QTL with LOD values C 3.0 were GYS and GPC/KNS mapping but failed to show
+   [4] L338: Fig. 1. Only QTL with LOD values C 3.0 were GYS and GPC/KNS mapping but failed to show
+   [1] L1671: Table 2 Correlation
+## DX_WB_B32_1564 | 4 recs | classes {'Yield componen': 4} | e.g. QKer.ksu-3D
+   [4] L1777: Table 5 Putative QTLs detected in the backcross population from the cross TA4152-4 · Karl 92
+   [4] L1254: Table 2 Means and ranges of the BC2F2-derived lines and the recurrent parent
+   [4] L759: Table 5 Putative QTLs detected in the backcross population from the cross TA4152-4 · Karl 92
+## DX_WB_B31_1523 | 4 recs | classes {'Yield componen': 4} | e.g. QCpt.nau-1A
+   [4] L1042: Table 2 QTLs for SPL, SPN and compactness detected with mapmaker/QTL
+   [4] L250: Table 2 QTLs for SPL, SPN and compactness detected with mapmaker/QTL
+   [2] L1317: Table 5 Two-locus interactions in RIL population identiWed in both 2004JA and 2005JP
+## EX_10_2135_CROPSCI2010_04_0193 | 4 recs | classes {'Grain quality': 4} | e.g. wmc25
+   [3] L1106: Table 4. Summary of quantitative trait loci (QTL) statistics for milling and baking quality traits detected in the ‘25R26’ × ‘Foster’
+   [3] L539: Table 5. Summary of parental means and recombinant inbred line (RIL) population means and ranges for two RIL populations
+   [3] L408: Table 4. Summary of quantitative trait loci (QTL) statistics for milling and baking quality traits detected in the ‘25R26’ × ‘Foster’
+## EX_10_1007_S10681_011_0532_9 | 4 recs | classes {'Grain quality': 2, 'Other agronomi': 2} | e.g. Xgwm135
+   [3] L1194: Fig. 6 Mapping of three brittle culm mutants brc1, brc2, and
+   [3] L1155: Fig. 5 PCR amplification
+   [3] L1118: Fig. 4 Identification of putative linked SSR markers Xbarc37, none of the six EST sequences showed similarity with
+## EX_10_1007_S00122_002_1044_8 | 4 recs | classes {'Grain quality': 4} | e.g. Xgwm261*
+   [3] L664:  Table 2 QTLs detected using the new version of the map. New ing bootstrap re-sampling. Add.: additive value of the QTL.
+   [3] L206:  Table 2 QTLs detected using the new version of the map. New ing bootstrap re-sampling. Add.: additive value of the QTL.
+## EX_10_1007_S11032_014_0028_0 | 3 recs | classes {'Grain quality': 3} | e.g. KHA
+   [3] L1078: Table 2 Chromosome regions and significant marker alleles associated with kernel hardness (KHA), test weight (TWT), and plant
+   [3] L1038: Fig. 2 Neighbor-joining
+   [3] L1000:  Fig. 1 3D PCA plot of a core collection of 94 wheat lines.
+## DX_WB_B39_1896 | 3 recs | classes {'Yield componen': 3} | e.g. AX-109453858
+   [3] L1179: Table 2 Physical position of close or identical SNPs with those of the reported SNP/SSR markers
+   [3] L477: Table 2 Physical position of close or identical SNPs with those of the reported SNP/SSR markers
+   [2] L1127: Fig. 4 Linkage disequilibrium heatmap (bottom) surrounding been detected on almost all 21 wheat chromosomes
+## DX_WB_B38_1850 | 3 recs | classes {'Spike and grai': 3} | e.g. AX-111582953
+   [3] L1037: Table 1 Mapped KASP markers and their physical position
+   [3] L161: Table 1 Mapped KASP markers and their physical position
+## DX_WB_B38_1831 | 3 recs | classes {'Yield componen': 3} | e.g. QT.nau-2D
+   [3] L1031: Table 3 QTLs for plant height Traits Chromosome Peak (cM) Flanking markers LOD scores PVE (%) Additive effect
+   [3] L351: Table 3 QTLs for plant height Traits Chromosome Peak (cM) Flanking markers LOD scores PVE (%) Additive effect
+   [2] L1077: Fig. 4 The major QTLs for
+## DX_WB_B36_1747 | 3 recs | classes {'Yield componen': 3} | e.g. wsnp_Ex_c7285_12506938
+   [3] L1121: Table 2 Quantitative trait loci for panicle exsertion length identified in the HN-RIL and HM-RIL populations evaluated in BLUP
+   [3] L352: Table 2 Quantitative trait loci for panicle exsertion length identified in the HN-RIL and HM-RIL populations evaluated in BLUP
+   [2] L1149: Table 3 Covariance QTL analysis for the eight major PEL QTL in the HN-RIL and HM-RIL populations
+## DX_WB_B35_1676 | 3 recs | classes {'Other agronomi': 3} | e.g. QKdr.sau-4B.2
+   [3] L1316: Table 5 QTL clusters for yield-related traits and their positions on the consensus map
+   [3] L447: Table 5 QTL clusters for yield-related traits and their positions on the consensus map
+   [2] L1246: Table 4 Stable QTL mapping results of multiple environment analysis
+## DX_WB_B34_1646 | 3 recs | classes {'Other agronomi': 3} | e.g. QLpx.ipk-4B
+   [3] L745:  Table 3 presents the results of quantitative trait loci ular markers revealed for TPDO activity, whereas the
+   [3] L728: Table 3. Designations of QTL detected in RIL/ITMI population for the activity of LOX and TPDO enzymes
+   [3] L235:  Table 3 presents the results of quantitative trait loci ular markers revealed for TPDO activity, whereas the
+## DX_WB_B30_1467 | 3 recs | classes {'Yield componen': 3} | e.g. QChl-10.caas-4BS
+   [3] L1813: Table 2 QTL clusters for both canopy activity related traits in the present study and grain yield related traits in our previous study
+   [3] L777: Table 2 QTL clusters for both canopy activity related traits in the present study and grain yield related traits in our previous study
+   [2] L1761: Fig. 1 continued
+## DX_WB_B30_1429 | 3 recs | classes {'Yield componen': 3} | e.g. QPpd.agt-1A
+   [3] L1025: Table 3 Correlation matrix for the environmental covariables used for QCI analysis
+   [3] L266: Table 3 Correlation matrix for the environmental covariables used for QCI analysis
+   [1] L1250: Fig. 2 Predictions of the grain
+## DX_WB_B28_1353 | 3 recs | classes {'Yield componen': 3} | e.g. QBr.spa-3A
+   [3] L793: Table 2 Number of genotypes showing signiWcant transgressive seg- 15.5% of the phenotypic variation when averaged over the
+   [3] L258: Table 2 Number of genotypes showing signiWcant transgressive seg- 15.5% of the phenotypic variation when averaged over the
+## DX_WB_B26_1242 | 3 recs | classes {'Spike and grai': 3} | e.g. TraesCS1B01G213900
+   [3] L1691: Table 3 Candidate genes that include significantly associated QTN for seven grain morphology traits
+   [3] L728: Table 3 Candidate genes that include significantly associated QTN for seven grain morphology traits
+## DX_WB_B21_1014 | 3 recs | classes {'Yield componen': 3} | e.g. RFL_Contig4517_1276
+   [3] L1076:  Table 5 Predicted candidate genes for SNP markers significantly associated with amylose (AMS), amylopectin (AMP) and total starch content (TSC) in mo
+   [3] L410:  Table 5 Predicted candidate genes for SNP markers significantly associated with amylose (AMS), amylopectin (AMP) and total starch content (TSC) in mo
+   [1] L1023: Table 4 Significant (P B 10-4) or stable MTAs and percentages of phenotypic variation explained for mean thousand kernel
+## EX_10_1007_S10722_024_01973_W | 3 recs | classes {'Grain quality': 3} | e.g. Xbarc67
+   [2] L1156:  Table 5 Single marker analysis of associated markers ity traits (GFeC, GZnC, and GPC). These segregants
+   [2] L1099: Table 4 The list of markers linked to grain micronutrients and protein identified by single marker analysis using 56 tetraploid wheat
+   [2] L1026: Fig. 1 Box plots for agro-morphological, physiological, and yield (g/plant), SPAD soil plant analysis development, NDVI
+## EX_10_1007_S10681_017_1894_4 | 3 recs | classes {'Other agronomi': 2, 'Grain quality': 1} | e.g. Xwmc25
+   [2] L881: Table 2 Chl a, Chl b, and Caro contents of Y, Yg, and G progeny of Ygm and Xinong1718 in different growth stages
+   [2] L265: Table 2 Chl a, Chl b, and Caro contents of Y, Yg, and G progeny of Ygm and Xinong1718 in different growth stages
+   [1] L1041: Fig. 4 SSR and EST-STS analysis of the F2 population derived yellow and green plants. M, 2 kb DNA ladder; PY Y plant of
+## EX_10_2135_CROPSCI2001_1750 | 2 recs | classes {'Other agronomi': 2} | e.g. NY18
+   [2] L858: Fig. 2. LOD scores of association between PPO activity and molecular markers on wheat chromosome 2D.
+   [2] L778: Table 1. Analysis of variance for polyphenol oxidase activities Table 2. DNA markers significantly associated† with polyphenol
+   [2] L758: Fig. 1. Distribution of PPO activity (L-DOPA and L-tyrosine) for M6/Opata 85 (A), NY18/CC (B), and ND2603/Butte 86 (C) recombinant
+## EX_10_1073_PNAS_252763199 | 2 recs | classes {'Other agronomi': 2} | e.g. Xgwm273a-Xgwm403a
+   [2] L740:  Table 2. Putative DSFs in wild emmer wheat, T. dicoccoides
+   [2] L283:  Table 2. Putative DSFs in wild emmer wheat, T. dicoccoides
+## EX_10_1046_J_1439_0523_2002_728336_X | 2 recs | classes {'Other agronomi': 2} | e.g. Xwmc182-6B
+   [2] L447:  Table 1: Markers signiﬁcantly
+   [2] L128:  Table 1: Markers signiﬁcantly
+## EX_10_1007_S10681_021_02778_Z | 2 recs | classes {'Other agronomi': 2} | e.g. qSE-1
+   [2] L973: Table 2 Candidate gene identification containing QTL location, chromosome location, QTL length (cM and bp), size of overall
+   [2] L372: Table 2 Candidate gene identification containing QTL location, chromosome location, QTL length (cM and bp), size of overall
+## EX_10_1002_AGG2_70299 | 2 recs | classes {'Other agronomi': 1, 'Grain quality': 1} | e.g. S6D_22769897
+   [2] L1354: Figure 5A–H and Figure S1. 4.1 Phenotypic variance
+   [2] L461: Figure 5A–H and Figure S1. 4.1 Phenotypic variance
+## DX_WB_B39_1910 | 2 recs | classes {'Yield componen': 2} | e.g. QLWRzv.swust-2BS
+   [2] L2355: Table 6 Correlation between stripe rust infection type and grain-related traits
+   [2] L886: Table 6 Correlation between stripe rust infection type and grain-related traits
+   [1] L2319: Table S3). A comprehensive genome-wide variant calling The candidate genes identified in both genetic back-
+## DX_WB_B39_1895 | 2 recs | classes {'Yield componen': 2} | e.g. QTA.caas-5DL
+   [2] L1149: Fig. 5 Phenotypic differences in tiller angles between the Zhongmai Comparisons with previous reports
+   [2] L1034: Fig. 3 Phenotypic differences in tiller angles between the Zhongmai Zhongmai 895//Zhongmai 871; b QTA.caas-5DL in Zhongmai 871/
+   [2] L959: Table 1 QTL for tiller angle detected by inclusive composite interval mapping (ICIM) in the Zhongmai 871/Zhongmai 895 RIL population
+## DX_WB_B39_1890 | 2 recs | classes {'Spike and grai': 2} | e.g. QSNL.nwafu-3D
+   [2] L1406:  Table 2 (continued)
+   [2] L423:  Table 2 (continued)
+## DX_WB_B39_1889 | 2 recs | classes {'Yield componen': 2} | e.g. BS00024548_51
+   [2] L1215:  Table 3 SNPs and candidate genes identified in the targeted QTL genomic region
+   [2] L1086: Fig. 1 Average plant height of the NIL isolines at maturity. Pair 1: NIL-DT4ABD-5B and NIL-DT4ABD-5D; Pair 7: NIL-HT3-
+   [2] L367:  Table 3 SNPs and candidate genes identified in the targeted QTL genomic region
+## DX_WB_B37_1788 | 2 recs | classes {'Yield componen': 2} | e.g. QGn.nfcri-4D
+   [2] L1920: Fig. 1 continued 4A 4B 4D 5A
+   [2] L581: Fig. 1 continued 4A 4B 4D 5A
+## DX_WB_B35_1681 | 2 recs | classes {'Yield componen': 2} | e.g. QSf.cerz-5AL.2
+   [1] L3158:  Table 4 QTL 9 environment interactions detected in the RIL population
+   [1] L2380: Table 2 continued
+   [1] L2268: Table 2 QTL analyses for yield and yield-related traits in the UC1113 9 Kofa RIL population in seven environments in Argentina
+## DX_WB_B33_1589 | 2 recs | classes {'Yield componen': 2} | e.g. TraesCS6D02G287800
+   [2] L1177: Table 2 The promising candidate genes underlying the seven QTL positively contributing to theoretical
+   [2] L390: Table 2 The promising candidate genes underlying the seven QTL positively contributing to theoretical
+## DX_WB_B32_1526 | 2 recs | classes {'Yield componen': 2} | e.g. QFlr.sicau-5B
+   [2] L1769: Fig. 7 The maps of QFll.sicau-5B.3/QFlr.sicau-5B (a), QFll.sicau-2D.3/QFlw.sicau-2D/QFla.sicau-2D (b upper) and QFloa.sicau-
+   [2] L1724: Fig. 6 Validation of QFll.sicau-2D.3 in populations of 20828/SY95- the allele of 20828 and other types of boxes represent lines carrying
+   [2] L1691: Fig. 5 Validation of QFll.sicau-5B.3 and QFlr.sicau-5B in five 2SY, 2SM, 2CM, 2SS and 2-2-1. Blank box represents lines carrying
+## DX_WB_B31_1515 | 2 recs | classes {'Other agronomi': 2} | e.g. QLWGC.cau-3A.1
+   [2] L2561: Fig. 6 Venn diagrams showing
+   [2] L602: Fig. 6 Venn diagrams showing
+   [1] L2490: Table S5). cau-5A (705–708 Mb), was detected one chromosomes
+## DX_WB_B31_1478 | 2 recs | classes {'Yield componen': 2} | e.g. QSd.cau-2B
+   [1] L4808: Table 1 The QTL regions Chromosome Interval (cM) Associated ­traita stable ­QTLb PVE (%) Detected ­environmentc
+   [1] L4757: Fig. 2 Correlation coefficients among yield- and quality-related traits in the RIL population. *, **and *** indicate significance at the 0.05, 0.01
+   [1] L4725: Fig. 1 Histograms of frequency distributions of the BLUP values for ber (f), spikelet density (g), grain protein content (h), and grain starch
+## DX_WB_B30_1460 | 2 recs | classes {'Yield componen': 2} | e.g. IWA731
+   [2] L965:  Table 1 Details of QTL detected for grain yield and yield components in seven Oklahoma environments from 2001 to 2003
+   [2] L167:  Table 1 Details of QTL detected for grain yield and yield components in seven Oklahoma environments from 2001 to 2003
+   [1] L1359: Table 3 QTL with additive 9 environment interactions for grain yield and yield components
+## DX_WB_B30_1428 | 2 recs | classes {'Yield componen': 2} | e.g. QPpd.agt-1A
+   [2] L1331: Table 5 continued
+   [2] L544: Table 5 continued
+   [1] L1272: Table 5 The chromosome location and significance of QTL for grain yield-adj and grain yield components-adj at each of the environments used
+## DX_WB_B29_1395 | 2 recs | classes {'Yield componen': 2} | e.g. QGw.mst-3B
+   [2] L1666:  Table 7 TaGW2-A1 near-isogenic line (NIL) allele means for the competition and seeding density experiments
+   [2] L1565:  Table 6 QGw.mst-3B near-isogenic lines (NIL) allele means for the competition and seeding density experiments
+   [2] L1495: Table 5 WAPO-A1 near-isogenic lines (NIL) allele means for the competition and seeding density experiments
+## DX_WB_B29_1380 | 2 recs | classes {'Other agronomi': 2} | e.g. AX-108758236
+   [2] L1094: Table 5 QTL clusters simultaneously controlling multiple traits
+   [2] L992: Table 4 QTL for grain traits detected in the RIL population by composite interval mapping
+   [2] L389: Table 5 QTL clusters simultaneously controlling multiple traits
+## DX_WB_B26_1238 | 2 recs | classes {'Yield componen': 2} | e.g. IWA4662
+   [2] L784: Table 2. Genome-wide association study statistics including single nucleotide polymorphism (SNP) coordinate, trait associated
+   [2] L242: Table 2. Genome-wide association study statistics including single nucleotide polymorphism (SNP) coordinate, trait associated
+   [1] L886: Fig. 3. Manhattan plots showing the marker-trait associations for baking traits (i.e., water solvent retention capacity [WA], sodium
+## DX_WB_B24_1152 | 2 recs | classes {'Other agronomi': 2} | e.g. QHl.ipk-4B
+   [2] L1004: Table 3 Detected QTLs
+   [2] L998: Fig. 3 Molecular linkage maps showing the positions of (ITMI mapping population). Genetic distances are given in
+   [2] L922: Fig. 1 Microsatellite linkage map showing the position of The traits were contributed by the synthetic
+## DX_WB_B23_1085 | 2 recs | classes {'Yield componen': 2} | e.g. wsnp_BE443531B_Ta_1_1C
+   (no table block holds any record name)
+## DX_WB_B22_1042 | 2 recs | classes {'Other agronomi': 2} | e.g. QEc.fcu-5A
+   [2] L2418: Fig. 5 Composite interval mapping (CIM) of QTLs (LOD [ 3) with reduced length contributed by TA4152-60 (b) CIM of
+   [2] L2188: Table 3 Composite interval mapping detected QTLs (LOD [ 3) for associated with days to heading, plant height, spike length,
+   [2] L1103: Fig. 5 Composite interval mapping (CIM) of QTLs (LOD [ 3) with reduced length contributed by TA4152-60 (b) CIM of
+## DX_WB_B21_1019 | 2 recs | classes {'Yield componen': 2} | e.g. QFlan.cau-5A.2
+   [1] L2545: Supplementary Table S5). In contrast, no significant in the cultivars over the registered years
+   [1] L2505: Table 2 Marker/haplotype–trait associations revealed in the SNP-based and functional haplotype-based GWAS approaches
+   [1] L505: Supplementary Table S5). In contrast, no significant in the cultivars over the registered years
+## DX_WB_B14_0659 | 2 recs | classes {'Other agronomi': 2} | e.g. QZad-aww-7D
+   [2] L1354:  Fig. 4. (Continued ).
+   [2] L1162: Fig. 1. Wald test statistic for the effect of each of the ﬁve maturity-related loci on the metabolic traits. Horizontal lines indicate different signi
+   [2] L1085: Table 1
+## EX_10_2135_CROPSCI2012_04_0241 | 2 recs | classes {'Other agronomi': 2} | e.g. Xwmc116
+   [1] L516: Figure 1. Physical map of the long arm of Chinese Spring chromosome 7D (leftmost). The identiﬁcation of deletion line fraction arm
+   [1] L200: Figure 1. Physical map of the long arm of Chinese Spring chromosome 7D (leftmost). The identiﬁcation of deletion line fraction arm
+## EX_10_3724_SP_J_1006_2021_01053 | 1 recs | classes {'Other agronomi': 1} | e.g. Qph.nau-5B
+   [1] L670: Table 5 Thousand-grain weight of the NILs with different alleles of Qph.nau-5B and their recurrent parent
+   [1] L658: Table 4 Spike length of the NILs with different alleles of Qph.nau-5B and their recurrent parent
+   [1] L646: Table 3 Spike number per plant of the NILs with different alleles of Qph.nau-5B and their recurrent parent
+## EX_10_3724_SP_J_1006_2017_00496 | 1 recs | classes {'Spike and grai': 1} | e.g. Qwa.sau-4AS
+   [1] L478:  Fig. 4 Box plot distribution of awn length in different
+   [1] L431:  Table 1 QTLs for awn length identified in the population of ZM9023 × Q1028
+   [1] L195:  Fig. 4 Box plot distribution of awn length in different
+## EX_10_2135_CROPSCI2009_03_0145 | 1 recs | classes {'Other agronomi': 1} | e.g. barc74-gwm604
+   [1] L1213: Table 5. Significant quantitative trait loci (QTL) identified through composite interval mapping for stem cutting or infestation by
+   [1] L464: Table 5. Significant quantitative trait loci (QTL) identified through composite interval mapping for stem cutting or infestation by
+## EX_10_1111_TPJ_16023 | 1 recs | classes {'Other agronomi': 1} | e.g. 7B_704666757
+   [1] L1173: Figure 6. Karyotypes and grain-related traits in DHs carrying favored SCVs.
+   [1] L350: Figure 6. Karyotypes and grain-related traits in DHs carrying favored SCVs.
+## EX_10_1111_J_1439_0523_2004_00995_X | 1 recs | classes {'Other agronomi': 1} | e.g. CS
+   (no table block holds any record name)
+## EX_10_1111_AAB_12276 | 1 recs | classes {'Grain quality': 1} | e.g. QZn.
+   (no table block holds any record name)
+## EX_10_1007_S11032_014_0098_Z | 1 recs | classes {'Other agronomi': 1} | e.g. TaVP
+   (no table block holds any record name)
+## EX_10_1007_S10681_023_03202_4 | 1 recs | classes {'Other agronomi': 1} | e.g. 3.49
+   [1] L2123:  Table 5 A summary of the QTLs for grain size and shape-related traits in einkorn wheat. The rows belonging to stable QTLs are shaded by the grey colo
+   [1] L1974: Table 1 Summary of descriptive statistics of the two parental genotypes and the RIL mapping population over five environments
+   [1] L1653: --- TABLE 1
+## EX_10_1007_S10681_015_1421_4 | 1 recs | classes {'Other agronomi': 1} | e.g. ANW
+   [1] L723:  Fig. 2 Linkage maps for Lg3 in chromosome 2AL and Lg1 in
+   [1] L695: Table 4 Segregation for ligules in 19 F2 populations from Chromosome 2BL
+   [1] L674:  Fig. 1 Phenotypes of near-isogenic lines; LD222, ANW 12A,
+## EX_10_1007_S10681_010_0283_Z | 1 recs | classes {'Other agronomi': 1} | e.g. Xgwm455
+   [1] L470: Table 2 F2 segregation of non-glaucous phenotypes in three However, seven markers, which were proximal to the
+   [1] L413: Table 1 Segregation for non-glaucousness in three populations
+   [1] L201: Fig. 2 Linkage maps
+## EX_10_1007_S00122_026_05299_2 | 1 recs | classes {'Other agronomi': 1} | e.g. Rht29
+   [1] L2238: Fig. 5 Analysis of the genetic effects of the mutant gene in the RK6- or Rht-B1i, and for Rht-B29 indicated the mutant type (Rht-B29b) or
+   [1] L2201: Fig. 4 Transcriptome analysis of the elongating peduncle. a, sion levels of DEGs encoding key enzymes catalyzing bioactive GA
+   [1] L2144: Fig. 3 Genetic analysis and molecular mapping of Rht29. a and b, BSE based on plotting of G’ value on 21 chromosomes of wheat. e,
+## EX_10_1007_S00122_026_05231_8 | 1 recs | classes {'Other agronomi': 1} | e.g. Xbarc48
+   [1] L1020: Fig. 3 Expression profiles of genes within the target genomic interval between hairy and glabrous leaf sheaths. (A) The FPKM values of genes
+   [1] L318: Fig. 3 Expression profiles of genes within the target genomic interval between hairy and glabrous leaf sheaths. (A) The FPKM values of genes
+## EX_10_1007_S00122_006_0431_Y | 1 recs | classes {'Grain quality': 1} | e.g. Xcfa2076
+   [1] L815: Fig. 1 Morphological fea-
+   [1] L222: Fig. 1 Morphological fea-
+## DX_WB_B38_1848 | 1 recs | classes {'Yield componen': 1} | e.g. AX-109837985
+   [1] L1102:  Fig. 4 Boxplot showing the effects of QSD.sau.2B (AX-111715789, A), and QSD.sau.7A (AX-109837985, B) by comparing two allelic groups. SD spike densit
+   [1] L1063: Table 3 List of identified QTL for spike density at multiple environments and BLUP datasets
+   [1] L1021: Table 2 Correlation coefficients among spike density and other agro- Among these, QSD.sau.2B is represented by three closely
+## DX_WB_B37_1821 | 1 recs | classes {'Spike and grai': 1} | e.g. QEW.sicau-2CN-2D
+   [1] L1163: Fig. 6 Sequence polymorphism
+   [1] L1125: Fig. 5 Student’s t test between lines carrying 1BS and 1RS chromosome arms for embryo size in the 20,828/Chuannong16 (2CN) population.
+   [1] L1095: Fig. 3 Genetic effect analyses of QEL.sicau-2CN-2D.1 on agronomic traits ns: no significance, *****: significance level at P = 0.0001
+## DX_WB_B37_1820 | 1 recs | classes {'Spike and grai': 1} | e.g. QKWPur-2D.1
+   [1] L1133: Fig. 4 Analysis of the regulation of TaFPF1 expression. a The the transcriptional activation activity of TaFPF1. The activities of
+   [1] L1045: Table 1 (continued)
+   [1] L473: Fig. 4 Analysis of the regulation of TaFPF1 expression. a The the transcriptional activation activity of TaFPF1. The activities of
+## DX_WB_B37_1819 | 1 recs | classes {'Yield componen': 1} | e.g. QFlr.cau-5A.1
+   [1] L3818:  Table 3 QTL for FLW and FLR detected in all the environments in the Yanda1817 9 Beinong6 RIL population
+   [1] L3141: Fig. 2 continued
+   [1] L2265: Table 2 Correlation coefficients between flag leaf traits and yield-related traits in the Yanda1817 9 Beinong6 RIL population
+## DX_WB_B37_1803 | 1 recs | classes {'Yield componen': 1} | e.g. QSD.sicau-D12-3B.2
+   [1] L1022: Table 2 Major QTL identified for SNS and other traits in the D12 population across diverse environments
+   [1] L294: Table 2 Major QTL identified for SNS and other traits in the D12 population across diverse environments
+## DX_WB_B37_1797 | 1 recs | classes {'Yield componen': 1} | e.g. BS00064055_51
+   [1] L767: Table 2 Correlation coefficients for the number of tillers in the H461/CN16 populations
+   [1] L245: Table 2 Correlation coefficients for the number of tillers in the H461/CN16 populations
+## DX_WB_B37_1783 | 1 recs | classes {'Yield componen': 1} | e.g. TraesCS7A01G481600
+   [1] L1191: Fig. 4 Yield under rain-fed (a)
+   [1] L1135: Fig. 2 Haplotype diversity across 2.23 Mb qNRN-7A region show- white in exome SNPs indicate reference nucleotide in IWGSC RefSeq
+   [1] L458: Fig. 4 Yield under rain-fed (a)
+## DX_WB_B36_1771 | 1 recs | classes {'Spike and grai': 1} | e.g. QGcp.mna-2B
+   [1] L1093: Table 3 Phenotypic correlation coefficients among traits based on trait values averaged across three environments in 2006
+   [1] L349: Table 3 Phenotypic correlation coefficients among traits based on trait values averaged across three environments in 2006
+## DX_WB_B36_1725 | 1 recs | classes {'Spike and grai': 1} | e.g. TraesCS5D02G317400
+   [1] L1827: Fig. 3 Genetic effect of QTKW.caas-5DL on thousand kernel weight tively. b Comparisons of TKW between panel members with con-
+   [1] L1802: Table 1 Predicted candidate genes of QTKW.caas-5DL
+   [1] L318: Fig. 3 Genetic effect of QTKW.caas-5DL on thousand kernel weight tively. b Comparisons of TKW between panel members with con-
+## DX_WB_B32_1548 | 1 recs | classes {'Spike and grai': 1} | e.g. QGwt.crc-4D
+   [1] L1801: Table 3 Details of markers found to be associated with GW through association mapping and their comparison with present and
+   [1] L341: Table 3 Details of markers found to be associated with GW through association mapping and their comparison with present and
+## DX_WB_B32_1532 | 1 recs | classes {'Yield componen': 1} | e.g. TraesCS2B02G472600
+   [1] L2191: Table 6 A summary of of selected candidate genes (CGs) and their functions
+   [1] L957: Table 6 A summary of of selected candidate genes (CGs) and their functions
+## DX_WB_B31_1482 | 1 recs | classes {'Other agronomi': 1} | e.g. Excalibur_c19552_319
+   [1] L1238: Table 2 Stable QTLs for VB6 in wheat grain present in the three environments
+   [1] L448: Table 2 Stable QTLs for VB6 in wheat grain present in the three environments
+## DX_WB_B28_1369 | 1 recs | classes {'Yield componen': 1} | e.g. TraesCS5A03G0750800
+   [1] L1225:  Table 3
+   [1] L596: Table 3 Description of the predicted genes in the candidate interval between markers SSR1017544 and SSR1018075 containing QSl.
+   [1] L412: Table 8). However, the phenotypic variance between a main role. Thus, the QTL was stably expressed and
+## DX_WB_B28_1330 | 1 recs | classes {'Yield componen': 1} | e.g. wsnp_CAP11_
+   [1] L1518: Table 1 (continued)
+   [1] L490: Table 1 (continued)
+## DX_WB_B24_1155 | 1 recs | classes {'Yield componen': 1} | e.g. QGN-2B
+   [1] L5162: Table 6). Consistent occurrence of QTL detections in show significant contributions of Blanca Fuerte
+   [1] L521: Table 6). Consistent occurrence of QTL detections in show significant contributions of Blanca Fuerte
+## DX_WB_B23_1095 | 1 recs | classes {'Yield componen': 1} | e.g. wsnp_Ex_c48922_53681502
+   [1] L663: Table 1. List of quantitative trait loci from winter wheat for validation in the spring wheat association mapping initiative panel
+   [1] L153: Table 1. List of quantitative trait loci from winter wheat for validation in the spring wheat association mapping initiative panel
+## DX_WB_B22_1078 | 1 recs | classes {'Yield componen': 1} | e.g. QSsm.neb-3A.1
+   [1] L1075: Table 3. Quantitative trait loci (QTLs) for grain yield (GYLD, kg ha −1), 1000-kernel weight (TKW, g), grain volume weight (GVW, kg
+   [1] L399: Table 3. Quantitative trait loci (QTLs) for grain yield (GYLD, kg ha −1), 1000-kernel weight (TKW, g), grain volume weight (GVW, kg
+## DX_WB_B22_1033 | 1 recs | classes {'Yield componen': 1} | e.g. AX-89398511
+   [1] L995: Table 3 Quantitative trait loci for wheat plant height and flag leaf-related traits detected in the M96-5/GX3 population
+   [1] L887: Table 2 Phenotypic data Traits Environments Parents RIL population
+   [1] L327: Table 3 Quantitative trait loci for wheat plant height and flag leaf-related traits detected in the M96-5/GX3 population
+## DX_WB_B21_1032 | 1 recs | classes {'Spike and grai': 1} | e.g. QKw.nau-5A
+   [1] L1153: Table 4 (continued)
+   [1] L924: Table 3 Summary of the QTLs identified for kernel dimensions in the five environments
+   [1] L833: Table 1 Kernel dimensions Trait Location Year Parent RIL H2
+## DX_WB_B21_1015 | 1 recs | classes {'Spike and grai': 1} | e.g. QKw.ncl-2D.2
+   [1] L1075: Table 3 Additive-effect QTLs for kernel morphological traits in introgression line population 2
+   [1] L392: Table 3 Additive-effect QTLs for kernel morphological traits in introgression line population 2
+## DX_WB_B20_0980 | 1 recs | classes {'Spike and grai': 1} | e.g. QRg.ipk-2D
+   [1] L924: Table 4 Correlation coefficients between traits of the same experiment
+   [1] L321: Table 4 Correlation coefficients between traits of the same experiment
+## DX_WB_B18_0883 | 1 recs | classes {'Other agronomi': 1} | e.g. wsnp_BE489901D_Ta_2_1
+   [1] L1161: Table 4 QTL mapping results of agronomy traits in H461 × CN16 RIL F7 F9 population
+   [1] L460: Table 4 QTL mapping results of agronomy traits in H461 × CN16 RIL F7 F9 population

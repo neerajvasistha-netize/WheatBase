@@ -1,0 +1,27 @@
+Source,Definition quoted,Result
+DX_WB_B18_0870,PH: Plant height; SPLT: Spike length; TPP: Tiller per plant; KWPS: Kernel weight per spike: KNPS: Kernel number per spike; TKW: Thousand kernels weight;,exact
+DX_WB_B18_0870,KL: Kernel length; KW: Kernel width; KS: Kernel size; IPP: Individual plant production.,exact
+DX_WB_B23_1093,"GY, grain yield; GNS, grain number per spike; TKW, thousand-kernel weight; TW, test weight; HD, days to heading after sowing; SG, stay-green",exact
+DX_WB_B26_1266,"HDD, days to heading; FWD, days to flowering; GFD, grain-filling duration; MAT, days to maturity; PHT, plant height; PDL, peduncle length; SSD, stem solidness; SPL,",exact
+DX_WB_B26_1266,"spike length; SKD, spikelets per head; KPS, kernels per spike; TKW, thousand-kernel weight; TWT, test weight; WGP, whole-grain protein; SDS, sodium dodecyl sulfate",exact
+DX_WB_B26_1266,"sedimentation; HIN, harvest index; GNY, grain yield",exact
+DX_WB_B27_1294,"CD1, CD2, and CD3: length of basal first, second, and third internodes, respectively; ZJ1, ZJ2, and ZJ3: diameter of basal first, second, and third internodes, respectively",exact
+DX_WB_B30_1468,Quantitative trait loci (QTL) for spike compactness (SC) and spike length (SL),exact
+DX_WB_B32_1531,"GWS grain weight per spike, TKW thousand-kernel weight, GL grain length, GW grain width, GL/GW grain length/grain width",exact
+DX_WB_B32_1531,"GWS grain weight per spike, TKW thousand-kernel weight, GL grain length, GW grain width, GL/GW grain length/grain width",exact
+DX_WB_B34_1645,FFE Fertile floret efficiency,exact
+DX_WB_B34_1645,FE Fruiting efficiency,exact
+DX_WB_B34_1645,FEm Fruiting efficiency at maturity,exact
+DX_WB_B35_1715,DTA: Days from emergence to anthesis; DM Lam: Dry weight lamina; LamPI: Lamina Partitioning Index; DM Spk: Dry weight spike; SPI: Spike,exact
+DX_WB_B35_1715,Partitioning Index; DM Ste: Dry weight stem; StePI: Stem Partitioning Index; DMSpkgm: Spike DM per unit area; Spklspk: Spikelets per spike; GA: Green Area; PH: Plant,exact
+DX_WB_B35_1715,Height; LnAwns: Length awns; LnPed: Length peduncle; LnInt3: Length internode 3; FE: Fruiting Efficiency,exact
+DX_WB_B35_1715,LSpk: Length Spike,exact
+DX_WB_B38_1859,ID-1	The first internode diameter (peduncle),exact
+DX_WB_B38_1859,ID-2	The second internode diameter,exact
+DX_WB_B38_1859,ID-3	The third internode diameter,exact
+DX_WB_B38_1859,ID-4	The fourth internode diameter,exact
+DX_WB_B38_1859,ID-5	The fifth internode diameter,exact
+EX_10_1007_S11032_026_01713_1,SL (Spike length),exact
+EX_10_1007_S11032_026_01713_1,SD (Spikelet Density),exact
+EX_10_1111_J_1744_7909_2006_00252_X,"DMA, dry matter accumulation; FLG, flag leaf greenness; FLW, flag leaf weight; GWE, grain weight per ear",exact
+EX_10_3724_SP_J_1006_2023_21018,旗叶叶绿素含量,exact

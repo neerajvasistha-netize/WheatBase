@@ -1,0 +1,406 @@
+Atlas id,Source,Locus,Class before,Trait as read,Atlas class,How read
+DX-11997,DX_WB_B18_0870,RAC875_c4602_886－BS00039187_51,Other agronomic traits,PH: Plant height,Plant height,trait named in the table block
+DX-11998,DX_WB_B18_0870,Excalibur_c91154_175－Ex_c45438_377,Other agronomic traits,PH: Plant height,Plant height,trait named in the table block
+DX-11999,DX_WB_B18_0870,Ra_c10310_595,Other agronomic traits,PH: Plant height,Plant height,trait named in the table block
+DX-11999,DX_WB_B18_0870,Ra_c10310_595,Other agronomic traits,SPLT: Spike length,Spike length,trait named in the table block
+DX-11999,DX_WB_B18_0870,Ra_c10310_595,Other agronomic traits,KWPS: Kernel weight per spike,Grain weight per spike,trait named in the table block
+DX-11999,DX_WB_B18_0870,Ra_c10310_595,Other agronomic traits,TKW: Thousand kernels weight,Thousand grain weight,trait named in the table block
+DX-12001,DX_WB_B18_0870,Excalibur_c53632_204－BS00059928_51,Other agronomic traits,PH: Plant height,Plant height,trait named in the table block
+DX-12004,DX_WB_B18_0870,RAC875_c29598_336－BS00022178_51,Other agronomic traits,PH: Plant height,Plant height,trait named in the table block
+DX-12005,DX_WB_B18_0870,Excalibur_c12675_1147－Ex_c66300_924,Other agronomic traits,PH: Plant height,Plant height,trait named in the table block
+DX-12006,DX_WB_B18_0870,BobWhite_s65081_93－wsnp_Ku_c25809_35776454,Other agronomic traits,PH: Plant height,Plant height,trait named in the table block
+DX-12009,DX_WB_B18_0870,CAP12_c1981_78－wsnp_Ex_rep_c68712_67571580,Other agronomic traits,SPLT: Spike length,Spike length,trait named in the table block
+DX-12011,DX_WB_B18_0870,CAP12_c7929_116－Excalibur_c20664_1596,Other agronomic traits,SPLT: Spike length,Spike length,trait named in the table block
+DX-12016,DX_WB_B18_0870,RAC875_c55270_272－wsnp_BE404947B_Ta_2_12,Other agronomic traits,TPP: Tiller per plant,Tiller number per plant,trait named in the table block
+DX-12020,DX_WB_B18_0870,RAC875_c32780_467,Other agronomic traits,KWPS: Kernel weight per spike,Grain weight per spike,trait named in the table block
+DX-12021,DX_WB_B18_0870,Excalibur_c3738_1316－Kukri_rep_c105704_342,Other agronomic traits,KWPS: Kernel weight per spike,Grain weight per spike,trait named in the table block
+DX-12021,DX_WB_B18_0870,Excalibur_c3738_1316－Kukri_rep_c105704_342,Other agronomic traits,TKW: Thousand kernels weight,Thousand grain weight,trait named in the table block
+DX-12021,DX_WB_B18_0870,Excalibur_c3738_1316－Kukri_rep_c105704_342,Other agronomic traits,KS: Kernel size,Kernel size,trait named in the table block
+DX-12021,DX_WB_B18_0870,Excalibur_c3738_1316－Kukri_rep_c105704_342,Other agronomic traits,IPP: Individual plant production,Individual plant production,trait named in the table block
+DX-12023,DX_WB_B18_0870,BobWhite_c14172_113－RFL_Contig2251_1349,Other agronomic traits,KWPS: Kernel weight per spike,Grain weight per spike,trait named in the table block
+DX-12024,DX_WB_B18_0870,Ex_c66350_322,Other agronomic traits,KWPS: Kernel weight per spike,Grain weight per spike,trait named in the table block
+DX-12024,DX_WB_B18_0870,Ex_c66350_322,Other agronomic traits,KW: Kernel width,Grain width,trait named in the table block
+DX-12025,DX_WB_B18_0870,RAC875_c63933_184,Other agronomic traits,KWPS: Kernel weight per spike,Grain weight per spike,trait named in the table block
+DX-12025,DX_WB_B18_0870,RAC875_c63933_184,Other agronomic traits,KNPS: Kernel number per spike,Grain number per spike,trait named in the table block
+DX-12026,DX_WB_B18_0870,RAC875_rep_c102893_780－wsnp_BG263358A_Ta_2_3,Other agronomic traits,KWPS: Kernel weight per spike,Grain weight per spike,trait named in the table block
+DX-12026,DX_WB_B18_0870,RAC875_rep_c102893_780－wsnp_BG263358A_Ta_2_3,Other agronomic traits,KNPS: Kernel number per spike,Grain number per spike,trait named in the table block
+DX-03569,DX_WB_B23_1093,IWA4214,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03570,DX_WB_B23_1093,IWA3428,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03571,DX_WB_B23_1093,IWA4216,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03572,DX_WB_B23_1093,IWA7812,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03573,DX_WB_B23_1093,IWA1756,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03574,DX_WB_B23_1093,IWA5648,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03575,DX_WB_B23_1093,IWA3994,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03576,DX_WB_B23_1093,IWA5120,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03577,DX_WB_B23_1093,IWA7776,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03578,DX_WB_B23_1093,IWA7295,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03579,DX_WB_B23_1093,IWA7111,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03580,DX_WB_B23_1093,IWA3910,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03581,DX_WB_B23_1093,IWA473,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03582,DX_WB_B23_1093,IWA8177,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03583,DX_WB_B23_1093,IWA5585,Yield components (trait not stated),"HD, days to heading after sowing",Days to heading,trait named in the table block
+DX-03583,DX_WB_B23_1093,IWA5585,Yield components (trait not stated),"SG, stay-green",Stay green,trait named in the table block
+DX-03584,DX_WB_B23_1093,IWA2678,Yield components (trait not stated),"SG, stay-green",Stay green,trait named in the table block
+DX-03585,DX_WB_B23_1093,IWA1612,Yield components (trait not stated),"SG, stay-green",Stay green,trait named in the table block
+DX-03586,DX_WB_B23_1093,IWA3218,Yield components (trait not stated),"SG, stay-green",Stay green,trait named in the table block
+DX-03587,DX_WB_B23_1093,IWA2548,Yield components (trait not stated),"SG, stay-green",Stay green,trait named in the table block
+DX-03588,DX_WB_B23_1093,IWA337,Yield components (trait not stated),"SG, stay-green",Stay green,trait named in the table block
+DX-03589,DX_WB_B23_1093,IWA7582,Yield components (trait not stated),"SG, stay-green",Stay green,trait named in the table block
+DX-03590,DX_WB_B23_1093,IWA4362,Yield components (trait not stated),"SG, stay-green",Stay green,trait named in the table block
+DX-03591,DX_WB_B23_1093,IWA4177,Yield components (trait not stated),"SG, stay-green",Stay green,trait named in the table block
+DX-03592,DX_WB_B23_1093,IWA8007,Yield components (trait not stated),"SG, stay-green",Stay green,trait named in the table block
+DX-12440,DX_WB_B26_1266,IWB22274,Other agronomic traits,"HDD, days to heading",Days to heading,trait named in the table block
+DX-12441,DX_WB_B26_1266,IWB52406,Other agronomic traits,"HDD, days to heading",Days to heading,trait named in the table block
+DX-12443,DX_WB_B26_1266,IWB2746,Other agronomic traits,"HDD, days to heading",Days to heading,trait named in the table block
+DX-12448,DX_WB_B26_1266,IWA5287,Other agronomic traits,"MAT, days to maturity",Days to maturity,trait named in the table block
+DX-12449,DX_WB_B26_1266,IWB8131,Other agronomic traits,"PHT, plant height",Plant height,trait named in the table block
+DX-12450,DX_WB_B26_1266,IWB27094,Other agronomic traits,"PHT, plant height",Plant height,trait named in the table block
+DX-12451,DX_WB_B26_1266,IWA6906,Other agronomic traits,"PHT, plant height",Plant height,trait named in the table block
+DX-12452,DX_WB_B26_1266,IWA752,Other agronomic traits,"PHT, plant height",Plant height,trait named in the table block
+DX-12453,DX_WB_B26_1266,IWB4446,Other agronomic traits,"PHT, plant height",Plant height,trait named in the table block
+DX-12454,DX_WB_B26_1266,IWA7774,Other agronomic traits,"PHT, plant height",Plant height,trait named in the table block
+DX-12455,DX_WB_B26_1266,IWA1721,Other agronomic traits,"PHT, plant height",Plant height,trait named in the table block
+DX-12456,DX_WB_B26_1266,IWB31875,Other agronomic traits,"PDL, peduncle length",Peduncle length,trait named in the table block
+DX-12457,DX_WB_B26_1266,IWB13323,Other agronomic traits,"PDL, peduncle length",Peduncle length,trait named in the table block
+DX-12458,DX_WB_B26_1266,IWB36033,Other agronomic traits,"PDL, peduncle length",Peduncle length,trait named in the table block
+DX-12459,DX_WB_B26_1266,IWB4117,Other agronomic traits,"PDL, peduncle length",Peduncle length,trait named in the table block
+DX-12460,DX_WB_B26_1266,IWB10731,Other agronomic traits,"SSD, stem solidness",Stem solidness,trait named in the table block
+DX-12461,DX_WB_B26_1266,IWB22082,Other agronomic traits,"SSD, stem solidness",Stem solidness,trait named in the table block
+DX-12462,DX_WB_B26_1266,IWA989,Other agronomic traits,"SPL, spike length",Spike length,trait named in the table block
+DX-12463,DX_WB_B26_1266,IWB49380,Other agronomic traits,"SPL, spike length",Spike length,trait named in the table block
+DX-12464,DX_WB_B26_1266,IWB34424,Other agronomic traits,"SPL, spike length",Spike length,trait named in the table block
+DX-12465,DX_WB_B26_1266,IWB52488,Other agronomic traits,"SPL, spike length",Spike length,trait named in the table block
+DX-12466,DX_WB_B26_1266,IWB525,Other agronomic traits,"SKD, spikelets per head",Spikelet number per spike,trait named in the table block
+DX-12467,DX_WB_B26_1266,IWB22971,Other agronomic traits,"SKD, spikelets per head",Spikelet number per spike,trait named in the table block
+DX-12468,DX_WB_B26_1266,IWB2081,Other agronomic traits,"SKD, spikelets per head",Spikelet number per spike,trait named in the table block
+DX-12469,DX_WB_B26_1266,IWB73713,Other agronomic traits,"KPS, kernels per spike",Grain number per spike,trait named in the table block
+DX-12481,DX_WB_B26_1266,IWB53449,Other agronomic traits,"SDS, sodium dodecyl sulfate sedimentation",Sedimentation value,trait named in the table block
+DX-12482,DX_WB_B26_1266,IWB3924,Other agronomic traits,"SDS, sodium dodecyl sulfate sedimentation",Sedimentation value,trait named in the table block
+DX-12483,DX_WB_B26_1266,IWB48897,Other agronomic traits,"SDS, sodium dodecyl sulfate sedimentation",Sedimentation value,trait named in the table block
+DX-12484,DX_WB_B26_1266,IWB32494,Other agronomic traits,"HIN, harvest index",Harvest index,trait named in the table block
+DX-12485,DX_WB_B26_1266,IWB64600,Other agronomic traits,"HIN, harvest index",Harvest index,trait named in the table block
+DX-12486,DX_WB_B26_1266,IWB10166,Other agronomic traits,"HIN, harvest index",Harvest index,trait named in the table block
+DX-12487,DX_WB_B26_1266,IWB56801,Other agronomic traits,"GNY, grain yield",Grain yield,trait named in the table block
+DX-12488,DX_WB_B26_1266,IWB54789,Other agronomic traits,"GNY, grain yield",Grain yield,trait named in the table block
+DX-12489,DX_WB_B26_1266,IWB6756,Other agronomic traits,"GNY, grain yield",Grain yield,trait named in the table block
+DX-12490,DX_WB_B26_1266,IWA4057,Other agronomic traits,"GNY, grain yield",Grain yield,trait named in the table block
+DX-12491,DX_WB_B26_1266,IWB7048,Other agronomic traits,"GNY, grain yield",Grain yield,trait named in the table block
+DX-12492,DX_WB_B26_1266,IWA4057,Other agronomic traits,"GNY, grain yield",Grain yield,trait named in the table block
+DX-12493,DX_WB_B26_1266,IWB54789,Other agronomic traits,"GNY, grain yield",Grain yield,trait named in the table block
+DX-12494,DX_WB_B26_1266,IWB73713,Other agronomic traits,"KPS, kernels per spike",Grain number per spike,trait named in the table block
+DX-12497,DX_WB_B26_1266,IWA989,Other agronomic traits,"SPL, spike length",Spike length,trait named in the table block
+DX-12498,DX_WB_B27_1294,AX-109898312,Other agronomic traits,"ZJ1, diameter of the basal first internode",Basal internode 1 diameter,trait named in the table block
+DX-12499,DX_WB_B27_1294,AX-109937796,Other agronomic traits,"ZJ1, diameter of the basal first internode",Basal internode 1 diameter,trait named in the table block
+DX-12500,DX_WB_B27_1294,AX-111004440,Other agronomic traits,"ZJ1, diameter of the basal first internode",Basal internode 1 diameter,trait named in the table block
+DX-12501,DX_WB_B27_1294,AX-108857434,Other agronomic traits,"ZJ1, diameter of the basal first internode",Basal internode 1 diameter,trait named in the table block
+DX-12502,DX_WB_B27_1294,AX-111044868,Other agronomic traits,"ZJ1, diameter of the basal first internode",Basal internode 1 diameter,trait named in the table block
+DX-12503,DX_WB_B27_1294,AX-109056066,Other agronomic traits,"ZJ1, diameter of the basal first internode",Basal internode 1 diameter,trait named in the table block
+DX-12504,DX_WB_B27_1294,AX-94792426,Other agronomic traits,"ZJ1, diameter of the basal first internode",Basal internode 1 diameter,trait named in the table block
+DX-12505,DX_WB_B27_1294,AX-94619650,Other agronomic traits,"ZJ2, diameter of the basal second internode",Basal internode 2 diameter,trait named in the table block
+DX-12506,DX_WB_B27_1294,AX-95136011,Other agronomic traits,"ZJ2, diameter of the basal second internode",Basal internode 2 diameter,trait named in the table block
+DX-12507,DX_WB_B27_1294,AX-109481330,Other agronomic traits,"ZJ2, diameter of the basal second internode",Basal internode 2 diameter,trait named in the table block
+DX-12508,DX_WB_B27_1294,AX-109022590,Other agronomic traits,"ZJ2, diameter of the basal second internode",Basal internode 2 diameter,trait named in the table block
+DX-12509,DX_WB_B27_1294,AX-109342218,Other agronomic traits,"ZJ2, diameter of the basal second internode",Basal internode 2 diameter,trait named in the table block
+DX-12510,DX_WB_B27_1294,AX-111678795,Other agronomic traits,"ZJ2, diameter of the basal second internode",Basal internode 2 diameter,trait named in the table block
+DX-12511,DX_WB_B27_1294,AX-111557672,Other agronomic traits,"ZJ3, diameter of the basal third internode",Basal internode 3 diameter,trait named in the table block
+DX-12512,DX_WB_B27_1294,AX-94610974,Other agronomic traits,"CD1, length of the basal first internode",Basal internode 1 length,trait named in the table block
+DX-12513,DX_WB_B27_1294,AX-86164054,Other agronomic traits,"CD2, length of the basal second internode",Basal internode 2 length,trait named in the table block
+DX-12514,DX_WB_B27_1294,AX-95684045,Other agronomic traits,"CD2, length of the basal second internode",Basal internode 2 length,trait named in the table block
+DX-12515,DX_WB_B27_1294,AX-95252850,Other agronomic traits,"CD2, length of the basal second internode",Basal internode 2 length,trait named in the table block
+DX-12516,DX_WB_B27_1294,AX-86164054,Other agronomic traits,"CD2, length of the basal second internode",Basal internode 2 length,trait named in the table block
+DX-12517,DX_WB_B27_1294,AX-94635034,Other agronomic traits,"CD2, length of the basal second internode",Basal internode 2 length,trait named in the table block
+DX-12518,DX_WB_B27_1294,AX-95654430,Other agronomic traits,"CD3, length of the basal third internode",Basal internode 3 length,trait named in the table block
+DX-12519,DX_WB_B27_1294,AX-109357138,Other agronomic traits,"CD3, length of the basal third internode",Basal internode 3 length,trait named in the table block
+DX-12520,DX_WB_B27_1294,AX-86171374,Other agronomic traits,"CD3, length of the basal third internode",Basal internode 3 length,trait named in the table block
+DX-12521,DX_WB_B27_1294,AX-94479513,Other agronomic traits,"CD3, length of the basal third internode",Basal internode 3 length,trait named in the table block
+DX-12522,DX_WB_B27_1294,AX-110417422,Other agronomic traits,"CD3, length of the basal third internode",Basal internode 3 length,trait named in the table block
+DX-12523,DX_WB_B27_1294,AX-111518838,Other agronomic traits,"CD3, length of the basal third internode",Basal internode 3 length,trait named in the table block
+DX-12524,DX_WB_B27_1294,AX-111518838,Other agronomic traits,"CD3, length of the basal third internode",Basal internode 3 length,trait named in the table block
+DX-12525,DX_WB_B27_1294,AX-111594865,Other agronomic traits,"CD3, length of the basal third internode",Basal internode 3 length,trait named in the table block
+DX-12526,DX_WB_B27_1294,AX-111450784,Other agronomic traits,"CD3, length of the basal third internode",Basal internode 3 length,trait named in the table block
+DX-04869,DX_WB_B30_1468,AX-109352933,Yield components (trait not stated),"QSC, QTL for spike compactness (SC)",Spike compactness,trait named in the table block
+DX-04873,DX_WB_B30_1468,AX-111609703,Yield components (trait not stated),"QSC, QTL for spike compactness (SC)",Spike compactness,trait named in the table block
+DX-04878,DX_WB_B30_1468,AX-110427950,Yield components (trait not stated),"QSC, QTL for spike compactness (SC)",Spike compactness,trait named in the table block
+DX-04879,DX_WB_B30_1468,AX-110533378,Yield components (trait not stated),"QSC, QTL for spike compactness (SC)",Spike compactness,trait named in the table block
+DX-04879,DX_WB_B30_1468,AX-110533378,Yield components (trait not stated),"QSL, QTL for spike length (SL)",Spike length,trait named in the table block
+DX-04888,DX_WB_B30_1468,AX-109490942,Yield components (trait not stated),"QSL, QTL for spike length (SL)",Spike length,trait named in the table block
+DX-04889,DX_WB_B30_1468,AX-111570320,Yield components (trait not stated),"QSL, QTL for spike length (SL)",Spike length,trait named in the table block
+DX-04891,DX_WB_B30_1468,AX-109339207,Yield components (trait not stated),"QSC, QTL for spike compactness (SC)",Spike compactness,trait named in the table block
+DX-04891,DX_WB_B30_1468,AX-109339207,Yield components (trait not stated),"QSL, QTL for spike length (SL)",Spike length,trait named in the table block
+DX-04898,DX_WB_B30_1468,Ra_c6930_1753,Yield components (trait not stated),"QSC, QTL for spike compactness (SC)",Spike compactness,trait named in the table block
+DX-04898,DX_WB_B30_1468,Ra_c6930_1753,Yield components (trait not stated),"QSL, QTL for spike length (SL)",Spike length,trait named in the table block
+DX-04900,DX_WB_B30_1468,BobWhite_c11512_157–Ra_c6930_1753,Yield components (trait not stated),"QSC, QTL for spike compactness (SC)",Spike compactness,trait named in the table block
+DX-04903,DX_WB_B30_1468,wsnp_Ku_c3201_5970486,Yield components (trait not stated),"QSC, QTL for spike compactness (SC)",Spike compactness,trait named in the table block
+DX-04903,DX_WB_B30_1468,wsnp_Ku_c3201_5970486,Yield components (trait not stated),"QSL, QTL for spike length (SL)",Spike length,trait named in the table block
+DX-04915,DX_WB_B30_1468,CAP7_c9278_185,Yield components (trait not stated),"QSL, QTL for spike length (SL)",Spike length,trait named in the table block
+DX-12691,DX_WB_B30_1473,wsnp_Ex_rep_c80588_75758453,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12692,DX_WB_B30_1473,Excalibur_c55348_567,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12693,DX_WB_B30_1473,Tdurum_contig42423_1536,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12694,DX_WB_B30_1473,Tdurum_contig42423_1963,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12695,DX_WB_B30_1473,Tdurum_contig42423_2293,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12696,DX_WB_B30_1473,Tdurum_contig42423_2448,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12697,DX_WB_B30_1473,Tdurum_contig42423_2462,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12698,DX_WB_B30_1473,Tdurum_contig42423_2699,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12699,DX_WB_B30_1473,Tdurum_contig27939_357,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12700,DX_WB_B30_1473,BS00067829_51,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12701,DX_WB_B30_1473,Excalibur_c4789_2748,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12702,DX_WB_B30_1473,RAC875_c63889_486,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12703,DX_WB_B30_1473,BS00064367_51,Other agronomic traits,Springiness,Chinese white noodle springiness,trait named in the table block
+DX-12704,DX_WB_B30_1473,RFL_Contig3280_600,Other agronomic traits,Adhesiveness,Chinese white noodle adhesiveness,trait named in the table block
+DX-12705,DX_WB_B30_1473,Tdurum_contig10843_745,Other agronomic traits,Adhesiveness,Chinese white noodle adhesiveness,trait named in the table block
+DX-12706,DX_WB_B30_1473,BS00041063_51,Other agronomic traits,Adhesiveness,Chinese white noodle adhesiveness,trait named in the table block
+DX-12707,DX_WB_B30_1473,wsnp_Ex_rep_c70036_68988728,Other agronomic traits,Adhesiveness,Chinese white noodle adhesiveness,trait named in the table block
+DX-12708,DX_WB_B30_1473,Excalibur_c58410_729,Other agronomic traits,Adhesiveness,Chinese white noodle adhesiveness,trait named in the table block
+DX-12709,DX_WB_B30_1473,RAC875_c24517_558,Other agronomic traits,Chewiness,Chinese white noodle chewiness,trait named in the table block
+DX-12709,DX_WB_B30_1473,RAC875_c24517_558,Other agronomic traits,Cohesiveness,Chinese white noodle cohesiveness,trait named in the table block
+DX-12709,DX_WB_B30_1473,RAC875_c24517_558,Other agronomic traits,Gumminess,Chinese white noodle gumminess,trait named in the table block
+DX-12710,DX_WB_B30_1473,BS00023128_51,Other agronomic traits,Cohesiveness,Chinese white noodle cohesiveness,trait named in the table block
+DX-12711,DX_WB_B30_1473,CAP7_c1467_220,Other agronomic traits,Gumminess,Chinese white noodle gumminess,trait named in the table block
+DX-12712,DX_WB_B30_1473,RAC875_c26747_243,Grain hardness,Hardness,Chinese white noodle hardness,trait named in the table block
+DX-12713,DX_WB_B30_1473,BS00044274_51,Grain hardness,Hardness,Chinese white noodle hardness,trait named in the table block
+DX-12714,DX_WB_B30_1473,RAC875_c34515_86,Grain hardness,Hardness,Chinese white noodle hardness,trait named in the table block
+DX-12715,DX_WB_B30_1473,RAC875_c21280_2176,Other agronomic traits,Resilience,Chinese white noodle resilience,trait named in the table block
+DX-12716,DX_WB_B30_1473,BobWhite_c11374_530,Other agronomic traits,Resilience,Chinese white noodle resilience,trait named in the table block
+DX-12717,DX_WB_B30_1473,wsnp_Ex_c7844_13341797,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12718,DX_WB_B30_1473,wsnp_Ex_rep_c67819_66516786,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12719,DX_WB_B30_1473,wsnp_Ra_c11269_18309313,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12720,DX_WB_B30_1473,wsnp_Ex_c1269_2435294,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12721,DX_WB_B30_1473,wsnp_BE490226A_Ta_2_2,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12722,DX_WB_B30_1473,wsnp_Ku_c16432_25320146,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12723,DX_WB_B30_1473,RAC875_rep_c75899_926,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12724,DX_WB_B30_1473,wsnp_Ex_c15795_24169367,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12725,DX_WB_B30_1473,wsnp_Ex_c1676_3185400,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12726,DX_WB_B30_1473,wsnp_Ex_c39124_46489956,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12727,DX_WB_B30_1473,wsnp_Ku_c14875_23320708,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12728,DX_WB_B30_1473,BS00102641_51,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12729,DX_WB_B30_1473,RAC875_c2879_2784,Other agronomic traits,Breaking strength (g),Dried noodle breaking strength,trait named in the table block
+DX-12730,DX_WB_B30_1473,BobWhite_c21362_502,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12731,DX_WB_B30_1473,Tdurum_contig42112_2432,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12732,DX_WB_B30_1473,wsnp_Ex_c5296_9365528,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12733,DX_WB_B30_1473,wsnp_Ex_c5296_9365847,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12734,DX_WB_B30_1473,wsnp_Ex_c5296_9365860,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12735,DX_WB_B30_1473,wsnp_Ku_c18227_27490539,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12736,DX_WB_B30_1473,Excalibur_c11680_81,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12737,DX_WB_B30_1473,Tdurum_contig49651_227,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12738,DX_WB_B30_1473,Tdurum_contig49651_546,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12739,DX_WB_B30_1473,Tdurum_contig53772_362,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12740,DX_WB_B30_1473,wsnp_Ex_c44164_50292954,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12741,DX_WB_B30_1473,wsnp_RFL_Contig2265_1693968,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12742,DX_WB_B30_1473,Excalibur_c24051_502,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12743,DX_WB_B30_1473,BS00066447_51,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12744,DX_WB_B30_1473,wsnp_Ex_c2185_4094843,Other agronomic traits,Travel (mm),Cooked noodle tensile travel,trait named in the table block
+DX-12745,DX_WB_B30_1473,BS00012328_51,Other agronomic traits,Peak force (g),Cooked noodle tensile peak force,trait named in the table block
+DX-12746,DX_WB_B30_1473,Excalibur_c10079_1585,Other agronomic traits,Peak force (g),Cooked noodle tensile peak force,trait named in the table block
+DX-12747,DX_WB_B30_1473,RAC875_c2464_274,Other agronomic traits,Peak force (g),Cooked noodle tensile peak force,trait named in the table block
+DX-12748,DX_WB_B30_1473,BS00007502_51,Other agronomic traits,Peak force (g),Cooked noodle tensile peak force,trait named in the table block
+DX-12749,DX_WB_B30_1473,RAC875_rep_c77148_311,Other agronomic traits,Peak force (g),Cooked noodle tensile peak force,trait named in the table block
+DX-12750,DX_WB_B30_1473,RAC875_c140_650,Pasta cooked firmness,Firmness,Chinese white noodle sensory firmness,trait named in the table block
+DX-12751,DX_WB_B30_1473,Tdurum_contig50596_825,Pasta cooked firmness,Firmness,Chinese white noodle sensory firmness,trait named in the table block
+DX-12752,DX_WB_B30_1473,BobWhite_c18256_105,Pasta cooked firmness,Firmness,Chinese white noodle sensory firmness,trait named in the table block
+DX-12753,DX_WB_B30_1473,RAC875_c37988_243,Pasta cooked firmness,Firmness,Chinese white noodle sensory firmness,trait named in the table block
+DX-12754,DX_WB_B30_1473,Excalibur_c2207_1060,Pasta cooked firmness,Firmness,Chinese white noodle sensory firmness,trait named in the table block
+DX-12755,DX_WB_B30_1473,tplb0048o03_953,Pasta cooked firmness,Firmness,Chinese white noodle sensory firmness,trait named in the table block
+DX-12756,DX_WB_B30_1473,Excalibur_c89674_170,Pasta cooked firmness,Firmness,Chinese white noodle sensory firmness,trait named in the table block
+DX-05065,DX_WB_B32_1531,BS00090940_51,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05076,DX_WB_B32_1531,BS00022505_51,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05077,DX_WB_B32_1531,CAP12_c118_95,Yield components (trait not stated),"TKW, thousand-kernel weight",Thousand grain weight,trait named in the table block
+DX-05077,DX_WB_B32_1531,CAP12_c118_95,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05082,DX_WB_B32_1531,wsnp_BF201533A_Ta_2_3,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05083,DX_WB_B32_1531,BobWhite_c26259_248,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05084,DX_WB_B32_1531,BS00090940_51,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05085,DX_WB_B32_1531,BobWhite_rep_c64680_305,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05087,DX_WB_B32_1531,Tdurum_contig45580_3981,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05089,DX_WB_B32_1531,Tdurum_contig93884_223,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05090,DX_WB_B32_1531,Tdurum_contig30569_579,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05091,DX_WB_B32_1531,Excalibur_rep_c106698_235,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05092,DX_WB_B32_1531,Excalibur_c54055_694,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05093,DX_WB_B32_1531,BobWhite_c35700_56,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05094,DX_WB_B32_1531,wsnp_Ku_c10292_17066821,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05095,DX_WB_B32_1531,Ku_c13637_545,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05096,DX_WB_B32_1531,wsnp_Ex_c19454_28409258,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05097,DX_WB_B32_1531,wsnp_Ku_c27273_37219950,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-05098,DX_WB_B32_1531,wsnp_Ex_c2033_3814035,Yield components (trait not stated),"GWS, grain weight per spike",Grain weight per spike,trait named in the table block
+DX-00491,DX_WB_B34_1645,RAC875_c54245_88,Yield components (trait not stated),"FFE, fertile floret efficiency",Fertile floret efficiency,trait named in the table block
+DX-00491,DX_WB_B34_1645,RAC875_c54245_88,Yield components (trait not stated),"FEm, fruiting efficiency at maturity",Fruiting efficiency at maturity,trait named in the table block
+DX-00492,DX_WB_B34_1645,BS00065434_51,Yield components (trait not stated),"FFE, fertile floret efficiency",Fertile floret efficiency,trait named in the table block
+DX-00493,DX_WB_B34_1645,BS00083507_51,Yield components (trait not stated),"FFE, fertile floret efficiency",Fertile floret efficiency,trait named in the table block
+DX-00493,DX_WB_B34_1645,BS00083507_51,Yield components (trait not stated),"FE, fruiting efficiency",Fruiting efficiency,trait named in the table block
+DX-00493,DX_WB_B34_1645,BS00083507_51,Yield components (trait not stated),"FEm, fruiting efficiency at maturity",Fruiting efficiency at maturity,trait named in the table block
+DX-00494,DX_WB_B34_1645,Ex_c17379_1431,Yield components (trait not stated),"FFE, fertile floret efficiency",Fertile floret efficiency,trait named in the table block
+DX-00495,DX_WB_B34_1645,Ra_c21994_996,Yield components (trait not stated),"FE, fruiting efficiency",Fruiting efficiency,trait named in the table block
+DX-00496,DX_WB_B34_1645,Excalibur_c15692_532,Yield components (trait not stated),"FE, fruiting efficiency",Fruiting efficiency,trait named in the table block
+DX-00497,DX_WB_B34_1645,BS00079440_51,Yield components (trait not stated),"FE, fruiting efficiency",Fruiting efficiency,trait named in the table block
+DX-00497,DX_WB_B34_1645,BS00079440_51,Yield components (trait not stated),"FEm, fruiting efficiency at maturity",Fruiting efficiency at maturity,trait named in the table block
+DX-00498,DX_WB_B34_1645,BS00063109_51,Yield components (trait not stated),"FE, fruiting efficiency",Fruiting efficiency,trait named in the table block
+DX-00499,DX_WB_B34_1645,RAC875_c27939_335,Yield components (trait not stated),"FE, fruiting efficiency",Fruiting efficiency,trait named in the table block
+DX-00500,DX_WB_B34_1645,RAC875_c53185_802,Yield components (trait not stated),"FEm, fruiting efficiency at maturity",Fruiting efficiency at maturity,trait named in the table block
+DX-00501,DX_WB_B34_1645,wsnp_CAP11_rep_c4226_1995152,Yield components (trait not stated),"FEm, fruiting efficiency at maturity",Fruiting efficiency at maturity,trait named in the table block
+DX-00502,DX_WB_B34_1645,BS00099053_51,Yield components (trait not stated),"FEm, fruiting efficiency at maturity",Fruiting efficiency at maturity,trait named in the table block
+DX-00503,DX_WB_B34_1645,BS00082191_51,Yield components (trait not stated),"FEm, fruiting efficiency at maturity",Fruiting efficiency at maturity,trait named in the table block
+DX-00504,DX_WB_B34_1645,wsnp_Ku_rep_c113718_96236830,Yield components (trait not stated),"FEm, fruiting efficiency at maturity",Fruiting efficiency at maturity,trait named in the table block
+DX-00505,DX_WB_B34_1645,BS00083507_51,Yield components (trait not stated),"FFE, fertile floret efficiency",Fertile floret efficiency,trait named in the table block
+DX-00505,DX_WB_B34_1645,BS00083507_51,Yield components (trait not stated),"FE, fruiting efficiency",Fruiting efficiency,trait named in the table block
+DX-00505,DX_WB_B34_1645,BS00083507_51,Yield components (trait not stated),"FEm, fruiting efficiency at maturity",Fruiting efficiency at maturity,trait named in the table block
+DX-00509,DX_WB_B35_1715,AX-95087924,Yield components (trait not stated),DTA: Days from emergence to anthesis,Days to anthesis,trait named in the table block
+DX-00510,DX_WB_B35_1715,AX-94443799,Yield components (trait not stated),DTA: Days from emergence to anthesis,Days to anthesis,trait named in the table block
+DX-00512,DX_WB_B35_1715,AX-94676072,Yield components (trait not stated),DM Lam: Dry weight lamina,Lamina dry weight per shoot,trait named in the table block
+DX-00513,DX_WB_B35_1715,AX-94413932,Yield components (trait not stated),DM Ste: Dry weight stem,Stem dry weight per shoot,trait named in the table block
+DX-00514,DX_WB_B35_1715,AX-94416934,Yield components (trait not stated),DM Ste: Dry weight stem,Stem dry weight per shoot,trait named in the table block
+DX-00515,DX_WB_B35_1715,AX-94740723,Yield components (trait not stated),DM Ste: Dry weight stem,Stem dry weight per shoot,trait named in the table block
+DX-00518,DX_WB_B35_1715,AX-95259248,Yield components (trait not stated),FE: Fruiting Efficiency,Fruiting efficiency,trait named in the table block
+DX-00519,DX_WB_B35_1715,AX-94536798,Yield components (trait not stated),FE: Fruiting Efficiency,Fruiting efficiency,trait named in the table block
+DX-00520,DX_WB_B35_1715,AX-94882514,Yield components (trait not stated),GA: Green Area,Green area per shoot,trait named in the table block
+DX-00521,DX_WB_B35_1715,AX-94770277,Yield components (trait not stated),GA: Green Area,Green area per shoot,trait named in the table block
+DX-00522,DX_WB_B35_1715,AX-94560945,Yield components (trait not stated),GA: Green Area,Green area per shoot,trait named in the table block
+DX-00523,DX_WB_B35_1715,AX-94974293,Yield components (trait not stated),GA: Green Area,Green area per shoot,trait named in the table block
+DX-00524,DX_WB_B35_1715,AX-95660165,Yield components (trait not stated),GA: Green Area,Green area per shoot,trait named in the table block
+DX-00525,DX_WB_B35_1715,AX-94512150,Yield components (trait not stated),GA: Green Area,Green area per shoot,trait named in the table block
+DX-00526,DX_WB_B35_1715,AX-94651424,Yield components (trait not stated),Spklspk: Spikelets per spike,Spikelet number per spike,trait named in the table block
+DX-00527,DX_WB_B35_1715,AX-94552356,Yield components (trait not stated),Spklspk: Spikelets per spike,Spikelet number per spike,trait named in the table block
+DX-00528,DX_WB_B35_1715,AX-95173991,Yield components (trait not stated),Spklspk: Spikelets per spike,Spikelet number per spike,trait named in the table block
+DX-00529,DX_WB_B35_1715,AX-94512826,Yield components (trait not stated),Spklspk: Spikelets per spike,Spikelet number per spike,trait named in the table block
+DX-00530,DX_WB_B35_1715,AX-95079601,Yield components (trait not stated),SPI: Spike Partitioning Index,Spike partitioning index,trait named in the table block
+DX-00531,DX_WB_B35_1715,AX-94481094,Yield components (trait not stated),LamPI: Lamina Partitioning Index,Lamina partitioning index,trait named in the table block
+DX-00532,DX_WB_B35_1715,AX-94857800,Yield components (trait not stated),LamPI: Lamina Partitioning Index,Lamina partitioning index,trait named in the table block
+DX-00533,DX_WB_B35_1715,AX-94570703,Yield components (trait not stated),LamPI: Lamina Partitioning Index,Lamina partitioning index,trait named in the table block
+DX-00534,DX_WB_B35_1715,AX-94635917,Yield components (trait not stated),LamPI: Lamina Partitioning Index,Lamina partitioning index,trait named in the table block
+DX-00535,DX_WB_B35_1715,AX-94537116,Yield components (trait not stated),LnAwns: Length awns,Awn length,trait named in the table block
+DX-00536,DX_WB_B35_1715,AX-95132498,Yield components (trait not stated),LnSpk (LSpk: Length Spike),Spike length,trait named in the table block
+DX-00537,DX_WB_B35_1715,AX-94539975,Yield components (trait not stated),LnSpk (LSpk: Length Spike),Spike length,trait named in the table block
+DX-00538,DX_WB_B35_1715,AX-94916259,Yield components (trait not stated),LnSpk (LSpk: Length Spike),Spike length,trait named in the table block
+DX-00539,DX_WB_B35_1715,AX-94411551,Yield components (trait not stated),LnPed: Length peduncle,Peduncle length,trait named in the table block
+DX-00540,DX_WB_B35_1715,AX-94680690,Yield components (trait not stated),LnInt3: Length internode 3,Stem internode 3 length,trait named in the table block
+DX-00566,DX_WB_B36_1735,RAC875_c1997_2590,Yield components (trait not stated),"GY, grain yield",Grain yield,trait named in the table block
+DX-00567,DX_WB_B36_1735,RAC875_c5427_447,Yield components (trait not stated),"GY, grain yield",Grain yield,trait named in the table block
+DX-00568,DX_WB_B36_1735,BobWhite_c35398_181,Yield components (trait not stated),"GY, grain yield",Grain yield,trait named in the table block
+DX-00569,DX_WB_B36_1735,wsnp_CAP12_c2297_1121142,Yield components (trait not stated),"GY, grain yield",Grain yield,trait named in the table block
+DX-00570,DX_WB_B36_1735,BS00010887_51,Yield components (trait not stated),"GY, grain yield",Grain yield,trait named in the table block
+DX-00571,DX_WB_B36_1735,wsnp_Ex_c25373_34639805,Yield components (trait not stated),"GY, grain yield",Grain yield,trait named in the table block
+DX-00572,DX_WB_B36_1735,Ra_c27465_569,Yield components (trait not stated),"GY, grain yield",Grain yield,trait named in the table block
+DX-00573,DX_WB_B36_1735,Ra_c7426_234,Yield components (trait not stated),"GY, grain yield",Grain yield,trait named in the table block
+DX-00574,DX_WB_B36_1735,BS00052403_51,Yield components (trait not stated),"GY, grain yield",Grain yield,trait named in the table block
+DX-00588,DX_WB_B36_1735,IWB65783,Yield components (trait not stated),"TGW, thousand grain weight",Thousand grain weight,trait named in the table block
+DX-00590,DX_WB_B36_1735,IWB18267,Yield components (trait not stated),"TGW, thousand grain weight",Thousand grain weight,trait named in the table block
+DX-00592,DX_WB_B36_1735,Ra_c11613_81,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00595,DX_WB_B36_1735,RFL_Contig1488_671,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00596,DX_WB_B36_1735,BS00063624_51,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00597,DX_WB_B36_1735,wsnp_Ku_c12503_20174234,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00598,DX_WB_B36_1735,Excalibur_c32189_998,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00599,DX_WB_B36_1735,BS00060650_51,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00600,DX_WB_B36_1735,RAC875_c14078_561,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00601,DX_WB_B36_1735,RAC875_c12821_466,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00602,DX_WB_B36_1735,Excalibur_c26899_1860,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00603,DX_WB_B36_1735,RFL_Contig2200_1024,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00604,DX_WB_B36_1735,Tdurum_contig22364_380,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00606,DX_WB_B36_1735,IWB63867,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00607,DX_WB_B36_1735,IWB686,Yield components (trait not stated),"TGW, thousand grain weight",Thousand grain weight,trait named in the table block
+DX-00607,DX_WB_B36_1735,IWB686,Yield components (trait not stated),grain number (m-2),Grain number per unit area,trait named in the table block
+DX-00608,DX_WB_B36_1735,IWB2774,Yield components (trait not stated),"GY, grain yield",Grain yield,trait named in the table block
+DX-00609,DX_WB_B36_1735,IWA6949,Yield components (trait not stated),"TGW, thousand grain weight",Thousand grain weight,trait named in the table block
+DX-05520,DX_WB_B38_1859,AX-108761864,Yield components (trait not stated),"ID-1, the first internode diameter (peduncle)",First internode diameter (peduncle),trait named in the table block
+DX-05521,DX_WB_B38_1859,AX-109340084,Yield components (trait not stated),"ID-1, the first internode diameter (peduncle)",First internode diameter (peduncle),trait named in the table block
+DX-05522,DX_WB_B38_1859,AX-95658487,Yield components (trait not stated),"ID-1, the first internode diameter (peduncle)",First internode diameter (peduncle),trait named in the table block
+DX-05523,DX_WB_B38_1859,AX-110202211,Yield components (trait not stated),"ID-1, the first internode diameter (peduncle)",First internode diameter (peduncle),trait named in the table block
+DX-05524,DX_WB_B38_1859,AX-109441101,Yield components (trait not stated),"ID-1, the first internode diameter (peduncle)",First internode diameter (peduncle),trait named in the table block
+DX-05525,DX_WB_B38_1859,AX-109960241,Yield components (trait not stated),"ID-2, the second internode diameter",Second internode diameter,trait named in the table block
+DX-05526,DX_WB_B38_1859,AX-110438204,Yield components (trait not stated),"ID-2, the second internode diameter",Second internode diameter,trait named in the table block
+DX-05526,DX_WB_B38_1859,AX-110438204,Yield components (trait not stated),"ID-3, the third internode diameter",Third internode diameter,trait named in the table block
+DX-05527,DX_WB_B38_1859,AX-108788383,Yield components (trait not stated),"ID-2, the second internode diameter",Second internode diameter,trait named in the table block
+DX-05528,DX_WB_B38_1859,AX-110086041,Yield components (trait not stated),"ID-2, the second internode diameter",Second internode diameter,trait named in the table block
+DX-05529,DX_WB_B38_1859,AX-95185244,Yield components (trait not stated),"ID-2, the second internode diameter",Second internode diameter,trait named in the table block
+DX-05530,DX_WB_B38_1859,AX-111080459,Yield components (trait not stated),"ID-2, the second internode diameter",Second internode diameter,trait named in the table block
+DX-05530,DX_WB_B38_1859,AX-111080459,Yield components (trait not stated),"ID-3, the third internode diameter",Third internode diameter,trait named in the table block
+DX-05531,DX_WB_B38_1859,AX-109916922,Yield components (trait not stated),"ID-2, the second internode diameter",Second internode diameter,trait named in the table block
+DX-05532,DX_WB_B38_1859,AX-89549336,Yield components (trait not stated),"ID-2, the second internode diameter",Second internode diameter,trait named in the table block
+DX-05533,DX_WB_B38_1859,AX-111888940,Yield components (trait not stated),"ID-2, the second internode diameter",Second internode diameter,trait named in the table block
+DX-05534,DX_WB_B38_1859,AX-109959939,Yield components (trait not stated),"ID-3, the third internode diameter",Third internode diameter,trait named in the table block
+DX-05535,DX_WB_B38_1859,AX-109246010,Yield components (trait not stated),"ID-3, the third internode diameter",Third internode diameter,trait named in the table block
+DX-05535,DX_WB_B38_1859,AX-109246010,Yield components (trait not stated),"ID-5, the fifth internode diameter",Fifth internode diameter,trait named in the table block
+DX-05536,DX_WB_B38_1859,AX-111479535,Yield components (trait not stated),"ID-3, the third internode diameter",Third internode diameter,trait named in the table block
+DX-05537,DX_WB_B38_1859,AX-108988554,Yield components (trait not stated),"ID-3, the third internode diameter",Third internode diameter,trait named in the table block
+DX-05537,DX_WB_B38_1859,AX-108988554,Yield components (trait not stated),"ID-5, the fifth internode diameter",Fifth internode diameter,trait named in the table block
+DX-05538,DX_WB_B38_1859,AX-109498034,Yield components (trait not stated),"ID-3, the third internode diameter",Third internode diameter,trait named in the table block
+DX-05539,DX_WB_B38_1859,AX-109432146,Yield components (trait not stated),"ID-3, the third internode diameter",Third internode diameter,trait named in the table block
+DX-05540,DX_WB_B38_1859,AX-109370778,Yield components (trait not stated),"ID-4, the fourth internode diameter",Fourth internode diameter,trait named in the table block
+DX-05541,DX_WB_B38_1859,AX-110018335,Yield components (trait not stated),"ID-4, the fourth internode diameter",Fourth internode diameter,trait named in the table block
+DX-05541,DX_WB_B38_1859,AX-110018335,Yield components (trait not stated),"ID-5, the fifth internode diameter",Fifth internode diameter,trait named in the table block
+DX-05542,DX_WB_B38_1859,AX-108937233,Yield components (trait not stated),"ID-4, the fourth internode diameter",Fourth internode diameter,trait named in the table block
+DX-05543,DX_WB_B38_1859,AX-94881516,Yield components (trait not stated),"ID-4, the fourth internode diameter",Fourth internode diameter,trait named in the table block
+DX-05544,DX_WB_B38_1859,AX-111578547,Yield components (trait not stated),"ID-4, the fourth internode diameter",Fourth internode diameter,trait named in the table block
+DX-05545,DX_WB_B38_1859,AX-109412923,Yield components (trait not stated),"ID-4, the fourth internode diameter",Fourth internode diameter,trait named in the table block
+DX-05546,DX_WB_B38_1859,AX-108906859,Yield components (trait not stated),"ID-4, the fourth internode diameter",Fourth internode diameter,trait named in the table block
+DX-05547,DX_WB_B38_1859,AX-109996751,Yield components (trait not stated),"ID-4, the fourth internode diameter",Fourth internode diameter,trait named in the table block
+DX-05548,DX_WB_B38_1859,AX-108968714,Yield components (trait not stated),"ID-4, the fourth internode diameter",Fourth internode diameter,trait named in the table block
+DX-05548,DX_WB_B38_1859,AX-108968714,Yield components (trait not stated),"ID-5, the fifth internode diameter",Fifth internode diameter,trait named in the table block
+DX-05549,DX_WB_B38_1859,AX-109525863,Yield components (trait not stated),"ID-5, the fifth internode diameter",Fifth internode diameter,trait named in the table block
+DX-05550,DX_WB_B38_1859,AX-86179693,Yield components (trait not stated),"ID-5, the fifth internode diameter",Fifth internode diameter,trait named in the table block
+DX-05551,DX_WB_B38_1859,AX-109315813,Yield components (trait not stated),"ID-5, the fifth internode diameter",Fifth internode diameter,trait named in the table block
+EXB019058,EX_10_1007_S10681_020_02688_6,Xwmc51,Other agronomic traits,Range temperature (d),Amylose–lipid complex gelatinization temperature range,trait named in the table block (section II)
+EXB019051,EX_10_1007_S10681_020_02688_6,Xgwm268,Grain quality,Onset temperature (a),Amylose–lipid complex gelatinization onset temperature,trait named in the table block (section II)
+EXB019054,EX_10_1007_S10681_020_02688_6,Xgwm268,Other agronomic traits,Conclusion temperature (c),Amylose–lipid complex gelatinization conclusion temperature,trait named in the table block (section II)
+EXB019055,EX_10_1007_S10681_020_02688_6,Xwmc269,Other agronomic traits,Conclusion temperature (c),Amylose–lipid complex gelatinization conclusion temperature,trait named in the table block (section II)
+EXB019044,EX_10_1007_S10681_020_02688_6,Xwmc36,Grain quality,Conclusion temperature (c),Starch gelatinization conclusion temperature,trait named in the table block (section I)
+EXB019048,EX_10_1007_S10681_020_02688_6,Xwmc702,Grain quality,Enthalpy (e),Starch gelatinization enthalpy,trait named in the table block (section I)
+EXB019049,EX_10_1007_S10681_020_02688_6,Xwmc177,Grain quality,Enthalpy (e),Starch gelatinization enthalpy,trait named in the table block (section I)
+EXB019056,EX_10_1007_S10681_020_02688_6,Xgwm296,Other agronomic traits,Conclusion temperature (c),Amylose–lipid complex gelatinization conclusion temperature,trait named in the table block (section II)
+EXB019060,EX_10_1007_S10681_020_02688_6,Xwmc474,Other agronomic traits,Range temperature (d),Amylose–lipid complex gelatinization temperature range,trait named in the table block (section II)
+EXB019057,EX_10_1007_S10681_020_02688_6,Xgwm388,Other agronomic traits,Conclusion temperature (c),Amylose–lipid complex gelatinization conclusion temperature,trait named in the table block (section II)
+EXB019061,EX_10_1007_S10681_020_02688_6,Xwmc532,Other agronomic traits,Enthalpy (e),Amylose–lipid complex gelatinization enthalpy,trait named in the table block (section II)
+EXB019052,EX_10_1007_S10681_020_02688_6,Xwmc289,Grain quality,Onset temperature (a),Amylose–lipid complex gelatinization onset temperature,trait named in the table block (section II)
+EXB019053,EX_10_1007_S10681_020_02688_6,Xwmc289,Other agronomic traits,Peak temperature (b),Amylose–lipid complex gelatinization peak temperature,trait named in the table block (section II)
+EXB019046,EX_10_1007_S10681_020_02688_6,Xwmc256,Grain quality,Range temperature (d),Starch gelatinization temperature range,trait named in the table block (section I)
+EXB019047,EX_10_1007_S10681_020_02688_6,Xwmc737,Grain quality,Range temperature (d),Starch gelatinization temperature range,trait named in the table block (section I)
+EXB019043,EX_10_1007_S10681_020_02688_6,Xwmc83,Grain quality,Peak temperature (b),Starch gelatinization peak temperature,trait named in the table block (section I)
+EXB019043,EX_10_1007_S10681_020_02688_6,Xwmc83,Grain quality,Range temperature (d),Starch gelatinization temperature range,trait named in the table block (section I)
+EXB019045,EX_10_1007_S10681_020_02688_6,Xwmc83,Grain quality,Conclusion temperature (c),Starch gelatinization conclusion temperature,trait named in the table block (section I)
+EXB019045,EX_10_1007_S10681_020_02688_6,Xwmc83,Grain quality,Enthalpy (e),Starch gelatinization enthalpy,trait named in the table block (section I)
+EXB019050,EX_10_1007_S10681_020_02688_6,Xwmc218,Grain quality,Enthalpy (e),Starch gelatinization enthalpy,trait named in the table block (section I)
+EXB084160,EX_10_1007_S11032_026_01713_1,4A_30317187,Spike and grain traits (trait not stated),"SD (Spikelet Density), trait name of the row",Spikelet density,trait named in the table block
+EXB084162,EX_10_1007_S11032_026_01713_1,4A_634730605,Spike and grain traits (trait not stated),"SL (Spike length), trait name of the row",Spike length,trait named in the table block
+EXB084163,EX_10_1007_S11032_026_01713_1,4A_646845316,Spike and grain traits (trait not stated),"SL (Spike length), trait name of the row",Spike length,trait named in the table block
+EXB084164,EX_10_1007_S11032_026_01713_1,4A_634730605,Spike and grain traits (trait not stated),"SD (Spikelet Density), trait name of the row",Spikelet density,trait named in the table block
+EXB084165,EX_10_1007_S11032_026_01713_1,4A_646845316,Spike and grain traits (trait not stated),"SD (Spikelet Density), trait name of the row",Spikelet density,trait named in the table block
+EXB084166,EX_10_1007_S11032_026_01713_1,4A_646845316,Spike and grain traits (trait not stated),"SD (Spikelet Density), trait name of the row",Spikelet density,trait named in the table block
+EXB084168,EX_10_1007_S11032_026_01713_1,5A_523593287,Spike and grain traits (trait not stated),"SD (Spikelet Density), trait name of the row",Spikelet density,trait named in the table block
+EXB084169,EX_10_1007_S11032_026_01713_1,5A_534749266,Spike and grain traits (trait not stated),"SD (Spikelet Density), trait name of the row",Spikelet density,trait named in the table block
+EXB084170,EX_10_1007_S11032_026_01713_1,5A_534749266,Spike and grain traits (trait not stated),"SL (Spike length), trait name of the row",Spike length,trait named in the table block
+EXB084171,EX_10_1007_S11032_026_01713_1,5A_535032560,Spike and grain traits (trait not stated),"SL (Spike length), trait name of the row",Spike length,trait named in the table block
+EXB084172,EX_10_1007_S11032_026_01713_1,5A_535032560,Spike and grain traits (trait not stated),"SL (Spike length), trait name of the row",Spike length,trait named in the table block
+EXB084174,EX_10_1007_S11032_026_01713_1,5B_590667208,Spike and grain traits (trait not stated),"SD (Spikelet Density), trait name of the row",Spikelet density,trait named in the table block
+EXB084176,EX_10_1007_S11032_026_01713_1,5D_474269615,Spike and grain traits (trait not stated),"SL (Spike length), trait name of the row",Spike length,trait named in the table block
+EXB084745,EX_10_1111_J_1744_7909_2006_00252_X,DMA,Other agronomic traits,"DMA, dry matter accumulation",Post-anthesis dry matter accumulation per culm,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084754,EX_10_1111_J_1744_7909_2006_00252_X,WMC382–P3715-309,Other agronomic traits,"GWE, grain weight per ear",Grain weight per spike,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084738,EX_10_1111_J_1744_7909_2006_00252_X,Xgwm630–WMC223,Other agronomic traits,"FLW, flag leaf weight",Flag leaf weight,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084732,EX_10_1111_J_1744_7909_2006_00252_X,Xgwm261–WMC112,Other agronomic traits,"FLG, flag leaf greenness",Flag leaf greenness,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084733,EX_10_1111_J_1744_7909_2006_00252_X,WMC18–Xgwm30,Other agronomic traits,"FLG, flag leaf greenness",Flag leaf greenness,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084739,EX_10_1111_J_1744_7909_2006_00252_X,Xgwm261–WMC112,Other agronomic traits,"FLW, flag leaf weight",Flag leaf weight,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084755,EX_10_1111_J_1744_7909_2006_00252_X,Xgwm157–Xgwm539,Other agronomic traits,"GWE, grain weight per ear",Grain weight per spike,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084746,EX_10_1111_J_1744_7909_2006_00252_X,WMC291–P3156-185,Other agronomic traits,"DMA, dry matter accumulation",Post-anthesis dry matter accumulation per culm,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084740,EX_10_1111_J_1744_7909_2006_00252_X,Xgwm165.1–Xgwm368,Other agronomic traits,"FLW, flag leaf weight",Flag leaf weight,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084747,EX_10_1111_J_1744_7909_2006_00252_X,WMC349–WMC47,Other agronomic traits,"DMA, dry matter accumulation",Post-anthesis dry matter accumulation per culm,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084756,EX_10_1111_J_1744_7909_2006_00252_X,WMC349–WMC47,Other agronomic traits,"GWE, grain weight per ear",Grain weight per spike,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084734,EX_10_1111_J_1744_7909_2006_00252_X,5A,Other agronomic traits,"FLG, flag leaf greenness",Flag leaf greenness,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084735,EX_10_1111_J_1744_7909_2006_00252_X,WMC74–Xgwm291,Other agronomic traits,"FLG, flag leaf greenness",Flag leaf greenness,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084736,EX_10_1111_J_1744_7909_2006_00252_X,Xgwm291–Xgwm410,Other agronomic traits,"FLG, flag leaf greenness",Flag leaf greenness,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084748,EX_10_1111_J_1744_7909_2006_00252_X,Xgwm156–Xgwm415,Other agronomic traits,"DMA, dry matter accumulation",Post-anthesis dry matter accumulation per culm,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084757,EX_10_1111_J_1744_7909_2006_00252_X,Xgwm415–Xgwm304,Other agronomic traits,"GWE, grain weight per ear",Grain weight per spike,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084741,EX_10_1111_J_1744_7909_2006_00252_X,5B,Other agronomic traits,"FLW, flag leaf weight",Flag leaf weight,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084742,EX_10_1111_J_1744_7909_2006_00252_X,5B,Other agronomic traits,"FLW, flag leaf weight",Flag leaf weight,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084749,EX_10_1111_J_1744_7909_2006_00252_X,5B,Other agronomic traits,"DMA, dry matter accumulation",Post-anthesis dry matter accumulation per culm,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084743,EX_10_1111_J_1744_7909_2006_00252_X,6B,Other agronomic traits,"FLW, flag leaf weight",Flag leaf weight,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084750,EX_10_1111_J_1744_7909_2006_00252_X,6B,Other agronomic traits,"DMA, dry matter accumulation",Post-anthesis dry matter accumulation per culm,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084737,EX_10_1111_J_1744_7909_2006_00252_X,WMC9–P5611-367,Other agronomic traits,"FLG, flag leaf greenness",Flag leaf greenness,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084751,EX_10_1111_J_1744_7909_2006_00252_X,WMC488–P2071-180,Other agronomic traits,"DMA, dry matter accumulation",Post-anthesis dry matter accumulation per culm,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084758,EX_10_1111_J_1744_7909_2006_00252_X,WMC488–P2071-180,Other agronomic traits,"GWE, grain weight per ear",Grain weight per spike,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084759,EX_10_1111_J_1744_7909_2006_00252_X,7A,Other agronomic traits,"GWE, grain weight per ear",Grain weight per spike,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084744,EX_10_1111_J_1744_7909_2006_00252_X,Xgwm68.1–WMC269.1,Other agronomic traits,"FLW, flag leaf weight",Flag leaf weight,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084752,EX_10_1111_J_1744_7909_2006_00252_X,Xgwm68.1–WMC269.1,Other agronomic traits,"DMA, dry matter accumulation",Post-anthesis dry matter accumulation per culm,trait named in the table block (record named by its chromosome or trait code: row identified by chromosome and value)
+EXB084805,EX_10_3724_SP_J_1006_2023_21018,Qchc.iiwbr-2D,Other agronomic traits,flag leaf chlorophyll content QTL (Table 3),Flag leaf chlorophyll content,trait named in the text introducing the table (flag leaf chlorophyll content QTL)
+EXB084806,EX_10_3724_SP_J_1006_2023_21018,Qlchc7a.iiwbr-2D,Other agronomic traits,flag leaf chlorophyll content QTL (Table 3),Flag leaf chlorophyll content,trait named in the text introducing the table (flag leaf chlorophyll content QTL)
+EXB084807,EX_10_3724_SP_J_1006_2023_21018,QChl-2D,Other agronomic traits,flag leaf chlorophyll content QTL (Table 3),Flag leaf chlorophyll content,trait named in the text introducing the table (flag leaf chlorophyll content QTL)
+EXB084808,EX_10_3724_SP_J_1006_2023_21018,qChlH-4D,Other agronomic traits,flag leaf chlorophyll content QTL (Table 3),Flag leaf chlorophyll content,trait named in the text introducing the table (flag leaf chlorophyll content QTL)
+EXB084809,EX_10_3724_SP_J_1006_2023_21018,QXgwm334,Other agronomic traits,flag leaf chlorophyll content QTL (Table 3),Flag leaf chlorophyll content,trait named in the text introducing the table (flag leaf chlorophyll content QTL)
+EXB084810,EX_10_3724_SP_J_1006_2023_21018,QChl-6A.1,Other agronomic traits,flag leaf chlorophyll content QTL (Table 3),Flag leaf chlorophyll content,trait named in the text introducing the table (flag leaf chlorophyll content QTL)
+EXB084811,EX_10_3724_SP_J_1006_2023_21018,QChl-6A,Other agronomic traits,flag leaf chlorophyll content QTL (Table 3),Flag leaf chlorophyll content,trait named in the text introducing the table (flag leaf chlorophyll content QTL)
+EXB084812,EX_10_3724_SP_J_1006_2023_21018,QChl.ksu-6A,Other agronomic traits,flag leaf chlorophyll content QTL (Table 3),Flag leaf chlorophyll content,trait named in the text introducing the table (flag leaf chlorophyll content QTL)
+EXB084813,EX_10_3724_SP_J_1006_2023_21018,QChlL.igdb,Other agronomic traits,flag leaf chlorophyll content QTL (Table 3),Flag leaf chlorophyll content,trait named in the text introducing the table (flag leaf chlorophyll content QTL)

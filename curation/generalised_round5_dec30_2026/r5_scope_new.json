@@ -1,0 +1,1951 @@
+[
+[
+67,
+"EX_10_2135_CROPSCI2011_03_0172",
+"10.2135/cropsci2011.03.0172",
+"Kalous et al. (2011)",
+{
+"Other agronomic traits": 67
+},
+[
+"Xbarc83",
+"Xwmc716",
+"Xbarc187",
+"Xwmc44",
+"Xcfd63"
+]
+],
+[
+56,
+"DX_WB_B30_1473",
+"10.1007/s11105-022-01334-w",
+"Li et al. (2022)",
+{
+"Other agronomic traits": 56
+},
+[
+"wsnp_Ex_rep_c80588_75758453",
+"Excalibur_c55348_567",
+"Tdurum_contig42423_1536",
+"Tdurum_contig42423_1963",
+"Tdurum_contig42423_2293"
+]
+],
+[
+54,
+"EX_10_1111_J_1744_7909_2010_00967_X",
+"10.1111/j.1744-7909.2010.00967.x",
+"Zhang et al. (2010)",
+{
+"Other agronomic traits": 54
+},
+[
+"cfa2226-wmc24",
+"MQTL2",
+"wmc59-wmc237",
+"gwm413-gwm131",
+"wmc85-bcd1150"
+]
+],
+[
+41,
+"DX_WB_B26_1266",
+"10.2135/cropsci2017.07.0423",
+"Godoy et al. (2018)",
+{
+"Other agronomic traits": 41
+},
+[
+"IWB22274",
+"IWB52406",
+"IWB2746",
+"IWA5287",
+"IWB8131"
+]
+],
+[
+35,
+"DX_WB_B32_1531",
+"10.1007/s11105-025-01657-4",
+"MajidiMehr et al. (2026)",
+{
+"Yield components (trait not stated)": 35
+},
+[
+"BS00090940_51",
+"CAP12_c118_95",
+"Excalibur_c2834_397",
+"RFL_Contig6053_2072",
+"Excalibur_c2311_1190"
+]
+],
+[
+32,
+"DX_WB_B38_1859",
+"10.1007/s42976-022-00283-0",
+"Yu et al. (2022)",
+{
+"Yield components (trait not stated)": 32
+},
+[
+"AX-108761864",
+"AX-109340084",
+"AX-95658487",
+"AX-110202211",
+"AX-109441101"
+]
+],
+[
+32,
+"DX_WB_B35_1715",
+"10.1007/s10681-026-03731-8",
+"Sierra-Gonzalez et al. (2026)",
+{
+"Yield components (trait not stated)": 32
+},
+[
+"AX-95087924",
+"AX-94443799",
+"AX-94676072",
+"AX-94413932",
+"AX-94416934"
+]
+],
+[
+31,
+"DX_WB_B23_1093",
+"10.2135/cropsci2017.12.0740",
+"Gizaw et al. (2018)",
+{
+"Yield components (trait not stated)": 31
+},
+[
+"IWA4214",
+"IWA3428",
+"IWA4216",
+"IWA7812",
+"IWA1756"
+]
+],
+[
+29,
+"DX_WB_B27_1294",
+"10.3724/sp.j.1006.2024.31076",
+"YU et al. (2024)",
+{
+"Other agronomic traits": 29
+},
+[
+"AX-109898312",
+"AX-109937796",
+"AX-111004440",
+"AX-108857434",
+"AX-111044868"
+]
+],
+[
+28,
+"EX_10_1007_S00122_015_2580_3",
+"10.1007/s00122-015-2580-3",
+"Cabrera et al. (2015)",
+{
+"Grain quality": 28
+},
+[
+"4",
+"12",
+"7",
+"16",
+"10"
+]
+],
+[
+27,
+"EX_10_1111_J_1744_7909_2006_00252_X",
+"10.1111/j.1744-7909.2006.00252.x",
+"Su et al. (2006)",
+{
+"Other agronomic traits": 27
+},
+[
+"DMA",
+"WMC382\u2013P3715-309",
+"Xgwm630\u2013WMC223",
+"Xgwm261\u2013WMC112",
+"WMC18\u2013Xgwm30"
+]
+],
+[
+27,
+"DX_WB_B36_1735",
+"10.1007/s00122-017-3037-7",
+"Sukumaran et al. (2017)",
+{
+"Yield components (trait not stated)": 27
+},
+[
+"RAC875_c1997_2590",
+"RAC875_c5427_447",
+"BobWhite_c35398_181",
+"wsnp_CAP12_c2297_1121142",
+"BS00010887_51"
+]
+],
+[
+27,
+"DX_WB_B20_0984",
+"10.1007/s11105-024-01497-8",
+"Cai et al. (2024)",
+{
+"Other agronomic traits": 27
+},
+[
+"TraesCS2B02G001400",
+"TraesCS2B02G005700",
+"TraesCS2D02G013300",
+"TraesCS2B02G005300",
+"TraesCS2B02G005100"
+]
+],
+[
+24,
+"EX_10_1111_PPA_13278",
+"10.1111/ppa.13278",
+"Ferreira et al. (2020)",
+{
+"Other agronomic traits": 24
+},
+[
+"1A",
+"1D",
+"QWbr.emt-2A",
+"Barc212",
+"Barc212"
+]
+],
+[
+22,
+"DX_WB_B35_1698",
+"10.1007/s11032-021-01272-7",
+"Saini et al. (2021)",
+{
+"Yield components (trait not stated)": 22
+},
+[
+"QTs.ksu-1AS",
+"QYr.ramp-1B.4",
+"QYr.sicau-2BS",
+"QYr.sicau-3B.2",
+"QDS.sicau-2A"
+]
+],
+[
+20,
+"EX_10_1007_S10681_020_02688_6",
+"10.1007/s10681-020-02688-6",
+"Rahim et al. (2020)",
+{
+"Other agronomic traits": 10,
+"Grain quality": 10
+},
+[
+"Xwmc51",
+"Xgwm268",
+"Xgwm268",
+"Xwmc269",
+"Xgwm268"
+]
+],
+[
+19,
+"EX_10_1007_S11032_014_0116_1",
+"10.1007/s11032-014-0116-1",
+"Eckard et al. (2014)",
+{
+"Other agronomic traits": 19
+},
+[
+"1A",
+"1B",
+"1D",
+"2A",
+"2B"
+]
+],
+[
+16,
+"DX_WB_B18_0870",
+"10.3724/sp.j.1145.2016.04026",
+"Anon (2017)",
+{
+"Other agronomic traits": 16
+},
+[
+"RAC875_c4602_886\uff0dBS00039187_51",
+"Excalibur_c91154_175\uff0dEx_c45438_377",
+"Ra_c10310_595",
+"Excalibur_c53632_204\uff0dBS00059928_51",
+"RAC875_c29598_336\uff0dBS00022178_51"
+]
+],
+[
+15,
+"EX_10_1270_JSBBS_57_39",
+"10.1270/jsbbs.57.39",
+"Hori et al. (2007)",
+{
+"Other agronomic traits": 15
+},
+[
+"Rachis-internode",
+"3A",
+"3A",
+"3A",
+"4A"
+]
+],
+[
+15,
+"DX_WB_B34_1645",
+"10.1007/s00122-020-03623-y",
+"Pretini et al. (2020)",
+{
+"Yield components (trait not stated)": 15
+},
+[
+"RAC875_c54245_88",
+"BS00065434_51",
+"BS00083507_51",
+"Ex_c17379_1431",
+"Ra_c21994_996"
+]
+],
+[
+14,
+"EX_10_1111_NPH_14624",
+"10.1111/nph.14624",
+"Brinton et al. (2017)",
+{
+"Spike and grain traits (trait not stated)": 14
+},
+[
+"2012",
+"5A+",
+"2013",
+"5A+",
+"2014"
+]
+],
+[
+14,
+"EX_10_1007_S11032_026_01713_1",
+"10.1007/s11032-026-01713-1",
+"Zhang et al. (2026)",
+{
+"Spike and grain traits (trait not stated)": 14
+},
+[
+"4A_30317187",
+"4A_634730605",
+"4A_646845316",
+"4A_634730605",
+"4A_646845316"
+]
+],
+[
+13,
+"DX_WB_B30_1468",
+"10.1007/s00122-021-03918-8",
+"Li et al. (2021)",
+{
+"Yield components (trait not stated)": 13
+},
+[
+"AX-109352933",
+"AX-111609703",
+"AX-110427950",
+"AX-110533378",
+"AX-109490942"
+]
+],
+[
+13,
+"DX_WB_B18_0862",
+"10.3724/sp.j.1006.2026.61035",
+"Guan et al. (2026)",
+{
+"Other agronomic traits": 13
+},
+[
+"TraesCS2D03G0129600",
+"TraesCS4B03G0060800",
+"TraesCS4B03G0093100",
+"TraesCS4D03G0067100",
+"TraesCS4D03G0491100"
+]
+],
+[
+12,
+"DX_WB_B36_1727",
+"10.1007/s10681-024-03328-z",
+"Song et al. (2024)",
+{
+"Yield components (trait not stated)": 12
+},
+[
+"AX-95205059",
+"AX-111494900",
+"AX-95176803",
+"AX-86173975",
+"AX-109282550"
+]
+],
+[
+11,
+"DX_WB_B23_1086",
+"10.2135/cropsci2015.06.0389",
+"Bajgain et al. (2016)",
+{
+"Other agronomic traits": 11
+},
+[
+"wsnp_Ex_rep_c68623_67474935",
+"wsnp_Ku_c48694_54811376",
+"wsnp_Ex_c30695_39579408",
+"wsnp_Ex_c37749_45436366",
+"wsnp_Ex_c19371_28311667"
+]
+],
+[
+11,
+"DX_WB_B21_1013",
+"10.1007/s10681-016-1750-y",
+"Chen et al. (2016)",
+{
+"Spike and grain traits (trait not stated)": 11
+},
+[
+"RAC875_c17479_359",
+"RAC875_c291_696",
+"RAC875_c291_647",
+"Ku_c9210_1059",
+"tplb0043a07_1411"
+]
+],
+[
+10,
+"EX_10_3724_SP_J_1006_2023_21018",
+"10.3724/sp.j.1006.2023.21018",
+"YANG et al. (2023)",
+{
+"Other agronomic traits": 10
+},
+[
+"qHChlb2D",
+"Qchc.iiwbr-2D",
+"Qlchc7a.iiwbr-2D",
+"QChl-2D",
+"qChlH-4D"
+]
+],
+[
+10,
+"EX_10_1111_AAB_12018",
+"10.1111/aab.12018",
+"Panio et al. (2013)",
+{
+"Other agronomic traits": 10
+},
+[
+"wPt-0419-Gpw4098",
+"wPt-1374-Xbarc181",
+"Xwmc332-wPt-8460",
+"Xgwm566-Xgwm285",
+"wPt-1940-Xgwm131"
+]
+],
+[
+10,
+"DX_WB_B36_1764",
+"10.1007/s00122-018-3236-x",
+"Thorwarth et al. (2018)",
+{
+"Yield components (trait not stated)": 10
+},
+[
+"IWB7440",
+"IWB3869",
+"IWB2330",
+"IWB42913",
+"IWB8372"
+]
+],
+[
+9,
+"EX_10_1007_S11104_008_9704_3",
+"10.1007/s11104-008-9704-3",
+"Genc et al. (2008)",
+{
+"Grain quality": 9
+},
+[
+"barc124-P40.M48.4",
+"gwm296-P40/M56-118",
+"3A",
+"3A",
+"3D"
+]
+],
+[
+9,
+"EX_10_1007_S11104_006_0030_3",
+"10.1007/s11104-006-0030-3",
+"DOI 10.1007/s11104-006-0030-3",
+{
+"Other agronomic traits": 9
+},
+[
+"TRVO",
+"2D",
+"TRSA",
+"3D",
+"FORK"
+]
+],
+[
+8,
+"DX_WB_B30_1437",
+"10.1007/s11105-025-01596-0",
+"Kumar et al. (2025)",
+{
+"Yield components (trait not stated)": 8
+},
+[
+"wsnp_Ra_c6586_11477949",
+"BS00076000_51",
+"RAC875_c56516_786",
+"BS00024499_51",
+"Excalibur_c94962_57"
+]
+],
+[
+7,
+"EX_10_1007_S00122_010_1406_6",
+"10.1007/s00122-010-1406-6",
+"Zheng et al. (2010)",
+{
+"Spike and grain traits (trait not stated)": 7
+},
+[
+"1B",
+"gwm268",
+"4A",
+"wmc258",
+"gwm192"
+]
+],
+[
+7,
+"DX_WB_B26_1240",
+"10.1007/s10681-016-1682-6",
+"Gao et al. (2016)",
+{
+"Yield components (trait not stated)": 7
+},
+[
+"BS00036104_51",
+"Excalibur_c84687_162*IBV80",
+"Excalibur_c19260_105*IACX8096",
+"BS00098496_51",
+"BS00093891_51"
+]
+],
+[
+7,
+"DX_WB_B23_1116",
+"10.1007/s00122-008-0804-5",
+"Cuthbert et al. (2008)",
+{
+"Yield components (trait not stated)": 7
+},
+[
+"QAsw.crc-1A",
+"QAsw.crc-3B",
+"QAsw.crc-5A.1",
+"QAsw.crc-5A.2",
+"QAsw.crc-5B"
+]
+],
+[
+7,
+"DX_WB_B18_0886",
+"10.3724/sp.j.1006.2025.51020",
+"CAI et al. (2025)",
+{
+"Other agronomic traits": 7
+},
+[
+"AX-95170863",
+"TraesCS3B02G421100",
+"TraesCS3B02G421200",
+"TraesCS3B02G421300",
+"TraesCS3B02G421400"
+]
+],
+[
+7,
+"DX_WB_B18_0874",
+"10.3724/sp.j.1006.2023.31014",
+"WEN et al. (2023)",
+{
+"Other agronomic traits": 7
+},
+[
+"QJS.nau-2D.1",
+"QJS.nau-5D.2",
+"QBS.nau-5D.2",
+"QBS.nau-7D.1",
+"QHS.nau-2D.1"
+]
+],
+[
+6,
+"EX_10_2135_CROPSCI2014_10_0711",
+"10.2135/cropsci2014.10.0711",
+"Gong et al. (2015)",
+{
+"Other agronomic traits": 6
+},
+[
+"QRkc-1A.2",
+"QSkc-1A",
+"QTkc-1A",
+"QSkue-1A.3",
+"QTkue-1A.1"
+]
+],
+[
+6,
+"EX_10_2135_CROPSCI2008_06_0329",
+"10.2135/cropsci2008.06.0329",
+"Zhang et al. (2009)",
+{
+"Spike and grain traits (trait not stated)": 6
+},
+[
+"Xbarc1064-Xbarc101",
+"Xgwm282-Xwmc633",
+"Xbarc192-Xbarc121",
+"Xbarc23-Xbarc195",
+"Xgwm282-Xwmc633"
+]
+],
+[
+6,
+"EX_10_2135_CROPSCI2003_6440",
+"10.2135/cropsci2003.6440",
+"Malik et al. (2003)",
+{
+"Grain quality": 6
+},
+[
+"1D",
+"2D",
+"4D",
+"KS96WGRC40",
+"6D"
+]
+],
+[
+6,
+"EX_10_1007_S00122_005_0190_1",
+"10.1007/s00122-005-0190-1",
+"Arbelbide et al. (2006)",
+{
+"Grain quality": 6
+},
+[
+"Xcfa2153",
+"GluA1",
+"Xbarc061",
+"Xgwm642",
+"Xgwm234"
+]
+],
+[
+6,
+"EX_10_1007_S00122_005_0073_5",
+"10.1007/s00122-005-0073-5",
+"Crepieux et al. (2005)",
+{
+"Grain quality": 6
+},
+[
+"1A",
+"1B",
+"1D",
+"5A",
+"5B"
+]
+],
+[
+6,
+"EX_10_1002_JSF2_192",
+"10.1002/jsf2.192",
+"Emebiri et al. (2024)",
+{
+"Grain quality": 6
+},
+[
+"4B",
+"4D",
+"4D",
+"4D",
+"4D"
+]
+],
+[
+6,
+"DX_WB_B35_1711",
+"10.1007/s12298-025-01624-z",
+"Sharma et al. (2025)",
+{
+"Yield components (trait not stated)": 6
+},
+[
+"TraesCS7B02G317500",
+"TraesCS7B02G317400",
+"TraesCS5B02G460100",
+"TraesCS6D02G002100",
+"TraesCS5B02G460200"
+]
+],
+[
+6,
+"DX_WB_B31_1499",
+"10.1007/s00122-018-3059-9",
+"Liu et al. (2018)",
+{
+"Other agronomic traits": 6
+},
+[
+"BS00065607_51",
+"wsnp_Ra_c11532_18688426",
+"RAC875_c9697_1091",
+"BS00097939_51",
+"RAC875_c56516_786"
+]
+],
+[
+5,
+"EX_10_1080_13102818_2022_2054728",
+"10.1080/13102818.2022.2054728",
+"Yang et al. (2022)",
+{
+"Other agronomic traits": 5
+},
+[
+"E2",
+"E3",
+"E4",
+"E3",
+"E3"
+]
+],
+[
+5,
+"DX_WB_B39_1881",
+"10.1007/s10681-020-2572-5",
+"Zhang et al. (2020)",
+{
+"Spike and grain traits (trait not stated)": 5
+},
+[
+"AX-109775854",
+"AX-111118530",
+"AX-109303193",
+"AX-109775854",
+"AX-111118530"
+]
+],
+[
+5,
+"DX_WB_B37_1784",
+"10.1007/s10681-015-1457-5",
+"Wan et al. (2015)",
+{
+"Yield components (trait not stated)": 5
+},
+[
+"QLsh.saas-4Dc",
+"QLsh.saas-7A",
+"QLsh.saas-2B",
+"QLsh.saas-7A",
+"QLsh.saas-4D"
+]
+],
+[
+5,
+"DX_WB_B35_1690",
+"10.1007/s11032-014-0181-5",
+"Russo et al. (2014)",
+{
+"Other agronomic traits": 5
+},
+[
+"BS00068239_51",
+"BS00013901_51",
+"RAC875_rep_c82061_78",
+"Tdurum_contig10841_761",
+"BS00040601_51"
+]
+],
+[
+5,
+"DX_WB_B30_1465",
+"10.1007/s10681-020-02642-6",
+"Li et al. (2020)",
+{
+"Yield components (trait not stated)": 5
+},
+[
+"AX-108988107",
+"AX-109230716",
+"AX-108927509",
+"AX-110608550",
+"AX-111498234"
+]
+],
+[
+5,
+"DX_WB_B27_1283",
+"10.1007/s00122-011-1749-7",
+"Guo et al. (2011)",
+{
+"Yield components (trait not stated)": 5
+},
+[
+"QSnue-1D",
+"QRpue-1B.1",
+"QRkue-1B.1",
+"QSkue-1B",
+"QTkue-1B"
+]
+],
+[
+5,
+"DX_WB_B18_0877",
+"10.3724/sp.j.1006.2025.51028",
+"LI et al. (2025)",
+{
+"Other agronomic traits": 5
+},
+[
+"BS00064423_51",
+"Ex_c69429_328",
+"TraesCS3A01G074400",
+"BS00064423_51",
+"Ex_c69429_328"
+]
+],
+[
+4,
+"EX_10_29252_JABR_05_03_02",
+"10.29252/jabr.05.03.02",
+"Drikvand et al. (2018)",
+{
+"Grain quality": 4
+},
+[
+"Xbarc80",
+"Xbarc200",
+"Quality",
+"Xgwm577"
+]
+],
+[
+4,
+"EX_10_1007_S11033_022_07720_7",
+"10.1007/s11033-022-07720-7",
+"Alsaleh et al. (2022)",
+{
+"Other agronomic traits": 4
+},
+[
+"wmc612-bp306",
+"gwm156-bp308",
+"wmc612-bp294",
+"gwm335-bp270"
+]
+],
+[
+4,
+"EX_10_1007_S11032_021_01201_8",
+"10.1007/s11032-021-01201-8",
+"Chen et al. (2021)",
+{
+"Other agronomic traits": 4
+},
+[
+"3rd",
+"MQM",
+"2275360 - 100006146",
+"MQM"
+]
+],
+[
+4,
+"EX_10_1007_S11032_011_9600_Z",
+"10.1007/s11032-011-9600-z",
+"Blanco et al. (2011)",
+{
+"Grain quality": 4
+},
+[
+"Xwmc630b",
+"Xwmc630b",
+"Xwmc630b",
+"Xgwm372c"
+]
+],
+[
+4,
+"DX_WB_B32_1564",
+"10.1007/s00122-005-0159-0",
+"Narasimhamoorthy et al. (2006)",
+{
+"Yield components (trait not stated)": 4
+},
+[
+"QKer.ksu-3D",
+"QHa.ksu-3B",
+"QSbv.ksu-5D",
+"QHa.ksu-5D"
+]
+],
+[
+4,
+"DX_WB_B31_1523",
+"10.1007/s00438-006-0166-0",
+"Ma et al. (2006)",
+{
+"Yield components (trait not stated)": 4
+},
+[
+"QCpt.nau-1A",
+"QCpt.nau-4A",
+"QCpt.nau-7D",
+"QCpt.nau-2D"
+]
+],
+[
+3,
+"EX_10_2135_CROPSCI2010_04_0193",
+"10.2135/cropsci2010.04.0193",
+"Smith et al. (2011)",
+{
+"Grain quality": 3
+},
+[
+"wmc25",
+"gwm566",
+"gwm566"
+]
+],
+[
+3,
+"EX_10_1007_S11032_014_0028_0",
+"10.1007/s11032-014-0028-0",
+"Wang et al. (2014)",
+{
+"Grain quality": 3
+},
+[
+"KHA",
+"TWT",
+"pinB"
+]
+],
+[
+3,
+"EX_10_1007_S10681_015_1424_1",
+"10.1007/s10681-015-1424-1",
+"Amagai et al. (2015)",
+{
+"Other agronomic traits": 3
+},
+[
+"Xbarc124",
+"Xbarc159",
+"Xbarc228"
+]
+],
+[
+3,
+"EX_10_1007_S10681_011_0532_9",
+"10.1007/s10681-011-0532-9",
+"Ansari et al. (2011)",
+{
+"Grain quality": 1,
+"Other agronomic traits": 2
+},
+[
+"Xgwm135",
+"Xgwm135",
+"Xbarc37"
+]
+],
+[
+3,
+"EX_10_1007_S00122_002_1044_8",
+"10.1007/s00122-002-1044-8",
+"Sourdille et al. (2003)",
+{
+"Grain quality": 3
+},
+[
+"Xgwm261*",
+"Xglk556",
+"XksuD2"
+]
+],
+[
+3,
+"DX_WB_B39_1896",
+"10.1007/s10681-021-02877-x",
+"Zhao et al. (2021)",
+{
+"Yield components (trait not stated)": 3
+},
+[
+"AX-109453858",
+"AX-109087558",
+"AX-110375242"
+]
+],
+[
+3,
+"DX_WB_B38_1850",
+"10.1007/s00122-023-04383-1",
+"Ye et al. (2023)",
+{
+"Spike and grain traits (trait not stated)": 3
+},
+[
+"AX-111582953",
+"AX-109916462",
+"AX-111454690"
+]
+],
+[
+3,
+"DX_WB_B38_1831",
+"10.1007/s00122-016-2828-6",
+"Xu et al. (2016)",
+{
+"Yield components (trait not stated)": 3
+},
+[
+"QT.nau-2D",
+"QT.nau-1A",
+"QEt.nau-2D"
+]
+],
+[
+3,
+"DX_WB_B36_1747",
+"10.1007/s10681-019-2433-2",
+"Tao et al. (2019)",
+{
+"Yield components (trait not stated)": 3
+},
+[
+"wsnp_Ex_c7285_12506938",
+"wsnp_BE445201D_Ta_1_1",
+"Tdurum_contig44206_1503"
+]
+],
+[
+3,
+"DX_WB_B35_1676",
+"10.1007/s00122-020-03732-8",
+"Ren et al. (2021)",
+{
+"Other agronomic traits": 3
+},
+[
+"QKdr.sau-4B.2",
+"QKdr.sau-4B.2",
+"QKdr.sau-4A.2"
+]
+],
+[
+3,
+"DX_WB_B34_1646",
+"10.1134/s1022795408050098",
+"Pshenichnikova et al. (2008)",
+{
+"Other agronomic traits": 3
+},
+[
+"QLpx.ipk-4B",
+"QDsr.ipk-7D",
+"QLpr.ipk-5D"
+]
+],
+[
+3,
+"DX_WB_B30_1467",
+"10.1007/s10681-021-02797-w",
+"Li et al. (2021)",
+{
+"Yield components (trait not stated)": 3
+},
+[
+"QChl-10.caas-4BS",
+"QChl-10.caas-4DS",
+"QChl-10.caas-6BL"
+]
+],
+[
+3,
+"DX_WB_B30_1429",
+"10.1007/s00122-007-0628-8",
+"Kuchel et al. (2007)",
+{
+"Yield components (trait not stated)": 3
+},
+[
+"QPpd.agt-1A",
+"QPpd.agt-7A",
+"QPpd.agt-7B"
+]
+],
+[
+3,
+"DX_WB_B28_1353",
+"10.1007/s00425-012-1603-4",
+"Isidro et al. (2012)",
+{
+"Yield components (trait not stated)": 3
+},
+[
+"QBr.spa-3A",
+"QBr.spa-3B",
+"QBr.spa-4Ba"
+]
+],
+[
+3,
+"DX_WB_B26_1242",
+"10.1007/s10681-021-02900-1",
+"Gao et al. (2021)",
+{
+"Spike and grain traits (trait not stated)": 3
+},
+[
+"TraesCS1B01G213900",
+"TraesCS6B01G363200",
+"TraesCS6B01G367200"
+]
+],
+[
+3,
+"DX_WB_B21_1014",
+"10.1007/s10681-019-2517-z",
+"Chen et al. (2019)",
+{
+"Yield components (trait not stated)": 3
+},
+[
+"RFL_Contig4517_1276",
+"wsnp_Ex_c63909_62932437",
+"Tdurum_contig41127_265"
+]
+],
+[
+2,
+"EX_10_2135_CROPSCI2001_1750",
+"10.2135/cropsci2001.1750",
+"Demeke et al. (2001)",
+{
+"Other agronomic traits": 2
+},
+[
+"NY18",
+"M6/Opata"
+]
+],
+[
+2,
+"EX_10_1073_PNAS_252763199",
+"10.1073/pnas.252763199",
+"Peng et al. (2003)",
+{
+"Other agronomic traits": 2
+},
+[
+"Xgwm273a-Xgwm403a",
+"Xgwm186-P56M53c"
+]
+],
+[
+2,
+"EX_10_1046_J_1439_0523_2002_728336_X",
+"10.1046/j.1439-0523.2002.728336.x",
+"Sourdille et al. (2002)",
+{
+"Other agronomic traits": 2
+},
+[
+"Xwmc182-6B",
+"Xwmc182-6B"
+]
+],
+[
+2,
+"EX_10_1007_S10722_024_01973_W",
+"10.1007/s10722-024-01973-w",
+"Kumar et al. (2024)",
+{
+"Grain quality": 2
+},
+[
+"Xbarc67",
+"Xwmc617"
+]
+],
+[
+2,
+"EX_10_1007_S10681_021_02778_Z",
+"10.1007/s10681-021-02778-z",
+"Blackburn et al. (2021)",
+{
+"Other agronomic traits": 2
+},
+[
+"qSE-1",
+"qSE-2"
+]
+],
+[
+2,
+"EX_10_1007_S10681_017_1894_4",
+"10.1007/s10681-017-1894-4",
+"Zhang et al. (2017)",
+{
+"Other agronomic traits": 1,
+"Grain quality": 1
+},
+[
+"Xwmc25",
+"Xgwm257"
+]
+],
+[
+2,
+"EX_10_1002_AGG2_70299",
+"10.1002/agg2.70299",
+"Berta et al. (2026)",
+{
+"Other agronomic traits": 1,
+"Grain quality": 1
+},
+[
+"S6D_22769897",
+"S7B_693925926"
+]
+],
+[
+2,
+"DX_WB_B39_1910",
+"10.1007/s00122-026-05389-1",
+"Zhou et al. (2026)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"QLWRzv.swust-2BS",
+"QYrsv.swust-1BL.1"
+]
+],
+[
+2,
+"DX_WB_B39_1895",
+"10.1007/s00122-020-03653-6",
+"Zhao et al. (2020)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"QTA.caas-5DL",
+"QTA.caas-1AL"
+]
+],
+[
+2,
+"DX_WB_B39_1890",
+"10.1007/s00122-023-04439-2",
+"Zhang et al. (2023)",
+{
+"Spike and grain traits (trait not stated)": 2
+},
+[
+"QSNL.nwafu-3D",
+"QSNL.nwafu-4D"
+]
+],
+[
+2,
+"DX_WB_B39_1889",
+"10.1007/s11032-020-01196-8",
+"Zhang et al. (2021)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"BS00024548_51",
+"tplb0043l14_1189"
+]
+],
+[
+2,
+"DX_WB_B37_1788",
+"10.1007/s00122-008-0901-5",
+"Wang et al. (2008)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"QGn.nfcri-4D",
+"QGn.nfcri-6D"
+]
+],
+[
+2,
+"DX_WB_B35_1681",
+"10.1007/s10681-017-2058-2",
+"Roncallo et al. (2017)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"QSf.cerz-5AL.2",
+"QSf.cerz-4AL.1"
+]
+],
+[
+2,
+"DX_WB_B33_1589",
+"10.1007/s11032-024-01496-3",
+"Pang et al. (2024)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"TraesCS6D02G287800",
+"TraesCS7B02G013100"
+]
+],
+[
+2,
+"DX_WB_B32_1526",
+"10.1007/s00122-019-03458-2",
+"Ma et al. (2019)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"QFlr.sicau-5B",
+"QFlr.sicau-5B"
+]
+],
+[
+2,
+"DX_WB_B31_1515",
+"10.1007/s00122-020-03704-y",
+"Lou et al. (2020)",
+{
+"Other agronomic traits": 2
+},
+[
+"QLWGC.cau-3A.1",
+"Excalibur_rep_"
+]
+],
+[
+2,
+"DX_WB_B31_1478",
+"10.1007/s00122-024-04722-w",
+"Li et al. (2024)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"QSd.cau-2B",
+"QSnpa.cau-4B"
+]
+],
+[
+2,
+"DX_WB_B30_1460",
+"10.1007/s10681-015-1475-3",
+"Li et al. (2015)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"IWA731",
+"IWA6035"
+]
+],
+[
+2,
+"DX_WB_B30_1428",
+"10.1007/s00122-007-0629-7",
+"Kuchel et al. (2007)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"QPpd.agt-1A",
+"QGno.agt-5B"
+]
+],
+[
+2,
+"DX_WB_B29_1395",
+"10.1007/s00122-020-03717-7",
+"Jones et al. (2020)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"QGw.mst-3B",
+"QGw.mst-3B.1"
+]
+],
+[
+2,
+"DX_WB_B29_1380",
+"10.3724/sp.j.1006.2026.51087",
+"Jiang et al. (2026)",
+{
+"Other agronomic traits": 2
+},
+[
+"AX-108758236",
+"AX-110669775"
+]
+],
+[
+2,
+"DX_WB_B26_1238",
+"10.2135/cropsci2018.12.0751",
+"Gaire et al. (2019)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"IWA4662",
+"IWA6112"
+]
+],
+[
+2,
+"DX_WB_B24_1152",
+"10.1007/s10681-006-9329-7",
+"Dobrovolskaya et al. (2007)",
+{
+"Other agronomic traits": 2
+},
+[
+"QHl.ipk-4B",
+"QPa.ipk-4B"
+]
+],
+[
+2,
+"DX_WB_B23_1085",
+"10.2135/cropsci2015.03.0139",
+"Sukumaran et al. (2015)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"wsnp_BE443531B_Ta_1_1C",
+"RAC875_c3156_630C"
+]
+],
+[
+2,
+"DX_WB_B22_1042",
+"10.1007/s11032-008-9171-9",
+"Chu et al. (2008)",
+{
+"Other agronomic traits": 2
+},
+[
+"QEc.fcu-5A",
+"QEc.fcu-5B"
+]
+],
+[
+2,
+"DX_WB_B21_1019",
+"10.1007/s00122-021-03935-7",
+"Chen et al. (2021)",
+{
+"Yield components (trait not stated)": 2
+},
+[
+"QFlan.cau-5A.2",
+"QFlan.cau-5B"
+]
+],
+[
+2,
+"DX_WB_B14_0659",
+"10.1016/j.plantsci.2015.01.008",
+"Hill et al. (2015)",
+{
+"Other agronomic traits": 2
+},
+[
+"QZad-aww-7D",
+"QZad-aww-7A"
+]
+],
+[
+1,
+"EX_10_3724_SP_J_1006_2021_01053",
+"10.3724/sp.j.1006.2021.01053",
+"HAN et al. (2020)",
+{
+"Other agronomic traits": 1
+},
+[
+"Qph.nau-5B"
+]
+],
+[
+1,
+"EX_10_3724_SP_J_1006_2017_00496",
+"10.3724/sp.j.1006.2017.00496",
+"GONG et al. (2017)",
+{
+"Spike and grain traits (trait not stated)": 1
+},
+[
+"Qwa.sau-4AS"
+]
+],
+[
+1,
+"EX_10_2135_CROPSCI2012_04_0241",
+"10.2135/cropsci2012.04.0241",
+"Geng et al. (2012)",
+{
+"Other agronomic traits": 1
+},
+[
+"Xwmc116"
+]
+],
+[
+1,
+"EX_10_2135_CROPSCI2009_03_0145",
+"10.2135/cropsci2009.03.0145",
+"Sherman et al. (2010)",
+{
+"Other agronomic traits": 1
+},
+[
+"barc74-gwm604"
+]
+],
+[
+1,
+"EX_10_1111_TPJ_16023",
+"10.1111/tpj.16023",
+"Zhao et al. (2022)",
+{
+"Other agronomic traits": 1
+},
+[
+"7B_704666757"
+]
+],
+[
+1,
+"EX_10_1111_J_1439_0523_2004_00995_X",
+"10.1111/j.1439-0523.2004.00995.x",
+"Castro et al. (2004)",
+{
+"Other agronomic traits": 1
+},
+[
+"CS"
+]
+],
+[
+1,
+"EX_10_1111_AAB_12276",
+"10.1111/aab.12276",
+"Crespo\u2010Herrera et al. (2016)",
+{
+"Grain quality": 1
+},
+[
+"QZn."
+]
+],
+[
+1,
+"EX_10_1007_S11032_014_0098_Z",
+"10.1007/s11032-014-0098-z",
+"Yang et al. (2014)",
+{
+"Other agronomic traits": 1
+},
+[
+"TaVP"
+]
+],
+[
+1,
+"EX_10_1007_S10681_023_03202_4",
+"10.1007/s10681-023-03202-4",
+"Sesiz et al. (2023)",
+{
+"Other agronomic traits": 1
+},
+[
+"3.49"
+]
+],
+[
+1,
+"EX_10_1007_S10681_015_1421_4",
+"10.1007/s10681-015-1421-4",
+"Amagai et al. (2015)",
+{
+"Other agronomic traits": 1
+},
+[
+"ANW"
+]
+],
+[
+1,
+"EX_10_1007_S10681_010_0283_Z",
+"10.1007/s10681-010-0283-z",
+"Yoshiya et al. (2010)",
+{
+"Other agronomic traits": 1
+},
+[
+"Xgwm455"
+]
+],
+[
+1,
+"EX_10_1007_S00122_026_05299_2",
+"10.1007/s00122-026-05299-2",
+"Deng et al. (2026)",
+{
+"Other agronomic traits": 1
+},
+[
+"Rht29"
+]
+],
+[
+1,
+"EX_10_1007_S00122_026_05231_8",
+"10.1007/s00122-026-05231-8",
+"Liu et al. (2026)",
+{
+"Other agronomic traits": 1
+},
+[
+"Xbarc48"
+]
+],
+[
+1,
+"EX_10_1007_S00122_006_0431_Y",
+"10.1007/s00122-006-0431-y",
+"Kuraparthy et al. (2006)",
+{
+"Grain quality": 1
+},
+[
+"Xcfa2076"
+]
+],
+[
+1,
+"DX_WB_B38_1848",
+"10.1007/s00425-026-05076-x",
+"Yang et al. (2026)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"AX-109837985"
+]
+],
+[
+1,
+"DX_WB_B37_1821",
+"10.1007/s00122-025-04944-6",
+"Wu et al. (2025)",
+{
+"Spike and grain traits (trait not stated)": 1
+},
+[
+"QEW.sicau-2CN-2D"
+]
+],
+[
+1,
+"DX_WB_B37_1820",
+"10.1007/s00122-024-04593-1",
+"Wu et al. (2024)",
+{
+"Spike and grain traits (trait not stated)": 1
+},
+[
+"QKWPur-2D.1"
+]
+],
+[
+1,
+"DX_WB_B37_1819",
+"10.1007/s10681-015-1603-0",
+"Wu et al. (2015)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"QFlr.cau-5A.1"
+]
+],
+[
+1,
+"DX_WB_B37_1803",
+"10.1007/s00122-025-05074-9",
+"Wang et al. (2025)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"QSD.sicau-D12-3B.2"
+]
+],
+[
+1,
+"DX_WB_B37_1797",
+"10.1007/s00122-015-2652-4",
+"Wang et al. (2016)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"BS00064055_51"
+]
+],
+[
+1,
+"DX_WB_B37_1783",
+"10.1007/s00122-019-03383-4",
+"Voss-Fels et al. (2019)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"TraesCS7A01G481600"
+]
+],
+[
+1,
+"DX_WB_B36_1771",
+"10.1007/s00122-010-1343-4",
+"Tsilo et al. (2010)",
+{
+"Spike and grain traits (trait not stated)": 1
+},
+[
+"QGcp.mna-2B"
+]
+],
+[
+1,
+"DX_WB_B36_1725",
+"10.1007/s00122-022-04182-0",
+"Song et al. (2022)",
+{
+"Spike and grain traits (trait not stated)": 1
+},
+[
+"TraesCS5D02G317400"
+]
+],
+[
+1,
+"DX_WB_B32_1548",
+"10.1007/s11032-011-9693-4",
+"Mir et al. (2012)",
+{
+"Spike and grain traits (trait not stated)": 1
+},
+[
+"QGwt.crc-4D"
+]
+],
+[
+1,
+"DX_WB_B32_1532",
+"10.1007/s11032-021-01240-1",
+"Malik et al. (2021)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"TraesCS2B02G472600"
+]
+],
+[
+1,
+"DX_WB_B31_1482",
+"10.1007/s00122-025-05096-3",
+"Li et al. (2025)",
+{
+"Other agronomic traits": 1
+},
+[
+"Excalibur_c19552_319"
+]
+],
+[
+1,
+"DX_WB_B28_1369",
+"10.1007/s11032-021-01249-6",
+"Ji et al. (2021)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"TraesCS5A03G0750800"
+]
+],
+[
+1,
+"DX_WB_B28_1330",
+"10.1007/s00122-019-03515-w",
+"Hu et al. (2020)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"wsnp_CAP11_"
+]
+],
+[
+1,
+"DX_WB_B24_1155",
+"10.1007/s10681-023-03195-0",
+"Donaire et al. (2023)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"QGN-2B"
+]
+],
+[
+1,
+"DX_WB_B23_1095",
+"10.2135/cropsci2018.04.0232",
+"Lozada et al. (2018)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"wsnp_Ex_c48922_53681502"
+]
+],
+[
+1,
+"DX_WB_B22_1078",
+"10.2135/cropsci2011.12.0677",
+"Mengistu et al. (2012)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"QSsm.neb-3A.1"
+]
+],
+[
+1,
+"DX_WB_B22_1033",
+"10.1007/s42976-023-00475-2",
+"Cheng et al. (2023)",
+{
+"Yield components (trait not stated)": 1
+},
+[
+"AX-89398511"
+]
+],
+[
+1,
+"DX_WB_B21_1032",
+"10.1007/s00122-017-2896-2",
+"Cheng et al. (2017)",
+{
+"Spike and grain traits (trait not stated)": 1
+},
+[
+"QKw.nau-5A"
+]
+],
+[
+1,
+"DX_WB_B21_1015",
+"10.1007/s10681-018-2333-x",
+"Chen et al. (2019)",
+{
+"Spike and grain traits (trait not stated)": 1
+},
+[
+"QKw.ncl-2D.2"
+]
+],
+[
+1,
+"DX_WB_B20_0980",
+"10.1007/s00122-002-0994-1",
+"B\u00f6rner et al. (2002)",
+{
+"Spike and grain traits (trait not stated)": 1
+},
+[
+"QRg.ipk-2D"
+]
+],
+[
+1,
+"DX_WB_B18_0883",
+"10.3724/sp.j.1145.2015.07018",
+"Anon (2016)",
+{
+"Other agronomic traits": 1
+},
+[
+"wsnp_BE489901D_Ta_2_1"
+]
+]
+]
