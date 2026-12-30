@@ -1,0 +1,168 @@
+{
+ "acc_to_gene": {
+  "AY596268": [
+   "100037533"
+  ],
+  "AY596270": [
+   "543131"
+  ],
+  "EF070148": [
+   "100037533"
+  ],
+  "EF070149": [
+   "543131"
+  ],
+  "EF428113": [
+   "543392"
+  ],
+  "EF428114": [
+   "543392"
+  ],
+  "EF428115": [
+   "123150313"
+  ],
+  "EF428116": [
+   "123150313"
+  ],
+  "EF428117": [
+   "123150313"
+  ],
+  "EF428118": [
+   "123150313"
+  ],
+  "HQ228149": [
+   "123191900"
+  ],
+  "HQ228150": [
+   "123042123"
+  ],
+  "HQ228152": [
+   "123050074"
+  ],
+  "JN632507": [
+   "123191900"
+  ],
+  "JN632508": [
+   "123042123"
+  ]
+ },
+ "genes": {
+  "100037629": {
+   "symbol": "LOC100037629",
+   "description": "dehydration-responsive element-binding protein 1B",
+   "aliases": "CBF-A14, Cbf14",
+   "chr": "5A",
+   "nc": "NC_057806.1",
+   "start": 523730543,
+   "end": 523731548
+  },
+  "123107476": {
+   "symbol": "LOC123107476",
+   "description": "dehydration-responsive element-binding protein 1H",
+   "aliases": "CBF-A15, CBFIIId, Cbf15",
+   "chr": "5A",
+   "nc": "NC_057806.1",
+   "start": 523850873,
+   "end": 523852439
+  },
+  "100037619": {
+   "symbol": "LOC100037619",
+   "description": "dehydration-responsive element-binding protein 1H",
+   "aliases": "CBF-A12",
+   "chr": "5A",
+   "nc": "NC_057806.1",
+   "start": 523861714,
+   "end": 523862986
+  },
+  "123071043": {
+   "symbol": "LOC123071043",
+   "description": "ELF3-like protein 2",
+   "aliases": "ELF3-A1",
+   "chr": "1A",
+   "nc": "NC_057794.1",
+   "start": 596162489,
+   "end": 596167039
+  },
+  "123150313": {
+   "symbol": "LOC123150313",
+   "description": "protein HEADING DATE 3A",
+   "aliases": "FTA",
+   "chr": "7A",
+   "nc": "NC_057812.1",
+   "start": 74954811,
+   "end": 74956524
+  },
+  "543392": {
+   "symbol": "LOC543392",
+   "description": "protein HEADING DATE 3A",
+   "aliases": "FTD, WFT, hd3A",
+   "chr": "7D",
+   "nc": "NC_057814.1",
+   "start": 70121421,
+   "end": 70123142
+  },
+  "100037533": {
+   "symbol": "LOC100037533",
+   "description": "polyphenol oxidase I, chloroplastic",
+   "aliases": "PPO",
+   "chr": "2A",
+   "nc": "NC_057797.1",
+   "start": 715936612,
+   "end": 715939073
+  },
+  "123042123": {
+   "symbol": "LOC123042123",
+   "description": "polyphenol oxidase, chloroplastic",
+   "aliases": "PPO, PPO-B2",
+   "chr": "2B",
+   "nc": "NC_057798.1",
+   "start": 697805954,
+   "end": 697808132
+  },
+  "123050074": {
+   "symbol": "LOC123050074",
+   "description": "polyphenol oxidase, chloroplastic",
+   "aliases": "PPO, PPO-D2",
+   "chr": "2D",
+   "nc": "NC_057799.1",
+   "start": 576865189,
+   "end": 576867250
+  },
+  "543131": {
+   "symbol": "LOC543131",
+   "description": "polyphenol oxidase I, chloroplastic",
+   "aliases": "PPO, SSPPO-D1",
+   "chr": "2D",
+   "nc": "NC_057799.1",
+   "start": 575921124,
+   "end": 575923601
+  },
+  "123082534": {
+   "symbol": "LOC123082534",
+   "description": "membrane protein PM19L",
+   "aliases": "PM19-A1",
+   "chr": "4A",
+   "nc": "NC_057803.1",
+   "start": 602964770,
+   "end": 602965647
+  },
+  "123082535": {
+   "symbol": "LOC123082535",
+   "description": "membrane protein PM19L",
+   "aliases": "PM19-A2",
+   "chr": "4A",
+   "nc": "NC_057803.1",
+   "start": 602977860,
+   "end": 602978894
+  },
+  "123183422": {
+   "symbol": "LOC123183422",
+   "description": "ELF3-like protein 2",
+   "aliases": "ELF3-D1",
+   "chr": "1D",
+   "nc": "NC_057796.1",
+   "start": 496596601,
+   "end": 496601441
+  }
+ }
+}
