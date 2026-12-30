@@ -1,0 +1,87 @@
+Atlas id,Source,Marker type (2014),Population (2015),What the locus name is,Table row
+EXB077435,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 1A | 3–10 | 8 | 4 | 0.671 | 0.0003 | 0.535 | 
+EXB077436,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 1A | 19–24 | 6 | 3 | 0.581 | 0.0015 | 0.345 | 
+EXB077437,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 1A | 36 | 1 | 1 | 0.599 | 0.0012 | 0.395 | 
+EXB077438,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 1A | 62 | 1 | 1 | 0.652 | 0.0005 | 0.168 | 1+
+EXB077439,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 1A | 69 | 1 | 2 | 0.682 | 0.0003 | 0.444 | 
+EXB077440,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of loci gaining (+) or losing (-) an allele,SNP | 1A | 82–85 | 4 | 2 | 0.63 | 0.0007 | 0.118 | 1+
+EXB077441,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of markers in the region,SNP | 1B | 10 | 1 | 1 | 0.568 | 0.0019 | 0.319 | 
+EXB077442,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 1B | 9–14 | 6 | 4 | 0.702 | 0.0002 | 0.414 | 1+
+EXB077443,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 1B | 17–25 | 9 | 6 | 0.691 | 0.0002 | 0.285 | 3+
+EXB077444,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of loci gaining (+) or losing (-) an allele,SNP | 1B | 19–34 | 16 | 12 | 0.559 | 0.0021 | 0.236 | 10+
+EXB077445,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 1D | 46 | 1 | 3 | 0.698 | 0.0002 | 0.182 | 2+
+EXB077446,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 1D | 60–66 | 7 | 3 | 0.584 | 0.0015 | 0.409 | 
+EXB077447,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of loci gaining (+) or losing (-) an allele,SNP | 2A | 2 | 1 | 73 | 0.521 | 0.0035 | 0.027 | 2-
+EXB077448,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 2A | 11 | 1 | 1 | 0.573 | 0.0017 | 0.232 | 
+EXB077449,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 2A | 20 | 1 | 1 | 0.535 | 0.0029 | 0.321 | 
+EXB077450,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 2A | 81–84 | 4 | 2 | 0.497 | 0.0049 | 0.33 | 
+EXB077451,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 2A | 109 | 1 | 3 | 0.566 | 0.0019 | 0.469 | 
+EXB077452,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 2B | 4–12 | 9 | 3 | 0.679 | 0.0003 | 0.275 | 
+EXB077453,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of markers in the region,SNP | 2B | 15 | 1 | 1 | 0.505 | 0.0044 | 0.184 | 
+EXB077454,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 2B | 97 | 1 | 1 | 0.542 | 0.0027 | 0.226 | 
+EXB077455,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 2B | 119 | 1 | 1 | 0.617 | 0.0009 | 0.119 | 1+
+EXB077456,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 2D | 44 | 1 | 1 | 0.609 | 0.001 | 0.21 | 1+
+EXB077457,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 2D | 71–75 | 5 | 2 | 0.566 | 0.0019 | 0.455 | 
+EXB077458,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 2D | 104 | 1 | 1 | 0.631 | 0.0007 | 0.351 | 1+
+EXB077459,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 3A | 186 | 1 | 2 | 0.653 | 0.0005 | 0.177 | 1+
+EXB077460,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 3B | 10 | 1 | 1 | 0.578 | 0.0016 | 0.255 | 
+EXB077461,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 3B | 48 | 1 | 1 | 0.617 | 0.0009 | 0.294 | 1+
+EXB077462,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 3B | 57 | 1 | 1 | 0.716 | 0.0001 | 0.334 | 
+EXB077463,EX_10_2135_CROPSCI2013_09_0601,,,,"2 table rows share chromosome, R2 and p-value"
+EXB077464,EX_10_2135_CROPSCI2013_09_0601,,,,"2 table rows share chromosome, R2 and p-value"
+EXB077465,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 3B | 86–97 | 11 | 4 | 0.631 | 0.0007 | 0.227 | 1+
+EXB077466,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 3B | 132–136 | 5 | 4 | 0.55 | 0.0024 | 0.29 | 
+EXB077467,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 4A | 71–85 | 7 | 3 | 0.581 | 0.0015 | 0.286 | 
+EXB077468,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 4A | 96–107 | 12 | 6 | 0.708 | 0.0002 | 0.361 | 
+EXB077469,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 4B | 10 | 1 | 1 | 0.556 | 0.0022 | 0.277 | 
+EXB077470,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 4B | 47–60 | 14 | 3 | 0.531 | 0.0031 | 0.243 | 1+
+EXB077471,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 5B | 21–26 | 6 | 2 | 0.586 | 0.0014 | 0.291 | 
+EXB077472,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 5B | 38–60 | 23 | 7 | 0.686 | 0.0003 | 0.308 | 
+EXB077473,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 5B | 69–73 | 5 | 2 | 0.674 | 0.0003 | 0.2 | 1+
+EXB077474,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 5B | 155–162 | 8 | 5 | 0.689 | 0.0002 | 0.259 | 2+
+EXB077475,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of loci gaining (+) or losing (-) an allele,SNP | 5B | 163–169 | 7 | 5 | 0.571 | 0.0018 | 0.149 | 1+
+EXB077476,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 5D | 162 | 1 | 3 | 0.55 | 0.0024 | 0.29 | 
+EXB077477,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 6A | 20–32 | 12 | 6 | 0.562 | 0.002 | 0.313 | 3+
+EXB077478,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 6A | 93 | 1 | 1 | 0.58 | 0.0016 | 0.208 | 
+EXB077479,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of markers in the region,SNP | 6A | 132 | 1 | 1 | 0.572 | 0.0017 | 0.188 | 
+EXB077480,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 6B | 38–48 | 11 | 2 | 0.636 | 0.0006 | 0.31 | 
+EXB077481,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of markers in the region,SNP | 6B | 73–80 | 8 | 7 | 0.594 | 0.0013 | 0.234 | 
+EXB077482,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of loci gaining (+) or losing (-) an allele,"SNP | 6B | 99–120 | 22 | 14 | 0.711 | 0.0002 | 0.262 | 1+,1-"
+EXB077483,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 6B | 128 | 1 | 1 | 0.512 | 0.004 | 0.523 | 
+EXB077484,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of markers in the region,SNP | 6B | 141 | 1 | 1 | 0.565 | 0.0019 | 0.143 | 
+EXB077485,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 6D | 3 | 1 | 1 | 0.646 | 0.0005 | 0.245 | 1+
+EXB077486,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 7A | 10–11 | 2 | 6 | 0.524 | 0.0034 | 0.196 | 
+EXB077487,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 7A | 87 | 1 | 1 | 0.724 | 0.0001 | 0.346 | 
+EXB077488,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 7A | 164 | 1 | 1 | 0.617 | 0.0009 | 0.228 | 
+EXB077489,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of markers in the region,SNP | 7B | 0–2 | 3 | 2 | 0.496 | 0.0049 | 0.377 | 
+EXB077490,EX_10_2135_CROPSCI2013_09_0601,SNP,,number of loci gaining (+) or losing (-) an allele,SNP | 7B | 38–46 | 9 | 7 | 0.52 | 0.0036 | 0.036 | 1+
+EXB077491,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of markers in the region,DArT | 7B | 200 | 1 | 1 | 0.642 | 0.0006 | 0.439 | 
+EXB077492,EX_10_2135_CROPSCI2013_09_0601,DArT,,number of loci gaining (+) or losing (-) an allele,DArT | 7D | 115 | 1 | 1 | 0.527 | 0.0033 | 0.144 | 1+
+EXB076466,EX_10_1007_S00122_015_2580_3,,91193D1/92210D5,number of markers in the block,91193D1/92210D5 | 1B | 50 | 4 | 0.76 b
+EXB076467,EX_10_1007_S00122_015_2580_3,,91193D1/92210D5,number of markers in the block,91193D1/92210D5 | 2A | 64 | 7 | 0.75 a
+EXB076468,EX_10_1007_S00122_015_2580_3,,91193D1/92210D5,number of markers in the block,91193D1/92210D5 | 2B | 182 | 25 | 0.72 b
+EXB076469,EX_10_1007_S00122_015_2580_3,,91193D1/92210D5,number of markers in the block,91193D1/92210D5 | 2D | 25 | 5 | 0.67 a
+EXB076470,EX_10_1007_S00122_015_2580_3,,91193D1/92210D5,number of markers in the block,91193D1/92210D5 | 4D | 74 | 7 | 0.62 b
+EXB076471,EX_10_1007_S00122_015_2580_3,,91193D1/92210D5,number of markers in the block,91193D1/92210D5 | 5D | 57 | 4 | 0.71 a
+EXB076472,EX_10_1007_S00122_015_2580_3,,91193D1/92210D5,number of markers in the block,91193D1/92210D5 | 6B | 166 | 17 | 0.62 b
+EXB076473,EX_10_1007_S00122_015_2580_3,,91193D1/92210D5,number of markers in the block,91193D1/92210D5 | 7A | 65 | 7 | 0.94 a
+EXB076474,EX_10_1007_S00122_015_2580_3,,91193D1/92210D5,number of markers in the block,91193D1/92210D5 | 7D | 28 | 3 | 0.91 a
+EXB076475,EX_10_1007_S00122_015_2580_3,,USG 3209/Jaypee,number of markers in the block,USG 3209/Jaypee | 2A | 28 | 16 | 0.63 Jaypee
+EXB076476,EX_10_1007_S00122_015_2580_3,,USG 3209/Jaypee,number of markers in the block,USG 3209/Jaypee | 3A | 32 | 11 | 0.68 Jaypee
+EXB076477,EX_10_1007_S00122_015_2580_3,,USG 3209/Jaypee,number of markers in the block,USG 3209/Jaypee | 5A | 34 | 6 | 0.70 Jaypee
+EXB076478,EX_10_1007_S00122_015_2580_3,,USG 3209/Jaypee,number of markers in the block,USG 3209/Jaypee | 5B | 22 | 14 | 0.75 Jaypee
+EXB076479,EX_10_1007_S00122_015_2580_3,,USG 3209/Jaypee,number of markers in the block,USG 3209/Jaypee | 6A | 24 | 11 | 0.60 USG 3209
+EXB076480,EX_10_1007_S00122_015_2580_3,,Foster/Kanqueen,number of markers in the block,Foster/Kanqueen | 2A | 70 | 10 | 0.70 Foster
+EXB076481,EX_10_1007_S00122_015_2580_3,,Foster/Kanqueen,number of markers in the block,Foster/Kanqueen | 2B | 64 | 4 | 0.60 Foster
+EXB076482,EX_10_1007_S00122_015_2580_3,,Foster/Kanqueen,number of markers in the block,Foster/Kanqueen | 6A | 37 | 13 | 0.60 Kanqueen
+EXB076483,EX_10_1007_S00122_015_2580_3,,Foster/Kanqueen,number of markers in the block,Foster/Kanqueen | 6B | 51 | 8 | 0.59 Foster
+EXB076484,EX_10_1007_S00122_015_2580_3,,Foster/Kanqueen,number of markers in the block,Foster/Kanqueen | 7A | 28 | 4 | 0.58 Foster
+EXB076485,EX_10_1007_S00122_015_2580_3,,Foster/Pioneer 25R26,number of markers in the block,Foster/Pioneer 25R26 | 1B | 50 | 12 | 0.79 Pioneer 25R26
+EXB076486,EX_10_1007_S00122_015_2580_3,,Foster/Pioneer 25R26,number of markers in the block,Foster/Pioneer 25R26 | 2B | 65 | 7 | 0.68 Foster
+EXB076487,EX_10_1007_S00122_015_2580_3,,Foster/Pioneer 25R26,number of markers in the block,Foster/Pioneer 25R26 | 3B | 28 | 4 | 0.64 Pioneer 25R26
+EXB076488,EX_10_1007_S00122_015_2580_3,,Foster/Pioneer 25R26,number of markers in the block,Foster/Pioneer 25R26 | 3D | 21 | 2 | 0.74 Foster
+EXB076489,EX_10_1007_S00122_015_2580_3,,Foster/Pioneer 25R26,number of markers in the block,Foster/Pioneer 25R26 | 4B | 80 | 6 | 0.71 Pioneer 25R26
+EXB076490,EX_10_1007_S00122_015_2580_3,,Foster/Pioneer 25R26,number of markers in the block,Foster/Pioneer 25R26 | 4D | 44 | 5 | 0.73 Foster
+EXB076491,EX_10_1007_S00122_015_2580_3,,Foster/Pioneer 25R26,number of markers in the block,Foster/Pioneer 25R26 | 6A | 52 | 4 | 0.63 Foster
+EXB076492,EX_10_1007_S00122_015_2580_3,,Foster/Pioneer 25R26,number of markers in the block,Foster/Pioneer 25R26 | 7A | 28 | 3 | 0.65 Pioneer 25R26
+EXB076493,EX_10_1007_S00122_015_2580_3,,Foster/Pioneer 25R26,number of markers in the block,Foster/Pioneer 25R26 | 7B | 52 | 9 | 0.63 Pioneer 25R26
