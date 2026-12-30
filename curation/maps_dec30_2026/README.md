@@ -35,4 +35,4 @@ from Liu 2024, 107 from Data Sheet 3 and 11 from Hu 2021; interpolation tokens: 
 Maccaferri 2014 48, KOMUGI 19, Marone 2012 19. All 2,697 have RefSeq v1.0; 2,694 have RefSeq v2.1; lifted to the 13 cultivars with `pangenome_anchors_dec2026/relift.py`.
 Leave-one-out test of the interpolation (6,103 anchored markers hidden in turn, 2,776 interpolated): the true position is inside the range for 86.0 %, within 5 Mb of the range for 99.1 %,
 within 10 Mb for 99.5 %.
-Records without any position: about 35,100 before, 32,6xx after (see the report in the chat for the groups that remain).
+Records without any position: about 35,100 before, 32,606 after. Still unplaced with a chromosome and a marker: 16,711 (digit-led DArTseq or probe IDs 4,237, rs IDs 1,418, AX- probes not in the 660K table 1,328, Affx- not in Liu 2024 1,008, wPt 794, gwm 735, TraesCS gene IDs 496, wmc 471, iniaGBS 362, barc 311, others); another 14,360 records name no marker, so no map can place them.
