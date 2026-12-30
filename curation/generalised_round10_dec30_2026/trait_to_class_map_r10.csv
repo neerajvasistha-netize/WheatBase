@@ -1,0 +1,112 @@
+Trait as read from the paper,Atlas class,Class status,Section (new classes),How read,Records
+alveograph configuration ratio (P/L),Alveograph configuration ratio,new,Quality,"Table 4 of Tadesse et al. (2015): the block headed P/L; marker, chromosome and P match the row",3
+alveograph extensibility (L),Alveograph extensibility,new,Quality,"Table 4 of Tadesse et al. (2015): the block headed L; marker, chromosome and P match the row",4
+W of alveograph,Alveograph strength,existing,,Table 2: the only QTL on chromosome 3B (closest locus XksuE3) is the one for W of the alveograph,1
+alveograph strength (W),Alveograph strength,existing,,"Table 4 of Tadesse et al. (2015): the block headed W; marker, chromosome and P match the row",3
+alveograph tenacity (P),Alveograph tenacity,new,Quality,"Table 4 of Tadesse et al. (2015): the block headed P; marker, chromosome and P match the row",1
+amylose-lipid complex gelatinization conclusive temperature (ALcGTc),Amylose–lipid complex gelatinization conclusion temperature,existing,,Table 6: the same row of S7B_251566533 prints ALcGTc besides ALcGTp,1
+amylose-lipid complex gelatinization peak temperature (ALcGTp),Amylose–lipid complex gelatinization peak temperature,existing,,"Table 6: gene TraesCS7B02G170900 flanks SNP S7B_251566533 (251,566,533 bp, 2018-2019), trait ALcGTp, ALcGTc",1
+breakdown (BD),Breakdown viscosity,existing,,Table 4 of the paper prints the trait code BD beside QBd-2A.1; the abbreviation list gives BD = breakdown,1
+breakdown (BD),Breakdown viscosity,existing,,Table 4 of the paper prints the trait code BD beside QBd-2A.2; the abbreviation list gives BD = breakdown,1
+breakdown (BD),Breakdown viscosity,existing,,Table 3 of the paper prints the trait code BD beside QBd-4A; the abbreviation list gives BD = breakdown,1
+breakdown (BD),Breakdown viscosity,existing,,Table 4 of the paper prints the trait code BD beside QBd-5D.1; the abbreviation list gives BD = breakdown,1
+breakdown (BD),Breakdown viscosity,existing,,Table 4 of the paper prints the trait code BD beside QBd-5D.2; the abbreviation list gives BD = breakdown,1
+breakdown (BD),Breakdown viscosity,existing,,Table 3 of the paper prints the trait code BD beside QBd-7A; the abbreviation list gives BD = breakdown,1
+damaged starch (DS),Damaged starch content,new,Quality,"Table 3: marker 7D_625368658 is listed for DS (p 5.08E-05, the stored value); the Discussion says it ""may be a new locus of DS""",1
+dough stability time (DST),Dough stability time,existing,,"Table 3 (pleiotropic loci): AX-108882010, 7D, 63,482,016 bp is associated with DST_BLUP, DWA_E4 and DWA_E3",1
+dough water absorption (DWA),Dough water absorption,existing,,"Table 2: AX-108882010, 7D, 63,482,016 bp, LOD 4.54-8.28, R2 7.05-12.37% (environments E4, E3); the paper calls it a major QTN",1
+falling number,Falling number,existing,,Table 4: Xbarc80 (1B) is printed in the falling number block,1
+farinograph development time (FDT),Farinograph development time,new,Quality,"Table 4 of Tadesse et al. (2015): the block headed FDT; marker, chromosome and P match the row",2
+farinograph stability time (FST),Farinograph stability time,new,Quality,"Table 4 of Tadesse et al. (2015): the block headed FST; marker, chromosome and P match the row",15
+final viscosity (FV),Final viscosity,existing,,Table 4 of the paper prints the trait code FV beside QFv-1A; the abbreviation list gives FV = final viscosity,1
+final viscosity (FV),Final viscosity,existing,,Table 3 of the paper prints the trait code FV beside QFv-2A; the abbreviation list gives FV = final viscosity,1
+final viscosity (FV),Final viscosity,existing,,Table 4 of the paper prints the trait code FV beside QFv-3A; the abbreviation list gives FV = final viscosity,1
+final viscosity (FV),Final viscosity,existing,,Table 3 of the paper prints the trait code FV beside QFv-4A; the abbreviation list gives FV = final viscosity,1
+final viscosity (FV),Final viscosity,existing,,Table 3 of the paper prints the trait code FV beside QFv-6A; the abbreviation list gives FV = final viscosity,1
+flag leaf area (FLA),Flag leaf area,existing,,"row of the FLA block of supplementary Table S3 (water shortage); marker, P and R% match the row",9
+flour brightness index (L* value),Flour lightness (L*),existing,,"BS00000020_51 (5D, 103 cM) is printed in Table 4 (R2 up to 12.28%)",1
+flour brightness index (L* value),Flour lightness (L*),existing,,"candidate gene of BS00000020_51, which is printed in Table 4 (flour L*)",1
+flour whiteness,Flour whiteness,existing,,"Excalibur_c4709_576 is printed in Table 3 (flour whiteness, 2B, 99 cM, three environments) and in no other table of the paper",1
+flour whiteness,Flour whiteness,existing,,candidate gene (TraesCS2B01G243700) of Excalibur_c4709_576 on 2B; this marker is printed in Table 3 (flour whiteness) and in no other table of the paper,1
+flour whiteness,Flour whiteness,existing,,"BS00000020_51 (5D, 103 cM) is printed in Table 3 (flour whiteness, R2 up to 15.95%), Table 4 (flour L*) and Table 6 (flour b*); the paper states it is associated with all three",1
+flour whiteness,Flour whiteness,existing,,"candidate gene TraesCS5D01G004300 (Pin-b) of BS00000020_51, the marker with the highest R2 in Table 3 (flour whiteness); the paper also ties the marker to flour L* and b*",1
+flour yellowness (Fb),Flour yellowness (b*),existing,,text of the Results: flour yellowness (Fb) is associated with the SNP Excalibur_rep_c92684_578 at 3.39 Mb on 7D,1
+flour yellowness index (b* value),Flour yellowness (b*),existing,,"BS00000020_51 (5D) is printed in Table 6, and the text says it is associated with flour whiteness and the L* and b* values",1
+flour yellowness index (b* value),Flour yellowness (b*),existing,,"candidate gene of BS00000020_51, which is printed in Table 6 (flour b*)",1
+flour yellowness index (b* value),Flour yellowness (b*),existing,,"candidate gene TraesCS6A01G241200 of the marker TA005690-1190 (6A, 79 cM), which is printed in Table 6 (flour b*) and in no other table",1
+arsenic (As) content of the grain,Grain arsenic (As),new,Micronutrient,"Table 5: wmc262-bp236, 4A, P 1.11E-05, marker R2 0.17; the text says the markers were associated with accumulated grain As content",1
+gluten,Grain gluten content,existing,,Table 4: Xbarc200 (2B) is printed in the gluten block (the paper names the trait gluten),1
+gluten,Grain gluten content,existing,,Table 4: Xgwm577 (7B) is also printed in the gluten block,1
+"grain hardness (GH), QGHtm.swust-1BS",Grain hardness,existing,,"Table 2: 1BS, AX-109913678 to AX-110041309 (LOD 3.69 and 2.90, PVE 3.95 and 3.70)",1
+"grain hardness (GH), QGHtm.swust-2BL",Grain hardness,existing,,"Table 2: 2BL, AX-111502586 to AX-110928542",1
+"grain hardness (GH), QGHtm.swust-2DL",Grain hardness,existing,,"Table 2: 2DL, AX-110072786 to AX-111956072 (LOD 13.65, PVE 29.70)",1
+"grain hardness (GH), QGHtm.swust-2DL",Grain hardness,existing,,"Table 3, cluster 1 (2D): QWGCtm.swust-2DL and QGHtm.swust-2DL",1
+"grain hardness (GH), QGHtm.swust-5DL",Grain hardness,existing,,"Table 2: 5DL, AX-109459390 to AX-111481379",1
+"grain hardness (GH), QGHtm.swust-5DL",Grain hardness,existing,,"Table 3, cluster 3 (5D, AX-109459390-AX-111481379, 459,210,485-495,064,805 bp): QGHtm.swust-5DL and QTWtm.swust-5DL.1",1
+"grain hardness (GH), QGHtm.swust-6DL",Grain hardness,existing,,"Table 2: 6DL, AX-109035604 to AX-109077353",1
+number of grain per spike (NGS),Grain number per spike,existing,,"row of the NGS block of supplementary Table S3 (water shortage); marker, P and R% match the row",1
+number of grain per spike (NGS),Grain number per spike,existing,,"last row of the NGS block of supplementary Table S3 (marker, chromosome and R% 6.95 match)",1
+grain protein,Grain protein content,existing,,Table 4: Xgwm577 (7B) and Xcfd13 are both printed in the grain protein block,1
+"grain protein concentration (GPC), meta-QTL MQTL7B_1",Grain protein content,existing,,"Table 4: MQTL7B_1 (7B, CI 8.06 cM, flanking markers wPt-7934; wPt-1826) holds 5 GPC QTL, 2 GY QTL, 1 QTL for both",1
+"grain protein concentration (GPC), meta-QTL MQTL7D",Grain protein content,existing,,"Table 4: MQTL7D (7D, CI 1.06 cM, flanking markers Vrn-D3; wPt-3727) holds 8 GPC QTL, 6 GY QTL, 6 QTL for both",1
+grain protein content (GPC),Grain protein content,existing,,"Table 2 prints GPC for this QTL (qGPC); footnote: GPC, grain protein content",3
+"grain protein content (GPC), QGpc.bc.1B",Grain protein content,existing,,"Table 2, block GPC: AX-158606326 (printed AX− 158606326), 1B, 653,263,986 bp; the stored values 3.53 and 3.26 are the mean LOD and the Chile2021 LOD of this row",1
+grain protein content (Protein),Grain protein content,existing,,"Table 4 of Tadesse et al. (2015): the block headed Protein; marker, chromosome and P match the row",2
+kernel protein content,Grain protein content,existing,,Table 2: the only QTL on chromosome 6A (closest locus XE38M60200) is the one for kernel protein content,1
+width-to-length ratio (WLR),Grain width-to-length ratio,new,Grain,"Appendix A row: Sun et al. 2020, worldwide collection, trait WLR, 6B, BE404912_6_B_Y_488 (352.3 Mbp, footnote d); the paper defines WL as width-to-length ratio",1
+"grain yield (GY), meta-QTL MQTL2D_1",Grain yield,existing,,"Table 4: MQTL2D_1 (2D, CI 8.8 cM, flanking markers FdGogat_2D; Ppd-D1) holds one QTL for GY and none for GPC",1
+"grain yield (GY), meta-QTL MQTL3A_1",Grain yield,existing,,"Table 4: MQTL3A_1 (3A, CI 19.34 cM, flanking markers wPt-5125; gpw5016) holds one QTL for GY and none for GPC",1
+"grain yield (GY), meta-QTL MQTL7B_1",Grain yield,existing,,Table 4: MQTL7B_1 holds 2 GY QTL besides the 5 GPC QTL,1
+"grain yield (GY), meta-QTL MQTL7D",Grain yield,existing,,Table 4: MQTL7D holds 6 GY QTL besides the 8 GPC QTL,1
+"leaf colour (delayed virescence, gene dv4)",Leaf colour,existing,,"the paper maps dv4, which it calls a novel leaf colour gene, to a 1.46 Mb region of 7DS (13.95 to 16.78 Mb)",1
+"leaf colour (delayed virescence, gene dv4)",Leaf colour,existing,,Table 3 of the paper gives the segregation of the dv4 phenotype; dv4 is described as a leaf colour gene,1
+maximum tillering in spring (MTS),Maximum tiller number in spring,new,Agronomic,"Table 4: Kukri_c47259_416, 2B, 114 cM, trait MTS (p 4.65E-07 in E2 and 8.33E-06 in E3, R2 8.24 and 5.82%)",1
+mixing tolerance index (MTI),Mixing tolerance index,existing,,"Table 4 of Tadesse et al. (2015): the block headed MTI; marker, chromosome and P match the row",1
+particle size index (PSI),Particle size index,new,Quality,"Table 4 of Tadesse et al. (2015): the block headed PSI; marker, chromosome and P match the row",2
+pasting temperature (PT),Pasting temperature,existing,,Table 3 of the paper prints the trait code PT beside QPt-1B; the abbreviation list gives PT = pasting temperature,1
+pasting temperature (PT),Pasting temperature,existing,,Table 4 of the paper prints the trait code PT beside QPt-2A; the abbreviation list gives PT = pasting temperature,1
+pasting temperature (PT),Pasting temperature,existing,,Table 4 of the paper prints the trait code PT beside QPt-3A; the abbreviation list gives PT = pasting temperature,1
+pasting temperature (PT),Pasting temperature,existing,,Table 4 of the paper prints the trait code PT beside QPt-5B; the abbreviation list gives PT = pasting temperature,1
+pasting temperature (PT),Pasting temperature,existing,,Table 4 of the paper prints the trait code PT beside QPt-7A; the abbreviation list gives PT = pasting temperature,1
+peak viscosity (PV),Peak viscosity,existing,,Table 4 of the paper prints the trait code PV beside QPv-1A; the abbreviation list gives PV = peak viscosity,1
+peak viscosity (PV),Peak viscosity,existing,,Table 3 of the paper prints the trait code PV beside QPv-1B; the abbreviation list gives PV = peak viscosity,1
+peak viscosity (PV),Peak viscosity,existing,,Table 4 of the paper prints the trait code PV beside QPv-1D; the abbreviation list gives PV = peak viscosity,2
+peak viscosity (PV),Peak viscosity,existing,,Table 3 of the paper prints the trait code PV beside QPv-2A; the abbreviation list gives PV = peak viscosity,1
+peak viscosity (PV),Peak viscosity,existing,,Table 3 of the paper prints the trait code PV beside QPv-6A; the abbreviation list gives PV = peak viscosity,1
+photoperiod response as the difference between long- and short-day conditions (DLS),Photoperiod response,existing,,"Table 2, block DLS: Xglk556 4BS, position 37.5 cM (matches the stored value)",1
+plant height (H),Plant height,existing,,"Table 2, block H: XksuD2 7BL, position 98.0 cM, r2 12.5, additive value 7.37; the stored values are the r2 and the additive value of this row",1
+polyphenol oxidase (PPO) activity,Polyphenol oxidase activity,existing,,the only trait of the paper; PPO activity of seeds is associated with Xgwm312 on 2A,1
+"dry root weight (DRW), N60",Root dry weight,existing,,Table 3: the same row of AX-94474729 prints DRW besides FRW (N60),1
+"dry root weight (DRW), N60",Root dry weight,existing,,Table 3: the same row of AX-94829391 prints DRW under N60 besides DSW under N0,1
+"fresh root weight (FRW), N60",Root fresh weight,existing,,"Table 3: AX-94474729, 2D, 584,545,802 bp, N60 (FRW, DRW), p 1.82E-06, R2 0.13, FDR 0.001",1
+SDS sedimentation volume,Sedimentation value,existing,,Table 4: Xwmc453 and Xbarc86 are printed together only in the SDS sedimentation volume block,1
+"Zeleny sedimentation value (ZSV), QZStm.swust-2DL",Sedimentation value,existing,,"Table 2: 2DL, AX-111956072 to AX-111707760 (LOD 10.91, PVE 30.28)",1
+seed dormancy (arc sine of germination rate),Seed dormancy,existing,,Table 1 lists only QTL for seed dormancy; the row of the field trial with this arm and LOD matches,1
+seed dormancy (arc sine of germination rate),Seed dormancy,existing,,Table 1 lists only QTL for seed dormancy; the row of the glasshouse trial with this arm and LOD matches,2
+seed dormancy (arc sine of germination rate),Seed dormancy,existing,,Table 1 lists only QTL for seed dormancy; the row of the growth chamber trial with this arm and LOD matches,2
+setback (SB),Setback viscosity,existing,,Table 4 of the paper prints the trait code SB beside QSb-1A.1; the abbreviation list gives SB = setback,1
+setback (SB),Setback viscosity,existing,,Table 4 of the paper prints the trait code SB beside QSb-1A.2; the abbreviation list gives SB = setback,1
+setback (SB),Setback viscosity,existing,,Table 3 of the paper prints the trait code SB beside QSb-2A; the abbreviation list gives SB = setback,1
+setback (SB),Setback viscosity,existing,,Table 4 of the paper prints the trait code SB beside QSb-3A; the abbreviation list gives SB = setback,1
+setback (SB),Setback viscosity,existing,,Table 3 of the paper prints the trait code SB beside QSb-4A; the abbreviation list gives SB = setback,1
+setback (SB),Setback viscosity,existing,,Table 3 of the paper prints the trait code SB beside QSb-6A; the abbreviation list gives SB = setback,1
+setback (SB),Setback viscosity,existing,,Table 3 of the paper prints the trait code SB beside QSb-7D; the abbreviation list gives SB = setback,1
+"dry shoot weight (DSW), N0",Shoot dry weight,existing,,"Table 3: AX-94829391, 2D, 601,212,171 bp, N0 (DSW); N60 (DRW), p 1.84E-06, R2 0.128, FDR 0.001",1
+sodium carbonate SRC,Sodium carbonate solvent retention capacity,existing,,"Table 5: 1B, 653 MBP, 118 cM, Z score p 4.57E-06 (stored value), raw p 1.23E-08, reference 10",1
+sodium carbonate SRC,Sodium carbonate solvent retention capacity,existing,,"Table 5: 6B, 576 MBP, 71.8 cM, BLUP p 8.15E-06 (stored value), Z score 2.07E-08, raw 6.93E-07, reference 12",1
+ear compactness (Cp),Spike compactness,existing,,"Table 2, block Cp: Xgwm261* 2DS, position 12.9 cM, r2 9.9 (matches the stored values)",1
+"spike number (SN, spikes per m2)",Spike number per unit area,existing,,"Table 3, row 5: IAAV1930, 1AL, 104.35 cM, trait SN_2013, 4.17 (the stored value)",1
+starch content (SC),Starch content,existing,,"Table 2 prints SC for this QTL (qSC); footnote: SC, starch content",4
+test weight (TW),Test weight,existing,,"Table 4 of Tadesse et al. (2015): the block headed TW; marker, chromosome and P match the row",3
+"test weight (TW), QTWtm.swust-4AS",Test weight,existing,,"Table 2: 4AS, AX-111272311 to AX-110541026",1
+"test weight (TW), QTWtm.swust-5DL.1",Test weight,existing,,"Table 3, cluster 3 (5D): QGHtm.swust-5DL and QTWtm.swust-5DL.1",1
+thousand kernel weight (TKW),Thousand grain weight,existing,,"Table 4 of Tadesse et al. (2015): the block headed TKW; marker, chromosome and P match the row",3
+trough viscosity (TV),Trough viscosity,existing,,Table 4 of the paper prints the trait code TV beside QTv-1D; the abbreviation list gives TV = trough viscosity,1
+trough viscosity (TV),Trough viscosity,existing,,Table 3 of the paper prints the trait code TV beside QTv-2A; the abbreviation list gives TV = trough viscosity,1
+trough viscosity (TV),Trough viscosity,existing,,Table 4 of the paper prints the trait code TV beside QTv-2B; the abbreviation list gives TV = trough viscosity,1
+trough viscosity (TV),Trough viscosity,existing,,Table 3 of the paper prints the trait code TV beside QTv-4A; the abbreviation list gives TV = trough viscosity,1
+trough viscosity (TV),Trough viscosity,existing,,Table 3 of the paper prints the trait code TV beside QTv-6A; the abbreviation list gives TV = trough viscosity,1
+wet gluten content (WGC),Wet gluten content,existing,,"Table 2 prints WGC for this QTL (qWGC); footnote: WGC, wet gluten content",4
+"wet gluten content (WGC), QWGCtm.swust-2DL",Wet gluten content,existing,,"Table 2: 2DL, AX-110072786 to AX-111956072 (LOD 8.91, PVE 23.13); the same interval carries QGHtm.swust-2DL",1
+"wet gluten content (WGC), QWGCtm.swust-2DL",Wet gluten content,existing,,"Table 3, cluster 1 (2D, AX-110072786-AX-111956072, 34,428,838-37,041,235 bp): QWGCtm.swust-2DL and QGHtm.swust-2DL",1
+"yellow index (YI), QYI.bc.1B",Yellow index,existing,,"Table 2, block YI: AX-94522424 (printed AX− 94522424), 1B, 679,342,319 bp; the stored values 3.17 and 3.02 are the mean LOD and the Bari2019 LOD of this row",1

@@ -1,0 +1,69 @@
+Source,Trait named in the decision,Result,Detail
+EX_10_3390_AGRONOMY11081646,flag leaf area (FLA),FOUND,"name:yes abbreviation:yes | EX_10_3390_AGRONOMY11081646.txt, 10.3390_agronomy11081646.txt"
+EX_10_3390_AGRONOMY11081646,number of grain per spike (NGS),FOUND,"name:yes abbreviation:yes | EX_10_3390_AGRONOMY11081646.txt, 10.3390_agronomy11081646.txt"
+EX_10_4141_CJPS0820_TXT,peak viscosity (PV),FOUND,name:yes abbreviation:yes | cjps0820.txt
+EX_10_4141_CJPS0820_TXT,final viscosity (FV),FOUND,name:yes abbreviation:yes | cjps0820.txt
+EX_10_4141_CJPS0820_TXT,setback (SB),FOUND,name:yes abbreviation:yes | cjps0820.txt
+EX_10_4141_CJPS0820_TXT,pasting temperature (PT),FOUND,name:yes abbreviation:yes | cjps0820.txt
+EX_10_4141_CJPS0820_TXT,trough viscosity (TV),FOUND,name:yes abbreviation:yes | cjps0820.txt
+EX_10_4141_CJPS0820_TXT,breakdown (BD),FOUND,name:yes abbreviation:yes | cjps0820.txt
+EX_10_1371_JOURNAL,thousand kernel weight (TKW),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1371_JOURNAL,test weight (TW),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1371_JOURNAL,grain protein content (Protein),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1371_JOURNAL,particle size index (PSI),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1371_JOURNAL,farinograph development time (FDT),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1371_JOURNAL,farinograph stability time (FST),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1371_JOURNAL,mixing tolerance index (MTI),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1371_JOURNAL,alveograph tenacity (P),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1371_JOURNAL,alveograph configuration ratio (P/L),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1371_JOURNAL,alveograph extensibility (L),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1371_JOURNAL,alveograph strength (W),FOUND,"name:yes abbreviation:yes | tadesse.txt, EX_10_1371_JOURNAL.txt"
+EX_10_1016_S1002_0160_21,grain protein content (GPC),FOUND,"name:yes abbreviation:yes | jia.txt, EX_10_1016_S1002_0160_21.txt"
+EX_10_1016_S1002_0160_21,starch content (SC),FOUND,"name:yes abbreviation:yes | jia.txt, EX_10_1016_S1002_0160_21.txt"
+EX_10_1016_S1002_0160_21,wet gluten content (WGC),FOUND,"name:yes abbreviation:yes | jia.txt, EX_10_1016_S1002_0160_21.txt"
+EX_0969_DETECTION_OF_LOCI_CONTROLLING_SEED_DORMANCY,seed dormancy (arc sine of germination rate),FOUND,name:yes abbreviation:yes | EX_0969.txt
+EX_0975_QTL_ANALYSIS_OF_BREAD_MAKING_QUALITY_IN_WHE,W of alveograph,FOUND,name:yes | EX_0975.txt
+EX_0975_QTL_ANALYSIS_OF_BREAD_MAKING_QUALITY_IN_WHE,kernel protein content,FOUND,name:yes | EX_0975.txt
+EX_0548_GENETIC_MAPPING_OF_THE_GENE_AFFECTING_POLYP,polyphenol oxidase (PPO) activity,FOUND,name:yes abbreviation:yes | EX_0548.txt
+EX_10_29252_JABR_05_03_02,falling number,FOUND,"name:yes | EX_10_29252_JABR_05_03_02.txt, 10.29252_jabr.05.03.02.txt"
+EX_10_29252_JABR_05_03_02,gluten,FOUND,"name:yes | EX_10_29252_JABR_05_03_02.txt, 10.29252_jabr.05.03.02.txt"
+EX_10_29252_JABR_05_03_02,grain protein,FOUND,"name:yes | EX_10_29252_JABR_05_03_02.txt, 10.29252_jabr.05.03.02.txt"
+EX_10_29252_JABR_05_03_02,SDS sedimentation volume,FOUND,"name:yes | EX_10_29252_JABR_05_03_02.txt, 10.29252_jabr.05.03.02.txt"
+EX_10_1007_S00122_002_1044_8,plant height (H),FOUND,"name:yes abbreviation:yes | EX_10_1007_S00122_002_1044_8.txt, 10.1007_s00122-002-1044-8.txt"
+EX_10_1007_S00122_002_1044_8,photoperiod response as the difference between long- and short-day conditions (DLS),FOUND,"name:no abbreviation:yes | EX_10_1007_S00122_002_1044_8.txt, 10.1007_s00122-002-1044-8.txt"
+EX_10_1007_S00122_002_1044_8,ear compactness (Cp),FOUND,"name:yes abbreviation:yes | EX_10_1007_S00122_002_1044_8.txt, 10.1007_s00122-002-1044-8.txt"
+EX_10_1016_J_CPB_2025_100483,"grain protein content (GPC), QGpc.bc.1B",FOUND,name:yes abbreviation:yes | EX_10_1016_J_CPB_2025_100483.txt
+EX_10_1016_J_CPB_2025_100483,"yellow index (YI), QYI.bc.1B",FOUND,name:yes abbreviation:yes | EX_10_1016_J_CPB_2025_100483.txt
+EX_10_1007_S11032_012_9817_5,"grain yield (GY), meta-QTL MQTL2D_1",FOUND,"name:yes abbreviation:yes | bogard2012.txt, EX_10_1007_S11032_012_9817_5.txt"
+EX_10_1007_S11032_012_9817_5,"grain yield (GY), meta-QTL MQTL3A_1",FOUND,"name:yes abbreviation:yes | bogard2012.txt, EX_10_1007_S11032_012_9817_5.txt"
+EX_10_1007_S11032_012_9817_5,"grain protein concentration (GPC), meta-QTL MQTL7B_1",FOUND,"name:yes abbreviation:yes | bogard2012.txt, EX_10_1007_S11032_012_9817_5.txt"
+EX_10_1007_S11032_012_9817_5,"grain yield (GY), meta-QTL MQTL7B_1",FOUND,"name:yes abbreviation:yes | bogard2012.txt, EX_10_1007_S11032_012_9817_5.txt"
+EX_10_1007_S11032_012_9817_5,"grain protein concentration (GPC), meta-QTL MQTL7D",FOUND,"name:yes abbreviation:yes | bogard2012.txt, EX_10_1007_S11032_012_9817_5.txt"
+EX_10_1007_S11032_012_9817_5,"grain yield (GY), meta-QTL MQTL7D",FOUND,"name:yes abbreviation:yes | bogard2012.txt, EX_10_1007_S11032_012_9817_5.txt"
+EX_10_1016_J_GENE_2024_148277,"leaf colour (delayed virescence, gene dv4)",FOUND,name:yes abbreviation:no | EX_10_1016_J_GENE_2024_148277.txt
+DX_WB_B28_1368,flour whiteness,FOUND,name:yes | DX_WB_B28_1368.txt
+DX_WB_B28_1368,flour brightness index (L* value),FOUND,name:yes abbreviation:yes | DX_WB_B28_1368.txt
+DX_WB_B28_1368,flour yellowness index (b* value),FOUND,name:no abbreviation:yes | DX_WB_B28_1368.txt
+DX_WB_B31_1483,"grain hardness (GH), QGHtm.swust-1BS",FOUND,name:yes abbreviation:yes | DX_WB_B31_1483.txt
+DX_WB_B31_1483,"grain hardness (GH), QGHtm.swust-2BL",FOUND,name:yes abbreviation:yes | DX_WB_B31_1483.txt
+DX_WB_B31_1483,"grain hardness (GH), QGHtm.swust-5DL",FOUND,name:yes abbreviation:yes | DX_WB_B31_1483.txt
+DX_WB_B31_1483,"grain hardness (GH), QGHtm.swust-6DL",FOUND,name:yes abbreviation:yes | DX_WB_B31_1483.txt
+DX_WB_B31_1483,"wet gluten content (WGC), QWGCtm.swust-2DL",FOUND,name:yes abbreviation:yes | DX_WB_B31_1483.txt
+DX_WB_B31_1483,"grain hardness (GH), QGHtm.swust-2DL",FOUND,name:yes abbreviation:yes | DX_WB_B31_1483.txt
+DX_WB_B31_1483,"test weight (TW), QTWtm.swust-4AS",FOUND,name:yes abbreviation:yes | DX_WB_B31_1483.txt
+DX_WB_B31_1483,"Zeleny sedimentation value (ZSV), QZStm.swust-2DL",FOUND,name:yes abbreviation:yes | DX_WB_B31_1483.txt
+DX_WB_B31_1483,"test weight (TW), QTWtm.swust-5DL.1",FOUND,name:yes abbreviation:yes | DX_WB_B31_1483.txt
+DX_WB_B5_0222,dough water absorption (DWA),FOUND,name:yes abbreviation:yes | DX_WB_B5_0222.txt
+DX_WB_B5_0222,dough stability time (DST),FOUND,name:yes abbreviation:yes | DX_WB_B5_0222.txt
+DX_WB_B15_0724,amylose-lipid complex gelatinization peak temperature (ALcGTp),FOUND,name:yes abbreviation:yes | DX_WB_B15_0724.txt
+DX_WB_B15_0724,amylose-lipid complex gelatinization conclusive temperature (ALcGTc),FOUND,name:no abbreviation:yes | DX_WB_B15_0724.txt
+EX_10_1002_TPG2_20514,damaged starch (DS),FOUND,"name:yes abbreviation:yes | EX_10_1002_TPG2_20514.txt, 10.1002_tpg2.20514.txt"
+EX_10_1007_S12041_016_0731_1,maximum tillering in spring (MTS),FOUND,name:yes abbreviation:yes | EX_10_1007_S12041_016_0731_1.txt
+EX_10_1111_PBI_13335,flour yellowness (Fb),FOUND,"name:yes abbreviation:yes | EX_10_1111_PBI_13335.txt, 10.1111_pbi.13335.txt"
+EX_10_24925_TURJAF_V11I6_1148_1160_6088,arsenic (As) content of the grain,FOUND,"name:no abbreviation:yes | EX_10_24925_TURJAF_V11I6_1148_1160_6088.txt, 10.24925_turjaf.v11i6.1148-1160.6088.txt"
+EX_10_3389_FPLS_2015_00743,"spike number (SN, spikes per m2)",FOUND,"name:yes abbreviation:no | EX_10_3389_FPLS_2015_00743.txt, 10.3389_fpls.2015.00743.txt"
+EX_10_3389_FPLS_2023_1253385,width-to-length ratio (WLR),FOUND,"name:yes abbreviation:yes | EX_10_3389_FPLS_2023_1253385.txt, 10.3389_fpls.2023.1253385.txt"
+EX_10_3389_FPLS_2021_738710,"fresh root weight (FRW), N60",FOUND,"name:yes abbreviation:yes | EX_10_3389_FPLS_2021_738710.txt, 10.3389_fpls.2021.738710.txt"
+EX_10_3389_FPLS_2021_738710,"dry root weight (DRW), N60",FOUND,"name:yes abbreviation:yes | EX_10_3389_FPLS_2021_738710.txt, 10.3389_fpls.2021.738710.txt"
+EX_10_3389_FPLS_2021_738710,"dry shoot weight (DSW), N0",FOUND,"name:yes abbreviation:yes | EX_10_3389_FPLS_2021_738710.txt, 10.3389_fpls.2021.738710.txt"
+EX_10_3390_AGRICULTURE14122317,sodium carbonate SRC,FOUND,"name:yes | EX_10_3390_AGRICULTURE14122317.txt, 10.3390_agriculture14122317.txt"
