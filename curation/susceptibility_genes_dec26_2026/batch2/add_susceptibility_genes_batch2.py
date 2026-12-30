@@ -62,6 +62,9 @@ OWN={('Mds-1','MDS1'):dict(country='USA',product='Small heat shock protein (hsp1
  ('TaClpS1','CLPS1'):dict(donor='Common wheat',country='China',product='Clp protease adaptor subunit S1 (161 aa)'),
  ('TaSDN1','SDN1'):dict(effector='Viral virulence protein (suppressed by GRIK1-SnRK1)',donor='Wheat edited lines',country='China',product='Small RNA degrading nuclease 1'),
  ('TaHA2','HA2'):dict(effector='PstCFEM2',donor='Common wheat',country='China',product='Plasma membrane H+-ATPase 2')}
+FULL30={'CDPK27':'The main text was read in full on 30 Dec 2026 (the additional files were not downloaded).','CLPS1':'The main text was read in full on 30 Dec 2026 (the additional files were not downloaded).',
+ 'MCA1':'The main text was read in full on 30 Dec 2026 (the supplementary figures were not downloaded).','CAMTA4_A':'The main text and the supplementary datasets were read in full on 30 Dec 2026.',
+ 'MDS1':'The main text and the supplementary information were read in full on 30 Dec 2026.','SDN1':'The main text and Appendix S1 were read in full on 30 Dec 2026.'}  # fourth stage
 _OWNW={'effector':'pathogen effector','donor':'resistance source','country':'country','copies':'number of copies to disrupt','product':'gene product'}
 def own(r,dkey):
     for (pre,k),o in OWN.items():
@@ -71,7 +74,7 @@ def own(r,dkey):
                 if f in o: r[f]=o[f]
             w=([ 'chromosome'] if o.get('chr_table') else [])+[_OWNW[f] for f in _OWNW if f in o]
             if o.get('chr_table'): r['curation']=CUR_TBL
-            r['_own']=" The owner's table (Wheat_Related_Genes_Database-v2.xlsx, 26 Dec 2026) supplies the "+", ".join(w[:-1])+" and "+w[-1]+"; its DOI and citation were checked against Crossref and the paper was not read in full."
+            r['_own']=" The owner's table (Wheat_Related_Genes_Database-v2.xlsx, 26 Dec 2026) supplies the "+", ".join(w[:-1])+" and "+w[-1]+"; its DOI and citation were checked against Crossref"+(". "+FULL30[dkey] if dkey in FULL30 else " and the paper was not read in full.")
             return
 def mk(name,trait,ch,doi,grade,ev,note,gid=None):
     global n0,PLACED
@@ -130,7 +133,7 @@ three("TaDND2.2",[("1A","TraesCS1A02G321700"),("1B","TraesCS1B02G334100"),("1D",
 mk("TaPOD70",PM,None,D['POD70'],"B","Knocking down TaPOD70 (a secretory class III peroxidase) by virus-induced gene silencing increased wheat resistance to Bgt compared with control plants, with reduced hyphal development and enhanced H2O2 production; the paper describes TaPOD70 as a potential susceptibility factor",
    "The abstract does not state the chromosome.")
 mk("TaCDPK27",PM,None,D['CDPK27'],"B","Silencing TaCDPK27 (a calcium-dependent protein kinase gene) improved wheat seedling resistance to powdery mildew, with fewer Bgt hyphae on silenced leaves, higher reactive oxygen species, more programmed cell death and inhibited autophagy",
-   "The open text does not state the chromosome.")
+   "The full text states no chromosome and no gene model for TaCDPK27, so the record carries no chromosome.")
 three("TaHDT701",[("1A",None),("1B",None),("1D",None)],PM,D['HDT701'],"B","Knockdown of TaHDT701 (a histone deacetylase of the HD2 type), and of its partners TaHDA6 and TaHOS15, by virus-induced gene silencing resulted in enhanced wheat powdery mildew resistance; the TaHDT701-TaHDA6-TaHOS15 complex suppresses defense genes such as TaPR1, TaPR2, TaPR5 and TaWRKY45",
       "The paper mapped three highly homologous TaHDT701 sequences (TaHDT701-A, -B, -D) on chromosomes 1A, 1B and 1D.")
 three("TaMET1",[("2A","TraesCS2A02G235900"),("2B","TraesCS2B02G260800"),("2D","TraesCS2D02G241800")],PM,D['MET1'],"B","Silencing of TaMET1 (DNA methyltransferase) led to salicylic acid overaccumulation and enhanced powdery mildew resistance, whereas overexpression compromised resistance to Bgt; TaMET1 epigenetically suppresses the SA biosynthesis activator gene TaSARD1",
@@ -202,9 +205,9 @@ mk("TaDIR1-2",SR,None,D['DIR12'],"B","Knocking down TaDIR1-2 (a lipid transfer p
 mk("TaRop10",SR,None,D['ROP10'],"B","Knocking down TaRop10 (a small GTP-binding protein) and TaTrxh9 with BSMV-VIGS showed that they negatively regulate defense signaling in response to Pst infection",
    "The abstract does not state the chromosome.")
 three("TaClpS1",[("2A","TraesCS2A02G022700"),("2B",None),("2D",None)],SR,D['CLPS1'],"B","Knockdown of TaClpS1 via virus-induced gene silencing increased wheat resistance against Pst, with more hypersensitive response, ROS and TaPR1/TaPR2 expression and fewer haustoria, shorter infection hyphae and smaller infection area",
-      "The paper found six wheat homologs of AtClpS1 on chromosomes 2A, 2B, 2D, 3A, 3B and 3D, with TaClpS1-2A, -2B and -2D clustering as TaClpS1; the 2A gene model is TraesCS2A02G022700.")
+      "The paper found six wheat homologs of AtClpS1 on chromosomes 2A, 2B, 2D, 3A, 3B and 3D, with TaClpS1-2A, -2B and -2D clustering as TaClpS1 (the 3A, 3B and 3D homologs, TaClpS1H, fall outside that group and were not studied); the two VIGS fragments were designed to silence all three copies (2A, 2B, 2D); the 2A gene model is TraesCS2A02G022700 (Ensembl Plants, GenBank MW233893) and the text gives no gene models for the 2B and 2D copies.")
 three("TaMCA1",[("1A",None),("1B",None),("1D",None)],SR,D['MCA1'],"B","Knockdown of TaMCA1 (a type I metacaspase) via virus-induced gene silencing enhanced plant disease resistance to Pst and H2O2 accumulation",
-      "The paper identified TaMCA1 with three copies located on chromosomes 1A, 1B and 1D.")
+      "The paper cloned TaMCA1 from Suwon 11 (GenBank KU958719) and, by alignment with the Chinese Spring genome sequence, found three copies located on chromosomes 1A, 1B and 1D; it gives no gene models.")
 mk("TaZFP8-5B",SR,"5B",D['ZFP8'],"B","Knocking down the expression of TaZFP8 (a C2H2 zinc finger protein, TaZFP8-5B) by virus-induced gene silencing increased wheat resistance to Pst, whereas overexpression of TaZFP8-5B reduced resistance to stripe rust and rice resistance to Magnaporthe oryzae",
    "The paper gives TaZFP8-5B as TraesCS5B02G229800.","TraesCS5B02G229800")
 mk("TaNAC21/22",SR,None,D['NAC2122'],"B","Silencing of the individual gene showed that TaNAC21/22, the NAC transcription factor target of tae-miR164, negatively regulates wheat resistance to stripe rust",
@@ -237,7 +240,7 @@ for ch,gr in (("2A","A"),("2B","B"),("2D","A")):
 three("TaNAC35",[("7A",None),("7B",None),("7D",None)],LR,D['NAC35'],"B","BSMV-VIGS of TaNAC35 in the wheat line Thatcher + Lr14b (TcLr14b) gave enhanced resistance (infection type 1) to Puccinia triticina pathotype THTT, which was fully virulent (infection type 4) on control plants, with fewer haustorial mother cells and less mycelial growth",
    "The abstract does not state the chromosome; the owner's table gives three copies, on chromosomes 7A, 7B and 7D.",style="dash")
 mk("TaCAMTA4",LR,None,D['CAMTA4_A'],"B","Virus-induced gene silencing-based knockdown of TaCAMTA4 (calmodulin-binding transcription activator) and disease assays verified that silencing of TaCAMTA4 resulted in enhanced resistance to Puccinia triticina race 165; TaCAMTA4 interacts with TaCaM4-1",
-   "The abstract does not state the chromosome.")
+   "The full text and the supplementary datasets give no chromosome and no gene model (TaCAMTA4 was obtained by RACE, GenBank KC686696), so the record carries no chromosome.")
 mk("TaCAMTA4",LR,"3A",D['CAMTA4_B'],"B","Silencing of TaCAMTA4 increased local H2O2 accumulation and Puccinia triticina resistance in TcLr26 (Lr26 background); TaCAMTA4 binds the TaCAT1 promoter and activates catalase 1, and silencing of TaCAT1 also enhanced resistance",
    "The full text gives TaCAMTA4 as TraesCS3A03G1007300 (IWGSC RefSeq v2.1 annotation, chromosome 3A), which corresponds to the v1.1 gene TraesCS3A02G433300 in the v1.1 to v2.1 gene ID map used here; the record is placed at that gene.","TraesCS3A02G433300")
 mk("TaMYC4-1B",LR,"1B",D['MYC4'],"A","Knockout of TaMYC4-1BL in Cadenza rendered new resistance to races of stem, leaf and stripe rust pathogens",
@@ -258,8 +261,8 @@ for ch,gid in (("3A","TraesCS3A02G521500"),("3B","TraesCS3B02G591300"),("3D","Tr
        "The full text gives the homoeoalleles as TaeIF4E-A (TraesCS3A02G521500), TaeIF4E-B (TraesCS3B02G591300) and TaeIF4E-D (TraesCS3D02G527800); edits at the target site were found in subgenomes 3A, 3B and 3D (three, three and two edited plants).",gid)
 three("TaPDIL5-1",[("4A","TraesCS4A02G107900"),("4B","TraesCS4B02G196700"),("4D","TraesCS4D02G197000")],WY,D['PDIL5'],"A","Simultaneous CRISPR/Cas9 editing of the three homoeoalleles of the host factor gene TaPDIL5-1 gave four homozygous triple mutants (aabbdd-1 to -4, cv. Fielder) that stayed green after mechanical inoculation with Wheat yellow mosaic virus, with barely detectable viral RNA and no infection-induced oxidative burst, whereas wild-type plants turned yellow; the triple mutants were also resistant to Chinese wheat mosaic virus",
       "The full text gives the three homoeologs as TaPDIL5-1-4A (TraesCS4A02G107900), TaPDIL5-1-4B (TraesCS4B02G196700) and TaPDIL5-1-4D (TraesCS4D02G197000).",style="dash")
-mk("TaSDN1 (D homoeolog)",BY,None,D['SDN1'],"A","CRISPR/Cas9 mutation of the TaSDN1-D homoeolog of common wheat (single nucleotide deleted, premature stop codon) gave the TaSDN1-dd mutant with the highest Barley yellow dwarf virus resistance (largest plant height and root length, lowest viral coat protein transcript and protein) and the heterozygous TaSDN1-Dd was more resistant than the wild-type line; SDN1 (small RNA-degrading nuclease 1) degrades viral siRNAs",
-   "The paper also reports barley HvSDN1; the chromosome of TaSDN1 is not stated in the text read.")
+mk("TaSDN1 (D homoeolog)",BY,"2D",D['SDN1'],"A","CRISPR/Cas9 mutation of the TaSDN1-D homoeolog of common wheat (single nucleotide deleted, premature stop codon) gave the TaSDN1-dd mutant with the highest Barley yellow dwarf virus resistance (largest plant height and root length, lowest viral coat protein transcript and protein) and the heterozygous TaSDN1-Dd was more resistant than the wild-type line; SDN1 (small RNA-degrading nuclease 1) degrades viral siRNAs",
+   "The paper also reports barley HvSDN1 (VIGS in barley). The Methods list the three wheat homoeologs as TaSDN1-A (TraesCS2A02G510900), TaSDN1-B (TraesCS2B02G538900) and TaSDN1-D (TraesCS2D02G512200); the sgRNA targeted all three, but only a D mutant (TaSDN1-Dd, then TaSDN1-dd) was recovered among 273 T0 plants, so only the D copy has a mutant phenotype and this record is the D copy. The chromosome (2D) is the one in the gene ID the paper ties to TaSDN1-D. TaSDN1-dd also gave substantially higher grain yield per plant than TaSDN1-DD and TaSDN1-Dd under BYDV.","TraesCS2D02G512200")
 mk("TaIMP-\u03b11 and TaIMP-\u03b12",BY,None,D['IMP'],"A","Among eight common wheat CRISPR mutants with two to four TaIMP-\u03b11 and TaIMP-\u03b12 genes mutated, the triple mutant \u03b11aaBBDD/\u03b12AAbbdd and the tetra-mutant \u03b11aabbdd/\u03b12AAbbDD displayed strong Barley yellow dwarf virus resistance without negative effects on plant growth under field conditions; the importin-\u03b1 proteins carry the viral 17K protein into the nucleus",
    "The abstract does not state the chromosomes.")
 # ============================================================ OTHER PATHOGENS AND PESTS
@@ -268,13 +271,18 @@ for ch in ("4D","4B"):
        "The paper places TaPP2Ac-4D on the long arm of chromosome 4D with homologs on 4A and 4B.")
 mk("TaVQ22","Sharp eyespot","7D",D['VQ22'],"B","TaVQ22 silencing reduced ROS accumulation and enhanced the resistance of wheat to Rhizoctonia cerealis (called wheat sheath blight in the paper); TaVQ22 interacts with TaWRKY19-2B and inhibits its transcriptional activation",
    "The full text gives TaVQ22 as TraesCS7D02G329300 (chromosome 7D).","TraesCS7D02G329300")
-mk("Mds-1","Hessian fly","3A",D['MDS1'],"B","Mayetiola destructor susceptibility-1 (Mds-1) on wheat chromosome 3AS encodes a small heat-shock protein and is a major susceptibility gene for infestation by the Hessian fly; silencing of Mds-1 by RNA interference confers immunity to all Hessian fly biotypes, and ectopic expression suppresses resistance mediated by the gene H13",
-   "The abstract gives the location as wheat chromosome 3AS.")
+_mds_ev=("Mayetiola destructor susceptibility-1 (Mds-1) on wheat chromosome 3AS encodes a small heat-shock protein and is a major susceptibility gene for infestation by the Hessian fly; silencing of Mds-1 by RNA interference confers immunity to all Hessian fly biotypes, and ectopic expression suppresses resistance mediated by the gene H13")
+mk("Mds-1 (3A copy)","Hessian fly","3A",D['MDS1'],"B",_mds_ev,
+   "The paper maps Mds-1 to the distal region of 3AS with Chinese Spring nullisomic-tetrasomic, ditelosomic and deletion lines (cDNA and gene from the susceptible cultivar Newton, GenBank JN162442); it gives no gene model.")
+_mds_ev2=("Chinese Spring ditelosomic lines missing Mds-1 or either one of its two homoeologs were still susceptible to Hessian fly, so each of the homoeologous genes is able to confer wheat susceptibility; transcripts of all three homoeologs were induced by Hessian fly infestation and by heat stress, and the Mds-1 RNAi strategy also reduced levels of the related transcripts")
+for ch,nm,arm in (("3B","HB","distal region of 3BS (CSS contig 3BS_10441917)"),("3D","HD","distal 41% of 3DS (CSS contig 3DS_2601138)")):
+    mk(f"Mds-1 ({ch} copy)","Hessian fly",ch,D['MDS1'],"B",_mds_ev2,
+       f"The paper calls the {ch[1]}-genome homoeolog of Mds-1 {nm} and maps it to the {arm}; it gives no gene model. The evidence for this copy is the ditelosomic and expression result above, together with the RNAi strategy that also lowered the related transcripts (Supplementary Figs S5 to S8), not a separate silencing of {nm}.")
 # ---------------------------------------------------------------------------------------------------- stable ids
 # a record keeps the id it had in the earlier version of seed_mg05.json; the first copy of a record that is now split per homoeolog takes the id of the single record
 ALIAS={("TaEDR1-1A","EDR1"):"TaEDR1",("TaPsIPK1-6A","PSIPK1"):"TaPsIPK1",("TaWRKY19-2A","WRKY19"):"TaWRKY19",("TaWRKY27-3A","WRKY27"):"TaWRKY27",("TaSTP3-2A","STP3"):"TaSTP3",("TaSTP6-2A","STP6"):"TaSTP6",
        ("TaRsfS-5A","RSFS"):"TaRsfS",("TaCSN5-2A","CSN5_SR"):"TaCSN5",("TaNFXL1-7A","NFXL1"):"TaNFXL1",("TaPDIL5-1-4A","PDIL5"):"TaPDIL5-1",
-       ("TaNAC35-7A","NAC35"):"TaNAC35",("TaCSN5-2A","CSN5_LR"):"TaCSN5 (2A homeologue)",("TaCSN5-2B","CSN5_LR"):"TaCSN5 (2B homeologue)",("TaCSN5-2D","CSN5_LR"):"TaCSN5 (2D homeologue)"}
+       ("TaNAC35-7A","NAC35"):"TaNAC35",("Mds-1 (3A copy)","MDS1"):"Mds-1",("TaCSN5-2A","CSN5_LR"):"TaCSN5 (2A homeologue)",("TaCSN5-2B","CSN5_LR"):"TaCSN5 (2B homeologue)",("TaCSN5-2D","CSN5_LR"):"TaCSN5 (2D homeologue)"}
 _keyname={KEY[D[k]]:k for k in D}
 _next=max([int(o['id'][3:]) for o in OLD]+[131]); _used=set(); _new=0
 for r in RECS:

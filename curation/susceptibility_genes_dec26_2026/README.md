@@ -127,9 +127,29 @@ Owner's request: name the section "Susceptibility genes" (not "Susceptibility re
 - Bundles were rebuilt after the rename (160,329 records); the page loaded from the bundles equals the page loaded from the seed files (0 mismatches over 160,329 records); headless test of the new table: 64 genes from 153 records, 25 genes with a candidate gene ID and a position, Details and CSV work, no page errors.
 
 ## Papers still to download
-`batch2/remaining_papers.csv` and `.bib` were regenerated (47 papers). Seven have no full text here: TaHA2 (Plant Cell 2026), Mds-1 (Nat Commun 2013), TaHRC (Nat Genet 2019), TaLr34 (Funct Integr Genomics 2025),
-TaMP (Nat Plants 2026), TaNAC35 (Mol Genet Genomics 2021), TaS3 (Plant Cell Rep 2013). Five more (TaCDPK27, TaClpS1, TaSDN1, TaCAMTA4 Wang 2019, TaMCA1) were read from open PubMed Central text only,
-so their supplementary tables are still missing. Two downloads are damaged or duplicated: `Data_Sheet_1.docx` of Nyamesorto 2022 is a truncated download (its text was recovered), and the supplement of Sun 2024 was saved eight times.
+`batch2/remaining_papers.csv` and `.bib` were regenerated on 30 Dec 2026 (46 papers; see "Stage 4" below for the six that were downloaded that day). Five papers still have no full text here, all behind a publisher paywall
+that the built-in browser cannot open: TaLr34 (Javaid 2025, Funct Integr Genomics), TaHRC (Su 2019, Nat Genet), TaMP (Yang 2026, Nat Plants), TaS3 (Li 2013, Plant Cell Rep) and TaNAC35 (Zhang 2021, Mol Genet Genomics).
+TaHA2 (Plant Cell 2026) was not part of the 30 Dec batch. Supplementary tables of TaCDPK27, TaClpS1 and TaMCA1 are still missing (their main texts were read). Two downloads are damaged or duplicated: `Data_Sheet_1.docx` of Nyamesorto 2022 is a truncated download
+(its text was recovered), and the supplement of Sun 2024 was saved eight times.
+
+## Stage 4 (30 Dec 2026): six more papers read in full
+The owner asked for the 11 empty folders of `Susceptibility_Genes_Papers` to be filled. Six open-access papers were downloaded with the built-in browser of the Claude desktop app, each checked against its title and DOI on the first page, and read in full
+(text extracted with pdftotext; supplements read where they came with the paper):
+Hao 2016 (TaMCA1), Yang 2020 (TaClpS1), Yue 2023 (TaCDPK27), Wang 2019 (TaCAMTA4, main text and supplementary datasets), Liu 2013 (Mds-1, main text and supplementary information), Jin 2022 (TaSDN1, main text and Appendix S1).
+The stage-2 rules apply unchanged: a chromosome or gene ID is added only where the text ties the named gene to it, and a gene model is used for placement only when it is an IWGSC v1.1 high-confidence gene on the chromosome the paper states.
+
+| Gene (paper) | Result of the full-text comparison | Change |
+|---|---|---|
+| TaSDN1 (Jin 2022) | The Methods list the wheat homoeologs as TaSDN1-A TraesCS2A02G510900, TaSDN1-B TraesCS2B02G538900 and TaSDN1-D TraesCS2D02G512200. The sgRNA targeted all three, but only a D mutant (Dd, then dd) was recovered from 273 T0 plants, so only the D copy has a mutant phenotype | SU-0126 (D homoeolog) now has chromosome 2D and is placed at TraesCS2D02G512200 (v1.0, v2.1, 13 cultivars); the A and B gene models are given in the note; no A or B record (no mutant of those copies in the paper); note adds the higher grain yield of TaSDN1-dd under BYDV |
+| Mds-1 (Liu 2013) | Mds-1 maps to the distal region of 3AS; the B and D homoeologs (HB, 3BS contig 3BS_10441917; HD, distal 41% of 3DS, contig 3DS_2601138) are mapped too. Ditelosomic lines lacking one copy stay susceptible, so each homoeolog can confer susceptibility; no gene model | Split into three copies: SU-0131 renamed "Mds-1 (3A copy)" (id kept), new SU-0158 (3B copy) and SU-0159 (3D copy), grade B, chromosome-only; the notes say that the evidence for 3B and 3D is the ditelosomic and expression result plus the RNAi construct that also lowered the related transcripts |
+| TaClpS1 (Yang 2020) | Six AtClpS1 homologs on 2A, 2B, 2D, 3A, 3B, 3D; the study covers 2A, 2B, 2D (the 3A, 3B, 3D homologs, TaClpS1H, fall outside the group); the two VIGS fragments target all three copies; only TraesCS2A02G022700 (and TraesCS1B02G191200.1 for TaHEMA1, another gene) is given | Records unchanged (2A placed, 2B and 2D chromosome-only); notes say all three copies were silenced together and that no 2B or 2D model is given |
+| TaMCA1 (Hao 2016) | Three copies on 1A, 1B, 1D by alignment with the Chinese Spring genome; GenBank KU958719 (Suwon 11); no gene models | Records unchanged; GenBank accession added to the notes |
+| TaCAMTA4 (Wang 2019) | The gene was obtained by RACE (GenBank KC686696); neither the text nor the supplementary datasets give a chromosome or a gene model | Record SU-0115 unchanged (no chromosome); note says so |
+| TaCDPK27 (Yue 2023) | No chromosome, gene model or accession in the main text; the additional files were not downloaded | Record SU-0035 unchanged (no chromosome); note says so |
+
+Totals after stage 4 (`web/seed_mg05.json`): 146 batch-2 records (144 kept ids, 2 new), with batch 1 159 susceptibility gene records (`SU-0001` to `SU-0159`); grade A 51, B 91, C 4 in batch 2; 128 with a chromosome; 66 placed at a gene model.
+Notes of the six papers' other records no longer say "the paper was not read in full"; they say which parts were read on 30 Dec 2026. Run: `python3 -I batch2/add_susceptibility_genes_batch2.py` ("ids kept 144, new ids 2, old ids no longer used []"), then `batch2/make_reference_list.py`.
+Tools and versions: poppler pdftotext 24.02.0 and Python 3.13.18 (workspace); downloads made with the built-in browser of the Claude desktop app; Crossref DOI checks as before.
 
 ## Tools and versions (accessed 26 Dec 2026)
 Python 3.13.18 (workspace) and 3.10.12 (Mac); poppler pdftotext 24.02.0 and 22.02.0; pypdf 7.2.0; openpyxl 3.1.5; python-docx 1.2.0; LibreOffice 24.2.7.2; Playwright for Python 1.63.0 with Chromium 158.0.8127.88; Crossref REST API; git 2.43.0.
