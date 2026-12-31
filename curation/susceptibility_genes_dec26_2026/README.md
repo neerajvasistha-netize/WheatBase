@@ -184,11 +184,22 @@ The owner asked for the three missing supplements to be downloaded with the buil
 
 | Gene (paper) | Files | Result | Change |
 |---|---|---|---|
-| TaHRC (Su 2019, Nat Genet) | Supplementary Information PDF (13 pages, Supplementary Figs. 1 to 11) and Supplementary Tables 1 to 6 (`41588_2019_425_MOESM1`, `MOESM3` to `MOESM8`) | No IWGSC TraesCS gene ID. Supplementary Table 2 lists the Fhb1-region genes by GenBank CDS and names the histidine-rich calcium-binding protein gene as CBH32655.1 (candidate gene 8, contig Ctg0954b of Chinese Spring, complement 2,460,534..2,461,316). Supplementary Table 3 places CBH32655.1 at 27,565,557 to 27,566,430 on the "3B reference of Chinese Spring" (position and gene ID taken from the Ensembl Plants BLAST page; the assembly version is not stated). | Not applied: the record stays on chromosome 3B without a gene model, because no v1.1 ID is given and the assembly of the position is unnamed. |
+| TaHRC (Su 2019, Nat Genet) | Supplementary Information PDF (13 pages, Supplementary Figs. 1 to 11) and Supplementary Tables 1 to 6 (`41588_2019_425_MOESM1`, `MOESM3` to `MOESM8`) | No IWGSC TraesCS gene ID. Supplementary Table 2 lists the Fhb1-region genes by GenBank CDS and names the histidine-rich calcium-binding protein gene as CBH32655.1 (candidate gene 8, contig Ctg0954b of Chinese Spring, complement 2,460,534..2,461,316). Supplementary Table 3 places CBH32655.1 at 27,565,557 to 27,566,430 on the "3B reference of Chinese Spring" (position and gene ID taken from the Ensembl Plants BLAST page; the assembly version is not stated). | Supplement gives no v1.1 ID and the assembly of its position is unnamed, so the gene was found by BLAST (below): SU-0118 is now placed at TraesCS3B02G019900. |
 | TaMCA1 (Hao 2016, Sci Rep) | Supplementary Information (.doc; Supplementary Figs. 1 to 3 and the primer table) | Alignment, phylogeny, activity assay and primers only; no gene ID. | Records unchanged. |
 | TaClpS1 (Yang 2020, BMC Plant Biol) | Additional files 1 to 3 (Fig. S1 VIGS fragments, Fig. S2 TaHEMA1 phylogeny and yeast two-hybrid, Table S1 primers) | No gene ID. | Records unchanged. |
 
-No atlas record changed in this stage, so the website and the Claude page were not touched.
+### BLAST of TaHRC-S (31 Dec 2026)
+The owner asked for the gene to be found by BLAST. The sequence of the paper's own clone TaHRC-S (GenBank MK450309.1, 2,650 bp, haplotype Clark; the sequence in Supplementary Fig. 4 is an image, so the GenBank record was read from the NCBI nucleotide page) was submitted in the built-in browser of the Claude desktop app to Ensembl BLAST (Ensembl release 2026-07, program blastn, sensitivity Normal, database Transcripts, genome Triticum aestivum IWGSC = Chinese Spring IWGSC RefSeq v1.0, assembly GCA_900519105.1; submission f-ENFbr_XPPBCWgAIXcJNw, 31 Dec 2026 12:43 GMT; the page does not show the BLAST+ version). The two ambiguity codes (R) of the GenBank record were submitted as they stand.
+
+| Hit | Identity | Alignment length | Query range |
+|---|---|---|---|
+| TraesCS3B02G019900.1 | 98.9% | 850 bp | 1753 to 2602 |
+| TraesCS3B02G019900.1 | 88.7% | 203 bp | 1 to 182 |
+| TraesCS3B02G019900.1 | 100% | 67 bp | 577 to 643 |
+| TraesCS3A02G024900.1 (homoeolog) | 94.4% | 786 bp | 1817 to 2602 |
+| TraesCS3D02G021200.1 (homoeolog) | 93.3% | 564 bp | 2039 to 2602 |
+
+All other hits are short (under 90 bp) with E-values of 0.001 or more. TraesCS3B02G019900 is a high-confidence IWGSC v1.1 gene on 3B (RefSeq v1.0 8.53 Mb, RefSeq v2.1 13.64 Mb in the gene cache), which agrees with the paper (Fhb1 on 3BS; A and D homoeologs more than 94% and 93% identical). The record SU-0118 (TaHRC, Su 2019) is therefore placed at that gene in RefSeq v1.0, v2.1 and the 13 cultivar assemblies; its note and curation field say that the gene model came from this BLAST and is not named in the paper. The second TaHRC record (SU-0119, Chen 2022, grade C) was not changed, because that paper gives no chromosome. Totals after stage 5c: placed at a gene model 71 (was 70), chromosome-only 60 (was 61), no chromosome 16.
 
 ## Tools and versions (accessed 26 Dec 2026)
 Python 3.13.18 (workspace) and 3.10.12 (Mac); poppler pdftotext 24.02.0 and 22.02.0; pypdf 7.2.0; openpyxl 3.1.5; python-docx 1.2.0; LibreOffice 24.2.7.2; Playwright for Python 1.63.0 with Chromium 158.0.8127.88; Crossref REST API; git 2.43.0.
