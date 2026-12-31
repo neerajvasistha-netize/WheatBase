@@ -201,5 +201,41 @@ The owner asked for the gene to be found by BLAST. The sequence of the paper's o
 
 All other hits are short (under 90 bp) with E-values of 0.001 or more. TraesCS3B02G019900 is a high-confidence IWGSC v1.1 gene on 3B (RefSeq v1.0 8.53 Mb, RefSeq v2.1 13.64 Mb in the gene cache), which agrees with the paper (Fhb1 on 3BS; A and D homoeologs more than 94% and 93% identical). The record SU-0118 (TaHRC, Su 2019) is therefore placed at that gene in RefSeq v1.0, v2.1 and the 13 cultivar assemblies; its note and curation field say that the gene model came from this BLAST and is not named in the paper. The second TaHRC record (SU-0119, Chen 2022, grade C) was not changed, because that paper gives no chromosome. Totals after stage 5c: placed at a gene model 71 (was 70), chromosome-only 60 (was 61), no chromosome 16.
 
+## Stage 5e (31 Dec 2026): positions for records whose paper gives a GenBank accession
+The owner pointed out that the physical position of several susceptibility genes was not given. Every record whose paper names a GenBank accession (or gives a sequence) was compared with the atlas's own wheat gene sequences, in the same way as TaHRC.
+
+Method (`batch2/map_sequences_to_genes.py`; Python 3.13.18, numpy 2.5.3, difflib from the standard library): the reference is the cached CDS of every IWGSC v1.1 high-confidence gene (`web/gb/cds_<chr>.txt`, 21 chromosomes). Each query is cut into 12-mers, looked up on both strands in every chromosome, and the top genes are re-scored by difflib.SequenceMatcher (matched bases divided by gene length, an approximate identity, not a BLAST score). The 17 sequences (`batch2/genbank_sequences_31dec2026.fasta`) were fetched as FASTA from the NCBI nucleotide pages on 31 Dec 2026 in the built-in browser of the Claude desktop app. The method was checked on MK450309.1 (TaHRC-S), which gave TraesCS3B02G019900 (99.4%; 3A 89.5%, 3D 88.6%), as the Ensembl BLAST had, and on AK331742.1 (CSN5 cDNA), which gave TraesCS2D02G505300 (100%) and TraesCS2A02G504600 (99.4%), the IDs already used in the atlas.
+
+| Record | Accession | Gene model | Identity |
+|---|---|---|---|
+| TaHDT701 1A copy | MN295033.1 | TraesCS1A02G445700 | 99.7% |
+| TaHDT701 1D copy | MN295035.1 | TraesCS1D02G454400 | 98.7% |
+| TaPP2Ac-4D | MG461318.1 | TraesCS4D02G282100 | 100% |
+| TaPP2Ac-4B | MG461318.1 | TraesCS4B02G283300 | 98.2% (only 4B hit, from the 4D cDNA) |
+| TaCAMTA4 (chromosome 3A assigned by this comparison) | KC686696.1 | TraesCS3A02G433300 | 98.6% (3D 87.1%, 3B 86.1%) |
+| Mds-1, 3A copy | JN162442.1 | TraesCS3A02G033900 | 99.8% (next gene 95.8%) |
+| TaClpS1 2B copy | MW233893.1 | TraesCS2B02G031800 | 95.9% |
+| TaClpS1 2D copy | MW233893.1 | TraesCS2D02G023900 | 94.1% (same ID as in Yang 2026 Supplementary Data 3) |
+| TaMCA1 1A copy | KU958719.1 | TraesCS1A02G215600 | 99.9% |
+| TaMCA1 1B copy | KU958719.1 | TraesCS1B02G229100 | 96.9% |
+| TaMCA1 1D copy | KU958719.1 | TraesCS1D02G218100 | 95.2% |
+| TaMDAR6 (7D) | KP201873.1 | TraesCS7D02G299500 | 98.3% (7A 99.3% and 7B 98.5% match as well; the paper's 7DL decides) |
+| TaNAC35 7A copy | XM_020301342.1 | TraesCS7A02G318500 | 94.9% |
+| TaNAC35 7B copy | XM_020301342.1 | TraesCS7B02G219400 | 95.0% |
+| TaNAC35 7D copy | XM_020301342.1 | TraesCS7D02G315100 | 99.9% |
+
+TaNAC35: the paper's own sequence is not deposited, so the Aegilops tauschii mRNA XM_020301342.1, which the paper cites as 96.16% identical, was used as a proxy. The three records carry a note saying so. In every placed record the note and the curation field say that the gene model was derived by comparing the GenBank sequence with the v1.1 genes and is not printed in the paper.
+
+Not placed, because the sequences gave no gene model: TaHDT701 1B copy (MN295034.1 matches no 1B high-confidence gene; best hits 1D 93.9% and 1A 89.7%, a note was added); TaS3 (the ESTs BG909123.1 and CD873617.1 reach only about 76% against any high-confidence gene); TaBln1 (AK333112.1, OM803180.1 and OM803181.1 are short and match poorly); TaCSN5-2B (the paper's model is a low-confidence one).
+
+Yang 2026 (TaMP paper), Supplementary Data 3: TaClpS1 TraesCS2D02G023900 is applied (see the table; the cached 2D CDS is identical to the Yang 2026 sequence). TaGluTR (TraesCS1A02G173100) is not added: that paper shows TaGluTR to be a positive regulator of stripe rust resistance (TaMP promotes its degradation), so it is a resistance gene, not a susceptibility gene. Yang 2026 also reports stable TaClpS1 RNAi and overexpression lines; no second TaClpS1 record was made from it.
+
+Stale provenance sentences fixed: the TaClpS1 and TaMCA1 notes now say that the supplementary files were downloaded and read on 31 Dec 2026 and give no gene models; the TaHRC (Su 2019) note says the Supplementary Information and Supplementary Tables 1 to 6 were read.
+
+TaHA2 (SU-0073, Zhang 2026, Plant Cell 38:koag021): only the abstract is open at the publisher; the full text and the Supplementary Data zip were not reachable (the publisher page stays behind a bot check in the built-in browser, which was not bypassed). The abstract names no chromosome or gene ID, so the record stays without a chromosome and its note still says the paper was not read in full.
+
+Totals after stage 5e (160 susceptibility records): placed at a gene model 86 (batch 2 only; was 71), chromosome only 59, no chromosome 15. The 74 records still without a gene model have no gene ID or GenBank accession in their papers (TaEDR1, TaMED25, TaRsfS, TaPsIPK1, TaWRKY19, TaSTP6, TaRac6, TaRBP1, TaADF3, TaNFXL1, TaMYC4, Ta7ANPR1, TaTIR1, the TaMLO and TaMlo copies, TaCIPK14, TaSTP13 and others); they can be placed when the owner supplies IDs or sequences.
+
 ## Tools and versions (accessed 26 Dec 2026)
 Python 3.13.18 (workspace) and 3.10.12 (Mac); poppler pdftotext 24.02.0 and 22.02.0; pypdf 7.2.0; openpyxl 3.1.5; python-docx 1.2.0; LibreOffice 24.2.7.2; Playwright for Python 1.63.0 with Chromium 158.0.8127.88; Crossref REST API; git 2.43.0.
+numpy 2.5.3 and difflib (standard library) for the sequence comparison of stage 5e; NCBI nucleotide FASTA read in the built-in browser; Ensembl BLAST (blastn, release 2026-07).

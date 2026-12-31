@@ -63,14 +63,14 @@ OWN={('Mds-1','MDS1'):dict(country='USA',product='Small heat shock protein (hsp1
  ('TaClpS1','CLPS1'):dict(donor='Common wheat',country='China',product='Clp protease adaptor subunit S1 (161 aa)'),
  ('TaSDN1','SDN1'):dict(effector='Viral virulence protein (suppressed by GRIK1-SnRK1)',donor='Wheat edited lines',country='China',product='Small RNA degrading nuclease 1'),
  ('TaHA2','HA2'):dict(effector='PstCFEM2',donor='Common wheat',country='China',product='Plasma membrane H+-ATPase 2')}
-FULL30={'CDPK27':'The main text was read in full on 30 Dec 2026 (the additional files were not downloaded).','CLPS1':'The main text was read in full on 30 Dec 2026 (the additional files were not downloaded).',
- 'MCA1':'The main text was read in full on 30 Dec 2026 (the supplementary figures were not downloaded).','CAMTA4_A':'The main text and the supplementary datasets were read in full on 30 Dec 2026.',
+FULL30={'CDPK27':'The main text was read in full on 30 Dec 2026 (the additional files were not downloaded).','CLPS1':'The main text was read in full on 30 Dec 2026; the additional files (Fig. S1, Fig. S2 and Table S1 of primers) were downloaded and read on 31 Dec 2026 and give no gene models.',
+ 'MCA1':'The main text was read in full on 30 Dec 2026; the supplementary file (Supplementary Figs 1 to 3 and primers) was downloaded and read on 31 Dec 2026 and gives no gene models.','CAMTA4_A':'The main text and the supplementary datasets were read in full on 30 Dec 2026.',
  'MDS1':'The main text and the supplementary information were read in full on 30 Dec 2026.','SDN1':'The main text and Appendix S1 were read in full on 30 Dec 2026.'}  # fourth stage
 FULL31={'S3':'The main text was read in full on 31 Dec 2026 (PDF saved from the owner\'s university access; the supplementary files were not downloaded).',
  'LR34':'The main text was read in full on 31 Dec 2026 (PDF saved from the owner\'s university access; the supplementary files were not downloaded).',
  'MP':'The main text, Methods, Supplementary Data 1 to 5 and the Reporting Summary were read in full on 31 Dec 2026 (files saved from the owner\'s university access; the Supplementary Figures and the Source Data were not downloaded).',
  'NAC35':'The main text was read in full on 31 Dec 2026 (PDF saved from the owner\'s university access).',
- 'HRC_A':'The main text and Methods were read in full on 31 Dec 2026 (PDF saved from the owner\'s university access; the Supplementary Information was not downloaded).'}  # fifth stage
+ 'HRC_A':'The main text and Methods were read in full on 31 Dec 2026 (PDF saved from the owner\'s university access); the Supplementary Information and Supplementary Tables 1 to 6 were downloaded and read the same day.'}  # fifth stage
 FULL30.update(FULL31)
 _OWNW={'effector':'pathogen effector','donor':'resistance source','country':'country','copies':'number of copies to disrupt','product':'gene product'}
 def own(r,dkey):
@@ -295,6 +295,61 @@ ALIAS={("TaEDR1-1A","EDR1"):"TaEDR1",("TaPsIPK1-6A","PSIPK1"):"TaPsIPK1",("TaWRK
        ("TaRsfS-5A","RSFS"):"TaRsfS",("TaCSN5-2A","CSN5_SR"):"TaCSN5",("TaNFXL1-7A","NFXL1"):"TaNFXL1",("TaPDIL5-1-4A","PDIL5"):"TaPDIL5-1",
        ("TaNAC35-7A","NAC35"):"TaNAC35",("TaLr34 (7D copy)","LR34"):"TaLr34 (susceptibility allele homologs)",("Mds-1 (3A copy)","MDS1"):"Mds-1",("TaCSN5-2A","CSN5_LR"):"TaCSN5 (2A homeologue)",("TaCSN5-2B","CSN5_LR"):"TaCSN5 (2B homeologue)",("TaCSN5-2D","CSN5_LR"):"TaCSN5 (2D homeologue)"}
 _keyname={KEY[D[k]]:k for k in D}
+# ---------------------------------------------------------------------------------------------------- sixth stage (31 Dec 2026)
+# Gene models found by comparing the GenBank sequences cited by the papers with the IWGSC v1.1 high-confidence coding sequences
+# (map_sequences_to_genes.py, genbank_sequences_31dec2026.fasta, seqmap_hits.json, seqmap_per_chr.json). Nothing here is printed in the papers.
+CUR_SEQ=("curated susceptibility gene (26 Dec 2026): {chrpart}; gene model {g} (IWGSC RefSeq v1.1 annotation) not named in the source paper but found on 31 Dec 2026 "
+         "by comparing the paper's GenBank sequence with the IWGSC v1.1 coding sequences (see note); placed at the position of that gene model "
+         "(RefSeq v1.0 from the v1.1 gene cache, RefSeq v2.1 converted from RefSeq v1.0, cultivar assemblies by anchor liftover)")
+_CMP=("On 31 Dec 2026 {src} was compared with the coding sequences of the IWGSC v1.1 high-confidence genes (map_sequences_to_genes.py in the curation folder): "
+      "{g} is the best match on {c} ({idn} of the gene sequence matched){extra}. The paper does not name this gene model.")
+def _t(src,g,c,idn,extra=""): return _CMP.format(src=src,g=g,c=c,idn=idn,extra=extra)
+SEQMAP={
+ ("TaHDT701 (1A copy)","HDT701"):("TraesCS1A02G445700",_t("the paper's GenBank sequence MN295033 (TaHDT701-A)","TraesCS1A02G445700","chromosome 1A","99.7%",", no other 1A gene is similar")),
+ ("TaHDT701 (1D copy)","HDT701"):("TraesCS1D02G454400",_t("the paper's GenBank sequence MN295035 (TaHDT701-D)","TraesCS1D02G454400","chromosome 1D","98.7%",", no other 1D gene is similar")),
+ ("TaHDT701 (1B copy)","HDT701"):(None,"On 31 Dec 2026 the paper's GenBank sequence MN295034 (TaHDT701-B) was compared with the coding sequences of the IWGSC v1.1 high-confidence genes: no 1B gene matches it (the best matches are on 1D, 93.9%, and 1A, 89.7%), so the 1B copy is probably not in the high-confidence gene set and stays chromosome-only."),
+ ("TaPP2Ac-4D","PP2AC"):("TraesCS4D02G282100",_t("the paper's GenBank cDNA MG461318 (TaPP2Ac-4D)","TraesCS4D02G282100","chromosome 4D","100%",", no other 4D gene is similar")),
+ ("TaPP2Ac-4B","PP2AC"):("TraesCS4B02G283300",_t("the paper's 4D cDNA MG461318 (no 4B sequence was deposited)","TraesCS4B02G283300","chromosome 4B","98.2%",", the only 4B gene with a similar sequence; the sequence of the 4B copy itself was not available, so the assignment rests on the paper's naming of a 4B copy and the high similarity")),
+ ("TaCAMTA4","CAMTA4_A"):("TraesCS3A02G433300",_t("the paper's GenBank sequence KC686696","TraesCS3A02G433300","chromosome 3A","98.6%","; the 3D and 3B homoeologs match 87.1% and 86.1%, so the sequence is the A-genome copy; the chromosome is assigned from this comparison, because the paper gives none")),
+ ("Mds-1 (3A copy)","MDS1"):("TraesCS3A02G033900",_t("the paper's GenBank sequence JN162442 (cultivar Newton)","TraesCS3A02G033900","chromosome 3A","99.8%","; the 3A region also carries similar small heat shock protein genes, the next best being TraesCS3A02G034500 at 95.8%. The position agrees with the paper's map position on the distal 3AS")),
+ ("TaClpS1 (2B copy)","CLPS1"):("TraesCS2B02G031800",_t("the paper's GenBank sequence MW233893 (the 2A copy)","TraesCS2B02G031800","chromosome 2B","95.9%",", no other 2B gene is similar")),
+ ("TaClpS1 (2D copy)","CLPS1"):("TraesCS2D02G023900",_t("the paper's GenBank sequence MW233893 (the 2A copy)","TraesCS2D02G023900","chromosome 2D","94.1%",", no other 2D gene is similar. The same gene is listed as TaClpS1 in Supplementary Data 3 of Yang et al. (2026, Nature Plants, 10.1038/s41477-026-02324-6), a later paper that cites this one for TaClpS1")),
+ ("TaMCA1 (1A copy)","MCA1"):("TraesCS1A02G215600",_t("the paper's GenBank sequence KU958719 (cultivar Suwon 11)","TraesCS1A02G215600","chromosome 1A","99.9% of the sequence",", no other 1A gene is similar")),
+ ("TaMCA1 (1B copy)","MCA1"):("TraesCS1B02G229100",_t("the paper's GenBank sequence KU958719 (the 1A copy)","TraesCS1B02G229100","chromosome 1B","96.9% of the sequence",", no other 1B gene is similar")),
+ ("TaMCA1 (1D copy)","MCA1"):("TraesCS1D02G218100",_t("the paper's GenBank sequence KU958719 (the 1A copy)","TraesCS1D02G218100","chromosome 1D","95.2% of the sequence",", no other 1D gene is similar")),
+ ("TaMDAR6","MDAR6"):("TraesCS7D02G299500",_t("the paper's GenBank sequence KP201873 (cultivar Suwon 11)","TraesCS7D02G299500","chromosome 7D","98.3%",", the only 7D gene with a similar sequence. The 7A and 7B homoeologs match as well (99.3% and 98.5%), so the sequence alone does not tell the copies apart; the assignment to 7D rests on the paper, which places the silenced gene on 7DL")),
+ ("TaNAC35-7A","NAC35"):("TraesCS7A02G318500",_t("the Aegilops tauschii NAC35-like sequence XM_020301342.1, which the paper reports as 96.16% identical to its TaNAC35 (the paper's own sequence was not deposited)","TraesCS7A02G318500","chromosome 7A","94.9%",", the only 7A NAC gene with a similar sequence; the coding sequence is 1,167 bp against the paper's 1,164-bp open reading frame")),
+ ("TaNAC35-7B","NAC35"):("TraesCS7B02G219400",_t("the Aegilops tauschii NAC35-like sequence XM_020301342.1, which the paper reports as 96.16% identical to its TaNAC35 (the paper's own sequence was not deposited)","TraesCS7B02G219400","chromosome 7B","95.0%",", the only 7B NAC gene with a similar sequence; the coding sequence is 1,170 bp against the paper's 1,164-bp open reading frame")),
+ ("TaNAC35-7D","NAC35"):("TraesCS7D02G315100",_t("the Aegilops tauschii NAC35-like sequence XM_020301342.1, which the paper reports as 96.16% identical to its TaNAC35 (the paper's own sequence was not deposited)","TraesCS7D02G315100","chromosome 7D","99.9%",", the only 7D NAC gene with a similar sequence; the coding sequence is 1,173 bp against the paper's 1,164-bp open reading frame")),
+}
+def _apply_seq(r,gid,text):
+    global PLACED
+    had_chr=r['chr']
+    if gid:
+        c,p=REF[gid]
+        if had_chr and had_chr!=c: print('WARNING chromosome mismatch',r['name'],had_chr,gid,c); return
+        r['chr']=c; res=R.L.lift(c,p,p,R.anc,R.v21); p=round(p,6)
+        r.update({"marker":gid,"ref":"RefSeq v1.0","peak":p,"curation":CUR_SEQ.format(g=gid,chrpart=("chromosome from the source paper" if had_chr else "chromosome assigned from the same sequence comparison, because the paper gives none"))})
+        r["asm"]={"RefSeq v1.0":{"chr":c,"flag":"as_reported","peak":p}}
+        if 'start' in res: r["asm"]["RefSeq v2.1"]={"chr":c,"flag":"converted from RefSeq v1.0","peak":res['start']}
+        R.fix(r); PLACED+=1
+    n=r['note']
+    if gid:
+        if ' Chromosome-only record.' in n: n=n.replace(' Chromosome-only record.',' '+text+f' Placed at gene model {gid}.',1)
+        else: n=n.replace(' Added as a Susceptibility gene',' '+text+f' Placed at gene model {gid}. Added as a Susceptibility gene',1)
+        n=n.replace(', so the record carries no chromosome.','.')
+    else:
+        assert ' Chromosome-only record.' in n
+        n=n.replace(' Chromosome-only record.',' '+text+' Chromosome-only record.',1)
+    assert n!=r['note'],r['name']
+    r['note']=n.replace('..','.')
+_seq_done=set()
+for r in RECS:
+    k=(r['name'],_keyname[r['source'][3:]])
+    if k in SEQMAP:
+        _apply_seq(r,*SEQMAP[k]); _seq_done.add(k)
+assert _seq_done==set(SEQMAP),set(SEQMAP)-_seq_done
+print('sixth stage: sequence-based placements',sum(1 for k in SEQMAP if SEQMAP[k][0]),'| placed at gene models now',PLACED)
 _next=max([int(o['id'][3:]) for o in OLD]+[131]); _used=set(); _new=0
 for r in RECS:
     k0=_keyname[r['source'][3:]]; nm=ALIAS.get((r['name'],k0),r['name'])

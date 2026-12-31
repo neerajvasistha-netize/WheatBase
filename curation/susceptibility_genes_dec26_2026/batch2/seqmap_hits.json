@@ -1,0 +1,1050 @@
+{
+ "AK333112.1": {
+  "desc": "AK333112.1 Triticum aestivum cDNA, clone: WT005_K21, cultivar: Chinese Spring",
+  "len": 573,
+  "top": [
+   {
+    "gene": "TraesCS5D02G542900",
+    "chr": "5D",
+    "strand": "+",
+    "kmers": 15,
+    "qlen": 573,
+    "glen": 156,
+    "matched": 67,
+    "ident_q": 0.117,
+    "ident_g": 0.429
+   },
+   {
+    "gene": "TraesCS2A02G569400",
+    "chr": "2A",
+    "strand": "-",
+    "kmers": 11,
+    "qlen": 573,
+    "glen": 2136,
+    "matched": 36,
+    "ident_q": 0.063,
+    "ident_g": 0.017
+   }
+  ]
+ },
+ "OM803180.1": {
+  "desc": "OM803180.1 Triticum aestivum isolate TaBln1-5B BLN1 mRNA, complete cds",
+  "len": 162,
+  "top": [
+   {
+    "gene": "TraesCS5D02G542900",
+    "chr": "5D",
+    "strand": "+",
+    "kmers": 18,
+    "qlen": 162,
+    "glen": 156,
+    "matched": 59,
+    "ident_q": 0.364,
+    "ident_g": 0.378
+   }
+  ]
+ },
+ "OM803181.1": {
+  "desc": "OM803181.1 Triticum aestivum isolate TaBln1-5D BLN1 mRNA, complete cds",
+  "len": 162,
+  "top": [
+   {
+    "gene": "TraesCS5D02G542900",
+    "chr": "5D",
+    "strand": "+",
+    "kmers": 24,
+    "qlen": 162,
+    "glen": 156,
+    "matched": 68,
+    "ident_q": 0.42,
+    "ident_g": 0.436
+   }
+  ]
+ },
+ "MN295033.1": {
+  "desc": "MN295033.1 Triticum aestivum histone deacetylase HDT701 protein A mRNA, complete cds",
+  "len": 933,
+  "top": [
+   {
+    "gene": "TraesCS1A02G445700",
+    "chr": "1A",
+    "strand": "+",
+    "kmers": 881,
+    "qlen": 933,
+    "glen": 930,
+    "matched": 927,
+    "ident_q": 0.994,
+    "ident_g": 0.997
+   },
+   {
+    "gene": "TraesCS1D02G454400",
+    "chr": "1D",
+    "strand": "+",
+    "kmers": 610,
+    "qlen": 933,
+    "glen": 1026,
+    "matched": 866,
+    "ident_q": 0.928,
+    "ident_g": 0.844
+   },
+   {
+    "gene": "TraesCS3D02G410400",
+    "chr": "3D",
+    "strand": "+",
+    "kmers": 18,
+    "qlen": 933,
+    "glen": 1299,
+    "matched": 171,
+    "ident_q": 0.183,
+    "ident_g": 0.132
+   },
+   {
+    "gene": "TraesCS2B02G486000",
+    "chr": "2B",
+    "strand": "+",
+    "kmers": 24,
+    "qlen": 933,
+    "glen": 2190,
+    "matched": 96,
+    "ident_q": 0.103,
+    "ident_g": 0.044
+   },
+   {
+    "gene": "TraesCS2A02G464300",
+    "chr": "2A",
+    "strand": "+",
+    "kmers": 24,
+    "qlen": 933,
+    "glen": 2199,
+    "matched": 95,
+    "ident_q": 0.102,
+    "ident_g": 0.043
+   },
+   {
+    "gene": "TraesCS2D02G465200",
+    "chr": "2D",
+    "strand": "+",
+    "kmers": 23,
+    "qlen": 933,
+    "glen": 2196,
+    "matched": 94,
+    "ident_q": 0.101,
+    "ident_g": 0.043
+   }
+  ]
+ },
+ "MN295034.1": {
+  "desc": "MN295034.1 Triticum aestivum histone deacetylase HDT701 protein B mRNA, complete cds",
+  "len": 933,
+  "top": [
+   {
+    "gene": "TraesCS1D02G454400",
+    "chr": "1D",
+    "strand": "+",
+    "kmers": 616,
+    "qlen": 933,
+    "glen": 1026,
+    "matched": 876,
+    "ident_q": 0.939,
+    "ident_g": 0.854
+   },
+   {
+    "gene": "TraesCS1A02G445700",
+    "chr": "1A",
+    "strand": "+",
+    "kmers": 514,
+    "qlen": 933,
+    "glen": 930,
+    "matched": 837,
+    "ident_q": 0.897,
+    "ident_g": 0.9
+   },
+   {
+    "gene": "TraesCS2D02G465200",
+    "chr": "2D",
+    "strand": "+",
+    "kmers": 25,
+    "qlen": 933,
+    "glen": 2196,
+    "matched": 114,
+    "ident_q": 0.122,
+    "ident_g": 0.052
+   },
+   {
+    "gene": "TraesCS2B02G486000",
+    "chr": "2B",
+    "strand": "+",
+    "kmers": 26,
+    "qlen": 933,
+    "glen": 2190,
+    "matched": 108,
+    "ident_q": 0.116,
+    "ident_g": 0.049
+   },
+   {
+    "gene": "TraesCS2A02G464300",
+    "chr": "2A",
+    "strand": "+",
+    "kmers": 26,
+    "qlen": 933,
+    "glen": 2199,
+    "matched": 108,
+    "ident_q": 0.116,
+    "ident_g": 0.049
+   },
+   {
+    "gene": "TraesCS4D02G163200",
+    "chr": "4D",
+    "strand": "+",
+    "kmers": 14,
+    "qlen": 933,
+    "glen": 1350,
+    "matched": 74,
+    "ident_q": 0.079,
+    "ident_g": 0.055
+   }
+  ]
+ },
+ "MN295035.1": {
+  "desc": "MN295035.1 Triticum aestivum histone deacetylase HDT701 protein D mRNA, complete cds",
+  "len": 936,
+  "top": [
+   {
+    "gene": "TraesCS1D02G454400",
+    "chr": "1D",
+    "strand": "+",
+    "kmers": 863,
+    "qlen": 936,
+    "glen": 1026,
+    "matched": 924,
+    "ident_q": 0.987,
+    "ident_g": 0.901
+   },
+   {
+    "gene": "TraesCS1A02G445700",
+    "chr": "1A",
+    "strand": "+",
+    "kmers": 559,
+    "qlen": 936,
+    "glen": 930,
+    "matched": 844,
+    "ident_q": 0.902,
+    "ident_g": 0.908
+   },
+   {
+    "gene": "TraesCS3D02G410400",
+    "chr": "3D",
+    "strand": "+",
+    "kmers": 19,
+    "qlen": 936,
+    "glen": 1299,
+    "matched": 170,
+    "ident_q": 0.182,
+    "ident_g": 0.131
+   },
+   {
+    "gene": "TraesCS2A02G464300",
+    "chr": "2A",
+    "strand": "+",
+    "kmers": 23,
+    "qlen": 936,
+    "glen": 2199,
+    "matched": 108,
+    "ident_q": 0.115,
+    "ident_g": 0.049
+   },
+   {
+    "gene": "TraesCS2D02G465200",
+    "chr": "2D",
+    "strand": "+",
+    "kmers": 22,
+    "qlen": 936,
+    "glen": 2196,
+    "matched": 108,
+    "ident_q": 0.115,
+    "ident_g": 0.049
+   },
+   {
+    "gene": "TraesCS2B02G486000",
+    "chr": "2B",
+    "strand": "+",
+    "kmers": 23,
+    "qlen": 936,
+    "glen": 2190,
+    "matched": 100,
+    "ident_q": 0.107,
+    "ident_g": 0.046
+   }
+  ]
+ },
+ "MG461318.1": {
+  "desc": "MG461318.1 Triticum aestivum PP2Ac-4D (PP2Ac-4D) mRNA, complete cds",
+  "len": 987,
+  "top": [
+   {
+    "gene": "TraesCS4D02G282100",
+    "chr": "4D",
+    "strand": "+",
+    "kmers": 931,
+    "qlen": 987,
+    "glen": 942,
+    "matched": 942,
+    "ident_q": 0.954,
+    "ident_g": 1.0
+   },
+   {
+    "gene": "TraesCS4B02G283300",
+    "chr": "4B",
+    "strand": "+",
+    "kmers": 760,
+    "qlen": 987,
+    "glen": 942,
+    "matched": 925,
+    "ident_q": 0.937,
+    "ident_g": 0.982
+   },
+   {
+    "gene": "TraesCS4A02G020400",
+    "chr": "4A",
+    "strand": "+",
+    "kmers": 733,
+    "qlen": 987,
+    "glen": 1134,
+    "matched": 862,
+    "ident_q": 0.873,
+    "ident_g": 0.76
+   },
+   {
+    "gene": "TraesCS5D02G278600",
+    "chr": "5D",
+    "strand": "+",
+    "kmers": 28,
+    "qlen": 987,
+    "glen": 894,
+    "matched": 326,
+    "ident_q": 0.33,
+    "ident_g": 0.365
+   },
+   {
+    "gene": "TraesCS5A02G270900",
+    "chr": "5A",
+    "strand": "+",
+    "kmers": 31,
+    "qlen": 987,
+    "glen": 924,
+    "matched": 324,
+    "ident_q": 0.328,
+    "ident_g": 0.351
+   },
+   {
+    "gene": "TraesCS5B02G271300",
+    "chr": "5B",
+    "strand": "+",
+    "kmers": 28,
+    "qlen": 987,
+    "glen": 924,
+    "matched": 314,
+    "ident_q": 0.318,
+    "ident_g": 0.34
+   }
+  ]
+ },
+ "KC686696.1": {
+  "desc": "KC686696.1 Triticum aestivum calmodulin-binding transcription activator 4 mRNA, complete cds",
+  "len": 2704,
+  "top": [
+   {
+    "gene": "TraesCS3A02G433300",
+    "chr": "3A",
+    "strand": "+",
+    "kmers": 2324,
+    "qlen": 2704,
+    "glen": 2466,
+    "matched": 2432,
+    "ident_q": 0.899,
+    "ident_g": 0.986
+   },
+   {
+    "gene": "TraesCS3D02G426700",
+    "chr": "3D",
+    "strand": "+",
+    "kmers": 1330,
+    "qlen": 2704,
+    "glen": 2457,
+    "matched": 2140,
+    "ident_q": 0.791,
+    "ident_g": 0.871
+   },
+   {
+    "gene": "TraesCS3B02G469100",
+    "chr": "3B",
+    "strand": "+",
+    "kmers": 1257,
+    "qlen": 2704,
+    "glen": 2418,
+    "matched": 2083,
+    "ident_q": 0.77,
+    "ident_g": 0.861
+   },
+   {
+    "gene": "TraesCS2A02G283800",
+    "chr": "2A",
+    "strand": "+",
+    "kmers": 14,
+    "qlen": 2704,
+    "glen": 3084,
+    "matched": 214,
+    "ident_q": 0.079,
+    "ident_g": 0.069
+   },
+   {
+    "gene": "TraesCS5D02G543500",
+    "chr": "5D",
+    "strand": "+",
+    "kmers": 31,
+    "qlen": 2704,
+    "glen": 1272,
+    "matched": 186,
+    "ident_q": 0.069,
+    "ident_g": 0.146
+   },
+   {
+    "gene": "TraesCS7A02G060100",
+    "chr": "7A",
+    "strand": "-",
+    "kmers": 12,
+    "qlen": 2704,
+    "glen": 2283,
+    "matched": 43,
+    "ident_q": 0.016,
+    "ident_g": 0.019
+   }
+  ]
+ },
+ "JN162442.1": {
+  "desc": "JN162442.1 Triticum aestivum cultivar Newton small heat shock protein (Mds1) gene, complete cds",
+  "len": 752,
+  "top": [
+   {
+    "gene": "TraesCS3A02G033900",
+    "chr": "3A",
+    "strand": "+",
+    "kmers": 432,
+    "qlen": 752,
+    "glen": 456,
+    "matched": 455,
+    "ident_q": 0.605,
+    "ident_g": 0.998
+   },
+   {
+    "gene": "TraesCS3A02G034500",
+    "chr": "3A",
+    "strand": "+",
+    "kmers": 295,
+    "qlen": 752,
+    "glen": 456,
+    "matched": 437,
+    "ident_q": 0.581,
+    "ident_g": 0.958
+   },
+   {
+    "gene": "TraesCS3D02G045600",
+    "chr": "3D",
+    "strand": "+",
+    "kmers": 306,
+    "qlen": 752,
+    "glen": 456,
+    "matched": 425,
+    "ident_q": 0.565,
+    "ident_g": 0.932
+   },
+   {
+    "gene": "TraesCS3A02G034000",
+    "chr": "3A",
+    "strand": "+",
+    "kmers": 316,
+    "qlen": 752,
+    "glen": 456,
+    "matched": 424,
+    "ident_q": 0.564,
+    "ident_g": 0.93
+   },
+   {
+    "gene": "TraesCS3D02G046800",
+    "chr": "3D",
+    "strand": "+",
+    "kmers": 318,
+    "qlen": 752,
+    "glen": 456,
+    "matched": 418,
+    "ident_q": 0.556,
+    "ident_g": 0.917
+   },
+   {
+    "gene": "TraesCS3D02G046700",
+    "chr": "3D",
+    "strand": "+",
+    "kmers": 318,
+    "qlen": 752,
+    "glen": 456,
+    "matched": 418,
+    "ident_q": 0.556,
+    "ident_g": 0.917
+   }
+  ]
+ },
+ "BG909123.1": {
+  "desc": "BG909123.1 TaLr1174B08F TaLr1 Triticum aestivum cDNA clone TaLr1174B08 3', mRNA sequence",
+  "len": 678,
+  "top": [
+   {
+    "gene": "TraesCS7B02G069700",
+    "chr": "7B",
+    "strand": "-",
+    "kmers": 397,
+    "qlen": 678,
+    "glen": 1776,
+    "matched": 518,
+    "ident_q": 0.764,
+    "ident_g": 0.292
+   },
+   {
+    "gene": "TraesCS6A02G077300",
+    "chr": "6A",
+    "strand": "-",
+    "kmers": 375,
+    "qlen": 678,
+    "glen": 1809,
+    "matched": 518,
+    "ident_q": 0.764,
+    "ident_g": 0.286
+   },
+   {
+    "gene": "TraesCS2B02G427900",
+    "chr": "2B",
+    "strand": "-",
+    "kmers": 385,
+    "qlen": 678,
+    "glen": 1776,
+    "matched": 517,
+    "ident_q": 0.763,
+    "ident_g": 0.291
+   },
+   {
+    "gene": "TraesCS6B02G268500",
+    "chr": "6B",
+    "strand": "-",
+    "kmers": 374,
+    "qlen": 678,
+    "glen": 1776,
+    "matched": 516,
+    "ident_q": 0.761,
+    "ident_g": 0.291
+   },
+   {
+    "gene": "TraesCS7A02G058100",
+    "chr": "7A",
+    "strand": "-",
+    "kmers": 368,
+    "qlen": 678,
+    "glen": 1776,
+    "matched": 511,
+    "ident_q": 0.754,
+    "ident_g": 0.288
+   },
+   {
+    "gene": "TraesCS5A02G461600",
+    "chr": "5A",
+    "strand": "-",
+    "kmers": 389,
+    "qlen": 678,
+    "glen": 1776,
+    "matched": 510,
+    "ident_q": 0.752,
+    "ident_g": 0.287
+   }
+  ]
+ },
+ "CD873617.1": {
+  "desc": "CD873617.1 AZO3.100E12R011123 AZO3 Triticum aestivum cDNA clone AZO3100E12, mRNA sequence",
+  "len": 765,
+  "top": [
+   {
+    "gene": "TraesCS7B02G069700",
+    "chr": "7B",
+    "strand": "-",
+    "kmers": 440,
+    "qlen": 765,
+    "glen": 1776,
+    "matched": 561,
+    "ident_q": 0.733,
+    "ident_g": 0.316
+   },
+   {
+    "gene": "TraesCS2B02G427900",
+    "chr": "2B",
+    "strand": "-",
+    "kmers": 428,
+    "qlen": 765,
+    "glen": 1776,
+    "matched": 560,
+    "ident_q": 0.732,
+    "ident_g": 0.315
+   },
+   {
+    "gene": "TraesCS6B02G268500",
+    "chr": "6B",
+    "strand": "-",
+    "kmers": 417,
+    "qlen": 765,
+    "glen": 1776,
+    "matched": 559,
+    "ident_q": 0.731,
+    "ident_g": 0.315
+   },
+   {
+    "gene": "TraesCS7A02G058100",
+    "chr": "7A",
+    "strand": "-",
+    "kmers": 411,
+    "qlen": 765,
+    "glen": 1776,
+    "matched": 554,
+    "ident_q": 0.724,
+    "ident_g": 0.312
+   },
+   {
+    "gene": "TraesCS5A02G461600",
+    "chr": "5A",
+    "strand": "-",
+    "kmers": 422,
+    "qlen": 765,
+    "glen": 1776,
+    "matched": 552,
+    "ident_q": 0.722,
+    "ident_g": 0.311
+   },
+   {
+    "gene": "TraesCS6A02G077300",
+    "chr": "6A",
+    "strand": "-",
+    "kmers": 410,
+    "qlen": 765,
+    "glen": 1809,
+    "matched": 551,
+    "ident_q": 0.72,
+    "ident_g": 0.305
+   }
+  ]
+ },
+ "MW233893.1": {
+  "desc": "MW233893.1 Triticum aestivum cultivar Suwon 11 caseinolytic peptidase adaptor protein (ClpS1) mRNA, complete cds",
+  "len": 489,
+  "top": [
+   {
+    "gene": "TraesCS2A02G022700",
+    "chr": "2A",
+    "strand": "+",
+    "kmers": 478,
+    "qlen": 489,
+    "glen": 624,
+    "matched": 489,
+    "ident_q": 1.0,
+    "ident_g": 0.784
+   },
+   {
+    "gene": "TraesCS2B02G031800",
+    "chr": "2B",
+    "strand": "+",
+    "kmers": 370,
+    "qlen": 489,
+    "glen": 489,
+    "matched": 469,
+    "ident_q": 0.959,
+    "ident_g": 0.959
+   },
+   {
+    "gene": "TraesCS2D02G023900",
+    "chr": "2D",
+    "strand": "+",
+    "kmers": 372,
+    "qlen": 489,
+    "glen": 489,
+    "matched": 460,
+    "ident_q": 0.941,
+    "ident_g": 0.941
+   },
+   {
+    "gene": "TraesCS4A02G207400",
+    "chr": "4A",
+    "strand": "-",
+    "kmers": 8,
+    "qlen": 489,
+    "glen": 1371,
+    "matched": 52,
+    "ident_q": 0.106,
+    "ident_g": 0.038
+   }
+  ]
+ },
+ "KU958719.1": {
+  "desc": "KU958719.1 Triticum aestivum MCA1 mRNA, complete cds",
+  "len": 876,
+  "top": [
+   {
+    "gene": "TraesCS1A02G215600",
+    "chr": "1A",
+    "strand": "+",
+    "kmers": 849,
+    "qlen": 876,
+    "glen": 1077,
+    "matched": 875,
+    "ident_q": 0.999,
+    "ident_g": 0.812
+   },
+   {
+    "gene": "TraesCS1B02G229100",
+    "chr": "1B",
+    "strand": "+",
+    "kmers": 724,
+    "qlen": 876,
+    "glen": 1116,
+    "matched": 849,
+    "ident_q": 0.969,
+    "ident_g": 0.761
+   },
+   {
+    "gene": "TraesCS1D02G218100",
+    "chr": "1D",
+    "strand": "+",
+    "kmers": 673,
+    "qlen": 876,
+    "glen": 1071,
+    "matched": 834,
+    "ident_q": 0.952,
+    "ident_g": 0.779
+   },
+   {
+    "gene": "TraesCS6D02G229300",
+    "chr": "6D",
+    "strand": "+",
+    "kmers": 8,
+    "qlen": 876,
+    "glen": 8547,
+    "matched": 83,
+    "ident_q": 0.095,
+    "ident_g": 0.01
+   },
+   {
+    "gene": "TraesCS6A02G247100",
+    "chr": "6A",
+    "strand": "+",
+    "kmers": 8,
+    "qlen": 876,
+    "glen": 8589,
+    "matched": 83,
+    "ident_q": 0.095,
+    "ident_g": 0.01
+   },
+   {
+    "gene": "TraesCS7A02G155700",
+    "chr": "7A",
+    "strand": "-",
+    "kmers": 8,
+    "qlen": 876,
+    "glen": 2583,
+    "matched": 64,
+    "ident_q": 0.073,
+    "ident_g": 0.025
+   }
+  ]
+ },
+ "KP201873.1": {
+  "desc": "KP201873.1 Triticum aestivum cultivar Suwon 11 chloroplast MDAR6 protein mRNA, complete cds; nuclear gene for chloroplast product",
+  "len": 1856,
+  "top": [
+   {
+    "gene": "TraesCS7D02G299500",
+    "chr": "7D",
+    "strand": "+",
+    "kmers": 1308,
+    "qlen": 1856,
+    "glen": 1515,
+    "matched": 1489,
+    "ident_q": 0.802,
+    "ident_g": 0.983
+   },
+   {
+    "gene": "TraesCS7A02G304000",
+    "chr": "7A",
+    "strand": "+",
+    "kmers": 1448,
+    "qlen": 1856,
+    "glen": 1491,
+    "matched": 1481,
+    "ident_q": 0.798,
+    "ident_g": 0.993
+   },
+   {
+    "gene": "TraesCS7B02G204400",
+    "chr": "7B",
+    "strand": "+",
+    "kmers": 1315,
+    "qlen": 1856,
+    "glen": 1485,
+    "matched": 1462,
+    "ident_q": 0.788,
+    "ident_g": 0.985
+   },
+   {
+    "gene": "TraesCS3A02G176700",
+    "chr": "3A",
+    "strand": "+",
+    "kmers": 68,
+    "qlen": 1856,
+    "glen": 588,
+    "matched": 162,
+    "ident_q": 0.087,
+    "ident_g": 0.276
+   },
+   {
+    "gene": "TraesCS5B02G213400",
+    "chr": "5B",
+    "strand": "+",
+    "kmers": 14,
+    "qlen": 1856,
+    "glen": 5268,
+    "matched": 157,
+    "ident_q": 0.085,
+    "ident_g": 0.03
+   },
+   {
+    "gene": "TraesCS5A02G266600",
+    "chr": "5A",
+    "strand": "+",
+    "kmers": 13,
+    "qlen": 1856,
+    "glen": 1737,
+    "matched": 79,
+    "ident_q": 0.043,
+    "ident_g": 0.045
+   }
+  ]
+ },
+ "XM_020301342.1": {
+  "desc": "XM_020301342.1 PREDICTED: Aegilops tauschii subsp. tauschii NAC domain-containing protein 35-like (LOC109742256), mRNA",
+  "len": 1589,
+  "top": [
+   {
+    "gene": "TraesCS7D02G315100",
+    "chr": "7D",
+    "strand": "+",
+    "kmers": 1150,
+    "qlen": 1589,
+    "glen": 1173,
+    "matched": 1172,
+    "ident_q": 0.738,
+    "ident_g": 0.999
+   },
+   {
+    "gene": "TraesCS7B02G219400",
+    "chr": "7B",
+    "strand": "+",
+    "kmers": 846,
+    "qlen": 1589,
+    "glen": 1170,
+    "matched": 1112,
+    "ident_q": 0.7,
+    "ident_g": 0.95
+   },
+   {
+    "gene": "TraesCS7A02G318500",
+    "chr": "7A",
+    "strand": "+",
+    "kmers": 894,
+    "qlen": 1589,
+    "glen": 1167,
+    "matched": 1107,
+    "ident_q": 0.697,
+    "ident_g": 0.949
+   },
+   {
+    "gene": "TraesCS3D02G398200",
+    "chr": "3D",
+    "strand": "+",
+    "kmers": 120,
+    "qlen": 1589,
+    "glen": 1233,
+    "matched": 383,
+    "ident_q": 0.241,
+    "ident_g": 0.311
+   },
+   {
+    "gene": "TraesCS3B02G436900",
+    "chr": "3B",
+    "strand": "+",
+    "kmers": 110,
+    "qlen": 1589,
+    "glen": 1239,
+    "matched": 381,
+    "ident_q": 0.24,
+    "ident_g": 0.308
+   },
+   {
+    "gene": "TraesCS1D02G261800",
+    "chr": "1D",
+    "strand": "+",
+    "kmers": 113,
+    "qlen": 1589,
+    "glen": 1170,
+    "matched": 362,
+    "ident_q": 0.228,
+    "ident_g": 0.309
+   }
+  ]
+ },
+ "AK331742.1": {
+  "desc": "AK331742.1 Triticum aestivum cDNA, clone: WT002_D23, cultivar: Chinese Spring",
+  "len": 1569,
+  "top": [
+   {
+    "gene": "TraesCS2D02G505300",
+    "chr": "2D",
+    "strand": "+",
+    "kmers": 1084,
+    "qlen": 1569,
+    "glen": 1095,
+    "matched": 1095,
+    "ident_q": 0.698,
+    "ident_g": 1.0
+   },
+   {
+    "gene": "TraesCS2A02G504600",
+    "chr": "2A",
+    "strand": "+",
+    "kmers": 1000,
+    "qlen": 1569,
+    "glen": 1095,
+    "matched": 1088,
+    "ident_q": 0.693,
+    "ident_g": 0.994
+   },
+   {
+    "gene": "TraesCS2D02G572600",
+    "chr": "2D",
+    "strand": "+",
+    "kmers": 12,
+    "qlen": 1569,
+    "glen": 2091,
+    "matched": 101,
+    "ident_q": 0.064,
+    "ident_g": 0.048
+   },
+   {
+    "gene": "TraesCS7B02G316000",
+    "chr": "7B",
+    "strand": "+",
+    "kmers": 13,
+    "qlen": 1569,
+    "glen": 930,
+    "matched": 75,
+    "ident_q": 0.048,
+    "ident_g": 0.081
+   },
+   {
+    "gene": "TraesCS7D02G409200",
+    "chr": "7D",
+    "strand": "+",
+    "kmers": 13,
+    "qlen": 1569,
+    "glen": 930,
+    "matched": 66,
+    "ident_q": 0.042,
+    "ident_g": 0.071
+   },
+   {
+    "gene": "TraesCS7A02G416000",
+    "chr": "7A",
+    "strand": "+",
+    "kmers": 13,
+    "qlen": 1569,
+    "glen": 930,
+    "matched": 66,
+    "ident_q": 0.042,
+    "ident_g": 0.071
+   }
+  ]
+ },
+ "MK450309.1": {
+  "desc": "MK450309.1 Triticum aestivum haplotype Clark histidine-rich calcium-binding protein (HRC) gene, complete cds",
+  "len": 2602,
+  "top": [
+   {
+    "gene": "TraesCS3B02G019900",
+    "chr": "3B",
+    "strand": "+",
+    "kmers": 699,
+    "qlen": 2602,
+    "glen": 783,
+    "matched": 778,
+    "ident_q": 0.299,
+    "ident_g": 0.994
+   },
+   {
+    "gene": "TraesCS3A02G024900",
+    "chr": "3A",
+    "strand": "+",
+    "kmers": 423,
+    "qlen": 2602,
+    "glen": 783,
+    "matched": 701,
+    "ident_q": 0.269,
+    "ident_g": 0.895
+   },
+   {
+    "gene": "TraesCS3D02G021200",
+    "chr": "3D",
+    "strand": "+",
+    "kmers": 348,
+    "qlen": 2602,
+    "glen": 711,
+    "matched": 630,
+    "ident_q": 0.242,
+    "ident_g": 0.886
+   },
+   {
+    "gene": "TraesCS1D02G383600",
+    "chr": "1D",
+    "strand": "+",
+    "kmers": 19,
+    "qlen": 2602,
+    "glen": 1179,
+    "matched": 61,
+    "ident_q": 0.023,
+    "ident_g": 0.052
+   },
+   {
+    "gene": "TraesCS7B02G325100",
+    "chr": "7B",
+    "strand": "-",
+    "kmers": 20,
+    "qlen": 2602,
+    "glen": 681,
+    "matched": 57,
+    "ident_q": 0.022,
+    "ident_g": 0.084
+   },
+   {
+    "gene": "TraesCS5B02G131600",
+    "chr": "5B",
+    "strand": "-",
+    "kmers": 18,
+    "qlen": 2602,
+    "glen": 1560,
+    "matched": 54,
+    "ident_q": 0.021,
+    "ident_g": 0.035
+   }
+  ]
+ }
+}
