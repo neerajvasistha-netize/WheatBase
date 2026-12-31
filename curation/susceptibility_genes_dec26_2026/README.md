@@ -128,7 +128,7 @@ Owner's request: name the section "Susceptibility genes" (not "Susceptibility re
 
 ## Papers still to download
 `batch2/remaining_papers.csv` and `.bib` were regenerated on 30 Dec 2026 (46 papers; see "Stage 4" below for the six that were downloaded that day) and again on 31 Dec 2026 (see "Stage 5": the five paywalled papers were then saved by the owner from the university network and read in full).
-No paper of the Susceptibility genes list is now without a full text. TaHA2 (Plant Cell 2026) was not part of the 30 Dec batch. Supplementary tables of TaCDPK27, TaClpS1 and TaMCA1 are still missing (their main texts were read), and so are the Supplementary Information of TaMP (Yang 2026) and TaHRC (Su 2019). Two downloads are damaged or duplicated: `Data_Sheet_1.docx` of Nyamesorto 2022 is a truncated download
+One paper of the Susceptibility genes list is still without a full text: TaHA2 (Zhang 2026, Plant Cell; its record SU says it was not read in full). All others have been read. Supplementary tables of TaCDPK27, TaClpS1 and TaMCA1 are still missing (their main texts were read), and so are the Supplementary Information of TaMP (Yang 2026) and TaHRC (Su 2019). Two downloads are damaged or duplicated: `Data_Sheet_1.docx` of Nyamesorto 2022 is a truncated download
 (its text was recovered), and the supplement of Sun 2024 was saved eight times.
 
 ## Stage 4 (30 Dec 2026): six more papers read in full
