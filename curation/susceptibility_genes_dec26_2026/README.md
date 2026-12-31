@@ -128,7 +128,7 @@ Owner's request: name the section "Susceptibility genes" (not "Susceptibility re
 
 ## Papers still to download
 `batch2/remaining_papers.csv` and `.bib` were regenerated on 30 Dec 2026 (46 papers; see "Stage 4" below for the six that were downloaded that day) and again on 31 Dec 2026 (see "Stage 5": the five paywalled papers were then saved by the owner from the university network and read in full).
-One paper of the Susceptibility genes list is still without a full text: TaHA2 (Zhang 2026, Plant Cell; its record SU says it was not read in full). All others have been read. Supplementary tables of TaClpS1 and TaMCA1 are still missing (their main texts were read), and so is the Supplementary Information of TaHRC (Su 2019); TaCDPK27 has no supplement at all, and the TaMP supplement was read on 31 Dec 2026 (stage 5b), except its Supplementary Figures. Two downloads are damaged or duplicated: `Data_Sheet_1.docx` of Nyamesorto 2022 is a truncated download
+One paper of the Susceptibility genes list is still without a full text: TaHA2 (Zhang 2026, Plant Cell; its record SU says it was not read in full). All others have been read. The supplements of TaHRC (Su 2019), TaMCA1 and TaClpS1 were downloaded and read on 31 Dec 2026 (stage 5c); TaCDPK27 has no supplement at all, and the TaMP supplement was read on 31 Dec 2026 (stage 5b), except its Supplementary Figures. Two downloads are damaged or duplicated: `Data_Sheet_1.docx` of Nyamesorto 2022 is a truncated download
 (its text was recovered), and the supplement of Sun 2024 was saved eight times.
 
 ## Stage 4 (30 Dec 2026): six more papers read in full
@@ -178,6 +178,17 @@ Supplementary Data 1 and 2 list yeast two-hybrid targets, Supplementary Data 3 t
 
 The supplement of TaCDPK27 (Yue 2023, BMC Plant Biol) does not exist: the owner checked the article page and it lists no additional files, so the record SU-0035 (no chromosome, no gene model) cannot be improved from that paper.
 Totals: placed at a gene model 70 (was 68), chromosome-only 61 (was 63). Tools and versions: openpyxl 3.1.5, poppler pdftotext/pdfimages 24.02.0 and tesseract 5.3.4 (workspace); Python 3.13.18.
+
+## Stage 5c (31 Dec 2026): supplements of TaHRC, TaMCA1 and TaClpS1
+The owner asked for the three missing supplements to be downloaded with the built-in browser of the Claude desktop app on the Mac. All 11 files came from the publishers' own article pages and were copied to the `supplementary/` folder of each paper's folder in `Susceptibility_Genes_Papers`, then read (openpyxl 3.1.5, poppler pdftotext 24.02.0, LibreOffice 24.2.7.2 for the .doc file; Python 3.13.18).
+
+| Gene (paper) | Files | Result | Change |
+|---|---|---|---|
+| TaHRC (Su 2019, Nat Genet) | Supplementary Information PDF (13 pages, Supplementary Figs. 1 to 11) and Supplementary Tables 1 to 6 (`41588_2019_425_MOESM1`, `MOESM3` to `MOESM8`) | No IWGSC TraesCS gene ID. Supplementary Table 2 lists the Fhb1-region genes by GenBank CDS and names the histidine-rich calcium-binding protein gene as CBH32655.1 (candidate gene 8, contig Ctg0954b of Chinese Spring, complement 2,460,534..2,461,316). Supplementary Table 3 places CBH32655.1 at 27,565,557 to 27,566,430 on the "3B reference of Chinese Spring" (position and gene ID taken from the Ensembl Plants BLAST page; the assembly version is not stated). | Not applied: the record stays on chromosome 3B without a gene model, because no v1.1 ID is given and the assembly of the position is unnamed. |
+| TaMCA1 (Hao 2016, Sci Rep) | Supplementary Information (.doc; Supplementary Figs. 1 to 3 and the primer table) | Alignment, phylogeny, activity assay and primers only; no gene ID. | Records unchanged. |
+| TaClpS1 (Yang 2020, BMC Plant Biol) | Additional files 1 to 3 (Fig. S1 VIGS fragments, Fig. S2 TaHEMA1 phylogeny and yeast two-hybrid, Table S1 primers) | No gene ID. | Records unchanged. |
+
+No atlas record changed in this stage, so the website and the Claude page were not touched.
 
 ## Tools and versions (accessed 26 Dec 2026)
 Python 3.13.18 (workspace) and 3.10.12 (Mac); poppler pdftotext 24.02.0 and 22.02.0; pypdf 7.2.0; openpyxl 3.1.5; python-docx 1.2.0; LibreOffice 24.2.7.2; Playwright for Python 1.63.0 with Chromium 158.0.8127.88; Crossref REST API; git 2.43.0.
